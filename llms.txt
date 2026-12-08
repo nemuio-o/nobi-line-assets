@@ -1,0 +1,21 @@
+# Stamponomy
+
+> Open CC0-1.0 Japanese semantic and emotion taxonomy for LINE stickers and emojis.
+
+## Machine-Readable Endpoints
+
+- [JSON Schema](https://raw.githubusercontent.com/nemuio-o/stamponomy/main/schema/package.schema.json): Canonical Draft 2020-12 schema for package JSON files.
+- [Stats](https://raw.githubusercontent.com/nemuio-o/stamponomy/main/stats.json): Live package and item counts (`packages`, `records`, `stickers`, `emojis`, `reviewed`, `draft`).
+- [Releases](https://github.com/nemuio-o/stamponomy/releases): Prebuilt deterministic `stamponomy.jsonl`, `manifest.json`, and `SHA256SUMS`.
+
+## Documentation
+
+- [Controlled Vocabulary](https://raw.githubusercontent.com/nemuio-o/stamponomy/main/docs/emotion-vocabulary.md): Closed `emotion` (12 values) and `intent` (14 values) lists.
+- [Data Dictionary](https://raw.githubusercontent.com/nemuio-o/stamponomy/main/docs/data-dictionary.md): Field definitions, including optional `has_text`, `text_ja`, `motif`, and `style`.
+- [Contributing](https://raw.githubusercontent.com/nemuio-o/stamponomy/main/CONTRIBUTING.md): Annotation, formatting, and validation workflow.
+
+## Build & License
+
+- Build locally (Node.js 24+, zero dependencies): `node scripts/build.mjs --include-draft` -> `dist/stamponomy.jsonl`
+- Data (`data/`, `examples/`, `stats.json`): CC0-1.0 (original descriptive metadata only; no images or official LINE titles/descriptions)
+- Code & docs (`scripts/`, `schema/`, `test/`, `docs/`): MIT

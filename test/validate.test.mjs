@@ -47,12 +47,30 @@ test("package-level consistency rules", () => {
     status: "active",
     items: [item()],
   });
-  const check = (rec, typeDir = "stickers", packageId = "9000001") =>
-    checkPackage(schema, rec, { typeDir, packageId });
+  const check = (rec, typeDir = "stickers", packageId = "9000001", shard = undefined) =>
+    checkPackage(schema, rec, { typeDir, packageId, shard });
 
   assert.deepEqual(check(base()), []);
+  assert.deepEqual(check(base(), "stickers", "9000001", "01"), [], "valid 2-char shard");
+  assert.ok(check(base(), "stickers", "9000001", "99").some((e) => /shard/.test(e)), "mismatched shard");
   assert.ok(check(base(), "emojis").some((e) => /under emojis/.test(e)), "type/dir mismatch");
   assert.ok(check(base(), "stickers", "12345").some((e) => /filename/.test(e)), "package_id/filename mismatch");
+
+  // 24-hex emoji productId support & sticker rejection
+  const hexId = "5ac1bfd5040ab15980c9b435";
+  const hexEmoji = base();
+  hexEmoji.type = "emoji";
+  hexEmoji.package_id = hexId;
+  delete hexEmoji.items[0].resource_type;
+  delete hexEmoji.items[0].provenance.keywords_raw;
+  hexEmoji.items[0].has_text = false;
+  hexEmoji.items[0].motif = ["character"];
+  hexEmoji.items[0].style = ["cute", "minimal"];
+  assert.deepEqual(check(hexEmoji, "emojis", hexId, "35"), [], "24-hex emoji with optional fields & omitted keywords_raw");
+
+  const hexSticker = base();
+  hexSticker.package_id = hexId;
+  assert.ok(check(hexSticker, "stickers", hexId).some((e) => /digits only/.test(e)), "sticker rejects 24-hex id");
 
   const noResource = base();
   delete noResource.items[0].resource_type;

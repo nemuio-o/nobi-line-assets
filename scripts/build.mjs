@@ -2,15 +2,16 @@
 // Builds distribution artifacts from data/ (NOT examples/). These are not
 // committed; release.yml attaches them to GitHub Releases.
 //
-//   node scripts/build.mjs [--out <dir>] [--include-draft]
+//   node scripts/build.mjs [--out <dir>] [--include-draft] [--write-stats]
 //
 // By default only items with review.status "reviewed" are emitted; pass
 // --include-draft to include drafts too. Excluded drafts are counted in the manifest.
+// Pass --write-stats to also refresh root `stats.json` (used by dynamic README badges).
 //
 // Output:
-//   <dir>/line-assets.jsonl   one asset per line, deterministic (sorted, keys sorted)
-//   <dir>/manifest.json       counts and provenance of the build
-//   <dir>/SHA256SUMS          checksum of line-assets.jsonl
+//   <dir>/stamponomy.jsonl   one asset per line, deterministic (sorted, keys sorted)
+//   <dir>/manifest.json      counts and provenance of the build
+//   <dir>/SHA256SUMS         checksum of stamponomy.jsonl
 import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync } from "node:fs";
 import { createHash } from "node:crypto";
 import path from "node:path";
@@ -33,6 +34,7 @@ for (let i = 0; i < argv.length; i++) {
 }
 const outDir = path.resolve(ROOT, outArg);
 const includeDraft = argv.includes("--include-draft");
+const writeStats = argv.includes("--write-stats");
 
 function listJsonFiles(dir, base = dir) {
   if (!existsSync(dir)) return [];
@@ -54,6 +56,8 @@ function numCompare(a, b) {
 
 const records = [];
 const packageStatus = { active: 0, retired: 0 };
+const allByType = { sticker: 0, emoji: 0 };
+const allByReview = { draft: 0, reviewed: 0 };
 let packages = 0;
 let draftsExcluded = 0;
 
@@ -63,7 +67,10 @@ for (const typeDir of TYPE_DIRS) {
     packages++;
     packageStatus[pkg.status] = (packageStatus[pkg.status] ?? 0) + 1;
     for (const item of pkg.items) {
-      if (!includeDraft && item.review?.status !== "reviewed") {
+      allByType[pkg.type] = (allByType[pkg.type] ?? 0) + 1;
+      const revStatus = item.review?.status ?? "unknown";
+      allByReview[revStatus] = (allByReview[revStatus] ?? 0) + 1;
+      if (!includeDraft && revStatus !== "reviewed") {
         draftsExcluded++;
         continue;
       }
@@ -79,6 +86,10 @@ for (const typeDir of TYPE_DIRS) {
         "emotion",
         "intent",
         "tags",
+        "has_text",
+        "text_ja",
+        "motif",
+        "style",
         "description",
         "provenance",
         "review",
@@ -121,11 +132,26 @@ const manifest = {
 };
 
 mkdirSync(outDir, { recursive: true });
-writeFileSync(path.join(outDir, "line-assets.jsonl"), jsonl, "utf8");
+writeFileSync(path.join(outDir, "stamponomy.jsonl"), jsonl, "utf8");
 writeFileSync(path.join(outDir, "manifest.json"), canonicalStringify(manifest), "utf8");
 
 const sha = createHash("sha256").update(jsonl, "utf8").digest("hex");
-writeFileSync(path.join(outDir, "SHA256SUMS"), `${sha}  line-assets.jsonl\n`, "utf8");
+writeFileSync(path.join(outDir, "SHA256SUMS"), `${sha}  stamponomy.jsonl\n`, "utf8");
+
+if (writeStats) {
+  const stats = {
+    schema_version: 1,
+    packages,
+    records: (allByType.sticker ?? 0) + (allByType.emoji ?? 0),
+    stickers: allByType.sticker ?? 0,
+    emojis: allByType.emoji ?? 0,
+    reviewed: allByReview.reviewed ?? 0,
+    draft: allByReview.draft ?? 0,
+    updated_at: new Date().toISOString().slice(0, 10),
+  };
+  writeFileSync(path.join(ROOT, "stats.json"), canonicalStringify(stats), "utf8");
+  console.log(`Updated stats.json (${stats.records} total records from ${stats.packages} packages)`);
+}
 
 console.log(
   `Built ${records.length} record(s) from ${packages} package(s)` +

@@ -2,14 +2,14 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://raw.githubusercontent.com/nemuio-o/stamponomy/main/schema/package.schema.json",
   "title": "Stamponomy package record",
-  "description": "LINE スタンプ/絵文字1パッケージ分の説明メタデータ。画像・公式名称などの権利物は含めない。",
+  "description": "LINE スタンプ・絵文字1パッケージ分の日本語意味・感情メタデータ。",
   "type": "object",
   "required": ["schema_version", "type", "package_id", "license", "status", "items"],
   "additionalProperties": false,
   "properties": {
     "schema_version": { "const": 1 },
     "type": { "enum": ["sticker", "emoji"] },
-    "package_id": { "type": "string", "pattern": "^[0-9]+$" },
+    "package_id": { "type": "string", "pattern": "^([0-9]+|[0-9a-f]{24})$" },
     "license": { "const": "CC0-1.0" },
     "status": { "enum": ["active", "retired"] },
     "items": {
@@ -34,7 +34,7 @@
     },
     "provenance": {
       "type": "object",
-      "required": ["keyword_source", "keywords_raw", "captured_at", "description_source"],
+      "required": ["keyword_source", "captured_at", "description_source"],
       "additionalProperties": false,
       "properties": {
         "keyword_source": { "enum": ["line", "human", "vision"] },
@@ -112,6 +112,42 @@
           "type": "array",
           "uniqueItems": true,
           "items": { "type": "string", "minLength": 1 }
+        },
+        "has_text": { "type": "boolean" },
+        "text_ja": { "type": "string", "minLength": 1 },
+        "motif": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "animal",
+              "human",
+              "character",
+              "food",
+              "object",
+              "nature",
+              "text_only",
+              "abstract"
+            ]
+          }
+        },
+        "style": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "cute",
+              "surreal",
+              "polite",
+              "dialect",
+              "handdrawn",
+              "pixel",
+              "retro",
+              "minimal",
+              "pop",
+              "realistic"
+            ]
+          }
         },
         "description": { "$ref": "#/$defs/localizedText" },
         "provenance": { "$ref": "#/$defs/provenance" },

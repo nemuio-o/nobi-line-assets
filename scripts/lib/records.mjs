@@ -1,5 +1,6 @@
 // Package-level rules that JSON Schema alone cannot express:
-// - path layout matches `type` and `package_id`
+// - path layout matches `type` and `package_id` (and optional 2-char shard)
+// - sticker package_id is numeric; emoji package_id is numeric or 24-hex productId
 // - item `id`s are unique and sorted ascending
 // - type-specific fields (sticker has resource_type, emoji does not)
 // - review status is internally consistent
@@ -24,7 +25,7 @@ function keywordDumpLang(item) {
   return null;
 }
 
-// ctx: { typeDir: "stickers"|"emojis", packageId: string, display: string }
+// ctx: { typeDir: "stickers"|"emojis", packageId: string, shard?: string, display?: string }
 export function checkPackage(schema, record, ctx) {
   const errors = validateAgainst(schema, record);
 
@@ -37,6 +38,18 @@ export function checkPackage(schema, record, ctx) {
     }
     if (String(record.package_id) !== ctx.packageId) {
       errors.push(`package_id "${record.package_id}" != filename "${ctx.packageId}"`);
+    }
+    if (wantType === "sticker" && typeof record.package_id === "string" && !/^[0-9]+$/.test(record.package_id)) {
+      errors.push(`sticker package_id "${record.package_id}" must be digits only`);
+    }
+    if (wantType === "emoji" && typeof record.package_id === "string" && !/^([0-9]+|[0-9a-f]{24})$/.test(record.package_id)) {
+      errors.push(`emoji package_id "${record.package_id}" must be digits or 24-char lowercase hex`);
+    }
+    if (ctx.shard !== undefined && typeof record.package_id === "string") {
+      const expectedShard = record.package_id.padStart(2, "0").slice(-2);
+      if (ctx.shard !== expectedShard) {
+        errors.push(`shard directory "${ctx.shard}" != expected "${expectedShard}" for package_id "${record.package_id}"`);
+      }
     }
   }
 

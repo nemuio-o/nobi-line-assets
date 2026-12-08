@@ -6,7 +6,8 @@
 //   node scripts/validate.mjs            # every file under data/ and examples/
 //   node scripts/validate.mjs <file>...  # only the given files (incremental CI)
 //
-// Exits 1 if any file fails schema, layout, review, keyword-dump, or canonical checks.
+// Supports both flat (`data/<type>/<packageId>.json`) and sharded
+// (`data/<type>/<last2>/<packageId>.json`) layouts.
 import { readFileSync, existsSync, readdirSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -30,16 +31,34 @@ function listJsonFiles(dir, base = dir) {
   return out.sort();
 }
 
+function parseEntry(parts) {
+  if (!ROOTS.includes(parts[0]) || !TYPE_DIRS.includes(parts[1])) return null;
+  if (parts.length === 3 && parts[2].endsWith(".json")) {
+    return {
+      file: parts.join("/"),
+      typeDir: parts[1],
+      packageId: path.basename(parts[2], ".json"),
+    };
+  }
+  if (parts.length === 4 && /^[0-9a-f]{2}$/.test(parts[2]) && parts[3].endsWith(".json")) {
+    return {
+      file: parts.join("/"),
+      typeDir: parts[1],
+      shard: parts[2],
+      packageId: path.basename(parts[3], ".json"),
+    };
+  }
+  return null;
+}
+
 function discoverAll() {
   const out = [];
   for (const root of ROOTS) {
     for (const typeDir of TYPE_DIRS) {
       for (const rel of listJsonFiles(path.join(ROOT, root, typeDir))) {
-        out.push({
-          file: `${root}/${typeDir}/${rel}`.replace(/\\/g, "/"),
-          typeDir,
-          packageId: path.basename(rel, ".json"),
-        });
+        const parts = [root, typeDir, ...rel.split(path.sep)];
+        const entry = parseEntry(parts);
+        if (entry) out.push(entry);
       }
     }
   }
@@ -48,8 +67,7 @@ function discoverAll() {
 
 function toEntry(arg) {
   const rel = path.relative(ROOT, path.resolve(ROOT, arg)).split(path.sep);
-  if (rel.length !== 3 || !ROOTS.includes(rel[0]) || !TYPE_DIRS.includes(rel[1])) return null;
-  return { file: rel.join("/"), typeDir: rel[1], packageId: path.basename(rel[2], ".json") };
+  return parseEntry(rel);
 }
 
 function main() {
@@ -84,7 +102,7 @@ function main() {
 
   let failed = 0;
   for (const file of unmatched) {
-    console.error(`FAIL ${file}\n  - not a package path (expected data/<stickers|emojis>/<packageId>.json)`);
+    console.error(`FAIL ${file}\n  - not a package path (expected data/<stickers|emojis>/[<shard>/]<packageId>.json)`);
     failed++;
   }
   for (const entry of entries) {
