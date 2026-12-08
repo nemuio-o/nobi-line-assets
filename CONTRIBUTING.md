@@ -6,8 +6,8 @@
 ## 最短手順
 
 1. `data/` に 1 パッケージ分のファイルを追加する（下記「命名規則」）
-2. `node scripts/format.mjs` で canonical 形式に整える
-3. `node scripts/validate.mjs` が通ることを確認する
+2. `node scripts/format.ts` で canonical 形式に整える
+3. `node scripts/validate.ts` が通ることを確認する
 4. Pull Request を送る（テンプレートのチェック項目と CC0 提供の表明を埋める）
 
 1 パッケージ = 1 ファイルなので、別のパッケージ同士ではコンフリクトしません。
@@ -16,7 +16,7 @@
 
 - sticker: `data/stickers/<packageId>.json`
 - emoji: `data/emojis/<packageId>.json`
-- `packageId` は数字の文字列。ファイル名はレコード内の `package_id` と一致させる（`validate.mjs` が検査）
+- `packageId` は数字の文字列。ファイル名はレコード内の `package_id` と一致させる（`validate.ts` が検査）
 - `items[]` は `id` の昇順に並べる（差分を安定させるため）
 
 ## フィールド
@@ -73,16 +73,16 @@ item ごとに `review.status` を持ちます。
 ## ローカルでの検証
 
 ```bash
-node scripts/format.mjs                  # 正規化
-node scripts/validate.mjs                # 検証（違反があれば exit 1）
-node scripts/build.mjs --out dist        # 配布物を生成（任意）
-node --test "test/**/*.test.mjs"         # 検証器のテスト
+node scripts/format.ts                  # 正規化
+node scripts/validate.ts                # 検証（違反があれば exit 1）
+node scripts/build.ts --out dist        # 配布物を生成（任意）
+node --test "test/**/*.test.ts"         # 検証器のテスト
 ```
 
 キーワードから説明文ドラフトを作る補助（後続機能の骨組み。ネットワーク/LLM は呼ばない）:
 
 ```bash
-node scripts/draft-from-keywords.mjs --in examples/keywords.example.json --confirm
+node scripts/draft-from-keywords.ts --in examples/keywords.example.json --confirm
 ```
 
 出力は未レビューの `drafts/`（コミット対象外）に出ます。人が `name` / `emotion` / `intent` /

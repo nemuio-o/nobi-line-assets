@@ -39,7 +39,7 @@
 
 ```bash
 git clone --depth 1 https://github.com/nemuio-o/stamponomy.git
-cd stamponomy && node scripts/build.mjs --include-draft
+cd stamponomy && node scripts/build.ts --include-draft
 head -n 3 dist/stamponomy.jsonl
 ```
 
@@ -97,7 +97,7 @@ head -n 3 dist/stamponomy.jsonl
 | `data/stickers/` | スタンプのパッケージ別メタデータ JSON | CC0-1.0 |
 | `data/emojis/` | 絵文字のパッケージ別メタデータ JSON | CC0-1.0 |
 | `schema/` | バリデータが参照する `package.schema.json` | MIT |
-| `scripts/` | 整形（`format.mjs`）・検証（`validate.mjs`）・ビルド（`build.mjs`） | MIT |
+| `scripts/` | 整形（`format.ts`）・検証（`validate.ts`）・ビルド（`build.ts`） | MIT |
 | `docs/` | 統制語彙・データ辞書・設計ドキュメント | MIT |
 | `assets/` | ライト／ダーク対応の SVG ロゴ・アイコンマーク | MIT |
 | `stats.json` / `llms.txt` | 動的バッジ用統計 JSON と AI 向け案内 | CC0-1.0 / MIT |
@@ -108,9 +108,9 @@ head -n 3 dist/stamponomy.jsonl
 
 ```bash
 # PR 前のローカル検証（Node.js 24+・npm install 不要）
-node scripts/format.mjs
-node scripts/validate.mjs
-node --test test/validate.test.mjs
+node scripts/format.ts
+node scripts/validate.ts
+node --test test/validate.test.ts
 ```
 
 詳細なルールは [CONTRIBUTING.md](CONTRIBUTING.md) をご覧ください。

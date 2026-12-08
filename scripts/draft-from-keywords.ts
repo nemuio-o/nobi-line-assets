@@ -7,25 +7,50 @@
 // description by hand, then move the file into data/ and run validate + format.
 //
 // Usage (explicit flag required):
-//   node scripts/draft-from-keywords.mjs --in examples/keywords.example.json --confirm
-import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
+//   node scripts/draft-from-keywords.ts --in examples/keywords.example.json --confirm
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { canonicalStringify } from "./lib/json.mjs";
+import { canonicalStringify } from "./lib/json.ts";
+import type {
+  AssetType,
+  DescriptionSource,
+  KeywordSource,
+  ResourceType,
+} from "./lib/types.ts";
+
+interface KeywordInputItem {
+  id: string;
+  resource_type?: ResourceType;
+  keyword_source: KeywordSource;
+  keywords_raw?: string[];
+  captured_at: string;
+  description_source?: DescriptionSource;
+}
+
+interface KeywordInputPackage {
+  type: AssetType;
+  package_id: string;
+  items?: KeywordInputItem[];
+}
+
+interface KeywordInputFile {
+  packages?: KeywordInputPackage[];
+}
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const REVIEW_MARK = "TODO(未レビュー): keywords を自然な説明文に書き換える";
 
-function usage() {
+function usage(): void {
   console.log(
     [
-      "Usage: node scripts/draft-from-keywords.mjs --in <keywords.json> --confirm",
+      "Usage: node scripts/draft-from-keywords.ts --in <keywords.json> --confirm",
       "",
-      "  --in <file>  input file: { \"packages\": [ ... ] }",
+      '  --in <file>  input file: { "packages": [ ... ] }',
       "  --confirm    required; without it nothing is written (safety)",
       "",
       "Input package fields:",
-      "  type            \"sticker\" | \"emoji\"",
+      '  type            "sticker" | "emoji"',
       "  package_id      numeric string",
       "  items[]         { id, resource_type? (sticker), keyword_source,",
       "                    keywords_raw[], captured_at, description_source }",
@@ -35,7 +60,7 @@ function usage() {
   );
 }
 
-function toDraftItem(item) {
+function toDraftItem(item: KeywordInputItem) {
   return {
     id: item.id,
     ...(item.resource_type ? { resource_type: item.resource_type } : {}),
@@ -49,21 +74,23 @@ function toDraftItem(item) {
       captured_at: item.captured_at,
       description_source: item.description_source ?? "llm",
     },
-    review: { status: "draft" },
+    review: { status: "draft" as const },
   };
 }
 
-function main() {
+function main(): void {
   const args = process.argv.slice(2);
   const inIndex = args.indexOf("--in");
-  const inputPath = inIndex >= 0 ? args[inIndex + 1] : null;
+  const inputPath = inIndex >= 0 ? args[inIndex + 1] : undefined;
 
   if (!args.includes("--confirm") || !inputPath) {
     usage();
     process.exit(1);
   }
 
-  const parsed = JSON.parse(readFileSync(path.resolve(process.cwd(), inputPath), "utf8"));
+  const parsed = JSON.parse(
+    readFileSync(path.resolve(process.cwd(), inputPath), "utf8")
+  ) as KeywordInputFile;
   const packages = parsed.packages;
   if (!Array.isArray(packages) || packages.length === 0) {
     console.error("input has no packages");

@@ -18,10 +18,10 @@ jobs:
           node-version: 24
 
       - name: Validate dataset
-        run: node scripts/validate.mjs
+        run: node scripts/validate.ts
 
       - name: Build artifacts
-        run: node scripts/build.mjs --out dist
+        run: node scripts/build.ts --out dist
 
       - name: Show manifest
         run: cat dist/manifest.json

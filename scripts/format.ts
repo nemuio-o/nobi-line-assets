@@ -3,27 +3,15 @@
 // UTF-8 without BOM, LF newlines, keys sorted recursively, 2-space indent,
 // single trailing newline. Zero dependencies.
 //
-//   node scripts/format.mjs           # normalize files in place
-//   node scripts/format.mjs --check   # exit 1 if any file is not normalized
-import { readFileSync, writeFileSync, existsSync, readdirSync } from "node:fs";
+//   node scripts/format.ts           # normalize files in place
+//   node scripts/format.ts --check   # exit 1 if any file is not normalized
+import { readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { canonicalStringify } from "./lib/json.mjs";
+import { listJsonFiles, ROOTS, TYPE_DIRS } from "./lib/fs.ts";
+import { canonicalStringify } from "./lib/json.ts";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const ROOTS = ["data", "examples"];
-const TYPE_DIRS = ["stickers", "emojis"];
-
-function listJsonFiles(dir, base = dir) {
-  if (!existsSync(dir)) return [];
-  const out = [];
-  for (const entry of readdirSync(dir, { withFileTypes: true })) {
-    const full = path.join(dir, entry.name);
-    if (entry.isDirectory()) out.push(...listJsonFiles(full, base));
-    else if (entry.isFile() && entry.name.endsWith(".json")) out.push(path.relative(base, full));
-  }
-  return out.sort();
-}
 
 const check = process.argv.includes("--check");
 let changed = 0;
@@ -35,11 +23,12 @@ for (const root of ROOTS) {
       const full = path.join(ROOT, root, typeDir, rel);
       const display = `${root}/${typeDir}/${rel}`.replace(/\\/g, "/");
       const raw = readFileSync(full, "utf8");
-      let record;
+      let record: unknown;
       try {
         record = JSON.parse(raw);
       } catch (err) {
-        console.error(`invalid JSON, left unchanged: ${display} (${err.message})`);
+        const message = err instanceof Error ? err.message : String(err);
+        console.error(`invalid JSON, left unchanged: ${display} (${message})`);
         broken++;
         continue;
       }
@@ -59,7 +48,7 @@ for (const root of ROOTS) {
 
 if (check) {
   if (changed > 0) {
-    console.error(`\n${changed} file(s) are not canonical. Run \`node scripts/format.mjs\`.`);
+    console.error(`\n${changed} file(s) are not canonical. Run \`node scripts/format.ts\`.`);
   }
   if (broken > 0) {
     console.error(`\n${broken} file(s) are not valid JSON.`);

@@ -2,7 +2,7 @@
 // Builds distribution artifacts from data/ (NOT examples/). These are not
 // committed; release.yml attaches them to GitHub Releases.
 //
-//   node scripts/build.mjs [--out <dir>] [--include-draft] [--write-stats]
+//   node scripts/build.ts [--out <dir>] [--include-draft] [--write-stats]
 //
 // By default only items with review.status "reviewed" are emitted; pass
 // --include-draft to include drafts too. Excluded drafts are counted in the manifest.
@@ -12,58 +12,44 @@
 //   <dir>/stamponomy.jsonl   one asset per line, deterministic (sorted, keys sorted)
 //   <dir>/manifest.json      counts and provenance of the build
 //   <dir>/SHA256SUMS         checksum of stamponomy.jsonl
-import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync } from "node:fs";
 import { createHash } from "node:crypto";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { canonicalStringify, canonicalize } from "./lib/json.mjs";
+import { listJsonFiles, numCompare, TYPE_DIRS } from "./lib/fs.ts";
+import { canonicalize, canonicalStringify } from "./lib/json.ts";
+import type { Manifest, PackageRecord, StamponomyRecord, Stats } from "./lib/types.ts";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const TYPE_DIRS = ["stickers", "emojis"];
 
 const argv = process.argv.slice(2);
 let outArg = "dist";
 for (let i = 0; i < argv.length; i++) {
   if (argv[i] === "--out") {
-    outArg = argv[i + 1];
-    if (!outArg) {
+    const next = argv[i + 1];
+    if (!next) {
       console.error("--out requires a directory");
       process.exit(1);
     }
+    outArg = next;
   }
 }
 const outDir = path.resolve(ROOT, outArg);
 const includeDraft = argv.includes("--include-draft");
 const writeStats = argv.includes("--write-stats");
 
-function listJsonFiles(dir, base = dir) {
-  if (!existsSync(dir)) return [];
-  const out = [];
-  for (const entry of readdirSync(dir, { withFileTypes: true })) {
-    const full = path.join(dir, entry.name);
-    if (entry.isDirectory()) out.push(...listJsonFiles(full, base));
-    else if (entry.isFile() && entry.name.endsWith(".json")) out.push(path.relative(base, full));
-  }
-  return out.sort();
-}
-
-function numCompare(a, b) {
-  const an = /^\d+$/.test(a) ? BigInt(a) : null;
-  const bn = /^\d+$/.test(b) ? BigInt(b) : null;
-  if (an !== null && bn !== null) return an < bn ? -1 : an > bn ? 1 : 0;
-  return a < b ? -1 : a > b ? 1 : 0;
-}
-
-const records = [];
-const packageStatus = { active: 0, retired: 0 };
-const allByType = { sticker: 0, emoji: 0 };
-const allByReview = { draft: 0, reviewed: 0 };
+const records: StamponomyRecord[] = [];
+const packageStatus: Record<string, number> = { active: 0, retired: 0 };
+const allByType: Record<string, number> = { sticker: 0, emoji: 0 };
+const allByReview: Record<string, number> = { draft: 0, reviewed: 0 };
 let packages = 0;
 let draftsExcluded = 0;
 
 for (const typeDir of TYPE_DIRS) {
   for (const rel of listJsonFiles(path.join(ROOT, "data", typeDir))) {
-    const pkg = JSON.parse(readFileSync(path.join(ROOT, "data", typeDir, rel), "utf8"));
+    const pkg = JSON.parse(
+      readFileSync(path.join(ROOT, "data", typeDir, rel), "utf8")
+    ) as PackageRecord;
     packages++;
     packageStatus[pkg.status] = (packageStatus[pkg.status] ?? 0) + 1;
     for (const item of pkg.items) {
@@ -74,30 +60,26 @@ for (const typeDir of TYPE_DIRS) {
         draftsExcluded++;
         continue;
       }
-      const record = {
+      const record: StamponomyRecord = {
         asset_type: pkg.type,
         package_id: pkg.package_id,
         package_status: pkg.status,
         asset_id: item.id,
+        name: item.name,
+        emotion: item.emotion,
+        description: item.description,
+        provenance: item.provenance,
+        review: item.review,
       };
-      for (const key of [
-        "resource_type",
-        "name",
-        "emotion",
-        "intent",
-        "tags",
-        "has_text",
-        "text_ja",
-        "motif",
-        "style",
-        "description",
-        "provenance",
-        "review",
-        "contributors",
-        "updated_at",
-      ]) {
-        if (item[key] !== undefined) record[key] = item[key];
-      }
+      if (item.resource_type !== undefined) record.resource_type = item.resource_type;
+      if (item.intent !== undefined) record.intent = item.intent;
+      if (item.tags !== undefined) record.tags = item.tags;
+      if (item.has_text !== undefined) record.has_text = item.has_text;
+      if (item.text_ja !== undefined) record.text_ja = item.text_ja;
+      if (item.motif !== undefined) record.motif = item.motif;
+      if (item.style !== undefined) record.style = item.style;
+      if (item.contributors !== undefined) record.contributors = item.contributors;
+      if (item.updated_at !== undefined) record.updated_at = item.updated_at;
       records.push(record);
     }
   }
@@ -110,16 +92,19 @@ records.sort(
     numCompare(a.asset_id, b.asset_id)
 );
 
-const jsonl = records.map((r) => JSON.stringify(canonicalize(r))).join("\n") + (records.length ? "\n" : "");
+const jsonl =
+  records.map((r) => JSON.stringify(canonicalize(r))).join("\n") +
+  (records.length ? "\n" : "");
 
-const byType = {};
-const byReview = {};
+const byType: Record<string, number> = {};
+const byReview: Record<string, number> = {};
 for (const r of records) {
   byType[r.asset_type] = (byType[r.asset_type] ?? 0) + 1;
-  byReview[r.review?.status ?? "unknown"] = (byReview[r.review?.status ?? "unknown"] ?? 0) + 1;
+  const status = r.review?.status ?? "unknown";
+  byReview[status] = (byReview[status] ?? 0) + 1;
 }
 
-const manifest = {
+const manifest: Manifest = {
   schema_version: 1,
   source_commit: process.env.GITHUB_SHA ?? null,
   include_draft: includeDraft,
@@ -139,7 +124,7 @@ const sha = createHash("sha256").update(jsonl, "utf8").digest("hex");
 writeFileSync(path.join(outDir, "SHA256SUMS"), `${sha}  stamponomy.jsonl\n`, "utf8");
 
 if (writeStats) {
-  const stats = {
+  const stats: Stats = {
     schema_version: 1,
     packages,
     records: (allByType.sticker ?? 0) + (allByType.emoji ?? 0),

@@ -4,7 +4,9 @@
 // set is documented in docs/schema-support.md. If schema/ uses any other
 // keyword, collectUnsupportedKeywords() reports it so validation fails loudly
 // instead of silently ignoring a constraint.
-export const SUPPORTED_KEYWORDS = new Set([
+import type { JsonSchema } from "./types.ts";
+
+export const SUPPORTED_KEYWORDS: ReadonlySet<string> = new Set([
   "$schema",
   "$id",
   "title",
@@ -25,17 +27,17 @@ export const SUPPORTED_KEYWORDS = new Set([
   "$defs",
 ]);
 
-function isPlainObject(value) {
+function isPlainObject(value: unknown): value is Record<string, unknown> {
   return value !== null && typeof value === "object" && !Array.isArray(value);
 }
 
-function typeName(value) {
+function typeName(value: unknown): string {
   if (value === null) return "null";
   if (Array.isArray(value)) return "array";
   return typeof value;
 }
 
-function typeMatches(type, value) {
+function typeMatches(type: string | string[], value: unknown): boolean {
   const types = Array.isArray(type) ? type : [type];
   return types.some((t) => {
     switch (t) {
@@ -59,16 +61,29 @@ function typeMatches(type, value) {
   });
 }
 
-function resolveRef(ref, root) {
+function resolveRef(ref: string, root: JsonSchema): JsonSchema {
   if (!ref.startsWith("#/")) throw new Error(`unsupported $ref: ${ref}`);
-  let node = root;
+  let node: unknown = root;
   for (const part of ref.slice(2).split("/")) {
-    node = node[decodeURIComponent(part.replace(/~1/g, "/").replace(/~0/g, "~"))];
+    const key = decodeURIComponent(part.replace(/~1/g, "/").replace(/~0/g, "~"));
+    if (!isPlainObject(node) || !(key in node)) {
+      throw new Error(`unresolved $ref: ${ref}`);
+    }
+    node = node[key];
   }
-  return node;
+  if (!isPlainObject(node)) {
+    throw new Error(`invalid $ref target: ${ref}`);
+  }
+  return node as JsonSchema;
 }
 
-function walk(schema, data, root, pointer, errors) {
+function walk(
+  schema: JsonSchema,
+  data: unknown,
+  root: JsonSchema,
+  pointer: string,
+  errors: string[]
+): void {
   if (schema.$ref) {
     walk(resolveRef(schema.$ref, root), data, root, pointer, errors);
     return;
@@ -86,7 +101,7 @@ function walk(schema, data, root, pointer, errors) {
     }
   }
   if (schema.type !== undefined && !typeMatches(schema.type, data)) {
-    errors.push(`${pointer}: expected type ${schema.type}, got ${typeName(data)}`);
+    errors.push(`${pointer}: expected type ${String(schema.type)}, got ${typeName(data)}`);
     return;
   }
   if (isPlainObject(data)) {
@@ -105,10 +120,11 @@ function walk(schema, data, root, pointer, errors) {
   }
   if (Array.isArray(data)) {
     if (schema.items) {
-      data.forEach((item, i) => walk(schema.items, item, root, `${pointer}/${i}`, errors));
+      const itemSchema = schema.items;
+      data.forEach((item, i) => walk(itemSchema, item, root, `${pointer}/${i}`, errors));
     }
     if (schema.uniqueItems) {
-      const seen = new Set();
+      const seen = new Set<string>();
       data.forEach((item, i) => {
         const key = JSON.stringify(item);
         if (seen.has(key)) errors.push(`${pointer}/${i}: duplicate item`);
@@ -132,35 +148,53 @@ function walk(schema, data, root, pointer, errors) {
   }
 }
 
-export function validateAgainst(schema, data) {
-  const errors = [];
+export function validateAgainst(schema: JsonSchema, data: unknown): string[] {
+  const errors: string[] = [];
   walk(schema, data, schema, "", errors);
   return errors;
 }
 
-export function collectUnsupportedKeywords(schema, pointer = "", out = []) {
-  if (schema === null || typeof schema !== "object") return out;
+export function collectUnsupportedKeywords(
+  schema: unknown,
+  pointer: string = "",
+  out: string[] = []
+): string[] {
+  if (!isPlainObject(schema)) return out;
   for (const key of Object.keys(schema)) {
     if (!SUPPORTED_KEYWORDS.has(key)) out.push(`${pointer}: unsupported keyword "${key}"`);
   }
-  if (schema.additionalProperties !== undefined && typeof schema.additionalProperties !== "boolean") {
+  if (
+    schema.additionalProperties !== undefined &&
+    typeof schema.additionalProperties !== "boolean"
+  ) {
     out.push(`${pointer}: "additionalProperties" only supports a boolean (false)`);
   }
   if (schema.type !== undefined) {
     const known = new Set(["object", "array", "string", "integer", "number", "boolean", "null"]);
-    for (const t of Array.isArray(schema.type) ? schema.type : [schema.type]) {
-      if (!known.has(t)) out.push(`${pointer}: unknown type "${t}"`);
+    const types = Array.isArray(schema.type) ? schema.type : [schema.type];
+    for (const t of types) {
+      if (typeof t !== "string" || !known.has(t)) {
+        out.push(`${pointer}: unknown type "${String(t)}"`);
+      }
     }
   }
-  for (const [key, sub] of Object.entries(schema.properties ?? {})) {
-    collectUnsupportedKeywords(sub, `${pointer}/properties/${key}`, out);
+  if (isPlainObject(schema.properties)) {
+    for (const [key, sub] of Object.entries(schema.properties)) {
+      collectUnsupportedKeywords(sub, `${pointer}/properties/${key}`, out);
+    }
   }
-  if (schema.items) collectUnsupportedKeywords(schema.items, `${pointer}/items`, out);
-  for (const [key, sub] of Object.entries(schema.$defs ?? {})) {
-    collectUnsupportedKeywords(sub, `${pointer}/$defs/${key}`, out);
+  if (schema.items !== undefined) {
+    collectUnsupportedKeywords(schema.items, `${pointer}/items`, out);
   }
-  for (const [i, sub] of (schema.allOf ?? []).entries()) {
-    collectUnsupportedKeywords(sub, `${pointer}/allOf/${i}`, out);
+  if (isPlainObject(schema.$defs)) {
+    for (const [key, sub] of Object.entries(schema.$defs)) {
+      collectUnsupportedKeywords(sub, `${pointer}/$defs/${key}`, out);
+    }
+  }
+  if (Array.isArray(schema.allOf)) {
+    for (const [i, sub] of schema.allOf.entries()) {
+      collectUnsupportedKeywords(sub, `${pointer}/allOf/${i}`, out);
+    }
   }
   return out;
 }
