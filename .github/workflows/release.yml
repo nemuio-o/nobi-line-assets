@@ -21,7 +21,7 @@ jobs:
         run: node scripts/validate.ts
 
       - name: Build artifacts
-        run: node scripts/build.ts --out dist
+        run: node scripts/build.ts --out dist --sqlite
 
       - name: Show manifest
         run: cat dist/manifest.json
@@ -31,5 +31,6 @@ jobs:
         with:
           files: |
             dist/stamponomy.jsonl
+            dist/stamponomy.sqlite
             dist/manifest.json
             dist/SHA256SUMS

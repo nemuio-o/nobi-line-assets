@@ -1,8 +1,18 @@
+export type JsonPrimitive = string | number | boolean | null;
+export type JsonValue = JsonPrimitive | JsonObject | JsonArray;
+export type JsonObject = { [key: string]: JsonValue };
+export type JsonArray = JsonValue[];
+
 export type AssetType = "sticker" | "emoji";
 export type TypeDir = "stickers" | "emojis";
 export type DataRoot = "data" | "examples";
-export type PackageStatus = "active" | "retired";
 export type ResourceType = "STATIC" | "ANIMATION" | "SOUND" | "MESSAGE";
+export type PackageStatus = "active" | "retired";
+export type ReviewStatus = "draft" | "reviewed";
+export type KeywordSource = "line" | "human" | "vision";
+export type DescriptionSource = "human" | "llm" | "vision";
+export type PackageTone = "polite" | "casual" | "slang" | "formal" | "playful";
+export type PackageAudience = "friends" | "family" | "partner" | "work" | "general";
 
 export type Emotion =
   | "joy"
@@ -34,35 +44,16 @@ export type Intent =
   | "ok"
   | "no";
 
-export type Motif =
-  | "animal"
-  | "human"
-  | "character"
-  | "food"
-  | "object"
-  | "nature"
-  | "text_only"
-  | "abstract";
-
-export type Style =
-  | "cute"
-  | "surreal"
-  | "polite"
-  | "dialect"
-  | "handdrawn"
-  | "pixel"
-  | "retro"
-  | "minimal"
-  | "pop"
-  | "realistic";
-
-export type KeywordSource = "line" | "human" | "vision";
-export type DescriptionSource = "human" | "llm" | "vision";
-export type ReviewStatus = "draft" | "reviewed";
-
 export interface LocalizedText {
   ja: string;
   en?: string;
+}
+
+export interface PackageContextMeta {
+  tone?: PackageTone;
+  audience?: PackageAudience[];
+  dialect?: string;
+  summary?: LocalizedText;
 }
 
 export interface Provenance {
@@ -78,7 +69,7 @@ export interface Review {
   reviewed_at?: string;
 }
 
-export interface PackageItem {
+export interface AssetItem {
   id: string;
   resource_type?: ResourceType;
   name: LocalizedText;
@@ -87,8 +78,8 @@ export interface PackageItem {
   tags?: string[];
   has_text?: boolean;
   text_ja?: string;
-  motif?: Motif[];
-  style?: Style[];
+  motif?: string[];
+  style?: string[];
   description: LocalizedText;
   provenance: Provenance;
   review: Review;
@@ -102,11 +93,11 @@ export interface PackageRecord {
   package_id: string;
   license: "CC0-1.0";
   status: PackageStatus;
-  items: PackageItem[];
+  context?: PackageContextMeta;
+  items: AssetItem[];
 }
 
 export interface PackageContext {
-  file?: string;
   typeDir: string;
   packageId: string;
   shard?: string;
@@ -116,16 +107,25 @@ export interface PackageContext {
 export interface PackageEntry {
   file: string;
   typeDir: TypeDir;
-  shard?: string;
   packageId: string;
+  shard?: string;
 }
+
+export type JsonSchemaType =
+  | "object"
+  | "array"
+  | "string"
+  | "integer"
+  | "number"
+  | "boolean"
+  | "null";
 
 export interface JsonSchema {
   $schema?: string;
   $id?: string;
   title?: string;
   description?: string;
-  type?: string | string[];
+  type?: JsonSchemaType | JsonSchemaType[];
   required?: string[];
   properties?: Record<string, JsonSchema>;
   additionalProperties?: boolean;
@@ -141,28 +141,29 @@ export interface JsonSchema {
   $defs?: Record<string, JsonSchema>;
 }
 
-export interface StamponomyRecord {
+export interface BuildRecord {
   asset_type: AssetType;
   package_id: string;
   package_status: PackageStatus;
+  package_context?: PackageContextMeta;
   asset_id: string;
   resource_type?: ResourceType;
-  name: LocalizedText;
-  emotion: Emotion[];
+  name?: LocalizedText;
+  emotion?: Emotion[];
   intent?: Intent[];
   tags?: string[];
   has_text?: boolean;
   text_ja?: string;
-  motif?: Motif[];
-  style?: Style[];
-  description: LocalizedText;
-  provenance: Provenance;
-  review: Review;
+  motif?: string[];
+  style?: string[];
+  description?: LocalizedText;
+  provenance?: Provenance;
+  review?: Review;
   contributors?: string[];
   updated_at?: string;
 }
 
-export interface Manifest {
+export interface BuildManifest {
   schema_version: 1;
   source_commit: string | null;
   include_draft: boolean;
@@ -174,7 +175,7 @@ export interface Manifest {
   by_package_status: Record<string, number>;
 }
 
-export interface Stats {
+export interface StatsJson {
   schema_version: 1;
   packages: number;
   records: number;
@@ -183,4 +184,23 @@ export interface Stats {
   reviewed: number;
   draft: number;
   updated_at: string;
+}
+
+export interface KeywordInputItem {
+  id: string;
+  resource_type?: ResourceType;
+  keyword_source: KeywordSource;
+  keywords_raw?: string[];
+  captured_at: string;
+  description_source?: DescriptionSource;
+}
+
+export interface KeywordInputPackage {
+  type: AssetType;
+  package_id: string;
+  items?: KeywordInputItem[];
+}
+
+export interface KeywordInputFile {
+  packages: KeywordInputPackage[];
 }

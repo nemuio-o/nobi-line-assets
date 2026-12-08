@@ -1,7 +1,9 @@
 import { existsSync, readdirSync } from "node:fs";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 import type { DataRoot, PackageEntry, TypeDir } from "./types.ts";
 
+export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
 export const ROOTS: readonly DataRoot[] = ["data", "examples"];
 export const TYPE_DIRS: readonly TypeDir[] = ["stickers", "emojis"];
 
@@ -71,9 +73,17 @@ export function discoverAll(
   return out;
 }
 
+export function discoverPackageEntries(roots: readonly DataRoot[] = ROOTS): PackageEntry[] {
+  return discoverAll(ROOT, roots);
+}
+
 export function toEntry(rootDir: string, arg: string): PackageEntry | null {
   const rel = path.relative(rootDir, path.resolve(rootDir, arg)).split(path.sep);
   return parsePackageEntry(rel);
+}
+
+export function toPackageEntry(arg: string): PackageEntry | null {
+  return toEntry(ROOT, arg);
 }
 
 export function numCompare(a: string, b: string): number {

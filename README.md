@@ -115,6 +115,31 @@ node --test test/validate.test.ts
 
 詳細なルールは [CONTRIBUTING.md](CONTRIBUTING.md) をご覧ください。
 
+## MCP サーバー（AI エージェント直接連携）
+
+依存パッケージゼロ（Node.js 24+ 標準 
+ode:sqlite + FTS5）で、LLM や AI エージェントからスタンプ・絵文字の意味解釈や文脈推薦を直接呼び出せます。
+
+```bash
+# SQLite FTS5 インデックスを生成（dist/stamponomy.sqlite）
+npm run build:sqlite
+
+# MCP サーバー起動（stdio JSON-RPC 2.0）
+npm run mcp
+```
+
+公開ツール：lookup_asset（ID 1件の意味取得）、get_package（パッケージ全件取得）、search_assets（日本語全文・感情・意図・モチーフ・スタイル検索）、ecommend_assets（会話文脈からのスタンプ推薦）、dataset_stats（収録統計）。
+
+## 運用・拡張 CLI
+
+```bash
+node scripts/validate.ts --cross-file --warn-duplicates # クロスファイルID重複検査＋定型文警告
+node scripts/review.ts --summary                        # draft / reviewed 進捗確認
+node scripts/review.ts --approve <pkgId> --by @handle   # レビュー済みへ昇格
+node scripts/ingest-diff.ts --query 猫 --limit 10       # 未収録パッケージの差分候補抽出
+node scripts/i18n-status.ts --report                    # 英語（en）翻訳カバレッジ確認
+```
+
 ## ライセンス
 
 - **データ**（`data/`, `examples/`, `stats.json`）：[CC0-1.0](LICENSE-DATA)
