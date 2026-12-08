@@ -1,57 +1,107 @@
-# Stamponomy
+<div align="center">
 
-**Stamponomy**（Stamp × Taxonomy）は、すべての LINE スタンプ・絵文字の表情・動作・感情・意図を日本語で言語化し、機械可読な**説明メタデータ**として体系化・公開するオープンデータプロジェクトです。
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stamponomy-banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stamponomy-banner-light.svg">
+  <img alt="Stamponomy — Open Taxonomy for Every LINE Sticker &amp; Emoji" src="assets/stamponomy-banner-light.svg" width="680">
+</picture>
 
-画像・公式名称・公式説明文などの権利物は一切含めず、誰でもフォークして 1 パッケージ単位で追加・レビューできる構成（fork-friendly）を採用しています。
+### 「地球上のすべての LINE スタンプと絵文字に、ことばの標本ラベルを貼る。」
 
-## プロジェクトの目的
+**Stamponomy**（Stamp × Taxonomy）は、世界中の LINE スタンプ・絵文字の表情・動作・感情・意図を日本語で言語化し、<br>
+機械可読な **CC0 オープンデータ** として全網羅を目指すプロジェクトです。
 
-- 日本語圏の LINE スタンプ・絵文字を網羅的にインデックス化し、感情（`emotion`）・意図（`intent`）・情景説明（`description`）・タグ（`tags`）を CC0 オープンデータとして整備すること
-- 検索・推薦・アクセシビリティ（代替テキスト）・対話システム・言語研究など、誰でも自由に使える標準スキーマと配布物（JSONL）を提供すること
+<p>
+  <a href="LICENSE-DATA"><img src="https://img.shields.io/badge/Data-CC0--1.0-06C755?style=flat-square" alt="Data License: CC0-1.0"></a>
+  <a href="LICENSE-CODE"><img src="https://img.shields.io/badge/Code-MIT-1E293B?style=flat-square" alt="Code License: MIT"></a>
+  <a href="https://github.com/nemuio-o/stamponomy/actions/workflows/validate.yml"><img src="https://img.shields.io/github/actions/workflow/status/nemuio-o/stamponomy/validate.yml?branch=main&style=flat-square&label=validate" alt="Validate CI"></a>
+  <img src="https://img.shields.io/badge/Draft%20Records-38%2C000%2B-F59E0B?style=flat-square" alt="Draft Records: 38,000+">
+  <img src="https://img.shields.io/badge/Target-All%20Stickers%20%26%20Emojis-0EA5E9?style=flat-square" alt="Target: All Stickers & Emojis">
+  <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-06C755?style=flat-square" alt="PRs Welcome"></a>
+</p>
 
-## 公開するもの / 公開しないもの
+<p>
+  <a href="#-stamponomy-とは">コンセプト</a> &nbsp;·&nbsp;
+  <a href="#-全網羅マイルストーン">全網羅ロードマップ</a> &nbsp;·&nbsp;
+  <a href="#-あなたもスタンプ分類学者になりませんか">参加する</a> &nbsp;·&nbsp;
+  <a href="#-標本ラベルデータ形式">データ形式</a> &nbsp;·&nbsp;
+  <a href="#-使い方依存ゼロnodejs-24">使い方</a>
+</p>
 
-公開するもの:
+</div>
 
-- 独自に作成した説明メタデータ（`description`、`emotion`、`intent`、`tags`、`name`）
-- 識別情報（`package_id`、item の `id`、`resource_type`）
-- 由来情報（`provenance`）およびレビュー状態（`review`）
+---
 
-公開しないもの:
+## 🔬 Stamponomy とは？
 
-- スタンプ・絵文字の画像ファイル
-- LINE の公式パッケージ名・公式説明文そのもの
-- 個人情報（チャットログ、スクリーンショット等）
+チャットで毎日飛び交うスタンプや絵文字は、実は「日本語の感情表現の巨大なデータベース」です。  
+けれど、画像そのものには著作権があり、検索・アクセシビリティ（代替テキスト）・対話システム・感情研究などで自由に使える**オープンな言語メタデータ**はほとんど存在しません。
 
-## ライセンス
+**Stamponomy** は、生物に学名と標本ラベルをつける分類学（Taxonomy）のように、**画像や公式名称を一切載せず**、1枚ずつの表情・動き・ニュアンスだけを自然な日本語と統制語彙で記録する「スタンプの標本帳」です。
 
-- コード（`scripts/`, `.github/` など）: **MIT** — [`LICENSE-CODE`](LICENSE-CODE)
-- データ（`data/`, `examples/`）: **CC0-1.0** — [`LICENSE-DATA`](LICENSE-DATA)
+| ✅ 公開するもの（CC0-1.0） | 🚫 公開しないもの |
+| :--- | :--- |
+| 独自に記述した日本語説明・名前・タグ（`description` / `name` / `tags`） | スタンプ・絵文字の画像ファイル |
+| 統制語彙による感情・意図ラベル（`emotion` / `intent`） | LINE の公式パッケージ名・公式説明文そのもの |
+| 識別情報（`package_id` / item `id` / `resource_type`） | 個人情報（トーク履歴・スクリーンショット等） |
+| 由来メタデータ（`provenance`）とレビュー状態（`review`） | 未許諾の転載テキストや外部メタデータのコピー |
 
-データはパブリックドメイン（CC0-1.0）として提供します。クレジット表記は不要ですが、`contributors` に協力者を記録できます。
+---
 
-## 配布物（Releases）
+## 🗺️ 全網羅マイルストーン
 
-集約済みファイルはリポジトリにコミットせず、タグ（`data-YYYY.MM.DD`）の push 時に CI が自動生成して Releases へ添付します。
+最終目標は **日本語圏の LINE スタンプ・LINE 絵文字の全量網羅** です。  
+現在は 50,000 件ごとのマイルストーンでドラフト収集・検証を進めつつ、絵文字（24桁16進 `productId`）へのスキーマ拡張と人手レビュー体制を整えています。
 
-- `line-assets.jsonl` … 1行1アセットの決定的な JSONL（デフォルトは `reviewed` のみ）
-- `manifest.json` … パッケージ数・件数・出所サマリー
-- `SHA256SUMS` … 検証用チェックサム
+| マイルストーン | 対象 | 状態 | 進捗メモ |
+| :--- | :--- | :--- | :--- |
+| **Phase 1: 基盤整備** | スキーマ・検証器・CI・Releases 配布 | ✅ 完了 | 依存ゼロの Node.js 検証・ビルド基盤 |
+| **Phase 2: 38,000 件突破** | LINE スタンプ（950 パッケージ） | ✅ `main` 反映済 | 初回ドラフト基盤をマージ済み（PR #1） |
+| **Phase 3: 50,000 件到達** | LINE スタンプ（1,250 パッケージ） | 🚧 進行中 | 並列収集・視覚確認パイプライン稼働中 |
+| **Phase 4: 100,000 件＋絵文字解禁** | スタンプ＋LINE 絵文字（`data/emojis/`） | 🔜 予定 | 24桁16進 `productId` 対応スキーマ拡張 |
+| **Phase 5: 全網羅 & `reviewed` 公開** | 全 LINE スタンプ・絵文字 | 🌱 募集中 | 人手レビュー・CC0確認を経て Releases 配信 |
 
-安定ダウンロード URL: `https://github.com/nemuio-o/stamponomy/releases/latest/download/line-assets.jsonl`
-
-`main` ブランチはワークキュー（ドラフトを含む作業場）です。利用時は Releases の成果物を使うか、`node scripts/build.mjs` でビルドしてください。形式の詳細は [`docs/data-dictionary.md`](docs/data-dictionary.md) を参照してください。
-
-## データ形式
-
-1 パッケージ = 1 ファイル（`items` は `id` 昇順）:
-
-```text
-data/stickers/<packageId>.json
-data/emojis/<packageId>.json
+```mermaid
+flowchart LR
+  A["LINE STORE<br/>公開ページ"] --> B["視覚確認 &amp; 言語化<br/>(draft JSON)"]
+  B --> C["自動検証<br/>format / validate / test"]
+  C --> D["人手レビュー &amp;<br/>権利確認 (reviewed)"]
+  D --> E["Releases 配布<br/>line-assets.jsonl (CC0)"]
 ```
 
-例（[`examples/stickers/9000001.json`](examples/stickers/9000001.json) の抜粋）:
+---
+
+## 🤝 あなたも「スタンプ分類学者」になりませんか？
+
+「全部網羅する」なんて、ひとりの力だけでは果てしない挑戦です。  
+だからこそ、Stamponomy は **1 パッケージ＝1 ファイル** でコンフリクトしにくい **fork-friendly** 設計にしています。**好きなスタンプを 1 パッケージ分だけ言葉にしてみる**——それだけでも立派な貢献です！
+
+### 参加のしかた（どれか1つからでOK）
+
+1. **✍️ 新しい標本を追加する** — まだ `data/` にないスタンプを 1 パッケージ分追加して PR（1件からでも歓迎）
+2. **👀 ドラフトをレビューする** — `review.status: "draft"` の記録を実画像と照合し、より自然な日本語へブラッシュアップして `reviewed` に昇格
+3. **🛠️ ツール・スキーマを育てる** — 絵文字（24桁16進 ID）対応、検索 UI・ビューア、重複検知やレビュー支援ツールの改善
+
+> [!TIP]
+> **最短4ステップで初PR！**
+> 1. このリポジトリを Fork して `data/stickers/<packageId>.json` を追加（または既存ドラフトを修正）
+> 2. `node scripts/format.mjs` で正規化
+> 3. `node scripts/validate.mjs` でエラー 0 件を確認
+> 4. Pull Request を作成（CC0 提供に同意） — 詳細は [`CONTRIBUTING.md`](CONTRIBUTING.md) へ！
+
+---
+
+## 🏷️ 標本ラベル（データ形式）
+
+1 パッケージにつき 1 つの JSON ファイルを配置し、`items` は `id` 昇順で保持します。
+
+```text
+data/stickers/<packageId>.json   # LINE スタンプ 1 パッケージ
+data/emojis/<packageId>.json     # LINE 絵文字 1 パッケージ
+```
+
+<details>
+<summary><b>📄 標本 JSON のサンプルを見る（<code>examples/stickers/9000001.json</code> より抜粋）</b></summary>
 
 ```json
 {
@@ -75,56 +125,68 @@ data/emojis/<packageId>.json
         "captured_at": "2026-10-12",
         "description_source": "human"
       },
-      "review": { "status": "reviewed", "reviewed_by": "@nemuio-o", "reviewed_at": "2026-10-12" }
+      "review": {
+        "status": "reviewed",
+        "reviewed_by": "@nemuio-o",
+        "reviewed_at": "2026-10-12"
+      }
     }
   ]
 }
 ```
 
-- JSON Schema（正）: [`schema/package.schema.json`](schema/package.schema.json)
-- データモデル設計: [`docs/data-model.md`](docs/data-model.md)
-- 統制語彙（emotion / intent）: [`docs/emotion-vocabulary.md`](docs/emotion-vocabulary.md)
+</details>
 
-## 説明文の方針（重要）
+- **JSON Schema（正）**: [`schema/package.schema.json`](schema/package.schema.json)
+- **データモデル設計**: [`docs/data-model.md`](docs/data-model.md)
+- **統制語彙（emotion / intent）**: [`docs/emotion-vocabulary.md`](docs/emotion-vocabulary.md)
+- **データ辞書・配布仕様**: [`docs/data-dictionary.md`](docs/data-dictionary.md)
 
-- 公式の商品名・説明文・keywords を**そのまま説明として流用しない**。
-- `description` は各画像から読み取れる表情・動作・使われる状況を**自然な日本語文**で記述する（英語任意）。
-- 自動生成（`vision` / `llm`）された記録は `review.status: "draft"` として管理し、人手による画像照合と公開権限の確認を経て `reviewed` に昇格する。
-- `validate.mjs` はスキーマ整合性・canonical 形式・ID 昇順・キーワード羅列の有無を自動検査します。
+### 説明文のルール（大切）
 
-## 使い方（依存ゼロ・Node.js 24+）
+- 公式の商品名・説明文・keywords を**そのまま説明文にコピーしません**。
+- `description.ja` は画像から読み取れる表情・動作・使われる場面を**自然な日本語文**で書きます（`validate.mjs` がキーワード羅列を自動検知します）。
+- AI や視覚解析によるドラフトは `review.status: "draft"` とし、人手による確認・権利チェック後に `reviewed` となります。
+
+---
+
+## ⚡ 使い方（依存ゼロ・Node.js 24+）
+
+`npm install` は不要です。Node.js さえあればすぐ検証・ビルドできます。
 
 ```bash
-node scripts/validate.mjs        # data/ と examples/ を全件検証
-node scripts/validate.mjs <file> # 指定ファイルのみ検証（増分用）
-node scripts/format.mjs          # canonical 形式に正規化（--check で検査のみ）
-node scripts/build.mjs           # dist/ に配布物を生成（--include-draft でドラフト含む）
-node --test "test/**/*.test.mjs" # 検証器のテスト
+node scripts/validate.mjs                 # data/ と examples/ を全件検証
+node scripts/validate.mjs <file>          # 指定ファイルのみ増分検証
+node scripts/format.mjs                   # canonical 形式に正規化（--check で検査のみ）
+node scripts/build.mjs                    # dist/ に配布物を生成（reviewed のみ）
+node scripts/build.mjs --include-draft    # ドラフトを含めてビルド
+node --test "test/**/*.test.mjs"          # 検証器のユニットテスト
 ```
 
-`npm install` は不要です。
+### 配布物（GitHub Releases）
 
-## コントリビュート
+集約済みの成果物はリポジトリへ直接コミットせず、タグ（`data-YYYY.MM.DD`）時に CI が生成して Releases へ添付します。
 
-手順は [`CONTRIBUTING.md`](CONTRIBUTING.md)、行動規範は [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) を参照してください。
+- `line-assets.jsonl` — 1行1アセットの決定的な JSONL
+- `manifest.json` — パッケージ数・件数・出所サマリー
+- `SHA256SUMS` — 改ざん検証用チェックサム
 
-1. `data/` に 1 パッケージ分の JSON ファイルを追加
-2. `node scripts/format.mjs`
-3. `node scripts/validate.mjs`
-4. Pull Request を作成（CC0 提供の表明を確認）
+安定 URL: `https://github.com/nemuio-o/stamponomy/releases/latest/download/line-assets.jsonl`
 
-## ロードマップ
+> [!NOTE]
+> `main` ブランチはドラフトを含む**ワークキュー**です。アプリや研究でそのまま使う場合は Releases の配布物を利用するか、`node scripts/build.mjs` で必要な条件のファイルを作成してください。`examples/` 配下の ID は検証用の合成 ID であり、配布物には含まれません。
 
-- [x] データモデル・検証・整形・配布パイプラインの整備
-- [x] 画像ベースの並列ドラフト収集フロー（50,000 件単位のマイルストーン運用）
-- [ ] LINE 絵文字（24桁16進 `productId`）向けスキーマ拡張と収集開始
-- [ ] 人手レビュー・公開権限確認による `reviewed` 昇格と Releases 公開
-- [ ] 検索 API / Web カタログの構築
+---
 
-## サンプルについて
+## 📜 ライセンス & 権利・削除の要請
 
-`examples/` の `package_id` は実在の LINE アセットを指さない**合成 ID**です。CI でスキーマ検証されますが、データセットおよびリリース成果物には含まれません。
+- **コード**（`scripts/`, `.github/` 等）: [MIT License](LICENSE-CODE)
+- **データ**（`data/`, `examples/`）: [CC0-1.0 Universal](LICENSE-DATA)（パブリックドメイン）
+- **行動規範**: [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md)
 
-## 権利・削除の要請
+本リポジトリは画像ファイルおよび公式名称を掲載していません。掲載内容に問題がある場合や権利者様からの修正・削除のご要請は、リポジトリの [Issues](https://github.com/nemuio-o/stamponomy/issues) よりご連絡ください。速やかに対応いたします。
 
-本リポジトリは画像・公式名称を掲載していません。掲載内容に問題がある場合は Issue よりご連絡ください。権利者からの要請に応じて速やかに修正・削除します。
+<div align="center">
+  <br>
+  <sub>Made with curiosity by Stamponomy contributors — 1スタンプから、すべての感情を言葉に。</sub>
+</div>
