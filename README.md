@@ -135,6 +135,20 @@ node --test test/validate.test.ts
 
 詳細なルールは [CONTRIBUTING.md](CONTRIBUTING.md) をご覧ください。
 
+## データ配布（GitHub はコード管理・データ本体は Hugging Face Datasets）
+
+本プロジェクトは、**コード・スキーマ・検証・MCP サーバーを GitHub** で管理し、**大規模データ本体（Parquet / 圧縮 SQLite）を Hugging Face Datasets** で配信するハイブリッド構成を採用しています。
+
+```bash
+# 1. ローカルで Hugging Face 用 Parquet（zstd 圧縮）＋ Dataset Card を生成
+npm run export:hf
+
+# 2. Hugging Face へ公開（事前に hf auth login または環境変数 HF_TOKEN を設定）
+npm run publish:hf
+```
+
+GitHub Actions（.github/workflows/hf-sync.yml）にリポジトリシークレット HF_TOKEN を設定すれば、タグプッシュや手動実行で Hugging Face Datasets へ自動同期されます。
+
 ## MCP サーバー（AI エージェント直接連携）
 
 依存パッケージゼロ（Node.js 24+ 標準 

@@ -1,0 +1,38 @@
+name: hf-sync
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - "data-*"
+      - "v*"
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Build JSONL and SQLite artifacts
+        run: node scripts/build.ts --include-draft --sqlite --write-stats
+
+      - name: Install Python export dependencies
+        run: pip install --no-cache-dir pyarrow huggingface_hub
+
+      - name: Export Parquet and sync to Hugging Face Datasets
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_DATASET_REPO: ${{ vars.HF_DATASET_REPO || 'nemuio-o/stamponomy' }}
+        run: |
+          if [ -z "$HF_TOKEN" ]; then
+            echo "HF_TOKEN secret is not set; exporting locally only (dry-run)."
+            python scripts/export-hf.py --include-sqlite-gz
+          else
+            python scripts/export-hf.py --include-sqlite-gz --upload
+          fi

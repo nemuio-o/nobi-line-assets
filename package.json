@@ -1,27 +1,29 @@
 {
-  "name": "nobi-line-assets",
-  "version": "0.20.0",
-  "private": true,
-  "type": "module",
-  "engines": {
-    "node": ">=24.0.0"
-  },
-  "scripts": {
-    "typecheck": "tsc --noEmit",
-    "validate": "node scripts/validate.ts",
-    "format": "node scripts/format.ts",
-    "format:check": "node scripts/format.ts --check",
-    "build": "node scripts/build.ts",
-    "build:sqlite": "node scripts/build.ts --include-draft --sqlite --write-stats",
-    "test": "node --test \"test/**/*.test.ts\"",
-    "mcp": "node scripts/mcp-server.ts",
-    "review": "node scripts/review.ts",
-    "ingest:diff": "node scripts/ingest-diff.ts",
-    "i18n:status": "node scripts/i18n-status.ts",
-    "draft-from-keywords": "node scripts/draft-from-keywords.ts"
-  },
-  "devDependencies": {
-    "@types/node": "^24.0.0",
-    "typescript": "^5.8.0"
-  }
+    "name":  "nobi-line-assets",
+    "version":  "0.20.0",
+    "private":  true,
+    "type":  "module",
+    "engines":  {
+                    "node":  "\u003e=24.0.0"
+                },
+    "scripts":  {
+                    "typecheck":  "tsc --noEmit",
+                    "validate":  "node scripts/validate.ts",
+                    "format":  "node scripts/format.ts",
+                    "format:check":  "node scripts/format.ts --check",
+                    "build":  "node scripts/build.ts",
+                    "build:sqlite":  "node scripts/build.ts --include-draft --sqlite --write-stats",
+                    "test":  "node --test \"test/**/*.test.ts\"",
+                    "mcp":  "node scripts/mcp-server.ts",
+                    "review":  "node scripts/review.ts",
+                    "ingest:diff":  "node scripts/ingest-diff.ts",
+                    "i18n:status":  "node scripts/i18n-status.ts",
+                    "draft-from-keywords":  "node scripts/draft-from-keywords.ts",
+                    "export:hf":  "py scripts/export-hf.py",
+                    "publish:hf":  "py scripts/export-hf.py --include-sqlite-gz --upload"
+                },
+    "devDependencies":  {
+                            "@types/node":  "^24.0.0",
+                            "typescript":  "^5.8.0"
+                        }
 }
