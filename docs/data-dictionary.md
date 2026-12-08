@@ -1,4 +1,4 @@
-﻿# Data dictionary — release artifacts
+# Data dictionary — release artifacts
 
 `scripts/build.mjs` flattens `data/` (packages) into one record per asset. By default only
 items with `review.status: "reviewed"` are emitted; pass `--include-draft` to include drafts
