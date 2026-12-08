@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、お祝い・応援・慰め・気遣いなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +19,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "930191089",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "豪華な王冠と「合格おめでとう！」"
@@ -30,7 +45,8 @@
         "合格",
         "おめでとう",
         "お祝い"
-      ]
+      ],
+      "text_ja": "合格おめでとう！"
     },
     {
       "description": {
@@ -40,9 +56,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "930191090",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "星とリボン付き「やったね！合格！！」"
@@ -61,7 +82,8 @@
         "合格祝い",
         "やったね",
         "合格"
-      ]
+      ],
+      "text_ja": "やったね！合格！！"
     },
     {
       "description": {
@@ -71,9 +93,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "930191091",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "王冠とメダル付き「見事に合格！」"
@@ -92,7 +118,8 @@
         "合格祝い",
         "合格",
         "メダル"
-      ]
+      ],
+      "text_ja": "見事に合格！"
     },
     {
       "description": {
@@ -102,9 +129,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "930191092",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "王冠と星付き「合格おめでとー！」"
@@ -123,7 +154,8 @@
         "合格祝い",
         "おめでとう",
         "合格"
-      ]
+      ],
+      "text_ja": "合格おめでとー！"
     },
     {
       "description": {
@@ -133,9 +165,13 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "930191093",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "満開の桜付き「桜咲いたね！」"
@@ -150,11 +186,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "合格祝い",
         "桜",
         "合格"
-      ]
+      ],
+      "text_ja": "桜咲いたね！"
     },
     {
       "description": {
@@ -164,9 +204,14 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "930191094",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "月桂樹と王冠付き「念願の合格だね！」"
@@ -185,7 +230,8 @@
         "合格祝い",
         "念願",
         "合格"
-      ]
+      ],
+      "text_ja": "念願の合格だね！"
     },
     {
       "description": {
@@ -195,10 +241,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "930191095",
       "intent": [
         "celebrate",
         "request"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "金色リボン付き「合格祝いしよう！」"
@@ -217,7 +268,8 @@
         "合格祝い",
         "パーティー",
         "お祝い"
-      ]
+      ],
+      "text_ja": "合格祝いしよう！"
     },
     {
       "description": {
@@ -227,9 +279,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "930191096",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "星とリボン付き「最高のお知らせだね！」"
@@ -248,7 +305,8 @@
         "合格祝い",
         "最高",
         "お祝い"
-      ]
+      ],
+      "text_ja": "最高のお知らせだね！"
     },
     {
       "description": {
@@ -258,9 +316,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "930191097",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "月桂樹と王冠付き「祝・合格！」"
@@ -279,7 +341,8 @@
         "合格祝い",
         "祝",
         "合格"
-      ]
+      ],
+      "text_ja": "祝・合格！"
     },
     {
       "description": {
@@ -289,9 +352,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "930191098",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "桜と金色リボン付き「合格の花が咲いた！」"
@@ -310,7 +378,8 @@
         "合格祝い",
         "桜",
         "合格"
-      ]
+      ],
+      "text_ja": "合格の花が咲いた！"
     },
     {
       "description": {
@@ -320,10 +389,15 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "930191099",
       "intent": [
         "celebrate",
         "encourage"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "赤いリボン付き「本当によく頑張った！」"
@@ -342,7 +416,8 @@
         "合格祝い",
         "頑張った",
         "称賛"
-      ]
+      ],
+      "text_ja": "本当によく頑張った！"
     },
     {
       "description": {
@@ -352,10 +427,15 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "930191100",
       "intent": [
         "celebrate",
         "encourage"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "月桂樹付き「努力が実ったね！」"
@@ -374,7 +454,8 @@
         "合格祝い",
         "努力",
         "称賛"
-      ]
+      ],
+      "text_ja": "努力が実ったね！"
     },
     {
       "description": {
@@ -384,10 +465,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "930191101",
       "intent": [
         "celebrate",
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "金メダル付き「頑張りが報われたね！」"
@@ -406,7 +491,8 @@
         "合格祝い",
         "労い",
         "合格"
-      ]
+      ],
+      "text_ja": "頑張りが報われたね！"
     },
     {
       "description": {
@@ -416,10 +502,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "930191102",
       "intent": [
         "celebrate",
         "encourage"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "赤い矢印付き「夢に一歩前進！」"
@@ -438,7 +528,8 @@
         "合格祝い",
         "夢",
         "前進"
-      ]
+      ],
+      "text_ja": "夢に一歩前進！"
     },
     {
       "description": {
@@ -448,10 +539,14 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "930191103",
       "intent": [
         "comfort",
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ハート付き「自分を褒めてね！」"
@@ -466,11 +561,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "合格祝い",
         "褒める",
         "労い"
-      ]
+      ],
+      "text_ja": "自分を褒めてね！"
     },
     {
       "description": {
@@ -480,6 +579,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "930191104",
       "intent": [
         "celebrate"
@@ -501,7 +601,8 @@
         "合格祝い",
         "感動",
         "お祝い"
-      ]
+      ],
+      "text_ja": "感動したよ！"
     },
     {
       "description": {
@@ -511,10 +612,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "930191105",
       "intent": [
         "celebrate",
         "encourage"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "赤い集中線と星「信じてたよ！」"
@@ -533,7 +638,8 @@
         "合格祝い",
         "信頼",
         "おめでとう"
-      ]
+      ],
+      "text_ja": "信じてたよ！"
     },
     {
       "description": {
@@ -543,9 +649,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "930191106",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "王冠とリボン付き「心から祝福します！」"
@@ -560,11 +670,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "合格祝い",
         "祝福",
         "敬語"
-      ]
+      ],
+      "text_ja": "心から祝福します！"
     },
     {
       "description": {
@@ -574,6 +688,7 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "930191107",
       "intent": [
         "celebrate",
@@ -596,7 +711,8 @@
         "合格祝い",
         "労い",
         "合格"
-      ]
+      ],
+      "text_ja": "よく乗り越えたね！"
     },
     {
       "description": {
@@ -606,10 +722,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "930191108",
       "intent": [
         "encourage",
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "王冠と月桂樹「胸を張って！」"
@@ -628,7 +748,8 @@
         "合格祝い",
         "誇り",
         "応援"
-      ]
+      ],
+      "text_ja": "胸を張って！"
     },
     {
       "description": {
@@ -638,6 +759,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "930191109",
       "intent": [
         "celebrate"
@@ -659,7 +781,8 @@
         "合格祝い",
         "やったー",
         "喜び"
-      ]
+      ],
+      "text_ja": "やったー！！"
     },
     {
       "description": {
@@ -669,9 +792,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "930191110",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "王冠と月桂樹「大勝利！！」"
@@ -690,7 +817,8 @@
         "合格祝い",
         "大勝利",
         "お祝い"
-      ]
+      ],
+      "text_ja": "大勝利！！"
     },
     {
       "description": {
@@ -700,9 +828,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "930191111",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "赤い集中線「祝福の嵐！」"
@@ -717,11 +849,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "合格祝い",
         "祝福",
         "お祝い"
-      ]
+      ],
+      "text_ja": "祝福の嵐！"
     },
     {
       "description": {
@@ -731,9 +867,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "930191112",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "星とリボン付き「今日は特別な日！」"
@@ -752,7 +893,8 @@
         "合格祝い",
         "記念日",
         "特別な日"
-      ]
+      ],
+      "text_ja": "今日は特別な日！"
     },
     {
       "description": {
@@ -762,9 +904,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "930191113",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "星とリボン付き「夢が叶ったね！」"
@@ -783,7 +930,8 @@
         "合格祝い",
         "夢",
         "おめでとう"
-      ]
+      ],
+      "text_ja": "夢が叶ったね！"
     },
     {
       "description": {
@@ -793,10 +941,15 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "930191114",
       "intent": [
         "celebrate",
         "encourage"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "金リボンと星「新しいスタート！」"
@@ -815,7 +968,8 @@
         "合格祝い",
         "就職祝い",
         "スタート"
-      ]
+      ],
+      "text_ja": "新しいスタート！"
     },
     {
       "description": {
@@ -825,9 +979,13 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "930191115",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ピンクのハート付き「本当におめでとう♡」"
@@ -842,11 +1000,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "合格祝い",
         "おめでとう",
         "ハート"
-      ]
+      ],
+      "text_ja": "本当におめでとう♡"
     },
     {
       "description": {
@@ -856,9 +1018,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "930191116",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "赤いリボン付き「今日はお祝いだ！」"
@@ -877,7 +1044,8 @@
         "合格祝い",
         "お祝い",
         "パーティー"
-      ]
+      ],
+      "text_ja": "今日はお祝いだ！"
     },
     {
       "description": {
@@ -887,10 +1055,15 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "930191117",
       "intent": [
         "celebrate",
         "comfort"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "王冠とコイン付き「ご褒美タイムだね！」"
@@ -909,7 +1082,8 @@
         "合格祝い",
         "ご褒美",
         "お祝い"
-      ]
+      ],
+      "text_ja": "ご褒美タイムだね！"
     },
     {
       "description": {
@@ -919,9 +1093,14 @@
         "love",
         "excitement"
       ],
+      "has_text": true,
       "id": "930191118",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "赤い集中線「これからも応援するよ！」"
@@ -940,7 +1119,8 @@
         "合格祝い",
         "応援",
         "頑張れ"
-      ]
+      ],
+      "text_ja": "これからも応援するよ！"
     },
     {
       "description": {
@@ -950,10 +1130,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "930191119",
       "intent": [
         "celebrate",
         "encourage"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "赤い集中線「素敵な未来へ！」"
@@ -972,7 +1156,8 @@
         "合格祝い",
         "未来",
         "門出"
-      ]
+      ],
+      "text_ja": "素敵な未来へ！"
     },
     {
       "description": {
@@ -982,6 +1167,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "930191120",
       "intent": [
         "celebrate"
@@ -1003,7 +1189,8 @@
         "合格祝い",
         "お祝い",
         "確定"
-      ]
+      ],
+      "text_ja": "合格祝い確定！"
     },
     {
       "description": {
@@ -1013,6 +1200,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "930191121",
       "intent": [
         "encourage",
@@ -1035,7 +1223,8 @@
         "合格祝い",
         "やればできる",
         "達成"
-      ]
+      ],
+      "text_ja": "やればできる！！"
     },
     {
       "description": {
@@ -1045,9 +1234,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "930191122",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "炎と星付き「胸熱すぎる！！」"
@@ -1066,7 +1259,8 @@
         "合格祝い",
         "胸熱",
         "感動"
-      ]
+      ],
+      "text_ja": "胸熱すぎる！！"
     },
     {
       "description": {
@@ -1076,10 +1270,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "930191123",
       "intent": [
         "celebrate",
         "request"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "星とリボン付き「お祝い待ったなし！」"
@@ -1098,7 +1297,8 @@
         "合格祝い",
         "お祝い",
         "パーティー"
-      ]
+      ],
+      "text_ja": "お祝い待ったなし！"
     },
     {
       "description": {
@@ -1108,10 +1308,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "930191124",
       "intent": [
         "encourage",
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "赤い矢印と星「次のステージへ！」"
@@ -1130,7 +1334,8 @@
         "合格祝い",
         "就職祝い",
         "門出"
-      ]
+      ],
+      "text_ja": "次のステージへ！"
     },
     {
       "description": {
@@ -1140,6 +1345,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "930191125",
       "intent": [
         "celebrate"
@@ -1161,7 +1367,8 @@
         "合格祝い",
         "ガッツポーズ",
         "喜び"
-      ]
+      ],
+      "text_ja": "ガッツポーズ！！"
     },
     {
       "description": {
@@ -1171,9 +1378,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "930191126",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "王冠と赤リボン「大勝利！！」"
@@ -1192,7 +1403,8 @@
         "合格祝い",
         "勝利",
         "おめでとう"
-      ]
+      ],
+      "text_ja": "大勝利！！"
     },
     {
       "description": {
@@ -1202,6 +1414,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "930191127",
       "intent": [
         "celebrate"
@@ -1219,11 +1432,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "合格祝い",
         "祝福",
         "お祝い"
-      ]
+      ],
+      "text_ja": "祝福の嵐！"
     },
     {
       "description": {
@@ -1233,9 +1450,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "930191128",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "星と金リボン「今日は特別な日！」"
@@ -1254,7 +1476,8 @@
         "合格祝い",
         "記念日",
         "お祝い"
-      ]
+      ],
+      "text_ja": "今日は特別な日！"
     }
   ],
   "license": "CC0-1.0",

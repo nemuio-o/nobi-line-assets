@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、あいさつ・了解・OK・返答などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +18,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "176130542",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "黄色い花と青い実の絵とおはようございます"
@@ -25,13 +39,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "handdrawn"
+      ],
       "tags": [
         "ボタニカル",
         "花",
         "おはようございます",
         "敬語",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おはようございます"
     },
     {
       "description": {
@@ -41,9 +60,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "176130543",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "青い木の実の植物とこんにちは！ご無沙汰しております"
@@ -58,13 +81,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ボタニカル",
         "植物",
         "こんにちは",
         "ご無沙汰",
         "敬語"
-      ]
+      ],
+      "text_ja": "こんにちは！"
     },
     {
       "description": {
@@ -74,9 +101,13 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "176130544",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "赤と紫の実の植物とこんにちは！いつもお世話になっております"
@@ -91,13 +122,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ボタニカル",
         "植物",
         "お世話になっております",
         "敬語",
         "挨拶"
-      ]
+      ],
+      "text_ja": "こんにちは！いつもお世話になっております"
     },
     {
       "description": {
@@ -107,9 +142,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "176130545",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "3色の花とこんにちは！ご案内です"
@@ -124,13 +164,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "handdrawn"
+      ],
       "tags": [
         "ボタニカル",
         "花",
         "ご案内です",
         "接客",
         "敬語"
-      ]
+      ],
+      "text_ja": "こんにちは！ご案内です"
     },
     {
       "description": {
@@ -140,6 +185,7 @@
         "calm",
         "sadness"
       ],
+      "has_text": true,
       "id": "176130546",
       "intent": [
         "apology"
@@ -157,13 +203,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ボタニカル",
         "小枝",
         "夜分遅くすみません",
         "謝罪",
         "敬語"
-      ]
+      ],
+      "text_ja": "夜分遅くすみません"
     },
     {
       "description": {
@@ -176,6 +226,9 @@
       "id": "176130547",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ピンクの花々と黄色い水玉のいつもありがとうございます"
@@ -190,6 +243,11 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite",
+        "handdrawn"
+      ],
       "tags": [
         "ボタニカル",
         "花",
@@ -206,9 +264,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "176130548",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "色とりどりの小枝花とありがとうございます"
@@ -223,13 +285,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ボタニカル",
         "小花",
         "ありがとうございます",
         "感謝",
         "敬語"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -242,6 +309,9 @@
       "id": "176130549",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "3輪の青い花と先日はありがとうございました"
@@ -256,6 +326,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ボタニカル",
         "青い花",
@@ -272,9 +345,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "176130550",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "ピンクと水色のレースフラワーとありがとうございました"
@@ -289,13 +367,19 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite",
+        "handdrawn"
+      ],
       "tags": [
         "ボタニカル",
         "花",
         "ありがとうございました",
         "感謝",
         "敬語"
-      ]
+      ],
+      "text_ja": "ありがとうございました"
     },
     {
       "description": {
@@ -305,10 +389,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "176130551",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "オレンジと黄色の花壇とよろしくお願い致します"
@@ -323,13 +411,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ボタニカル",
         "花",
         "よろしくお願い致します",
         "挨拶",
         "敬語"
-      ]
+      ],
+      "text_ja": "よろしくお願い致します"
     },
     {
       "description": {
@@ -344,6 +437,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "赤とオレンジの実の植物と承知しました"
       },
@@ -357,6 +453,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ボタニカル",
         "木の実",
@@ -378,6 +477,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "青紫の扇形植物と了解致しました"
       },
@@ -391,6 +493,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ボタニカル",
         "植物",
@@ -407,10 +512,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "176130554",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "ラベンダー風の紫の植物とOKです"
@@ -431,7 +541,8 @@
         "OKです",
         "了解",
         "植物"
-      ]
+      ],
+      "text_ja": "OKです"
     },
     {
       "description": {
@@ -458,6 +569,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ボタニカル",
         "植物",
@@ -474,10 +588,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "176130556",
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "青とピンクの2輪の花と確認いたします！"
@@ -492,13 +610,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ボタニカル",
         "花",
         "確認いたします",
         "連絡",
         "敬語"
-      ]
+      ],
+      "text_ja": "確認いたします！"
     },
     {
       "description": {
@@ -507,9 +630,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "176130557",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "紫の大きな花と少しお待ちください"
@@ -524,13 +651,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ボタニカル",
         "花",
         "少しお待ちください",
         "待機",
         "敬語"
-      ]
+      ],
+      "text_ja": "少しお待ちください"
     },
     {
       "description": {
@@ -543,6 +674,10 @@
       "id": "176130558",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "2輪の黄色い花とご都合いかがですか"
@@ -557,6 +692,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ボタニカル",
         "黄色い花",
@@ -578,6 +716,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ピンクの椿風の花と承りました！"
       },
@@ -591,6 +732,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ボタニカル",
         "ピンクの花",
@@ -612,6 +757,10 @@
         "answer",
         "ok"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "青いライラック風の花と予約いたします"
       },
@@ -625,6 +774,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ボタニカル",
         "青い花",
@@ -640,9 +793,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "176130561",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "3本の黄色い花と予約をキャンセルしました！"
@@ -663,7 +821,8 @@
         "キャンセル",
         "予約",
         "連絡"
-      ]
+      ],
+      "text_ja": "予約をキャンセルしました！"
     },
     {
       "description": {
@@ -672,9 +831,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "176130562",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "黄緑の実がついた葉とどうぞご検討ください"
@@ -689,13 +852,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ボタニカル",
         "葉っぱ",
         "ご検討ください",
         "提案",
         "敬語"
-      ]
+      ],
+      "text_ja": "どうぞご検討ください"
     },
     {
       "description": {
@@ -708,6 +875,9 @@
       "intent": [
         "answer",
         "refuse"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "紫のベル型小花とその日はお休みです"
@@ -722,6 +892,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ボタニカル",
         "紫の花",
@@ -738,9 +911,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "176130565",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "赤い実とピンクの小花の枝とご連絡お待ちしております"
@@ -755,13 +932,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ボタニカル",
         "赤い実",
         "ご連絡お待ちしております",
         "接客",
         "敬語"
-      ]
+      ],
+      "text_ja": "ご連絡お待ちしております"
     },
     {
       "description": {
@@ -770,7 +952,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "176130566",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "くすみピンクと青い花と返信不要です"
       },
@@ -784,13 +970,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ボタニカル",
         "花",
         "返信不要です",
         "気遣い",
         "敬語"
-      ]
+      ],
+      "text_ja": "返信不要です"
     },
     {
       "description": {
@@ -799,10 +990,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "176130568",
       "intent": [
         "farewell",
         "answer"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "2本のリーフと花飾りのまたご連絡いたします"
@@ -817,13 +1013,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ボタニカル",
         "葉っぱ",
         "またご連絡いたします",
         "連絡",
         "敬語"
-      ]
+      ],
+      "text_ja": "またご連絡いたします"
     },
     {
       "description": {
@@ -836,6 +1037,9 @@
       "id": "176130570",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "水色のしずくと四つ葉の連絡が遅くなり申し訳ございません"
@@ -850,6 +1054,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ボタニカル",
         "クローバー",
@@ -870,6 +1077,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "青い花とクローバーのお返事ありがとうございます"
       },
@@ -883,6 +1093,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ボタニカル",
         "青い花",
@@ -917,6 +1130,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ボタニカル",
         "朝顔",
@@ -933,9 +1149,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "176130576",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "赤と紫の大きな花とおすすめです！の文字"
@@ -956,7 +1176,8 @@
         "おすすめです",
         "接客",
         "提案"
-      ]
+      ],
+      "text_ja": "おすすめです！"
     },
     {
       "description": {
@@ -966,10 +1187,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "176130578",
       "intent": [
         "thanks",
         "apology"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ピンクと黄色の3輪の花と大変恐縮です"
@@ -984,13 +1209,19 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite",
+        "handdrawn"
+      ],
       "tags": [
         "ボタニカル",
         "花",
         "大変恐縮です",
         "敬語",
         "丁寧"
-      ]
+      ],
+      "text_ja": "大変恐縮です"
     },
     {
       "description": {
@@ -1003,6 +1234,9 @@
       "id": "176130579",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "3つの四つ葉のクローバーとお待ちしております"
@@ -1017,6 +1251,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ボタニカル",
         "四つ葉のクローバー",
@@ -1037,6 +1274,10 @@
       "intent": [
         "farewell",
         "encourage"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "ハートが咲く木と楽しんできて下さいね"
@@ -1067,10 +1308,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "176130581",
       "intent": [
         "comfort",
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "藍色の繊細な花とお気をつけてください"
@@ -1085,13 +1330,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ボタニカル",
         "青い花",
         "お気をつけてください",
         "気遣い",
         "敬語"
-      ]
+      ],
+      "text_ja": "お気をつけてください"
     },
     {
       "description": {
@@ -1104,6 +1353,10 @@
       "id": "176130582",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "5本並んだ紫の花と精一杯頑張ります！"
@@ -1118,6 +1371,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ボタニカル",
         "紫の花",
@@ -1134,10 +1390,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "176130583",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "黄色い花と紫の小枝のお疲れさまです"
@@ -1152,13 +1412,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ボタニカル",
         "黄色い花",
         "お疲れさまです",
         "労い",
         "敬語"
-      ]
+      ],
+      "text_ja": "お疲れさまです"
     },
     {
       "description": {
@@ -1169,6 +1433,9 @@
         "excitement"
       ],
       "id": "176130584",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "青いドットに囲まれた赤い花と楽しみにしております！"
       },
@@ -1182,6 +1449,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ボタニカル",
         "赤い花",
@@ -1198,9 +1468,13 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "176130585",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "茶と青の実のついた葉と申し訳ございません"
@@ -1215,13 +1489,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ボタニカル",
         "葉っぱ",
         "申し訳ございません",
         "謝罪",
         "敬語"
-      ]
+      ],
+      "text_ja": "申し訳ございません"
     },
     {
       "description": {
@@ -1236,6 +1514,9 @@
         "greeting",
         "question"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "青と黄色の穂の花とお久しぶりですお元気ですか？"
       },
@@ -1249,6 +1530,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ボタニカル",
         "花",
@@ -1269,6 +1553,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "青と黄色の葉の枝とお役に立てずもうしわけございません"
       },
@@ -1282,6 +1569,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ボタニカル",
         "葉っぱ",
@@ -1298,9 +1588,13 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "176130588",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "カラフルな実がなる木とそれでは失礼いたします"
@@ -1315,13 +1609,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "ボタニカル",
         "木",
         "失礼いたします",
         "別れ",
         "敬語"
-      ]
+      ],
+      "text_ja": "それでは失礼いたします"
     }
   ],
   "license": "CC0-1.0",

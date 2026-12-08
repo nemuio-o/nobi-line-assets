@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "partner",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、あいさつ・お祝い・別れ・おやすみなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +19,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "254094886",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "food",
+        "object"
       ],
       "name": {
         "ja": "お菓子に囲まれたおばけ達「Thank you!」"
@@ -25,13 +41,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "おばけ",
         "ありがとう",
         "お菓子",
         "感謝",
         "絵本風"
-      ]
+      ],
+      "text_ja": "Thank you!"
     },
     {
       "description": {
@@ -41,6 +61,7 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "254094887",
       "intent": [
         "apology"
@@ -64,7 +85,8 @@
         "ごめんなさい",
         "涙",
         "Sorry"
-      ]
+      ],
+      "text_ja": "Sorry…"
     },
     {
       "description": {
@@ -74,6 +96,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "254094888",
       "intent": [
         "greeting"
@@ -97,7 +120,8 @@
         "Hello",
         "こんにちは",
         "ゆるい"
-      ]
+      ],
+      "text_ja": "Hello!"
     },
     {
       "description": {
@@ -107,6 +131,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "254094889",
       "intent": [
         "farewell"
@@ -130,7 +155,8 @@
         "キャンディ",
         "別れ",
         "See you"
-      ]
+      ],
+      "text_ja": "See you"
     },
     {
       "description": {
@@ -140,6 +166,7 @@
         "calm",
         "gratitude"
       ],
+      "has_text": false,
       "id": "254094890",
       "intent": [
         "greeting",
@@ -158,6 +185,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おばけ",
         "お辞儀",
@@ -173,6 +203,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": false,
       "id": "254094891",
       "name": {
         "ja": "そっと涙を流す白いおばけ"
@@ -203,6 +234,9 @@
         "joy"
       ],
       "id": "254094892",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "おやつを食べてご機嫌なおばけ2匹"
       },
@@ -216,6 +250,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おばけ",
         "ドーナツ",
@@ -232,7 +269,12 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "254094893",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "おやつを思い浮かべるおばけ「Hungry…」"
       },
@@ -252,7 +294,8 @@
         "Hungry",
         "お菓子",
         "空腹"
-      ]
+      ],
+      "text_ja": "Hungry…"
     },
     {
       "description": {
@@ -295,6 +338,9 @@
         "joy"
       ],
       "id": "254094895",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "頭上に電球が灯るおばけ2匹"
       },
@@ -376,6 +422,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おばけ",
         "NO",
@@ -395,6 +444,9 @@
       "id": "254094898",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "朝の窓から顔を出す白いおばけ"
@@ -425,6 +477,9 @@
         "tired"
       ],
       "id": "254094899",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "枕を抱えてぼんやりする朝のおばけ"
       },
@@ -457,6 +512,9 @@
       "id": "254094900",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "三日月に腰掛ける星持ちおばけ"
@@ -524,6 +582,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "雨の中で傘を差し出すおばけ"
       },
@@ -554,6 +616,9 @@
         "surprise"
       ],
       "id": "254094903",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "不気味な自分の影に驚くおばけ"
       },
@@ -596,6 +661,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "おばけ",
         "勉強",
@@ -615,6 +683,9 @@
       "id": "254094905",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "楽器を演奏して盛り上がるおばけ3匹"
@@ -646,6 +717,9 @@
         "joy"
       ],
       "id": "254094906",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "晴れた日に洗濯物を干すおばけ達"
       },
@@ -676,6 +750,9 @@
         "excitement"
       ],
       "id": "254094907",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "お菓子満載のショッピングカートを押すおばけ"
       },
@@ -706,6 +783,9 @@
         "joy"
       ],
       "id": "254094908",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ほうきで掃除したり空を飛ぶおばけ達"
       },
@@ -796,6 +876,9 @@
         "joy"
       ],
       "id": "254094911",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "仲間をパラシュートにして降下するおばけ"
       },
@@ -825,7 +908,11 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "254094912",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ふわりと広がるおばけ「Parachute!」"
       },
@@ -839,13 +926,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おばけ",
         "Parachute",
         "パラシュート",
         "ふわふわ",
         "英語"
-      ]
+      ],
+      "text_ja": "Parachute!"
     },
     {
       "description": {
@@ -869,6 +960,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "おばけ",
         "抜け殻",
@@ -888,6 +982,9 @@
       "id": "254094914",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ケーキでお祝いするおばけ達「Happy Birthday!」"
@@ -922,6 +1019,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "グラスを合わせて乾杯するおばけ達"
       },
@@ -955,6 +1055,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートを浮かべてハグするおばけ2匹"
       },
@@ -968,6 +1071,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おばけ",
         "ハグ",
@@ -984,6 +1090,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "254094917",
       "intent": [
         "encourage"
@@ -1001,13 +1108,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おばけ",
         "応援",
         "Fight",
         "ポンポン",
         "エール"
-      ]
+      ],
+      "text_ja": "Fight!"
     },
     {
       "description": {
@@ -1018,6 +1129,9 @@
         "joy"
       ],
       "id": "254094918",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "花畑で花冠をかぶるおばけ"
       },
@@ -1047,6 +1161,9 @@
         "joy"
       ],
       "id": "254094919",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "うさ耳をつけて卵探しするおばけ達"
       },
@@ -1060,6 +1177,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "おばけ",
         "イースター",
@@ -1077,6 +1197,9 @@
         "calm"
       ],
       "id": "254094920",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "南の島でバカンスを楽しむおばけ達"
       },
@@ -1107,6 +1230,10 @@
         "calm"
       ],
       "id": "254094921",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "夜空の打ち上げ花火を見上げるおばけ達"
       },
@@ -1140,6 +1267,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "魔女帽とかぼちゃバケツのおばけ「Trick or Treat!」"
       },
@@ -1169,7 +1299,11 @@
         "excitement",
         "surprise"
       ],
+      "has_text": true,
       "id": "254094923",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "コミック風に驚かせるおばけ「Boooo!」"
       },
@@ -1183,13 +1317,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "おばけ",
         "ハロウィン",
         "驚かし",
         "Boooo",
         "アメコミ風"
-      ]
+      ],
+      "text_ja": "Boooo!"
     },
     {
       "description": {
@@ -1203,6 +1341,11 @@
       "intent": [
         "celebrate",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "サンタ帽で煙突に入るおばけ達「Merry Christmas!」"
@@ -1233,10 +1376,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "254094925",
       "intent": [
         "celebrate",
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "クラッカーを鳴らすおばけ達「Happy New Year!」"
@@ -1257,7 +1404,8 @@
         "新年",
         "クラッカー",
         "お祝い"
-      ]
+      ],
+      "text_ja": "Happy New Year!"
     }
   ],
   "license": "CC0-1.0",

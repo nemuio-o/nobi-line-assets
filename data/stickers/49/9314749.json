@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "東北弁",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・同意・了解・OKなどのやり取りに使える親しみやすい日常表現（東北弁）のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,10 +19,15 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "240032374",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "おつかれ！とりんごに囲まれた犬"
@@ -26,13 +42,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "犬",
         "シュナウザー",
         "写真",
         "りんご",
         "お疲れ様"
-      ]
+      ],
+      "text_ja": "おつかれ！"
     },
     {
       "description": {
@@ -42,10 +63,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "240032375",
       "intent": [
         "request",
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "飲みに行かね？とワイングラス越しの犬"
@@ -60,13 +85,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "犬",
         "シュナウザー",
         "ワイン",
         "飲み会",
         "誘い"
-      ]
+      ],
+      "text_ja": "飲みに行かね？"
     },
     {
       "description": {
@@ -76,9 +105,14 @@
         "fear",
         "surprise"
       ],
+      "has_text": true,
       "id": "240032376",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "へ〜ル〜プ〜と後ろ足で立つ犬"
@@ -93,12 +127,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "犬",
         "シュナウザー",
         "助けて",
         "ヘルプ"
-      ]
+      ],
+      "text_ja": "へ〜ル〜プ〜"
     },
     {
       "description": {
@@ -108,10 +146,15 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "240032377",
       "intent": [
         "request",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "よろしく！と桜の花びらに囲まれた犬"
@@ -126,12 +169,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "犬",
         "シュナウザー",
         "よろしく",
         "桜"
-      ]
+      ],
+      "text_ja": "よろしく！"
     },
     {
       "description": {
@@ -141,9 +189,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "240032378",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "んだんだと頷く犬"
@@ -158,13 +210,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "realistic"
+      ],
       "tags": [
         "犬",
         "シュナウザー",
         "津軽弁",
         "同意",
         "相づち"
-      ]
+      ],
+      "text_ja": "んだんだ（そうだそうだ）"
     },
     {
       "description": {
@@ -174,7 +231,11 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "240032379",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "私が神だと後光が差す犬"
       },
@@ -188,12 +249,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "犬",
         "シュナウザー",
         "神",
         "ドヤ顔"
-      ]
+      ],
+      "text_ja": "私が神だ"
     },
     {
       "description": {
@@ -203,9 +268,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "240032380",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "血ぃ吸うたろか？と仮装した犬"
@@ -226,7 +295,8 @@
         "仮装",
         "吸血鬼",
         "ユーモア"
-      ]
+      ],
+      "text_ja": "血ぃ吸うたろか？"
     },
     {
       "description": {
@@ -236,7 +306,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "240032381",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "ご陽気者と虹色アフロをかぶった犬"
       },
@@ -250,13 +326,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "犬",
         "シュナウザー",
         "アフロ",
         "陽気",
         "ハート"
-      ]
+      ],
+      "text_ja": "ご陽気者"
     },
     {
       "description": {
@@ -266,7 +346,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "240032382",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "俺に惚れるなよとサングラスをかけた犬"
       },
@@ -280,12 +364,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "犬",
         "シュナウザー",
         "サングラス",
         "キザ"
-      ]
+      ],
+      "text_ja": "俺に惚れるなよ"
     },
     {
       "description": {
@@ -295,11 +383,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "240032383",
       "intent": [
         "comfort",
         "encourage",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "大丈夫！とオレンジ集中線の犬"
@@ -314,12 +406,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "犬",
         "シュナウザー",
         "大丈夫",
         "励まし"
-      ]
+      ],
+      "text_ja": "大丈夫！"
     },
     {
       "description": {
@@ -329,7 +425,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "240032384",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "しあわせ〜とハートの中でくつろぐ犬"
       },
@@ -343,12 +444,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "犬",
         "シュナウザー",
         "幸せ",
         "ハート"
-      ]
+      ],
+      "text_ja": "しあわせ〜"
     },
     {
       "description": {
@@ -358,9 +464,13 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "240032385",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "寝るわと横になって眠る犬"
@@ -375,12 +485,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "犬",
         "シュナウザー",
         "睡眠",
         "寝る"
-      ]
+      ],
+      "text_ja": "寝るわ"
     },
     {
       "description": {
@@ -390,10 +504,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "240032386",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ラジャ！とキラキラに囲まれた犬"
@@ -408,12 +527,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop",
+        "realistic"
+      ],
       "tags": [
         "犬",
         "シュナウザー",
         "了解",
         "ラジャー"
-      ]
+      ],
+      "text_ja": "ラジャ！（了解）"
     },
     {
       "description": {
@@ -423,9 +547,13 @@
         "tired",
         "confusion"
       ],
+      "has_text": true,
       "id": "240032387",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "まだか？と仰向けに寝転がる犬"
@@ -440,12 +568,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "犬",
         "シュナウザー",
         "待ちくたびれ",
         "まだか"
-      ]
+      ],
+      "text_ja": "まだか？"
     },
     {
       "description": {
@@ -456,6 +588,10 @@
         "joy"
       ],
       "id": "240032388",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハートに囲まれておやつをくわえる犬"
       },
@@ -469,6 +605,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "犬",
         "シュナウザー",
@@ -484,10 +624,15 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "240032389",
       "intent": [
         "celebrate",
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "えらい！と褒める犬"
@@ -502,12 +647,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "犬",
         "シュナウザー",
         "えらい",
         "褒める"
-      ]
+      ],
+      "text_ja": "えらい！"
     },
     {
       "description": {
@@ -517,9 +667,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "240032390",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "またね！とクッションに乗る犬"
@@ -534,12 +688,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "犬",
         "シュナウザー",
         "またね",
         "さよなら"
-      ]
+      ],
+      "text_ja": "またね！"
     },
     {
       "description": {
@@ -549,9 +707,15 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "240032391",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "ありがとうと華やかに着飾った犬"
@@ -566,13 +730,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "犬",
         "シュナウザー",
         "ありがとう",
         "感謝",
         "ハート"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -582,10 +750,14 @@
         "calm",
         "fear"
       ],
+      "has_text": true,
       "id": "240032392",
       "intent": [
         "question",
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "大丈夫？と心配そうに見つめる犬"
@@ -600,12 +772,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "犬",
         "シュナウザー",
         "大丈夫",
         "心配"
-      ]
+      ],
+      "text_ja": "大丈夫？"
     },
     {
       "description": {
@@ -615,9 +791,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "240032393",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "着いたと横向きに立つ犬"
@@ -632,12 +812,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "犬",
         "シュナウザー",
         "到着",
         "着いた"
-      ]
+      ],
+      "text_ja": "着いた"
     },
     {
       "description": {
@@ -647,9 +831,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "240032394",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "さんぽいくわと太陽を見上げる犬"
@@ -664,12 +853,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "犬",
         "シュナウザー",
         "散歩",
         "太陽"
-      ]
+      ],
+      "text_ja": "さんぽいくわ"
     },
     {
       "description": {
@@ -679,10 +872,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "240032395",
       "intent": [
         "celebrate",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "Happy Halloweenと仮装する犬"
@@ -702,7 +900,8 @@
         "シュナウザー",
         "ハロウィン",
         "仮装"
-      ]
+      ],
+      "text_ja": "Happy Halloween"
     },
     {
       "description": {
@@ -712,10 +911,15 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "240032396",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "Yes!とピンクのハートを添える犬"
@@ -730,13 +934,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "シュナウザー",
         "Yes",
         "承諾",
         "ハート"
-      ]
+      ],
+      "text_ja": "Yes!"
     },
     {
       "description": {
@@ -746,10 +954,15 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "240032397",
       "intent": [
         "celebrate",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "Merry X'mas!とサンタ帽の犬"
@@ -769,7 +982,8 @@
         "シュナウザー",
         "クリスマス",
         "サンタ"
-      ]
+      ],
+      "text_ja": "Merry X'mas!"
     },
     {
       "description": {
@@ -779,9 +993,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "240032398",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "やったね！と服を着て喜ぶ犬"
@@ -796,12 +1014,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "犬",
         "シュナウザー",
         "やったね",
         "喜び"
-      ]
+      ],
+      "text_ja": "やったね！"
     },
     {
       "description": {
@@ -811,7 +1033,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "240032399",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "ワクワクと目を輝かせる犬"
       },
@@ -825,13 +1053,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "犬",
         "シュナウザー",
         "ワクワク",
         "キラキラ",
         "ハート"
-      ]
+      ],
+      "text_ja": "ワクワク"
     },
     {
       "description": {
@@ -840,9 +1073,14 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "240032400",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ごめんねと上目遣いの犬"
@@ -857,12 +1095,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "犬",
         "シュナウザー",
         "謝罪",
         "ごめんね"
-      ]
+      ],
+      "text_ja": "ごめんね"
     },
     {
       "description": {
@@ -872,10 +1114,14 @@
         "disgust",
         "calm"
       ],
+      "has_text": true,
       "id": "240032401",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "まいねと顔をアップにした犬"
@@ -890,13 +1136,19 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "dialect",
+        "realistic"
+      ],
       "tags": [
         "犬",
         "シュナウザー",
         "津軽弁",
         "ダメ",
         "拒否"
-      ]
+      ],
+      "text_ja": "まいね（ダメだ・いけない）"
     },
     {
       "description": {
@@ -905,9 +1157,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "240032402",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "猛反省と伏せてうなだれる犬"
@@ -922,12 +1178,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "犬",
         "シュナウザー",
         "反省",
         "謝罪"
-      ]
+      ],
+      "text_ja": "猛反省"
     },
     {
       "description": {
@@ -937,7 +1197,11 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "240032403",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "熟考中と横顔で考え込む犬"
       },
@@ -951,12 +1215,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "犬",
         "シュナウザー",
         "熟考",
         "考える"
-      ]
+      ],
+      "text_ja": "熟考中"
     },
     {
       "description": {
@@ -965,7 +1233,11 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "240032404",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "疲れたと首を傾けて横たわる犬"
       },
@@ -979,12 +1251,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "犬",
         "シュナウザー",
         "疲れ",
         "ぐったり"
-      ]
+      ],
+      "text_ja": "疲れた"
     },
     {
       "description": {
@@ -994,10 +1270,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "240032405",
       "intent": [
         "request",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "よろしくお願いしますとひまわりに囲まれた犬"
@@ -1012,12 +1293,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "犬",
         "シュナウザー",
         "よろしく",
         "ひまわり"
-      ]
+      ],
+      "text_ja": "よろしくお願いします"
     },
     {
       "description": {
@@ -1027,9 +1313,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "240032406",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "何食べる？と舌を出して見上げる犬"
@@ -1044,12 +1334,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "犬",
         "シュナウザー",
         "食事",
         "質問"
-      ]
+      ],
+      "text_ja": "何食べる？"
     },
     {
       "description": {
@@ -1059,10 +1353,14 @@
         "anger",
         "excitement"
       ],
+      "has_text": true,
       "id": "240032407",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "NO!と前足を上げて拒否する犬"
@@ -1077,12 +1375,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "犬",
         "シュナウザー",
         "NO",
         "拒否"
-      ]
+      ],
+      "text_ja": "NO!"
     },
     {
       "description": {
@@ -1092,10 +1394,15 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "240032408",
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "おやすみと毛布に顔をうずめる犬"
@@ -1110,13 +1417,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "犬",
         "シュナウザー",
         "おやすみ",
         "睡眠",
         "ハート"
-      ]
+      ],
+      "text_ja": "おやすみ"
     },
     {
       "description": {
@@ -1126,10 +1438,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "240032409",
       "intent": [
         "comfort",
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ドンマイと虹色アフロで励ます犬"
@@ -1144,13 +1461,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop",
+        "realistic"
+      ],
       "tags": [
         "犬",
         "シュナウザー",
         "ドンマイ",
         "励まし",
         "アフロ"
-      ]
+      ],
+      "text_ja": "ドンマイ"
     },
     {
       "description": {
@@ -1160,9 +1482,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "240032410",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "さよかと後ろ足で立つ犬"
@@ -1177,12 +1504,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "犬",
         "シュナウザー",
         "相づち",
         "ハート"
-      ]
+      ],
+      "text_ja": "さよか（そうですか）"
     },
     {
       "description": {
@@ -1192,9 +1523,13 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "240032411",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ぼちぼちでんなぁと伏せてくつろぐ犬"
@@ -1209,12 +1544,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "犬",
         "シュナウザー",
         "ぼちぼち",
         "のんびり"
-      ]
+      ],
+      "text_ja": "ぼちぼちでんなぁ"
     },
     {
       "description": {
@@ -1224,10 +1563,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "240032412",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "了解とハートを添えて見上げる犬"
@@ -1242,13 +1586,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "犬",
         "シュナウザー",
         "了解",
         "承諾",
         "ハート"
-      ]
+      ],
+      "text_ja": "了解"
     },
     {
       "description": {
@@ -1258,10 +1606,15 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "240032413",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "OKと大きなピンクのハートを背負う犬"
@@ -1276,13 +1629,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "シュナウザー",
         "OK",
         "ハート",
         "承諾"
-      ]
+      ],
+      "text_ja": "O"
     }
   ],
   "license": "CC0-1.0",

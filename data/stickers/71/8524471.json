@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、同意・了解・OK・お礼などのやり取りに使えるフォーマルな敬語表現のスタンプセット（全40種）。"
+    },
+    "tone": "formal"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +18,7 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "214402958",
       "intent": [
         "thanks"
@@ -25,13 +36,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "紅茶",
         "ティーカップ",
         "ありがとうございます",
         "感謝",
         "敬語"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -41,6 +57,7 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "214402959",
       "intent": [
         "apology",
@@ -59,13 +76,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "紅茶",
         "ティーカップ",
         "お手数おかけします",
         "お詫び",
         "敬語"
-      ]
+      ],
+      "text_ja": "お手数おかけします"
     },
     {
       "description": {
@@ -75,6 +97,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "214402960",
       "intent": [
         "greeting",
@@ -93,12 +116,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "紅茶",
         "よろしくお願いします",
         "挨拶",
         "敬語"
-      ]
+      ],
+      "text_ja": "よろしくお願いします"
     },
     {
       "description": {
@@ -108,6 +135,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "214402961",
       "intent": [
         "greeting"
@@ -125,13 +153,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "紅茶",
         "おはようございます",
         "朝",
         "挨拶",
         "敬語"
-      ]
+      ],
+      "text_ja": "おはようございます"
     },
     {
       "description": {
@@ -141,6 +173,7 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "214402962",
       "intent": [
         "thanks"
@@ -158,13 +191,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "紅茶",
         "ごちそう様でした",
         "食事",
         "感謝",
         "敬語"
-      ]
+      ],
+      "text_ja": "ごちそう様でした"
     },
     {
       "description": {
@@ -173,6 +210,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "214402963",
       "intent": [
         "farewell"
@@ -190,13 +228,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "紅茶",
         "お先に失礼します",
         "退勤",
         "挨拶",
         "敬語"
-      ]
+      ],
+      "text_ja": "お先に失礼します"
     },
     {
       "description": {
@@ -206,10 +248,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "214402964",
       "intent": [
         "comfort",
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "紅茶カップ「お疲れさまでした」"
@@ -224,12 +270,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "紅茶",
         "お疲れさまでした",
         "労い",
         "敬語"
-      ]
+      ],
+      "text_ja": "お疲れさまでした"
     },
     {
       "description": {
@@ -239,10 +289,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "214402965",
       "intent": [
         "greeting",
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "紅茶カップ「お疲れさまです」"
@@ -257,13 +311,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "紅茶",
         "お疲れさまです",
         "挨拶",
         "労い",
         "敬語"
-      ]
+      ],
+      "text_ja": "お疲れさまです"
     },
     {
       "description": {
@@ -290,6 +348,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "紅茶",
         "承知しました",
@@ -305,6 +366,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "214402967",
       "intent": [
         "answer"
@@ -322,12 +384,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "紅茶",
         "後ほどご連絡します",
         "連絡",
         "敬語"
-      ]
+      ],
+      "text_ja": "後ほどご連絡します"
     },
     {
       "description": {
@@ -337,6 +403,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "214402968",
       "name": {
         "ja": "紅茶カップ「楽しみです」"
@@ -351,12 +418,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "紅茶",
         "楽しみです",
         "期待",
         "敬語"
-      ]
+      ],
+      "text_ja": "楽しみです"
     },
     {
       "description": {
@@ -365,7 +436,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "214402969",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "紅茶カップ「嬉しいです」"
       },
@@ -379,12 +454,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "紅茶",
         "嬉しいです",
         "喜び",
         "敬語"
-      ]
+      ],
+      "text_ja": "嬉しいです"
     },
     {
       "description": {
@@ -394,9 +473,13 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "214402970",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "紅茶カップ「お大事にして下さい」"
@@ -411,13 +494,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "紅茶",
         "お大事にして下さい",
         "気遣い",
         "お見舞い",
         "敬語"
-      ]
+      ],
+      "text_ja": "お大事にして下さい"
     },
     {
       "description": {
@@ -445,6 +532,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "紅茶",
         "OKです",
@@ -460,6 +550,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "214402972",
       "intent": [
         "ok",
@@ -478,13 +569,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "紅茶",
         "大丈夫です",
         "返事",
         "安心",
         "敬語"
-      ]
+      ],
+      "text_ja": "大丈夫です"
     },
     {
       "description": {
@@ -493,10 +588,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "214402973",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "紅茶カップ「かしこまりました」"
@@ -511,13 +610,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "紅茶",
         "かしこまりました",
         "了解",
         "敬語",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "かしこまりました"
     },
     {
       "description": {
@@ -544,6 +647,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "紅茶",
         "少々お待ちください",
@@ -560,6 +666,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "214402975",
       "name": {
         "ja": "紅茶カップ「わーい」"
@@ -579,7 +686,8 @@
         "わーい",
         "喜び",
         "嬉しい"
-      ]
+      ],
+      "text_ja": "わーい"
     },
     {
       "description": {
@@ -589,6 +697,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "214402976",
       "intent": [
         "celebrate"
@@ -611,7 +720,8 @@
         "バンザーイ",
         "喜び",
         "お祝い"
-      ]
+      ],
+      "text_ja": "バンザーイ"
     },
     {
       "description": {
@@ -621,9 +731,13 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "214402977",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "紅茶カップ「ありがとうございました」"
@@ -638,13 +752,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "紅茶",
         "ありがとうございました",
         "感謝",
         "お礼",
         "敬語"
-      ]
+      ],
+      "text_ja": "ありがとうございました"
     },
     {
       "description": {
@@ -654,6 +772,7 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "214402978",
       "intent": [
         "greeting"
@@ -671,13 +790,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "紅茶",
         "いつもお世話になります",
         "挨拶",
         "ビジネス",
         "敬語"
-      ]
+      ],
+      "text_ja": "いつもお世話になります"
     },
     {
       "description": {
@@ -686,6 +809,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "214402979",
       "intent": [
         "farewell"
@@ -703,13 +827,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "紅茶",
         "おやすみなさい",
         "就寝",
         "挨拶",
         "敬語"
-      ]
+      ],
+      "text_ja": "おやすみなさい"
     },
     {
       "description": {
@@ -718,6 +846,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "214402980",
       "intent": [
         "apology",
@@ -736,12 +865,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "紅茶",
         "お待たせしました",
         "連絡",
         "敬語"
-      ]
+      ],
+      "text_ja": "お待たせしました"
     },
     {
       "description": {
@@ -756,6 +889,9 @@
         "apology",
         "farewell"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "紅茶カップ「失礼いたしました」"
       },
@@ -769,6 +905,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "紅茶",
         "失礼いたしました",
@@ -784,9 +923,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "214402982",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "紅茶カップ「おめでとうございます」"
@@ -801,12 +944,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "紅茶",
         "おめでとうございます",
         "お祝い",
         "敬語"
-      ]
+      ],
+      "text_ja": "おめでとうございます"
     },
     {
       "description": {
@@ -815,6 +962,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "214402983",
       "intent": [
         "answer",
@@ -833,12 +981,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "紅茶",
         "はい",
         "返事",
         "敬語"
-      ]
+      ],
+      "text_ja": "はい"
     },
     {
       "description": {
@@ -847,6 +1000,7 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "214402984",
       "name": {
         "ja": "紅茶カップ「びっくりです」"
@@ -861,12 +1015,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "紅茶",
         "びっくりです",
         "驚き",
         "丁寧語"
-      ]
+      ],
+      "text_ja": "びっくりです"
     },
     {
       "description": {
@@ -893,6 +1051,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "紅茶",
         "了解しました",
@@ -908,6 +1069,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "214402986",
       "name": {
         "ja": "紅茶カップ「(^ ^)」"
@@ -922,12 +1084,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "紅茶",
         "笑顔",
         "顔文字",
         "ほっこり"
-      ]
+      ],
+      "text_ja": "(^ ^)"
     },
     {
       "description": {
@@ -937,6 +1103,7 @@
         "surprise",
         "excitement"
       ],
+      "has_text": true,
       "id": "214402987",
       "name": {
         "ja": "紅茶カップ「!!」"
@@ -956,7 +1123,8 @@
         "びっくり",
         "感嘆",
         "リアクション"
-      ]
+      ],
+      "text_ja": "!!"
     },
     {
       "description": {
@@ -983,6 +1151,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "紅茶",
         "いかがでしょうか",
@@ -998,6 +1169,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "214402989",
       "intent": [
         "request"
@@ -1015,12 +1187,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "紅茶",
         "ご連絡お待ちしております",
         "連絡",
         "敬語"
-      ]
+      ],
+      "text_ja": "ご連絡お待ちしております"
     },
     {
       "description": {
@@ -1030,9 +1206,13 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "214402990",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "紅茶カップ「感謝です」"
@@ -1047,12 +1227,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "紅茶",
         "感謝です",
         "お礼",
         "丁寧語"
-      ]
+      ],
+      "text_ja": "感謝です"
     },
     {
       "description": {
@@ -1062,6 +1246,7 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "214402991",
       "intent": [
         "thanks"
@@ -1079,12 +1264,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "紅茶",
         "いつもありがとうございます",
         "感謝",
         "敬語"
-      ]
+      ],
+      "text_ja": "いつもありがとうございます"
     },
     {
       "description": {
@@ -1094,9 +1283,13 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "214402992",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "紅茶カップ「素敵です」"
@@ -1111,13 +1304,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "紅茶",
         "素敵です",
         "称賛",
         "褒める",
         "丁寧語"
-      ]
+      ],
+      "text_ja": "素敵です"
     },
     {
       "description": {
@@ -1127,9 +1324,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "214402993",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "紅茶カップ「いいですね」"
@@ -1144,13 +1345,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "紅茶",
         "いいですね",
         "賛成",
         "同意",
         "丁寧語"
-      ]
+      ],
+      "text_ja": "いいですね"
     },
     {
       "description": {
@@ -1161,6 +1366,9 @@
         "calm"
       ],
       "id": "214402994",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "紅茶カップ「にこにこ」"
       },
@@ -1174,6 +1382,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "紅茶",
         "にこにこ",
@@ -1188,6 +1399,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "214402995",
       "intent": [
         "answer"
@@ -1205,13 +1417,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "紅茶",
         "移動中です",
         "連絡",
         "ビジネス",
         "敬語"
-      ]
+      ],
+      "text_ja": "只今、移動中です"
     },
     {
       "description": {
@@ -1221,7 +1437,11 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "214402996",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "紅茶カップ「幸せです」"
       },
@@ -1235,13 +1455,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "紅茶",
         "幸せです",
         "幸福",
         "喜び",
         "丁寧語"
-      ]
+      ],
+      "text_ja": "幸せです"
     },
     {
       "description": {
@@ -1251,7 +1475,11 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "214402997",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "紅茶カップ「♡」"
       },
@@ -1270,7 +1498,8 @@
         "ハート",
         "好き",
         "ティータイム"
-      ]
+      ],
+      "text_ja": "♡"
     }
   ],
   "license": "CC0-1.0",

@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、同意・謝罪・応援などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -9,6 +20,9 @@
         "joy"
       ],
       "id": "24658",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートでうれしい"
       },
@@ -22,6 +36,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハート",
         "笑顔",
@@ -37,6 +54,9 @@
         "joy"
       ],
       "id": "24659",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートを添えて座る"
       },
@@ -50,6 +70,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハート",
         "座る",
@@ -119,9 +142,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "24662",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "WELCOMEで迎える"
@@ -136,11 +163,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "WELCOME",
         "歓迎",
         "星"
-      ]
+      ],
+      "text_ja": "WELCOME"
     },
     {
       "description": {
@@ -179,6 +210,9 @@
         "calm"
       ],
       "id": "24664",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "音符と一緒に寝転ぶ"
       },
@@ -192,6 +226,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "寝転ぶ",
         "音符",
@@ -206,6 +243,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "24665",
       "intent": [
         "agree"
@@ -223,11 +261,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "YES",
         "肯定",
         "笑顔"
-      ]
+      ],
+      "text_ja": "YES!"
     },
     {
       "description": {
@@ -237,6 +279,7 @@
         "confusion",
         "sadness"
       ],
+      "has_text": true,
       "id": "24666",
       "intent": [
         "no"
@@ -258,7 +301,8 @@
         "NO",
         "拒否",
         "青"
-      ]
+      ],
+      "text_ja": "NO..."
     },
     {
       "description": {
@@ -268,7 +312,11 @@
         "excitement",
         "surprise"
       ],
+      "has_text": true,
       "id": "24667",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "Waku-Wakuで待つ"
       },
@@ -286,7 +334,8 @@
         "Waku-Waku",
         "期待",
         "星"
-      ]
+      ],
+      "text_ja": "Waku-Waku"
     },
     {
       "description": {
@@ -351,6 +400,9 @@
         "tired"
       ],
       "id": "24670",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "雨の下で落ち込む"
       },
@@ -407,6 +459,9 @@
         "excitement"
       ],
       "id": "24672",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "音楽に合わせて転がる"
       },
@@ -420,6 +475,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "音符",
         "転がる",
@@ -489,6 +547,7 @@
         "joy",
         "surprise"
       ],
+      "has_text": true,
       "id": "24675",
       "name": {
         "ja": "ごちそうを思い浮かべる"
@@ -507,7 +566,8 @@
         "果物",
         "指差し",
         "Gu"
-      ]
+      ],
+      "text_ja": "Gu"
     },
     {
       "description": {
@@ -518,6 +578,9 @@
         "love"
       ],
       "id": "24676",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "食卓で乾杯する"
       },
@@ -546,6 +609,9 @@
         "excitement"
       ],
       "id": "24677",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "星を背負って喜ぶ"
       },
@@ -573,6 +639,7 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "24678",
       "intent": [
         "thanks"
@@ -594,7 +661,8 @@
         "Thank You",
         "感謝",
         "笑顔"
-      ]
+      ],
+      "text_ja": "Thank You!"
     },
     {
       "description": {
@@ -658,6 +726,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "24681",
       "intent": [
         "farewell"
@@ -679,7 +748,8 @@
         "Bye Bye",
         "別れ",
         "手を上げる"
-      ]
+      ],
+      "text_ja": "Bye Bye"
     },
     {
       "description": {
@@ -717,6 +787,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "24683",
       "intent": [
         "ok"
@@ -738,7 +809,8 @@
         "OK",
         "肯定",
         "笑顔"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -804,6 +876,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "24686",
       "intent": [
         "encourage"
@@ -821,11 +894,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "Fight",
         "応援",
         "両手"
-      ]
+      ],
+      "text_ja": "Fight!!"
     },
     {
       "description": {
@@ -889,6 +966,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "24689",
       "intent": [
         "apology"
@@ -906,11 +984,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "Sorry",
         "謝罪",
         "お辞儀"
-      ]
+      ],
+      "text_ja": "Sorry"
     },
     {
       "description": {
@@ -921,6 +1003,10 @@
         "joy"
       ],
       "id": "24690",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "仲良く並ぶ"
       },
@@ -934,6 +1020,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "二人",
         "ハート",
@@ -948,6 +1037,7 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "24691",
       "name": {
         "ja": "ぐっすり眠る"
@@ -966,7 +1056,8 @@
         "睡眠",
         "Zzzz",
         "丸まる"
-      ]
+      ],
+      "text_ja": "Zzzz.."
     },
     {
       "description": {
@@ -1060,6 +1151,7 @@
         "confusion",
         "surprise"
       ],
+      "has_text": true,
       "id": "24695",
       "name": {
         "ja": "磁石に戸惑う"
@@ -1078,7 +1170,8 @@
         "磁石",
         "!?",
         "戸惑い"
-      ]
+      ],
+      "text_ja": "!?"
     },
     {
       "description": {
@@ -1089,6 +1182,9 @@
         "confusion"
       ],
       "id": "24696",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "大きなくちばしで立つ"
       },
@@ -1117,6 +1213,9 @@
         "tired"
       ],
       "id": "24697",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "青い姿でうずくまる"
       },

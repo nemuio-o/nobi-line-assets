@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・別れ・おやすみ・同意などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +21,9 @@
       "id": "644782190",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "キラキラとありがとうを伝える猫"
@@ -25,6 +38,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ありがとう",
         "感謝",
@@ -44,6 +60,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "花に囲まれてお辞儀する三毛猫"
       },
@@ -57,6 +77,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ありがとうございます",
         "花",
@@ -76,6 +99,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "いつもありがとうございますと微笑む猫"
       },
@@ -89,6 +115,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "いつもありがとう",
         "肉球",
@@ -104,9 +134,14 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "644782193",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ハートを抱えThank youと言う白猫"
@@ -121,12 +156,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ありがとう",
         "ハート",
         "白猫",
         "感謝"
-      ]
+      ],
+      "text_ja": "Thank you"
     },
     {
       "description": {
@@ -139,6 +178,10 @@
       "id": "644782194",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "太陽の下でおはようございますと言う猫"
@@ -153,6 +196,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "おはようございます",
         "挨拶",
@@ -171,6 +217,9 @@
       "id": "644782195",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "段ボール箱から顔を出す猫のこんにちは"
@@ -204,6 +253,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "三日月と夜空の前でこんばんはと言う猫"
       },
@@ -236,6 +289,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "毛布にくるまっておやすみなさいの猫"
       },
@@ -249,6 +305,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おやすみなさい",
         "毛布",
@@ -268,6 +327,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "敬礼して了解ですと答える三毛猫"
@@ -302,6 +364,10 @@
         "answer",
         "ok"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "星に囲まれてはーいと手を上げる猫"
       },
@@ -315,6 +381,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "はーい",
         "返事",
@@ -330,10 +399,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "644782200",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "OKの文字から覗く3匹の子猫"
@@ -353,7 +427,8 @@
         "了解",
         "3匹",
         "猫"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -363,10 +438,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "644782201",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "宝石に囲まれイイネとウインクする猫"
@@ -386,7 +465,8 @@
         "宝石",
         "ウインク",
         "猫"
-      ]
+      ],
+      "text_ja": "イイネ！"
     },
     {
       "description": {
@@ -401,6 +481,9 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "両手を合わせよろしくお願いしますと言う猫"
       },
@@ -414,6 +497,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "よろしくお願いします",
         "お願い",
@@ -434,6 +520,9 @@
         "thanks",
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "2匹並んでペコリとお辞儀する猫"
       },
@@ -447,6 +536,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ペコリ",
         "お辞儀",
@@ -463,6 +555,10 @@
         "calm"
       ],
       "id": "644782204",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "花に囲まれてにこっと笑う猫"
       },
@@ -476,6 +572,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "にこっ",
         "笑顔",
@@ -496,6 +595,10 @@
         "agree",
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハート付きでうんうんと頷く猫"
       },
@@ -509,6 +612,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うんうん",
         "頷く",
@@ -527,6 +633,9 @@
       "id": "644782206",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "赤いカップに入って労う白猫"
@@ -560,6 +669,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "温かいコーヒーを差し出す猫"
       },
@@ -573,6 +686,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "おつかれさまです",
         "コーヒー",
@@ -592,6 +708,9 @@
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ロボット掃除機に乗りいってきますの猫"
@@ -626,6 +745,9 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "手を振っていってらっしゃいと言う猫"
       },
@@ -655,6 +777,10 @@
         "excitement"
       ],
       "id": "644782210",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハート背景で楽しみにしてますと言う猫"
       },
@@ -668,6 +794,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "楽しみ",
         "ワクワク",
@@ -683,10 +812,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "644782211",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "紙吹雪の中でGoodと言うハチワレ猫"
@@ -701,12 +835,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "Good",
         "いいね",
         "称賛",
         "猫"
-      ]
+      ],
+      "text_ja": "Good!"
     },
     {
       "description": {
@@ -717,6 +855,9 @@
         "confusion"
       ],
       "id": "644782212",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "壁の陰からじーっと覗く猫"
       },
@@ -730,6 +871,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "じー",
         "覗く",
@@ -745,7 +889,12 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "644782213",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "お腹を鳴らしてぐうーとする茶トラ猫"
       },
@@ -764,7 +913,8 @@
         "ぐう",
         "空腹",
         "猫"
-      ]
+      ],
+      "text_ja": "ぐう〜"
     },
     {
       "description": {
@@ -775,6 +925,9 @@
         "joy"
       ],
       "id": "644782214",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "クッションの上でたよりになるーと言う猫"
       },
@@ -806,6 +959,9 @@
       "id": "644782215",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "パチパチと拍手を送るしま猫"
@@ -840,6 +996,10 @@
         "greeting",
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "花の看板と2匹の猫のHave a nice day"
       },
@@ -868,9 +1028,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "644782217",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "クッションでくつろぐ猫のステキな休日を"
@@ -885,12 +1049,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "休日",
         "リラックス",
         "クッション",
         "猫"
-      ]
+      ],
+      "text_ja": "ステキな休日を♡"
     },
     {
       "description": {
@@ -901,6 +1069,10 @@
         "excitement"
       ],
       "id": "644782218",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "音符とハートに囲まれて踊る猫"
       },
@@ -914,6 +1086,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ルンルン",
         "音符",
@@ -930,6 +1105,10 @@
         "joy"
       ],
       "id": "644782219",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "大きなハートを抱きしめる猫"
       },
@@ -943,6 +1122,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハート",
         "愛情",
@@ -962,6 +1144,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "花に囲まれておめでとうと祝う猫"
       },
@@ -975,6 +1161,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "おめでとう",
         "お祝い",
@@ -993,6 +1182,9 @@
       "id": "644782221",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "クラッカーを鳴らす猫のHappy Birthday"
@@ -1022,6 +1214,9 @@
         "surprise"
       ],
       "id": "644782222",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "びっくりマークに驚く猫"
       },
@@ -1051,6 +1246,9 @@
         "fear"
       ],
       "id": "644782223",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "汗を飛ばしてえええと焦る白猫"
       },
@@ -1080,6 +1278,9 @@
         "sadness"
       ],
       "id": "644782224",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "うつむいてため息をつくしま猫"
       },
@@ -1108,10 +1309,15 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "644782225",
       "intent": [
         "comfort",
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "風船を持ち元気になーれと励ます猫"
@@ -1126,12 +1332,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "元気になーれ",
         "風船",
         "励まし",
         "猫"
-      ]
+      ],
+      "text_ja": "元気になーれ"
     },
     {
       "description": {
@@ -1144,6 +1354,10 @@
       "id": "644782226",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "四つ葉のクローバーを持ちご無理なさらずの猫"
@@ -1177,6 +1391,11 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "お皿の前でお待ちしてますと待つ猫"
       },
@@ -1205,9 +1424,13 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "644782228",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "看板を持ち返信は大丈夫ですと気遣う2匹の猫"
@@ -1227,7 +1450,8 @@
         "気遣い",
         "2匹",
         "猫"
-      ]
+      ],
+      "text_ja": "返信は大丈夫です"
     },
     {
       "description": {
@@ -1237,9 +1461,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "644782229",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "星に囲まれBye Byeと手を振る猫"
@@ -1254,12 +1483,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "バイバイ",
         "またね",
         "星",
         "猫"
-      ]
+      ],
+      "text_ja": "Bye Bye"
     }
   ],
   "license": "CC0-1.0",

@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、慰め・気遣い・応援・あいさつなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +21,9 @@
       "id": "942593809",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "おはようございます（浮世絵風カード・朝日と鶴）"
@@ -25,6 +38,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "浮世絵風",
         "タロット",
@@ -46,6 +62,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "こんにちは（浮世絵風カード・太鼓橋と菖蒲）"
       },
@@ -59,6 +79,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "浮世絵風",
         "タロット",
@@ -74,9 +97,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "942593811",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "こんばんは（浮世絵風カード・夜の川辺と三日月）"
@@ -91,13 +118,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "浮世絵風",
         "タロット",
         "和風",
         "こんばんは",
         "夜景"
-      ]
+      ],
+      "text_ja": "こんばんは"
     },
     {
       "description": {
@@ -110,6 +141,10 @@
       "id": "942593812",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "おやすみなさい（浮世絵風カード・眠る女性）"
@@ -124,6 +159,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "浮世絵風",
         "タロット",
@@ -143,6 +181,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "ありがとうございます（浮世絵風カード・桜とお辞儀）"
       },
@@ -156,6 +198,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro"
+      ],
       "tags": [
         "浮世絵風",
         "タロット",
@@ -172,9 +218,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "942593814",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "お疲れさまです（浮世絵風カード・お茶と和菓子）"
@@ -189,6 +240,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro"
+      ],
       "tags": [
         "浮世絵風",
         "タロット",
@@ -196,7 +251,8 @@
         "お疲れ様",
         "お茶",
         "和菓子"
-      ]
+      ],
+      "text_ja": "お疲れさまです"
     },
     {
       "description": {
@@ -211,6 +267,10 @@
         "request",
         "greeting"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "よろしくお願いします（浮世絵風カード・正座する男性）"
       },
@@ -224,6 +284,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "浮世絵風",
         "タロット",
@@ -244,6 +307,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "承知しました（浮世絵風カード・夕日と着物女性）"
       },
@@ -257,6 +323,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro"
+      ],
       "tags": [
         "浮世絵風",
         "タロット",
@@ -272,9 +342,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "942593817",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "少々お待ちください（浮世絵風カード・砂時計）"
@@ -289,13 +364,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro"
+      ],
       "tags": [
         "浮世絵風",
         "タロット",
         "和風",
         "砂時計",
         "待って"
-      ]
+      ],
+      "text_ja": "少々お待ちください"
     },
     {
       "description": {
@@ -310,6 +390,9 @@
         "greeting",
         "apology"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "お待たせしました（浮世絵風カード・障子を開ける女性）"
       },
@@ -323,6 +406,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "浮世絵風",
         "タロット",
@@ -342,6 +428,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "申し訳ありません（浮世絵風カード・深く頭を下げる女性）"
       },
@@ -355,6 +444,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro"
+      ],
       "tags": [
         "浮世絵風",
         "タロット",
@@ -376,6 +469,10 @@
         "ok",
         "comfort"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "大丈夫です（浮世絵風カード・優しく微笑む女性）"
       },
@@ -389,6 +486,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "浮世絵風",
         "タロット",
@@ -409,6 +509,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "おめでとうございます（浮世絵風カード・二羽の鶴と朝日）"
       },
@@ -422,6 +525,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "浮世絵風",
         "タロット",
@@ -439,10 +545,15 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "942593822",
       "intent": [
         "farewell",
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "お気をつけて（浮世絵風カード・和傘の女性）"
@@ -457,13 +568,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "浮世絵風",
         "タロット",
         "和風",
         "和傘",
         "見送り"
-      ]
+      ],
+      "text_ja": "お気をつけて"
     },
     {
       "description": {
@@ -476,6 +591,10 @@
       "id": "942593823",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "お大事に（浮世絵風カード・椿と薬草茶）"
@@ -490,6 +609,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "浮世絵風",
         "タロット",
@@ -511,6 +633,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "またお会いしましょう（浮世絵風カード・夕暮れの橋）"
       },
@@ -524,6 +650,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "浮世絵風",
         "タロット",
@@ -540,9 +669,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "942593825",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "鑑定中です（浮世絵風カード・タロットを並べる占い師）"
@@ -557,13 +691,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "浮世絵風",
         "タロット",
         "占い",
         "鑑定中",
         "和風"
-      ]
+      ],
+      "text_ja": "鑑定中です"
     },
     {
       "description": {
@@ -578,6 +716,10 @@
         "greeting",
         "ok"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "ご予約承ります（浮世絵風カード・帳面を持つ女性）"
       },
@@ -591,6 +733,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "浮世絵風",
         "タロット",
@@ -611,6 +756,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ご予約ありがとうございます（浮世絵風カード・水引と手帳）"
       },
@@ -624,6 +772,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro"
+      ],
       "tags": [
         "浮世絵風",
         "タロット",
@@ -640,10 +792,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "942593828",
       "intent": [
         "greeting",
         "comfort"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ご相談ください（浮世絵風カード・灯籠と女性）"
@@ -658,13 +814,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "浮世絵風",
         "タロット",
         "占い",
         "相談",
         "和風"
-      ]
+      ],
+      "text_ja": "ご相談ください"
     },
     {
       "description": {
@@ -673,10 +833,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "942593829",
       "intent": [
         "comfort",
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "お話を伺います（浮世絵風カード・静かに傾聴する女性）"
@@ -691,13 +855,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "浮世絵風",
         "タロット",
         "占い",
         "相談",
         "傾聴"
-      ]
+      ],
+      "text_ja": "お話を伺います"
     },
     {
       "description": {
@@ -710,6 +878,9 @@
       "id": "942593830",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "準備が整いました（浮世絵風カード・並ぶタロットと蝋燭）"
@@ -724,6 +895,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "浮世絵風",
         "タロット",
@@ -740,9 +914,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "942593831",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "応援しています（浮世絵風カード・扇子を掲げる女性）"
@@ -757,13 +935,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "浮世絵風",
         "タロット",
         "応援",
         "扇子",
         "朝日"
-      ]
+      ],
+      "text_ja": "応援しています"
     },
     {
       "description": {
@@ -776,6 +958,10 @@
       "id": "942593832",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "またお待ちしています（浮世絵風カード・満月と手を振る女性）"
@@ -790,6 +976,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "浮世絵風",
         "タロット",
@@ -806,9 +995,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "942593833",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "良い兆しです（浮世絵風カード・白い鶴と朝日）"
@@ -823,13 +1016,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "浮世絵風",
         "タロット",
         "占い",
         "吉兆",
         "鶴"
-      ]
+      ],
+      "text_ja": "良い兆しです"
     },
     {
       "description": {
@@ -841,6 +1038,10 @@
       "id": "942593834",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "今は待つ時です（浮世絵風カード・月下で静座する女性）"
@@ -855,6 +1056,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "浮世絵風",
         "タロット",
@@ -872,6 +1076,10 @@
         "surprise"
       ],
       "id": "942593835",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "流れが変わります（浮世絵風カード・運命の輪と渓流）"
       },
@@ -885,6 +1093,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "浮世絵風",
         "タロット",
@@ -906,6 +1117,10 @@
         "encourage",
         "comfort"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "希望が見えてきます（浮世絵風カード・星と水を注ぐ女性）"
       },
@@ -919,6 +1134,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "浮世絵風",
         "タロット",
@@ -936,6 +1154,9 @@
         "joy"
       ],
       "id": "942593837",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ご縁がつながります（浮世絵風カード・赤い帯と橋）"
       },
@@ -949,6 +1170,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "浮世絵風",
         "タロット",
@@ -982,6 +1206,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "浮世絵風",
         "タロット",
@@ -1002,6 +1229,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "一歩踏み出しましょう（浮世絵風カード・飛び石を渡る旅人）"
       },
@@ -1015,6 +1245,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "浮世絵風",
         "タロット",
@@ -1031,6 +1264,9 @@
         "calm"
       ],
       "id": "942593840",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "慎重に進みましょう（浮世絵風カード・夜の竹林と石灯籠）"
       },
@@ -1044,6 +1280,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "浮世絵風",
         "タロット",
@@ -1065,6 +1304,9 @@
         "encourage",
         "comfort"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ご自身を信じてください（浮世絵風カード・鏡を持つ女性）"
       },
@@ -1078,6 +1320,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "浮世絵風",
         "タロット",
@@ -1111,6 +1356,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "浮世絵風",
         "タロット",
@@ -1131,6 +1379,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "ひと休みしましょう（浮世絵風カード・縁側でくつろぐ女性）"
       },
@@ -1144,6 +1396,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "浮世絵風",
         "タロット",
@@ -1163,6 +1418,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "手放しても大丈夫です（浮世絵風カード・川に流れる紅葉）"
       },
@@ -1176,6 +1434,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "浮世絵風",
         "タロット",
@@ -1196,6 +1457,10 @@
         "comfort",
         "encourage"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "答えは心の中にあります（浮世絵風カード・胸に手を当てる女性）"
       },
@@ -1209,6 +1474,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "浮世絵風",
         "タロット",
@@ -1225,9 +1493,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "942593846",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "道が開けます（浮世絵風カード・開かれた障子と朝日）"
@@ -1242,13 +1514,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "浮世絵風",
         "タロット",
         "占い",
         "道が開ける",
         "朝日"
-      ]
+      ],
+      "text_ja": "道が開けます"
     },
     {
       "description": {
@@ -1261,6 +1537,9 @@
       "id": "942593847",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "実りの時です（浮世絵風カード・稲穂と柿）"
@@ -1275,6 +1554,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "浮世絵風",
         "タロット",
@@ -1291,10 +1573,14 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "942593848",
       "intent": [
         "encourage",
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "日はまた昇ります（浮世絵風カード・荒波と朝日）"
@@ -1309,13 +1595,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "浮世絵風",
         "タロット",
         "占い",
         "朝日",
         "波"
-      ]
+      ],
+      "text_ja": "日はまた昇ります"
     }
   ],
   "license": "CC0-1.0",

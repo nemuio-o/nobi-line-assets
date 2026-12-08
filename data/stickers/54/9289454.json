@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、あいさつ・同意・了解・OKなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +20,9 @@
       "id": "239243190",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "笑顔で片手を上げて挨拶する手描き棒人間"
@@ -24,6 +37,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "手描き",
@@ -44,6 +61,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "親指を立ててグッドサインを出す棒人間"
       },
@@ -57,6 +77,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "手描き",
@@ -74,6 +98,9 @@
         "excitement"
       ],
       "id": "239243192",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "大の字になって高く飛び跳ねる棒人間"
       },
@@ -87,6 +114,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "手描き",
@@ -104,6 +135,9 @@
         "love"
       ],
       "id": "239243193",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "両手で頬をぷにっと押さえる棒人間"
       },
@@ -117,6 +151,11 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "手描き",
@@ -137,6 +176,11 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "ニワトリ姿で「おはようございます」と走る棒人間"
       },
@@ -150,6 +194,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "ニワトリ",
@@ -171,6 +218,10 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "青い布団で寝ながら「おやすみなさい」と眠る棒人間"
       },
@@ -184,6 +235,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "おやすみなさい",
@@ -203,6 +257,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "両手を振って「こんにちは」と挨拶する棒人間"
       },
@@ -216,6 +273,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "手描き",
@@ -236,6 +297,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "頭の上で大きな丸を作って「ありがとうございます」と感謝する棒人間"
       },
@@ -249,6 +314,11 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "手描き",
@@ -265,10 +335,15 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "239243198",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "緑の「茶」の湯呑みに入って「お疲れ様です」と労う棒人間"
@@ -283,13 +358,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "お茶",
         "お疲れ様です",
         "労い",
         "休憩"
-      ]
+      ],
+      "text_ja": "茶"
     },
     {
       "description": {
@@ -304,6 +384,9 @@
         "comfort",
         "farewell"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "穏やかな笑顔で「お疲れ様でした」と挨拶する棒人間"
       },
@@ -317,6 +400,11 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "手描き",
@@ -338,6 +426,9 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "目をキラキラさせて「よろしくお願いします」と踊る棒人間"
       },
@@ -351,6 +442,11 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "手描き",
@@ -371,6 +467,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "頭で逆立ちして「有難頂きます」とふらつく棒人間"
       },
@@ -384,6 +484,11 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "逆立ち",
@@ -404,6 +509,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "決めポーズで「お願いします」と頼む棒人間"
       },
@@ -417,6 +525,11 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "手描き",
@@ -438,6 +551,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "敬礼して「かしこまりました」と引き受ける棒人間"
       },
@@ -451,6 +567,11 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "手描き",
@@ -472,6 +593,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "頭の上で丸を作って「了解しました」と応じる棒人間"
       },
@@ -485,6 +609,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "手描き",
@@ -506,6 +634,9 @@
         "greeting",
         "thanks"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "頭の後ろをかいて「どうも お世話になります」と挨拶する棒人間"
       },
@@ -519,6 +650,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "お世話になります",
@@ -539,6 +674,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "軽やかに駆け出しながら「お先に失礼します」と帰る棒人間"
       },
@@ -552,6 +690,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "お先に失礼します",
@@ -573,6 +714,10 @@
         "greeting",
         "farewell"
       ],
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "片膝をついて「失礼します」とお辞儀する棒人間"
       },
@@ -586,6 +731,11 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "手描き",
@@ -607,6 +757,9 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "手を挙げて「いいと思います」と賛成する棒人間"
       },
@@ -620,6 +773,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "手描き",
@@ -639,6 +796,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "腕を組んで「なるほどですね」と納得する棒人間"
       },
@@ -652,6 +812,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "手描き",
@@ -673,6 +837,9 @@
         "greeting",
         "thanks"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「ペコッ」と軽く頭を下げる棒人間"
       },
@@ -686,6 +853,11 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "手描き",
@@ -703,6 +875,9 @@
         "surprise"
       ],
       "id": "239243211",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ブリッジのような姿勢で「プルッ プルッ」と耐える棒人間"
       },
@@ -716,6 +891,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "ブリッジ",
@@ -733,6 +912,10 @@
         "joy"
       ],
       "id": "239243212",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "大きなピンクのハートを掲げてスキップする棒人間"
       },
@@ -746,6 +929,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "ハート",
@@ -763,6 +950,9 @@
         "surprise"
       ],
       "id": "239243213",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「ピャー！！」と勢いよく走り出す棒人間"
       },
@@ -776,6 +966,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "走る",
@@ -796,6 +989,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "土下座して「申し訳ございません」と深く謝る棒人間"
       },
@@ -809,6 +1005,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "申し訳ございません",
@@ -829,6 +1029,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "残像を残して頷き「助かります」と感謝する棒人間"
       },
@@ -842,6 +1045,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "助かります",
@@ -859,6 +1066,9 @@
         "joy"
       ],
       "id": "239243216",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "封筒を掲げて「返信不要です」と伝える棒人間"
       },
@@ -872,6 +1082,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "返信不要です",
@@ -892,6 +1105,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "大きなOKサインを作って微笑む棒人間"
       },
@@ -905,6 +1121,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "OK",
@@ -925,6 +1144,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "90度に腰を曲げて「痛み入ります」と深く礼をする棒人間"
       },
@@ -938,6 +1160,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "痛み入ります",
@@ -958,6 +1184,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "後ろ手に組んで「失礼しました」と頭を下げる棒人間"
       },
@@ -971,6 +1200,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "失礼しました",
@@ -990,6 +1223,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "草原に座って蝶を眺め「少々お待ちください」と待つ棒人間"
       },
@@ -1003,6 +1239,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "少々お待ちください",
@@ -1022,6 +1262,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "壁から「チラッ」と覗いて「いかがでしょうか？」と尋ねる棒人間"
       },
@@ -1035,6 +1278,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "いかがでしょうか",
@@ -1056,6 +1303,9 @@
         "ok",
         "comfort"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "片足立ちのポーズで「大丈夫です」と応じる棒人間"
       },
@@ -1069,6 +1319,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "大丈夫です",
@@ -1090,6 +1344,9 @@
         "apology",
         "refuse"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「ガク ブルッ」と震えて「ご勘弁ください」と怯える棒人間"
       },
@@ -1103,6 +1360,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "ご勘弁ください",
@@ -1123,6 +1384,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "両手を上げて「検討します」と明るく答える棒人間"
       },
@@ -1136,6 +1400,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "検討します",
@@ -1153,6 +1421,10 @@
         "joy"
       ],
       "id": "239243225",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "目をハートにしてうっとり見上げる棒人間"
       },
@@ -1166,6 +1438,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "ハート",
@@ -1184,6 +1460,10 @@
         "excitement"
       ],
       "id": "239243226",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "胸から大きなハートが「ドクンッ」と飛び出す棒人間"
       },
@@ -1197,6 +1477,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "ドクン",
@@ -1214,6 +1498,9 @@
         "surprise"
       ],
       "id": "239243227",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "暗い縦線を背負って「ガーン」と肩を落とす棒人間"
       },
@@ -1227,6 +1514,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "ショック",
@@ -1244,6 +1534,9 @@
         "sadness"
       ],
       "id": "239243228",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "四つん這いでへたり込み魂が抜ける棒人間"
       },
@@ -1257,6 +1550,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "ぐったり",
@@ -1274,6 +1570,9 @@
         "fear"
       ],
       "id": "239243229",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "泣きながら頭を抱えて震える棒人間"
       },
@@ -1287,6 +1586,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "泣く",

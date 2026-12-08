@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、お祝い・あいさつ・同意などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -7,10 +17,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "262007062",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "OKと毛糸玉で遊ぶ白灰猫と黒猫"
@@ -30,7 +44,8 @@
         "和風",
         "OK",
         "毛糸"
-      ]
+      ],
+      "text_ja": "O"
     },
     {
       "description": {
@@ -40,10 +55,14 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "262007063",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "NOと青い毛糸玉に絡まる三毛猫"
@@ -63,7 +82,8 @@
         "三毛猫",
         "和風",
         "NO"
-      ]
+      ],
+      "text_ja": "O"
     },
     {
       "description": {
@@ -78,6 +98,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "了解です！と鳴く桜文鳥"
       },
@@ -91,6 +115,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "文鳥",
         "鳥",
@@ -110,6 +137,9 @@
       "intent": [
         "refuse",
         "no"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "いやですとリードで踏ん張る柴犬"
@@ -144,6 +174,10 @@
         "request",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "よろしくお願いしますと並ぶ赤柴と黒柴"
       },
@@ -177,6 +211,9 @@
         "thanks",
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ペコリと頭を下げる柴犬"
       },
@@ -190,6 +227,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "柴犬",
         "犬",
@@ -205,9 +245,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "262007068",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ありがとうございますと花に囲まれた柴犬"
@@ -222,12 +267,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "柴犬",
         "犬",
         "和風",
         "ありがとう"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -239,6 +289,9 @@
       "id": "262007069",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ごめんなさいーと汗をかいて伏せる柴犬"
@@ -271,6 +324,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "おはようございますと青空の下の柴犬"
       },
@@ -299,10 +356,15 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "262007071",
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "おやすみなさいと星空の下で眠る2匹の柴犬"
@@ -322,7 +384,8 @@
         "犬",
         "和風",
         "おやすみ"
-      ]
+      ],
+      "text_ja": "Zzz"
     },
     {
       "description": {
@@ -337,6 +400,10 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "お疲れさまと緑茶と白文鳥の餅菓子"
       },
@@ -350,6 +417,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "文鳥",
         "鳥",
@@ -366,9 +437,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "262007073",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "また明日と夕焼けを眺める2匹の猫"
@@ -388,7 +464,8 @@
         "和風",
         "夕焼け",
         "また明日"
-      ]
+      ],
+      "text_ja": "また明日"
     },
     {
       "description": {
@@ -401,6 +478,9 @@
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "良いですねと笑顔で伏せる柴犬"
@@ -431,6 +511,10 @@
         "excitement"
       ],
       "id": "262007075",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "わぁいと2つのおにぎりに喜ぶ柴犬"
       },
@@ -444,6 +528,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "柴犬",
         "犬",
@@ -459,9 +546,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "262007076",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ええやんええやんと毛づくろいする三毛猫"
@@ -476,12 +568,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "猫",
         "三毛猫",
         "和風",
         "ええやん"
-      ]
+      ],
+      "text_ja": "ええやん ええやん"
     },
     {
       "description": {
@@ -494,6 +590,9 @@
       "id": "262007077",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "その調子！と応援する白柴と赤柴"
@@ -526,6 +625,9 @@
       "id": "262007078",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "よくがんばりましたの丸ハンコと黒柴"
@@ -560,6 +662,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "たいへんよくできましたの丸ハンコと赤柴"
       },
@@ -588,9 +693,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "262007080",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "祝とのし紙の前で寝転ぶ三毛猫"
@@ -610,7 +719,8 @@
         "三毛猫",
         "和風",
         "お祝い"
-      ]
+      ],
+      "text_ja": "祝"
     },
     {
       "description": {
@@ -623,6 +733,9 @@
       "id": "262007081",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "おめでとうございますと招き猫の2匹"
@@ -655,6 +768,9 @@
       "id": "262007082",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "めでたやと熊手に集まる犬猫たち"
@@ -689,6 +805,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "待ってますとごはん皿の前でお座りする2匹の柴犬"
       },
@@ -720,6 +840,9 @@
       "id": "262007084",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "至急！と全力疾走する黒猫と灰猫"
@@ -754,6 +877,9 @@
         "refuse",
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "手が離せませんとじゃれ合う2匹の猫"
       },
@@ -785,6 +911,9 @@
       "id": "262007086",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "許してーやと破れた障子から覗く三毛猫"
@@ -819,6 +948,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "どーもと立って挨拶するチワワ"
       },
@@ -850,6 +982,9 @@
       "id": "262007088",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "なぁに？と柴犬に顔を寄せられる茶トラ猫"
@@ -883,6 +1018,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ちょっときいてと壁をカリカリする黒猫"
       },
@@ -915,6 +1053,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "どうです？と並ぶ桜文鳥と白文鳥"
       },
@@ -928,6 +1070,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "文鳥",
         "鳥",
@@ -946,6 +1091,9 @@
       "id": "262007091",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "考え中う〜ん…と伏せる黒柴"
@@ -976,6 +1124,9 @@
         "excitement"
       ],
       "id": "262007092",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "！と閃いて顔を出す黒柴"
       },
@@ -1006,6 +1157,9 @@
       "id": "262007093",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "？と首を傾げて伏せる柴犬"
@@ -1038,6 +1192,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "疑問符に囲まれる桜文鳥と白文鳥"
       },
@@ -1051,6 +1209,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "文鳥",
         "鳥",
@@ -1067,6 +1228,9 @@
         "joy"
       ],
       "id": "262007095",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ちらっと猫の間から覗く茶猫"
       },
@@ -1095,6 +1259,9 @@
         "calm"
       ],
       "id": "262007096",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "じっと伏せて見つめる黒柴"
       },
@@ -1123,6 +1290,9 @@
         "tired"
       ],
       "id": "262007097",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "もうくたくたです…と丸まって寝る柴犬"
       },
@@ -1157,6 +1327,9 @@
         "comfort",
         "ok"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ネコの手かしますと並ぶ灰猫と黒猫"
       },
@@ -1186,6 +1359,11 @@
         "calm"
       ],
       "id": "262007099",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "音符を浮かべてさえずる2羽のセキセイインコ"
       },
@@ -1216,6 +1394,11 @@
         "joy"
       ],
       "id": "262007100",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "ハートを渡し合う桜文鳥と白文鳥"
       },
@@ -1229,6 +1412,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "文鳥",
         "鳥",
@@ -1246,6 +1432,10 @@
         "excitement"
       ],
       "id": "262007101",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "キラキラの中を仲良く飛ぶ桜文鳥と白文鳥"
       },
@@ -1259,6 +1449,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "文鳥",
         "鳥",

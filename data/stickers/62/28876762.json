@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・同意・別れ・おやすみなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,10 +19,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "731468649",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "しっぽをくるんと立てる黒猫のOK"
@@ -26,6 +41,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "黒猫",
         "ネコ",
@@ -33,7 +51,8 @@
         "了解",
         "返事",
         "ゆるい"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -47,6 +66,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "振り向いて頷く黒猫のわかったニャ"
@@ -78,9 +100,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "731468651",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ぴょんと跳ねる黒猫のありがとう"
@@ -102,7 +128,8 @@
         "感謝",
         "ジャンプ",
         "嬉しい"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -115,6 +142,10 @@
       "id": "731468652",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "大きく伸びをする黒猫のおはよう"
@@ -146,9 +177,14 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "731468653",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "丸くなって眠る黒猫のおやすみ"
@@ -170,7 +206,8 @@
         "睡眠",
         "夜",
         "星"
-      ]
+      ],
+      "text_ja": "Zzz"
     },
     {
       "description": {
@@ -183,6 +220,9 @@
       "id": "731468654",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "お座りして見つめる黒猫のこんにちは"
@@ -197,6 +237,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "黒猫",
         "ネコ",
@@ -216,6 +259,10 @@
       "id": "731468655",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "三日月を見上げる黒猫のこんばんは"
@@ -247,9 +294,15 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "731468656",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "湯呑みを差し出す黒猫のおつかれさま"
@@ -271,7 +324,8 @@
         "労い",
         "お茶",
         "優しい"
-      ]
+      ],
+      "text_ja": "おつかれさま"
     },
     {
       "description": {
@@ -281,10 +335,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "731468657",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "少し首を傾げて座る黒猫のよろしく"
@@ -306,7 +364,8 @@
         "挨拶",
         "お願い",
         "お座り"
-      ]
+      ],
+      "text_ja": "よろしく"
     },
     {
       "description": {
@@ -316,9 +375,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "731468658",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "共感して立ち止まる黒猫のそれなー"
@@ -340,7 +403,8 @@
         "共感",
         "相槌",
         "同意"
-      ]
+      ],
+      "text_ja": "それなー"
     },
     {
       "description": {
@@ -356,6 +420,9 @@
         "thanks",
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "頭を低く下げる黒猫のペコリ"
       },
@@ -369,6 +436,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "黒猫",
         "ネコ",
@@ -390,6 +460,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "キラキラと感心する黒猫のいいかも"
       },
@@ -403,6 +476,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "黒猫",
         "ネコ",
@@ -421,6 +497,10 @@
         "excitement"
       ],
       "id": "731468661",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "音符を浮かべてスキップする黒猫"
       },
@@ -454,6 +534,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "頭上にはてなを浮かべて座る黒猫"
       },
@@ -485,6 +568,9 @@
         "confusion"
       ],
       "id": "731468663",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "どアップで見つめる黒猫のじっ…"
       },
@@ -514,9 +600,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "731468664",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "小さく縮こまって謝る黒猫のごめん"
@@ -531,6 +621,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "黒猫",
         "ネコ",
@@ -538,7 +631,8 @@
         "謝罪",
         "反省",
         "小さい"
-      ]
+      ],
+      "text_ja": "ごめん"
     },
     {
       "description": {
@@ -549,6 +643,10 @@
         "confusion"
       ],
       "id": "731468665",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "布団の中で目が冴える黒猫の眠れない"
       },
@@ -580,6 +678,10 @@
         "calm"
       ],
       "id": "731468666",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "布団で目を閉じる黒猫のウトウト…"
       },
@@ -611,6 +713,11 @@
         "sadness"
       ],
       "id": "731468667",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "空の食器の前で待つ黒猫のおなかすいたなー"
       },
@@ -640,7 +747,11 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "731468668",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぺたんと寝そべる黒猫のにゃにもやる気にゃい"
       },
@@ -654,6 +765,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "黒猫",
         "ネコ",
@@ -661,7 +775,8 @@
         "脱力",
         "ぐったり",
         "猫語"
-      ]
+      ],
+      "text_ja": "にゃにもやる気にゃい"
     },
     {
       "description": {
@@ -671,10 +786,14 @@
         "disgust",
         "tired"
       ],
+      "has_text": true,
       "id": "731468669",
       "intent": [
         "refuse",
         "no"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ジト目で渋る黒猫のやだなー"
@@ -696,7 +815,8 @@
         "嫌",
         "ジト目",
         "拒否"
-      ]
+      ],
+      "text_ja": "やだなー"
     },
     {
       "description": {
@@ -707,6 +827,10 @@
         "joy"
       ],
       "id": "731468670",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "目を輝かせる黒猫の気になるニャ…"
       },
@@ -720,6 +844,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "黒猫",
         "ネコ",
@@ -738,6 +865,9 @@
         "fear"
       ],
       "id": "731468671",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "飛び上がって驚く黒猫のビクッ"
       },
@@ -769,6 +899,9 @@
         "confusion"
       ],
       "id": "731468672",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "呆れた半目の黒猫のえー"
       },
@@ -799,7 +932,11 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "731468673",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "壁の陰から覗き見る黒猫のチラッ"
       },
@@ -813,6 +950,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "黒猫",
         "ネコ",
@@ -820,7 +960,8 @@
         "覗く",
         "様子見",
         "かわいい"
-      ]
+      ],
+      "text_ja": "チラッ"
     },
     {
       "description": {
@@ -831,6 +972,9 @@
         "tired"
       ],
       "id": "731468674",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "真っ白に燃え尽きた黒猫のちーん"
       },
@@ -844,6 +988,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "黒猫",
         "ネコ",
@@ -862,6 +1009,9 @@
         "calm"
       ],
       "id": "731468675",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "無言で立ち尽くす黒猫の三点リーダー"
       },
@@ -875,6 +1025,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "黒猫",
         "ネコ",
@@ -892,7 +1045,11 @@
         "fear",
         "surprise"
       ],
+      "has_text": false,
       "id": "731468676",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "冷や汗を流して動揺する黒猫"
       },
@@ -923,6 +1080,9 @@
         "anger"
       ],
       "id": "731468677",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "毛を逆立てて威嚇する怒りの黒猫"
       },
@@ -954,6 +1114,10 @@
         "joy"
       ],
       "id": "731468678",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "しっぽをハートにして微笑む黒猫"
       },
@@ -984,6 +1148,9 @@
         "tired"
       ],
       "id": "731468679",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぐったり倒れ込む黒猫のつかれたニャー"
       },
@@ -1015,6 +1182,10 @@
         "calm"
       ],
       "id": "731468680",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "花に囲まれて微笑む黒猫のにこっ"
       },
@@ -1046,6 +1217,9 @@
         "confusion"
       ],
       "id": "731468681",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "しっぽを振って落ち着かない黒猫のそわそわ"
       },
@@ -1059,6 +1233,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "黒猫",
         "ネコ",
@@ -1077,6 +1254,9 @@
         "joy"
       ],
       "id": "731468682",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "仰向けで転がる黒猫のゴロゴロ"
       },
@@ -1107,7 +1287,11 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "731468683",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "大きく息を吐く黒猫のはぁ〜"
       },
@@ -1128,7 +1312,8 @@
         "はぁ",
         "疲れ",
         "脱力"
-      ]
+      ],
+      "text_ja": "はぁ〜"
     },
     {
       "description": {
@@ -1137,7 +1322,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "731468684",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "涙をこぼして丸まる黒猫のしくしく"
       },
@@ -1158,7 +1347,8 @@
         "泣く",
         "涙",
         "悲しい"
-      ]
+      ],
+      "text_ja": "しくしく"
     },
     {
       "description": {
@@ -1171,6 +1361,9 @@
       "id": "731468685",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "前足を振る黒猫のばいばーい"
@@ -1202,6 +1395,9 @@
         "sadness"
       ],
       "id": "731468686",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "うつむいて落ち込む黒猫のしゅん…"
       },
@@ -1232,7 +1428,11 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "731468687",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "蝶々を眺める黒猫のぼーー"
       },
@@ -1253,7 +1453,8 @@
         "蝶々",
         "のんびり",
         "脱力"
-      ]
+      ],
+      "text_ja": "ぼーー"
     },
     {
       "description": {
@@ -1264,6 +1465,9 @@
         "excitement"
       ],
       "id": "731468688",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "目を輝かせて見つめる黒猫のキラキラ"
       },
@@ -1277,6 +1481,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "黒猫",
         "ネコ",

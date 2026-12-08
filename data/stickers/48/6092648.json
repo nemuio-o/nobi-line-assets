@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、返答・断り・同意などのやり取りに使えるユーモア・ノリの良い表現のスタンプセット（全40種）。"
+    },
+    "tone": "playful"
+  },
   "items": [
     {
       "description": {
@@ -7,9 +18,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "134135414",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "おはよう"
@@ -24,13 +39,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "おはよう",
         "挨拶",
         "ウサギ",
         "無表情",
         "ピンク"
-      ]
+      ],
+      "text_ja": "おはよう"
     },
     {
       "description": {
@@ -40,9 +60,13 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "134135415",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "おやすみ"
@@ -57,13 +81,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "おやすみ",
         "挨拶",
         "ウサギ",
         "無表情",
         "ピンク"
-      ]
+      ],
+      "text_ja": "おやすみ"
     },
     {
       "description": {
@@ -75,6 +104,9 @@
       "id": "134135416",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "Good Afternoon"
@@ -89,6 +121,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "こんにちは",
         "英語",
@@ -104,10 +139,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "134135417",
       "intent": [
         "greeting",
         "question"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "ご機嫌いかが？"
@@ -122,13 +162,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "ご機嫌いかが",
         "挨拶",
         "ウサギ",
         "女子トーク",
         "ピンク"
-      ]
+      ],
+      "text_ja": "ご機嫌いかが？"
     },
     {
       "description": {
@@ -141,6 +186,11 @@
       "id": "134135418",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "food"
       ],
       "name": {
         "ja": "お茶でもどう？"
@@ -155,6 +205,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "お茶",
         "ティータイム",
@@ -171,10 +224,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "134135419",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "華麗に OK"
@@ -189,13 +246,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "OK",
         "了解",
         "華麗",
         "ウサギ",
         "ピンク"
-      ]
+      ],
+      "text_ja": "華麗に OK"
     },
     {
       "description": {
@@ -205,10 +267,14 @@
         "calm",
         "disgust"
       ],
+      "has_text": true,
       "id": "134135420",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "劇的に NG"
@@ -223,13 +289,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "NG",
         "拒否",
         "ダメ",
         "ウサギ",
         "ピンク"
-      ]
+      ],
+      "text_ja": "劇的に NG"
     },
     {
       "description": {
@@ -238,9 +309,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "134135421",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ちょい待ち"
@@ -255,13 +330,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "ちょい待ち",
         "待って",
         "ウサギ",
         "無表情",
         "ピンク"
-      ]
+      ],
+      "text_ja": "ちょい待ち"
     },
     {
       "description": {
@@ -271,9 +351,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "134135422",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "また連絡するね"
@@ -288,13 +373,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "また連絡するね",
         "バイバイ",
         "ハート",
         "ウサギ",
         "ピンク"
-      ]
+      ],
+      "text_ja": "また連絡するね"
     },
     {
       "description": {
@@ -307,6 +396,9 @@
       "id": "134135423",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ごめんよう"
@@ -321,6 +413,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ごめん",
         "謝罪",
@@ -337,9 +432,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "134135424",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "わかる"
@@ -354,13 +454,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わかる",
         "共感",
         "同意",
         "ウサギ",
         "女子トーク"
-      ]
+      ],
+      "text_ja": "わかる"
     },
     {
       "description": {
@@ -373,6 +477,10 @@
       "id": "134135425",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "まさにそれ"
@@ -387,6 +495,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "まさにそれ",
         "それな",
@@ -403,9 +514,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "134135426",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "おめでとう"
@@ -420,13 +536,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おめでとう",
         "お祝い",
         "ハート",
         "ウサギ",
         "ピンク"
-      ]
+      ],
+      "text_ja": "おめでとう"
     },
     {
       "description": {
@@ -436,9 +556,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "134135427",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "…嬉しい♡"
@@ -453,13 +578,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "嬉しい",
         "照れ",
         "ハート",
         "ウサギ",
         "内心"
-      ]
+      ],
+      "text_ja": "…嬉しい"
     },
     {
       "description": {
@@ -469,9 +599,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "134135428",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "幸せってこういうこと"
@@ -486,13 +621,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "幸せ",
         "ハート",
         "ウサギ",
         "ほっこり",
         "ピンク"
-      ]
+      ],
+      "text_ja": "幸せって こういうこと"
     },
     {
       "description": {
@@ -505,6 +644,10 @@
       "id": "134135429",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "くっ悔しいぃぃぃいいい"
@@ -519,6 +662,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "悔しい",
         "くそっ",
@@ -539,6 +685,9 @@
         "refuse",
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "私、怒ってる"
       },
@@ -552,6 +701,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "怒ってる",
         "おこ",
@@ -567,9 +720,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "134135431",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "泣きたい"
@@ -584,13 +741,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "泣きたい",
         "悲しい",
         "つらい",
         "ウサギ",
         "ピンク"
-      ]
+      ],
+      "text_ja": "泣きたい"
     },
     {
       "description": {
@@ -605,6 +767,10 @@
         "question",
         "refuse"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "どの口が言ってる？"
       },
@@ -618,6 +784,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "どの口が言ってる",
         "ツッコミ",
@@ -634,9 +804,14 @@
         "surprise",
         "sadness"
       ],
+      "has_text": true,
       "id": "134135433",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "がーん"
@@ -651,13 +826,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "がーん",
         "ショック",
         "驚き",
         "ウサギ",
         "落ち込み"
-      ]
+      ],
+      "text_ja": "がーん"
     },
     {
       "description": {
@@ -667,9 +846,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "134135434",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "いよっしゃあああ"
@@ -684,13 +867,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "よっしゃ",
         "歓喜",
         "やったー",
         "ウサギ",
         "内心"
-      ]
+      ],
+      "text_ja": "いよっしゃああああああああああああ"
     },
     {
       "description": {
@@ -699,10 +886,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "134135435",
       "intent": [
         "greeting",
         "question"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "話変わるけど"
@@ -717,13 +909,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "話変わるけど",
         "話題転換",
         "女子トーク",
         "ウサギ",
         "雑談"
-      ]
+      ],
+      "text_ja": "話変わるけど"
     },
     {
       "description": {
@@ -736,6 +933,10 @@
       "id": "134135436",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "ちょいと聞いてくれ"
@@ -750,6 +951,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "聞いて",
         "相談",
@@ -765,9 +969,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "134135437",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "っていう報告。"
@@ -782,13 +991,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "報告",
         "近況",
         "女子トーク",
         "ウサギ",
         "オチ"
-      ]
+      ],
+      "text_ja": "っていう報告。"
     },
     {
       "description": {
@@ -801,6 +1015,10 @@
       "id": "134135438",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "ときめいたわ"
@@ -815,6 +1033,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "ときめき",
         "キュン",
@@ -836,6 +1058,10 @@
         "refuse",
         "answer"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "ときめかない"
       },
@@ -849,6 +1075,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "ときめかない",
         "微妙",
@@ -869,6 +1099,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "好きなのかもしれない"
       },
@@ -882,6 +1116,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "好き",
         "恋心",
@@ -898,10 +1135,16 @@
         "calm",
         "disgust"
       ],
+      "has_text": true,
       "id": "134135441",
       "intent": [
         "refuse",
         "no"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "次は無いな"
@@ -916,13 +1159,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "次はない",
         "お断り",
         "恋愛",
         "ウサギ",
         "女子トーク"
-      ]
+      ],
+      "text_ja": "次は 無いな"
     },
     {
       "description": {
@@ -937,6 +1185,10 @@
         "no",
         "refuse"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "うん…そういうことじゃない"
       },
@@ -950,6 +1202,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "そういうことじゃない",
         "微妙",
@@ -966,9 +1222,14 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "134135443",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "いい人なんだけどねえ"
@@ -983,13 +1244,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "いい人",
         "恋愛",
         "女子トーク",
         "ウサギ",
         "微妙"
-      ]
+      ],
+      "text_ja": "いい人 なんだけどねえ"
     },
     {
       "description": {
@@ -999,9 +1265,15 @@
         "sadness",
         "love"
       ],
+      "has_text": true,
       "id": "134135444",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
       ],
       "name": {
         "ja": "シンプルに好きな人が欲しい"
@@ -1016,13 +1288,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "minimal"
+      ],
       "tags": [
         "好きな人",
         "恋愛",
         "本音",
         "ウサギ",
         "女子トーク"
-      ]
+      ],
+      "text_ja": "シンプルに 好きな人が欲しい"
     },
     {
       "description": {
@@ -1037,6 +1314,10 @@
         "refuse",
         "answer"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "それ以前の問題"
       },
@@ -1050,6 +1331,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "それ以前の問題",
         "ツッコミ",
@@ -1071,6 +1356,9 @@
         "refuse",
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "お肌に悪いわ"
       },
@@ -1084,6 +1372,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "美容",
         "スキンケア",
@@ -1104,6 +1396,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "痩せたい 嘘じゃないよ"
       },
@@ -1117,6 +1413,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "ダイエット",
         "痩せたい",
@@ -1138,6 +1438,9 @@
         "encourage",
         "celebrate"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "低☆糖☆質 偉いぞ"
       },
@@ -1151,6 +1454,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "低糖質",
         "ダイエット",
@@ -1167,9 +1473,14 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "134135449",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "女の子 Week"
@@ -1184,13 +1495,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "女の子",
         "体調",
         "女子トーク",
         "ウサギ",
         "ピンク"
-      ]
+      ],
+      "text_ja": "女の子"
     },
     {
       "description": {
@@ -1202,6 +1518,11 @@
       "id": "134135450",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
       ],
       "name": {
         "ja": "って占いが言ってた"
@@ -1216,6 +1537,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "占い",
         "本",
@@ -1237,6 +1561,11 @@
         "answer",
         "encourage"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "って美人は皆そう言う"
       },
@@ -1250,6 +1579,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "美人",
         "褒める",
@@ -1266,10 +1598,16 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "134135452",
       "intent": [
         "celebrate",
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "text_only"
       ],
       "name": {
         "ja": "遂に私達の時代がきた"
@@ -1284,13 +1622,19 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal",
+        "retro"
+      ],
       "tags": [
         "時代がきた",
         "盛り上がり",
         "女子トーク",
         "ウサギ",
         "ピンク"
-      ]
+      ],
+      "text_ja": "遂に 私達の 時代がきた"
     },
     {
       "description": {
@@ -1300,10 +1644,15 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "134135453",
       "intent": [
         "agree",
         "request"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "私達の仲じゃないか"
@@ -1318,13 +1667,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "友達",
         "親友",
         "仲良し",
         "ウサギ",
         "女子トーク"
-      ]
+      ],
+      "text_ja": "仲じゃないか"
     }
   ],
   "license": "CC0-1.0",

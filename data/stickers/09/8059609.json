@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、同意・あいさつ・了解・OKなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -118,6 +129,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "洗濯バサミ",
         "蝶ネクタイ",
@@ -134,6 +148,9 @@
         "gratitude"
       ],
       "id": "199375202",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "響いた〜と涙目でハートを飛ばすキャラ"
       },
@@ -164,6 +181,9 @@
         "joy"
       ],
       "id": "199375203",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "刺さった〜とハートに矢が刺さるキャラ"
       },
@@ -210,6 +230,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "洗濯バサミ",
         "蝶ネクタイ",
@@ -315,6 +338,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "199375208",
       "intent": [
         "ok",
@@ -339,7 +363,8 @@
         "了解",
         "旗",
         "全力"
-      ]
+      ],
+      "text_ja": "了解！"
     },
     {
       "description": {
@@ -366,6 +391,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "洗濯バサミ",
         "蝶ネクタイ",
@@ -418,6 +446,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "聴いてるよ〜とヘッドホンを着けるキャラ"
       },
@@ -448,6 +479,9 @@
         "joy"
       ],
       "id": "199375212",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "効いてるよ〜とマッサージを受けるキャラ"
       },
@@ -575,6 +609,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "欲ない？と雲の上の仙人になるキャラ"
       },
@@ -602,6 +640,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "199375217",
       "name": {
         "ja": "ぷっと吹き出して笑う蝶ネクタイキャラ"
@@ -621,7 +660,8 @@
         "蝶ネクタイ",
         "笑い",
         "ぷっ"
-      ]
+      ],
+      "text_ja": "ぷっ"
     },
     {
       "description": {
@@ -648,6 +688,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "洗濯バサミ",
         "蝶ネクタイ",
@@ -665,6 +708,9 @@
         "joy"
       ],
       "id": "199375219",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "かわいい！とハートを飛ばすキャラ"
       },
@@ -678,6 +724,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "洗濯バサミ",
         "蝶ネクタイ",
@@ -696,6 +745,9 @@
       "intent": [
         "encourage",
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "勉強の時間じゃぞ〜と先生風のキャラ"
@@ -741,6 +793,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "洗濯バサミ",
         "蝶ネクタイ",
@@ -785,6 +840,9 @@
         "calm"
       ],
       "id": "199375223",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "俯瞰してとマントで空を飛ぶキャラ"
       },
@@ -846,6 +904,9 @@
       "id": "199375225",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "やったね！とウィンクする蝶ネクタイキャラ"
@@ -927,6 +988,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "洗濯バサミ",
         "蝶ネクタイ",
@@ -946,6 +1010,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "もう一旗揚げてきますと2本の旗を持つキャラ"
       },
@@ -959,6 +1026,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "洗濯バサミ",
         "蝶ネクタイ",
@@ -974,6 +1044,7 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "199375229",
       "intent": [
         "question"
@@ -996,7 +1067,8 @@
         "蝶ネクタイ",
         "驚き",
         "えっ"
-      ]
+      ],
+      "text_ja": "えっ"
     },
     {
       "description": {
@@ -1024,6 +1096,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "洗濯バサミ",
         "蝶ネクタイ",
@@ -1043,6 +1118,9 @@
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "おやすみと水玉布団で眠るキャラ"
@@ -1203,6 +1281,7 @@
         "surprise",
         "confusion"
       ],
+      "has_text": false,
       "id": "199375236",
       "name": {
         "ja": "口をへの字にして驚く蝶ネクタイキャラ"
@@ -1232,6 +1311,7 @@
         "joy",
         "calm"
       ],
+      "has_text": false,
       "id": "199375237",
       "name": {
         "ja": "にっこり微笑んで見守る蝶ネクタイキャラ"

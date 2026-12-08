@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、慰め・気遣い・あいさつ・同意などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +18,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "194368422",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "青い絵具で書かれたおはよう〜のパレット"
@@ -25,13 +39,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "パレット",
         "絵具",
         "おはよう",
         "挨拶",
         "絵画"
-      ]
+      ],
+      "text_ja": "おはよう〜"
     },
     {
       "description": {
@@ -41,9 +59,13 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "194368423",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "黄色い星とオレンジ文字のおやすみなさいパレット"
@@ -64,7 +86,8 @@
         "おやすみなさい",
         "挨拶",
         "星"
-      ]
+      ],
+      "text_ja": "おやすみなさい"
     },
     {
       "description": {
@@ -74,9 +97,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "194368424",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "ハート付きでこんばんはと書かれたパレット"
@@ -91,13 +119,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パレット",
         "絵具",
         "こんばんは",
         "挨拶",
         "ハート"
-      ]
+      ],
+      "text_ja": "こんばんは"
     },
     {
       "description": {
@@ -107,9 +139,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "194368425",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "オレンジ色の文字でこんにちはと書かれたパレット"
@@ -130,7 +166,8 @@
         "こんにちは",
         "挨拶",
         "絵画"
-      ]
+      ],
+      "text_ja": "こんにちは"
     },
     {
       "description": {
@@ -140,10 +177,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "194368426",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "マグカップ付きでお疲れさまと書かれたパレット"
@@ -158,13 +199,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パレット",
         "絵具",
         "お疲れさま",
         "労い",
         "マグカップ"
-      ]
+      ],
+      "text_ja": "お疲れさま"
     },
     {
       "description": {
@@ -174,9 +219,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "194368427",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "青い文字で行ってらっしゃいと書かれたパレット"
@@ -191,13 +241,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パレット",
         "絵具",
         "行ってらっしゃい",
         "見送り",
         "ハート"
-      ]
+      ],
+      "text_ja": "行ってらっしゃい"
     },
     {
       "description": {
@@ -207,9 +261,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "194368428",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "オレンジの文字でおじゃましますと書かれたパレット"
@@ -230,7 +288,8 @@
         "おじゃまします",
         "挨拶",
         "絵画"
-      ]
+      ],
+      "text_ja": "おじゃまします"
     },
     {
       "description": {
@@ -240,9 +299,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "194368429",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "赤い文字とハートでありがとうと書かれたパレット"
@@ -257,13 +321,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パレット",
         "絵具",
         "ありがとう",
         "感謝",
         "ハート"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -273,9 +341,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "194368430",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "オレンジ文字でありがとうございますのパレット"
@@ -290,13 +362,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "パレット",
         "絵具",
         "ありがとうございます",
         "感謝",
         "敬語"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -306,9 +383,14 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "194368431",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "赤い文字でいつもありがとうございますのパレット"
@@ -323,13 +405,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "パレット",
         "絵具",
         "いつもありがとうございます",
         "感謝",
         "ハート"
-      ]
+      ],
+      "text_ja": "いつもありがとうございます"
     },
     {
       "description": {
@@ -339,10 +426,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "194368432",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "緑の文字で宜しくお願いしますと書かれたパレット"
@@ -357,13 +448,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "パレット",
         "絵具",
         "宜しくお願いします",
         "挨拶",
         "敬語"
-      ]
+      ],
+      "text_ja": "宜しくお願いします"
     },
     {
       "description": {
@@ -373,10 +468,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "194368433",
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "nature",
+        "text_only"
       ],
       "name": {
         "ja": "黄色い大きな文字ではーい！と書かれたパレット"
@@ -397,7 +497,8 @@
         "はーい",
         "返事",
         "元気"
-      ]
+      ],
+      "text_ja": "はーい！"
     },
     {
       "description": {
@@ -407,10 +508,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "194368434",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "nature",
+        "text_only"
       ],
       "name": {
         "ja": "深緑の大きな文字でYesと書かれたパレット"
@@ -431,7 +537,8 @@
         "Yes",
         "肯定",
         "返事"
-      ]
+      ],
+      "text_ja": "Yes"
     },
     {
       "description": {
@@ -441,10 +548,15 @@
         "calm",
         "anger"
       ],
+      "has_text": true,
       "id": "194368435",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "nature",
+        "text_only"
       ],
       "name": {
         "ja": "赤い大きな文字でNoと書かれたパレット"
@@ -465,7 +577,8 @@
         "No",
         "否定",
         "断り"
-      ]
+      ],
+      "text_ja": "No"
     },
     {
       "description": {
@@ -474,10 +587,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "194368436",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "nature",
+        "text_only"
       ],
       "name": {
         "ja": "黄緑の大きな文字でOKと書かれたパレット"
@@ -498,7 +616,8 @@
         "OK",
         "了解",
         "承諾"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -508,10 +627,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "194368437",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "赤いハートと文字で了解ですと書かれたパレット"
@@ -532,7 +655,8 @@
         "了解です",
         "承諾",
         "ハート"
-      ]
+      ],
+      "text_ja": "了解です"
     },
     {
       "description": {
@@ -542,10 +666,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "194368438",
       "intent": [
         "agree",
         "comfort"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ハートと黄色い文字でわかるわかると書かれたパレット"
@@ -560,13 +688,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パレット",
         "絵具",
         "わかるわかる",
         "共感",
         "ハート"
-      ]
+      ],
+      "text_ja": "わかるわかる"
     },
     {
       "description": {
@@ -576,9 +708,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "194368439",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "黄緑の文字でどういたしましてと書かれたパレット"
@@ -593,13 +729,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "パレット",
         "絵具",
         "どういたしまして",
         "丁寧",
         "絵画"
-      ]
+      ],
+      "text_ja": "どういたしまして"
     },
     {
       "description": {
@@ -608,9 +748,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "194368440",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "青い文字と汗マークでごめんなさいのパレット"
@@ -631,7 +775,8 @@
         "ごめんなさい",
         "謝罪",
         "汗"
-      ]
+      ],
+      "text_ja": "ごめんなさい"
     },
     {
       "description": {
@@ -641,9 +786,14 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "194368441",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "茶色の文字とハートでお大事に！と書かれたパレット"
@@ -658,13 +808,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パレット",
         "絵具",
         "お大事に",
         "気遣い",
         "ハート"
-      ]
+      ],
+      "text_ja": "お大事に！"
     },
     {
       "description": {
@@ -674,9 +828,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "194368442",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "紫の文字で何してる〜と書かれたパレット"
@@ -697,7 +855,8 @@
         "何してる",
         "質問",
         "声かけ"
-      ]
+      ],
+      "text_ja": "何してる〜"
     },
     {
       "description": {
@@ -707,9 +866,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "194368443",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "赤い文字でファイトと書かれたパレット"
@@ -730,7 +893,8 @@
         "ファイト",
         "応援",
         "励まし"
-      ]
+      ],
+      "text_ja": "ファイト"
     },
     {
       "description": {
@@ -740,7 +904,11 @@
         "joy",
         "surprise"
       ],
+      "has_text": true,
       "id": "194368444",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "黄色い文字ですごーい！と書かれたパレット"
       },
@@ -760,7 +928,8 @@
         "すごい",
         "称賛",
         "喜び"
-      ]
+      ],
+      "text_ja": "すごーい！"
     },
     {
       "description": {
@@ -770,7 +939,11 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "194368445",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "黄緑の文字とハートで楽しみ〜と書かれたパレット"
       },
@@ -784,13 +957,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パレット",
         "絵具",
         "楽しみ",
         "ワクワク",
         "ハート"
-      ]
+      ],
+      "text_ja": "楽しみ〜"
     },
     {
       "description": {
@@ -800,9 +977,13 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "194368446",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "茶色の文字でお世話になりますと書かれたパレット"
@@ -817,13 +998,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "パレット",
         "絵具",
         "お世話になります",
         "挨拶",
         "敬語"
-      ]
+      ],
+      "text_ja": "お世話になります"
     },
     {
       "description": {
@@ -836,6 +1021,9 @@
       "id": "194368447",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "青い文字で？？？と書かれたパレット"
@@ -866,6 +1054,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "194368448",
       "name": {
         "ja": "オレンジと黄緑の文字でわーいわーいのパレット"
@@ -886,7 +1075,8 @@
         "わーい",
         "嬉しい",
         "喜び"
-      ]
+      ],
+      "text_ja": "わーい"
     },
     {
       "description": {
@@ -896,7 +1086,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "194368449",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "音符付きでうれし〜と書かれたパレット"
       },
@@ -910,13 +1105,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "パレット",
         "絵具",
         "うれしい",
         "音符",
         "喜び"
-      ]
+      ],
+      "text_ja": "うれし〜"
     },
     {
       "description": {
@@ -926,9 +1125,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "194368450",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "緑の文字とハートでゆっくり休んでねのパレット"
@@ -943,13 +1147,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パレット",
         "絵具",
         "ゆっくり休んでね",
         "休息",
         "気遣い"
-      ]
+      ],
+      "text_ja": "ゆっくり休んでね"
     },
     {
       "description": {
@@ -959,9 +1167,14 @@
         "sadness",
         "love"
       ],
+      "has_text": true,
       "id": "194368451",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "青い文字とハートで心配だよと書かれたパレット"
@@ -976,13 +1189,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パレット",
         "絵具",
         "心配だよ",
         "気遣い",
         "ハート"
-      ]
+      ],
+      "text_ja": "心配だよ"
     },
     {
       "description": {
@@ -992,9 +1209,13 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "194368452",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "黄色い星と文字で良い夢みてねのパレット"
@@ -1015,7 +1236,8 @@
         "良い夢みてね",
         "おやすみ",
         "星"
-      ]
+      ],
+      "text_ja": "良い夢みてね"
     },
     {
       "description": {
@@ -1025,9 +1247,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "194368453",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "赤い文字とハートで頑張ってねと書かれたパレット"
@@ -1042,13 +1269,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パレット",
         "絵具",
         "頑張ってね",
         "応援",
         "ハート"
-      ]
+      ],
+      "text_ja": "頑張ってね"
     },
     {
       "description": {
@@ -1058,9 +1289,13 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "194368454",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "オレンジのハートと文字で応援してますのパレット"
@@ -1081,7 +1316,8 @@
         "応援してます",
         "応援",
         "ハート"
-      ]
+      ],
+      "text_ja": "応援してます"
     },
     {
       "description": {
@@ -1095,6 +1331,9 @@
       "intent": [
         "question",
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "黄緑の文字で元気〜？と書かれたパレット"
@@ -1125,9 +1364,13 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "194368456",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "水色の文字で無理しないでねと書かれたパレット"
@@ -1148,7 +1391,8 @@
         "無理しないでね",
         "気遣い",
         "労い"
-      ]
+      ],
+      "text_ja": "無理しないでね"
     },
     {
       "description": {
@@ -1158,9 +1402,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "194368457",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "オレンジ文字とハートでまたね〜と書かれたパレット"
@@ -1175,13 +1423,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パレット",
         "絵具",
         "またね",
         "別れ",
         "ハート"
-      ]
+      ],
+      "text_ja": "またね〜"
     },
     {
       "description": {
@@ -1191,10 +1443,15 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "194368458",
       "intent": [
         "encourage",
         "comfort"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "ピンク文字とハートで元気になーれのパレット"
@@ -1209,13 +1466,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パレット",
         "絵具",
         "元気になーれ",
         "励まし",
         "ハート"
-      ]
+      ],
+      "text_ja": "元気になーれ"
     },
     {
       "description": {
@@ -1225,10 +1486,14 @@
         "calm",
         "sadness"
       ],
+      "has_text": true,
       "id": "194368459",
       "intent": [
         "question",
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "青紫の文字で大丈夫？と書かれたパレット"
@@ -1249,7 +1514,8 @@
         "大丈夫",
         "心配",
         "質問"
-      ]
+      ],
+      "text_ja": "大丈夫？"
     },
     {
       "description": {
@@ -1259,9 +1525,13 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "194368460",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "赤紫の文字とハートでいいねと書かれたパレット"
@@ -1276,13 +1546,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パレット",
         "絵具",
         "いいね",
         "賛成",
         "ハート"
-      ]
+      ],
+      "text_ja": "いいね"
     },
     {
       "description": {
@@ -1292,9 +1566,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "194368461",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "キラキラとハート付きでおめでとうのパレット"
@@ -1309,13 +1587,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "パレット",
         "絵具",
         "おめでとう",
         "お祝い",
         "キラキラ"
-      ]
+      ],
+      "text_ja": "おめでとう"
     }
   ],
   "license": "CC0-1.0",

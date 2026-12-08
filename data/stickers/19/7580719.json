@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、返答・お願い・応援などのやり取りに使えるユーモア・ノリの良い表現のスタンプセット（全40種）。"
+    },
+    "tone": "playful"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +21,11 @@
       "id": "184068006",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "おはよう！とラジオ体操する棒人間"
@@ -24,6 +40,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "土木",
@@ -44,6 +63,10 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "KY!とボードとペンを持つ棒人間"
       },
@@ -57,6 +80,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "土木",
@@ -76,6 +102,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "ちょっと待てヨシ！と指差呼称する棒人間"
       },
@@ -89,6 +119,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "土木",
@@ -108,6 +141,10 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "がんばろーと拳を上げる棒人間"
       },
@@ -121,6 +158,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "土木",
@@ -140,6 +180,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "工事中！とスコップを振るう棒人間"
       },
@@ -153,6 +197,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "土木",
@@ -173,6 +220,10 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "ごめんと工事看板でお辞儀する棒人間"
       },
@@ -186,6 +237,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "土木",
@@ -205,6 +260,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "よく見てと測量機を覗く棒人間"
       },
@@ -218,6 +277,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "土木",
@@ -232,10 +294,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "184068013",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "GOOD!と木づちで杭を打つイラスト"
@@ -255,7 +321,8 @@
         "杭打ち",
         "GOOD",
         "いいね"
-      ]
+      ],
+      "text_ja": "GOOD!"
     },
     {
       "description": {
@@ -268,6 +335,10 @@
       "id": "184068014",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "探してますと地面を掘る棒人間"
@@ -282,6 +353,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "土木",
@@ -297,9 +371,13 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "184068015",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "根掘り葉掘りとショベルカーで掘るイラスト"
@@ -319,7 +397,8 @@
         "ショベルカー",
         "根掘り葉掘り",
         "重機"
-      ]
+      ],
+      "text_ja": "根掘り葉掘り"
     },
     {
       "description": {
@@ -329,7 +408,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "184068016",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "すきと鋤で地面を耕す棒人間"
       },
@@ -343,12 +427,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "土木",
         "好き",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "すき"
     },
     {
       "description": {
@@ -358,9 +446,14 @@
         "fear",
         "sadness"
       ],
+      "has_text": true,
       "id": "184068017",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "助けて！と溝にはまったダンプカー"
@@ -380,7 +473,8 @@
         "ダンプカー",
         "助けて",
         "トラブル"
-      ]
+      ],
+      "text_ja": "助けて！"
     },
     {
       "description": {
@@ -395,6 +489,10 @@
         "ok",
         "encourage"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "GO!と白旗を振る棒人間"
       },
@@ -408,6 +506,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "土木",
@@ -428,6 +529,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "待って！と赤旗を振る棒人間"
       },
@@ -441,6 +546,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "土木",
@@ -457,9 +565,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "184068020",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "到着！と砂を降ろすダンプカー"
@@ -479,7 +591,8 @@
         "ダンプカー",
         "到着",
         "完了"
-      ]
+      ],
+      "text_ja": "到着！"
     },
     {
       "description": {
@@ -491,6 +604,10 @@
       "id": "184068021",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "上げてと測量ポールを上げる棒人間"
@@ -505,6 +622,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "土木",
@@ -526,6 +646,10 @@
         "refuse",
         "answer"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "手が離せないと転圧機を押す棒人間"
       },
@@ -539,6 +663,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "土木",
@@ -554,9 +681,14 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "184068023",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "なでなでと地面を均す棒人間"
@@ -571,12 +703,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "土木",
         "なでなで",
         "癒し"
-      ]
+      ],
+      "text_ja": "なでなで"
     },
     {
       "description": {
@@ -586,7 +722,12 @@
         "tired",
         "fear"
       ],
+      "has_text": true,
       "id": "184068024",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "荷が重いと荷台いっぱいのトラック"
       },
@@ -605,7 +746,8 @@
         "トラック",
         "荷が重い",
         "プレッシャー"
-      ]
+      ],
+      "text_ja": "荷が重い"
     },
     {
       "description": {
@@ -618,6 +760,10 @@
       "id": "184068025",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "手伝ってと赤いリモコンを持つ棒人間"
@@ -632,6 +778,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "土木",
@@ -648,6 +797,10 @@
         "disgust"
       ],
       "id": "184068026",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "ご機嫌ななめと頭に水平器をのせる棒人間"
       },
@@ -661,6 +814,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "土木",
@@ -681,6 +838,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "見落とし注意と点検棒を持つ棒人間"
       },
@@ -694,6 +855,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "土木",
@@ -709,7 +873,11 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "184068028",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "きついと型枠を締めるイラスト"
       },
@@ -727,7 +895,8 @@
         "土木",
         "きつい",
         "大変"
-      ]
+      ],
+      "text_ja": "きつい"
     },
     {
       "description": {
@@ -737,7 +906,11 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "184068029",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "スランプ中ですとコンクリート試験のイラスト"
       },
@@ -756,7 +929,8 @@
         "スランプ",
         "コンクリート",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "スランプ中です"
     },
     {
       "description": {
@@ -766,9 +940,15 @@
         "tired",
         "joy"
       ],
+      "has_text": true,
       "id": "184068030",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "猫の手も借りたいと一輪車に乗る猫"
@@ -789,7 +969,8 @@
         "一輪車",
         "忙しい",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "猫の手も借りたい"
     },
     {
       "description": {
@@ -798,10 +979,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "184068031",
       "intent": [
         "comfort",
         "encourage"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "焦らずゆっくりとバイブレータを使うイラスト"
@@ -820,7 +1005,8 @@
         "土木",
         "ゆっくり",
         "落ち着いて"
-      ]
+      ],
+      "text_ja": "焦らずゆっくり"
     },
     {
       "description": {
@@ -833,6 +1019,11 @@
       "id": "184068032",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "ありがとうとミキサー車から手を振る棒人間"
@@ -847,6 +1038,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "土木",
@@ -863,10 +1057,15 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "184068033",
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "おやすみとH鋼に布団をかけるイラスト"
@@ -886,7 +1085,8 @@
         "おやすみ",
         "月",
         "鉄骨"
-      ]
+      ],
+      "text_ja": "おやすみ"
     },
     {
       "description": {
@@ -897,6 +1097,10 @@
         "excitement"
       ],
       "id": "184068034",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "ばらすぞとインパクトドライバーを持つ棒人間"
       },
@@ -910,6 +1114,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "土木",
@@ -926,6 +1133,10 @@
         "joy"
       ],
       "id": "184068035",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "L字・U字側溝とハートのLove"
       },
@@ -955,10 +1166,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "184068036",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "OK!と吊り荷を確認する棒人間"
@@ -973,12 +1189,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "土木",
         "OK",
         "確認"
-      ]
+      ],
+      "text_ja": "OK!"
     },
     {
       "description": {
@@ -988,10 +1208,15 @@
         "anger",
         "surprise"
       ],
+      "has_text": true,
       "id": "184068037",
       "intent": [
         "refuse",
         "no"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "ストップ！と手のひらを向ける棒人間"
@@ -1006,12 +1231,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "土木",
         "ストップ",
         "停止"
-      ]
+      ],
+      "text_ja": "ストップ！"
     },
     {
       "description": {
@@ -1021,9 +1250,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "184068038",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "完了！とほっかむり姿の棒人間"
@@ -1038,12 +1272,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "土木",
         "完了",
         "終了"
-      ]
+      ],
+      "text_ja": "完了！"
     },
     {
       "description": {
@@ -1053,9 +1291,14 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "184068039",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "ねってますとセメント袋の前に立つ棒人間"
@@ -1070,12 +1313,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "土木",
         "セメント",
         "検討中"
-      ]
+      ],
+      "text_ja": "セメント"
     },
     {
       "description": {
@@ -1084,9 +1331,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "184068040",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "仕上げ中とコテを持つ棒人間"
@@ -1101,13 +1353,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "土木",
         "仕上げ中",
         "コテ",
         "作業中"
-      ]
+      ],
+      "text_ja": "仕上げ中"
     },
     {
       "description": {
@@ -1119,6 +1376,10 @@
       "id": "184068041",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "確認中と赤白ロッドを見る棒人間"
@@ -1133,6 +1394,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "土木",
@@ -1148,10 +1412,15 @@
         "calm",
         "sadness"
       ],
+      "has_text": true,
       "id": "184068042",
       "intent": [
         "apology",
         "request"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "穴埋めしたいと土の塊を見つめる棒人間"
@@ -1166,12 +1435,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "土木",
         "穴埋め",
         "フォロー"
-      ]
+      ],
+      "text_ja": "穴埋めしたい"
     },
     {
       "description": {
@@ -1181,9 +1454,13 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "184068043",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "向かってますとブルドーザーが走るイラスト"
@@ -1203,7 +1480,8 @@
         "ブルドーザー",
         "向かってます",
         "移動"
-      ]
+      ],
+      "text_ja": "向かってます"
     },
     {
       "description": {
@@ -1212,9 +1490,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "184068044",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "掃除中ですとほうきを持つ棒人間"
@@ -1229,12 +1512,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "土木",
         "掃除",
         "ほうき"
-      ]
+      ],
+      "text_ja": "掃除中です"
     },
     {
       "description": {
@@ -1249,6 +1536,10 @@
         "greeting",
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "お疲れさまとカラーコーンで囲まれた重機"
       },
@@ -1262,6 +1553,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "土木",
         "お疲れ様",

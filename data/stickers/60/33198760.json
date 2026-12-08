@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "関西弁",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、応援・了解・OK・お願いなどのやり取りに使える親しみやすい日常表現（関西弁）のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +19,13 @@
         "surprise",
         "tired"
       ],
+      "has_text": true,
       "id": "824537345",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "朝に驚くパグ"
@@ -25,12 +40,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "朝",
         "起床",
         "驚き",
         "パグ"
-      ]
+      ],
+      "text_ja": "朝！？"
     },
     {
       "description": {
@@ -43,6 +62,9 @@
       "id": "824537346",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "今日はサボると宣言するパグ"
@@ -57,6 +79,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "サボる",
         "休み",
@@ -108,6 +134,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "理解と納得するパグ"
       },
@@ -121,6 +150,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "理解",
         "了解",
@@ -179,6 +211,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "おなら",
         "ネタ",
@@ -211,6 +246,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "応援",
         "気合",
@@ -243,6 +281,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ピース",
         "ダブルピース",
@@ -340,6 +381,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "挨拶",
         "ダンベル",
@@ -355,7 +399,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "824537356",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ルンルンと踊るパグ"
       },
@@ -369,12 +417,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ルンルン",
         "上機嫌",
         "ダンス",
         "パグ"
-      ]
+      ],
+      "text_ja": "ルン♪"
     },
     {
       "description": {
@@ -463,6 +515,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お辞儀",
         "ぺこり",
@@ -698,6 +753,9 @@
         "joy"
       ],
       "id": "824537367",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "腕にしがみつき好きと言うパグ"
       },
@@ -711,6 +769,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "好き",
         "甘える",
@@ -727,6 +788,9 @@
         "excitement"
       ],
       "id": "824537368",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "本命はアンタやでと指差すパグ"
       },
@@ -740,6 +804,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "本命",
         "告白",
@@ -759,6 +826,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "スマホを見て困惑するパグ"
       },
@@ -772,6 +843,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "困惑",
         "スマホ",
@@ -804,6 +878,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "歓喜",
         "ターン",
@@ -832,6 +909,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "疲れ",
         "息切れ",
@@ -908,6 +988,9 @@
         "calm"
       ],
       "id": "824537374",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "なんちてと笑うパグ"
       },
@@ -999,6 +1082,9 @@
         "celebrate",
         "greeting"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "お疲れ生とビールを掲げるパグ"
       },
@@ -1012,6 +1098,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お疲れ様",
         "ビール",
@@ -1030,6 +1119,9 @@
       "id": "824537378",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "わんだふると乾杯するパグ"
@@ -1077,6 +1169,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "大丈夫",
         "関西弁",
@@ -1110,6 +1205,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "エクササイズ",
         "運動",
@@ -1167,6 +1265,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "知らんけど",
         "関西弁",
@@ -1215,6 +1316,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "スヤァと熟睡するパグ"
       },
@@ -1228,6 +1332,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "睡眠",
         "おやすみ",

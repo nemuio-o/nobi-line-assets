@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "family",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・別れ・おやすみ・同意などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,10 @@
       "id": "189579222",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "おでかけガイドを見て悩む白クマ"
@@ -42,6 +57,10 @@
         "excitement"
       ],
       "id": "189579223",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "旅のしおりに囲まれて寝転ぶ白クマ"
       },
@@ -71,6 +90,9 @@
         "confusion"
       ],
       "id": "189579224",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "服や靴を並べてうーんと悩む白クマ"
       },
@@ -101,6 +123,10 @@
         "joy"
       ],
       "id": "189579225",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "パスポートを掲げてキリッとする白クマ"
       },
@@ -130,10 +156,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "189579226",
       "intent": [
         "agree",
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "拍手で決定を祝う白クマと仲間たち"
@@ -154,7 +184,8 @@
         "白クマ",
         "旅行",
         "賛成"
-      ]
+      ],
+      "text_ja": "決定ーー！！！"
     },
     {
       "description": {
@@ -164,7 +195,11 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "189579227",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "リュックに荷物を詰める白クマ"
       },
@@ -184,7 +219,8 @@
         "旅行",
         "白クマ",
         "準備"
-      ]
+      ],
+      "text_ja": "つめつめ"
     },
     {
       "description": {
@@ -195,6 +231,9 @@
         "calm"
       ],
       "id": "189579228",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "スーツケースに荷物を詰める白クマ"
       },
@@ -224,7 +263,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "189579229",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "キャリーケースを引いて歩く白クマ"
       },
@@ -244,7 +287,8 @@
         "出発",
         "白クマ",
         "移動"
-      ]
+      ],
+      "text_ja": "ゴロゴロ"
     },
     {
       "description": {
@@ -255,6 +299,10 @@
         "joy"
       ],
       "id": "189579230",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "飛行機になりきって空を飛ぶ白クマ"
       },
@@ -285,6 +333,10 @@
         "joy"
       ],
       "id": "189579231",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "新幹線になって線路を走る白クマ"
       },
@@ -317,6 +369,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "機内の座席でスマホをオフにする白クマ"
       },
@@ -346,7 +402,12 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "189579233",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "タクシーに乗って移動する白クマ"
       },
@@ -366,7 +427,8 @@
         "旅行",
         "白クマ",
         "車"
-      ]
+      ],
+      "text_ja": "タークシー"
     },
     {
       "description": {
@@ -379,6 +441,10 @@
       "id": "189579234",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "忍者姿でもうすぐ着くと走る白クマ"
@@ -413,6 +479,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "宇宙服で旗を立てて到着を知らせる白クマ"
       },
@@ -446,6 +516,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "お土産を頭上に掲げる白クマ"
       },
@@ -475,7 +549,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "189579237",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "思い出のアルバムを抱きしめる白クマ"
       },
@@ -495,7 +574,8 @@
         "旅行",
         "白クマ",
         "感動"
-      ]
+      ],
+      "text_ja": "アルバム 思ひ出"
     },
     {
       "description": {
@@ -507,6 +587,9 @@
       "id": "189579238",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "荷物を持って帰宅を報告する白クマ"
@@ -541,6 +624,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "サイコーと目を輝かせて喜ぶ白クマ"
       },
@@ -571,6 +657,9 @@
         "joy"
       ],
       "id": "189579240",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "泡を浮かべてうっとりため息をつく白クマ"
       },
@@ -600,9 +689,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "189579241",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "これこれと足をばたつかせて喜ぶ白クマ"
@@ -623,7 +716,8 @@
         "喜び",
         "白クマ",
         "共感"
-      ]
+      ],
+      "text_ja": "これこれ これこれ これ！！！！"
     },
     {
       "description": {
@@ -634,6 +728,9 @@
         "joy"
       ],
       "id": "189579242",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "マラカスを振ってワクワクする白クマ"
       },
@@ -668,6 +765,9 @@
         "greeting",
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "フラダンスでアロハオエと踊る白クマ"
       },
@@ -698,6 +798,10 @@
         "love"
       ],
       "id": "189579244",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "お寿司を頭に載せて頬張る白クマ"
       },
@@ -728,6 +832,10 @@
         "love"
       ],
       "id": "189579245",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "いちごの被り物でうふふと微笑む白クマ"
       },
@@ -741,6 +849,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "いちご",
         "うふふ",
@@ -760,6 +871,9 @@
       "id": "189579246",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "カンガルーの袋に入って出発する白クマ"
@@ -794,6 +908,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "コアラ姿で木から見送る白クマ"
       },
@@ -827,6 +945,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "ちょんまげ姿でただいまと帰宅する白クマ"
       },
@@ -856,10 +978,15 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "189579249",
       "intent": [
         "greeting",
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "横断幕を掲げておかえりと迎える白クマ"
@@ -880,7 +1007,8 @@
         "紙吹雪",
         "白クマ",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おかえり〜"
     },
     {
       "description": {
@@ -891,6 +1019,9 @@
         "sadness"
       ],
       "id": "189579250",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "後ろへ転んでアーンと叫ぶ白クマ"
       },
@@ -921,6 +1052,9 @@
         "confusion"
       ],
       "id": "189579251",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ハラハラドキドキと緊張する白クマ"
       },
@@ -951,6 +1085,9 @@
         "anger"
       ],
       "id": "189579252",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "うーんと眉間にシワを寄せて唸る白クマ"
       },
@@ -981,6 +1118,9 @@
         "sadness"
       ],
       "id": "189579253",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "顔を青ざめさせて震える白クマ"
       },
@@ -1014,6 +1154,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "涙を流して有難うと感謝する白クマ"
       },
@@ -1027,6 +1171,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ありがとう",
         "感謝",
@@ -1047,6 +1194,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "親指を立てておけと承諾する白クマ"
@@ -1081,6 +1231,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "歯磨きしながらひょっほまっへと話す白クマ"
       },
@@ -1114,6 +1267,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "首を傾げてどうすかと尋ねる白クマ"
       },
@@ -1144,6 +1300,9 @@
         "tired"
       ],
       "id": "189579258",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "緑の寝袋に入ってしーんとする白クマ"
       },
@@ -1173,6 +1332,9 @@
         "confusion"
       ],
       "id": "189579259",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "頭にキノコを生やしてうーんと考える白クマ"
       },
@@ -1205,6 +1367,10 @@
       "id": "189579260",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ナイトキャップ姿でおはようと起きる白クマ"
@@ -1239,6 +1405,10 @@
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "三日月の上でおやすみと眠る白クマ"

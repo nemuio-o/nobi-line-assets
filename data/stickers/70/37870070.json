@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、返答・了解・OK・同意などのやり取りに使えるフォーマルな敬語表現のスタンプセット（全40種）。"
+    },
+    "tone": "formal"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +18,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "928826825",
       "intent": [
         "ok",
@@ -32,7 +43,8 @@
         "オンライン会議",
         "了解",
         "メモ"
-      ]
+      ],
+      "text_ja": "りょうかいです メモ済み"
     },
     {
       "description": {
@@ -42,6 +54,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "928826826",
       "intent": [
         "ok",
@@ -60,13 +73,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "テレワーク",
         "在宅勤務",
         "承知です",
         "お任せを",
         "敬語"
-      ]
+      ],
+      "text_ja": "承知です お任せを"
     },
     {
       "description": {
@@ -76,10 +93,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "928826827",
       "intent": [
         "greeting",
         "answer"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ピンクのウィンドウのおはようです在宅です"
@@ -94,13 +115,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "テレワーク",
         "在宅勤務",
         "おはよう",
         "在宅",
         "朝"
-      ]
+      ],
+      "text_ja": "おはよう です 在宅です"
     },
     {
       "description": {
@@ -110,6 +135,7 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "928826828",
       "intent": [
         "comfort"
@@ -133,7 +159,8 @@
         "おつかれさま",
         "画面越し",
         "労い"
-      ]
+      ],
+      "text_ja": "画面越しにおつかれさま"
     },
     {
       "description": {
@@ -143,9 +170,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "928826829",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "オレンジのヘッドセット風のありがとう助かります"
@@ -166,7 +197,8 @@
         "ありがとう",
         "助かります",
         "ヘッドセット"
-      ]
+      ],
+      "text_ja": "ありがとう 助かります"
     },
     {
       "description": {
@@ -175,9 +207,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "928826830",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "青いマイクと砂時計の少しだけお待ちください"
@@ -192,13 +228,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "テレワーク",
         "在宅勤務",
         "お待ちください",
         "マイク",
         "敬語"
-      ]
+      ],
+      "text_ja": "少しだけお待ちください"
     },
     {
       "description": {
@@ -208,6 +248,7 @@
         "fear",
         "sadness"
       ],
+      "has_text": true,
       "id": "928826831",
       "intent": [
         "apology"
@@ -231,7 +272,8 @@
         "すみません",
         "見落としてた",
         "謝罪"
-      ]
+      ],
+      "text_ja": "すみません 見落としてた"
     },
     {
       "description": {
@@ -241,9 +283,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "928826832",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ピンクのウィンドウの本日もよろしくです"
@@ -258,13 +304,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "テレワーク",
         "在宅勤務",
         "本日もよろしく",
         "挨拶",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "本日もよろしくです"
     },
     {
       "description": {
@@ -273,10 +324,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "928826833",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "緑のヘッドセットのいま確認します"
@@ -297,7 +352,8 @@
         "確認します",
         "ヘッドセット",
         "仕事"
-      ]
+      ],
+      "text_ja": "いま確認します"
     },
     {
       "description": {
@@ -307,10 +363,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "928826834",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "オレンジの会議画面風のオッケーです"
@@ -325,13 +385,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "テレワーク",
         "在宅勤務",
         "OK",
         "オンライン会議",
         "敬語"
-      ]
+      ],
+      "text_ja": "オッケーです！"
     },
     {
       "description": {
@@ -341,9 +405,13 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "928826835",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "三日月とマイクのおやすみログオフします"
@@ -364,7 +432,8 @@
         "おやすみ",
         "ログオフ",
         "夜"
-      ]
+      ],
+      "text_ja": "おやすみ ログオフします"
     },
     {
       "description": {
@@ -374,6 +443,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "928826836",
       "intent": [
         "farewell"
@@ -397,7 +467,8 @@
         "今日はおしまい",
         "退勤",
         "終了"
-      ]
+      ],
+      "text_ja": "今日はおしまい！"
     },
     {
       "description": {
@@ -406,9 +477,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "928826837",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ピンクのウィンドウのちょっと離席します"
@@ -423,13 +498,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "テレワーク",
         "在宅勤務",
         "離席します",
         "休憩",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "ちょっと離席します"
     },
     {
       "description": {
@@ -439,6 +519,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "928826838",
       "intent": [
         "greeting",
@@ -457,13 +538,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "テレワーク",
         "在宅勤務",
         "席に戻りました",
         "復帰",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "ただいま席に戻りました"
     },
     {
       "description": {
@@ -473,9 +558,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "928826839",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "オレンジのヘッドセットのその案賛成です"
@@ -496,7 +585,8 @@
         "賛成です",
         "会議",
         "ヘッドセット"
-      ]
+      ],
+      "text_ja": "その案、賛成です！"
     },
     {
       "description": {
@@ -505,6 +595,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "928826840",
       "intent": [
         "agree",
@@ -529,7 +620,8 @@
         "なるほどです",
         "納得",
         "相槌"
-      ]
+      ],
+      "text_ja": "なるほどです"
     },
     {
       "description": {
@@ -539,9 +631,13 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "928826841",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "紫のウィンドウのさすがの仕事ぶりです"
@@ -556,13 +652,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "テレワーク",
         "在宅勤務",
         "さすが",
         "褒める",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "さすがの仕事ぶりです"
     },
     {
       "description": {
@@ -572,10 +672,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "928826842",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ピンクのマイク枠のまったく問題なし"
@@ -590,13 +694,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "テレワーク",
         "在宅勤務",
         "問題なし",
         "OK",
         "安心"
-      ]
+      ],
+      "text_ja": "まったく問題なし！"
     },
     {
       "description": {
@@ -606,6 +714,7 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "928826843",
       "intent": [
         "ok",
@@ -630,7 +739,8 @@
         "取りかかります",
         "仕事",
         "迅速"
-      ]
+      ],
+      "text_ja": "すぐ取りかかります"
     },
     {
       "description": {
@@ -639,6 +749,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "928826844",
       "intent": [
         "answer"
@@ -656,12 +767,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "テレワーク",
         "在宅勤務",
         "のちほど連絡",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "のちほど連絡しますね"
     },
     {
       "description": {
@@ -671,10 +786,14 @@
         "fear",
         "sadness"
       ],
+      "has_text": true,
       "id": "928826845",
       "intent": [
         "apology",
         "answer"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "青いヘッドセットのごめん遅れます"
@@ -695,7 +814,8 @@
         "遅れます",
         "ごめん",
         "オンライン会議"
-      ]
+      ],
+      "text_ja": "ごめん、遅れます"
     },
     {
       "description": {
@@ -705,6 +825,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "928826846",
       "intent": [
         "farewell"
@@ -728,7 +849,8 @@
         "お先に失礼",
         "また明日",
         "退勤"
-      ]
+      ],
+      "text_ja": "お先に失礼 また明日"
     },
     {
       "description": {
@@ -738,9 +860,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "928826847",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ピンクのカメラ枠のわあおめでとう"
@@ -755,12 +881,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "テレワーク",
         "在宅勤務",
         "おめでとう",
         "お祝い"
-      ]
+      ],
+      "text_ja": "わあ、おめでとう！"
     },
     {
       "description": {
@@ -770,9 +900,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "928826848",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "緑のマイク枠のほっよかったです"
@@ -793,7 +927,8 @@
         "よかった",
         "安心",
         "ホッ"
-      ]
+      ],
+      "text_ja": "ほっ、よかったです〜"
     },
     {
       "description": {
@@ -803,6 +938,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "928826849",
       "intent": [
         "ok",
@@ -827,7 +963,8 @@
         "今いけます",
         "通話",
         "OK"
-      ]
+      ],
+      "text_ja": "今いけます！"
     },
     {
       "description": {
@@ -836,6 +973,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "928826850",
       "intent": [
         "answer"
@@ -858,7 +996,8 @@
         "在宅勤務",
         "ミュート",
         "オンライン会議"
-      ]
+      ],
+      "text_ja": "ミュート中です"
     },
     {
       "description": {
@@ -868,6 +1007,7 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "928826851",
       "intent": [
         "question"
@@ -891,7 +1031,8 @@
         "マイク",
         "オンライン会議",
         "質問"
-      ]
+      ],
+      "text_ja": "マイク入ってます?"
     },
     {
       "description": {
@@ -901,6 +1042,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "928826852",
       "intent": [
         "answer"
@@ -918,12 +1060,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "テレワーク",
         "在宅勤務",
         "画面共有",
         "オンライン会議"
-      ]
+      ],
+      "text_ja": "画面共有しますね"
     },
     {
       "description": {
@@ -933,9 +1079,13 @@
         "confusion",
         "fear"
       ],
+      "has_text": true,
       "id": "928826853",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "緑のカメラ枠の声が聞こえません"
@@ -956,7 +1106,8 @@
         "聞こえません",
         "オンライン会議",
         "トラブル"
-      ]
+      ],
+      "text_ja": "声が聞こえません"
     },
     {
       "description": {
@@ -965,6 +1116,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "928826854",
       "intent": [
         "answer"
@@ -987,7 +1139,8 @@
         "在宅勤務",
         "カメラオフ",
         "オンライン会議"
-      ]
+      ],
+      "text_ja": "カメラオフです"
     },
     {
       "description": {
@@ -997,6 +1150,7 @@
         "confusion",
         "fear"
       ],
+      "has_text": true,
       "id": "928826855",
       "intent": [
         "apology",
@@ -1021,7 +1175,8 @@
         "電波",
         "不安定",
         "オンライン会議"
-      ]
+      ],
+      "text_ja": "電波が不安定です"
     },
     {
       "description": {
@@ -1030,6 +1185,7 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "928826856",
       "intent": [
         "question"
@@ -1053,7 +1209,8 @@
         "固まってる",
         "フリーズ",
         "オンライン会議"
-      ]
+      ],
+      "text_ja": "固まってます?"
     },
     {
       "description": {
@@ -1063,6 +1220,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "928826857",
       "intent": [
         "ok",
@@ -1081,12 +1239,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "テレワーク",
         "在宅勤務",
         "会議に参加",
         "オンライン会議"
-      ]
+      ],
+      "text_ja": "会議に参加します"
     },
     {
       "description": {
@@ -1096,9 +1258,13 @@
         "calm",
         "excitement"
       ],
+      "has_text": true,
       "id": "928826858",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "緑のヘッドセットのヘッドセット装着"
@@ -1118,7 +1284,8 @@
         "在宅勤務",
         "ヘッドセット",
         "準備完了"
-      ]
+      ],
+      "text_ja": "ヘッドセット装着"
     },
     {
       "description": {
@@ -1127,6 +1294,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "928826859",
       "intent": [
         "answer"
@@ -1149,7 +1317,8 @@
         "在宅勤務",
         "在席中",
         "オンライン"
-      ]
+      ],
+      "text_ja": "在席中です"
     },
     {
       "description": {
@@ -1159,6 +1328,7 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "928826860",
       "intent": [
         "refuse",
@@ -1182,7 +1352,8 @@
         "在宅勤務",
         "手がふさがってます",
         "忙しい"
-      ]
+      ],
+      "text_ja": "いま手がふさがってます"
     },
     {
       "description": {
@@ -1191,6 +1362,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "928826861",
       "intent": [
         "answer"
@@ -1213,7 +1385,8 @@
         "在宅勤務",
         "会議中",
         "後で返信"
-      ]
+      ],
+      "text_ja": "会議中です 後で返信"
     },
     {
       "description": {
@@ -1223,6 +1396,7 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "928826862",
       "intent": [
         "request"
@@ -1240,13 +1414,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "テレワーク",
         "在宅勤務",
         "もう一度",
         "お願い",
         "オンライン会議"
-      ]
+      ],
+      "text_ja": "もう一度お願いします"
     },
     {
       "description": {
@@ -1255,6 +1433,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "928826863",
       "intent": [
         "farewell"
@@ -1277,7 +1456,8 @@
         "在宅勤務",
         "退出します",
         "オンライン会議"
-      ]
+      ],
+      "text_ja": "退出します"
     },
     {
       "description": {
@@ -1287,6 +1467,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "928826864",
       "intent": [
         "greeting",
@@ -1310,7 +1491,8 @@
         "在宅勤務",
         "勤務連絡",
         "自宅"
-      ]
+      ],
+      "text_ja": "今日は在宅勤務です"
     }
   ],
   "license": "CC0-1.0",

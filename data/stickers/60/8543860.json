@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "family"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・お願い・お祝いなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,9 @@
       "id": "215044582",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "壁から覗いて朝の挨拶をする犬"
@@ -25,6 +39,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "ダックスフンド",
@@ -45,6 +62,10 @@
       "id": "215044583",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "体を伸ばして挨拶する犬"
@@ -80,6 +101,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ナイトキャップ姿でおやすみを言う犬"
       },
@@ -114,6 +138,11 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "花柄の布団で眠る犬"
       },
@@ -127,6 +156,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "ダックスフンド",
@@ -143,10 +175,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "215044586",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "笑顔でOKと敬礼する犬"
@@ -168,7 +204,8 @@
         "敬礼",
         "了解",
         "承諾"
-      ]
+      ],
+      "text_ja": "OKデス"
     },
     {
       "description": {
@@ -181,6 +218,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "真面目な顔で了解と敬礼する犬"
@@ -195,6 +235,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "ダックスフンド",
@@ -216,6 +259,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "花に囲まれて感謝する犬"
       },
@@ -229,6 +276,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "犬",
         "ダックスフンド",
@@ -250,6 +300,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "花束を差し出して感謝する犬"
       },
@@ -263,6 +317,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "犬",
         "ダックスフンド",
@@ -284,6 +342,10 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "空のボウル横で頭を下げる犬"
       },
@@ -297,6 +359,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "ダックスフンド",
@@ -314,10 +379,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "215044591",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "肉球付きの手紙で挨拶するイラスト"
@@ -332,6 +401,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "手紙",
         "便箋",
@@ -339,7 +411,8 @@
         "よろしく",
         "挨拶",
         "敬語"
-      ]
+      ],
+      "text_ja": "よろしくおねがいいたします。"
     },
     {
       "description": {
@@ -349,10 +422,15 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "215044592",
       "intent": [
         "comfort",
         "thanks"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "骨付きフードでお疲れ様を伝える皿"
@@ -367,13 +445,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "お疲れ様",
         "フードボウル",
         "労い",
         "ご飯",
         "敬語"
-      ]
+      ],
+      "text_ja": "お疲れさまです"
     },
     {
       "description": {
@@ -386,6 +469,10 @@
       "id": "215044593",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "たこ焼きと湯呑みでお疲れ様"
@@ -400,6 +487,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お疲れ様",
         "たこ焼き",
@@ -418,6 +508,9 @@
         "excitement"
       ],
       "id": "215044594",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "目を輝かせて喜ぶ犬"
       },
@@ -431,6 +524,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "犬",
         "ダックスフンド",
@@ -448,9 +544,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "215044595",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "くす玉が割れてお祝いするイラスト"
@@ -471,7 +572,8 @@
         "お祝い",
         "祝福",
         "花吹雪"
-      ]
+      ],
+      "text_ja": "祝おめでとう"
     },
     {
       "description": {
@@ -481,6 +583,9 @@
         "joy"
       ],
       "id": "215044596",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "お腹を抱えて笑う犬"
       },
@@ -512,6 +617,10 @@
         "joy"
       ],
       "id": "215044597",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハートに囲まれて好意を伝える犬"
       },
@@ -525,6 +634,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "ダックスフンド",
@@ -545,6 +657,9 @@
       "id": "215044598",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "肉球の旗を振って応援する犬"
@@ -576,9 +691,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "215044599",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "必勝ハチマキで気合を入れる犬"
@@ -600,7 +719,8 @@
         "必勝",
         "ハチマキ",
         "気合"
-      ]
+      ],
+      "text_ja": "必勝"
     },
     {
       "description": {
@@ -613,6 +733,9 @@
       "id": "215044600",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "風呂敷包みを背負って出かける犬"
@@ -648,6 +771,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "伏せてお見送りする犬"
       },
@@ -679,6 +805,10 @@
       "id": "215044602",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "お土産を持って帰宅する犬"
@@ -714,6 +844,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "嬉し泣きで出迎える犬"
       },
@@ -747,6 +880,9 @@
       "intent": [
         "question",
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "壁から心配そうに覗く犬"
@@ -783,6 +919,9 @@
         "answer",
         "ok"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "胸に手を当てて安心させる犬"
       },
@@ -796,6 +935,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "ダックスフンド",
@@ -816,6 +958,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "背中にハムスターを乗せて待つ犬"
       },
@@ -829,6 +974,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "ダックスフンド",
@@ -845,9 +993,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "215044607",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "スマホを指さして連絡を促す犬"
@@ -868,7 +1021,8 @@
         "スマホ",
         "連絡ください",
         "お願い"
-      ]
+      ],
+      "text_ja": "連絡ください"
     },
     {
       "description": {
@@ -881,6 +1035,10 @@
       "id": "215044608",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "赤ちゃん犬をあやしながら連絡予告"
@@ -916,6 +1074,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ウインクして舌を出すお詫びの犬"
       },
@@ -948,6 +1109,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "涙を流して深く謝る犬"
       },
@@ -961,6 +1125,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "ダックスフンド",
@@ -982,6 +1149,9 @@
       "intent": [
         "refuse",
         "no"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "手でバツを作って断る犬"
@@ -1013,6 +1183,9 @@
         "sadness"
       ],
       "id": "215044612",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "涙を浮かべて落ち込む犬"
       },
@@ -1043,6 +1216,9 @@
         "sadness"
       ],
       "id": "215044613",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "滝のような涙で号泣する犬"
       },
@@ -1073,6 +1249,9 @@
         "anger"
       ],
       "id": "215044614",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "怒りマークを出してぷんぷんする犬"
       },
@@ -1105,6 +1284,9 @@
       "id": "215044615",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "冷却シートを貼ってぐったりする犬"
@@ -1140,6 +1322,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "フルーツバスケットとハムスターのお見舞い"
       },
@@ -1153,6 +1339,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "お大事に",
         "お見舞い",
@@ -1169,9 +1358,15 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "215044617",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "かき氷の横で暑がる犬の暑中見舞い"
@@ -1193,7 +1388,8 @@
         "かき氷",
         "夏",
         "挨拶"
-      ]
+      ],
+      "text_ja": "暑中おみまい申し上げます"
     },
     {
       "description": {
@@ -1205,6 +1401,10 @@
       "id": "215044618",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "犬柄の風鈴の残暑見舞い"
@@ -1239,6 +1439,10 @@
       "intent": [
         "celebrate",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "魔女仮装でお祝いするハロウィン犬"
@@ -1275,6 +1479,10 @@
         "celebrate",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "サンタ帽でプレゼントを持つ犬"
       },
@@ -1305,10 +1513,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "215044621",
       "intent": [
         "celebrate",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "門松の間で新年の挨拶をする犬"
@@ -1330,7 +1543,8 @@
         "お正月",
         "門松",
         "新年"
-      ]
+      ],
+      "text_ja": "謹賀新年"
     }
   ],
   "license": "CC0-1.0",

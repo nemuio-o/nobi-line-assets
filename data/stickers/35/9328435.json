@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、あいさつ・同意・別れ・おやすみなどのやり取りに使えるユーモア・ノリの良い表現のスタンプセット（全40種）。"
+    },
+    "tone": "playful"
+  },
   "items": [
     {
       "description": {
@@ -8,7 +19,11 @@
         "love",
         "joy"
       ],
+      "has_text": false,
       "id": "240434998",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートを飛ばす"
       },
@@ -22,6 +37,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "タコ",
         "ハート",
@@ -66,6 +85,7 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": false,
       "id": "240435000",
       "name": {
         "ja": "びっくり"
@@ -96,6 +116,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": false,
       "id": "240435001",
       "name": {
         "ja": "スケボーで疾走"
@@ -127,6 +148,9 @@
         "calm"
       ],
       "id": "240435002",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "バブリシャス"
       },
@@ -140,6 +164,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "タコ",
         "赤ちゃん",
@@ -157,6 +184,9 @@
         "love"
       ],
       "id": "240435003",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "キャ〜〜"
       },
@@ -186,6 +216,7 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "240435004",
       "name": {
         "ja": "…"
@@ -206,7 +237,8 @@
         "ジト目",
         "吹き出し",
         "てんてん"
-      ]
+      ],
+      "text_ja": "…"
     },
     {
       "description": {
@@ -245,7 +277,11 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "240435006",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "スッ（札束）"
       },
@@ -259,13 +295,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "タコ",
         "お金",
         "札束",
         "スッ",
         "賄賂"
-      ]
+      ],
+      "text_ja": "10"
     },
     {
       "description": {
@@ -368,6 +408,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": false,
       "id": "240435010",
       "name": {
         "ja": "フォークとスプーン"
@@ -399,6 +440,9 @@
         "calm"
       ],
       "id": "240435011",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "もっもっ"
       },
@@ -521,7 +565,11 @@
         "calm",
         "joy"
       ],
+      "has_text": false,
       "id": "240435015",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "バスタブでお風呂"
       },
@@ -551,6 +599,7 @@
         "surprise",
         "sadness"
       ],
+      "has_text": false,
       "id": "240435016",
       "name": {
         "ja": "真っ白ショック"
@@ -580,6 +629,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "240435017",
       "name": {
         "ja": "チラリ"
@@ -600,7 +650,8 @@
         "ドア",
         "覗き見",
         "様子見"
-      ]
+      ],
+      "text_ja": "チラリ"
     },
     {
       "description": {
@@ -611,6 +662,9 @@
         "joy"
       ],
       "id": "240435018",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "モモモ…"
       },
@@ -624,6 +678,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "タコ",
         "桃",
@@ -728,6 +785,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "240435022",
       "intent": [
         "greeting"
@@ -751,7 +809,8 @@
         "挨拶",
         "手振り",
         "ゆるい"
-      ]
+      ],
+      "text_ja": "ハロハロー"
     },
     {
       "description": {
@@ -761,6 +820,9 @@
         "calm"
       ],
       "id": "240435023",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "オチャオチャ"
       },
@@ -823,6 +885,9 @@
         "joy"
       ],
       "id": "240435025",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "スイーーム"
       },
@@ -885,6 +950,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "モーニン！"
       },
@@ -914,9 +982,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "240435028",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "グッドイブニング〜"
@@ -937,7 +1009,8 @@
         "三日月",
         "星",
         "夜"
-      ]
+      ],
+      "text_ja": "グッドイブニング〜"
     },
     {
       "description": {
@@ -1009,6 +1082,7 @@
         "fear",
         "confusion"
       ],
+      "has_text": false,
       "id": "240435031",
       "name": {
         "ja": "冷や汗たらり"
@@ -1039,7 +1113,11 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "240435032",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "吸引力。"
       },
@@ -1053,13 +1131,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "タコ",
         "吸引力",
         "吸い込む",
         "口",
         "シュール"
-      ]
+      ],
+      "text_ja": "吸引力。"
     },
     {
       "description": {
@@ -1082,6 +1164,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "タコ",
         "エッヘン",
@@ -1101,6 +1186,9 @@
       "id": "240435034",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "マタネ〜！"
@@ -1130,6 +1218,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": false,
       "id": "240435035",
       "name": {
         "ja": "るんるんダンス"
@@ -1160,6 +1249,9 @@
         "joy"
       ],
       "id": "240435036",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "タコタコストロベリ"
       },
@@ -1203,6 +1295,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "タコ",
         "ざわざわ",

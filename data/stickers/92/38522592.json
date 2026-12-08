@@ -1,4 +1,16 @@
 {
+  "context": {
+    "audience": [
+      "partner",
+      "family",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、お願い・質問・別れ・おやすみなどのやり取りに使えるくだけたネット・若者風表現のスタンプセット（全40種）。"
+    },
+    "tone": "slang"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +20,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "945321065",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ピンクのマグカップを持っておはよと言う羊"
@@ -25,13 +41,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "羊",
         "おはよ",
         "マグカップ",
         "朝の挨拶",
         "ゆるかわ"
-      ]
+      ],
+      "text_ja": "＼おはよ／"
     },
     {
       "description": {
@@ -40,10 +60,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "945321066",
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "いってらっしゃいと見送る白い羊"
@@ -58,13 +82,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "羊",
         "いってらっしゃい",
         "見送り",
         "日常",
         "ゆるかわ"
-      ]
+      ],
+      "text_ja": "＼いってらっしゃい／"
     },
     {
       "description": {
@@ -74,10 +102,16 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "945321067",
       "intent": [
         "farewell",
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "スマホを持って気をつけてねと送る羊"
@@ -98,7 +132,8 @@
         "スマホ",
         "気遣い",
         "見送り"
-      ]
+      ],
+      "text_ja": "＼気をつけてね／"
     },
     {
       "description": {
@@ -107,10 +142,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "945321068",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "スマホを持ってりょーかいと返す羊"
@@ -125,13 +165,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "羊",
         "りょーかい",
         "スマホ",
         "了解",
         "返信"
-      ]
+      ],
+      "text_ja": "＼りょーかい／"
     },
     {
       "description": {
@@ -144,6 +188,10 @@
       "id": "945321069",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "お茶碗を持ってごはん食べた？と聞く羊"
@@ -177,6 +225,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "スマホを持ってなにしてる？と尋ねる羊"
       },
@@ -206,10 +258,15 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "945321071",
       "intent": [
         "question",
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "スマホを持って電話していい？と聞く羊"
@@ -230,7 +287,8 @@
         "スマホ",
         "通話",
         "お願い"
-      ]
+      ],
+      "text_ja": "＼電話していい？／"
     },
     {
       "description": {
@@ -243,6 +301,10 @@
       "intent": [
         "request",
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "スマホを持ってあとで話そと伝える羊"
@@ -276,6 +338,9 @@
       "id": "945321073",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "薬シートを持ってかまってと訴える羊"
@@ -311,6 +376,10 @@
         "question",
         "request"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "スマホを持って返事は？と迫る羊"
       },
@@ -324,6 +393,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "羊",
         "返事は",
@@ -340,7 +412,12 @@
         "anger",
         "sadness"
       ],
+      "has_text": true,
       "id": "945321075",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "スマホを持って出た、無視とすねる羊"
       },
@@ -354,13 +431,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "羊",
         "無視",
         "スマホ",
         "既読スルー",
         "すねる"
-      ]
+      ],
+      "text_ja": "＼出た、無視／"
     },
     {
       "description": {
@@ -370,9 +451,14 @@
         "anger",
         "confusion"
       ],
+      "has_text": true,
       "id": "945321076",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "スマホを持ってダレといる？と詰問する羊"
@@ -393,7 +479,8 @@
         "スマホ",
         "嫉妬",
         "束縛"
-      ]
+      ],
+      "text_ja": "＼ダレといる？／"
     },
     {
       "description": {
@@ -403,7 +490,11 @@
         "confusion",
         "disgust"
       ],
+      "has_text": true,
       "id": "945321077",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "真顔であやしいと疑う羊"
       },
@@ -417,13 +508,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "羊",
         "あやしい",
         "疑惑",
         "真顔",
         "ゆるかわ"
-      ]
+      ],
+      "text_ja": "＼あやしい／"
     },
     {
       "description": {
@@ -433,6 +529,9 @@
         "anger"
       ],
       "id": "945321078",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "包丁を持ってそれもう浮気と断言する羊"
       },
@@ -446,6 +545,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "羊",
         "浮気",
@@ -463,6 +565,10 @@
         "sadness"
       ],
       "id": "945321079",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "スマホを持って優先順位おかしいなと言う羊"
       },
@@ -495,6 +601,9 @@
       "id": "945321080",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "飽きたの？と不安げに尋ねる羊"
@@ -529,6 +638,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ピンクのハートを持って愛がたりないと言う羊"
       },
@@ -542,6 +655,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "羊",
         "愛がたりない",
@@ -558,6 +674,9 @@
         "sadness"
       ],
       "id": "945321082",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "薬シートを持ってほっとかれるとメンヘラになりますと言う羊"
       },
@@ -571,6 +690,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "羊",
         "メンヘラ",
@@ -588,6 +710,9 @@
         "sadness"
       ],
       "id": "945321083",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "薬シートを持ってメンヘラだよお前のせいでと言う羊"
       },
@@ -620,6 +745,9 @@
       "id": "945321084",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "薬シートを持ってメンヘラだけど質問ある？と居直る羊"
@@ -655,6 +783,9 @@
         "refuse",
         "no"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "包丁を持ってもういいですと突き放す羊"
       },
@@ -668,6 +799,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "羊",
         "もういいです",
@@ -688,6 +822,10 @@
       "intent": [
         "refuse",
         "no"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "スマホを持ってよくないけどと本音を漏らす羊"
@@ -718,6 +856,9 @@
         "sadness"
       ],
       "id": "945321087",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ティッシュ箱を持って泣いてないんだからと強がる羊"
       },
@@ -747,7 +888,11 @@
         "love",
         "sadness"
       ],
+      "has_text": true,
       "id": "945321088",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "会いたくて震えると伝える白い羊"
       },
@@ -761,13 +906,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "羊",
         "会いたくて震える",
         "会いたい",
         "恋愛",
         "ゆるかわ"
-      ]
+      ],
+      "text_ja": "＼会いたくて震える／"
     },
     {
       "description": {
@@ -780,6 +929,10 @@
       "id": "945321089",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "スマホを持って会いたいと伝える羊"
@@ -809,9 +962,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "945321090",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "スマホを持っていま帰ると連絡する羊"
@@ -832,7 +990,8 @@
         "スマホ",
         "帰宅連絡",
         "日常"
-      ]
+      ],
+      "text_ja": "＼いま帰る／"
     },
     {
       "description": {
@@ -846,6 +1005,10 @@
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "スマホを持ってただいま、かまってと言う羊"
@@ -876,9 +1039,13 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "945321092",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "おかえり、待ってたとお迎えする羊"
@@ -899,7 +1066,8 @@
         "待ってた",
         "お迎え",
         "愛情"
-      ]
+      ],
+      "text_ja": "＼おかえり、待ってた／"
     },
     {
       "description": {
@@ -912,6 +1080,9 @@
       "id": "945321093",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "飲み物を持っておつかれさまと労う羊"
@@ -941,9 +1112,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "945321094",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ごめん、ゆるしてと謝る白い羊"
@@ -958,13 +1133,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "羊",
         "ごめん",
         "ゆるして",
         "謝罪",
         "ゆるかわ"
-      ]
+      ],
+      "text_ja": "＼ごめん、ゆるして／"
     },
     {
       "description": {
@@ -976,6 +1155,9 @@
       "id": "945321095",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "もっと甘やかしてとねだる白い羊"
@@ -990,6 +1172,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "羊",
         "もっと甘やかして",
@@ -1005,9 +1190,14 @@
       "emotion": [
         "love"
       ],
+      "has_text": true,
       "id": "945321096",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "すきっていってと要求する白い羊"
@@ -1028,7 +1218,8 @@
         "甘え",
         "恋愛",
         "お願い"
-      ]
+      ],
+      "text_ja": "＼すきっていって／"
     },
     {
       "description": {
@@ -1038,9 +1229,14 @@
         "love",
         "excitement"
       ],
+      "has_text": true,
       "id": "945321097",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "100のハートを持って愛してるって100回言ってと迫る羊"
@@ -1055,13 +1251,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "羊",
         "愛してる",
         "100回",
         "ハート",
         "甘え"
-      ]
+      ],
+      "text_ja": "100"
     },
     {
       "description": {
@@ -1073,6 +1273,9 @@
       "id": "945321098",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ぎゅーしてと甘える白い羊"
@@ -1087,6 +1290,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "羊",
         "ぎゅーして",
@@ -1103,9 +1309,13 @@
         "love",
         "excitement"
       ],
+      "has_text": true,
       "id": "945321099",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "キスさせろょうと強気に迫る白い羊"
@@ -1120,13 +1330,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "羊",
         "キス",
         "甘え",
         "強気",
         "恋愛"
-      ]
+      ],
+      "text_ja": "＼キスさせろょう／"
     },
     {
       "description": {
@@ -1136,9 +1350,14 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "945321100",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ピンクのハートを持ってありがと、すきと伝える羊"
@@ -1153,13 +1372,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "羊",
         "ありがと",
         "すき",
         "ハート",
         "感謝"
-      ]
+      ],
+      "text_ja": "＼ありがと、すき／"
     },
     {
       "description": {
@@ -1169,7 +1392,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "945321101",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ピンクの花を持ってずーっと大好きと伝える羊"
       },
@@ -1183,13 +1411,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "羊",
         "ずーっと大好き",
         "花",
         "愛情",
         "かわいい"
-      ]
+      ],
+      "text_ja": "＼ずーっと大好き／"
     },
     {
       "description": {
@@ -1199,7 +1431,11 @@
         "love",
         "excitement"
       ],
+      "has_text": true,
       "id": "945321102",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "世界はそれを愛と呼ぶんだバカと語る白い羊"
       },
@@ -1213,13 +1449,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "羊",
         "愛",
         "ツンデレ",
         "名言風",
         "ゆるかわ"
-      ]
+      ],
+      "text_ja": "世界はそれを愛と呼ぶんだ＼バカ／"
     },
     {
       "description": {
@@ -1233,6 +1473,9 @@
       "intent": [
         "comfort",
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "枕を持ってちゃんと寝てねと気遣う羊"
@@ -1266,6 +1509,9 @@
       "id": "945321104",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "枕を持っておやすみ、すきと言う羊"

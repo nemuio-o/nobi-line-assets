@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "family",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、同意・慰め・気遣い・質問などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -9,6 +20,10 @@
         "calm"
       ],
       "id": "214210158",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "キャンディの上から覗くわたあめ"
       },
@@ -22,6 +37,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わたあめ",
         "キャンディ",
@@ -55,6 +73,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わたあめ",
         "OK",
@@ -71,7 +92,11 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "214210160",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ベッドでZzzと眠るわたあめ"
       },
@@ -85,13 +110,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わたあめ",
         "睡眠",
         "昼寝",
         "ベッド",
         "おやすみ"
-      ]
+      ],
+      "text_ja": "Zzz"
     },
     {
       "description": {
@@ -102,6 +131,9 @@
         "joy"
       ],
       "id": "214210161",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "電球が光ってひらめくわたあめ"
       },
@@ -115,6 +147,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わたあめ",
         "ひらめき",
@@ -131,9 +166,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "214210162",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ピンクの豚とありがとん!"
@@ -148,6 +187,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わたあめ",
         "豚",
@@ -155,7 +197,8 @@
         "ありがとう",
         "感謝",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "ありがとん!"
     },
     {
       "description": {
@@ -165,9 +208,13 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "214210163",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "カバンの陰からいってらっしゃい"
@@ -182,13 +229,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わたあめ",
         "いってらっしゃい",
         "見送り",
         "カバン",
         "挨拶"
-      ]
+      ],
+      "text_ja": "いってらっしゃい"
     },
     {
       "description": {
@@ -198,6 +249,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "214210164",
       "intent": [
         "agree",
@@ -216,13 +268,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わたあめ",
         "うん",
         "返事",
         "マグカップ",
         "賛成"
-      ]
+      ],
+      "text_ja": "うん!!"
     },
     {
       "description": {
@@ -232,6 +288,7 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "214210165",
       "intent": [
         "greeting"
@@ -249,13 +306,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わたあめ",
         "おかえり",
         "家",
         "出迎え",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おかえり"
     },
     {
       "description": {
@@ -264,9 +325,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "214210166",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "おにぎりを差し出すごめんね"
@@ -281,13 +346,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "わたあめ",
         "ごめんね",
         "おにぎり",
         "謝罪",
         "かわいい"
-      ]
+      ],
+      "text_ja": "ごめんね"
     },
     {
       "description": {
@@ -296,9 +366,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "214210167",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "白米茶碗とおはよ!!"
@@ -313,13 +388,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わたあめ",
         "おはよう",
         "ご飯",
         "朝",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おはよ!!"
     },
     {
       "description": {
@@ -329,7 +408,11 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "214210168",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "黄色いバスタブでおふろ"
       },
@@ -343,13 +426,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わたあめ",
         "おふろ",
         "お風呂",
         "入浴",
         "リラックス"
-      ]
+      ],
+      "text_ja": "おふろ"
     },
     {
       "description": {
@@ -359,9 +446,13 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "214210169",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "眠る星とおやすみいいユメみてね"
@@ -376,13 +467,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わたあめ",
         "おやすみ",
         "星",
         "夜",
         "睡眠"
-      ]
+      ],
+      "text_ja": "おやすみ いいユメみてね"
     },
     {
       "description": {
@@ -392,6 +487,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "214210170",
       "intent": [
         "request"
@@ -409,13 +505,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "わたあめ",
         "おねがいします",
         "ぺこり",
         "お願い",
         "食事"
-      ]
+      ],
+      "text_ja": "おねがいします!!"
     },
     {
       "description": {
@@ -425,7 +526,11 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "214210171",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "がま口財布を見てお金が…"
       },
@@ -439,13 +544,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わたあめ",
         "お金が",
         "財布",
         "金欠",
         "困る"
-      ]
+      ],
+      "text_ja": "お金が…"
     },
     {
       "description": {
@@ -455,7 +564,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "214210172",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ピンクの車でおでかけ中"
       },
@@ -469,13 +582,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わたあめ",
         "おでかけ中",
         "車",
         "ドライブ",
         "外出"
-      ]
+      ],
+      "text_ja": "おでかけ中"
     },
     {
       "description": {
@@ -485,6 +602,7 @@
         "love",
         "sadness"
       ],
+      "has_text": true,
       "id": "214210173",
       "intent": [
         "comfort"
@@ -502,13 +620,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わたあめ",
         "お大事にね",
         "薬",
         "気遣い",
         "体調"
-      ]
+      ],
+      "text_ja": "お大事にね"
     },
     {
       "description": {
@@ -518,9 +640,13 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "214210174",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "湯呑みと一緒におつかれさま!お茶どーぞ"
@@ -535,13 +661,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わたあめ",
         "おつかれさま",
         "お茶",
         "労い",
         "休憩"
-      ]
+      ],
+      "text_ja": "おつかれさま!お茶どーぞ"
     },
     {
       "description": {
@@ -551,6 +681,7 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "214210175",
       "name": {
         "ja": "緑の鉛筆とお勉強になります"
@@ -565,13 +696,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "わたあめ",
         "お勉強になります",
         "鉛筆",
         "勉強",
         "納得"
-      ]
+      ],
+      "text_ja": "お勉強になります"
     },
     {
       "description": {
@@ -581,7 +717,13 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "214210176",
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "クマのぬいぐるみにきゅん"
       },
@@ -595,13 +737,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わたあめ",
         "きゅん",
         "クマ",
         "ハート",
         "ときめき"
-      ]
+      ],
+      "text_ja": "きゅん"
     },
     {
       "description": {
@@ -611,6 +757,7 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "214210177",
       "name": {
         "ja": "枕を抱えてくたくたです"
@@ -625,13 +772,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わたあめ",
         "くたくた",
         "疲れ",
         "ぐったり",
         "疲労"
-      ]
+      ],
+      "text_ja": "くたくたです"
     },
     {
       "description": {
@@ -641,10 +792,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "214210178",
       "intent": [
         "question",
         "comfort"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "黄色いカップでコーヒーでもいかがですか?"
@@ -659,13 +814,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "わたあめ",
         "コーヒー",
         "休憩",
         "カフェ",
         "敬語"
-      ]
+      ],
+      "text_ja": "コーヒーでもいかがですか?"
     },
     {
       "description": {
@@ -674,7 +834,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "214210179",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "開いた本の上からじー"
       },
@@ -688,13 +852,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わたあめ",
         "じー",
         "本",
         "覗く",
         "様子見"
-      ]
+      ],
+      "text_ja": "じー"
     },
     {
       "description": {
@@ -704,9 +872,13 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "214210180",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "バナナに乗ってそうなの??"
@@ -721,13 +893,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わたあめ",
         "そうなの",
         "バナナ",
         "質問",
         "驚き"
-      ]
+      ],
+      "text_ja": "そうなの??"
     },
     {
       "description": {
@@ -737,7 +913,11 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "214210181",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "Tシャツの袖からちらり"
       },
@@ -751,13 +931,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わたあめ",
         "ちらり",
         "Tシャツ",
         "覗く",
         "かわいい"
-      ]
+      ],
+      "text_ja": "ちらり"
     },
     {
       "description": {
@@ -766,7 +950,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "214210182",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "大きな木陰でのんびり"
       },
@@ -780,13 +968,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わたあめ",
         "のんびり",
         "木",
         "リラックス",
         "休日"
-      ]
+      ],
+      "text_ja": "のんびり"
     },
     {
       "description": {
@@ -795,6 +987,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "214210183",
       "intent": [
         "answer",
@@ -813,13 +1006,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わたあめ",
         "はーい",
         "レモン",
         "返事",
         "明るい"
-      ]
+      ],
+      "text_ja": "はーい!!"
     },
     {
       "description": {
@@ -830,6 +1027,9 @@
         "joy"
       ],
       "id": "214210184",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "大きなピンクハートとわたあめ"
       },
@@ -843,6 +1043,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わたあめ",
         "ハート",
@@ -862,6 +1065,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "プレゼント箱の横から覗くわたあめ"
       },
@@ -875,6 +1081,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わたあめ",
         "プレゼント",
@@ -891,6 +1100,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "214210186",
       "intent": [
         "greeting",
@@ -909,13 +1119,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わたあめ",
         "よろしくね",
         "メロン",
         "挨拶",
         "フルーツ"
-      ]
+      ],
+      "text_ja": "よろしくね!"
     },
     {
       "description": {
@@ -925,10 +1139,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "214210187",
       "intent": [
         "question",
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ビールジョッキとのみ行く??"
@@ -943,13 +1161,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わたあめ",
         "のみ行く",
         "ビール",
         "飲み会",
         "誘い"
-      ]
+      ],
+      "text_ja": "のみ行く??"
     },
     {
       "description": {
@@ -958,9 +1180,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "214210188",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ニワトリ時計となんじ??"
@@ -975,13 +1202,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わたあめ",
         "なんじ",
         "時計",
         "時間",
         "確認"
-      ]
+      ],
+      "text_ja": "なんじ??"
     },
     {
       "description": {
@@ -992,6 +1223,9 @@
         "excitement"
       ],
       "id": "214210189",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "マイクの前で楽しく歌うわたあめ"
       },
@@ -1005,6 +1239,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わたあめ",
         "カラオケ",
@@ -1034,6 +1271,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わたあめ",
         "玉ねぎ",
@@ -1050,10 +1290,14 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "214210191",
       "intent": [
         "encourage",
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ピンクの花と元気だしてね!"
@@ -1068,13 +1312,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わたあめ",
         "元気だしてね",
         "花",
         "励まし",
         "慰め"
-      ]
+      ],
+      "text_ja": "元気だしてね!"
     },
     {
       "description": {
@@ -1083,7 +1331,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "214210192",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "笑文字入りりんごで笑うわたあめ"
       },
@@ -1097,13 +1349,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わたあめ",
         "笑",
         "りんご",
         "爆笑",
         "楽しい"
-      ]
+      ],
+      "text_ja": "笑"
     },
     {
       "description": {
@@ -1113,9 +1369,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "214210193",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "吹き出しアイコンと連絡するね!"
@@ -1130,13 +1390,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わたあめ",
         "連絡するね",
         "連絡",
         "LINE",
         "約束"
-      ]
+      ],
+      "text_ja": "連絡するね!"
     },
     {
       "description": {
@@ -1146,6 +1410,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "214210194",
       "intent": [
         "ok",
@@ -1164,13 +1429,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わたあめ",
         "りょうかい",
         "了解",
         "ナス",
         "野菜"
-      ]
+      ],
+      "text_ja": "りょうかい!"
     },
     {
       "description": {
@@ -1180,6 +1449,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "214210195",
       "intent": [
         "celebrate"
@@ -1197,13 +1467,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わたあめ",
         "大当り",
         "当たり",
         "ラッキー",
         "お祝い"
-      ]
+      ],
+      "text_ja": "大当り!!"
     },
     {
       "description": {
@@ -1213,9 +1487,13 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "214210196",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "忍者姿のしのびないっす!!"
@@ -1230,13 +1508,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わたあめ",
         "忍者",
         "しのびない",
         "手裏剣",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "しのびないっす!!"
     },
     {
       "description": {
@@ -1246,10 +1528,14 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "214210197",
       "intent": [
         "encourage",
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "四つ葉のクローバーとしあわせをいのってる!"
@@ -1264,13 +1550,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わたあめ",
         "四つ葉のクローバー",
         "幸せ",
         "応援",
         "幸運"
-      ]
+      ],
+      "text_ja": "しあわせをいのってる!"
     }
   ],
   "license": "CC0-1.0",

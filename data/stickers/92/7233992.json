@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、別れ・おやすみ・あいさつ・お祝いなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,10 @@
       "id": "172887974",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "カボチャを掲げて感謝ノ気持ち！と言う農家のクマ"
@@ -41,7 +56,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "172887975",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "大根を引っこ抜いて収穫！と喜ぶクマ"
       },
@@ -61,7 +80,8 @@
         "収穫",
         "大根",
         "畑"
-      ]
+      ],
+      "text_ja": "収穫！"
     },
     {
       "description": {
@@ -72,6 +92,11 @@
         "excitement"
       ],
       "id": "172887976",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "両手に大根を掲げて踊る農家のクマ"
       },
@@ -101,9 +126,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "172887977",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "米俵の山から豊作！！と喜ぶクマ"
@@ -124,7 +154,8 @@
         "豊作",
         "米俵",
         "稲穂"
-      ]
+      ],
+      "text_ja": "豊作！！"
     },
     {
       "description": {
@@ -134,6 +165,9 @@
         "sadness"
       ],
       "id": "172887978",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "畑の前で不作…と落ち込む農家のクマ"
       },
@@ -164,6 +198,9 @@
         "surprise"
       ],
       "id": "172887979",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "首を傾げてホ〜と感心するクマ"
       },
@@ -193,9 +230,13 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "172887980",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "冷や汗をかいてスミマセン！と謝るクマ"
@@ -216,7 +257,8 @@
         "スミマセン",
         "謝罪",
         "汗"
-      ]
+      ],
+      "text_ja": "スミマセン！"
     },
     {
       "description": {
@@ -225,7 +267,11 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "172887981",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "腕組みしてフンッとすねるクマ"
       },
@@ -245,7 +291,8 @@
         "フンッ",
         "不機嫌",
         "腕組み"
-      ]
+      ],
+      "text_ja": "フンッ"
     },
     {
       "description": {
@@ -255,6 +302,9 @@
         "sadness"
       ],
       "id": "172887982",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "両目から涙を流して泣く農家のクマ"
       },
@@ -289,6 +339,9 @@
         "answer",
         "ok"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "元気よく手を挙げてハイッ！と答えるクマ"
       },
@@ -318,7 +371,12 @@
         "joy",
         "confusion"
       ],
+      "has_text": true,
       "id": "172887984",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "舌を出してテヘペロと照れるクマ"
       },
@@ -338,7 +396,8 @@
         "テヘペロ",
         "照れ",
         "うっかり"
-      ]
+      ],
+      "text_ja": "テヘペロ"
     },
     {
       "description": {
@@ -349,6 +408,10 @@
         "sadness"
       ],
       "id": "172887985",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ダウンジャケットでサムイ…！と震えるクマ"
       },
@@ -378,6 +441,10 @@
         "tired"
       ],
       "id": "172887986",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "強い日差しの中でアツイ…！と汗をかく農家のクマ"
       },
@@ -409,6 +476,11 @@
         "joy"
       ],
       "id": "172887987",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "一升瓶の日本酒を片手に晩酌するクマ"
       },
@@ -438,9 +510,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "172887988",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "ビールジョッキを掲げてBEER!と乾杯するクマ"
@@ -461,7 +538,8 @@
         "BEER",
         "ビール",
         "乾杯"
-      ]
+      ],
+      "text_ja": "BEER!"
     },
     {
       "description": {
@@ -470,7 +548,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "172887989",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "畑に種をまくタネまき中のクマ"
       },
@@ -490,7 +572,8 @@
         "タネまき中",
         "農作業",
         "種まき"
-      ]
+      ],
+      "text_ja": "タネまき中"
     },
     {
       "description": {
@@ -500,7 +583,11 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "172887990",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "麦わら帽子でクワを振るう仕事中！のクマ"
       },
@@ -520,7 +607,8 @@
         "仕事中",
         "麦わら帽子",
         "農作業"
-      ]
+      ],
+      "text_ja": "仕事中！"
     },
     {
       "description": {
@@ -531,6 +619,9 @@
         "calm"
       ],
       "id": "172887991",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "赤いトラクターを運転して手を振るクマ"
       },
@@ -560,6 +651,9 @@
         "joy"
       ],
       "id": "172887992",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "野菜かごの前で自信作！と胸を張るクマ"
       },
@@ -590,6 +684,10 @@
         "joy"
       ],
       "id": "172887993",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "野菜を抱えてI LOVE FARM!と微笑むクマ"
       },
@@ -622,6 +720,11 @@
       "id": "172887994",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "布団から飛び起きて早起キッ！と言うクマ"
@@ -656,6 +759,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "山の朝日を浴びて良い朝っ！と伸びをするクマ"
       },
@@ -689,6 +796,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ナイトキャップでZZZと熟睡するクマ"
       },
@@ -719,6 +830,10 @@
         "gratitude"
       ],
       "id": "172887997",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "畑に降る雨を恵み！と喜ぶ農家のクマ"
       },
@@ -748,6 +863,11 @@
         "calm"
       ],
       "id": "172887998",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "雨の中で青い傘をさして立つクマ"
       },
@@ -777,10 +897,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "172887999",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "敬礼してヨロシクオ願イシマス！と言うクマ"
@@ -801,7 +925,8 @@
         "ヨロシクオ願イシマス",
         "敬礼",
         "挨拶"
-      ]
+      ],
+      "text_ja": "ヨロシクオ願イシマス！"
     },
     {
       "description": {
@@ -812,6 +937,9 @@
         "joy"
       ],
       "id": "172888000",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "汗だくでヤリキッタ…！と満足するクマ"
       },
@@ -841,6 +969,10 @@
         "joy"
       ],
       "id": "172888001",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "音符を浮かべて両手を広げるご機嫌なクマ"
       },
@@ -870,7 +1002,11 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "172888002",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "顎に手を当てふむと考えるクマ"
       },
@@ -890,7 +1026,8 @@
         "ふむ",
         "考え中",
         "思案"
-      ]
+      ],
+      "text_ja": "ふむ"
     },
     {
       "description": {
@@ -904,6 +1041,9 @@
       "intent": [
         "comfort",
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "座り込んで汗を拭きオツカレサマデシタ！と言うクマ"
@@ -935,6 +1075,9 @@
         "joy"
       ],
       "id": "172888004",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "スーツを着こなしてビシッ！！と決めるクマ"
       },
@@ -948,6 +1091,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "クマ",
         "スーツ",
@@ -963,7 +1109,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "172888005",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "左端からチラッと顔を覗かせるクマ"
       },
@@ -983,7 +1133,8 @@
         "チラッ",
         "覗き見",
         "様子見"
-      ]
+      ],
+      "text_ja": "チラッ"
     },
     {
       "description": {
@@ -994,6 +1145,9 @@
         "sadness"
       ],
       "id": "172888006",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "縦線を引いてショックを受ける農家のクマ"
       },
@@ -1023,9 +1177,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "172888007",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "両手を挙げてガンバレッ！！と応援するクマ"
@@ -1046,7 +1204,8 @@
         "ガンバレッ",
         "応援",
         "エール"
-      ]
+      ],
+      "text_ja": "ガンバレッ！！"
     },
     {
       "description": {
@@ -1057,6 +1216,9 @@
         "excitement"
       ],
       "id": "172888008",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "お腹を抱えてハハハハハ！と大爆笑するクマ"
       },
@@ -1086,7 +1248,11 @@
         "fear",
         "surprise"
       ],
+      "has_text": true,
       "id": "172888009",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "冷や汗を飛ばして緊急！！と猛ダッシュするクマ"
       },
@@ -1106,7 +1272,8 @@
         "緊急",
         "走る",
         "焦り"
-      ]
+      ],
+      "text_ja": "緊急！！"
     },
     {
       "description": {
@@ -1121,6 +1288,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "キラッと親指を立ててサムズアップするクマ"
       },
@@ -1134,6 +1305,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "クマ",
         "農家",
@@ -1150,7 +1324,11 @@
         "confusion",
         "fear"
       ],
+      "has_text": true,
       "id": "172888011",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "頭を抱えてコマッタ…と悩むクマ"
       },
@@ -1170,7 +1348,8 @@
         "コマッタ",
         "困った",
         "汗"
-      ]
+      ],
+      "text_ja": "コマッタ…"
     },
     {
       "description": {
@@ -1181,6 +1360,9 @@
         "calm"
       ],
       "id": "172888012",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "鼻ちょうちんで休けい…と昼寝するクマ"
       },
@@ -1213,6 +1395,9 @@
       "id": "172888013",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "片手を挙げてそれではまた！と去るクマ"

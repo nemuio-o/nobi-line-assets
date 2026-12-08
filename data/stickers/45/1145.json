@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、断り・お祝い・質問などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,11 @@
       "id": "19487",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
       ],
       "name": {
         "ja": "音符と一緒に抱きしめる"
@@ -43,6 +59,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "回って陽気に踊る"
       },
@@ -71,6 +91,10 @@
         "excitement"
       ],
       "id": "19489",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "音楽に夢中になる"
       },
@@ -103,6 +127,9 @@
         "refuse",
         "no"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "手のひらで止める"
       },
@@ -130,6 +157,9 @@
         "excitement"
       ],
       "id": "19491",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "背を向けて駆ける"
       },
@@ -158,6 +188,9 @@
         "surprise"
       ],
       "id": "19492",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "壁の陰からのぞく"
       },
@@ -188,6 +221,10 @@
       "id": "19493",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "手がかりを探して迷う"
@@ -221,6 +258,9 @@
         "apology",
         "thanks"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "深く頭を下げる"
       },
@@ -234,6 +274,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お辞儀",
         "謝意",
@@ -249,6 +292,10 @@
         "excitement"
       ],
       "id": "19495",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "水中をすいすい進む"
       },
@@ -277,6 +324,9 @@
         "fear"
       ],
       "id": "19496",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "突然の衝撃に固まる"
       },
@@ -304,6 +354,9 @@
         "excitement"
       ],
       "id": "19497",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "勢いよく駆け抜ける"
       },
@@ -335,6 +388,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "星を散らして舌を出す"
       },
@@ -363,6 +420,9 @@
         "tired"
       ],
       "id": "19499",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "石壁の穴にこもる"
       },
@@ -391,6 +451,10 @@
         "tired"
       ],
       "id": "19500",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "静かにひと休み"
       },
@@ -419,6 +483,10 @@
         "excitement"
       ],
       "id": "19501",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "ごちそうを頬張る"
       },
@@ -446,6 +514,9 @@
         "anger"
       ],
       "id": "19502",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "腕を組んでむっとする"
       },
@@ -476,6 +547,9 @@
       "id": "19503",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "横目で不満を示す"
@@ -509,6 +583,9 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "歯を食いしばって了承する"
       },
@@ -537,6 +614,9 @@
         "tired"
       ],
       "id": "19505",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "涙をぬぐう"
       },
@@ -565,6 +645,9 @@
         "anger"
       ],
       "id": "19506",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "こらえきれず泣く"
       },
@@ -593,6 +676,10 @@
         "joy"
       ],
       "id": "19507",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "頬を染めて微笑む"
       },
@@ -620,6 +707,9 @@
         "calm"
       ],
       "id": "19508",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "そっと頬に手を添える"
       },
@@ -648,6 +738,9 @@
         "joy"
       ],
       "id": "19509",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "口元を隠して照れる"
       },
@@ -679,6 +772,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "朝の光に伸びをする"
       },
@@ -706,6 +802,10 @@
         "anger"
       ],
       "id": "19511",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "木に八つ当たりする"
       },
@@ -737,6 +837,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "首をかしげて尋ねる"
       },
@@ -765,6 +868,11 @@
         "excitement"
       ],
       "id": "19513",
+      "motif": [
+        "human",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "鍋をかき混ぜる"
       },
@@ -795,6 +903,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "静かに夜を告げる"
       },
@@ -823,6 +934,9 @@
         "tired"
       ],
       "id": "19515",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "肖像画に向き合う"
       },
@@ -854,6 +968,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "腕を組んで冷たく見る"
       },
@@ -881,6 +998,9 @@
         "anger"
       ],
       "id": "19517",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "炎を背ににらむ"
       },
@@ -909,6 +1029,9 @@
         "anger"
       ],
       "id": "19518",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "突然の気づきに驚く"
       },
@@ -939,6 +1062,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "指を突きつけて叱る"
       },
@@ -967,6 +1093,9 @@
         "calm"
       ],
       "id": "19520",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "腕を組んで黙り込む"
       },
@@ -995,6 +1124,9 @@
         "surprise"
       ],
       "id": "19521",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "背後の気配に怯える"
       },
@@ -1023,6 +1155,9 @@
         "excitement"
       ],
       "id": "19522",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "影の人物に立ち向かう"
       },
@@ -1051,6 +1186,9 @@
         "surprise"
       ],
       "id": "19523",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "背後から迫る影"
       },
@@ -1079,6 +1217,9 @@
         "confusion"
       ],
       "id": "19524",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "頭を抱えて悩む"
       },
@@ -1110,6 +1251,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "虫眼鏡で確かめる"
       },
@@ -1138,6 +1283,10 @@
         "calm"
       ],
       "id": "19526",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "布団でぐっすり眠る"
       },

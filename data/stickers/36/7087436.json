@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・返答・同意などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -13,6 +23,10 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "サメと植木鉢の猫のよろしくお願いします"
       },
@@ -26,6 +40,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "猫",
         "サメ",
@@ -45,6 +62,9 @@
       "id": "168175839",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "サメの着ぐるみを着た猫のこんにちは"
@@ -80,6 +100,9 @@
         "refuse",
         "no"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "サメに噛まれながら断る猫のお断りします"
       },
@@ -93,6 +116,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "サメ",
@@ -108,7 +134,12 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "168175841",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "サメに頭を噛まれる猫のごはん"
       },
@@ -122,13 +153,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "サメ",
         "ごはん",
         "食事",
         "シュール"
-      ]
+      ],
+      "text_ja": "ごはん"
     },
     {
       "description": {
@@ -138,10 +173,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "168175842",
       "intent": [
         "question",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "サメの口から顔を出す猫の呼んだ?"
@@ -156,13 +195,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "猫",
         "サメ",
         "呼んだ",
         "登場",
         "手描き"
-      ]
+      ],
+      "text_ja": "呼んだ?"
     },
     {
       "description": {
@@ -175,6 +218,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "サメを頭に乗せて座る猫のわかった"
@@ -189,6 +235,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "サメ",
@@ -210,6 +259,9 @@
         "answer",
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "サメの背中から覗く猫のお待ちしてます"
       },
@@ -223,6 +275,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "猫",
         "サメ",
@@ -239,9 +294,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "168175845",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "サメに噛まれつつ伸びをする猫のおはよう"
@@ -262,7 +321,8 @@
         "おはよう",
         "朝",
         "伸び"
-      ]
+      ],
+      "text_ja": "おはよう"
     },
     {
       "description": {
@@ -272,10 +332,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "168175846",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "片足を前に出して座る猫のいいね"
@@ -296,7 +360,8 @@
         "賛成",
         "お座り",
         "ゆるい"
-      ]
+      ],
+      "text_ja": "いいね"
     },
     {
       "description": {
@@ -307,6 +372,10 @@
         "calm"
       ],
       "id": "168175847",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "キラキラ星を浮かべて座る猫"
       },
@@ -320,6 +389,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "pop"
+      ],
       "tags": [
         "猫",
         "キラキラ",
@@ -337,6 +410,9 @@
         "surprise"
       ],
       "id": "168175848",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "集中線の中で勢いづく灰白猫"
       },
@@ -350,6 +426,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "集中線",
@@ -367,6 +446,9 @@
         "confusion"
       ],
       "id": "168175849",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "冷や汗をかいて焦る灰白猫"
       },
@@ -410,6 +492,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "handdrawn"
+      ],
       "tags": [
         "サメ",
         "真顔",
@@ -440,6 +526,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "サメ",
         "喜び",
@@ -469,6 +558,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "サメ",
         "ウインク",
@@ -499,6 +591,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "サメ",
         "爆笑",
@@ -515,9 +610,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "168175854",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "足が何本も増えて走る猫の今から向かいます"
@@ -532,13 +632,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "今から向かいます",
         "走る",
         "急ぐ",
         "シュール"
-      ]
+      ],
+      "text_ja": "今から向かいます"
     },
     {
       "description": {
@@ -551,6 +655,9 @@
       "id": "168175855",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "逆立ちのように傾く猫のそうなの?"
@@ -565,6 +672,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "そうなの",
@@ -585,6 +695,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "二本足で立ってお願いする猫"
       },
@@ -598,6 +712,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "猫",
         "お願いします",
@@ -614,7 +731,11 @@
         "confusion",
         "tired"
       ],
+      "has_text": true,
       "id": "168175857",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "両手を高く上げる猫のお手上げ"
       },
@@ -628,13 +749,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "お手上げ",
         "降参",
         "バンザイ",
         "シュール"
-      ]
+      ],
+      "text_ja": "お手上げ"
     },
     {
       "description": {
@@ -644,6 +769,9 @@
         "calm"
       ],
       "id": "168175858",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "サメの口からじっと覗く灰白猫"
       },
@@ -657,6 +785,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "サメ",
@@ -673,7 +804,11 @@
         "surprise",
         "fear"
       ],
+      "has_text": true,
       "id": "168175859",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "震えて驚く灰白猫のビクッ"
       },
@@ -693,7 +828,8 @@
         "驚き",
         "びっくり",
         "ゆるい"
-      ]
+      ],
+      "text_ja": "ビクッ"
     },
     {
       "description": {
@@ -703,10 +839,14 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "168175860",
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "羊のようなもこもこ毛の猫のおやすみ"
@@ -727,7 +867,8 @@
         "おやすみ",
         "もこもこ",
         "睡眠"
-      ]
+      ],
+      "text_ja": "おやすみ"
     },
     {
       "description": {
@@ -737,9 +878,13 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "168175861",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "毛を刈られて震える猫の申し訳ございません"
@@ -754,13 +899,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "polite"
+      ],
       "tags": [
         "猫",
         "申し訳ございません",
         "謝罪",
         "サマーカット",
         "シュール"
-      ]
+      ],
+      "text_ja": "申し訳ございません"
     },
     {
       "description": {
@@ -773,6 +923,9 @@
       "id": "168175862",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "振り返ってお祝いする茶白猫のおめでとう"
@@ -803,7 +956,11 @@
         "tired",
         "disgust"
       ],
+      "has_text": true,
       "id": "168175863",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "寝そべって頬杖をつく茶白猫のめんどくさい"
       },
@@ -823,7 +980,8 @@
         "めんどくさい",
         "だるい",
         "脱力"
-      ]
+      ],
+      "text_ja": "めんどくさい"
     },
     {
       "description": {
@@ -834,6 +992,10 @@
         "calm"
       ],
       "id": "168175864",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "立ったまま居眠りする茶白猫"
       },
@@ -867,6 +1029,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "唐草模様のほっかむりをした猫のお金ほしい"
       },
@@ -880,6 +1046,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "お金",
@@ -895,7 +1064,11 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "168175866",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "猛スピードで向かってくる灰白猫のビュオッ"
       },
@@ -915,7 +1088,8 @@
         "ダッシュ",
         "勢い",
         "急ぐ"
-      ]
+      ],
+      "text_ja": "ビュオッ"
     },
     {
       "description": {
@@ -926,6 +1100,9 @@
         "fear"
       ],
       "id": "168175867",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "静かに震えて怒る灰白猫"
       },
@@ -955,7 +1132,11 @@
         "calm",
         "disgust"
       ],
+      "has_text": true,
       "id": "168175868",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "香箱座りで興味なさそうな灰白猫のふーん"
       },
@@ -975,7 +1156,8 @@
         "香箱座り",
         "無関心",
         "塩対応"
-      ]
+      ],
+      "text_ja": "ふーん"
     },
     {
       "description": {
@@ -985,10 +1167,15 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "168175869",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "緑の湯呑みを持つ灰白猫のお疲れ様"
@@ -1003,13 +1190,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "猫",
         "お疲れ様",
         "お茶",
         "労い",
         "ほっこり"
-      ]
+      ],
+      "text_ja": "お疲れ様"
     },
     {
       "description": {
@@ -1019,10 +1211,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "168175870",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "片手をピンと伸ばす白黒猫のいいね"
@@ -1037,13 +1233,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "猫",
         "白黒",
         "いいね",
         "賛成",
         "ゆるい"
-      ]
+      ],
+      "text_ja": "いいね"
     },
     {
       "description": {
@@ -1058,6 +1258,9 @@
         "greeting",
         "thanks"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "丸まってお辞儀する白黒猫のペコリッ"
       },
@@ -1071,6 +1274,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "猫",
         "白黒",
@@ -1090,6 +1297,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "二本足で立って制止する白黒猫の少々お待ちください"
       },
@@ -1103,6 +1314,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "猫",
         "白黒",
@@ -1119,10 +1334,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "168175873",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "敬礼して座る白黒猫の承知しました"
@@ -1137,13 +1356,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "猫",
         "白黒",
         "承知しました",
         "敬礼",
         "了解"
-      ]
+      ],
+      "text_ja": "承知しました"
     },
     {
       "description": {
@@ -1157,6 +1381,9 @@
       "intent": [
         "apology",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "サメに乗ったまま焦る猫の遅くなります"
@@ -1186,6 +1413,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "168175875",
       "intent": [
         "answer"
@@ -1203,13 +1431,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "サメ",
         "確認中",
         "調査",
         "連絡",
         "手描き"
-      ]
+      ],
+      "text_ja": "確認中…"
     },
     {
       "description": {
@@ -1218,6 +1450,7 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "168175876",
       "name": {
         "ja": "目を閉じてぐったり横たわるサメの疲れました"
@@ -1238,7 +1471,8 @@
         "ぐったり",
         "脱力",
         "お疲れ"
-      ]
+      ],
+      "text_ja": "疲れました"
     },
     {
       "description": {
@@ -1249,6 +1483,9 @@
         "surprise"
       ],
       "id": "168175877",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "サメの着ぐるみに縦に丸呑みされた猫"
       },
@@ -1262,6 +1499,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "handdrawn"
+      ],
       "tags": [
         "猫",
         "サメ",

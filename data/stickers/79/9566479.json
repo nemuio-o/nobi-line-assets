@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、質問・断り・お礼などのやり取りに使えるユーモア・ノリの良い表現のスタンプセット（全40種）。"
+    },
+    "tone": "playful"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +19,7 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "248663190",
       "intent": [
         "thanks"
@@ -30,7 +42,8 @@
         "ありがとう",
         "合掌",
         "感謝"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -40,10 +53,14 @@
         "calm",
         "disgust"
       ],
+      "has_text": true,
       "id": "248663191",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "それで妥協するよと微笑む神戸キャラ"
@@ -63,7 +80,8 @@
         "妥協",
         "皮肉",
         "合掌"
-      ]
+      ],
+      "text_ja": "ありがとう ありがとう 神戸"
     },
     {
       "description": {
@@ -73,6 +91,7 @@
         "calm",
         "anger"
       ],
+      "has_text": true,
       "id": "248663192",
       "intent": [
         "refuse",
@@ -96,7 +115,8 @@
         "断り",
         "拒否",
         "皮肉"
-      ]
+      ],
+      "text_ja": "ありがとう 神戸"
     },
     {
       "description": {
@@ -106,9 +126,13 @@
         "confusion",
         "disgust"
       ],
+      "has_text": true,
       "id": "248663193",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "何いってるかわかんないわと微笑む神戸キャラ"
@@ -128,7 +152,8 @@
         "困惑",
         "皮肉",
         "合掌"
-      ]
+      ],
+      "text_ja": "ありがとう 神戸"
     },
     {
       "description": {
@@ -138,6 +163,7 @@
         "disgust",
         "calm"
       ],
+      "has_text": true,
       "id": "248663194",
       "intent": [
         "question"
@@ -160,7 +186,8 @@
         "皮肉",
         "いいね",
         "合掌"
-      ]
+      ],
+      "text_ja": "ありがとう 神戸"
     },
     {
       "description": {
@@ -202,6 +229,7 @@
         "disgust",
         "calm"
       ],
+      "has_text": true,
       "id": "248663196",
       "name": {
         "ja": "大したことないねと微笑む神戸キャラ"
@@ -221,7 +249,8 @@
         "皮肉",
         "辛口",
         "合掌"
-      ]
+      ],
+      "text_ja": "ありがとう 神戸"
     },
     {
       "description": {
@@ -230,6 +259,7 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "248663197",
       "intent": [
         "refuse"
@@ -252,7 +282,8 @@
         "怒り",
         "許さない",
         "皮肉"
-      ]
+      ],
+      "text_ja": "ありがとう 神戸"
     },
     {
       "description": {
@@ -262,6 +293,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "248663198",
       "intent": [
         "thanks"
@@ -284,7 +316,8 @@
         "嬉しい",
         "皮肉",
         "合掌"
-      ]
+      ],
+      "text_ja": "ありがとう 神戸"
     },
     {
       "description": {
@@ -293,6 +326,7 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "248663199",
       "name": {
         "ja": "ハラワタ煮えくり返るわと微笑む神戸キャラ"
@@ -312,7 +346,8 @@
         "激怒",
         "皮肉",
         "合掌"
-      ]
+      ],
+      "text_ja": "ありがとう 神戸"
     },
     {
       "description": {
@@ -322,6 +357,7 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "248663200",
       "name": {
         "ja": "涙が止まりませんと微笑む神戸キャラ"
@@ -341,7 +377,8 @@
         "涙",
         "悲しみ",
         "合掌"
-      ]
+      ],
+      "text_ja": "ありがとう 神戸"
     },
     {
       "description": {
@@ -351,6 +388,7 @@
         "joy",
         "disgust"
       ],
+      "has_text": true,
       "id": "248663201",
       "name": {
         "ja": "とても笑えるよあははははと微笑む神戸キャラ"
@@ -370,7 +408,8 @@
         "笑い",
         "皮肉",
         "合掌"
-      ]
+      ],
+      "text_ja": "ありがとう 神戸"
     },
     {
       "description": {
@@ -379,6 +418,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "248663202",
       "name": {
         "ja": "おかげでかなり凹んでますと微笑む神戸キャラ"
@@ -398,7 +438,8 @@
         "落ち込み",
         "皮肉",
         "合掌"
-      ]
+      ],
+      "text_ja": "ありがとう 神戸"
     },
     {
       "description": {
@@ -408,7 +449,11 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "248663203",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "打ちのめされたよと微笑む神戸キャラ"
       },
@@ -426,7 +471,8 @@
         "神戸",
         "ショック",
         "合掌"
-      ]
+      ],
+      "text_ja": "ありがとう 神戸"
     },
     {
       "description": {
@@ -436,6 +482,7 @@
         "anger",
         "disgust"
       ],
+      "has_text": true,
       "id": "248663204",
       "intent": [
         "refuse"
@@ -453,12 +500,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "神戸",
         "ツッコミ",
         "辛口",
         "合掌"
-      ]
+      ],
+      "text_ja": "ありがとう 神戸"
     },
     {
       "description": {
@@ -468,6 +519,7 @@
         "disgust",
         "calm"
       ],
+      "has_text": true,
       "id": "248663205",
       "name": {
         "ja": "昔は感謝してたと微笑む神戸キャラ"
@@ -487,7 +539,8 @@
         "皮肉",
         "感謝",
         "合掌"
-      ]
+      ],
+      "text_ja": "ありがとう 神戸"
     },
     {
       "description": {
@@ -497,6 +550,7 @@
         "anger",
         "excitement"
       ],
+      "has_text": true,
       "id": "248663206",
       "name": {
         "ja": "倍返しでお返しするよと微笑む神戸キャラ"
@@ -516,7 +570,8 @@
         "倍返し",
         "皮肉",
         "合掌"
-      ]
+      ],
+      "text_ja": "ありがとう 神戸"
     },
     {
       "description": {
@@ -526,6 +581,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "248663207",
       "name": {
         "ja": "この恩は三日で忘れると微笑む神戸キャラ"
@@ -545,7 +601,8 @@
         "皮肉",
         "ユーモア",
         "合掌"
-      ]
+      ],
+      "text_ja": "ありがとう 神戸"
     },
     {
       "description": {
@@ -555,7 +612,11 @@
         "anger",
         "gratitude"
       ],
+      "has_text": true,
       "id": "248663208",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "感謝の分だけうらみもあるけどと微笑む神戸キャラ"
       },
@@ -574,7 +635,8 @@
         "本音",
         "皮肉",
         "合掌"
-      ]
+      ],
+      "text_ja": "ありがとう 神戸"
     },
     {
       "description": {
@@ -584,6 +646,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "248663209",
       "intent": [
         "request"
@@ -606,7 +669,8 @@
         "飲み会",
         "誘い",
         "合掌"
-      ]
+      ],
+      "text_ja": "ありがとう 神戸"
     },
     {
       "description": {
@@ -616,6 +680,7 @@
         "disgust",
         "calm"
       ],
+      "has_text": true,
       "id": "248663210",
       "name": {
         "ja": "貴方も暇だねと微笑む神戸キャラ"
@@ -635,7 +700,8 @@
         "皮肉",
         "暇",
         "合掌"
-      ]
+      ],
+      "text_ja": "ありがとう 神戸"
     },
     {
       "description": {
@@ -645,6 +711,7 @@
         "calm",
         "disgust"
       ],
+      "has_text": true,
       "id": "248663211",
       "intent": [
         "comfort"
@@ -662,12 +729,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "神戸",
         "ツッコミ",
         "病院",
         "合掌"
-      ]
+      ],
+      "text_ja": "ありがとう 神戸"
     },
     {
       "description": {
@@ -676,6 +747,7 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "248663212",
       "intent": [
         "question"
@@ -698,7 +770,8 @@
         "怒り",
         "質問",
         "皮肉"
-      ]
+      ],
+      "text_ja": "ありがとう 神戸"
     },
     {
       "description": {
@@ -708,6 +781,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "248663213",
       "intent": [
         "thanks"
@@ -730,7 +804,8 @@
         "ダジャレ",
         "ありがとう",
         "合掌"
-      ]
+      ],
+      "text_ja": "ありがとう 神戸"
     },
     {
       "description": {
@@ -740,7 +815,11 @@
         "disgust",
         "calm"
       ],
+      "has_text": true,
       "id": "248663214",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "偽りの感謝と微笑む神戸キャラ"
       },
@@ -759,7 +838,8 @@
         "皮肉",
         "偽り",
         "合掌"
-      ]
+      ],
+      "text_ja": "ありがとう 神戸"
     },
     {
       "description": {
@@ -769,9 +849,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "248663215",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "本当に感謝と微笑む神戸キャラ"
@@ -791,7 +875,8 @@
         "感謝",
         "ありがとう",
         "合掌"
-      ]
+      ],
+      "text_ja": "ありがとう 神戸"
     },
     {
       "description": {
@@ -801,6 +886,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "248663216",
       "intent": [
         "agree",
@@ -824,7 +910,8 @@
         "参加",
         "承諾",
         "上から目線"
-      ]
+      ],
+      "text_ja": "ありがとう 神戸"
     },
     {
       "description": {
@@ -833,6 +920,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "248663217",
       "intent": [
         "refuse",
@@ -856,7 +944,8 @@
         "不参加",
         "断り",
         "合掌"
-      ]
+      ],
+      "text_ja": "ありがとう 神戸"
     },
     {
       "description": {
@@ -866,6 +955,7 @@
         "disgust",
         "anger"
       ],
+      "has_text": true,
       "id": "248663218",
       "name": {
         "ja": "君以外には感謝と微笑む神戸キャラ"
@@ -885,7 +975,8 @@
         "皮肉",
         "辛口",
         "合掌"
-      ]
+      ],
+      "text_ja": "ありがとう 神戸"
     },
     {
       "description": {
@@ -895,6 +986,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "248663219",
       "intent": [
         "request"
@@ -917,7 +1009,8 @@
         "おごり",
         "お願い",
         "合掌"
-      ]
+      ],
+      "text_ja": "ありがとう 神戸"
     },
     {
       "description": {
@@ -927,6 +1020,7 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "248663220",
       "intent": [
         "request",
@@ -950,7 +1044,8 @@
         "交代",
         "お願い",
         "合掌"
-      ]
+      ],
+      "text_ja": "ありがとう 神戸"
     },
     {
       "description": {
@@ -960,10 +1055,14 @@
         "tired",
         "disgust"
       ],
+      "has_text": true,
       "id": "248663221",
       "intent": [
         "question",
         "refuse"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "その話まだつづけるの？と微笑む神戸キャラ"
@@ -983,7 +1082,8 @@
         "うんざり",
         "皮肉",
         "合掌"
-      ]
+      ],
+      "text_ja": "ありがとう 神戸"
     },
     {
       "description": {
@@ -993,6 +1093,7 @@
         "tired",
         "disgust"
       ],
+      "has_text": true,
       "id": "248663222",
       "intent": [
         "refuse"
@@ -1015,7 +1116,8 @@
         "飽きた",
         "辛口",
         "合掌"
-      ]
+      ],
+      "text_ja": "ありがとう 神戸"
     },
     {
       "description": {
@@ -1025,6 +1127,7 @@
         "calm",
         "excitement"
       ],
+      "has_text": true,
       "id": "248663223",
       "name": {
         "ja": "スクショとったわと微笑む神戸キャラ"
@@ -1044,7 +1147,8 @@
         "スクショ",
         "証拠",
         "合掌"
-      ]
+      ],
+      "text_ja": "ありがとう 神戸"
     },
     {
       "description": {
@@ -1054,6 +1158,7 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "248663224",
       "intent": [
         "farewell"
@@ -1076,7 +1181,8 @@
         "おやすみ",
         "就寝",
         "合掌"
-      ]
+      ],
+      "text_ja": "ありがとう 神戸"
     },
     {
       "description": {
@@ -1086,6 +1192,7 @@
         "joy",
         "disgust"
       ],
+      "has_text": true,
       "id": "248663225",
       "intent": [
         "no",
@@ -1104,12 +1211,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "神戸",
         "皮肉",
         "ツッコミ",
         "合掌"
-      ]
+      ],
+      "text_ja": "ありがとう 神戸"
     },
     {
       "description": {
@@ -1119,6 +1230,7 @@
         "disgust",
         "calm"
       ],
+      "has_text": true,
       "id": "248663226",
       "name": {
         "ja": "面従腹背と微笑む神戸キャラ"
@@ -1138,7 +1250,8 @@
         "四字熟語",
         "面従腹背",
         "皮肉"
-      ]
+      ],
+      "text_ja": "ありがとう 神戸"
     },
     {
       "description": {
@@ -1148,7 +1261,11 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "248663227",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "読んでないけどと微笑む神戸キャラ"
       },
@@ -1167,7 +1284,8 @@
         "既読",
         "皮肉",
         "合掌"
-      ]
+      ],
+      "text_ja": "ありがとう 神戸"
     },
     {
       "description": {
@@ -1177,7 +1295,11 @@
         "anger",
         "joy"
       ],
+      "has_text": true,
       "id": "248663228",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ざまあみろと微笑む神戸キャラ"
       },
@@ -1196,7 +1318,8 @@
         "ざまあみろ",
         "皮肉",
         "合掌"
-      ]
+      ],
+      "text_ja": "ありがとう 神戸"
     },
     {
       "description": {
@@ -1206,6 +1329,7 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "248663229",
       "intent": [
         "thanks"
@@ -1228,7 +1352,8 @@
         "ありがとう",
         "感謝",
         "合掌"
-      ]
+      ],
+      "text_ja": "ありがとう"
     }
   ],
   "license": "CC0-1.0",

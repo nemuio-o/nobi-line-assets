@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、同意・お祝い・応援などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,10 @@
       "id": "237296238",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "ありがとう〜と喜ぶストロベリーアイス猫"
@@ -25,6 +40,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "アイス猫",
         "ストロベリーアイス",
@@ -41,6 +59,10 @@
         "sadness"
       ],
       "id": "237296239",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ううう…と大粒の涙を流すチョコアイス猫"
       },
@@ -71,6 +93,10 @@
         "excitement"
       ],
       "id": "237296240",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "波乗りしながら移動中〜♪のパインアイス猫"
       },
@@ -101,6 +127,11 @@
         "tired"
       ],
       "id": "237296241",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "ZZZとすやすや眠るバニラアイス猫"
       },
@@ -130,6 +161,10 @@
         "anger"
       ],
       "id": "237296242",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "湯気を立てて怒るチョコミントアイス猫"
       },
@@ -163,6 +198,11 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "ウインクしてだよね〜と共感するマーブルアイス猫"
       },
@@ -193,6 +233,10 @@
         "excitement"
       ],
       "id": "237296244",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "アハハと大笑いする3段ベリーアイス猫"
       },
@@ -225,6 +269,10 @@
       "id": "237296245",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "ヤッタ！と輝く2色アイス猫"
@@ -259,6 +307,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "汗をかいて向かっていまーすと急ぐアイス猫"
       },
@@ -292,6 +344,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "引き返してまーすと戻るグレープアイス猫"
       },
@@ -321,10 +377,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "237296248",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "OKと穏やかに頷く抹茶アイス猫"
@@ -345,7 +406,8 @@
         "猫",
         "OK",
         "了解"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -355,10 +417,15 @@
         "anger",
         "disgust"
       ],
+      "has_text": true,
       "id": "237296249",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "NOと目を閉じて拒否するレモンアイス猫"
@@ -379,7 +446,8 @@
         "猫",
         "NO",
         "拒否"
-      ]
+      ],
+      "text_ja": "NO"
     },
     {
       "description": {
@@ -389,9 +457,15 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "237296250",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "ネネと寄り添うダブルカップのアイス猫"
@@ -406,13 +480,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "アイス猫",
         "カップアイス",
         "猫",
         "仲良し",
         "ハート"
-      ]
+      ],
+      "text_ja": "アイス"
     },
     {
       "description": {
@@ -425,6 +503,10 @@
       "id": "237296251",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "いま いい？と尋ねるキャラメルアイス猫"
@@ -455,9 +537,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "237296252",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "今だー！と勢いよく叫ぶクッキー＆クリーム猫"
@@ -478,7 +565,8 @@
         "猫",
         "今だ",
         "気合"
-      ]
+      ],
+      "text_ja": "今だー！"
     },
     {
       "description": {
@@ -488,7 +576,12 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "237296253",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ヤレヤレ・フウ…とため息のグレープアイス猫"
       },
@@ -508,7 +601,8 @@
         "猫",
         "やれやれ",
         "ため息"
-      ]
+      ],
+      "text_ja": "ヤレヤレ"
     },
     {
       "description": {
@@ -518,6 +612,10 @@
         "calm"
       ],
       "id": "237296254",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "フッ…と風になびく後ろ姿のメロンアイス猫"
       },
@@ -548,6 +646,10 @@
         "surprise"
       ],
       "id": "237296255",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "カップから溶け出して忙しい〜と慌てるソーダアイス猫"
       },
@@ -578,6 +680,11 @@
         "joy"
       ],
       "id": "237296256",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "目をキラキラ輝かせるチョコアイス猫"
       },
@@ -591,6 +698,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "アイス猫",
         "チョコアイス",
@@ -610,6 +720,10 @@
       "id": "237296257",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "溶け崩れてもう無理と訴えるナッツアイス猫"
@@ -640,9 +754,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "237296258",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "バイバイと見送るブルーベリーアイス猫"
@@ -663,7 +782,8 @@
         "猫",
         "バイバイ",
         "別れ"
-      ]
+      ],
+      "text_ja": "バイ"
     },
     {
       "description": {
@@ -676,6 +796,10 @@
       "id": "237296259",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "サングラス姿でまてと止めるパインアイス猫"
@@ -708,6 +832,11 @@
         "joy"
       ],
       "id": "237296260",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "ハートを飛ばしてキャーと喜ぶ紫のアイス猫"
       },
@@ -738,6 +867,10 @@
         "calm"
       ],
       "id": "237296261",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "う〜ん…と悩むキャラメルアイス猫"
       },
@@ -772,6 +905,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "わたくしにおまかせを！と胸を張るバニラアイス猫"
       },
@@ -804,6 +941,10 @@
       "id": "237296263",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "た、たすけて〜と泣き叫ぶチョコかけバニラ猫"
@@ -838,6 +979,10 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ポンポンを振ってガンバと応援する2色アイス猫"
       },
@@ -871,6 +1016,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "へ？と目を丸くする抹茶アイス猫"
       },
@@ -903,6 +1052,10 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "涙を浮かべてゴメン…と謝るクッキー＆クリーム猫"
       },
@@ -916,6 +1069,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "アイス猫",
         "クッキーアンドクリーム",
@@ -937,6 +1094,10 @@
         "celebrate",
         "encourage"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "パチパチパチとニャンダフル！で称えるストロベリー猫"
       },
@@ -950,6 +1111,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "アイス猫",
         "ストロベリーアイス",
@@ -966,6 +1130,10 @@
         "sadness"
       ],
       "id": "237296268",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ズ〜ンと落ち込む後ろ姿のグレープアイス猫"
       },
@@ -999,6 +1167,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "お〜いと呼びかけるナッツアイス猫"
       },
@@ -1027,10 +1199,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "237296270",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "りょうかいです。と答える3段ベリーアイス猫"
@@ -1051,7 +1228,8 @@
         "猫",
         "了解です",
         "承諾"
-      ]
+      ],
+      "text_ja": "りょう"
     },
     {
       "description": {
@@ -1065,6 +1243,10 @@
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "お茶を差し出しおつかれさまです。のブルーベリー猫"
@@ -1095,6 +1277,10 @@
         "tired"
       ],
       "id": "237296272",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "つかれた…とぐったりするメロンアイス猫"
       },
@@ -1124,6 +1310,11 @@
         "anger"
       ],
       "id": "237296273",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "ドーーーーンと噴火して激怒するチョコミント猫"
       },
@@ -1157,6 +1348,10 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "デショデショとウインクするダブルカップのアイス猫"
       },
@@ -1170,6 +1365,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "アイス猫",
         "カップアイス",
@@ -1189,6 +1387,11 @@
       "id": "237296275",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "音符を飛ばしてイエ〜イと盛り上がるレモンアイス猫"
@@ -1223,6 +1426,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ウインクしてオネガイ!!と甘えるマーブルアイス猫"
       },
@@ -1253,6 +1460,10 @@
         "joy"
       ],
       "id": "237296277",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ルン♪と楽しみ〜に目を輝かせるソーダカップ猫"
       },

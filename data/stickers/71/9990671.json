@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、返答・了解・OK・お願いなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,10 +18,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "261989958",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "笑顔の白ブタ「よろしくお願いします 笠川」"
@@ -26,13 +40,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ブタ",
         "ゴルフ",
         "笠川",
         "よろしくお願いします",
         "挨拶"
-      ]
+      ],
+      "text_ja": "よろしくお願いします"
     },
     {
       "description": {
@@ -42,9 +60,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "261989959",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "青いバッグを持つ白ブタ「ありがとうございます 笠川」"
@@ -59,13 +81,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ブタ",
         "ゴルフ",
         "笠川",
         "ありがとうございます",
         "感謝"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -78,6 +104,9 @@
       "id": "261989960",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "レトロ電話をかける白ブタ「いまどこですか？ 笠川」"
@@ -92,6 +121,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "ブタ",
         "ゴルフ",
@@ -108,9 +140,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "261989961",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
       ],
       "name": {
         "ja": "猫の引く人力車に乗る白ブタ「今出ます 笠川」"
@@ -131,7 +169,8 @@
         "笠川",
         "今出ます",
         "人力車"
-      ]
+      ],
+      "text_ja": "今出ます"
     },
     {
       "description": {
@@ -144,6 +183,9 @@
       "id": "261989962",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "馬に乗ってゴルフ場へ向かう白ブタ「あともうすこしです」"
@@ -179,6 +221,9 @@
         "farewell",
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "キャディバッグを持つひよこ「お疲れさまでした 笠川」"
       },
@@ -192,6 +237,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ひよこ",
         "ゴルフ",
@@ -208,9 +256,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "261989964",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "グリーンの旗を持つひよこ「予約取ります 笠川」"
@@ -231,7 +283,8 @@
         "笠川",
         "予約",
         "幹事"
-      ]
+      ],
+      "text_ja": "予約取ります"
     },
     {
       "description": {
@@ -245,6 +298,9 @@
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "手帳に書き込む白ブタ「予約取りました 笠川」"
@@ -274,10 +330,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261989966",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "クラブ一式の横で頷く白ブタ「了解しました 笠川」"
@@ -298,7 +358,8 @@
         "笠川",
         "了解しました",
         "承諾"
-      ]
+      ],
+      "text_ja": "了解しました"
     },
     {
       "description": {
@@ -309,6 +370,10 @@
         "joy"
       ],
       "id": "261989967",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "布団で目を冴えさせる白ブタ「楽しみで眠れません 笠川」"
       },
@@ -342,6 +407,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "キラキラ喜ぶ白ブタ「スコア更新 笠川」"
       },
@@ -355,6 +424,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ブタ",
         "ゴルフ",
@@ -372,6 +444,9 @@
         "anger"
       ],
       "id": "261989969",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "クラブを構えて燃える白ブタ「リベンジ 笠川」"
       },
@@ -405,6 +480,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "飛び跳ねて喜ぶ白ブタ「やったぁ!! 笠川」"
       },
@@ -434,7 +512,11 @@
         "calm",
         "excitement"
       ],
+      "has_text": true,
       "id": "261989971",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "黙々と素振りする白ブタ「練習します 笠川」"
       },
@@ -454,7 +536,8 @@
         "笠川",
         "練習します",
         "努力"
-      ]
+      ],
+      "text_ja": "練習します"
     },
     {
       "description": {
@@ -464,9 +547,13 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "261989972",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "しょんぼり座り込む白ブタ「ダメでした 笠川」"
@@ -487,7 +574,8 @@
         "笠川",
         "ダメでした",
         "落ち込み"
-      ]
+      ],
+      "text_ja": "ダメでした"
     },
     {
       "description": {
@@ -497,6 +585,10 @@
         "joy"
       ],
       "id": "261989973",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "仲間とランチを楽しむ白ブタ「ご飯おいしい 笠川」"
       },
@@ -530,6 +622,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "笑顔でクラブを握る白ブタ「後半も頑張ります 笠川」"
       },
@@ -559,9 +654,13 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "261989975",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "キャディバッグと微笑む白ブタ「楽しかったです 笠川」"
@@ -582,7 +681,8 @@
         "笠川",
         "楽しかったです",
         "お礼"
-      ]
+      ],
+      "text_ja": "楽しかったです"
     },
     {
       "description": {
@@ -595,6 +695,9 @@
       "id": "261989976",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ペコリとお辞儀する白ブタ「ありがとうございました 笠川」"
@@ -609,6 +712,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ブタ",
         "ゴルフ",
@@ -625,10 +731,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "261989977",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "オレンジ帽子の笑顔白ブタ「OKです 笠川」"
@@ -649,7 +759,8 @@
         "笠川",
         "OKです",
         "承諾"
-      ]
+      ],
+      "text_ja": "OKです"
     },
     {
       "description": {
@@ -659,10 +770,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "261989978",
       "intent": [
         "farewell",
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "見送るピンクサンバイザーのひよこ「楽しんできてください 笠川」"
@@ -677,13 +792,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ひよこ",
         "ゴルフ",
         "笠川",
         "楽しんできてください",
         "見送り"
-      ]
+      ],
+      "text_ja": "楽しんできてください"
     },
     {
       "description": {
@@ -697,6 +816,9 @@
       "intent": [
         "request",
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "クラブとバッグを持つ白ブタ「ぜひまた行きましょう 笠川」"
@@ -732,6 +854,9 @@
         "request",
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "クラブを眺めて誘う白ブタ「練習行きませんか？ 笠川」"
       },
@@ -765,6 +890,10 @@
       "intent": [
         "ok"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "クラシックカーを運転する白ブタ「車出します 笠川」"
       },
@@ -793,9 +922,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261989982",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "緑の下矢印とひよこ「詳細はこちら 笠川」"
@@ -816,7 +949,8 @@
         "笠川",
         "詳細はこちら",
         "案内"
-      ]
+      ],
+      "text_ja": "詳細はこちら"
     },
     {
       "description": {
@@ -827,6 +961,10 @@
         "calm"
       ],
       "id": "261989983",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "太陽を見上げるひよこ「晴れるといいですね 笠川」"
       },
@@ -860,6 +998,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "布団でぐっすり眠る白ブタ「明日のためにもう寝ます 笠川」"
       },
@@ -888,7 +1030,11 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "261989985",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "炎を背負って燃える白ブタ「優勝狙います 笠川」"
       },
@@ -902,13 +1048,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ブタ",
         "ゴルフ",
         "笠川",
         "優勝",
         "炎"
-      ]
+      ],
+      "text_ja": "優勝狙います"
     },
     {
       "description": {
@@ -917,9 +1067,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "261989986",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "バッグの横で誘うひよこ「ゴルフのお誘いです 笠川」"
@@ -940,7 +1094,8 @@
         "笠川",
         "お誘い",
         "案内"
-      ]
+      ],
+      "text_ja": "ゴルフのお誘いです"
     },
     {
       "description": {
@@ -953,6 +1108,9 @@
       "intent": [
         "question",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "予定を尋ねる白ブタ「ご都合はいかがでしょうか？ 笠川」"
@@ -967,6 +1125,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ブタ",
         "ゴルフ",
@@ -983,9 +1144,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "261989988",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "桶と手ぬぐいを見つめる白ブタ「これからお風呂 笠川」"
@@ -1006,7 +1172,8 @@
         "笠川",
         "温泉",
         "リラックス"
-      ]
+      ],
+      "text_ja": "これからお風呂"
     },
     {
       "description": {
@@ -1016,10 +1183,14 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "261989989",
       "intent": [
         "ok",
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "クラブを構える青い帽子の白ブタ「がんばります 笠川」"
@@ -1040,7 +1211,8 @@
         "笠川",
         "がんばります",
         "意気込み"
-      ]
+      ],
+      "text_ja": "がんばります"
     },
     {
       "description": {
@@ -1051,6 +1223,9 @@
         "excitement"
       ],
       "id": "261989990",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ワクワク待つ白ブタ「楽しみにしています 笠川」"
       },
@@ -1081,6 +1256,9 @@
         "joy"
       ],
       "id": "261989991",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "クラブを掲げて張り切る白ブタ「負けませんよ！ 笠川」"
       },
@@ -1114,6 +1292,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "照れくさそうに待つ白ブタ「早く着きすぎました 笠川」"
       },
@@ -1143,9 +1324,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "261989993",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "馬車に乗って現れる白ブタ「到着しました 笠川」"
@@ -1166,7 +1352,8 @@
         "笠川",
         "到着しました",
         "連絡"
-      ]
+      ],
+      "text_ja": "到着しました"
     },
     {
       "description": {
@@ -1180,6 +1367,10 @@
       "intent": [
         "farewell",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "銀色のSUVを運転する白ブタ「これから帰ります 笠川」"
@@ -1210,9 +1401,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "261989995",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ひよこと呼びかける白ブタ「参加者募集中!! 笠川」"
@@ -1233,7 +1428,8 @@
         "ゴルフ",
         "笠川",
         "参加者募集中"
-      ]
+      ],
+      "text_ja": "参加者募集中!!"
     },
     {
       "description": {
@@ -1244,6 +1440,9 @@
         "calm"
       ],
       "id": "261989996",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "キメ顔で構える白ブタ「飛ばさないブタはただのブタ 笠川」"
       },
@@ -1274,6 +1473,9 @@
         "excitement"
       ],
       "id": "261989997",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ひよこに支えられる白ブタ「飛ばさないブタはただのブタ 笠川」"
       },

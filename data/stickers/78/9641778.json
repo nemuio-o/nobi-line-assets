@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、お礼・あいさつ・慰め・気遣いなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +20,9 @@
       "id": "251066126",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "おはようございますと挨拶するピンクのモンスターとバスケボール"
@@ -24,6 +37,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "モンスター",
         "バスケ",
@@ -42,6 +58,9 @@
       "id": "251066127",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "おやすみなさいと微笑むオレンジのモンスター"
@@ -75,6 +94,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "夜空の中でこんばんはと挨拶する虹色のモンスター"
       },
@@ -106,6 +128,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "流れ星の下でこんにちはと並ぶモンスターたち"
       },
@@ -119,6 +144,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "モンスター",
         "バスケ",
@@ -134,7 +163,11 @@
         "surprise",
         "excitement"
       ],
+      "has_text": true,
       "id": "251066130",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "Wowの吹き出しに乗るオレンジのモンスター"
       },
@@ -153,7 +186,8 @@
         "バスケ",
         "Wow",
         "驚き"
-      ]
+      ],
+      "text_ja": "Wow"
     },
     {
       "description": {
@@ -167,6 +201,9 @@
       "intent": [
         "thanks",
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "おつかれさまですと労う大小の虹色モンスター"
@@ -200,6 +237,9 @@
       "intent": [
         "thanks",
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "大きなボールを挟んでおつかれさまですと伝えるモンスター"
@@ -264,6 +304,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "水玉背景でありがと〜と感謝するモンスターたち"
       },
@@ -277,6 +320,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "モンスター",
         "バスケ",
@@ -309,6 +355,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "モンスター",
         "バスケ",
@@ -341,6 +391,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "モンスター",
         "バスケ",
@@ -373,6 +426,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "モンスター",
         "バスケ",
@@ -392,6 +449,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "かんしゃですと伝える3体のモンスター"
       },
@@ -405,6 +465,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "モンスター",
         "バスケ",
@@ -422,6 +485,9 @@
       "id": "251066139",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "星の旗を振ってフレーフレーと応援する紫のモンスター"
@@ -456,6 +522,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ボールの前でファイトと応援する2体のモンスター"
       },
@@ -469,6 +538,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "モンスター",
         "バスケ",
@@ -534,6 +606,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "モンスター",
         "バスケ",
@@ -549,10 +624,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "251066143",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "黒い吹き出しでヨロシクお願いしますと伝える虹色のモンスター"
@@ -571,7 +650,8 @@
         "モンスター",
         "バスケ",
         "よろしく"
-      ]
+      ],
+      "text_ja": "ヨロシクお願いします"
     },
     {
       "description": {
@@ -598,6 +678,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "モンスター",
         "バスケ",
@@ -612,10 +695,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "251066145",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ハート風船とヨロシクと伝えるピンクのモンスター"
@@ -630,12 +717,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "モンスター",
         "バスケ",
         "ヨロシク",
         "ハート"
-      ]
+      ],
+      "text_ja": "ヨロシク"
     },
     {
       "description": {
@@ -663,6 +755,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "モンスター",
         "バスケ",
@@ -683,6 +779,9 @@
         "apology",
         "thanks"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ボールの上でぺこりとお辞儀するピンクのモンスター"
       },
@@ -696,6 +795,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "モンスター",
         "バスケ",
@@ -711,6 +814,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "251066148",
       "intent": [
         "ok",
@@ -729,12 +833,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "モンスター",
         "バスケ",
         "OK",
         "了解"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -749,6 +858,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "大きなピンクのハートでOKと伝える2体のモンスター"
       },
@@ -762,6 +874,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "モンスター",
         "バスケ",
@@ -777,6 +892,7 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "251066150",
       "intent": [
         "ok",
@@ -795,12 +911,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "モンスター",
         "バスケ",
         "承知致しました",
         "了解"
-      ]
+      ],
+      "text_ja": "承知致しました"
     },
     {
       "description": {
@@ -827,6 +948,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "モンスター",
         "バスケ",
@@ -841,6 +965,7 @@
         "sadness",
         "confusion"
       ],
+      "has_text": true,
       "id": "251066152",
       "intent": [
         "refuse",
@@ -864,7 +989,8 @@
         "バスケ",
         "NG",
         "断る"
-      ]
+      ],
+      "text_ja": "NG"
     },
     {
       "description": {
@@ -891,6 +1017,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "モンスター",
         "バスケ",
@@ -910,6 +1040,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "クラッカーを鳴らしておめでとうございますと祝うモンスター"
       },
@@ -923,6 +1056,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "モンスター",
         "バスケ",
@@ -942,6 +1078,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "三角旗と弾むボールでおめでとうございますと祝うモンスター"
       },
@@ -955,6 +1094,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "モンスター",
         "バスケ",
@@ -973,6 +1116,9 @@
       "id": "251066156",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "カップケーキでお誕生日おめでとうございますと祝うモンスター"
@@ -1006,6 +1152,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "マスク姿でお大事にして下さいと気遣うモンスター"
       },
@@ -1038,6 +1187,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "花飾りとゆっくり休んで下さいと労う2体のピンクモンスター"
       },
@@ -1051,6 +1203,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "モンスター",
         "バスケ",
@@ -1084,6 +1239,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "モンスター",
         "バスケ",
@@ -1148,6 +1306,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "モンスター",
         "バスケ",
@@ -1180,6 +1341,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "モンスター",
         "バスケ",
@@ -1196,6 +1360,9 @@
         "excitement"
       ],
       "id": "251066163",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "すごっと驚く虹色とピンクのモンスター"
       },
@@ -1209,6 +1376,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "モンスター",
         "バスケ",
@@ -1225,6 +1395,9 @@
         "excitement"
       ],
       "id": "251066164",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "頭上に!!を浮かべて驚く虹色のモンスター"
       },
@@ -1269,6 +1442,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "モンスター",
         "バスケ",

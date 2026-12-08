@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、返答・謝罪・否定・NGなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -12,6 +22,10 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "「OK！」と柴犬と一緒に丸を作る学ラン男子"
@@ -45,6 +59,10 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "「寝坊したぁ」と目覚まし時計を持って眠そうな女子"
       },
@@ -77,6 +95,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「了解しましたぁ！！」と四角い顔で敬礼する学ラン男子"
       },
@@ -90,6 +111,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "学生",
         "了解",
@@ -108,6 +132,9 @@
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "「今のトコOKデース。」とOKサインを作る女子"
@@ -141,6 +168,9 @@
         "agree",
         "answer"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「そっかぁ。」と口に指を当てて納得する女子"
       },
@@ -171,6 +201,9 @@
       "id": "942003430",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "「ダメだ…もうダメだ…」とスライムのように溶ける学ラン男子"
@@ -203,6 +236,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "「うち来る？」とソファでくつろいで誘う女子"
       },
@@ -233,6 +270,10 @@
       "id": "942003432",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "「ごめんね。」と柴犬と一緒に手を合わせて謝る男子"
@@ -266,6 +307,10 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "「イイネ！」と電球を光らせて指を立てる男子"
       },
@@ -297,6 +342,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「大変申し訳ございません」と深々とお辞儀する女子"
       },
@@ -310,6 +358,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "学生",
         "謝罪",
@@ -328,6 +379,9 @@
       "intent": [
         "answer",
         "no"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "「知らなーい」と頭をかいてとぼける男子"
@@ -358,6 +412,10 @@
       "id": "942003436",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "「必死こいて勉強中」と机に向かう男子"
@@ -391,6 +449,9 @@
         "comfort",
         "ok"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「多分大丈夫。多分ね。」とサムズアップする男子"
       },
@@ -420,6 +481,10 @@
       "id": "942003438",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "「行って来ます」と柴犬に見送られて出かける男子"
@@ -452,6 +517,11 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "「おつかれモード」とおにぎりを食べる疲れた女子"
       },
@@ -465,6 +535,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "学生",
         "疲れ",
@@ -483,6 +556,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "「やべえクマできた」と目の下にクマを作る男子"
       },
@@ -496,6 +573,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "学生",
         "寝不足",
@@ -513,6 +593,10 @@
       "id": "942003441",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "「まだぁ？」と腕時計を見てため息をつく男子"
@@ -545,6 +629,11 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "「わーい♪」と落ち葉の山にダイブして喜ぶ女子"
       },
@@ -575,6 +664,9 @@
       "id": "942003443",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "「あちゃ〜」と額に手を当てて頭を抱える男子"
@@ -607,6 +699,11 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "「おやすみ」と柴犬と一緒に布団で眠る男子"
       },
@@ -638,6 +735,9 @@
       "intent": [
         "no"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「まったくもう」とため息をついて呆れる男子"
       },
@@ -668,6 +768,10 @@
       "id": "942003446",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "「自信作」と焼きたてのパイを持って笑顔の女子"
@@ -701,6 +805,9 @@
         "apology",
         "no"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「誤解だよ〜」と両手を振って必死に弁解する男子"
       },
@@ -731,6 +838,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「電池切れ」とソファでぐったりする女子"
       },
@@ -760,6 +870,9 @@
       "id": "942003449",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "「？」と首を傾げて不思議そうに見つめる女子"
@@ -793,6 +906,9 @@
         "refuse",
         "no"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「聞かなかったことにしよう。」と真顔で目を背ける男子"
       },
@@ -806,6 +922,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "学生",
         "現実逃避",
@@ -823,6 +942,11 @@
       "id": "942003451",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "「お金なくておかず買えない」と空の弁当箱を持つ女子"
@@ -855,6 +979,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「お願いします。」と目を閉じて手を合わせる男子"
       },
@@ -868,6 +995,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "学生",
         "お願い",
@@ -881,9 +1011,13 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "942003453",
       "intent": [
         "no"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "「むーっ！！」と口を尖らせて怒る女子"
@@ -902,7 +1036,8 @@
         "学生",
         "怒り",
         "むー"
-      ]
+      ],
+      "text_ja": "むーっ！！"
     },
     {
       "description": {
@@ -914,6 +1049,9 @@
       "id": "942003454",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "「ねむい」と大きくあくびをする男子"
@@ -946,6 +1084,11 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "「糖分補給♡」と山盛りパンケーキを頭に乗せる女子"
       },
@@ -976,6 +1119,10 @@
       "id": "942003456",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "「ほっと一息」と温かいお茶を飲んで安らぐ男子"
@@ -1008,6 +1155,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "「限界」と目の下にクマを作って魂が抜ける男子"
       },
@@ -1039,6 +1190,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「ファイト！！」の横断幕を掲げて応援する男女"
       },
@@ -1068,6 +1222,9 @@
       "id": "942003459",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "「しょぼーん」と体育座りで落ち込む男子"
@@ -1100,6 +1257,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「すごーい。（棒読み）」と無表情で言う女子"
       },
@@ -1113,6 +1273,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "学生",
         "棒読み",
@@ -1130,6 +1293,11 @@
       "id": "942003461",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "food"
       ],
       "name": {
         "ja": "「なに食べたい？」とエプロン姿で料理する男子"
@@ -1160,6 +1328,9 @@
       "id": "942003462",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "「つらいよぉ」と大粒の涙を流す男子"
@@ -1193,6 +1364,9 @@
         "encourage",
         "answer"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「部活だよ」とテニスラケットを持つ女子"
       },
@@ -1223,6 +1397,9 @@
       "id": "942003464",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "「今日は試合！」とサッカーボールを足元に置く男子"

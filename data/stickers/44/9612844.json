@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "partner",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、慰め・気遣い・同意・応援などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,10 @@
       "id": "250127358",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "壁からひょっこり覗いてあやなと呼ぶ白猫"
@@ -45,6 +60,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "朝日の上でおはよと元気よく挨拶する白猫"
       },
@@ -75,9 +93,14 @@
         "tired",
         "love"
       ],
+      "has_text": true,
       "id": "250127360",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "三日月の上でおやすみと眠る白猫"
@@ -92,13 +115,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "白猫",
         "おやすみ",
         "三日月",
         "就寝",
         "名前入り"
-      ]
+      ],
+      "text_ja": "あやな おやすみ♥"
     },
     {
       "description": {
@@ -108,7 +135,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "250127361",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "三匹でスキのハートを掲げる白猫たち"
       },
@@ -128,7 +160,8 @@
         "ハート",
         "告白",
         "名前入り"
-      ]
+      ],
+      "text_ja": "スキ"
     },
     {
       "description": {
@@ -139,9 +172,14 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "250127362",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ハートに囲まれてありがとと感謝する白猫"
@@ -156,13 +194,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "白猫",
         "ありがと",
         "感謝",
         "ハート",
         "名前入り"
-      ]
+      ],
+      "text_ja": "あやなありがと♥"
     },
     {
       "description": {
@@ -171,10 +213,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "250127363",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "赤いOK文字の上から顔を出す白猫"
@@ -195,7 +242,8 @@
         "承諾",
         "ハート",
         "名前入り"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -208,6 +256,10 @@
       "id": "250127364",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "水玉ティーカップに入って湯気とともにおつかれさまと労う白猫"
@@ -222,6 +274,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "白猫",
         "おつかれさま",
@@ -239,6 +294,10 @@
         "excitement"
       ],
       "id": "250127365",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "机をバンバン叩いて名前を連呼する白猫"
       },
@@ -272,6 +331,10 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ピンクのポンポンを振ってファイトと応援する白猫"
       },
@@ -285,6 +348,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "白猫",
         "ファイト",
@@ -302,6 +368,11 @@
         "joy"
       ],
       "id": "250127367",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "花に囲まれて一番ポーズをとる白猫"
       },
@@ -315,6 +386,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "白猫",
         "いちばん",
@@ -334,6 +408,10 @@
       "id": "250127368",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "筆で神と書いて称える白猫"
@@ -364,7 +442,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "250127369",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "名前入りの大きな赤いハートを抱える白猫"
       },
@@ -384,7 +467,8 @@
         "ハート",
         "愛情",
         "名前入り"
-      ]
+      ],
+      "text_ja": "Ayana"
     },
     {
       "description": {
@@ -394,7 +478,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "250127370",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "目を輝かせてキュンキュンとかわいいと言う白猫"
       },
@@ -408,13 +497,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "白猫",
         "かわいい",
         "キュン",
         "ハート",
         "名前入り"
-      ]
+      ],
+      "text_ja": "キュン キュン"
     },
     {
       "description": {
@@ -425,6 +519,10 @@
         "excitement"
       ],
       "id": "250127371",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "チュチュチュと何度もキスを送る白猫"
       },
@@ -455,6 +553,10 @@
         "joy"
       ],
       "id": "250127372",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "顔を真っ赤にしててれてれと照れる白猫"
       },
@@ -484,9 +586,14 @@
         "love",
         "excitement"
       ],
+      "has_text": true,
       "id": "250127373",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "命と書かれた赤い応援うちわを振る白猫"
@@ -507,7 +614,8 @@
         "命",
         "推し活",
         "名前入り"
-      ]
+      ],
+      "text_ja": "命"
     },
     {
       "description": {
@@ -518,6 +626,10 @@
         "calm"
       ],
       "id": "250127374",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "木の枝でつんつんとつつく白猫"
       },
@@ -551,6 +663,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "顔色を暗くしてあ…あやなと不安げに見上げる白猫"
       },
@@ -582,6 +697,9 @@
         "love"
       ],
       "id": "250127376",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "机に突っ伏してあやなが足りないとぐったりする白猫"
       },
@@ -612,6 +730,9 @@
         "joy"
       ],
       "id": "250127377",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "三匹で左右に揺れてあーやーなーと呼ぶ白猫"
       },
@@ -641,9 +762,14 @@
         "love",
         "sadness"
       ],
+      "has_text": true,
       "id": "250127378",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "うるんだ目でかまってーと甘える白猫"
@@ -664,7 +790,8 @@
         "甘える",
         "うるうる",
         "名前入り"
-      ]
+      ],
+      "text_ja": "あやなかまって〜"
     },
     {
       "description": {
@@ -675,6 +802,9 @@
         "anger"
       ],
       "id": "250127379",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "部屋の隅でいじいじと拗ねる白猫"
       },
@@ -704,6 +834,9 @@
         "sadness"
       ],
       "id": "250127380",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "涙をじゃーっと流してあやな…と泣く白猫"
       },
@@ -732,7 +865,11 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "250127381",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "腕を組んでプンプン怒る白猫"
       },
@@ -752,7 +889,8 @@
         "腕組み",
         "プンプン",
         "名前入り"
-      ]
+      ],
+      "text_ja": "あやな💢"
     },
     {
       "description": {
@@ -766,6 +904,9 @@
       "intent": [
         "question",
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "心配そうに手を合わせて大丈夫と尋ねる白猫"
@@ -795,9 +936,14 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "250127383",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "汗を飛ばして手を合わせごめんねと謝る白猫"
@@ -818,7 +964,8 @@
         "謝罪",
         "合掌",
         "名前入り"
-      ]
+      ],
+      "text_ja": "あやなごめんね"
     },
     {
       "description": {
@@ -828,10 +975,16 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "250127384",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "音符と星の中で親指を立てグッと褒める白猫"
@@ -852,7 +1005,8 @@
         "いいね",
         "音符",
         "名前入り"
-      ]
+      ],
+      "text_ja": "あやなグッ!!"
     },
     {
       "description": {
@@ -865,6 +1019,9 @@
       "id": "250127385",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "茶色い猫の頭をよしよしと撫でる白猫"
@@ -895,7 +1052,11 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "250127386",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "茶色い猫を思い浮かべて妄想中の白猫"
       },
@@ -915,7 +1076,8 @@
         "うっとり",
         "片思い",
         "名前入り"
-      ]
+      ],
+      "text_ja": "あやな"
     },
     {
       "description": {
@@ -925,7 +1087,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "250127387",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "茶色い猫をギューッと抱きしめる白猫"
       },
@@ -945,7 +1112,8 @@
         "ギュー",
         "ハート",
         "名前入り"
-      ]
+      ],
+      "text_ja": "あやなギュー♥"
     },
     {
       "description": {
@@ -956,6 +1124,10 @@
         "joy"
       ],
       "id": "250127388",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "茶色い猫にスリスリと頬を寄せる白猫"
       },
@@ -985,6 +1157,11 @@
         "love"
       ],
       "id": "250127389",
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "茶色い猫の頬にチュとキスする白猫"
       },
@@ -1014,7 +1191,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "250127390",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "両手を上げてあやなーと満面の笑みを見せる白猫"
       },
@@ -1034,7 +1216,8 @@
         "ハート",
         "呼びかけ",
         "名前入り"
-      ]
+      ],
+      "text_ja": "あやな〜♥♥"
     },
     {
       "description": {
@@ -1044,7 +1227,11 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "250127391",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "キラキラの中で手を振ってまってるよと笑う白猫"
       },
@@ -1058,13 +1245,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "白猫",
         "まってるよ",
         "待ち合わせ",
         "キラキラ",
         "名前入り"
-      ]
+      ],
+      "text_ja": "あやな まってるよ♥"
     },
     {
       "description": {
@@ -1073,7 +1264,12 @@
       "emotion": [
         "love"
       ],
+      "has_text": true,
       "id": "250127392",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "LOVEのハートを抱えてとどけーと念じる白猫"
       },
@@ -1093,7 +1289,8 @@
         "ハート",
         "愛情",
         "名前入り"
-      ]
+      ],
+      "text_ja": "LOVE"
     },
     {
       "description": {
@@ -1104,6 +1301,10 @@
         "excitement"
       ],
       "id": "250127393",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "両目からラブビームを放つ白猫"
       },
@@ -1117,6 +1318,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "白猫",
         "ラブビーム",
@@ -1134,6 +1338,10 @@
         "love"
       ],
       "id": "250127394",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハートの中でぱあああああと幸せに浸る白猫"
       },
@@ -1147,6 +1355,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "白猫",
         "ぱあ",
@@ -1163,6 +1375,10 @@
         "love"
       ],
       "id": "250127395",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハートに包まれて愛してると告白する白猫"
       },
@@ -1192,7 +1408,12 @@
         "love",
         "sadness"
       ],
+      "has_text": true,
       "id": "250127396",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "名前入りハートを抱いてあいたいと切なく見つめる白猫"
       },
@@ -1212,7 +1433,8 @@
         "ハート",
         "寂しい",
         "名前入り"
-      ]
+      ],
+      "text_ja": "Ayana"
     },
     {
       "description": {
@@ -1222,9 +1444,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "250127397",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "水色のドアから顔を出してまたねーと別れる白猫"
@@ -1245,7 +1471,8 @@
         "ドア",
         "別れ",
         "名前入り"
-      ]
+      ],
+      "text_ja": "あやな"
     }
   ],
   "license": "CC0-1.0",

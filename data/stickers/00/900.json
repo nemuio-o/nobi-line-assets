@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、同意・了解・OK・お祝いなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -9,6 +20,10 @@
         "excitement"
       ],
       "id": "13711",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "音符と一緒に立つ"
       },
@@ -36,6 +51,9 @@
         "joy"
       ],
       "id": "13712",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ピースサインで笑う"
       },
@@ -63,6 +81,9 @@
         "joy"
       ],
       "id": "13713",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "口元を押さえて笑う"
       },
@@ -91,6 +112,10 @@
         "excitement"
       ],
       "id": "13714",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "音楽に合わせて踊る"
       },
@@ -118,6 +143,9 @@
         "joy"
       ],
       "id": "13715",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ウインクして手を振る"
       },
@@ -149,6 +177,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "疑問符を浮かべる"
       },
@@ -179,6 +210,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "電話してねと呼びかける"
       },
@@ -206,6 +240,9 @@
         "tired"
       ],
       "id": "13718",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "眠そうに立つ"
       },
@@ -233,6 +270,9 @@
         "anger"
       ],
       "id": "13719",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "怒りに燃える"
       },
@@ -261,6 +301,9 @@
         "tired"
       ],
       "id": "13720",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "落ち込んで座る"
       },
@@ -289,6 +332,9 @@
         "fear"
       ],
       "id": "13721",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "驚いて叫ぶ"
       },
@@ -317,6 +363,9 @@
         "surprise"
       ],
       "id": "13722",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "泣いて取り乱す"
       },
@@ -343,10 +392,14 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "13723",
       "intent": [
         "refuse",
         "no"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "はっきり断る"
@@ -365,7 +418,8 @@
         "女性",
         "NO",
         "拒否"
-      ]
+      ],
+      "text_ja": "NO!"
     },
     {
       "description": {
@@ -374,10 +428,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "13724",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "OKと返事する"
@@ -392,11 +450,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女性",
         "OK",
         "返事"
-      ]
+      ],
+      "text_ja": "OK!"
     },
     {
       "description": {
@@ -409,6 +471,9 @@
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "親指を立てる"
@@ -438,6 +503,9 @@
         "confusion"
       ],
       "id": "13726",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "額に手を当てる"
       },
@@ -465,6 +533,9 @@
         "calm"
       ],
       "id": "13727",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "歩きながら振り返る"
       },
@@ -493,6 +564,9 @@
         "surprise"
       ],
       "id": "13728",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "涙を流して驚く"
       },
@@ -521,6 +595,9 @@
         "tired"
       ],
       "id": "13729",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "うつむいて落ち込む"
       },
@@ -548,6 +625,10 @@
         "tired"
       ],
       "id": "13730",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "マスクで体調を気づかう"
       },
@@ -575,6 +656,10 @@
         "calm"
       ],
       "id": "13731",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "そっと話しかける"
       },
@@ -603,6 +688,9 @@
         "tired"
       ],
       "id": "13732",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "飲み物を手にしょんぼりする"
       },
@@ -631,6 +719,9 @@
         "tired"
       ],
       "id": "13733",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "くしゃみをする"
       },
@@ -659,6 +750,9 @@
         "tired"
       ],
       "id": "13734",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "座り込んでしょんぼりする"
       },
@@ -687,6 +781,9 @@
         "calm"
       ],
       "id": "13735",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "水辺でくつろぐ"
       },
@@ -714,6 +811,9 @@
         "joy"
       ],
       "id": "13736",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "買い物袋を持って歩く"
       },
@@ -742,6 +842,10 @@
         "excitement"
       ],
       "id": "13737",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "料理をする"
       },
@@ -770,6 +874,9 @@
         "excitement"
       ],
       "id": "13738",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "グラスを掲げる"
       },
@@ -798,6 +905,10 @@
         "joy"
       ],
       "id": "13739",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ハートの目で喜ぶ"
       },
@@ -811,6 +922,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女性",
         "ハート",
@@ -826,6 +940,10 @@
         "joy"
       ],
       "id": "13740",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "テーブルでお茶を用意する"
       },
@@ -854,6 +972,9 @@
         "tired"
       ],
       "id": "13741",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ひざ掛けでくつろぐ"
       },
@@ -867,6 +988,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女性",
         "ひざ掛け",
@@ -882,6 +1006,9 @@
         "joy"
       ],
       "id": "13742",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "泡風呂に入る"
       },
@@ -910,6 +1037,9 @@
         "excitement"
       ],
       "id": "13743",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "元気に走る"
       },
@@ -938,6 +1068,9 @@
         "excitement"
       ],
       "id": "13744",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ポンポンを持って応援する"
       },
@@ -951,6 +1084,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女性",
         "ポンポン",
@@ -968,6 +1104,10 @@
       "id": "13745",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "パーティーを祝う"
@@ -997,6 +1137,9 @@
         "calm"
       ],
       "id": "13746",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "壁からそっとのぞく"
       },
@@ -1025,6 +1168,9 @@
         "excitement"
       ],
       "id": "13747",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "パフパフと音を鳴らす"
       },
@@ -1055,6 +1201,10 @@
       "id": "13748",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "おはようと目覚める"
@@ -1087,6 +1237,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "おやすみと眠る"
       },
@@ -1115,6 +1269,10 @@
         "tired"
       ],
       "id": "13750",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "月夜を眺める"
       },

@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "family"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "食べ物・グルメモチーフを中心に、あいさつ・了解・OK・同意などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -7,9 +18,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "946189969",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "太陽を掲げる女性シェフのおはようございます"
@@ -30,7 +47,8 @@
         "おはよう",
         "挨拶",
         "朝"
-      ]
+      ],
+      "text_ja": "おはようございます"
     },
     {
       "description": {
@@ -40,9 +58,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "946189970",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "手を振って立つ女性シェフのこんにちは"
@@ -63,7 +86,8 @@
         "こんにちは",
         "挨拶",
         "笑顔"
-      ]
+      ],
+      "text_ja": "こんにちは"
     },
     {
       "description": {
@@ -73,9 +97,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "946189971",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "木べらと三日月の女性シェフのこんばんは"
@@ -96,7 +126,8 @@
         "こんばんは",
         "夜",
         "挨拶"
-      ]
+      ],
+      "text_ja": "こんばんは"
     },
     {
       "description": {
@@ -106,10 +137,15 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "946189972",
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "あくびを噛み殺す女性シェフのおやすみなさい"
@@ -130,7 +166,8 @@
         "おやすみ",
         "眠い",
         "夜"
-      ]
+      ],
+      "text_ja": "おやすみなさい"
     },
     {
       "description": {
@@ -140,10 +177,15 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "946189973",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "カップを差し出す女性シェフのおつかれさまです"
@@ -158,13 +200,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "料理人",
         "シェフ",
         "お疲れ様",
         "コーヒー",
         "労い"
-      ]
+      ],
+      "text_ja": "おつかれさまです"
     },
     {
       "description": {
@@ -174,9 +220,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "946189974",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "レシピ帳を持つ女性シェフのありがとうございます"
@@ -191,13 +242,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "料理人",
         "シェフ",
         "ありがとう",
         "感謝",
         "丁寧"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -207,9 +262,15 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "946189975",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "ハートを差し出す女性シェフのいつもありがとう"
@@ -230,7 +291,8 @@
         "ありがとう",
         "ハート",
         "感謝"
-      ]
+      ],
+      "text_ja": "いつもありがとう"
     },
     {
       "description": {
@@ -240,10 +302,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "946189976",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "伝票とペンを持つ女性シェフのよろしくお願いします"
@@ -258,13 +325,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "料理人",
         "シェフ",
         "よろしくお願いします",
         "丁寧",
         "挨拶"
-      ]
+      ],
+      "text_ja": "よろしくお願いします"
     },
     {
       "description": {
@@ -274,10 +345,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "946189977",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "ペンを立てて頷く女性シェフの了解です"
@@ -292,13 +368,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "料理人",
         "シェフ",
         "了解",
         "返事",
         "丁寧"
-      ]
+      ],
+      "text_ja": "了解です"
     },
     {
       "description": {
@@ -308,10 +388,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "946189978",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "メモ帳とペンを構える女性シェフの承知しました"
@@ -326,13 +411,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "料理人",
         "シェフ",
         "承知しました",
         "メモ",
         "丁寧"
-      ]
+      ],
+      "text_ja": "承知しました"
     },
     {
       "description": {
@@ -341,10 +430,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "946189979",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "ウインクしてOKサインする女性シェフのOKです"
@@ -365,7 +459,8 @@
         "OK",
         "ウインク",
         "了解"
-      ]
+      ],
+      "text_ja": "OKです"
     },
     {
       "description": {
@@ -375,10 +470,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "946189980",
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "片手を挙げて跳ねる女性シェフのはーい!"
@@ -399,7 +499,8 @@
         "はーい",
         "返事",
         "元気"
-      ]
+      ],
+      "text_ja": "はーい!"
     },
     {
       "description": {
@@ -409,10 +510,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "946189981",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "頬に指を当てて頷く女性シェフのわかりました"
@@ -433,7 +539,8 @@
         "わかりました",
         "了解",
         "納得"
-      ]
+      ],
+      "text_ja": "わかりました"
     },
     {
       "description": {
@@ -443,10 +550,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "946189982",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "両手を広げて応じる女性シェフのいいですよ"
@@ -461,13 +573,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "料理人",
         "シェフ",
         "いいですよ",
         "承諾",
         "丁寧"
-      ]
+      ],
+      "text_ja": "いいですよ"
     },
     {
       "description": {
@@ -477,9 +593,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "946189983",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "ふきんを持って頼む女性シェフのお願いします"
@@ -494,13 +615,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "料理人",
         "シェフ",
         "お願いします",
         "依頼",
         "丁寧"
-      ]
+      ],
+      "text_ja": "お願いします"
     },
     {
       "description": {
@@ -510,9 +635,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "946189984",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "タイマーを持って待つよう伝える女性シェフのちょっと待ってね"
@@ -533,7 +663,8 @@
         "ちょっと待って",
         "タイマー",
         "連絡"
-      ]
+      ],
+      "text_ja": "ちょっと待ってね"
     },
     {
       "description": {
@@ -542,9 +673,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "946189985",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "スマホを操作する女性シェフのあとで連絡します"
@@ -565,7 +702,8 @@
         "連絡します",
         "スマホ",
         "返信"
-      ]
+      ],
+      "text_ja": "あとで連絡します"
     },
     {
       "description": {
@@ -574,9 +712,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "946189986",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "food"
       ],
       "name": {
         "ja": "チェックリストを見る女性シェフの確認します"
@@ -597,7 +741,8 @@
         "確認します",
         "チェックリスト",
         "仕事"
-      ]
+      ],
+      "text_ja": "確認します"
     },
     {
       "description": {
@@ -607,9 +752,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "946189987",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "バッグを持って歩く女性シェフの今から帰ります"
@@ -630,7 +780,8 @@
         "帰ります",
         "帰宅",
         "連絡"
-      ]
+      ],
+      "text_ja": "今から帰ります"
     },
     {
       "description": {
@@ -639,9 +790,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "946189988",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "トートバッグを提げて到着した女性シェフの着きました"
@@ -662,7 +818,8 @@
         "着きました",
         "到着",
         "連絡"
-      ]
+      ],
+      "text_ja": "着きました"
     },
     {
       "description": {
@@ -671,9 +828,14 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "946189989",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "しょんぼり謝る女性シェフのごめんなさい"
@@ -688,13 +850,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "料理人",
         "シェフ",
         "ごめんなさい",
         "謝罪",
         "丁寧"
-      ]
+      ],
+      "text_ja": "ごめんなさい"
     },
     {
       "description": {
@@ -704,9 +870,14 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "946189990",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "頭の後ろに手を当てる女性シェフのすみません"
@@ -727,7 +898,8 @@
         "すみません",
         "謝罪",
         "恐縮"
-      ]
+      ],
+      "text_ja": "すみません"
     },
     {
       "description": {
@@ -737,10 +909,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "946189991",
       "intent": [
         "comfort",
         "ok"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "笑顔で腕を組む女性シェフの大丈夫です"
@@ -755,13 +932,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "料理人",
         "シェフ",
         "大丈夫です",
         "安心",
         "丁寧"
-      ]
+      ],
+      "text_ja": "大丈夫です"
     },
     {
       "description": {
@@ -771,9 +952,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "946189992",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "目を閉じて微笑む女性シェフの気にしないでね"
@@ -794,7 +980,8 @@
         "気にしないで",
         "優しい",
         "慰め"
-      ]
+      ],
+      "text_ja": "気にしないでね"
     },
     {
       "description": {
@@ -804,9 +991,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "946189993",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "箱を受け取って喜ぶ女性シェフの助かります"
@@ -827,7 +1019,8 @@
         "助かります",
         "感謝",
         "荷物"
-      ]
+      ],
+      "text_ja": "助かります"
     },
     {
       "description": {
@@ -837,7 +1030,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "946189994",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "両手を握りしめて喜ぶ女性シェフのうれしい!"
       },
@@ -857,7 +1055,8 @@
         "嬉しい",
         "喜び",
         "笑顔"
-      ]
+      ],
+      "text_ja": "うれしい!"
     },
     {
       "description": {
@@ -867,7 +1066,12 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "946189995",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "カレンダーを見て心躍らせる女性シェフの楽しみです"
       },
@@ -887,7 +1091,8 @@
         "楽しみ",
         "予定",
         "カレンダー"
-      ]
+      ],
+      "text_ja": "楽しみです"
     },
     {
       "description": {
@@ -897,9 +1102,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "946189996",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "拳を突き上げて跳ねる女性シェフのやったー!"
@@ -920,7 +1130,8 @@
         "やったー",
         "喜び",
         "成功"
-      ]
+      ],
+      "text_ja": "やったー!"
     },
     {
       "description": {
@@ -930,9 +1141,15 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "946189997",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "赤いバラの花束を持つ女性シェフのおめでとう!"
@@ -947,13 +1164,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "料理人",
         "シェフ",
         "おめでとう",
         "花束",
         "お祝い"
-      ]
+      ],
+      "text_ja": "おめでとう!"
     },
     {
       "description": {
@@ -963,9 +1184,14 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "946189998",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "片手を差し出して称える女性シェフのさすがです"
@@ -986,7 +1212,8 @@
         "さすが",
         "褒める",
         "称賛"
-      ]
+      ],
+      "text_ja": "さすがです"
     },
     {
       "description": {
@@ -995,10 +1222,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "946189999",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "親指を立てる女性シェフのいいね!"
@@ -1019,7 +1251,8 @@
         "いいね",
         "サムズアップ",
         "賛成"
-      ]
+      ],
+      "text_ja": "いいね!"
     },
     {
       "description": {
@@ -1029,7 +1262,12 @@
         "surprise",
         "joy"
       ],
+      "has_text": true,
       "id": "946190000",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "両手を広げて感嘆する女性シェフのすごい!"
       },
@@ -1049,7 +1287,8 @@
         "すごい",
         "感動",
         "驚き"
-      ]
+      ],
+      "text_ja": "すごい!"
     },
     {
       "description": {
@@ -1059,7 +1298,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "946190001",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "湯気の立つ皿を持つ女性シェフのおいしそう!"
       },
@@ -1079,7 +1323,8 @@
         "おいしそう",
         "料理",
         "食事"
-      ]
+      ],
+      "text_ja": "おいしそう!"
     },
     {
       "description": {
@@ -1089,9 +1334,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "946190002",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "ガッツポーズで励ます女性シェフのがんばってね"
@@ -1112,7 +1362,8 @@
         "頑張って",
         "応援",
         "励まし"
-      ]
+      ],
+      "text_ja": "がんばってね"
     },
     {
       "description": {
@@ -1122,9 +1373,14 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "946190003",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "マグカップを持って気遣う女性シェフの無理しないでね"
@@ -1145,7 +1401,8 @@
         "無理しないで",
         "気遣い",
         "優しい"
-      ]
+      ],
+      "text_ja": "無理しないでね"
     },
     {
       "description": {
@@ -1155,9 +1412,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "946190004",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "湯呑みを持って目を細める女性シェフのゆっくり休んでね"
@@ -1178,7 +1440,8 @@
         "ゆっくり休んで",
         "休息",
         "労い"
-      ]
+      ],
+      "text_ja": "ゆっくり休んでね"
     },
     {
       "description": {
@@ -1188,10 +1451,15 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "946190005",
       "intent": [
         "farewell",
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "トーションを持って見送る女性シェフの気をつけてね"
@@ -1206,13 +1474,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "料理人",
         "シェフ",
         "気をつけて",
         "見送り",
         "丁寧"
-      ]
+      ],
+      "text_ja": "気をつけてね"
     },
     {
       "description": {
@@ -1221,10 +1493,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "946190006",
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "手を振って見送る女性シェフのいってらっしゃい"
@@ -1245,7 +1522,8 @@
         "いってらっしゃい",
         "見送り",
         "挨拶"
-      ]
+      ],
+      "text_ja": "いってらっしゃい"
     },
     {
       "description": {
@@ -1255,9 +1533,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "946190007",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "両手を広げて迎える女性シェフのおかえりなさい"
@@ -1278,7 +1561,8 @@
         "おかえりなさい",
         "出迎え",
         "笑顔"
-      ]
+      ],
+      "text_ja": "おかえりなさい"
     },
     {
       "description": {
@@ -1288,9 +1572,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "946190008",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "振り返って手を振る女性シェフのまたね!"
@@ -1311,7 +1600,8 @@
         "またね",
         "別れ",
         "手を振る"
-      ]
+      ],
+      "text_ja": "またね!"
     }
   ],
   "license": "CC0-1.0",

@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、返答・同意・応援などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,11 @@
       "id": "344802118",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "おはぬん"
@@ -44,6 +60,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ねむいの…"
       },
@@ -57,6 +76,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ねむい",
         "眠気",
@@ -76,6 +98,10 @@
       "id": "344802120",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ふぁあ〜…"
@@ -110,6 +136,11 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "すやぁ…"
       },
@@ -142,6 +173,10 @@
       "id": "344802122",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "おなかすいた ごはーん！"
@@ -177,6 +212,10 @@
         "answer",
         "request"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "お茶するの♪"
       },
@@ -210,6 +249,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "お風呂なの"
       },
@@ -241,6 +283,9 @@
       "id": "344802125",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ちょっとまっててぬぅー"
@@ -274,6 +319,10 @@
       "id": "344802126",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ぬゃほー！"
@@ -309,6 +358,9 @@
         "celebrate",
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "キラキラダンス"
       },
@@ -322,6 +374,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "キラキラ",
         "ダンス",
@@ -341,6 +396,10 @@
       "id": "344802128",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ぬあああああ"
@@ -376,6 +435,9 @@
         "celebrate",
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぱちぱちぱち"
       },
@@ -410,6 +472,9 @@
         "celebrate",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "すてき だぬ"
       },
@@ -423,6 +488,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "素敵",
         "褒める",
@@ -443,6 +511,10 @@
       "intent": [
         "agree",
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "すっごくいいね"
@@ -473,10 +545,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "344802132",
       "intent": [
         "encourage",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "いける！"
@@ -497,7 +573,8 @@
         "気合",
         "大丈夫",
         "カワウソ"
-      ]
+      ],
+      "text_ja": "いける！"
     },
     {
       "description": {
@@ -510,6 +587,9 @@
       "id": "344802133",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "わくわく"
@@ -545,6 +625,9 @@
         "question",
         "thanks"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "いいの？！"
       },
@@ -577,6 +660,9 @@
       "id": "344802135",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ほんとありがとぉ"
@@ -611,6 +697,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "もじもじ照れ"
       },
@@ -624,6 +713,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "照れ",
         "もじもじ",
@@ -642,6 +734,9 @@
       "id": "344802137",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "なんちゃって"
@@ -677,6 +772,9 @@
         "comfort",
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "休んだほうがいいの"
       },
@@ -710,6 +808,9 @@
       "intent": [
         "refuse",
         "no"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ウソついちゃだめの"
@@ -745,6 +846,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "いつでも"
       },
@@ -758,6 +863,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "いつでも",
         "オッケー",
@@ -777,6 +885,10 @@
       "id": "344802141",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "またぬん"
@@ -811,6 +923,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "あちゃーっ"
       },
@@ -843,6 +958,9 @@
       "id": "344802143",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ちょっと考えるの"
@@ -878,6 +996,9 @@
         "answer",
         "refuse"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "むずかしい だぬ"
       },
@@ -911,6 +1032,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "モヤモヤ落ち込み"
       },
@@ -943,6 +1067,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "真顔で見つめる"
       },
@@ -956,6 +1083,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "真顔",
         "無表情",
@@ -975,6 +1105,9 @@
       "id": "344802147",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "なぜだぬ！"
@@ -1010,6 +1143,9 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "キリッと挙手"
       },
@@ -1039,9 +1175,13 @@
         "excitement",
         "anger"
       ],
+      "has_text": true,
       "id": "344802149",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "絶対勝つの！"
@@ -1062,7 +1202,8 @@
         "応援",
         "勝負",
         "カワウソ"
-      ]
+      ],
+      "text_ja": "絶対勝つの！"
     },
     {
       "description": {
@@ -1076,6 +1217,9 @@
       "intent": [
         "answer",
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "現場からは以上ですっ"
@@ -1109,6 +1253,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ハッ"
       },
@@ -1140,6 +1287,9 @@
       "id": "344802152",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ブルブル震える"
@@ -1174,6 +1324,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ああああぬぁあ"
       },
@@ -1203,9 +1356,14 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "344802154",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "ポテチを開けようとする"
@@ -1226,7 +1384,8 @@
         "おやつ",
         "食べる",
         "カワウソ"
-      ]
+      ],
+      "text_ja": "ポテチ のりしお"
     },
     {
       "description": {
@@ -1239,6 +1398,9 @@
       "id": "344802155",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ポテチ大惨事"
@@ -1272,6 +1434,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "クスクス内緒話"
       },
@@ -1301,9 +1466,13 @@
         "confusion",
         "anger"
       ],
+      "has_text": true,
       "id": "344802157",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "既読つけたのはだれだぬ〜"
@@ -1324,7 +1493,8 @@
         "返信",
         "問いかけ",
         "カワウソ"
-      ]
+      ],
+      "text_ja": "既読つけたのはだれだぬ〜"
     }
   ],
   "license": "CC0-1.0",

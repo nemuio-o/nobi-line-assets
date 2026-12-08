@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、お祝い・謝罪・慰め・気遣いなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,10 @@
       "id": "23498",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "二人で花を囲んで喜ぶ"
@@ -38,9 +53,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "23499",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "おはようと並ぶ"
@@ -59,7 +78,8 @@
         "おはよう",
         "白いキャラクター",
         "紫のリボン"
-      ]
+      ],
+      "text_ja": "おはよう"
     },
     {
       "description": {
@@ -69,6 +89,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "23500",
       "intent": [
         "ok",
@@ -91,7 +112,8 @@
         "オッケー",
         "黄色",
         "仲間"
-      ]
+      ],
+      "text_ja": "オッケー!"
     },
     {
       "description": {
@@ -101,9 +123,13 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "23501",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "寄り添ってありがとう"
@@ -118,11 +144,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ありがとう",
         "寄り添う",
         "ハート"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -131,9 +161,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "23502",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "札を持ってよろしくね"
@@ -152,7 +186,8 @@
         "よろしくね",
         "札",
         "茶色"
-      ]
+      ],
+      "text_ja": "よろしくね"
     },
     {
       "description": {
@@ -162,9 +197,13 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "23503",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "みんなでまたね"
@@ -179,11 +218,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "またね",
         "複数人",
         "手を振る"
-      ]
+      ],
+      "text_ja": "またね"
     },
     {
       "description": {
@@ -196,6 +239,9 @@
       "id": "23504",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ぎゅっと抱きしめる"
@@ -210,6 +256,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "抱きしめる",
         "ハート",
@@ -225,6 +274,9 @@
         "love"
       ],
       "id": "23505",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "背中に乗って仲良し"
       },
@@ -238,6 +290,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "仲良し",
         "ピンク",
@@ -251,9 +306,13 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "23506",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "うーんと考える"
@@ -272,7 +331,8 @@
         "うーん",
         "考える",
         "紫のリボン"
-      ]
+      ],
+      "text_ja": "うーん…"
     },
     {
       "description": {
@@ -308,6 +368,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "23508",
       "intent": [
         "apology"
@@ -329,7 +390,8 @@
         "ごめんね",
         "謝る",
         "札"
-      ]
+      ],
+      "text_ja": "ごめんね"
     },
     {
       "description": {
@@ -370,6 +432,9 @@
         "sadness"
       ],
       "id": "23510",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "うずくまって休む"
       },
@@ -454,6 +519,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "23513",
       "name": {
         "ja": "えーんと泣く"
@@ -472,7 +538,8 @@
         "えーん",
         "泣く",
         "白"
-      ]
+      ],
+      "text_ja": "えーん"
     },
     {
       "description": {
@@ -481,7 +548,11 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "23514",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "あっと驚く"
       },
@@ -499,7 +570,8 @@
         "あっ",
         "驚き",
         "赤いリボン"
-      ]
+      ],
+      "text_ja": "あっ!!"
     },
     {
       "description": {
@@ -508,6 +580,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "23515",
       "intent": [
         "request"
@@ -525,11 +598,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "メッセージ",
         "青い小物",
         "茶色"
-      ]
+      ],
+      "text_ja": "Love"
     },
     {
       "description": {
@@ -596,6 +673,9 @@
         "joy"
       ],
       "id": "23518",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "星空の入り口で待つ"
       },
@@ -623,7 +703,11 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "23519",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "わくわく並んで待つ"
       },
@@ -637,11 +721,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わくわく",
         "二人",
         "横たわる"
-      ]
+      ],
+      "text_ja": "わくわく"
     },
     {
       "description": {
@@ -652,6 +740,9 @@
         "calm"
       ],
       "id": "23520",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "冬の装いで立つ"
       },
@@ -680,6 +771,9 @@
         "surprise"
       ],
       "id": "23521",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "木の陰から顔を出す"
       },
@@ -693,6 +787,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "木",
         "顔を出す",
@@ -708,6 +805,9 @@
         "joy"
       ],
       "id": "23522",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートを抱えて喜ぶ"
       },
@@ -721,6 +821,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハート",
         "赤いリボン",
@@ -736,6 +839,10 @@
         "excitement"
       ],
       "id": "23523",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "花を持ってきらめく"
       },
@@ -764,6 +871,9 @@
         "love"
       ],
       "id": "23524",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "きらきら笑顔"
       },
@@ -792,6 +902,9 @@
         "joy"
       ],
       "id": "23525",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートを背に寄り添う"
       },
@@ -805,6 +918,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハート",
         "寄り添う",
@@ -823,6 +939,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "二人で乾杯する"
       },
@@ -836,6 +956,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "二人",
         "乾杯",
@@ -851,6 +974,9 @@
         "joy"
       ],
       "id": "23527",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "大きなハートを抱く"
       },
@@ -864,6 +990,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハート",
         "抱く",
@@ -923,6 +1052,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "抱きしめる",
         "ピンク",
@@ -940,6 +1072,10 @@
       "id": "23530",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "みんなでテーブルを囲む"
@@ -969,6 +1105,9 @@
         "excitement"
       ],
       "id": "23531",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "星と踊る"
       },
@@ -1000,6 +1139,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "みんなで歌う"
       },
@@ -1028,6 +1170,10 @@
         "love"
       ],
       "id": "23533",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "花かごを持って歩く"
       },
@@ -1058,6 +1204,10 @@
       "id": "23534",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "ケーキを囲んで楽しむ"
@@ -1090,6 +1240,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "フルーツケーキを囲む"
       },
@@ -1103,6 +1256,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ケーキ",
         "フルーツ",
@@ -1120,6 +1276,11 @@
       "id": "23536",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "二人でケーキを囲む"
@@ -1149,6 +1310,10 @@
         "love"
       ],
       "id": "23537",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "二人で並んで歩く"
       },

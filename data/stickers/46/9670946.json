@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、応援・質問・お願いなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -7,9 +18,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "252000638",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "遠くを見る私はそうだった（英語付き）"
@@ -30,7 +45,8 @@
         "勉強",
         "共感",
         "男性"
-      ]
+      ],
+      "text_ja": "I was like that."
     },
     {
       "description": {
@@ -40,10 +56,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "252000639",
       "intent": [
         "comfort",
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "肩をすくめる今更気にするな（英語付き）"
@@ -64,7 +84,8 @@
         "気にするな",
         "励まし",
         "慰め"
-      ]
+      ],
+      "text_ja": "今更気にするな"
     },
     {
       "description": {
@@ -74,10 +95,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "252000640",
       "intent": [
         "encourage",
         "celebrate"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "親指を立てるより良い人生を（英語付き）"
@@ -98,7 +123,8 @@
         "応援",
         "サムズアップ",
         "前向き"
-      ]
+      ],
+      "text_ja": "To a better life!"
     },
     {
       "description": {
@@ -108,9 +134,13 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "252000641",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "心配するストレスを溜めないで（英語付き）"
@@ -131,7 +161,8 @@
         "ストレス",
         "気遣い",
         "慰め"
-      ]
+      ],
+      "text_ja": "ストレスを溜めないで"
     },
     {
       "description": {
@@ -140,7 +171,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "252000642",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "諭すように語るそれは貴方が決めること（英語付き）"
       },
@@ -160,7 +195,8 @@
         "アドバイス",
         "決断",
         "勉強"
-      ]
+      ],
+      "text_ja": "それは貴方が決めること"
     },
     {
       "description": {
@@ -170,7 +206,11 @@
         "tired",
         "fear"
       ],
+      "has_text": true,
       "id": "252000643",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "汗だくで走る人手不足（英語付き）"
       },
@@ -190,7 +230,8 @@
         "人手不足",
         "忙しい",
         "仕事"
-      ]
+      ],
+      "text_ja": "We're short on staff."
     },
     {
       "description": {
@@ -199,9 +240,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "252000644",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "身を乗り出す話して大丈夫?（英語付き）"
@@ -222,7 +267,8 @@
         "話して大丈夫",
         "相談",
         "確認"
-      ]
+      ],
+      "text_ja": "Can we talk?"
     },
     {
       "description": {
@@ -232,7 +278,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "252000645",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "音符と踊る盛り上がってるね!（英語付き）"
       },
@@ -252,7 +303,8 @@
         "盛り上がってるね",
         "楽しい",
         "パーティー"
-      ]
+      ],
+      "text_ja": "Everyone's having fun!"
     },
     {
       "description": {
@@ -262,9 +314,13 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "252000646",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "手を合わせる君に出会えてよかった。（英語付き）"
@@ -285,7 +341,8 @@
         "出会えてよかった",
         "感謝",
         "愛情"
-      ]
+      ],
+      "text_ja": "君に出会えてよかった。"
     },
     {
       "description": {
@@ -295,9 +352,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "252000647",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "駆け出す行って損は無い（英語付き）"
@@ -318,7 +379,8 @@
         "行って損は無い",
         "おすすめ",
         "後押し"
-      ]
+      ],
+      "text_ja": "行って損は無い"
     },
     {
       "description": {
@@ -327,9 +389,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "252000648",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "指示棒で指すこれを見て下さい（英語付き）"
@@ -350,7 +416,8 @@
         "これを見て下さい",
         "注目",
         "紹介"
-      ]
+      ],
+      "text_ja": "これを見て下さい"
     },
     {
       "description": {
@@ -360,7 +427,11 @@
         "surprise",
         "disgust"
       ],
+      "has_text": true,
       "id": "252000649",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "驚愕するあり得ない!（英語付き）"
       },
@@ -380,7 +451,8 @@
         "あり得ない",
         "No way",
         "驚き"
-      ]
+      ],
+      "text_ja": "No way!"
     },
     {
       "description": {
@@ -389,9 +461,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "252000650",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "手帳を開く今のところ予定はない（英語付き）"
@@ -412,7 +489,8 @@
         "予定はない",
         "暇",
         "手帳"
-      ]
+      ],
+      "text_ja": "今のところ予定はない"
     },
     {
       "description": {
@@ -421,10 +499,14 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "252000651",
       "intent": [
         "refuse",
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "残念そうに伝える明日行けない（英語付き）"
@@ -439,13 +521,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "英語",
         "英会話",
         "明日行けない",
         "断る",
         "連絡"
-      ]
+      ],
+      "text_ja": "I can't go tomorrow."
     },
     {
       "description": {
@@ -454,10 +540,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "252000652",
       "intent": [
         "question",
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "指差して誘う一緒に行きましょうか?（英語付き）"
@@ -478,7 +568,8 @@
         "一緒に行きましょうか",
         "誘い",
         "お出かけ"
-      ]
+      ],
+      "text_ja": "Shall we go together?"
     },
     {
       "description": {
@@ -488,9 +579,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "252000653",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "軽く手を振るいつかね（英語付き）"
@@ -511,7 +606,8 @@
         "いつかね",
         "約束",
         "ゆるい"
-      ]
+      ],
+      "text_ja": "Someday."
     },
     {
       "description": {
@@ -520,9 +616,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "252000654",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "胸に手を当てる自分の心に従うべきだ（英語付き）"
@@ -543,7 +643,8 @@
         "アドバイス",
         "名言",
         "励まし"
-      ]
+      ],
+      "text_ja": "自分の心に従うべきだ"
     },
     {
       "description": {
@@ -553,7 +654,11 @@
         "surprise",
         "disgust"
       ],
+      "has_text": true,
       "id": "252000655",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "衝撃を受ける期待してたのと全然違う（英語付き）"
       },
@@ -573,7 +678,8 @@
         "期待外れ",
         "驚き",
         "ショック"
-      ]
+      ],
+      "text_ja": "期待してたのと全然違う"
     },
     {
       "description": {
@@ -583,7 +689,11 @@
         "tired",
         "fear"
       ],
+      "has_text": true,
       "id": "252000656",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "苦笑いするきつそう（英語付き）"
       },
@@ -603,7 +713,8 @@
         "きつそう",
         "大変",
         "共感"
-      ]
+      ],
+      "text_ja": "Looks tiring."
     },
     {
       "description": {
@@ -613,7 +724,12 @@
         "fear",
         "confusion"
       ],
+      "has_text": true,
       "id": "252000657",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ハンドルを握り震えるまだ慣れてない（英語付き）"
       },
@@ -633,7 +749,8 @@
         "まだ慣れてない",
         "運転",
         "緊張"
-      ]
+      ],
+      "text_ja": "まだ慣れてない"
     },
     {
       "description": {
@@ -642,9 +759,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "252000658",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "運転しながら尋ねるどこ行きたい?（英語付き）"
@@ -665,7 +786,8 @@
         "どこ行きたい",
         "ドライブ",
         "質問"
-      ]
+      ],
+      "text_ja": "Where do you want to go?"
     },
     {
       "description": {
@@ -675,9 +797,13 @@
         "calm",
         "disgust"
       ],
+      "has_text": true,
       "id": "252000659",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "腰に手を当てる意地を張らないで（英語付き）"
@@ -698,7 +824,8 @@
         "意地を張らないで",
         "ため息",
         "注意"
-      ]
+      ],
+      "text_ja": "Don't be so stubborn."
     },
     {
       "description": {
@@ -708,7 +835,11 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "252000660",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "床に突っ伏す暇だな（英語付き）"
       },
@@ -728,7 +859,8 @@
         "暇だな",
         "退屈",
         "脱力"
-      ]
+      ],
+      "text_ja": "I'm bored."
     },
     {
       "description": {
@@ -737,7 +869,11 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "252000661",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "お手上げの何言ってるかわからない（英語付き）"
       },
@@ -757,7 +893,8 @@
         "わからない",
         "困惑",
         "お手上げ"
-      ]
+      ],
+      "text_ja": "何言ってるかわからない"
     },
     {
       "description": {
@@ -767,9 +904,13 @@
         "anger",
         "disgust"
       ],
+      "has_text": true,
       "id": "252000662",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "渋い顔でそんな事分かってます（英語付き）"
@@ -790,7 +931,8 @@
         "分かってます",
         "反論",
         "不満"
-      ]
+      ],
+      "text_ja": "I know that."
     },
     {
       "description": {
@@ -799,9 +941,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "252000663",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "本を抱えてよく考えなさい（英語付き）"
@@ -822,7 +969,8 @@
         "よく考えなさい",
         "勉強",
         "注意"
-      ]
+      ],
+      "text_ja": "よく考えなさい"
     },
     {
       "description": {
@@ -832,7 +980,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "252000664",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "感動の涙を流すクソ美味い（英語付き）"
       },
@@ -852,7 +1004,8 @@
         "美味い",
         "グルメ",
         "感動"
-      ]
+      ],
+      "text_ja": "It's so damn good."
     },
     {
       "description": {
@@ -861,7 +1014,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "252000665",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "当然の顔で常識だよ（英語付き）"
       },
@@ -875,13 +1032,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "英語",
         "英会話",
         "常識だよ",
         "当然",
         "ツッコミ"
-      ]
+      ],
+      "text_ja": "It's common sense."
     },
     {
       "description": {
@@ -891,10 +1052,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "252000666",
       "intent": [
         "refuse",
         "thanks"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "笑顔でお気持ちだけで充分です。（英語付き）"
@@ -909,13 +1074,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "英語",
         "英会話",
         "遠慮",
         "感謝",
         "敬語"
-      ]
+      ],
+      "text_ja": "お気持ちだけで充分です。"
     },
     {
       "description": {
@@ -925,7 +1094,11 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "252000667",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "床に倒れ込む明日が憂鬱（英語付き）"
       },
@@ -945,7 +1118,8 @@
         "明日が憂鬱",
         "憂鬱",
         "落ち込み"
-      ]
+      ],
+      "text_ja": "明日が憂鬱"
     },
     {
       "description": {
@@ -955,9 +1129,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "252000668",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "キラキラ走る今楽しまないでいつ楽しむの?（英語付き）"
@@ -972,13 +1150,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "英語",
         "英会話",
         "楽しもう",
         "ポジティブ",
         "応援"
-      ]
+      ],
+      "text_ja": "今楽しまないでいつ楽しむの?"
     },
     {
       "description": {
@@ -988,9 +1170,13 @@
         "fear",
         "confusion"
       ],
+      "has_text": true,
       "id": "252000669",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "焦って弁解するそんな深い意味で言ったんじゃ無いよ（英語付き）"
@@ -1011,7 +1197,8 @@
         "弁解",
         "誤解",
         "焦り"
-      ]
+      ],
+      "text_ja": "そんな深い意味で言ったんじゃ無いよ"
     },
     {
       "description": {
@@ -1021,7 +1208,11 @@
         "fear",
         "sadness"
       ],
+      "has_text": true,
       "id": "252000670",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "縦線を背負う上司のパワハラがひどい（英語付き）"
       },
@@ -1041,7 +1232,8 @@
         "仕事",
         "愚痴",
         "つらい"
-      ]
+      ],
+      "text_ja": "上司のパワハラがひどい"
     },
     {
       "description": {
@@ -1051,9 +1243,13 @@
         "calm",
         "fear"
       ],
+      "has_text": true,
       "id": "252000671",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "財布を握る出来るだけ安く（英語付き）"
@@ -1074,7 +1270,8 @@
         "安く",
         "節約",
         "財布"
-      ]
+      ],
+      "text_ja": "as cheap as possible."
     },
     {
       "description": {
@@ -1084,9 +1281,13 @@
         "disgust",
         "tired"
       ],
+      "has_text": true,
       "id": "252000672",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "頬杖をついて呆れるまだやってんの?（英語付き）"
@@ -1101,13 +1302,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "英語",
         "英会話",
         "まだやってんの",
         "呆れ",
         "ツッコミ"
-      ]
+      ],
+      "text_ja": "You're still doing that?"
     },
     {
       "description": {
@@ -1117,7 +1322,11 @@
         "disgust",
         "anger"
       ],
+      "has_text": true,
       "id": "252000673",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "諦めて突き放すなら、好きにすれば（英語付き）"
       },
@@ -1137,7 +1346,8 @@
         "好きにすれば",
         "呆れ",
         "諦め"
-      ]
+      ],
+      "text_ja": "なら、好きにすれば"
     },
     {
       "description": {
@@ -1146,9 +1356,14 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "252000674",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "拳を握り叫ぶ皆んなの本気を見せてくれ!（英語付き）"
@@ -1169,7 +1384,8 @@
         "本気",
         "応援",
         "気合"
-      ]
+      ],
+      "text_ja": "皆んなの本気を見せてくれ!"
     },
     {
       "description": {
@@ -1179,9 +1395,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "252000675",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "陽気に尋ねる今日は仕事休み?（英語付き）"
@@ -1202,7 +1422,8 @@
         "休み",
         "休日",
         "質問"
-      ]
+      ],
+      "text_ja": "今日は仕事休み?"
     },
     {
       "description": {
@@ -1212,9 +1433,13 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "252000676",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ネクタイを緩める休暇は必要だよ（英語付き）"
@@ -1235,7 +1460,8 @@
         "休暇",
         "休み",
         "労い"
-      ]
+      ],
+      "text_ja": "Vacation are necessary."
     },
     {
       "description": {
@@ -1245,7 +1471,11 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "252000677",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "床に崩れ落ちる心が折れる（英語付き）"
       },
@@ -1265,7 +1495,8 @@
         "心が折れる",
         "絶望",
         "落ち込み"
-      ]
+      ],
+      "text_ja": "It's heartbreaking."
     }
   ],
   "license": "CC0-1.0",

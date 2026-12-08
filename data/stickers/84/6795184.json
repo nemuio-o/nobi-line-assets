@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "family",
+      "friends"
+    ],
+    "dialect": "関西弁",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、あいさつ・同意・別れ・おやすみなどのやり取りに使える親しみやすい日常表現（関西弁）のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +21,9 @@
       "id": "158798326",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "「がんばりゃ〜」と笑顔で励ますちまき"
@@ -45,6 +59,9 @@
         "refuse",
         "apology"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "「今回はちょっと…」と遠慮する長命寺の桜餅"
       },
@@ -58,6 +75,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "和菓子",
         "桜餅",
@@ -74,10 +94,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "158798328",
       "intent": [
         "greeting",
         "question"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "「お元気ですか」と挨拶する抹茶と茶筅"
@@ -98,7 +123,8 @@
         "茶筅",
         "お元気ですか",
         "挨拶"
-      ]
+      ],
+      "text_ja": "お元気ですか"
     },
     {
       "description": {
@@ -154,6 +180,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "和菓子",
         "三色団子",
@@ -207,6 +236,9 @@
       "id": "158798332",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "「ちょっと待ってて〜」と焦るせんべいとおかき"
@@ -303,9 +335,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "158798335",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「いいね！」と喜ぶいちご大福"
@@ -326,7 +362,8 @@
         "いいね",
         "賛成",
         "笑顔"
-      ]
+      ],
+      "text_ja": "いいね！"
     },
     {
       "description": {
@@ -386,6 +423,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "和菓子",
         "それな",
@@ -406,6 +446,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "「御意。」と渋く引き受ける道明寺の桜餅"
       },
@@ -419,6 +462,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "和菓子",
         "桜餅",
@@ -471,6 +518,9 @@
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「おつかれ」と労う芋羊羹ときんつば"
@@ -610,6 +660,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "和菓子",
         "若鮎",
@@ -629,6 +682,9 @@
       "id": "158798345",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「やったー」と喜ぶ赤いお椀の抹茶"
@@ -659,6 +715,7 @@
         "fear",
         "surprise"
       ],
+      "has_text": true,
       "id": "158798346",
       "name": {
         "ja": "「やばっ…。」と青ざめる大福"
@@ -679,7 +736,8 @@
         "やばい",
         "焦り",
         "ピンチ"
-      ]
+      ],
+      "text_ja": "やばっ…。"
     },
     {
       "description": {
@@ -718,10 +776,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "158798348",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "「よろしく！！」と元気に挨拶するかき氷"
@@ -742,7 +805,8 @@
         "よろしく",
         "夏",
         "挨拶"
-      ]
+      ],
+      "text_ja": "氷"
     },
     {
       "description": {
@@ -755,6 +819,9 @@
       "id": "158798349",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "「おおきに」と感謝するみたらし団子"
@@ -769,6 +836,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "和菓子",
         "みたらし団子",
@@ -817,9 +887,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "158798351",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "「おはよう」と爽やかに挨拶する栗きんとん"
@@ -840,7 +914,8 @@
         "おはよう",
         "朝",
         "秋"
-      ]
+      ],
+      "text_ja": "おはよう"
     },
     {
       "description": {
@@ -853,6 +928,9 @@
       "id": "158798352",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「おかえり」と出迎える栗羊羹"
@@ -899,6 +977,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "和菓子",
         "菱餅",
@@ -949,10 +1030,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "158798355",
       "intent": [
         "farewell",
         "encourage"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "「いってらっしゃい」と見送るところてん突き"
@@ -973,7 +1058,8 @@
         "いってらっしゃい",
         "見送り",
         "挨拶"
-      ]
+      ],
+      "text_ja": "いってらっしゃい"
     },
     {
       "description": {
@@ -984,6 +1070,9 @@
         "tired"
       ],
       "id": "158798356",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "「おわった〜」と一息つく柏餅"
       },
@@ -1079,6 +1168,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "「今から帰ります」と報告する2色の水無月"
       },
@@ -1108,10 +1200,15 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "158798360",
       "intent": [
         "farewell",
         "comfort"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "「気をつけて」と優しく見送る甘酒"
@@ -1132,7 +1229,8 @@
         "気をつけて",
         "気遣い",
         "見送り"
-      ]
+      ],
+      "text_ja": "気をつけて"
     },
     {
       "description": {
@@ -1143,6 +1241,10 @@
         "excitement"
       ],
       "id": "158798361",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "「バリうまい！！」と感激する五平餅"
       },
@@ -1172,6 +1274,9 @@
         "calm"
       ],
       "id": "158798362",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「ほっとするわ」と湯気を立てる熱いお茶の湯呑み"
       },
@@ -1205,6 +1310,9 @@
       "intent": [
         "greeting",
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "「あけおめ〜」と挨拶する鏡餅"
@@ -1266,6 +1374,9 @@
         "love"
       ],
       "id": "158798365",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "「月がキレイやな」と眺めるお月見団子"
       },

@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、慰め・気遣い・あいさつ・お礼などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +21,9 @@
       "id": "938133761",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "温かいスープとサラダでおはようと言うシマエナガ"
@@ -45,6 +58,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ニット帽をかぶって枝に並びおはようございますと言うシマエナガたち"
       },
@@ -58,6 +74,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シマエナガ",
         "おはようございます",
@@ -77,6 +96,9 @@
       "id": "938133763",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "赤いそりに乗ってこんにちはと挨拶するシマエナガ"
@@ -109,6 +131,9 @@
       "id": "938133764",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "星空とランタンの灯りでこんばんはと挨拶する二羽のシマエナガ"
@@ -144,6 +169,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "冬ケーキの隣で了解ですと答えるシマエナガ"
       },
@@ -178,6 +207,9 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ニット帽ですごくイイネと喜ぶシマエナガ"
       },
@@ -191,6 +223,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シマエナガ",
         "すごくイイネ",
@@ -207,10 +242,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "938133767",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "赤い鍋料理の前でOKと伝えるシマエナガ"
@@ -231,7 +271,8 @@
         "鍋",
         "シチュー",
         "冬"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -246,6 +287,9 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ピンクのラグの上でよろしくお願いしますと挨拶するシマエナガ"
       },
@@ -259,6 +303,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "シマエナガ",
         "よろしくお願いします",
@@ -279,6 +327,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "雪だるまと並んでありがとうございますと伝えるシマエナガ"
       },
@@ -292,6 +343,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シマエナガ",
         "ありがとうございます",
@@ -311,6 +365,9 @@
       "id": "938133770",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ココアのマグカップとありがとうを伝えるシマエナガ"
@@ -345,6 +402,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "ピンクのハートを抱えて感謝していますと伝えるシマエナガ"
       },
@@ -358,6 +419,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シマエナガ",
         "感謝しています",
@@ -374,9 +438,15 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "938133772",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "ツリーとプレゼントクッキーでThanksと伝えるシマエナガ"
@@ -397,7 +467,8 @@
         "クリスマスツリー",
         "クッキー",
         "感謝"
-      ]
+      ],
+      "text_ja": "Thanks!"
     },
     {
       "description": {
@@ -410,6 +481,9 @@
       "id": "938133773",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ポインセチアに水やりしておつかれーと労うシマエナガ"
@@ -444,6 +518,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "栗とお餅のおしるこでおつかれさまですと労うシマエナガ"
       },
@@ -457,6 +534,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シマエナガ",
         "おつかれさまです",
@@ -476,6 +556,9 @@
       "id": "938133775",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ホットレモンを差し出しおつかれ様でしたと労うシマエナガ"
@@ -510,6 +593,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "手帳を持って午後もがんばろーと応援するシマエナガ"
       },
@@ -540,6 +626,9 @@
         "sadness"
       ],
       "id": "938133777",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "枝の上で身を寄せ合い寒いねーと言う二羽のシマエナガ"
       },
@@ -570,6 +659,9 @@
         "sadness"
       ],
       "id": "938133778",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ニット帽をかぶってブルブル震えるシマエナガ"
       },
@@ -600,6 +692,9 @@
         "joy"
       ],
       "id": "938133779",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "赤いマフラーとたい焼きで寒くなってきたねと言うシマエナガ"
       },
@@ -629,6 +724,9 @@
         "calm"
       ],
       "id": "938133780",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "雪だるまと今日も寒そうだねと話すシマエナガ"
       },
@@ -661,6 +759,9 @@
       "id": "938133781",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "四羽で枝に並び寒いけどがんばろーと励ますシマエナガ"
@@ -695,6 +796,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "いちご大福を添えてムリなくねと気遣うシマエナガ"
       },
@@ -726,6 +830,9 @@
       "id": "938133783",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "マスクを差し出しインフル気を付けてねと伝えるシマエナガ"
@@ -790,6 +897,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "温かい緑茶とともに体調気を付けてねと気遣うシマエナガ"
       },
@@ -803,6 +913,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シマエナガ",
         "体調気を付けてね",
@@ -823,6 +936,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "毛糸玉に寄り添いあたたかくしてねと言うシマエナガたち"
       },
@@ -836,6 +952,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シマエナガ",
         "あたたかくしてね",
@@ -889,6 +1008,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "土鍋の卵粥を添えて早くよくなりますようにと願うシマエナガ"
       },
@@ -919,6 +1041,9 @@
         "calm"
       ],
       "id": "938133789",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "雪だるまマシュマロのココアでうふと微笑むシマエナガ"
       },
@@ -948,6 +1073,9 @@
         "joy"
       ],
       "id": "938133790",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "雪柄ニットの前でにっと笑顔を見せるシマエナガ"
       },
@@ -981,6 +1109,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ジンジャーマンクッキーとサイコーと喜ぶシマエナガ"
       },
@@ -1011,6 +1143,9 @@
         "sadness"
       ],
       "id": "938133792",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "雪の中でぽつんとはあ…とため息をつくシマエナガ"
       },
@@ -1041,6 +1176,10 @@
         "excitement"
       ],
       "id": "938133793",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "雪が降る空をゆきゆきと飛ぶ二羽のシマエナガ"
       },
@@ -1071,6 +1210,10 @@
         "excitement"
       ],
       "id": "938133794",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "みかんや肉まんに囲まれおいしそーと目を輝かせるシマエナガ"
       },
@@ -1104,6 +1247,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "雪の結晶の中でまたねと翼を振るシマエナガ"
       },
@@ -1136,6 +1282,11 @@
       "id": "938133796",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "クリスマスリースから顔を出すMerry Christmasシマエナガ"
@@ -1171,6 +1322,9 @@
         "thanks",
         "greeting"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "鏡餅のそばで今年もお世話になりましたと挨拶するシマエナガ"
       },
@@ -1184,6 +1338,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シマエナガ",
         "年末",
@@ -1204,6 +1361,9 @@
       "intent": [
         "greeting",
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "海老天そばを囲んでよいお年をと言う二羽のシマエナガ"
@@ -1239,6 +1399,9 @@
         "greeting",
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "和風の花輪であけましておめでとうございますと祝うシマエナガ"
       },
@@ -1268,10 +1431,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "938133800",
       "intent": [
         "celebrate",
         "encourage"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "大吉おみくじとよい一年になりますようにと祈るシマエナガ"
@@ -1292,7 +1459,8 @@
         "おみくじ",
         "正月",
         "新年"
-      ]
+      ],
+      "text_ja": "大吉"
     }
   ],
   "license": "CC0-1.0",

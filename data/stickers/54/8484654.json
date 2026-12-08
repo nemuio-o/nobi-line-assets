@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、了解・OK・お願い・同意などのやり取りに使えるフォーマルな敬語表現のスタンプセット（全40種）。"
+    },
+    "tone": "formal"
+  },
   "items": [
     {
       "description": {
@@ -13,6 +23,10 @@
         "greeting",
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "カバンを持ってお疲れ様ですと挨拶するビジネスウサギ"
       },
@@ -26,6 +40,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ウサギ",
         "お疲れ様です",
@@ -41,10 +58,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "213086207",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "オレンジ放射背景でOKですと親指を立てるビジネスウサギ"
@@ -59,13 +80,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ウサギ",
         "OKです",
         "グッド",
         "敬語",
         "名前入り"
-      ]
+      ],
+      "text_ja": "そあら OKです！"
     },
     {
       "description": {
@@ -80,6 +105,10 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "緑の雲背景でよろしくお願いしますとお辞儀するビジネスウサギ"
       },
@@ -93,6 +122,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ウサギ",
         "よろしくお願いします",
@@ -109,9 +141,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "213086209",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "大きなピンクのハートでありがとうございますと感謝するウサギ"
@@ -126,13 +163,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ウサギ",
         "ありがとうございます",
         "ハート",
         "感謝",
         "名前入り"
-      ]
+      ],
+      "text_ja": "ありがとうございます♥"
     },
     {
       "description": {
@@ -142,9 +184,13 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "213086210",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "受付カウンターでお世話になっておりますと挨拶するウサギ"
@@ -159,13 +205,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ウサギ",
         "お世話になっております",
         "ビジネス",
         "敬語",
         "名前入り"
-      ]
+      ],
+      "text_ja": "お世話になっております"
     },
     {
       "description": {
@@ -175,9 +226,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "213086211",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "ベッドから起きておはようございますと言うビジネスウサギ"
@@ -192,13 +249,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ウサギ",
         "おはようございます",
         "朝",
         "ベッド",
         "名前入り"
-      ]
+      ],
+      "text_ja": "そあらです"
     },
     {
       "description": {
@@ -208,10 +269,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "213086212",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "敬礼して承知しましたと答えるビジネスウサギ"
@@ -226,13 +291,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ウサギ",
         "承知しました",
         "敬礼",
         "ビジネス",
         "名前入り"
-      ]
+      ],
+      "text_ja": "そあら 承知しました"
     },
     {
       "description": {
@@ -241,10 +310,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "213086213",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "キラキラしながらかしこまりですと応じるビジネスウサギ"
@@ -259,13 +332,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "ウサギ",
         "かしこまりです",
         "キラキラ",
         "敬語",
         "名前入り"
-      ]
+      ],
+      "text_ja": "そあら かしこまりです！"
     },
     {
       "description": {
@@ -275,9 +353,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "213086214",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "カバンを持っていってきますと出かけるビジネスウサギ"
@@ -292,13 +376,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ウサギ",
         "いってきます",
         "通勤",
         "カバン",
         "名前入り"
-      ]
+      ],
+      "text_ja": "そあら いってきます！"
     },
     {
       "description": {
@@ -311,6 +400,9 @@
       "id": "213086215",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "黄色ストライプ看板の前でお願いしますと頭を下げるウサギ"
@@ -345,6 +437,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "二重丸の前で大賛成ですと手を挙げるビジネスウサギ"
       },
@@ -358,6 +453,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ウサギ",
         "大賛成",
@@ -374,10 +472,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "213086217",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "キラキラしながらはいっと元気に返事するビジネスウサギ"
@@ -392,13 +494,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "ウサギ",
         "はいっ",
         "返事",
         "キラキラ",
         "名前入り"
-      ]
+      ],
+      "text_ja": "そあら"
     },
     {
       "description": {
@@ -407,9 +514,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "213086218",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "手を合わせてご確認お願いしますと依頼するビジネスウサギ"
@@ -424,13 +535,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ウサギ",
         "ご確認お願いします",
         "ビジネス",
         "依頼",
         "名前入り"
-      ]
+      ],
+      "text_ja": "ご確認お願いします！"
     },
     {
       "description": {
@@ -439,9 +554,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "213086219",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ご都合いかがですかと丁寧に尋ねるビジネスウサギ"
@@ -456,13 +575,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ウサギ",
         "ご都合いかがですか",
         "日程調整",
         "敬語",
         "名前入り"
-      ]
+      ],
+      "text_ja": "ご都合いかがですか？"
     },
     {
       "description": {
@@ -475,6 +599,9 @@
       "id": "213086220",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "壁からひょっこりこんにちはと挨拶するビジネスウサギ"
@@ -489,6 +616,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ウサギ",
         "こんにちは",
@@ -505,9 +635,13 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "213086221",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "青いバツ印の前で失敗しましたと焦るビジネスウサギ"
@@ -522,13 +656,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ウサギ",
         "失敗しました",
         "バツ",
         "ミス",
         "名前入り"
-      ]
+      ],
+      "text_ja": "そあら 失敗しました"
     },
     {
       "description": {
@@ -538,10 +676,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "213086222",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "確認しましたと報告するビジネスウサギ"
@@ -556,13 +698,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ウサギ",
         "確認しました",
         "報告",
         "ビジネス",
         "名前入り"
-      ]
+      ],
+      "text_ja": "そあら 確認しました！"
     },
     {
       "description": {
@@ -572,7 +718,11 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "213086223",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "お待ちしておりますと行儀よく待つビジネスウサギ"
       },
@@ -586,13 +736,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ウサギ",
         "お待ちしております",
         "待機",
         "敬語",
         "名前入り"
-      ]
+      ],
+      "text_ja": "そあら お待ちしております"
     },
     {
       "description": {
@@ -602,9 +757,13 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "213086224",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "号泣して申し訳ありませんと謝るビジネスウサギ"
@@ -619,13 +778,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ウサギ",
         "申し訳ありません",
         "号泣",
         "謝罪",
         "名前入り"
-      ]
+      ],
+      "text_ja": "申し訳ありません！"
     },
     {
       "description": {
@@ -635,9 +798,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "213086225",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "キラキラ感動してさすがですと褒めるビジネスウサギ"
@@ -652,13 +820,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "ウサギ",
         "さすがです",
         "感動",
         "称賛",
         "名前入り"
-      ]
+      ],
+      "text_ja": "さすがです！"
     },
     {
       "description": {
@@ -668,10 +841,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "213086226",
       "intent": [
         "apology",
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "お手数おかけしましたと丁寧に頭を下げるビジネスウサギ"
@@ -686,13 +863,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ウサギ",
         "お手数おかけしました",
         "ビジネス",
         "敬語",
         "名前入り"
-      ]
+      ],
+      "text_ja": "お手数おかけしました"
     },
     {
       "description": {
@@ -701,7 +882,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "213086227",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "お返事不要ですと気遣うビジネスウサギ"
       },
@@ -715,13 +900,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ウサギ",
         "お返事不要です",
         "気遣い",
         "ビジネス",
         "名前入り"
-      ]
+      ],
+      "text_ja": "お返事不要です"
     },
     {
       "description": {
@@ -734,6 +923,9 @@
       "id": "213086228",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "こたつでぬくぬくしながらお疲れさまでしたと言うウサギ"
@@ -764,9 +956,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "213086229",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ピンクの丸背景でありがとうございましたと感謝するウサギ"
@@ -781,13 +978,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ウサギ",
         "ありがとうございました",
         "感謝",
         "ハート",
         "名前入り"
-      ]
+      ],
+      "text_ja": "ありがとうございました"
     },
     {
       "description": {
@@ -797,9 +999,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "213086230",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "食事テーブルの前でごはん行きましょうと誘うウサギ"
@@ -814,13 +1021,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ウサギ",
         "ごはん",
         "ランチ",
         "誘い",
         "名前入り"
-      ]
+      ],
+      "text_ja": "そあら"
     },
     {
       "description": {
@@ -831,6 +1042,10 @@
         "excitement"
       ],
       "id": "213086231",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "音符とともにうれしいですっと飛び跳ねるビジネスウサギ"
       },
@@ -844,6 +1059,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "ウサギ",
         "うれしいです",
@@ -860,9 +1079,14 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "213086232",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "夜の街並みの前で遅くにすみませんと謝るウサギ"
@@ -883,7 +1107,8 @@
         "夜",
         "謝罪",
         "名前入り"
-      ]
+      ],
+      "text_ja": "遅くにすみません"
     },
     {
       "description": {
@@ -895,6 +1120,10 @@
       "id": "213086233",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "スマホを持ってそあらまでお電話下さいと伝えるウサギ"
@@ -925,9 +1154,14 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "213086234",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "布団で眠りながらお休みなさいと挨拶するウサギ"
@@ -948,7 +1182,8 @@
         "睡眠",
         "布団",
         "名前入り"
-      ]
+      ],
+      "text_ja": "お休みなさい♪"
     },
     {
       "description": {
@@ -961,6 +1196,10 @@
       "id": "213086235",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ハートを浮かべておめでとうございますと祝うウサギ"
@@ -975,6 +1214,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "ウサギ",
         "おめでとうございます",
@@ -994,6 +1237,10 @@
       "id": "213086236",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "青いポンポンを振って応援してますとエールを送るウサギ"
@@ -1024,9 +1271,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "213086237",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "まんぷくでごちそう様でしたと満足するビジネスウサギ"
@@ -1041,13 +1293,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ウサギ",
         "ごちそう様でした",
         "満腹",
         "感謝",
         "名前入り"
-      ]
+      ],
+      "text_ja": "そあら"
     },
     {
       "description": {
@@ -1060,6 +1316,11 @@
       "id": "213086238",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "ケーキと紙吹雪でお誕生日おめでとうございますと祝うウサギ"
@@ -1074,6 +1335,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ウサギ",
         "お誕生日",
@@ -1089,10 +1353,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "213086239",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "大きな青い文字で御意と敬礼するビジネスウサギ"
@@ -1107,13 +1375,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ウサギ",
         "御意",
         "承知",
         "ビジネス",
         "名前入り"
-      ]
+      ],
+      "text_ja": "御意"
     },
     {
       "description": {
@@ -1123,9 +1395,13 @@
         "fear",
         "sadness"
       ],
+      "has_text": true,
       "id": "213086240",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "汗をかいて遅れておりますと急ぐビジネスウサギ"
@@ -1140,13 +1416,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ウサギ",
         "遅れております",
         "遅刻",
         "汗",
         "名前入り"
-      ]
+      ],
+      "text_ja": "そあら 遅れております"
     },
     {
       "description": {
@@ -1155,7 +1435,11 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "213086241",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "集中線の中で驚きましたと目を見開くビジネスウサギ"
       },
@@ -1169,13 +1453,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ウサギ",
         "驚きました",
         "びっくり",
         "集中線",
         "名前入り"
-      ]
+      ],
+      "text_ja": "そあら 驚きました！"
     },
     {
       "description": {
@@ -1185,10 +1473,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "213086242",
       "intent": [
         "ok",
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "キラキラしながらがんばりますと意気込むビジネスウサギ"
@@ -1203,13 +1495,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "ウサギ",
         "がんばります",
         "やる気",
         "キラキラ",
         "名前入り"
-      ]
+      ],
+      "text_ja": "そあら がんばります！"
     },
     {
       "description": {
@@ -1220,6 +1517,11 @@
         "sadness"
       ],
       "id": "213086243",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "夜の窓の前でパソコンに向かい残業ですと報告するウサギ"
       },
@@ -1253,6 +1555,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ビールジョッキと飲みに行きましょうと誘うウサギ"
       },
@@ -1281,7 +1587,11 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "213086245",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "赤い炎の中で怒ってますと燃えるビジネスウサギ"
       },
@@ -1295,13 +1605,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ウサギ",
         "怒ってます",
         "炎",
         "激怒",
         "名前入り"
-      ]
+      ],
+      "text_ja": "怒！怒！怒！"
     }
   ],
   "license": "CC0-1.0",

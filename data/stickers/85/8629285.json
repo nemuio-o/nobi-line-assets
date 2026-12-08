@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "食べ物・グルメモチーフを中心に、同意・了解・OK・お願いなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +18,9 @@
         "joy"
       ],
       "id": "218128502",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「ラーメン」と書かれた雷紋入りラーメン丼"
       },
@@ -21,6 +34,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "ラーメン",
         "丼",
@@ -37,9 +53,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "218128503",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「ラーメン食べたい」と書かれたラーメン丼"
@@ -54,13 +74,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ラーメン",
         "ラーメン食べたい",
         "丼",
         "食欲",
         "誘い"
-      ]
+      ],
+      "text_ja": "ラーメン食べたい"
     },
     {
       "description": {
@@ -72,6 +96,9 @@
       "id": "218128504",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「ラーメン食べよう」と書かれたラーメン丼"
@@ -102,9 +129,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "218128505",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "「ラーメン行こう」と書かれたラーメン丼"
@@ -125,7 +157,8 @@
         "丼",
         "誘い",
         "外食"
-      ]
+      ],
+      "text_ja": "ラーメン行こう"
     },
     {
       "description": {
@@ -135,7 +168,11 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "218128506",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「シャッターしてます」と書かれたラーメン丼"
       },
@@ -155,7 +192,8 @@
         "開店待ち",
         "ラヲタ",
         "丼"
-      ]
+      ],
+      "text_ja": "シャッターしてます"
     },
     {
       "description": {
@@ -165,7 +203,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "218128507",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「ポールです」と書かれたラーメン丼"
       },
@@ -185,7 +227,8 @@
         "先頭",
         "ラヲタ",
         "丼"
-      ]
+      ],
+      "text_ja": "ポールです"
     },
     {
       "description": {
@@ -195,7 +238,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "218128508",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「着丼」と書かれたラーメン丼"
       },
@@ -215,7 +262,8 @@
         "ラヲタ",
         "丼",
         "食事"
-      ]
+      ],
+      "text_ja": "着丼"
     },
     {
       "description": {
@@ -224,7 +272,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "218128509",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「美味しい」と書かれたラーメン丼"
       },
@@ -244,7 +296,8 @@
         "感想",
         "丼",
         "食事"
-      ]
+      ],
+      "text_ja": "美味しい"
     },
     {
       "description": {
@@ -255,6 +308,9 @@
         "joy"
       ],
       "id": "218128510",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「連食です」と書かれたラーメン丼"
       },
@@ -283,9 +339,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "218128511",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "「並んでます」と書かれたラーメン丼"
@@ -306,7 +367,8 @@
         "行列",
         "待機",
         "丼"
-      ]
+      ],
+      "text_ja": "並んでます"
     },
     {
       "description": {
@@ -315,7 +377,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "218128512",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「ラヲタですね」と書かれたラーメン丼"
       },
@@ -329,13 +395,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ラーメン",
         "ラヲタ",
         "ツッコミ",
         "丼",
         "マニア"
-      ]
+      ],
+      "text_ja": "ラヲタですね"
     },
     {
       "description": {
@@ -345,7 +415,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "218128513",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「最高！」と書かれたラーメン丼"
       },
@@ -365,7 +439,8 @@
         "絶賛",
         "丼",
         "喜び"
-      ]
+      ],
+      "text_ja": "最高！"
     },
     {
       "description": {
@@ -374,7 +449,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "218128514",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「売れきれ」と書かれたラーメン丼"
       },
@@ -394,7 +473,8 @@
         "残念",
         "丼",
         "ラヲタ"
-      ]
+      ],
+      "text_ja": "売れきれ"
     },
     {
       "description": {
@@ -405,6 +485,9 @@
         "joy"
       ],
       "id": "218128515",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「大盛り」と書かれたラーメン丼"
       },
@@ -434,7 +517,12 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "218128516",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "「お腹空いた」と書かれたラーメン丼"
       },
@@ -448,13 +536,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "ラーメン",
         "お腹空いた",
         "空腹",
         "丼",
         "食事"
-      ]
+      ],
+      "text_ja": "お腹空いた"
     },
     {
       "description": {
@@ -464,7 +556,11 @@
         "sadness",
         "surprise"
       ],
+      "has_text": true,
       "id": "218128517",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「臨休」と書かれたラーメン丼"
       },
@@ -484,7 +580,8 @@
         "臨時休業",
         "ショック",
         "丼"
-      ]
+      ],
+      "text_ja": "臨休"
     },
     {
       "description": {
@@ -493,10 +590,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "218128518",
       "intent": [
         "agree",
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「行こう」と書かれたラーメン丼"
@@ -517,7 +618,8 @@
         "賛成",
         "誘い",
         "丼"
-      ]
+      ],
+      "text_ja": "行こう"
     },
     {
       "description": {
@@ -527,10 +629,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "218128519",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "赤い「OK」が大きく書かれたラーメン丼"
@@ -551,7 +657,8 @@
         "了解",
         "丼",
         "返事"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -561,10 +668,14 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "218128520",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「無理です」と書かれたラーメン丼"
@@ -585,7 +696,8 @@
         "断り",
         "拒否",
         "丼"
-      ]
+      ],
+      "text_ja": "無理です"
     },
     {
       "description": {
@@ -595,10 +707,14 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "218128521",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「駄目です」と書かれたラーメン丼"
@@ -613,13 +729,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ラーメン",
         "駄目です",
         "NG",
         "拒否",
         "丼"
-      ]
+      ],
+      "text_ja": "駄目です"
     },
     {
       "description": {
@@ -633,6 +753,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「了解」と書かれたラーメン丼"
@@ -662,10 +785,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "218128523",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「よろしく」と書かれたラーメン丼"
@@ -685,7 +812,8 @@
         "よろしく",
         "挨拶",
         "丼"
-      ]
+      ],
+      "text_ja": "よろしく"
     },
     {
       "description": {
@@ -695,10 +823,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "218128524",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「よろしくお願いします」と書かれたラーメン丼"
@@ -713,13 +845,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ラーメン",
         "よろしくお願いします",
         "挨拶",
         "敬語",
         "丼"
-      ]
+      ],
+      "text_ja": "よろしくお願いします"
     },
     {
       "description": {
@@ -733,6 +869,9 @@
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「是非」と書かれたラーメン丼"
@@ -762,9 +901,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "218128526",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「おはよう」と書かれたラーメン丼"
@@ -785,7 +928,8 @@
         "朝",
         "挨拶",
         "丼"
-      ]
+      ],
+      "text_ja": "おはよう"
     },
     {
       "description": {
@@ -795,9 +939,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "218128527",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「ありがとう」と書かれたラーメン丼"
@@ -818,7 +966,8 @@
         "感謝",
         "お礼",
         "丼"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -828,9 +977,13 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "218128528",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「助かります」と書かれたラーメン丼"
@@ -845,13 +998,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ラーメン",
         "助かります",
         "感謝",
         "敬語",
         "丼"
-      ]
+      ],
+      "text_ja": "助かります"
     },
     {
       "description": {
@@ -861,9 +1018,13 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "218128529",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「とんでもない」と書かれたラーメン丼"
@@ -884,7 +1045,8 @@
         "謙遜",
         "返事",
         "丼"
-      ]
+      ],
+      "text_ja": "とんでもない"
     },
     {
       "description": {
@@ -894,10 +1056,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "218128530",
       "intent": [
         "greeting",
         "thanks"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「お疲れ様」と書かれたラーメン丼"
@@ -912,13 +1078,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ラーメン",
         "お疲れ様",
         "労い",
         "挨拶",
         "丼"
-      ]
+      ],
+      "text_ja": "お疲れ様"
     },
     {
       "description": {
@@ -927,10 +1097,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "218128531",
       "intent": [
         "agree",
         "answer"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "「なるほど」と書かれたラーメン丼"
@@ -951,7 +1126,8 @@
         "納得",
         "相槌",
         "丼"
-      ]
+      ],
+      "text_ja": "なるほど"
     },
     {
       "description": {
@@ -961,7 +1137,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "218128532",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「楽しみです」と書かれたラーメン丼"
       },
@@ -981,7 +1161,8 @@
         "期待",
         "ワクワク",
         "丼"
-      ]
+      ],
+      "text_ja": "楽しみです"
     },
     {
       "description": {
@@ -991,9 +1172,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "218128533",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「向かってます」と書かれたラーメン丼"
@@ -1014,7 +1199,8 @@
         "移動",
         "連絡",
         "丼"
-      ]
+      ],
+      "text_ja": "向かってます"
     },
     {
       "description": {
@@ -1023,10 +1209,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "218128534",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「もちろん」と書かれたラーメン丼"
@@ -1041,13 +1231,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ラーメン",
         "もちろん",
         "快諾",
         "賛成",
         "丼"
-      ]
+      ],
+      "text_ja": "もちろん"
     },
     {
       "description": {
@@ -1057,10 +1251,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "218128535",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「了解です」と書かれたラーメン丼"
@@ -1075,13 +1273,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ラーメン",
         "了解です",
         "了解",
         "敬語",
         "丼"
-      ]
+      ],
+      "text_ja": "了解です"
     },
     {
       "description": {
@@ -1090,10 +1292,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "218128536",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「了解しました」と書かれたラーメン丼"
@@ -1108,13 +1314,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ラーメン",
         "了解しました",
         "了解",
         "敬語",
         "丼"
-      ]
+      ],
+      "text_ja": "了解しました"
     },
     {
       "description": {
@@ -1126,6 +1336,9 @@
       "id": "218128537",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「マジ？」と書かれたラーメン丼"
@@ -1156,7 +1369,11 @@
         "sadness",
         "surprise"
       ],
+      "has_text": true,
       "id": "218128538",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「ショック」と書かれたラーメン丼"
       },
@@ -1176,7 +1393,8 @@
         "落ち込み",
         "残念",
         "丼"
-      ]
+      ],
+      "text_ja": "ショック"
     },
     {
       "description": {
@@ -1186,9 +1404,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "218128539",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ピンク文字で「Thank you」と書かれたラーメン丼"
@@ -1203,13 +1425,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ラーメン",
         "Thank you",
         "ありがとう",
         "感謝",
         "丼"
-      ]
+      ],
+      "text_ja": "Thank you"
     },
     {
       "description": {
@@ -1219,9 +1445,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "218128540",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「バイバイ」と書かれたラーメン丼"
@@ -1242,7 +1472,8 @@
         "別れ",
         "挨拶",
         "丼"
-      ]
+      ],
+      "text_ja": "バイバイ"
     },
     {
       "description": {
@@ -1252,9 +1483,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "218128541",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「またね」と書かれたラーメン丼"
@@ -1275,7 +1510,8 @@
         "別れ",
         "挨拶",
         "丼"
-      ]
+      ],
+      "text_ja": "またね"
     }
   ],
   "license": "CC0-1.0",

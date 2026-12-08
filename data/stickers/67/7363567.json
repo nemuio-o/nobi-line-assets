@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、了解・OK・お祝い・応援などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -7,6 +17,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "177108725",
       "intent": [
         "greeting"
@@ -30,13 +41,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パーカス",
         "打楽器",
         "吹奏楽",
         "パーカッション",
         "自己紹介"
-      ]
+      ],
+      "text_ja": "パーカスです！"
     },
     {
       "description": {
@@ -118,7 +133,12 @@
       "emotion": [
         "love"
       ],
+      "has_text": false,
       "id": "177108732",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "ピンクのハートが弾けるタンバリン"
       },
@@ -138,6 +158,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "タンバリン",
         "ハート",
@@ -156,6 +179,9 @@
       "id": "177108734",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ビブラスラップをくわえる柴犬と？"
@@ -191,6 +217,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "177108736",
       "intent": [
         "apology"
@@ -220,7 +247,8 @@
         "謝罪",
         "打楽器",
         "吹奏楽"
-      ]
+      ],
+      "text_ja": "ご"
     },
     {
       "description": {
@@ -229,7 +257,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "177108738",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "壁から覗く3本のマレット"
       },
@@ -255,7 +287,8 @@
         "覗く",
         "打楽器",
         "吹奏楽"
-      ]
+      ],
+      "text_ja": "…"
     },
     {
       "description": {
@@ -265,6 +298,9 @@
         "sadness"
       ],
       "id": "177108740",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "泣 雨が降るウィンドチャイム"
       },
@@ -300,6 +336,9 @@
         "tired"
       ],
       "id": "177108742",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ちーん 黒背景トライアングル"
       },
@@ -334,6 +373,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "177108744",
       "intent": [
         "no"
@@ -357,13 +397,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "むり",
         "無理",
         "限界",
         "打楽器",
         "吹奏楽"
-      ]
+      ],
+      "text_ja": "むり"
     },
     {
       "description": {
@@ -413,6 +457,9 @@
       "id": "177108748",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "じゃあそれで！ グロッケン"
@@ -490,6 +537,9 @@
       "intent": [
         "ok"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "既読 赤丸と2本のマレット"
       },
@@ -528,6 +578,10 @@
       "intent": [
         "ok"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "承知しました 白いマレット2本"
       },
@@ -547,6 +601,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "承知しました",
         "マレット",
@@ -565,6 +622,9 @@
       "id": "177108756",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "了解です！ ボンゴと音符"
@@ -585,6 +645,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "了解です",
         "ボンゴ",
@@ -635,6 +698,7 @@
       "emotion": [
         "tired"
       ],
+      "has_text": false,
       "id": "177108760",
       "intent": [
         "no"
@@ -674,6 +738,9 @@
         "excitement"
       ],
       "id": "177108762",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "どるるるるる スネアドラム連打"
       },
@@ -743,9 +810,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "177108766",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "がんばって 交差した赤いマラカス"
@@ -772,7 +844,8 @@
         "応援",
         "打楽器",
         "音楽"
-      ]
+      ],
+      "text_ja": "がんばって"
     },
     {
       "description": {
@@ -782,6 +855,10 @@
         "surprise"
       ],
       "id": "177108768",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "おっと マリンバとマレット"
       },
@@ -816,6 +893,7 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "177108770",
       "intent": [
         "ok"
@@ -845,7 +923,8 @@
         "即答",
         "テンポ",
         "音楽"
-      ]
+      ],
+      "text_ja": "秒で"
     },
     {
       "description": {
@@ -857,6 +936,9 @@
       "id": "177108772",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "元気だして 花咲くカホン"
@@ -877,6 +959,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "元気だして",
         "カホン",
@@ -892,6 +977,7 @@
       "emotion": [
         "anger"
       ],
+      "has_text": false,
       "id": "177108774",
       "name": {
         "ja": "折れたスティックと怒りマーク"
@@ -1000,6 +1086,7 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "177108777",
       "name": {
         "ja": "なんと！ ドラ（銅鑼）の一撃"
@@ -1026,7 +1113,8 @@
         "銅鑼",
         "驚き",
         "打楽器"
-      ]
+      ],
+      "text_ja": "なんと！"
     },
     {
       "description": {
@@ -1038,6 +1126,9 @@
       "id": "177108778",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "おはよう 朝日のティンパニとマレット"
@@ -1077,6 +1168,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "おやすみ 満月を叩くマレット"
       },
@@ -1111,7 +1206,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "177108780",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "気になって夜しか眠れない クラベス"
       },
@@ -1137,7 +1237,8 @@
         "ネタ",
         "打楽器",
         "ジョーク"
-      ]
+      ],
+      "text_ja": "気になって"
     },
     {
       "description": {
@@ -1146,6 +1247,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "177108781",
       "intent": [
         "celebrate"
@@ -1169,13 +1271,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "素敵",
         "チャイム",
         "のど自慢",
         "称賛",
         "打楽器"
-      ]
+      ],
+      "text_ja": "素敵！！"
     },
     {
       "description": {
@@ -1187,6 +1293,10 @@
       "id": "177108782",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "よっ大統領 三角旗とサル"
@@ -1222,7 +1332,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "177108783",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "らんらんらん マリンバ"
       },
@@ -1242,13 +1356,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "らんらんらん",
         "マリンバ",
         "木琴",
         "ご機嫌",
         "音楽"
-      ]
+      ],
+      "text_ja": "らん らん らん"
     },
     {
       "description": {
@@ -1296,6 +1414,9 @@
         "joy"
       ],
       "id": "177108785",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ふはははは 回転する4本マレット"
       },
@@ -1366,6 +1487,9 @@
         "calm"
       ],
       "id": "177108787",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ホオズキに1票 葉脈と小太鼓"
       },
@@ -1385,6 +1509,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ホオズキ",
         "小太鼓",
@@ -1400,7 +1527,12 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "177108788",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "忍者のせいだと思う クナイと三角形"
       },
@@ -1420,13 +1552,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "忍者のせい",
         "クナイ",
         "シュール",
         "ネタ",
         "言い訳"
-      ]
+      ],
+      "text_ja": "忍者のせいだと思う"
     },
     {
       "description": {
@@ -1435,7 +1571,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "177108789",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "打楽器だもの ぱーかす 筆文字"
       },
@@ -1455,13 +1595,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "打楽器だもの",
         "筆文字",
         "パーカス",
         "吹奏楽",
         "名言風"
-      ]
+      ],
+      "text_ja": "打楽器だもの"
     }
   ],
   "license": "CC0-1.0",

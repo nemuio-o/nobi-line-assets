@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、了解・OK・あいさつ・返答などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -7,9 +17,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "177143182",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「おはよう」と微笑む茶色い垂れ耳の犬"
@@ -30,7 +44,8 @@
         "挨拶",
         "朝",
         "笑顔"
-      ]
+      ],
+      "text_ja": "おはよう"
     },
     {
       "description": {
@@ -40,9 +55,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "177143183",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「おはようございます」と丁寧に挨拶する垂れ耳の犬"
@@ -57,13 +76,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "おはようございます",
         "挨拶",
         "朝",
         "敬語"
-      ]
+      ],
+      "text_ja": "おはようございます"
     },
     {
       "description": {
@@ -72,9 +95,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "177143184",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「こんにちは」と青い文字で挨拶する垂れ耳の犬"
@@ -95,7 +122,8 @@
         "挨拶",
         "昼",
         "笑顔"
-      ]
+      ],
+      "text_ja": "こんにちは"
     },
     {
       "description": {
@@ -105,9 +133,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "177143185",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「こんばんは」とオレンジ文字で挨拶する垂れ耳の犬"
@@ -128,7 +160,8 @@
         "挨拶",
         "夜",
         "笑顔"
-      ]
+      ],
+      "text_ja": "こんばんは"
     },
     {
       "description": {
@@ -137,9 +170,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "177143186",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "片手を振って「またね〜」と見送る垂れ耳の犬"
@@ -160,7 +197,8 @@
         "別れ",
         "手を振る",
         "挨拶"
-      ]
+      ],
+      "text_ja": "またね〜"
     },
     {
       "description": {
@@ -170,9 +208,13 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "177143187",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "目を閉じて「おやすみなさい」と挨拶する垂れ耳の犬"
@@ -193,7 +235,8 @@
         "夜",
         "睡眠",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おやすみなさい"
     },
     {
       "description": {
@@ -203,9 +246,13 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "177143188",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "頭をかいて「起きてる？」と尋ねる垂れ耳の犬"
@@ -226,7 +273,8 @@
         "質問",
         "夜",
         "確認"
-      ]
+      ],
+      "text_ja": "起きてる？"
     },
     {
       "description": {
@@ -236,9 +284,13 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "177143189",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "頭を下げて「夜遅くにすみません」と気遣う垂れ耳の犬"
@@ -253,13 +305,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "夜遅くにすみません",
         "謝罪",
         "お辞儀",
         "敬語"
-      ]
+      ],
+      "text_ja": "夜遅くにすみません"
     },
     {
       "description": {
@@ -268,9 +324,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "177143190",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ウインクして親指を立て「いいね」と褒める垂れ耳の犬"
@@ -291,7 +352,8 @@
         "ウインク",
         "サムズアップ",
         "賛成"
-      ]
+      ],
+      "text_ja": "いいね"
     },
     {
       "description": {
@@ -300,9 +362,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "177143191",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ウインクとサムズアップで「いいですね！」と賛成する垂れ耳の犬"
@@ -317,13 +383,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "いいですね",
         "ウインク",
         "賛成",
         "敬語"
-      ]
+      ],
+      "text_ja": "いいですね！"
     },
     {
       "description": {
@@ -333,9 +403,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "177143192",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "嬉し涙を浮かべて両手を広げ「ありがとう」と感謝する犬"
@@ -356,7 +430,8 @@
         "感謝",
         "嬉し涙",
         "お礼"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -366,9 +441,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "177143193",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "感極まった笑顔で「ありがとうございます」と感謝する犬"
@@ -383,13 +462,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "ありがとうございます",
         "感謝",
         "敬語",
         "お礼"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -399,10 +482,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "177143194",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ウインクとグッドサインで「OKです」と答える垂れ耳の犬"
@@ -417,13 +504,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "OKです",
         "了解",
         "ウインク",
         "敬語"
-      ]
+      ],
+      "text_ja": "OKです"
     },
     {
       "description": {
@@ -432,10 +523,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "177143195",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "頭を下げて「承知いたしました」と応じる垂れ耳の犬"
@@ -450,13 +545,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "承知いたしました",
         "了解",
         "お辞儀",
         "敬語"
-      ]
+      ],
+      "text_ja": "承知いたしました"
     },
     {
       "description": {
@@ -465,9 +564,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "177143196",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "涙目で両手を合わせて「ごめんなさい」と謝る垂れ耳の犬"
@@ -482,13 +585,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "ごめんなさい",
         "謝罪",
         "涙",
         "お願い"
-      ]
+      ],
+      "text_ja": "ごめんなさい"
     },
     {
       "description": {
@@ -498,9 +605,14 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "177143197",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "深々と頭を下げて「失礼致しました」と詫びる垂れ耳の犬"
@@ -515,13 +627,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "失礼致しました",
         "謝罪",
         "お辞儀",
         "敬語"
-      ]
+      ],
+      "text_ja": "失礼致しました"
     },
     {
       "description": {
@@ -531,9 +647,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "177143198",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "両手を広げて「おめでとう」と感激して祝う垂れ耳の犬"
@@ -554,7 +674,8 @@
         "お祝い",
         "嬉し涙",
         "祝福"
-      ]
+      ],
+      "text_ja": "おめでとう"
     },
     {
       "description": {
@@ -564,9 +685,13 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "177143199",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "両手を広げて「おめでとうございます」と丁寧に祝う犬"
@@ -581,13 +706,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "おめでとうございます",
         "お祝い",
         "敬語",
         "祝福"
-      ]
+      ],
+      "text_ja": "おめでとうございます"
     },
     {
       "description": {
@@ -597,9 +726,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "177143200",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "ビールジョッキを掲げて「飲もう！」と誘う垂れ耳の犬"
@@ -620,7 +754,8 @@
         "ビール",
         "お酒",
         "誘い"
-      ]
+      ],
+      "text_ja": "飲もう！"
     },
     {
       "description": {
@@ -629,9 +764,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "177143201",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "ビールジョッキを持って「飲みましょう」と誘う垂れ耳の犬"
@@ -646,6 +786,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "飲みましょう",
@@ -653,7 +796,8 @@
         "お酒",
         "敬語",
         "誘い"
-      ]
+      ],
+      "text_ja": "飲みましょう"
     },
     {
       "description": {
@@ -663,10 +807,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "177143202",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "オレンジ文字の「よろしく」と笑顔の垂れ耳の犬"
@@ -687,7 +835,8 @@
         "挨拶",
         "お願い",
         "笑顔"
-      ]
+      ],
+      "text_ja": "よろしく"
     },
     {
       "description": {
@@ -697,10 +846,14 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "177143203",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「よろしくお願いします」と笑顔で伝える垂れ耳の犬"
@@ -715,13 +868,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "よろしくお願いします",
         "挨拶",
         "敬語",
         "依頼"
-      ]
+      ],
+      "text_ja": "よろしくお願いします"
     },
     {
       "description": {
@@ -731,10 +888,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "177143204",
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "緑文字で「送ります」と知らせる垂れ耳の犬"
@@ -755,7 +917,8 @@
         "送信",
         "連絡",
         "日常"
-      ]
+      ],
+      "text_ja": "送ります"
     },
     {
       "description": {
@@ -764,10 +927,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "177143205",
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「送付します」と丁寧に連絡する垂れ耳の犬"
@@ -782,13 +949,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "送付します",
         "送信",
         "敬語",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "送付します"
     },
     {
       "description": {
@@ -798,9 +969,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "177143206",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "青い文字の「どお？」と笑顔で尋ねる垂れ耳の犬"
@@ -821,7 +996,8 @@
         "質問",
         "確認",
         "相談"
-      ]
+      ],
+      "text_ja": "どお？"
     },
     {
       "description": {
@@ -831,9 +1007,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "177143207",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "青い文字の「いかがですか？」と丁寧に伺う垂れ耳の犬"
@@ -848,13 +1028,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "いかがですか",
         "質問",
         "敬語",
         "確認"
-      ]
+      ],
+      "text_ja": "いかがですか？"
     },
     {
       "description": {
@@ -863,9 +1047,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "177143208",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "オレンジ文字で「がんばれ」と応援する垂れ耳の犬"
@@ -886,7 +1074,8 @@
         "応援",
         "励まし",
         "笑顔"
-      ]
+      ],
+      "text_ja": "がんばれ"
     },
     {
       "description": {
@@ -896,9 +1085,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "177143209",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「がんばってください」と丁寧に励ます垂れ耳の犬"
@@ -913,13 +1106,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "がんばってください",
         "応援",
         "敬語",
         "励まし"
-      ]
+      ],
+      "text_ja": "がんばってください"
     },
     {
       "description": {
@@ -929,9 +1126,13 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "177143210",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「無理しないでね！」と優しく労る垂れ耳の犬"
@@ -952,7 +1153,8 @@
         "気遣い",
         "労り",
         "優しさ"
-      ]
+      ],
+      "text_ja": "無理しないでね！"
     },
     {
       "description": {
@@ -962,9 +1164,13 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "177143211",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「無理しないで下さい」と丁寧に気遣う垂れ耳の犬"
@@ -979,13 +1185,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "無理しないで下さい",
         "気遣い",
         "敬語",
         "労り"
-      ]
+      ],
+      "text_ja": "無理しないで下さい"
     },
     {
       "description": {
@@ -995,9 +1205,13 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "177143212",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "緑文字で「お大事に！」と回復を願う垂れ耳の犬"
@@ -1018,7 +1232,8 @@
         "気遣い",
         "体調",
         "優しさ"
-      ]
+      ],
+      "text_ja": "お大事に！"
     },
     {
       "description": {
@@ -1028,9 +1243,13 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "177143213",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「ゆっくり休んで下さい」と労わる垂れ耳の犬"
@@ -1045,13 +1264,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "ゆっくり休んで下さい",
         "休憩",
         "敬語",
         "気遣い"
-      ]
+      ],
+      "text_ja": "ゆっくり休んで下さい"
     },
     {
       "description": {
@@ -1061,10 +1284,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "177143214",
       "intent": [
         "encourage",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "赤い「Go!」の文字と元気な垂れ耳の犬"
@@ -1085,7 +1312,8 @@
         "出発",
         "応援",
         "前向き"
-      ]
+      ],
+      "text_ja": "Go!"
     },
     {
       "description": {
@@ -1095,10 +1323,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "177143215",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "青い文字で「準備OKです」と報告する垂れ耳の犬"
@@ -1113,13 +1345,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "準備OKです",
         "準備完了",
         "OK",
         "敬語"
-      ]
+      ],
+      "text_ja": "準備OKです"
     },
     {
       "description": {
@@ -1129,9 +1365,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "177143216",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "黄色い文字で「お待ちしております」と迎える垂れ耳の犬"
@@ -1146,13 +1386,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "お待ちしております",
         "待ち合わせ",
         "敬語",
         "歓迎"
-      ]
+      ],
+      "text_ja": "お待ちしております"
     },
     {
       "description": {
@@ -1162,10 +1406,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "177143217",
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「お伺いします」と訪問を伝える垂れ耳の犬"
@@ -1180,13 +1428,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "お伺いします",
         "訪問",
         "敬語",
         "連絡"
-      ]
+      ],
+      "text_ja": "お伺いします"
     },
     {
       "description": {
@@ -1196,10 +1448,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "177143218",
       "intent": [
         "greeting",
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "オレンジ文字で「お疲れさまでした」と労う垂れ耳の犬"
@@ -1214,13 +1470,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "お疲れさまでした",
         "労い",
         "敬語",
         "挨拶"
-      ]
+      ],
+      "text_ja": "お疲れさまでした"
     },
     {
       "description": {
@@ -1230,10 +1490,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "177143219",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "青い文字で「がんばります」と意気込む垂れ耳の犬"
@@ -1248,13 +1512,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "がんばります",
         "意気込み",
         "前向き",
         "敬語"
-      ]
+      ],
+      "text_ja": "がんばります"
     },
     {
       "description": {
@@ -1264,11 +1532,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "177143220",
       "intent": [
         "ok",
         "answer",
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "緑文字で「大丈夫です」と安心させる垂れ耳の犬"
@@ -1283,13 +1555,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "大丈夫です",
         "安心",
         "敬語",
         "返事"
-      ]
+      ],
+      "text_ja": "大丈夫です"
     },
     {
       "description": {
@@ -1298,10 +1574,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "177143221",
       "intent": [
         "farewell",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "お辞儀して「また後で連絡します」と伝える垂れ耳の犬"
@@ -1316,13 +1596,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "また後で連絡します",
         "連絡",
         "お辞儀",
         "敬語"
-      ]
+      ],
+      "text_ja": "また後で連絡します"
     }
   ],
   "license": "CC0-1.0",

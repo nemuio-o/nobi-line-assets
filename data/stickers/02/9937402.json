@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、了解・OK・同意・別れ・おやすみなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +18,7 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "260281750",
       "intent": [
         "greeting"
@@ -25,13 +36,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "メジェド",
         "エジプト神",
         "今起きました",
         "起床",
         "ゆるかわ"
-      ]
+      ],
+      "text_ja": "今"
     },
     {
       "description": {
@@ -58,6 +73,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "メジェド",
         "エジプト神",
@@ -91,6 +109,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "メジェド",
         "エジプト神",
@@ -157,6 +178,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "メジェド",
         "エジプト神",
@@ -173,6 +197,7 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "260281755",
       "intent": [
         "ok",
@@ -197,7 +222,8 @@
         "御意",
         "吹き出し",
         "了解"
-      ]
+      ],
+      "text_ja": "御意"
     },
     {
       "description": {
@@ -210,6 +236,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "目からビームを放ち御意ィイと叫ぶメジェド"
@@ -239,6 +268,7 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "260281757",
       "name": {
         "ja": "汗を垂らしてはぁはぁと息切れするメジェド"
@@ -259,7 +289,8 @@
         "はぁはぁ",
         "息切れ",
         "疲れ"
-      ]
+      ],
+      "text_ja": "はぁ"
     },
     {
       "description": {
@@ -333,6 +364,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "照れてもったいないお言葉と言うメジェド"
       },
@@ -366,6 +400,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "感極まってありがたき幸せ・・・と言うメジェド"
       },
@@ -379,6 +416,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "メジェド",
         "エジプト神",
@@ -445,6 +485,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "メジェド",
         "エジプト神",
@@ -567,6 +610,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "メジェド",
         "エジプト神",
@@ -597,6 +644,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "メジェド",
         "エジプト神",
@@ -763,6 +813,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "メジェド",
         "エジプト神",
@@ -808,6 +861,7 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "260281775",
       "name": {
         "ja": "左方向へさっと素早く飛び去るメジェド"
@@ -828,7 +882,8 @@
         "さっ",
         "撤収",
         "高速移動"
-      ]
+      ],
+      "text_ja": "さっ"
     },
     {
       "description": {
@@ -837,6 +892,7 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "260281776",
       "name": {
         "ja": "右方向へさっと素早く滑り込むメジェド"
@@ -857,7 +913,8 @@
         "さっ",
         "登場",
         "高速移動"
-      ]
+      ],
+      "text_ja": "さっ"
     },
     {
       "description": {
@@ -884,6 +941,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "メジェド",
         "エジプト神",
@@ -997,6 +1057,9 @@
         "calm"
       ],
       "id": "260281781",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "壁の陰から見てますよと覗くバステト"
       },
@@ -1031,6 +1094,9 @@
         "comfort",
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "拳を握ってお気をたしかにと励ますバステト"
       },
@@ -1044,6 +1110,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "バステト",
         "エジプト神",
@@ -1065,6 +1134,9 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "手を合わせてよろしくお願いしますと言うバステト"
       },
@@ -1078,6 +1150,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "バステト",
         "エジプト神",
@@ -1093,7 +1168,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "260281784",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "石窓から無言で外を眺めるバステト"
       },
@@ -1113,7 +1192,8 @@
         "猫",
         "窓",
         "無言"
-      ]
+      ],
+      "text_ja": "…"
     },
     {
       "description": {
@@ -1183,9 +1263,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "260281787",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "包帯を巻いて仕事中ですと伝えるアヌビス"
@@ -1200,13 +1284,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "アヌビス",
         "エジプト神",
         "仕事中です",
         "ミイラ",
         "忙しい"
-      ]
+      ],
+      "text_ja": "仕事中です"
     },
     {
       "description": {
@@ -1232,6 +1320,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "メジェド",
         "エジプト神",
@@ -1265,6 +1356,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "メジェド",
         "エジプト神",

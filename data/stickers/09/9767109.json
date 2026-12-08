@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、返答・慰め・気遣い・同意などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "OKと両手を上げて笑うハチワレ猫"
@@ -25,6 +39,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
@@ -44,6 +61,9 @@
         "no",
         "refuse"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "バツマークで落ち込むハチワレ猫"
       },
@@ -57,6 +77,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
@@ -77,6 +101,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "はーい!!と片手を高く挙げるハチワレ猫"
       },
@@ -90,6 +117,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
@@ -111,6 +141,10 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハートとサムズアップでいいねするハチワレ猫"
       },
@@ -124,6 +158,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "minimal"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
@@ -144,6 +182,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ありがとうと花に囲まれて礼するハチワレ猫"
       },
@@ -157,6 +199,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
@@ -173,9 +218,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "254871627",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "どういたしまして！と手を上げるハチワレ猫"
@@ -190,12 +240,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
         "白黒",
         "どういたしまして"
-      ]
+      ],
+      "text_ja": "どういたしまして！"
     },
     {
       "description": {
@@ -206,6 +260,9 @@
         "joy"
       ],
       "id": "254871628",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "テレテレと顔を隠して照れるハチワレ猫"
       },
@@ -219,6 +276,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
@@ -235,6 +295,9 @@
         "calm"
       ],
       "id": "254871629",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "フフフと小さく笑うハチワレ猫"
       },
@@ -248,6 +311,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
@@ -265,6 +331,10 @@
         "excitement"
       ],
       "id": "254871630",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "目をキラキラさせて期待するハチワレ猫"
       },
@@ -278,6 +348,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal",
+        "pop"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
@@ -298,6 +372,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "わ〜い！と紙吹雪の中で跳躍するハチワレ猫"
       },
@@ -311,6 +389,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
@@ -331,6 +412,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "がんばって!!とポンポンを振るハチワレ猫"
       },
@@ -344,6 +428,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
@@ -363,6 +450,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "フンフンと鼻息を荒くして張り切るハチワレ猫"
       },
@@ -376,6 +466,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
@@ -396,6 +489,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おねがいしますと大きく伸びて頼むハチワレ猫"
       },
@@ -409,6 +505,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
@@ -430,6 +529,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "りょうかい！と敬礼するハチワレ猫"
       },
@@ -443,6 +545,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
@@ -463,6 +568,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "おめでとう！と両手を上げて祝うハチワレ猫"
       },
@@ -476,6 +585,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
@@ -493,6 +605,9 @@
         "joy"
       ],
       "id": "254871637",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ばーんと勢いよく飛び出すハチワレ猫"
       },
@@ -506,6 +621,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
@@ -526,6 +644,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おはよーと大あくびするハチワレ猫"
       },
@@ -539,6 +660,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
@@ -560,6 +684,9 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おやすみ…とクッションで眠るハチワレ猫"
       },
@@ -573,6 +700,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
@@ -590,6 +720,9 @@
         "joy"
       ],
       "id": "254871640",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "たのしみすぎてねむれないと目が冴えるハチワレ猫"
       },
@@ -603,6 +736,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
@@ -619,6 +755,9 @@
         "surprise"
       ],
       "id": "254871641",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "はっと何かに気づいて驚くハチワレ猫"
       },
@@ -632,6 +771,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
@@ -651,6 +793,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ビュンッと猛スピードで走るハチワレ猫"
       },
@@ -664,6 +809,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
@@ -685,6 +833,9 @@
         "farewell",
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おきをつけてとハンカチを振るハチワレ猫"
       },
@@ -698,6 +849,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
@@ -718,6 +872,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ズサーッとスライディングするハチワレ猫"
       },
@@ -731,6 +888,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
@@ -752,6 +912,9 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おつかれさまとへそ天で転がるハチワレ猫"
       },
@@ -765,6 +928,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
@@ -784,6 +951,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "疑問符を3つ浮かべて首を傾げるハチワレ猫"
       },
@@ -797,6 +967,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
@@ -813,6 +986,9 @@
         "surprise"
       ],
       "id": "254871647",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "!!と全身で驚くハチワレ猫"
       },
@@ -826,6 +1002,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
@@ -843,6 +1022,9 @@
         "surprise"
       ],
       "id": "254871648",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ビョッと毛を逆立てて飛び上がるハチワレ猫"
       },
@@ -856,6 +1038,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
@@ -873,6 +1058,9 @@
         "surprise"
       ],
       "id": "254871649",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぽかんと呆気にとられるハチワレ猫"
       },
@@ -886,6 +1074,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
@@ -906,6 +1097,10 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ゆるしてニャンと丸まって甘えるハチワレ猫"
       },
@@ -919,6 +1114,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
@@ -936,6 +1134,9 @@
         "tired"
       ],
       "id": "254871651",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "うっ…と小さくうずくまるハチワレ猫"
       },
@@ -949,6 +1150,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
@@ -965,10 +1169,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "254871652",
       "intent": [
         "comfort",
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "だいじょうぶだよ！と頬に手を当てて微笑むハチワレ猫"
@@ -983,13 +1191,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
         "白黒",
         "大丈夫",
         "励まし"
-      ]
+      ],
+      "text_ja": "だいじょうぶだよ！"
     },
     {
       "description": {
@@ -999,6 +1211,9 @@
         "anger"
       ],
       "id": "254871653",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "がぶがぶと魚ぬいぐるみを噛んで怒るハチワレ猫"
       },
@@ -1012,6 +1227,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
@@ -1028,7 +1246,11 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "254871654",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "……と背中を向けて黙り込むハチワレ猫"
       },
@@ -1042,13 +1264,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
         "白黒",
         "後ろ姿",
         "無言"
-      ]
+      ],
+      "text_ja": "……。"
     },
     {
       "description": {
@@ -1059,6 +1285,9 @@
         "confusion"
       ],
       "id": "254871655",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "チラッと後ろから振り向くハチワレ猫"
       },
@@ -1072,6 +1301,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
@@ -1089,6 +1321,10 @@
         "joy"
       ],
       "id": "254871656",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "蝶々と花に囲まれて穏やかに微笑むハチワレ猫"
       },
@@ -1102,6 +1338,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
@@ -1118,7 +1357,12 @@
         "excitement",
         "tired"
       ],
+      "has_text": true,
       "id": "254871657",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "じゅるり…と魚と肉を思い浮かべるハチワレ猫"
       },
@@ -1132,13 +1376,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
         "白黒",
         "空腹",
         "よだれ"
-      ]
+      ],
+      "text_ja": "じゅるり…"
     },
     {
       "description": {
@@ -1151,6 +1399,9 @@
       "id": "254871658",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ちょっとまってと振り返って止めるハチワレ猫"
@@ -1165,6 +1416,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
@@ -1186,6 +1440,9 @@
         "refuse",
         "no"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "むりと床にぺったり伏せるハチワレ猫"
       },
@@ -1199,6 +1456,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
@@ -1219,6 +1479,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "まちがえました…と汗だくで謝るハチワレ猫"
       },
@@ -1232,6 +1495,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
@@ -1252,6 +1518,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ネコチャンのにくきゅうどうぞと前足を差し出すイラスト"
       },
@@ -1265,6 +1534,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "minimal"
+      ],
       "tags": [
         "猫",
         "肉球",

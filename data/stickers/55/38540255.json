@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、お祝い・別れ・おやすみ・あいさつなどのやり取りに使えるくだけたネット・若者風表現のスタンプセット（全40種）。"
+    },
+    "tone": "slang"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +21,11 @@
       "id": "945753929",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "おはよう(寝てない)"
@@ -41,6 +57,11 @@
         "excitement"
       ],
       "id": "945753930",
+      "motif": [
+        "animal",
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "あと1本だけ"
       },
@@ -71,6 +92,11 @@
         "surprise"
       ],
       "id": "945753931",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "気づいたら朝"
       },
@@ -101,6 +127,11 @@
         "confusion"
       ],
       "id": "945753932",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "集中力が行方不明"
       },
@@ -132,6 +163,11 @@
       "id": "945753933",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "ドパガキです"
@@ -166,6 +202,11 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "いいねして"
       },
@@ -179,6 +220,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "サル",
         "バナナ",
@@ -196,6 +240,11 @@
         "disgust"
       ],
       "id": "945753935",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "サビまで待てない"
       },
@@ -228,6 +277,11 @@
       "id": "945753936",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "長い動画は無理"
@@ -262,6 +316,11 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "充電させて"
       },
@@ -292,6 +351,11 @@
         "tired"
       ],
       "id": "945753938",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "スクロール止まらん"
       },
@@ -325,6 +389,11 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "Wi-Fiないと無理"
       },
@@ -355,6 +424,11 @@
         "fear"
       ],
       "id": "945753940",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "バッテリー死ぬ"
       },
@@ -388,6 +462,11 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "やったー"
       },
@@ -420,6 +499,11 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "えっ!?"
       },
@@ -451,6 +535,11 @@
       "id": "945753943",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "ごめんね(スマホ見てた)"
@@ -486,6 +575,11 @@
         "thanks",
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "おつかれさま"
       },
@@ -520,6 +614,11 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "了解"
       },
@@ -549,9 +648,15 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "945753946",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "ありがとう"
@@ -572,7 +677,8 @@
         "ありがとう",
         "感謝",
         "スマホ"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -583,6 +689,11 @@
         "sadness"
       ],
       "id": "945753947",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "デトックス失敗"
       },
@@ -616,6 +727,11 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "おやすみ(まだ見る)"
       },
@@ -645,6 +761,11 @@
         "excitement"
       ],
       "id": "945753949",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "次はよ次"
       },
@@ -675,6 +796,11 @@
         "fear"
       ],
       "id": "945753950",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "スマホないと無理"
       },
@@ -688,6 +814,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "サル",
         "バナナ",
@@ -705,6 +834,11 @@
         "confusion"
       ],
       "id": "945753951",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "課金しちゃった"
       },
@@ -735,6 +869,11 @@
         "joy"
       ],
       "id": "945753952",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "推しが尊い"
       },
@@ -765,6 +904,11 @@
         "joy"
       ],
       "id": "945753953",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "ガチャ回したい"
       },
@@ -778,6 +922,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "サル",
         "バナナ",
@@ -795,6 +942,11 @@
         "confusion"
       ],
       "id": "945753954",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "仕事すすまん"
       },
@@ -824,6 +976,11 @@
         "calm"
       ],
       "id": "945753955",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "もう寝る詐欺"
       },
@@ -853,6 +1010,11 @@
         "calm"
       ],
       "id": "945753956",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "ごはん中も見る"
       },
@@ -882,6 +1044,11 @@
         "calm"
       ],
       "id": "945753957",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "風呂でも見る"
       },
@@ -915,6 +1082,11 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "宿題まだ"
       },
@@ -944,6 +1116,11 @@
         "calm"
       ],
       "id": "945753959",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "タイパ大事"
       },
@@ -973,6 +1150,10 @@
         "tired"
       ],
       "id": "945753960",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "脳が溶ける"
       },
@@ -1003,6 +1184,11 @@
         "excitement"
       ],
       "id": "945753961",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "無限に見れる"
       },
@@ -1033,6 +1219,10 @@
         "sadness"
       ],
       "id": "945753962",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "目がバキバキ"
       },
@@ -1063,6 +1253,11 @@
         "joy"
       ],
       "id": "945753963",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "通知きた！"
       },
@@ -1096,6 +1291,11 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "神回だった"
       },
@@ -1109,6 +1309,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "サル",
         "バナナ",
@@ -1126,6 +1329,10 @@
         "joy"
       ],
       "id": "945753965",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "バズりたい"
       },
@@ -1158,6 +1365,11 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "また明日もドパる"
       },
@@ -1188,6 +1400,11 @@
         "calm"
       ],
       "id": "945753967",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "暇=スマホ"
       },
@@ -1218,6 +1435,11 @@
         "disgust"
       ],
       "id": "945753968",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "刺激たりない"
       },

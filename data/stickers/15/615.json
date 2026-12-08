@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、お祝い・別れ・おやすみ・謝罪などのやり取りに使えるくだけたネット・若者風表現のスタンプセット（全40種）。"
+    },
+    "tone": "slang"
+  },
   "items": [
     {
       "description": {
@@ -7,6 +18,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "5711",
       "intent": [
         "greeting"
@@ -28,7 +40,8 @@
         "ドア",
         "あいさつ",
         "Hello"
-      ]
+      ],
+      "text_ja": "Hello!"
     },
     {
       "description": {
@@ -37,6 +50,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "5712",
       "intent": [
         "farewell"
@@ -58,7 +72,8 @@
         "別れ",
         "手を振る",
         "Bye bye"
-      ]
+      ],
+      "text_ja": "Bye bye!"
     },
     {
       "description": {
@@ -127,6 +142,9 @@
         "excitement"
       ],
       "id": "5715",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "音楽に合わせて歩く"
       },
@@ -154,6 +172,9 @@
         "sadness"
       ],
       "id": "5716",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "泣いてしゃがむ"
       },
@@ -181,6 +202,9 @@
         "joy"
       ],
       "id": "5717",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "青い仲間と草むら"
       },
@@ -236,6 +260,9 @@
         "calm"
       ],
       "id": "5719",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "料理を盛りつける"
       },
@@ -294,6 +321,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "花を囲んで乾杯"
       },
@@ -348,6 +378,9 @@
         "joy"
       ],
       "id": "5723",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "猫と向き合う"
       },
@@ -376,6 +409,10 @@
         "calm"
       ],
       "id": "5724",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ピクニックでお弁当"
       },
@@ -403,6 +440,10 @@
         "calm"
       ],
       "id": "5725",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "雨の日と傘"
       },
@@ -416,6 +457,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "雨",
         "傘",
@@ -459,6 +503,9 @@
         "joy"
       ],
       "id": "5727",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "青い仲間と寄り添う"
       },
@@ -487,6 +534,9 @@
         "joy"
       ],
       "id": "5728",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートに囲まれる"
       },
@@ -500,6 +550,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハート",
         "笑顔",
@@ -515,6 +568,9 @@
         "calm"
       ],
       "id": "5729",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "音楽を聴く"
       },
@@ -528,6 +584,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "音楽",
         "音符",
@@ -556,6 +615,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ポンポン",
         "応援",
@@ -574,6 +636,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "紙吹雪でお祝い"
       },
@@ -587,6 +652,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "紙吹雪",
         "花",
@@ -601,6 +669,9 @@
         "joy"
       ],
       "id": "5732",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "両手を合わせて喜ぶ"
       },
@@ -614,6 +685,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "両手",
         "笑顔",
@@ -628,6 +702,9 @@
         "surprise"
       ],
       "id": "5733",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "雨に驚く"
       },
@@ -641,6 +718,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "雨粒",
         "驚き",
@@ -655,6 +735,9 @@
         "calm"
       ],
       "id": "5734",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "寝転んで電話する"
       },
@@ -668,6 +751,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "電話",
         "寝転ぶ",
@@ -682,6 +768,9 @@
         "joy"
       ],
       "id": "5735",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "大きなリボンでおめかし"
       },
@@ -695,6 +784,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "リボン",
         "おめかし",
@@ -713,6 +805,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ケーキを運ぶ"
       },
@@ -726,6 +822,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ケーキ",
         "運ぶ",
@@ -753,6 +852,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "指",
         "口元",
@@ -768,6 +870,10 @@
         "joy"
       ],
       "id": "5738",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "花束を抱える"
       },
@@ -781,6 +887,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "花束",
         "抱える",
@@ -799,6 +908,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "プレゼントを渡す"
       },
@@ -812,6 +924,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "プレゼント",
         "渡す",
@@ -840,6 +955,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "休む",
         "帽子",
@@ -868,6 +986,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "汗",
         "驚き",
@@ -883,6 +1004,9 @@
         "surprise"
       ],
       "id": "5742",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "痛がってうずくまる"
       },
@@ -896,6 +1020,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "痛み",
         "うずくまる",
@@ -911,6 +1038,9 @@
         "joy"
       ],
       "id": "5743",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "手紙を抱える"
       },
@@ -924,6 +1054,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "手紙",
         "ハート",
@@ -938,6 +1071,9 @@
         "joy"
       ],
       "id": "5744",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "手を振る"
       },
@@ -951,6 +1087,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "手を振る",
         "ハート",
@@ -966,6 +1105,9 @@
         "joy"
       ],
       "id": "5745",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "青い仲間と仲良し"
       },
@@ -979,6 +1121,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "青い仲間",
         "ハート",
@@ -1009,6 +1154,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "疑問符",
         "考える",
@@ -1039,6 +1187,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "後ろ姿",
         "背を向ける",
@@ -1067,6 +1218,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "涙",
         "両手",
@@ -1095,6 +1249,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "目を回す",
         "ふらふら",
@@ -1122,6 +1279,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "笑顔",
         "歯",

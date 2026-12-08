@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、同意・あいさつ・別れ・おやすみなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +19,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "235056814",
       "intent": [
         "greeting"
@@ -25,13 +37,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルプー",
         "写真",
         "スリング",
         "どうも",
         "挨拶"
-      ]
+      ],
+      "text_ja": "どうも！"
     },
     {
       "description": {
@@ -40,6 +56,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "235056815",
       "intent": [
         "greeting"
@@ -57,13 +74,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルプー",
         "写真",
         "おはよう",
         "朝",
         "笑顔"
-      ]
+      ],
+      "text_ja": "おはようございます"
     },
     {
       "description": {
@@ -73,6 +94,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "235056816",
       "intent": [
         "greeting"
@@ -90,13 +112,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルプー",
         "写真",
         "こんにちは",
         "バンダナ",
         "挨拶"
-      ]
+      ],
+      "text_ja": "こんにちは"
     },
     {
       "description": {
@@ -108,6 +134,9 @@
       "id": "235056817",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "こんばんは"
@@ -122,6 +151,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルプー",
         "写真",
@@ -138,6 +170,7 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "235056818",
       "intent": [
         "farewell"
@@ -155,13 +188,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルプー",
         "写真",
         "おやすみなさい",
         "昼寝",
         "就寝"
-      ]
+      ],
+      "text_ja": "おやすみなさい"
     },
     {
       "description": {
@@ -171,10 +208,14 @@
         "gratitude",
         "tired"
       ],
+      "has_text": true,
       "id": "235056819",
       "intent": [
         "thanks",
         "comfort"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "おつかれさまです"
@@ -189,13 +230,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルプー",
         "写真",
         "おつかれさま",
         "伏せ",
         "労い"
-      ]
+      ],
+      "text_ja": "おつかれさまです"
     },
     {
       "description": {
@@ -205,6 +250,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "235056820",
       "intent": [
         "answer",
@@ -223,13 +269,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルプー",
         "写真",
         "はーい",
         "返事",
         "横顔"
-      ]
+      ],
+      "text_ja": "はーい"
     },
     {
       "description": {
@@ -238,6 +288,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "235056821",
       "intent": [
         "no",
@@ -256,13 +307,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルプー",
         "写真",
         "いいえ",
         "否定",
         "横向き"
-      ]
+      ],
+      "text_ja": "いいえ"
     },
     {
       "description": {
@@ -272,6 +327,7 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "235056822",
       "intent": [
         "thanks"
@@ -289,13 +345,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "マルプー",
         "写真",
         "ありがとう",
         "ブランコ",
         "感謝"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -305,6 +366,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "235056823",
       "intent": [
         "answer"
@@ -322,13 +384,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルプー",
         "写真",
         "プール",
         "どういたしまして",
         "水遊び"
-      ]
+      ],
+      "text_ja": "どういたしまして"
     },
     {
       "description": {
@@ -337,6 +403,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "235056824",
       "intent": [
         "apology"
@@ -354,13 +421,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルプー",
         "写真",
         "ごめんなさい",
         "謝罪",
         "しょんぼり"
-      ]
+      ],
+      "text_ja": "ごめんなさい"
     },
     {
       "description": {
@@ -370,6 +441,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "235056825",
       "intent": [
         "greeting",
@@ -388,13 +460,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "マルプー",
         "写真",
         "よろしく",
         "お座り",
         "丁寧"
-      ]
+      ],
+      "text_ja": "よろしくお願いいたします"
     },
     {
       "description": {
@@ -404,6 +481,7 @@
         "confusion",
         "tired"
       ],
+      "has_text": true,
       "id": "235056826",
       "intent": [
         "answer"
@@ -421,13 +499,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルプー",
         "写真",
         "わかりません",
         "寝転び",
         "脱力"
-      ]
+      ],
+      "text_ja": "わかりません"
     },
     {
       "description": {
@@ -436,6 +518,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "235056827",
       "intent": [
         "ok",
@@ -454,13 +537,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルプー",
         "写真",
         "了解",
         "赤い服",
         "承諾"
-      ]
+      ],
+      "text_ja": "りょうかいです"
     },
     {
       "description": {
@@ -470,6 +557,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "235056828",
       "intent": [
         "farewell"
@@ -487,13 +575,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルプー",
         "写真",
         "いってきます",
         "外出",
         "顔"
-      ]
+      ],
+      "text_ja": "いってきます"
     },
     {
       "description": {
@@ -502,6 +594,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "235056829",
       "intent": [
         "farewell"
@@ -519,13 +612,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルプー",
         "写真",
         "行ってらっしゃい",
         "見送り",
         "立ち姿"
-      ]
+      ],
+      "text_ja": "行ってらっしゃい"
     },
     {
       "description": {
@@ -535,6 +632,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "235056830",
       "intent": [
         "answer"
@@ -552,13 +650,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルプー",
         "写真",
         "いきます",
         "お出かけ",
         "笑顔"
-      ]
+      ],
+      "text_ja": "いきまーす！"
     },
     {
       "description": {
@@ -567,9 +669,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "235056831",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "では帰ります"
@@ -584,13 +690,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルプー",
         "写真",
         "自転車カゴ",
         "帰ります",
         "帰宅"
-      ]
+      ],
+      "text_ja": "では帰ります"
     },
     {
       "description": {
@@ -600,7 +710,11 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "235056832",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "待ってるよ"
       },
@@ -614,13 +728,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルプー",
         "写真",
         "待ってるよ",
         "マット",
         "お座り"
-      ]
+      ],
+      "text_ja": "待ってるよ"
     },
     {
       "description": {
@@ -630,6 +748,7 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "235056833",
       "intent": [
         "comfort",
@@ -648,13 +767,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルプー",
         "写真",
         "気をつけて",
         "伏せ",
         "見送り"
-      ]
+      ],
+      "text_ja": "お気をつけて"
     },
     {
       "description": {
@@ -664,6 +787,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "235056834",
       "intent": [
         "celebrate"
@@ -681,13 +805,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルプー",
         "写真",
         "おめでとう",
         "パーティー帽",
         "お祝い"
-      ]
+      ],
+      "text_ja": "おめでとうございます"
     },
     {
       "description": {
@@ -696,6 +824,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "235056835",
       "intent": [
         "agree"
@@ -713,13 +842,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルプー",
         "写真",
         "なるほど",
         "舌出し",
         "納得"
-      ]
+      ],
+      "text_ja": "なるほど"
     },
     {
       "description": {
@@ -729,7 +862,11 @@
         "tired",
         "joy"
       ],
+      "has_text": true,
       "id": "235056836",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "おなかすいた"
       },
@@ -743,13 +880,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "マルプー",
         "写真",
         "おなかすいた",
         "舌なめずり",
         "空腹"
-      ]
+      ],
+      "text_ja": "おなかすいた"
     },
     {
       "description": {
@@ -759,9 +901,13 @@
         "confusion",
         "surprise"
       ],
+      "has_text": true,
       "id": "235056837",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "何??"
@@ -776,13 +922,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルプー",
         "写真",
         "何",
         "布団",
         "顔出し"
-      ]
+      ],
+      "text_ja": "何??"
     },
     {
       "description": {
@@ -791,7 +941,11 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "235056838",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "つかれたよ"
       },
@@ -805,13 +959,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "マルプー",
         "写真",
         "つかれた",
         "ぐったり",
         "脱力"
-      ]
+      ],
+      "text_ja": "つかれたよ"
     },
     {
       "description": {
@@ -821,10 +980,14 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "235056839",
       "intent": [
         "question",
         "comfort"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "だいじょうぶ？"
@@ -839,13 +1002,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルプー",
         "写真",
         "だいじょうぶ",
         "ペットベッド",
         "振り向き"
-      ]
+      ],
+      "text_ja": "だいじょうぶ？"
     },
     {
       "description": {
@@ -854,6 +1021,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "235056840",
       "intent": [
         "ok",
@@ -872,13 +1040,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルプー",
         "写真",
         "オッケイ",
         "ぬいぐるみ",
         "了解"
-      ]
+      ],
+      "text_ja": "オッケイ"
     },
     {
       "description": {
@@ -888,9 +1060,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "235056841",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "あそぼ！"
@@ -905,13 +1081,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルプー",
         "写真",
         "あそぼ",
         "ペットボトル",
         "おもちゃ"
-      ]
+      ],
+      "text_ja": "あそぼ！"
     },
     {
       "description": {
@@ -920,6 +1100,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "235056842",
       "intent": [
         "greeting"
@@ -937,13 +1118,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルプー",
         "写真",
         "おーい",
         "呼びかけ",
         "立ち姿"
-      ]
+      ],
+      "text_ja": "おーい!!"
     },
     {
       "description": {
@@ -969,6 +1154,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルプー",
         "写真",
@@ -985,6 +1173,7 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "235056844",
       "intent": [
         "comfort"
@@ -1002,13 +1191,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルプー",
         "写真",
         "お大事に",
         "見舞い",
         "優しい"
-      ]
+      ],
+      "text_ja": "お大事に…"
     },
     {
       "description": {
@@ -1017,6 +1210,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "235056845",
       "intent": [
         "agree",
@@ -1035,13 +1229,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルプー",
         "写真",
         "さいこう",
         "伏せ",
         "笑顔"
-      ]
+      ],
+      "text_ja": "さいこう！"
     },
     {
       "description": {
@@ -1051,6 +1249,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "235056846",
       "intent": [
         "encourage"
@@ -1068,13 +1267,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルプー",
         "写真",
         "頑張ってね",
         "応援",
         "正面"
-      ]
+      ],
+      "text_ja": "頑張ってね"
     },
     {
       "description": {
@@ -1084,10 +1287,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "235056847",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "賛成"
@@ -1102,13 +1309,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルプー",
         "写真",
         "賛成",
         "バンダナ",
         "お座り"
-      ]
+      ],
+      "text_ja": "賛成"
     },
     {
       "description": {
@@ -1117,6 +1328,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "235056848",
       "intent": [
         "agree"
@@ -1134,13 +1346,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "realistic"
+      ],
       "tags": [
         "マルプー",
         "写真",
         "ええやん",
         "ペットボトル",
         "遊び"
-      ]
+      ],
+      "text_ja": "ええやん"
     },
     {
       "description": {
@@ -1150,6 +1367,7 @@
         "surprise",
         "fear"
       ],
+      "has_text": true,
       "id": "235056849",
       "name": {
         "ja": "やばい"
@@ -1164,13 +1382,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルプー",
         "写真",
         "やばい",
         "後ろ姿",
         "振り向き"
-      ]
+      ],
+      "text_ja": "やばい"
     },
     {
       "description": {
@@ -1197,6 +1419,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルプー",
         "写真",
@@ -1212,9 +1437,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "235056851",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ちょっと待ってね"
@@ -1229,13 +1458,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルプー",
         "写真",
         "待って",
         "ソファ",
         "赤いベッド"
-      ]
+      ],
+      "text_ja": "ちょっと待ってね"
     },
     {
       "description": {
@@ -1244,6 +1477,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "235056852",
       "name": {
         "ja": "どや"
@@ -1258,13 +1492,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "マルプー",
         "写真",
         "どや",
         "ドヤ顔",
         "ピンクの服"
-      ]
+      ],
+      "text_ja": "どや"
     },
     {
       "description": {
@@ -1274,6 +1513,7 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "235056853",
       "intent": [
         "celebrate"
@@ -1291,13 +1531,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルプー",
         "写真",
         "さすが",
         "称賛",
         "笑顔"
-      ]
+      ],
+      "text_ja": "さすが！"
     }
   ],
   "license": "CC0-1.0",

@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、同意・返答・了解・OKなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -7,10 +18,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261023102",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "よかしこ（線画のうさぎ）"
@@ -25,13 +40,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "minimal"
+      ],
       "tags": [
         "方言",
         "うさぎ",
         "白黒",
         "線画",
         "よかしこ"
-      ]
+      ],
+      "text_ja": "よかしこ"
     },
     {
       "description": {
@@ -41,9 +61,13 @@
         "sadness",
         "confusion"
       ],
+      "has_text": true,
       "id": "261023103",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "するこついらん（困り顔のうさぎ）"
@@ -58,13 +82,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "minimal"
+      ],
       "tags": [
         "方言",
         "うさぎ",
         "白黒",
         "線画",
         "困り顔"
-      ]
+      ],
+      "text_ja": "するこついらん"
     },
     {
       "description": {
@@ -75,6 +104,9 @@
         "sadness"
       ],
       "id": "261023104",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "きちーこつ（頭をかくうさぎ）"
       },
@@ -88,6 +120,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "minimal"
+      ],
       "tags": [
         "方言",
         "うさぎ",
@@ -105,6 +141,9 @@
         "confusion"
       ],
       "id": "261023105",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "あくせうっ（頬を押さえるうさぎ）"
       },
@@ -118,6 +157,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "minimal"
+      ],
       "tags": [
         "方言",
         "うさぎ",
@@ -133,7 +176,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261023106",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "じんべに（あぐらをかくうさぎ）"
       },
@@ -147,13 +194,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "minimal"
+      ],
       "tags": [
         "方言",
         "うさぎ",
         "白黒",
         "線画",
         "あぐら"
-      ]
+      ],
+      "text_ja": "じんべに"
     },
     {
       "description": {
@@ -162,7 +214,12 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261023107",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "あのくさんも（人差し指を立てるうさぎ）"
       },
@@ -176,13 +233,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "minimal"
+      ],
       "tags": [
         "方言",
         "うさぎ",
         "白黒",
         "線画",
         "指差し"
-      ]
+      ],
+      "text_ja": "あのくさんも"
     },
     {
       "description": {
@@ -194,6 +256,9 @@
       "id": "261023108",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "そげん（歩く線画うさぎ）"
@@ -208,6 +273,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "minimal"
+      ],
       "tags": [
         "方言",
         "うさぎ",
@@ -225,6 +294,9 @@
         "excitement"
       ],
       "id": "261023109",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "かたで（指差して跳ねるうさぎ）"
       },
@@ -238,6 +310,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "minimal"
+      ],
       "tags": [
         "方言",
         "うさぎ",
@@ -253,7 +329,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261023110",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "しかつ（お辞儀するうさぎ）"
       },
@@ -267,13 +347,19 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "dialect",
+        "minimal"
+      ],
       "tags": [
         "方言",
         "うさぎ",
         "白黒",
         "線画",
         "礼儀"
-      ]
+      ],
+      "text_ja": "しかつ"
     },
     {
       "description": {
@@ -284,6 +370,9 @@
         "joy"
       ],
       "id": "261023111",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "じんべん（ポーズを決めるうさぎ）"
       },
@@ -297,6 +386,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "minimal"
+      ],
       "tags": [
         "方言",
         "うさぎ",
@@ -313,7 +406,11 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "261023112",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "いけこつ（両手を広げるうさぎ）"
       },
@@ -327,13 +424,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "minimal"
+      ],
       "tags": [
         "方言",
         "うさぎ",
         "白黒",
         "線画",
         "踏ん張る"
-      ]
+      ],
+      "text_ja": "いけこつ"
     },
     {
       "description": {
@@ -342,7 +444,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "261023113",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "こんちょか（おどけるうさぎ）"
       },
@@ -356,13 +462,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "minimal"
+      ],
       "tags": [
         "方言",
         "うさぎ",
         "白黒",
         "線画",
         "おどける"
-      ]
+      ],
+      "text_ja": "こんちょか"
     },
     {
       "description": {
@@ -372,6 +483,9 @@
         "sadness"
       ],
       "id": "261023114",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "うしのた（悲しそうに座るうさぎ）"
       },
@@ -385,6 +499,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "minimal"
+      ],
       "tags": [
         "方言",
         "うさぎ",
@@ -403,6 +521,9 @@
         "excitement"
       ],
       "id": "261023115",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "かってきた（手を伸ばすうさぎ）"
       },
@@ -416,6 +537,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "minimal"
+      ],
       "tags": [
         "方言",
         "うさぎ",
@@ -432,6 +557,9 @@
         "calm"
       ],
       "id": "261023116",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "こりあんた（正座して正面を見るうさぎ）"
       },
@@ -445,6 +573,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "minimal"
+      ],
       "tags": [
         "方言",
         "うさぎ",
@@ -461,7 +593,11 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "261023117",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "こっぽーっと（体育座りのうさぎ）"
       },
@@ -475,13 +611,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "minimal"
+      ],
       "tags": [
         "方言",
         "うさぎ",
         "白黒",
         "線画",
         "体育座り"
-      ]
+      ],
+      "text_ja": "こっぽーっと"
     },
     {
       "description": {
@@ -492,6 +633,9 @@
         "sadness"
       ],
       "id": "261023118",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "こわる（お腹を押さえるうさぎ）"
       },
@@ -505,6 +649,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "minimal"
+      ],
       "tags": [
         "方言",
         "うさぎ",
@@ -522,7 +670,11 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "261023119",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "うーばんげなか（汗をかいて座り込むうさぎ）"
       },
@@ -536,6 +688,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "minimal"
+      ],
       "tags": [
         "方言",
         "うさぎ",
@@ -543,7 +699,8 @@
         "線画",
         "汗",
         "呆然"
-      ]
+      ],
+      "text_ja": "うーばんげなか"
     },
     {
       "description": {
@@ -553,6 +710,9 @@
         "tired"
       ],
       "id": "261023120",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "きつい（這いつくばるうさぎ）"
       },
@@ -566,6 +726,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "minimal"
+      ],
       "tags": [
         "方言",
         "うさぎ",
@@ -583,7 +747,11 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "261023121",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "すったくもん（寝そべってうなだれるうさぎ）"
       },
@@ -597,6 +765,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "minimal"
+      ],
       "tags": [
         "方言",
         "うさぎ",
@@ -604,7 +776,8 @@
         "線画",
         "寝転ぶ",
         "疲労"
-      ]
+      ],
+      "text_ja": "すったくもん"
     },
     {
       "description": {
@@ -615,6 +788,9 @@
         "disgust"
       ],
       "id": "261023122",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "こじる（頭を抱えて怒るうさぎ）"
       },
@@ -628,6 +804,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "minimal"
+      ],
       "tags": [
         "方言",
         "うさぎ",
@@ -644,7 +824,11 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "261023123",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おごる（怒りマークで踏み込むうさぎ）"
       },
@@ -658,6 +842,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "minimal"
+      ],
       "tags": [
         "方言",
         "うさぎ",
@@ -665,7 +853,8 @@
         "線画",
         "怒り",
         "叱る"
-      ]
+      ],
+      "text_ja": "おごる"
     },
     {
       "description": {
@@ -674,7 +863,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261023124",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "さばける（顎に手を当てるうさぎ）"
       },
@@ -688,13 +881,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "minimal"
+      ],
       "tags": [
         "方言",
         "うさぎ",
         "白黒",
         "線画",
         "考える"
-      ]
+      ],
+      "text_ja": "さばける"
     },
     {
       "description": {
@@ -704,7 +902,11 @@
         "fear",
         "confusion"
       ],
+      "has_text": true,
       "id": "261023125",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "せける（不安そうに口元を押さえるうさぎ）"
       },
@@ -718,6 +920,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "minimal"
+      ],
       "tags": [
         "方言",
         "うさぎ",
@@ -725,7 +931,8 @@
         "線画",
         "不安",
         "緊張"
-      ]
+      ],
+      "text_ja": "せける"
     },
     {
       "description": {
@@ -735,7 +942,11 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "261023126",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "えらしか（頬を赤らめるうさぎ）"
       },
@@ -749,13 +960,19 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "dialect",
+        "minimal"
+      ],
       "tags": [
         "方言",
         "うさぎ",
         "かわいい",
         "照れ",
         "えらしか"
-      ]
+      ],
+      "text_ja": "えらしか"
     },
     {
       "description": {
@@ -765,7 +982,11 @@
         "disgust",
         "sadness"
       ],
+      "has_text": true,
       "id": "261023127",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "げさっか（気まずそうに縮こまるうさぎ）"
       },
@@ -779,13 +1000,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "minimal"
+      ],
       "tags": [
         "方言",
         "うさぎ",
         "白黒",
         "線画",
         "気まずい"
-      ]
+      ],
+      "text_ja": "げさっか"
     },
     {
       "description": {
@@ -795,7 +1021,11 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "261023128",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おごっつ（手を合わせて喜ぶうさぎ）"
       },
@@ -809,6 +1039,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "minimal"
+      ],
       "tags": [
         "方言",
         "うさぎ",
@@ -816,7 +1050,8 @@
         "線画",
         "ごちそう",
         "合掌"
-      ]
+      ],
+      "text_ja": "おごっつ"
     },
     {
       "description": {
@@ -827,6 +1062,9 @@
         "surprise"
       ],
       "id": "261023129",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おぞどらす（両手を広げて跳ねるうさぎ）"
       },
@@ -840,6 +1078,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "minimal"
+      ],
       "tags": [
         "方言",
         "うさぎ",
@@ -856,6 +1098,9 @@
         "calm"
       ],
       "id": "261023130",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "しりべ（片手を上げるうさぎ）"
       },
@@ -869,6 +1114,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "minimal"
+      ],
       "tags": [
         "方言",
         "うさぎ",
@@ -885,6 +1134,10 @@
         "calm"
       ],
       "id": "261023131",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "おどん（横を向いて立つうさぎ）"
       },
@@ -898,6 +1151,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "minimal"
+      ],
       "tags": [
         "方言",
         "うさぎ",
@@ -915,6 +1172,9 @@
         "excitement"
       ],
       "id": "261023132",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "あっどみ（両拳を握るうさぎ）"
       },
@@ -928,6 +1188,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "minimal"
+      ],
       "tags": [
         "方言",
         "うさぎ",
@@ -944,7 +1208,11 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "261023133",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "あたで（片足立ちで指差すうさぎ）"
       },
@@ -958,13 +1226,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "minimal"
+      ],
       "tags": [
         "方言",
         "うさぎ",
         "白黒",
         "線画",
         "片足立ち"
-      ]
+      ],
+      "text_ja": "あたで"
     },
     {
       "description": {
@@ -974,7 +1247,12 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "261023134",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "しょてから（人差し指を掲げるうさぎ）"
       },
@@ -988,13 +1266,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "minimal"
+      ],
       "tags": [
         "方言",
         "うさぎ",
         "白黒",
         "線画",
         "指差し"
-      ]
+      ],
+      "text_ja": "しょてから"
     },
     {
       "description": {
@@ -1004,6 +1287,9 @@
         "calm"
       ],
       "id": "261023135",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "きゅーは（両手を広げて立つうさぎ）"
       },
@@ -1017,6 +1303,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "minimal"
+      ],
       "tags": [
         "方言",
         "うさぎ",
@@ -1032,7 +1322,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261023136",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "あして（腕を組んで立つうさぎ）"
       },
@@ -1046,6 +1340,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "minimal"
+      ],
       "tags": [
         "方言",
         "うさぎ",
@@ -1053,7 +1351,8 @@
         "線画",
         "明日",
         "腕組み"
-      ]
+      ],
+      "text_ja": "あして"
     },
     {
       "description": {
@@ -1063,6 +1362,9 @@
         "calm"
       ],
       "id": "261023137",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おとて（足を組んで腕組みするうさぎ）"
       },
@@ -1076,6 +1378,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "minimal"
+      ],
       "tags": [
         "方言",
         "うさぎ",
@@ -1092,7 +1398,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261023138",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "さっがらがて（片手を挙げるうさぎ）"
       },
@@ -1106,13 +1416,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "minimal"
+      ],
       "tags": [
         "方言",
         "うさぎ",
         "白黒",
         "線画",
         "手を挙げる"
-      ]
+      ],
+      "text_ja": "さっがらがて"
     },
     {
       "description": {
@@ -1122,7 +1437,11 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "261023139",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "いんま（軽く跳ねるうさぎ）"
       },
@@ -1136,13 +1455,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "minimal"
+      ],
       "tags": [
         "方言",
         "うさぎ",
         "白黒",
         "線画",
         "あとで"
-      ]
+      ],
+      "text_ja": "いんま"
     },
     {
       "description": {
@@ -1152,6 +1476,9 @@
         "calm"
       ],
       "id": "261023140",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "こんだ（足を伸ばして座るうさぎ）"
       },
@@ -1165,6 +1492,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "minimal"
+      ],
       "tags": [
         "方言",
         "うさぎ",
@@ -1183,6 +1514,9 @@
         "tired"
       ],
       "id": "261023141",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぞんぞんする（寒気で震えるうさぎ）"
       },
@@ -1196,6 +1530,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "minimal"
+      ],
       "tags": [
         "方言",
         "うさぎ",

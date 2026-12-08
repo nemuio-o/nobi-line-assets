@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、お祝い・あいさつ・同意などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +19,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "124407686",
       "intent": [
         "greeting"
@@ -31,7 +43,8 @@
         "Goodmorning",
         "立涌",
         "挨拶"
-      ]
+      ],
+      "text_ja": "Goodmorning"
     },
     {
       "description": {
@@ -41,6 +54,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "124407687",
       "intent": [
         "greeting"
@@ -58,13 +72,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "和柄",
         "こんにちは",
         "Goodafternoon",
         "立涌",
         "挨拶"
-      ]
+      ],
+      "text_ja": "Goodafternoon"
     },
     {
       "description": {
@@ -73,6 +91,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "124407688",
       "intent": [
         "greeting"
@@ -96,7 +115,8 @@
         "Goodevening",
         "立涌",
         "挨拶"
-      ]
+      ],
+      "text_ja": "Goodevening"
     },
     {
       "description": {
@@ -106,6 +126,7 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "124407689",
       "intent": [
         "farewell",
@@ -130,7 +151,8 @@
         "Goodnight",
         "立涌",
         "就寝"
-      ]
+      ],
+      "text_ja": "Goodnight"
     },
     {
       "description": {
@@ -139,6 +161,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "124407690",
       "intent": [
         "agree",
@@ -163,7 +186,8 @@
         "トンボ",
         "いいね",
         "肯定"
-      ]
+      ],
+      "text_ja": "GOOD"
     },
     {
       "description": {
@@ -173,6 +197,7 @@
         "disgust",
         "sadness"
       ],
+      "has_text": true,
       "id": "124407691",
       "intent": [
         "no"
@@ -196,7 +221,8 @@
         "トンボ",
         "ダメ",
         "否定"
-      ]
+      ],
+      "text_ja": "BAD"
     },
     {
       "description": {
@@ -205,6 +231,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "124407692",
       "intent": [
         "agree",
@@ -229,7 +256,8 @@
         "市松模様",
         "ナイス",
         "称賛"
-      ]
+      ],
+      "text_ja": "NICE"
     },
     {
       "description": {
@@ -239,7 +267,11 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "124407693",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "水色の横縞模様と「COOL」の丸型和柄スタンプ"
       },
@@ -253,13 +285,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "和柄",
         "COOL",
         "かっこいい",
         "縞模様",
         "称賛"
-      ]
+      ],
+      "text_ja": "COOL"
     },
     {
       "description": {
@@ -269,9 +305,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "124407694",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "朱色の梅花柄と「Great!」の四角い和柄スタンプ"
@@ -292,7 +332,8 @@
         "梅",
         "素晴らしい",
         "称賛"
-      ]
+      ],
+      "text_ja": "Great!"
     },
     {
       "description": {
@@ -302,9 +343,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "124407695",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "オレンジ色の梅花柄と「Excellent!」の四角い和柄スタンプ"
@@ -325,7 +370,8 @@
         "梅",
         "優秀",
         "称賛"
-      ]
+      ],
+      "text_ja": "Excellent!"
     },
     {
       "description": {
@@ -335,9 +381,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "124407696",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "桃色の梅花柄と「Wanderful!」の四角い和柄スタンプ"
@@ -352,13 +402,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "和柄",
         "Wonderful",
         "梅",
         "素敵",
         "称賛"
-      ]
+      ],
+      "text_ja": "Wanderful!"
     },
     {
       "description": {
@@ -368,10 +422,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "124407697",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "薄橙色の花柄ハートと「OK」の和柄スタンプ"
@@ -392,7 +451,8 @@
         "ハート",
         "了解",
         "承諾"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -402,6 +462,7 @@
         "confusion",
         "surprise"
       ],
+      "has_text": true,
       "id": "124407698",
       "intent": [
         "question"
@@ -425,7 +486,8 @@
         "水玉",
         "なに",
         "質問"
-      ]
+      ],
+      "text_ja": "What?"
     },
     {
       "description": {
@@ -434,6 +496,7 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "124407699",
       "intent": [
         "question"
@@ -457,7 +520,8 @@
         "水玉",
         "なぜ",
         "質問"
-      ]
+      ],
+      "text_ja": "Why?"
     },
     {
       "description": {
@@ -466,6 +530,7 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "124407700",
       "intent": [
         "question"
@@ -489,7 +554,8 @@
         "水玉",
         "どこ",
         "質問"
-      ]
+      ],
+      "text_ja": "Where?"
     },
     {
       "description": {
@@ -498,6 +564,7 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "124407701",
       "intent": [
         "question"
@@ -515,13 +582,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "和柄",
         "When",
         "水玉",
         "いつ",
         "質問"
-      ]
+      ],
+      "text_ja": "When?"
     },
     {
       "description": {
@@ -530,6 +601,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "124407702",
       "intent": [
         "greeting"
@@ -553,7 +625,8 @@
         "鹿の子",
         "こんにちは",
         "挨拶"
-      ]
+      ],
+      "text_ja": "HELLO"
     },
     {
       "description": {
@@ -563,6 +636,7 @@
         "calm",
         "sadness"
       ],
+      "has_text": true,
       "id": "124407703",
       "intent": [
         "farewell"
@@ -586,7 +660,8 @@
         "鹿の子",
         "さようなら",
         "挨拶"
-      ]
+      ],
+      "text_ja": "GOODBYE"
     },
     {
       "description": {
@@ -630,6 +705,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "124407705",
       "intent": [
         "encourage"
@@ -653,7 +729,8 @@
         "七宝",
         "頑張って",
         "応援"
-      ]
+      ],
+      "text_ja": "GOOD LUCK!"
     },
     {
       "description": {
@@ -663,10 +740,14 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "124407706",
       "intent": [
         "celebrate",
         "encourage"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "薄緑の麻の葉風ひし形と「GOOD JOB!」の和柄スタンプ"
@@ -681,13 +762,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "和柄",
         "GOOD JOB",
         "お疲れ様",
         "よくやった",
         "称賛"
-      ]
+      ],
+      "text_ja": "GOOD JOB!"
     },
     {
       "description": {
@@ -700,6 +785,10 @@
       "id": "124407707",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "桜の花びら舞うピンクのハートと「Thank you」のスタンプ"
@@ -714,6 +803,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "和柄",
         "Thank you",
@@ -795,6 +887,7 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "124407710",
       "intent": [
         "request"
@@ -812,13 +905,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "和柄",
         "Please",
         "お願い",
         "桃色",
         "依頼"
-      ]
+      ],
+      "text_ja": "Please"
     },
     {
       "description": {
@@ -827,6 +924,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "124407711",
       "intent": [
         "ok",
@@ -851,7 +949,8 @@
         "問題ない",
         "大丈夫",
         "承諾"
-      ]
+      ],
+      "text_ja": "No Problem"
     },
     {
       "description": {
@@ -861,6 +960,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "124407712",
       "intent": [
         "agree",
@@ -885,7 +985,8 @@
         "網代",
         "はい",
         "賛成"
-      ]
+      ],
+      "text_ja": "YES"
     },
     {
       "description": {
@@ -895,6 +996,7 @@
         "anger",
         "disgust"
       ],
+      "has_text": true,
       "id": "124407713",
       "intent": [
         "no",
@@ -919,7 +1021,8 @@
         "網代",
         "いいえ",
         "拒否"
-      ]
+      ],
+      "text_ja": "NO"
     },
     {
       "description": {
@@ -929,9 +1032,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "124407714",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "桜の花咲くピンクのハートと「HAPPY!」の和柄スタンプ"
@@ -946,13 +1054,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "和柄",
         "HAPPY",
         "桜",
         "ハート",
         "幸せ"
-      ]
+      ],
+      "text_ja": "HAPPY!"
     },
     {
       "description": {
@@ -962,6 +1074,9 @@
         "sadness"
       ],
       "id": "124407715",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "青紫の青海波模様と「SAD…」の丸型和柄スタンプ"
       },
@@ -991,7 +1106,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "124407716",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "オレンジ色の花柄星型と「LUCKY!」の和柄スタンプ"
       },
@@ -1011,7 +1130,8 @@
         "星",
         "ラッキー",
         "幸運"
-      ]
+      ],
+      "text_ja": "LUCKY!"
     },
     {
       "description": {
@@ -1020,6 +1140,7 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "124407717",
       "name": {
         "ja": "紺色の手裏剣柄ひし形と「ANGRY」の和柄スタンプ"
@@ -1040,7 +1161,8 @@
         "怒り",
         "手裏剣",
         "紺色"
-      ]
+      ],
+      "text_ja": "ANGRY"
     },
     {
       "description": {
@@ -1083,6 +1205,9 @@
       "intent": [
         "greeting",
         "question"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "笹の葉模様と「How are you?」の四角い和柄スタンプ"
@@ -1146,6 +1271,7 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "124407721",
       "intent": [
         "farewell",
@@ -1170,7 +1296,8 @@
         "お大事に",
         "気をつけて",
         "気遣い"
-      ]
+      ],
+      "text_ja": "TAKE CARE!"
     },
     {
       "description": {
@@ -1214,10 +1341,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "124407723",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "紺色の千鳥模様と「OF COURSE」の丸型和柄スタンプ"
@@ -1238,7 +1369,8 @@
         "千鳥",
         "もちろん",
         "承諾"
-      ]
+      ],
+      "text_ja": "OF COURSE"
     },
     {
       "description": {
@@ -1247,6 +1379,7 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "124407724",
       "name": {
         "ja": "緑色の唐草模様ひし形と「OMG」の和柄スタンプ"
@@ -1267,7 +1400,8 @@
         "唐草模様",
         "びっくり",
         "驚き"
-      ]
+      ],
+      "text_ja": "OMG"
     },
     {
       "description": {
@@ -1277,9 +1411,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "124407725",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "シロツメクサの緑背景と「See you」の四角いスタンプ"
@@ -1300,7 +1438,8 @@
         "またね",
         "シロツメクサ",
         "別れ"
-      ]
+      ],
+      "text_ja": "See you"
     }
   ],
   "license": "CC0-1.0",

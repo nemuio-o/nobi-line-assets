@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "family"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・お願い・お礼などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,10 @@
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ウインクする吸血鬼黒猫のよろしく"
@@ -45,6 +60,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "くす玉を割って祝う吸血鬼黒猫"
       },
@@ -78,6 +97,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "赤いハートを抱える吸血鬼黒猫のありがとう"
       },
@@ -91,6 +114,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "黒猫",
         "ありがとう",
@@ -107,10 +133,15 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "250598497",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "座布団に正座する吸血鬼黒猫のよろしくお願いします!"
@@ -125,13 +156,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "黒猫",
         "よろしく",
         "正座",
         "丁寧",
         "挨拶"
-      ]
+      ],
+      "text_ja": "よろしくお願いします!"
     },
     {
       "description": {
@@ -141,7 +176,11 @@
         "excitement",
         "fear"
       ],
+      "has_text": true,
       "id": "250598498",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "落ち着かず動き回る吸血鬼黒猫のそわそわ"
       },
@@ -161,7 +200,8 @@
         "緊張",
         "落ち着かない",
         "ワクワク"
-      ]
+      ],
+      "text_ja": "そわそわ"
     },
     {
       "description": {
@@ -173,6 +213,9 @@
       "id": "250598499",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "首を傾げる吸血鬼黒猫の??"
@@ -203,7 +246,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "250598500",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "飛び跳ねて喜ぶ吸血鬼黒猫のピョンピョン"
       },
@@ -223,7 +271,8 @@
         "ジャンプ",
         "ピョンピョン",
         "花"
-      ]
+      ],
+      "text_ja": "ピョンピョン"
     },
     {
       "description": {
@@ -237,6 +286,10 @@
       "intent": [
         "comfort",
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "星に囲まれた吸血鬼黒猫の大丈夫だよ"
@@ -268,6 +321,10 @@
         "joy"
       ],
       "id": "250598502",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "投げキッスする吸血鬼黒猫のチュッ"
       },
@@ -281,6 +338,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "黒猫",
         "投げキッス",
@@ -297,9 +357,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "250598503",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ドアを勢いよく開ける吸血鬼黒猫のただいま!!"
@@ -320,7 +385,8 @@
         "帰宅",
         "ドア",
         "元気"
-      ]
+      ],
+      "text_ja": "ただいま!!"
     },
     {
       "description": {
@@ -330,10 +396,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "250598504",
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "カバンを持って飛ぶ吸血鬼黒猫の行ってきます!!"
@@ -354,7 +425,8 @@
         "出発",
         "お出かけ",
         "元気"
-      ]
+      ],
+      "text_ja": "行ってきます!!"
     },
     {
       "description": {
@@ -364,7 +436,12 @@
         "love",
         "surprise"
       ],
+      "has_text": true,
       "id": "250598505",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "赤面して照れる吸血鬼黒猫のドキドキ"
       },
@@ -378,13 +455,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "黒猫",
         "ドキドキ",
         "照れる",
         "赤面",
         "ときめき"
-      ]
+      ],
+      "text_ja": "ドキドキ"
     },
     {
       "description": {
@@ -397,6 +478,9 @@
       "id": "250598506",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "気合を入れる吸血鬼黒猫のがんばります"
@@ -426,7 +510,11 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "250598507",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぐったり伏せる吸血鬼黒猫の疲れた"
       },
@@ -446,7 +534,8 @@
         "ぐったり",
         "お疲れ",
         "脱力"
-      ]
+      ],
+      "text_ja": "疲れた"
     },
     {
       "description": {
@@ -456,10 +545,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "250598508",
       "intent": [
         "greeting",
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "丁寧にお辞儀する吸血鬼黒猫のペコリ"
@@ -474,13 +567,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "黒猫",
         "ペコリ",
         "お辞儀",
         "挨拶",
         "丁寧"
-      ]
+      ],
+      "text_ja": "ペコリ"
     },
     {
       "description": {
@@ -490,6 +587,9 @@
         "surprise"
       ],
       "id": "250598509",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "目を見開いて驚く吸血鬼黒猫の!!"
       },
@@ -519,7 +619,12 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "250598510",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハート柄のクッションを抱く吸血鬼黒猫のぎゅ〜"
       },
@@ -533,13 +638,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "黒猫",
         "ぎゅー",
         "クッション",
         "抱きつく",
         "甘える"
-      ]
+      ],
+      "text_ja": "ぎゅ〜"
     },
     {
       "description": {
@@ -548,9 +657,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "250598511",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "片手を挙げて挨拶する吸血鬼黒猫のこんにちは"
@@ -571,7 +684,8 @@
         "挨拶",
         "笑顔",
         "昼"
-      ]
+      ],
+      "text_ja": "こんにちは"
     },
     {
       "description": {
@@ -584,6 +698,10 @@
       "id": "250598512",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "棺桶の中で眠る吸血鬼黒猫のZzz"
@@ -614,7 +732,12 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "250598513",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "花に囲まれて羨む吸血鬼黒猫のいいなぁ〜"
       },
@@ -634,7 +757,8 @@
         "羨ましい",
         "花",
         "会話"
-      ]
+      ],
+      "text_ja": "いいなぁ〜"
     },
     {
       "description": {
@@ -644,7 +768,11 @@
         "sadness",
         "disgust"
       ],
+      "has_text": true,
       "id": "250598514",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "石を蹴って悔しがる吸血鬼黒猫の残念…。"
       },
@@ -664,7 +792,8 @@
         "ちぇっ",
         "がっかり",
         "悔しい"
-      ]
+      ],
+      "text_ja": "残念…。"
     },
     {
       "description": {
@@ -674,9 +803,13 @@
         "love",
         "sadness"
       ],
+      "has_text": true,
       "id": "250598515",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "電話をかけながら甘える吸血鬼黒猫の会いたいなぁ"
@@ -697,7 +830,8 @@
         "電話",
         "寂しい",
         "連絡"
-      ]
+      ],
+      "text_ja": "会いたいなぁ"
     },
     {
       "description": {
@@ -707,9 +841,13 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "250598516",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "物陰から覗く吸血鬼黒猫のまだかな?"
@@ -730,7 +868,8 @@
         "待機",
         "ちらっ",
         "待ち合わせ"
-      ]
+      ],
+      "text_ja": "まだかな?"
     },
     {
       "description": {
@@ -743,6 +882,9 @@
       "id": "250598517",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "慌てて向かう吸血鬼黒猫のちょっと待ってね"
@@ -773,9 +915,13 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "250598518",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "飛びついて甘える吸血鬼黒猫のかまちょ"
@@ -790,13 +936,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "黒猫",
         "かまちょ",
         "甘える",
         "構って",
         "かわいい"
-      ]
+      ],
+      "text_ja": "かまちょかまちょ"
     },
     {
       "description": {
@@ -806,7 +956,11 @@
         "anger",
         "disgust"
       ],
+      "has_text": true,
       "id": "250598519",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "舌打ちして不満そうな吸血鬼黒猫のちっ…"
       },
@@ -826,7 +980,8 @@
         "不機嫌",
         "不満",
         "ツン"
-      ]
+      ],
+      "text_ja": "ちっ…"
     },
     {
       "description": {
@@ -836,6 +991,10 @@
         "sadness"
       ],
       "id": "250598520",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "涙の海に沈んで落ち込む吸血鬼黒猫"
       },
@@ -865,9 +1024,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "250598521",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "感涙して手を合わせる吸血鬼黒猫の感謝"
@@ -882,13 +1045,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "黒猫",
         "感謝",
         "感動",
         "涙",
         "ありがとう"
-      ]
+      ],
+      "text_ja": "感謝"
     },
     {
       "description": {
@@ -898,7 +1065,12 @@
         "tired",
         "disgust"
       ],
+      "has_text": true,
       "id": "250598522",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "汗だくで倒れる吸血鬼黒猫の暑い……。"
       },
@@ -918,7 +1090,8 @@
         "夏",
         "汗",
         "バテる"
-      ]
+      ],
+      "text_ja": "暑い……。"
     },
     {
       "description": {
@@ -928,7 +1101,12 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "250598523",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "マフラーを巻いて震える吸血鬼黒猫の寒い……。"
       },
@@ -948,7 +1126,8 @@
         "冬",
         "マフラー",
         "震える"
-      ]
+      ],
+      "text_ja": "寒い……。"
     },
     {
       "description": {
@@ -959,6 +1138,9 @@
         "excitement"
       ],
       "id": "250598524",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "胸を張って自慢する吸血鬼黒猫のどやぁ…"
       },
@@ -972,6 +1154,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "黒猫",
         "ドヤ顔",
@@ -988,7 +1173,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "250598525",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "パック飲料を飲んで目を輝かせる吸血鬼黒猫のめちゃ美味い"
       },
@@ -1002,13 +1191,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "黒猫",
         "吸血鬼",
         "美味しい",
         "飲み物",
         "キラキラ"
-      ]
+      ],
+      "text_ja": "めちゃ美味い"
     },
     {
       "description": {
@@ -1018,6 +1211,9 @@
         "fear"
       ],
       "id": "250598526",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "怯えて震える吸血鬼黒猫のブルブル"
       },
@@ -1047,7 +1243,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "250598527",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "丼飯を勢いよく食べる吸血鬼黒猫のガツガツ"
       },
@@ -1067,7 +1268,8 @@
         "ガツガツ",
         "ご飯",
         "食べる"
-      ]
+      ],
+      "text_ja": "ガツガツ"
     },
     {
       "description": {
@@ -1078,6 +1280,11 @@
         "sadness"
       ],
       "id": "250598528",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "葉っぱの傘をさす雨の日の吸血鬼黒猫"
       },
@@ -1108,6 +1315,10 @@
         "joy"
       ],
       "id": "250598529",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ゴルフをプレーする吸血鬼黒猫"
       },
@@ -1138,6 +1349,9 @@
         "calm"
       ],
       "id": "250598530",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "麻雀の牌を前に集中する吸血鬼黒猫"
       },
@@ -1168,6 +1382,11 @@
         "calm"
       ],
       "id": "250598531",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "南国ビーチでくつろぐ吸血鬼黒猫"
       },
@@ -1198,6 +1417,11 @@
         "fear"
       ],
       "id": "250598532",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "書類に追われてパソコン作業する吸血鬼黒猫"
       },
@@ -1228,6 +1452,10 @@
         "love"
       ],
       "id": "250598533",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "天使の格好をした吸血鬼黒猫"
       },
@@ -1241,6 +1469,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "黒猫",
         "天使",

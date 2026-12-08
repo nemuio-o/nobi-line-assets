@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、返答・了解・OK・別れ・おやすみなどのやり取りに使えるフォーマルな敬語表現のスタンプセット（全40種）。"
+    },
+    "tone": "formal"
+  },
   "items": [
     {
       "description": {
@@ -8,7 +18,12 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "938785265",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "施術ベッドに手を添える白くま"
       },
@@ -28,7 +43,8 @@
         "マッサージ",
         "仕事",
         "業務連絡"
-      ]
+      ],
+      "text_ja": "施術開始"
     },
     {
       "description": {
@@ -37,9 +53,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "938785266",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "プラス付き時計を持って延長を伝える白くま"
@@ -54,13 +75,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "白くま",
         "延長",
         "時計",
         "マッサージ",
         "連絡"
-      ]
+      ],
+      "text_ja": "延長"
     },
     {
       "description": {
@@ -69,10 +94,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "938785267",
       "intent": [
         "answer",
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "建物の前で手を上げて到着を報告する白くま"
@@ -93,7 +122,8 @@
         "連絡",
         "出張",
         "報告"
-      ]
+      ],
+      "text_ja": "到着"
     },
     {
       "description": {
@@ -103,9 +133,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "938785268",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "10分後のボードを掲げる白くま"
@@ -126,7 +160,8 @@
         "時間",
         "連絡",
         "案内"
-      ]
+      ],
+      "text_ja": "10分後"
     },
     {
       "description": {
@@ -136,9 +171,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "938785269",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "30分後のボードを掲げる白くま"
@@ -159,7 +198,8 @@
         "時間",
         "連絡",
         "案内"
-      ]
+      ],
+      "text_ja": "30分後"
     },
     {
       "description": {
@@ -169,10 +209,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "938785270",
       "intent": [
         "answer",
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "タオルを首にかけお辞儀して終了する白くま"
@@ -187,13 +231,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "白くま",
         "終了",
         "お辞儀",
         "タオル",
         "報告"
-      ]
+      ],
+      "text_ja": "終了"
     },
     {
       "description": {
@@ -203,9 +252,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "938785271",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "呼び鈴のあるカウンターで受付する白くま"
@@ -226,7 +280,8 @@
         "カウンター",
         "ベル",
         "サロン"
-      ]
+      ],
+      "text_ja": "受付"
     },
     {
       "description": {
@@ -236,7 +291,11 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "938785272",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "チェック入りカレンダーを持つ予約の白くま"
       },
@@ -256,7 +315,8 @@
         "カレンダー",
         "予定",
         "業務連絡"
-      ]
+      ],
+      "text_ja": "予約"
     },
     {
       "description": {
@@ -265,10 +325,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "938785273",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "チェック済みバインダーを持つ白くま"
@@ -289,7 +353,8 @@
         "チェック",
         "バインダー",
         "仕事"
-      ]
+      ],
+      "text_ja": "確認"
     },
     {
       "description": {
@@ -298,10 +363,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "938785274",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "OKサインを作って了解する白くま"
@@ -316,13 +385,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "白くま",
         "了解",
         "OK",
         "承知",
         "笑顔"
-      ]
+      ],
+      "text_ja": "了解"
     },
     {
       "description": {
@@ -332,9 +406,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "938785275",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "青い車に乗って出発する白くま"
@@ -355,7 +434,8 @@
         "車",
         "移動",
         "連絡"
-      ]
+      ],
+      "text_ja": "出発"
     },
     {
       "description": {
@@ -364,9 +444,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "938785276",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ハンドルを握って移動中の白くま"
@@ -387,7 +472,8 @@
         "運転",
         "車",
         "連絡"
-      ]
+      ],
+      "text_ja": "移動中"
     },
     {
       "description": {
@@ -397,10 +483,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "938785277",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "バッグを持って走って向かう白くま"
@@ -421,7 +511,8 @@
         "走る",
         "移動",
         "連絡"
-      ]
+      ],
+      "text_ja": "向かいます"
     },
     {
       "description": {
@@ -430,9 +521,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "938785278",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "5分後のボードを掲げる白くま"
@@ -453,7 +548,8 @@
         "時間",
         "連絡",
         "案内"
-      ]
+      ],
+      "text_ja": "5分後"
     },
     {
       "description": {
@@ -462,9 +558,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "938785279",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "15分後のボードを掲げる白くま"
@@ -485,7 +585,8 @@
         "時間",
         "連絡",
         "案内"
-      ]
+      ],
+      "text_ja": "15分後"
     },
     {
       "description": {
@@ -495,9 +596,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "938785280",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "20分後のボードを掲げる白くま"
@@ -518,7 +623,8 @@
         "時間",
         "連絡",
         "案内"
-      ]
+      ],
+      "text_ja": "20分後"
     },
     {
       "description": {
@@ -528,9 +634,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "938785281",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "60分後のボードを掲げる白くま"
@@ -551,7 +661,8 @@
         "時間",
         "連絡",
         "案内"
-      ]
+      ],
+      "text_ja": "60分後"
     },
     {
       "description": {
@@ -560,9 +671,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "938785282",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "座布団の上で静かに待機する白くま"
@@ -577,13 +693,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "白くま",
         "待機中",
         "座布団",
         "待つ",
         "連絡"
-      ]
+      ],
+      "text_ja": "待機中"
     },
     {
       "description": {
@@ -592,9 +712,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "938785283",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "タオルとオイルを並べて準備する白くま"
@@ -615,7 +739,8 @@
         "タオル",
         "オイル",
         "マッサージ"
-      ]
+      ],
+      "text_ja": "準備中"
     },
     {
       "description": {
@@ -624,9 +749,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "938785284",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "目を閉じて丁寧に施術する白くま"
@@ -641,13 +771,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白くま",
         "施術中",
         "マッサージ",
         "集中",
         "仕事"
-      ]
+      ],
+      "text_ja": "施術中"
     },
     {
       "description": {
@@ -657,7 +791,11 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "938785285",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "温かい飲み物を手に休憩する白くま"
       },
@@ -677,7 +815,8 @@
         "マグカップ",
         "ひと休み",
         "リラックス"
-      ]
+      ],
+      "text_ja": "休憩中"
     },
     {
       "description": {
@@ -687,9 +826,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "938785286",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "PCと受話器でテキパキ対応する白くま"
@@ -710,7 +854,8 @@
         "電話",
         "パソコン",
         "仕事"
-      ]
+      ],
+      "text_ja": "対応中"
     },
     {
       "description": {
@@ -719,10 +864,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "938785287",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "親指を立てて空きありを知らせる白くま"
@@ -743,7 +893,8 @@
         "予約",
         "サムズアップ",
         "案内"
-      ]
+      ],
+      "text_ja": "空きあり"
     },
     {
       "description": {
@@ -753,9 +904,13 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "938785288",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "両手を合わせて満了を知らせる白くま"
@@ -776,7 +931,8 @@
         "満員",
         "予約",
         "報告"
-      ]
+      ],
+      "text_ja": "満了"
     },
     {
       "description": {
@@ -785,10 +941,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "938785289",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "カレンダーを掲げて予約確定を伝える白くま"
@@ -809,7 +969,8 @@
         "カレンダー",
         "完了",
         "案内"
-      ]
+      ],
+      "text_ja": "予約確定"
     },
     {
       "description": {
@@ -819,7 +980,11 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "938785290",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "更新マークのカレンダーを持つ予約変更の白くま"
       },
@@ -833,13 +998,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白くま",
         "予約変更",
         "カレンダー",
         "予定変更",
         "連絡"
-      ]
+      ],
+      "text_ja": "予約変更"
     },
     {
       "description": {
@@ -849,10 +1018,14 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "938785291",
       "intent": [
         "refuse",
         "no"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "赤いバツ札を持ってキャンセルを伝える白くま"
@@ -867,13 +1040,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白くま",
         "キャンセル",
         "バツ",
         "中止",
         "連絡"
-      ]
+      ],
+      "text_ja": "キャンセル"
     },
     {
       "description": {
@@ -883,9 +1060,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "938785292",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "青いスマホを掲げて連絡を求める白くま"
@@ -906,7 +1088,8 @@
         "スマホ",
         "お願い",
         "業務連絡"
-      ]
+      ],
+      "text_ja": "連絡ください"
     },
     {
       "description": {
@@ -916,9 +1099,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "938785293",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "青い受話器を持って電話連絡する白くま"
@@ -939,7 +1126,8 @@
         "電話",
         "連絡",
         "仕事"
-      ]
+      ],
+      "text_ja": "電話します"
     },
     {
       "description": {
@@ -948,9 +1136,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "938785294",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "スマホと折り返し矢印で応答する白くま"
@@ -971,7 +1164,8 @@
         "電話",
         "スマホ",
         "連絡"
-      ]
+      ],
+      "text_ja": "折返しします"
     },
     {
       "description": {
@@ -981,9 +1175,13 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "938785295",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "目を閉じて丁寧にお辞儀する待機案内の白くま"
@@ -998,13 +1196,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白くま",
         "少々お待ちください",
         "お辞儀",
         "待機",
         "敬語"
-      ]
+      ],
+      "text_ja": "少々お待ちください"
     },
     {
       "description": {
@@ -1014,9 +1216,14 @@
         "fear",
         "sadness"
       ],
+      "has_text": true,
       "id": "938785296",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "時計を見て汗を浮かべる遅刻連絡の白くま"
@@ -1037,7 +1244,8 @@
         "遅刻",
         "時計",
         "連絡"
-      ]
+      ],
+      "text_ja": "遅れます"
     },
     {
       "description": {
@@ -1046,10 +1254,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "938785297",
       "intent": [
         "answer",
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "元気に片手を上げて早着を報告する白くま"
@@ -1070,7 +1282,8 @@
         "到着",
         "報告",
         "笑顔"
-      ]
+      ],
+      "text_ja": "早着しました"
     },
     {
       "description": {
@@ -1079,9 +1292,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "938785298",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ドアを開けて部屋に入る白くま"
@@ -1102,7 +1319,8 @@
         "ドア",
         "報告",
         "業務連絡"
-      ]
+      ],
+      "text_ja": "入室"
     },
     {
       "description": {
@@ -1111,10 +1329,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "938785299",
       "intent": [
         "answer",
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ドアを開けて退室する白くまの後ろ姿"
@@ -1135,7 +1357,8 @@
         "ドア",
         "報告",
         "後ろ姿"
-      ]
+      ],
+      "text_ja": "退室"
     },
     {
       "description": {
@@ -1145,7 +1368,11 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "938785300",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "電卓と円マークを持って会計する白くま"
       },
@@ -1165,7 +1392,8 @@
         "電卓",
         "精算",
         "仕事"
-      ]
+      ],
+      "text_ja": "会計"
     },
     {
       "description": {
@@ -1175,10 +1403,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "938785301",
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "チェック済み書類を掲げる報告済の白くま"
@@ -1199,7 +1431,8 @@
         "チェック",
         "完了",
         "業務連絡"
-      ]
+      ],
+      "text_ja": "報告済"
     },
     {
       "description": {
@@ -1208,10 +1441,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "938785302",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "キラキラに囲まれ両手を上げる完了の白くま"
@@ -1226,13 +1463,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "白くま",
         "完了",
         "終了",
         "キラキラ",
         "報告"
-      ]
+      ],
+      "text_ja": "完了"
     },
     {
       "description": {
@@ -1242,9 +1483,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "938785303",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ピンクのハートを抱えて感謝する白くま"
@@ -1259,13 +1505,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "白くま",
         "ありがとう",
         "感謝",
         "ハート",
         "敬語"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -1275,10 +1526,15 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "938785304",
       "intent": [
         "comfort",
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "温かい飲み物を差し出して労う白くま"
@@ -1293,13 +1549,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白くま",
         "お疲れ様でした",
         "労い",
         "飲み物",
         "敬語"
-      ]
+      ],
+      "text_ja": "お疲れ様でした"
     }
   ],
   "license": "CC0-1.0",

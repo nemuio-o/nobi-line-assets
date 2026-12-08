@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、同意・別れ・おやすみ・お礼などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +21,9 @@
       "id": "261622390",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "おはよう"
@@ -41,9 +54,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "261622391",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "こんばんは"
@@ -64,7 +81,8 @@
         "三日月",
         "ブランコ",
         "夜"
-      ]
+      ],
+      "text_ja": "こんばんは"
     },
     {
       "description": {
@@ -77,6 +95,9 @@
       "id": "261622392",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "おやすみ"
@@ -121,6 +142,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ハリネズミ",
         "天使",
@@ -137,7 +161,11 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "261622394",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "Chu"
       },
@@ -151,13 +179,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハリネズミ",
         "キス",
         "ハート",
         "愛情",
         "Chu"
-      ]
+      ],
+      "text_ja": "Chu"
     },
     {
       "description": {
@@ -184,6 +216,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハリネズミ",
         "マカロン",
@@ -205,6 +240,9 @@
         "thanks",
         "apology"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ペコーッ"
       },
@@ -218,6 +256,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ハリネズミ",
         "お辞儀",
@@ -233,10 +275,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "261622397",
       "intent": [
         "answer",
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "はーい！"
@@ -257,7 +303,8 @@
         "返事",
         "花",
         "手挙げ"
-      ]
+      ],
+      "text_ja": "はーい！"
     },
     {
       "description": {
@@ -267,9 +314,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "261622398",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "いつもありがとう"
@@ -290,7 +342,8 @@
         "一輪の花",
         "感謝",
         "プレゼント"
-      ]
+      ],
+      "text_ja": "いつもありがとう"
     },
     {
       "description": {
@@ -303,6 +356,9 @@
       "id": "261622399",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "どういたしまして"
@@ -317,6 +373,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ハリネズミ",
         "どういたしまして",
@@ -332,10 +391,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "261622400",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "OK"
@@ -350,13 +413,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハリネズミ",
         "OK",
         "小鳥",
         "了解",
         "可愛い"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -368,6 +435,9 @@
       "id": "261622401",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "？？"
@@ -398,10 +468,15 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "261622402",
       "intent": [
         "thanks",
         "comfort"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "お疲れさま"
@@ -422,7 +497,8 @@
         "コーヒー",
         "花",
         "労い"
-      ]
+      ],
+      "text_ja": "お疲れさま"
     },
     {
       "description": {
@@ -432,7 +508,12 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "261622403",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "楽しみです♪"
       },
@@ -446,13 +527,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ハリネズミ",
         "楽しみ",
         "キラキラ",
         "ハート",
         "期待"
-      ]
+      ],
+      "text_ja": "楽しみです♪"
     },
     {
       "description": {
@@ -462,9 +547,13 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "261622404",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "お大事に"
@@ -485,7 +574,8 @@
         "四つ葉のクローバー",
         "見舞い",
         "気遣い"
-      ]
+      ],
+      "text_ja": "お大事に"
     },
     {
       "description": {
@@ -495,9 +585,14 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "261622405",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "ありがとう♡"
@@ -512,13 +607,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ハリネズミ",
         "ありがとう",
         "ハート",
         "お辞儀",
         "感謝"
-      ]
+      ],
+      "text_ja": "ありがとう♡"
     },
     {
       "description": {
@@ -561,6 +660,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "261622407",
       "intent": [
         "question",
@@ -585,7 +685,8 @@
         "予定",
         "確認",
         "ペン"
-      ]
+      ],
+      "text_ja": "Schedule"
     },
     {
       "description": {
@@ -632,6 +733,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "がんばります！"
       },
@@ -662,6 +766,9 @@
         "excitement"
       ],
       "id": "261622410",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "わーい"
       },
@@ -675,6 +782,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハリネズミ",
         "わーい",
@@ -692,6 +802,9 @@
         "joy"
       ],
       "id": "261622411",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "フワ〜"
       },
@@ -705,6 +818,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハリネズミ",
         "風船",
@@ -721,6 +837,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "261622412",
       "intent": [
         "farewell"
@@ -744,7 +861,8 @@
         "テント",
         "見送り",
         "挨拶"
-      ]
+      ],
+      "text_ja": "いってらっしゃい"
     },
     {
       "description": {
@@ -902,10 +1020,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "261622418",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ぐっ"
@@ -926,7 +1048,8 @@
         "ウインク",
         "いいね",
         "親指"
-      ]
+      ],
+      "text_ja": "ぐっ"
     },
     {
       "description": {
@@ -966,6 +1089,10 @@
         "calm"
       ],
       "id": "261622420",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハートと小鳥"
       },
@@ -979,6 +1106,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハリネズミ",
         "ハート",
@@ -994,9 +1124,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "261622421",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "Bye"
@@ -1017,7 +1151,8 @@
         "バイバイ",
         "蝶ネクタイ",
         "小鳥"
-      ]
+      ],
+      "text_ja": "Bye"
     },
     {
       "description": {
@@ -1027,6 +1162,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "261622422",
       "name": {
         "ja": "ズズー"
@@ -1047,7 +1183,8 @@
         "ドリンク",
         "休憩",
         "ズズー"
-      ]
+      ],
+      "text_ja": "ズズー"
     },
     {
       "description": {
@@ -1057,6 +1194,9 @@
         "sadness"
       ],
       "id": "261622423",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ダバー"
       },
@@ -1115,6 +1255,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261622425",
       "name": {
         "ja": "ぬっ"
@@ -1135,7 +1276,8 @@
         "ドアップ",
         "顔出し",
         "登場"
-      ]
+      ],
+      "text_ja": "ぬっ"
     },
     {
       "description": {
@@ -1148,6 +1290,9 @@
       "id": "261622426",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "Happy Birthday"
@@ -1177,7 +1322,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261622427",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "返信不要です"
       },
@@ -1197,7 +1346,8 @@
         "立て看板",
         "小鳥",
         "気遣い"
-      ]
+      ],
+      "text_ja": "返信不要です"
     },
     {
       "description": {
@@ -1207,10 +1357,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "261622428",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "よろしくお願いします"
@@ -1225,13 +1380,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ハリネズミ",
         "よろしくお願いします",
         "花輪",
         "リース",
         "小鳥"
-      ]
+      ],
+      "text_ja": "よろしくお願いします"
     },
     {
       "description": {
@@ -1243,6 +1403,10 @@
       "id": "261622429",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "おめでとうございます"
@@ -1257,6 +1421,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハリネズミ",
         "おめでとうございます",

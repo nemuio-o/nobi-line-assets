@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、同意・返答・了解・OKなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -7,9 +17,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "200157094",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "笑顔でおはようと挨拶するひまわり"
@@ -30,7 +44,8 @@
         "おはよう",
         "挨拶",
         "笑顔"
-      ]
+      ],
+      "text_ja": "おはよう"
     },
     {
       "description": {
@@ -40,10 +55,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "200157095",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "葉っぱを添えて分かりましたと答えるひまわり"
@@ -58,13 +77,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ひまわり",
         "花",
         "分かりました",
         "承諾",
         "丁寧"
-      ]
+      ],
+      "text_ja": "分かりました"
     },
     {
       "description": {
@@ -77,6 +100,9 @@
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "口を大きく開けてはーいと返事するひまわり"
@@ -106,10 +132,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "200157097",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ウインクしてOKと伝えるひまわり"
@@ -130,7 +160,8 @@
         "OK",
         "ウインク",
         "了解"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -140,9 +171,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "200157098",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "目を輝かせていいですねと褒めるひまわり"
@@ -157,13 +192,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ひまわり",
         "花",
         "いいですね",
         "賛成",
         "キラキラ"
-      ]
+      ],
+      "text_ja": "いいですね"
     },
     {
       "description": {
@@ -173,7 +212,11 @@
         "surprise",
         "joy"
       ],
+      "has_text": true,
       "id": "200157099",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "驚いた顔ですごーいと感心するひまわり"
       },
@@ -187,13 +230,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ひまわり",
         "花",
         "すごい",
         "感心",
         "驚き"
-      ]
+      ],
+      "text_ja": "すごーい"
     },
     {
       "description": {
@@ -203,9 +250,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "200157100",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "星を散らして楽しんで下さいと伝えるひまわり"
@@ -226,7 +277,8 @@
         "楽しんで下さい",
         "笑顔",
         "星"
-      ]
+      ],
+      "text_ja": "楽しんで下さい"
     },
     {
       "description": {
@@ -236,10 +288,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "200157101",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "優しい表情でお疲れ様ですと労うひまわり"
@@ -254,13 +310,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ひまわり",
         "花",
         "お疲れ様です",
         "労い",
         "優しい"
-      ]
+      ],
+      "text_ja": "お疲れ様です"
     },
     {
       "description": {
@@ -270,9 +330,13 @@
         "surprise",
         "excitement"
       ],
+      "has_text": true,
       "id": "200157102",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "汗をかいて急ぎますと慌てるひまわり"
@@ -293,7 +357,8 @@
         "急ぎます",
         "焦る",
         "汗"
-      ]
+      ],
+      "text_ja": "急ぎます"
     },
     {
       "description": {
@@ -303,10 +368,14 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "200157103",
       "intent": [
         "question",
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "心配そうな顔で大丈夫ですか？と尋ねるひまわり"
@@ -327,7 +396,8 @@
         "大丈夫ですか",
         "心配",
         "気遣い"
-      ]
+      ],
+      "text_ja": "大丈夫ですか？"
     },
     {
       "description": {
@@ -337,6 +407,9 @@
         "sadness"
       ],
       "id": "200157104",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "しおれて大粒の涙を流して泣くひまわり"
       },
@@ -365,9 +438,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "200157105",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "困り顔ですいませんと謝るひまわり"
@@ -382,13 +459,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ひまわり",
         "花",
         "すいません",
         "謝罪",
         "困り顔"
-      ]
+      ],
+      "text_ja": "すいません"
     },
     {
       "description": {
@@ -397,7 +478,11 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "200157106",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "口を開けてびっくりと驚くひまわり"
       },
@@ -417,7 +502,8 @@
         "びっくり",
         "驚き",
         "ポカン"
-      ]
+      ],
+      "text_ja": "びっくり"
     },
     {
       "description": {
@@ -427,7 +513,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "200157107",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "キラキラしながら楽しみですと喜ぶチューリップ"
       },
@@ -441,13 +531,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "チューリップ",
         "花",
         "楽しみです",
         "ワクワク",
         "キラキラ"
-      ]
+      ],
+      "text_ja": "楽しみです"
     },
     {
       "description": {
@@ -457,10 +552,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "200157108",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "まっすぐ立って了解しましたと答えるチューリップ"
@@ -475,13 +574,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "チューリップ",
         "花",
         "了解しました",
         "承諾",
         "丁寧"
-      ]
+      ],
+      "text_ja": "了解しました"
     },
     {
       "description": {
@@ -491,9 +595,13 @@
         "surprise",
         "sadness"
       ],
+      "has_text": true,
       "id": "200157109",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "バツ目で間違えましたと焦るチューリップ"
@@ -508,13 +616,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "チューリップ",
         "花",
         "間違えました",
         "失敗",
         "焦る"
-      ]
+      ],
+      "text_ja": "間違えました"
     },
     {
       "description": {
@@ -525,6 +637,9 @@
         "surprise"
       ],
       "id": "200157110",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ガーンの文字を突き抜けて落ち込むチューリップ"
       },
@@ -538,6 +653,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "チューリップ",
         "花",
@@ -554,9 +672,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "200157111",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "にこやかにこんばんはと挨拶するネモフィラ"
@@ -577,7 +699,8 @@
         "こんばんは",
         "挨拶",
         "笑顔"
-      ]
+      ],
+      "text_ja": "こんばんは"
     },
     {
       "description": {
@@ -588,6 +711,9 @@
         "joy"
       ],
       "id": "200157112",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "キラキラを飛ばしてわくわくするネモフィラ"
       },
@@ -601,6 +727,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ネモフィラ",
         "花",
@@ -616,9 +745,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "200157113",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "泣きながらごめんなさいと謝るネモフィラ"
@@ -639,7 +772,8 @@
         "ごめんなさい",
         "謝罪",
         "涙"
-      ]
+      ],
+      "text_ja": "ごめんなさい"
     },
     {
       "description": {
@@ -649,9 +783,14 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "200157114",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ナイトキャップを被っておやすみなさいのネモフィラ"
@@ -672,7 +811,8 @@
         "おやすみなさい",
         "睡眠",
         "ナイトキャップ"
-      ]
+      ],
+      "text_ja": "おやすみなさい"
     },
     {
       "description": {
@@ -682,9 +822,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "200157115",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "クラッカーを鳴らしておめでとうと祝うネモフィラ"
@@ -705,7 +849,8 @@
         "おめでとう",
         "お祝い",
         "クラッカー"
-      ]
+      ],
+      "text_ja": "おめでとう"
     },
     {
       "description": {
@@ -716,6 +861,10 @@
         "joy"
       ],
       "id": "200157116",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "ピンクのハートに囲まれて喜ぶネモフィラ"
       },
@@ -729,6 +878,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ネモフィラ",
         "花",
@@ -744,7 +896,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "200157117",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "しょんぼりして残念と落ち込むネモフィラ"
       },
@@ -764,7 +920,8 @@
         "残念",
         "がっかり",
         "涙"
-      ]
+      ],
+      "text_ja": "残念"
     },
     {
       "description": {
@@ -779,6 +936,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "朝顔とリボンのリースで承知しました"
       },
@@ -792,6 +953,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "朝顔",
         "花冠",
@@ -808,10 +972,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "200157119",
       "intent": [
         "request",
         "apology"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "青い花リースでお手数おかけいたします"
@@ -826,13 +994,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "青い花",
         "リース",
         "お手数おかけいたします",
         "丁寧",
         "依頼"
-      ]
+      ],
+      "text_ja": "お手数おかけいたします"
     },
     {
       "description": {
@@ -841,9 +1013,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "200157120",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "ピンクの花とリボン枠で後で連絡します"
@@ -858,13 +1035,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ピンクの花",
         "リボン",
         "後で連絡します",
         "連絡",
         "花枠"
-      ]
+      ],
+      "text_ja": "後で連絡します"
     },
     {
       "description": {
@@ -877,6 +1058,10 @@
       "id": "200157121",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "たんぽぽとピンクのリボン枠で返信遅くなりました"
@@ -891,6 +1076,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "たんぽぽ",
         "花",
@@ -907,9 +1095,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "200157122",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "food",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "いちごと白い花リースでもうすぐ着きます"
@@ -930,7 +1124,8 @@
         "リボン",
         "もうすぐ着きます",
         "連絡"
-      ]
+      ],
+      "text_ja": "もうすぐ着きます"
     },
     {
       "description": {
@@ -941,6 +1136,10 @@
         "calm"
       ],
       "id": "200157123",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "すずらん風の花とオレンジリボン枠で良かったです"
       },
@@ -974,6 +1173,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "黄色いリボンと小花リースでゆっくり休んで下さい"
       },
@@ -987,6 +1190,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "小花",
         "リボン",
@@ -1007,6 +1213,11 @@
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "オレンジ色の花とリボン枠でよろしくお願いします"
@@ -1041,6 +1252,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "コスモス風の花とリボン枠でありがとうございます"
       },
@@ -1054,6 +1269,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "コスモス",
         "花",
@@ -1070,9 +1289,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "200157127",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "すみれ色の花と黄色い三つ編みリボン枠でありがとう"
@@ -1093,7 +1317,8 @@
         "ありがとう",
         "感謝",
         "花枠"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -1106,6 +1331,10 @@
       "id": "200157128",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "バラと水色リボンのリースでお誕生日おめでとうございます"
@@ -1120,6 +1349,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "バラ",
         "リース",
@@ -1139,6 +1371,10 @@
       "id": "200157129",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "赤い椿とリボン枠でおめでとうございます"
@@ -1173,6 +1409,10 @@
         "answer",
         "ok"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "白い小花と赤黄リボン枠で確認してみます"
       },
@@ -1202,9 +1442,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "200157131",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "黄色い菜の花と青リボン枠でそうですね！"
@@ -1225,7 +1470,8 @@
         "そうですね",
         "同意",
         "花枠"
-      ]
+      ],
+      "text_ja": "そうですね！"
     },
     {
       "description": {
@@ -1238,6 +1484,11 @@
       "id": "200157132",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "food",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "レースとパンジー風の花枠でどういたしまして"
@@ -1252,6 +1503,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "パンジー",
         "レース",
@@ -1268,9 +1522,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "200157133",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "ガーベラとパステルリボン枠でではまた"
@@ -1285,13 +1544,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "花",
         "リボン",
         "ではまた",
         "別れ",
         "花枠"
-      ]
+      ],
+      "text_ja": "ではまた"
     }
   ],
   "license": "CC0-1.0",

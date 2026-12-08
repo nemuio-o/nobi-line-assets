@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "partner"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、同意・謝罪・了解・OKなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,7 +19,12 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "82169286",
+      "motif": [
+        "animal",
+        "text_only"
+      ],
       "name": {
         "ja": "「よかった！」と笑顔で安心するワッフルケン"
       },
@@ -28,7 +44,8 @@
         "よかった",
         "安心",
         "デカ文字"
-      ]
+      ],
+      "text_ja": "ワッフルケン"
     },
     {
       "description": {
@@ -38,9 +55,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "82169287",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "「返信いいよ」と頭に青い旗を立てるワッフルケン"
@@ -61,7 +83,8 @@
         "返信不要",
         "気遣い",
         "デカ文字"
-      ]
+      ],
+      "text_ja": "返信いいよ"
     },
     {
       "description": {
@@ -71,9 +94,14 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "82169288",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "「申し訳ないデス…」と汗を流して謝るワッフルケン"
@@ -88,13 +116,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "ワッフルケン",
         "申し訳ない",
         "謝罪",
         "デカ文字"
-      ]
+      ],
+      "text_ja": "申し訳ないデス…"
     },
     {
       "description": {
@@ -108,6 +140,10 @@
       "intent": [
         "greeting",
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "「朝から失礼します」と太陽の横で挨拶するワッフルケン"
@@ -142,6 +178,10 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "「おそくに申し訳ない」と三日月と星の横で謝るワッフルケン"
       },
@@ -155,6 +195,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "ワッフルケン",
@@ -174,6 +217,10 @@
       "id": "82169291",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "「返信待ってます」と手紙を横に添えるワッフルケン"
@@ -204,10 +251,15 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "82169292",
       "intent": [
         "comfort",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "「だいじょうぶ」と目を閉じて安心させるワッフルケン"
@@ -228,7 +280,8 @@
         "大丈夫",
         "安心",
         "慰め"
-      ]
+      ],
+      "text_ja": "だいじょうぶ"
     },
     {
       "description": {
@@ -241,6 +294,11 @@
       "id": "82169293",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "text_only"
       ],
       "name": {
         "ja": "「そうだったのね」と花を浮かべて納得するワッフルケン"
@@ -275,6 +333,11 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "「おつかれさまです」と湯気の立つコーヒーを差し出すワッフルケン"
       },
@@ -288,6 +351,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "ワッフルケン",
@@ -303,10 +369,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "82169295",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "「りょうかい」と上向き矢印を添えて返事するワッフルケン"
@@ -327,7 +398,8 @@
         "了解",
         "返事",
         "デカ文字"
-      ]
+      ],
+      "text_ja": "りょうかい"
     },
     {
       "description": {
@@ -337,9 +409,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "82169296",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "「感謝です！」とキラキラ輝いてお礼を言うワッフルケン"
@@ -354,13 +431,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "犬",
         "ワッフルケン",
         "感謝",
         "ありがとう",
         "デカ文字"
-      ]
+      ],
+      "text_ja": "感謝です！"
     },
     {
       "description": {
@@ -374,6 +455,10 @@
       "intent": [
         "encourage",
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "「元気だして」と二つの花を添えて励ますワッフルケン"
@@ -408,6 +493,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「ありがとう」と天使の輪と羽が生えたワッフルケン"
       },
@@ -441,6 +529,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "「すごいね！」と頭に四つ葉のクローバーを咲かせるワッフルケン"
       },
@@ -470,7 +562,13 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "82169300",
+      "motif": [
+        "animal",
+        "nature",
+        "text_only"
+      ],
       "name": {
         "ja": "「寒い！」と青いニット帽とマフラーで震えるワッフルケン"
       },
@@ -490,7 +588,8 @@
         "寒い",
         "冬",
         "ニット帽"
-      ]
+      ],
+      "text_ja": "寒い！"
     },
     {
       "description": {
@@ -499,7 +598,13 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "82169301",
+      "motif": [
+        "animal",
+        "nature",
+        "text_only"
+      ],
       "name": {
         "ja": "「暑い！」と青い団扇で扇ぐワッフルケン"
       },
@@ -519,7 +624,8 @@
         "暑い",
         "夏",
         "うちわ"
-      ]
+      ],
+      "text_ja": "暑い！"
     },
     {
       "description": {
@@ -528,10 +634,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "82169302",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "「YeS」の黄色い文字の下で微笑むワッフルケン"
@@ -552,7 +663,8 @@
         "YES",
         "肯定",
         "返事"
-      ]
+      ],
+      "text_ja": "YeS"
     },
     {
       "description": {
@@ -562,10 +674,14 @@
         "calm",
         "anger"
       ],
+      "has_text": true,
       "id": "82169303",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「NO!!」の青い文字の下でキッパリ断るワッフルケン"
@@ -586,7 +702,8 @@
         "NO",
         "拒否",
         "断る"
-      ]
+      ],
+      "text_ja": "NO!!"
     },
     {
       "description": {
@@ -596,6 +713,10 @@
         "joy"
       ],
       "id": "82169304",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "音符を飛ばして上機嫌に微笑むワッフルケン"
       },
@@ -626,6 +747,10 @@
         "joy"
       ],
       "id": "82169305",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "「がんばる」と花を散らして意気込むワッフルケン"
       },
@@ -659,6 +784,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「おはよう」とコップと歯ブラシを並べるワッフルケン"
       },
@@ -691,6 +819,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「なんだって!!」と目を見開いて驚くワッフルケン"
       },
@@ -720,9 +851,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "82169308",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "「ですよね」と共感して微笑むワッフルケン"
@@ -743,7 +879,8 @@
         "ですよね",
         "共感",
         "同意"
-      ]
+      ],
+      "text_ja": "ですよね"
     },
     {
       "description": {
@@ -756,6 +893,9 @@
       "id": "82169309",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「おくれそう」と魚を頭に乗せて焦るワッフルケン"
@@ -787,6 +927,11 @@
         "joy"
       ],
       "id": "82169310",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "「おなかすいたよ」と頭の上にみかんを乗せるワッフルケン"
       },
@@ -817,6 +962,9 @@
         "disgust"
       ],
       "id": "82169311",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「ありえない」とUFOに乗って飛び去るワッフルケン"
       },
@@ -830,6 +978,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "犬",
         "ワッフルケン",
@@ -849,6 +1000,9 @@
       "id": "82169312",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「ごめんなさい…」と涙をこらえて謝るワッフルケン"
@@ -880,6 +1034,10 @@
         "joy"
       ],
       "id": "82169313",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "「大好きデス」と二つのハートを浮かべるワッフルケン"
       },
@@ -912,6 +1070,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "「のちほどご返信します」と時計とメモを添えるワッフルケン"
       },
@@ -925,6 +1087,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "ワッフルケン",
@@ -941,9 +1106,13 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "82169315",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「zzz」と目を閉じてぐっすり眠るワッフルケン"
@@ -964,7 +1133,8 @@
         "睡眠",
         "おやすみ",
         "zzz"
-      ]
+      ],
+      "text_ja": "zzz"
     },
     {
       "description": {
@@ -974,6 +1144,11 @@
         "calm"
       ],
       "id": "82169316",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "観葉植物の横でノートパソコン画面に映るワッフルケン"
       },
@@ -1003,6 +1178,9 @@
         "calm"
       ],
       "id": "82169317",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「メモ」とペンとメモ帳を並べるワッフルケン"
       },
@@ -1031,10 +1209,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "82169318",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "「わかった！」と目を輝かせてうなずくワッフルケン"
@@ -1049,13 +1232,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "犬",
         "ワッフルケン",
         "わかった",
         "了解",
         "デカ文字"
-      ]
+      ],
+      "text_ja": "わかった！"
     },
     {
       "description": {
@@ -1066,6 +1253,10 @@
         "calm"
       ],
       "id": "82169319",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "半目のジト目で無言のまま見つめるワッフルケン"
       },
@@ -1099,6 +1290,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「いいと思います」と自分の顔の風船を持つワッフルケン"
       },
@@ -1127,7 +1321,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "82169321",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "「にこっ♪」と目を細めて満面の笑みのワッフルケン"
       },
@@ -1147,7 +1346,8 @@
         "笑顔",
         "にこっ",
         "嬉しい"
-      ]
+      ],
+      "text_ja": "にこっ♪"
     },
     {
       "description": {
@@ -1160,6 +1360,9 @@
       "intent": [
         "refuse",
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「残念ながら」と涙を浮かべて肩を落とすワッフルケン"
@@ -1191,6 +1394,9 @@
         "fear"
       ],
       "id": "82169323",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「ひょえ〜」と震えてショックを受けるワッフルケン"
       },
@@ -1222,6 +1428,10 @@
       "id": "82169324",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "頭に花を咲かせて大きな「？」を浮かべるワッフルケン"
@@ -1256,6 +1466,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「わかる！」と肉球マークを浮かべて共感するワッフルケン"
       },
@@ -1269,6 +1482,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "ワッフルケン",

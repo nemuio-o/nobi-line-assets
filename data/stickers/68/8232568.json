@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、同意・お祝い・返答などのやり取りに使えるくだけたネット・若者風表現のスタンプセット（全40種）。"
+    },
+    "tone": "slang"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,9 @@
       "id": "205100262",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "推し 惚れてまうやろ"
@@ -25,6 +39,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "推し",
         "惚れてまうやろ",
@@ -45,6 +62,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "推し しんどい"
       },
@@ -58,6 +79,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "推し",
         "しんどい",
@@ -78,6 +102,9 @@
       "intent": [
         "celebrate",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "推し 魅力のデパート"
@@ -112,6 +139,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "イッケメーン"
       },
@@ -145,6 +175,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "推し 美男ですね"
       },
@@ -158,6 +191,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "イケメン",
         "美男",
@@ -177,6 +213,10 @@
       "id": "205100267",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "控えめに言ってどストライク"
@@ -210,6 +250,10 @@
       "id": "205100268",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "推し 好きしかない"
@@ -245,6 +289,9 @@
         "encourage",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "全力で推せる"
       },
@@ -258,6 +305,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "全力で推せる",
         "推し",
@@ -278,6 +328,9 @@
       "intent": [
         "encourage",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "もっとやれ!! けしからんッ"
@@ -312,6 +365,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "推し 尊い…"
       },
@@ -345,6 +401,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "推し ドエロい"
       },
@@ -358,6 +417,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "推し",
         "興奮",
@@ -377,6 +439,9 @@
       "id": "205100273",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "おやおや これはこれは"
@@ -411,6 +476,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ギャアアアアア"
       },
@@ -444,6 +513,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "推し やっべぇぇ"
       },
@@ -476,6 +548,9 @@
       "id": "205100276",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "推し 好きすぎて辛い"
@@ -511,6 +586,9 @@
         "celebrate",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "推し 最高かよ"
       },
@@ -544,6 +622,11 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "ズッキ!! きゅんきゅん"
       },
@@ -573,9 +656,14 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "205100279",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "推し 愛しい"
@@ -590,13 +678,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "愛しい",
         "推し",
         "ハート",
         "尊い",
         "うさぎ"
-      ]
+      ],
+      "text_ja": "推し 愛しい"
     },
     {
       "description": {
@@ -609,6 +701,9 @@
       "id": "205100280",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "エモ〜い"
@@ -642,6 +737,9 @@
       "id": "205100281",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ああ好き ああ幸せ"
@@ -677,6 +775,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "サッ（お札を出す）"
       },
@@ -709,6 +811,10 @@
       "id": "205100283",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "払わせてください"
@@ -744,6 +850,10 @@
         "encourage",
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "推し 一生推す"
       },
@@ -778,6 +888,9 @@
         "question",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "可愛すぎじゃない？"
       },
@@ -811,6 +924,10 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "推し いっけぇぇぇ"
       },
@@ -824,6 +941,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "行け",
         "応援",
@@ -843,6 +963,9 @@
       "id": "205100287",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "どきどきです"
@@ -878,6 +1001,10 @@
         "celebrate",
         "encourage"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "推し 天才やな"
       },
@@ -911,6 +1038,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "推し 国宝級イケメン"
       },
@@ -924,6 +1054,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "国宝級イケメン",
         "イケメン",
@@ -943,6 +1076,9 @@
       "id": "205100290",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "推し不足して病んでる"
@@ -977,6 +1113,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "頭巾姿で鼻血（I♡推し）"
       },
@@ -990,6 +1129,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "推し",
         "鼻血",
@@ -1009,6 +1152,9 @@
       "id": "205100292",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "推し やだ…"
@@ -1044,6 +1190,10 @@
         "ok",
         "answer"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "推し 保存した"
       },
@@ -1077,6 +1227,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "推し あざと良い"
       },
@@ -1090,6 +1243,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "あざとい",
         "推し",
@@ -1111,6 +1267,9 @@
         "celebrate",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "推し 顔がいい"
       },
@@ -1124,6 +1283,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "顔がいい",
         "イケメン",
@@ -1143,6 +1305,9 @@
       "id": "205100296",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "推し 見ておるぞ"
@@ -1173,9 +1338,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "205100297",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "サイコーオブザイヤー"
@@ -1196,7 +1365,8 @@
         "表彰",
         "オタク",
         "うさぎ"
-      ]
+      ],
+      "text_ja": "サイコーオブザイヤー"
     },
     {
       "description": {
@@ -1209,6 +1379,9 @@
       "id": "205100298",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "惚れた"
@@ -1243,6 +1416,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "尊い（バラ）"
       },
@@ -1256,6 +1433,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "尊い",
         "バラ",
@@ -1272,10 +1452,15 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "205100300",
       "intent": [
         "agree",
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "すき"
@@ -1296,7 +1481,8 @@
         "ハート",
         "愛情",
         "うさぎ"
-      ]
+      ],
+      "text_ja": "すき"
     },
     {
       "description": {
@@ -1306,9 +1492,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "205100301",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "笑（www）"
@@ -1329,7 +1519,8 @@
         "草",
         "推し",
         "うさぎ"
-      ]
+      ],
+      "text_ja": "笑"
     }
   ],
   "license": "CC0-1.0",

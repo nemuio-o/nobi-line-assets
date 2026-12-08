@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "partner",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、お願い・慰め・気遣い・断りなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,10 @@
       "id": "240117454",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "ちゅーして"
@@ -45,6 +60,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "はぐして♡"
       },
@@ -78,6 +97,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "ぎゅーして"
       },
@@ -110,6 +133,10 @@
       "id": "240117457",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "会いたい"
@@ -145,6 +172,10 @@
         "request",
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "あっためて"
       },
@@ -177,6 +208,10 @@
       "id": "240117459",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "くっつきたい"
@@ -212,6 +247,10 @@
         "request",
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "充電させて"
       },
@@ -246,6 +285,10 @@
         "request",
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "いっしょにいたい"
       },
@@ -279,6 +322,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "おでんわしたい"
       },
@@ -292,6 +339,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "電話",
         "通話",
@@ -311,6 +361,11 @@
       "id": "240117463",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
       ],
       "name": {
         "ja": "声がききたい"
@@ -345,6 +400,11 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "テレビでんわしたいな"
       },
@@ -378,6 +438,11 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "電話つなげといて"
       },
@@ -391,6 +456,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "電話",
         "寝落ち通話",
@@ -410,6 +478,10 @@
       "id": "240117466",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "いちゃいちゃしたい"
@@ -444,6 +516,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "おでかけしたい"
       },
@@ -476,6 +552,10 @@
       "id": "240117468",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ドライブ行きたい"
@@ -510,6 +590,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "おとまりしたい"
       },
@@ -542,6 +626,10 @@
       "id": "240117470",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "旅行に行きたい"
@@ -576,6 +664,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "ごろごろしたいな"
       },
@@ -609,6 +701,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "会いに来て"
       },
@@ -637,9 +733,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "240117473",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "まってて"
@@ -660,7 +760,8 @@
         "犬",
         "待ち合わせ",
         "クマ"
-      ]
+      ],
+      "text_ja": "まってて"
     },
     {
       "description": {
@@ -673,6 +774,10 @@
       "id": "240117474",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "デザートかってきて"
@@ -707,6 +812,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ごはんたべたい"
       },
@@ -740,6 +849,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "お茶したい"
       },
@@ -772,6 +885,11 @@
       "id": "240117477",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
       ],
       "name": {
         "ja": "大事にされたい"
@@ -807,6 +925,11 @@
         "agree",
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "大事にしたい"
       },
@@ -820,6 +943,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "大事にしたい",
         "プレゼント",
@@ -839,6 +965,10 @@
       "id": "240117479",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "はなれたくない"
@@ -872,6 +1002,10 @@
       "id": "240117480",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "あまえたい"
@@ -907,6 +1041,10 @@
         "refuse",
         "request"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "帰りたくない"
       },
@@ -941,6 +1079,10 @@
         "refuse",
         "request"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "かえしたくない"
       },
@@ -974,6 +1116,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "愛してるって言われたい"
       },
@@ -1003,10 +1149,15 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "240117484",
       "intent": [
         "farewell",
         "request"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "夢でも会いたい"
@@ -1027,7 +1178,8 @@
         "会いたい",
         "恋人",
         "クマ"
-      ]
+      ],
+      "text_ja": "夢でも 会いたい"
     },
     {
       "description": {
@@ -1040,6 +1192,10 @@
       "id": "240117485",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "はやく会いたい"
@@ -1070,9 +1226,13 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "240117486",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "please"
@@ -1087,13 +1247,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "please",
         "お願い",
         "おねだり",
         "かわいい",
         "クマ"
-      ]
+      ],
+      "text_ja": "please"
     },
     {
       "description": {
@@ -1106,6 +1270,10 @@
       "id": "240117487",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "おねがい（しょんぼり）"
@@ -1140,6 +1308,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おねがい（両手上げ）"
       },
@@ -1153,6 +1324,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "お願い",
         "おねだり",
@@ -1172,6 +1346,11 @@
       "id": "240117489",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
       ],
       "name": {
         "ja": "おむかえ来て"
@@ -1205,6 +1384,9 @@
       "id": "240117490",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "いそいで!!"
@@ -1240,6 +1422,10 @@
         "request",
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "いやされたい"
       },
@@ -1272,6 +1458,11 @@
       "id": "240117492",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
       ],
       "name": {
         "ja": "愛を表現して"
@@ -1306,6 +1497,10 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "あやまりたい"
       },
@@ -1319,6 +1514,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "謝りたい",
         "ごめん",

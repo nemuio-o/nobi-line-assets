@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "family",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、返答・慰め・気遣い・別れ・おやすみなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +21,9 @@
       "id": "929975025",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "彗星「おはよう」"
@@ -24,6 +38,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "彗星",
         "おはよう",
@@ -39,9 +56,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "929975026",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "彗星「こんにちは」"
@@ -56,11 +77,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "彗星",
         "こんにちは",
         "挨拶"
-      ]
+      ],
+      "text_ja": "こんにちは"
     },
     {
       "description": {
@@ -70,9 +95,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "929975027",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "彗星「こんばんは」"
@@ -87,12 +116,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "彗星",
         "こんばんは",
         "挨拶",
         "夜"
-      ]
+      ],
+      "text_ja": "こんばんは"
     },
     {
       "description": {
@@ -104,6 +137,10 @@
       "id": "929975028",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "彗星「おやすみ」"
@@ -118,6 +155,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "彗星",
         "おやすみ",
@@ -136,6 +176,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "彗星「ありがとう」"
       },
@@ -149,6 +193,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "彗星",
         "ありがとう",
@@ -167,6 +214,10 @@
       "id": "929975030",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "彗星「どういたしまして」"
@@ -198,6 +249,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "彗星「よろしくね」"
       },
@@ -224,10 +279,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "929975032",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "彗星「了解です」"
@@ -242,11 +301,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "彗星",
         "了解です",
         "承諾"
-      ]
+      ],
+      "text_ja": "了解です"
     },
     {
       "description": {
@@ -255,10 +318,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "929975033",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "彗星「はい！」"
@@ -273,11 +340,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "彗星",
         "はい",
         "返事"
-      ]
+      ],
+      "text_ja": "はい！"
     },
     {
       "description": {
@@ -286,9 +357,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "929975034",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "彗星「いいね！」"
@@ -303,11 +378,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "彗星",
         "いいね",
         "賛成"
-      ]
+      ],
+      "text_ja": "いいね！"
     },
     {
       "description": {
@@ -320,6 +399,9 @@
       "id": "929975035",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "彗星「おつかれさま」"
@@ -334,6 +416,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "彗星",
         "おつかれさま",
@@ -347,9 +432,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "929975036",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "彗星「いってきます」"
@@ -364,11 +454,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "彗星",
         "いってきます",
         "外出"
-      ]
+      ],
+      "text_ja": "いってきます"
     },
     {
       "description": {
@@ -381,6 +475,9 @@
       "id": "929975037",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "彗星「いってらっしゃい」"
@@ -395,6 +492,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "彗星",
         "いってらっしゃい",
@@ -408,9 +508,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "929975038",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "彗星「ただいま」"
@@ -425,11 +529,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "彗星",
         "ただいま",
         "帰宅"
-      ]
+      ],
+      "text_ja": "ただいま"
     },
     {
       "description": {
@@ -439,9 +547,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "929975039",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "彗星「おかえり」"
@@ -460,7 +572,8 @@
         "彗星",
         "おかえり",
         "歓迎"
-      ]
+      ],
+      "text_ja": "おかえり"
     },
     {
       "description": {
@@ -469,9 +582,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "929975040",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "彗星「ごめんね」"
@@ -486,11 +603,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "彗星",
         "ごめんね",
         "謝罪"
-      ]
+      ],
+      "text_ja": "ごめんね"
     },
     {
       "description": {
@@ -500,10 +621,14 @@
         "calm",
         "sadness"
       ],
+      "has_text": true,
       "id": "929975041",
       "intent": [
         "question",
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "彗星「大丈夫？」"
@@ -518,11 +643,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "彗星",
         "大丈夫",
         "心配"
-      ]
+      ],
+      "text_ja": "大丈夫？"
     },
     {
       "description": {
@@ -532,10 +661,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "929975042",
       "intent": [
         "comfort",
         "answer"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "彗星「大丈夫だよ」"
@@ -550,11 +683,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "彗星",
         "大丈夫だよ",
         "安心"
-      ]
+      ],
+      "text_ja": "大丈夫だよ"
     },
     {
       "description": {
@@ -566,6 +703,9 @@
       "id": "929975043",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "彗星「無理しないで」"
@@ -597,6 +737,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "彗星「ゆっくり休んでね」"
       },
@@ -623,9 +766,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "929975045",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "彗星「お願いします」"
@@ -640,11 +787,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "彗星",
         "お願いします",
         "依頼"
-      ]
+      ],
+      "text_ja": "お願いします"
     },
     {
       "description": {
@@ -657,6 +808,9 @@
       "id": "929975046",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "彗星「ちょっと待って」"
@@ -688,6 +842,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "彗星「今向かってる」"
       },
@@ -701,6 +858,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "彗星",
         "向かってる",
@@ -718,6 +878,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "彗星「あとで連絡するね」"
       },
@@ -731,6 +895,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "彗星",
         "連絡",
@@ -749,6 +916,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "彗星「お待たせ」"
       },
@@ -762,6 +932,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "彗星",
         "お待たせ",
@@ -779,6 +952,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "彗星「おめでとう」"
       },
@@ -792,6 +968,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "彗星",
         "おめでとう",
@@ -805,9 +984,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "929975051",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "彗星「やったー！」"
@@ -822,11 +1005,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "彗星",
         "やったー",
         "喜び"
-      ]
+      ],
+      "text_ja": "やったー！"
     },
     {
       "description": {
@@ -835,7 +1022,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "929975052",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "彗星「うれしい」"
       },
@@ -849,11 +1040,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "彗星",
         "うれしい",
         "喜び"
-      ]
+      ],
+      "text_ja": "うれしい"
     },
     {
       "description": {
@@ -862,9 +1057,13 @@
       "emotion": [
         "gratitude"
       ],
+      "has_text": true,
       "id": "929975053",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "彗星「助かります」"
@@ -879,11 +1078,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "彗星",
         "助かります",
         "感謝"
-      ]
+      ],
+      "text_ja": "助かります"
     },
     {
       "description": {
@@ -892,9 +1096,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "929975054",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "彗星「応援してる」"
@@ -909,11 +1117,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "彗星",
         "応援",
         "エール"
-      ]
+      ],
+      "text_ja": "応援してる"
     },
     {
       "description": {
@@ -922,9 +1134,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "929975055",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "彗星「まかせて」"
@@ -939,11 +1155,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "彗星",
         "まかせて",
         "星"
-      ]
+      ],
+      "text_ja": "まかせて"
     },
     {
       "description": {
@@ -952,9 +1172,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "929975056",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "彗星「なるほど」"
@@ -969,11 +1193,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "彗星",
         "なるほど",
         "納得"
-      ]
+      ],
+      "text_ja": "なるほど"
     },
     {
       "description": {
@@ -983,6 +1211,9 @@
         "surprise"
       ],
       "id": "929975057",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "彗星「びっくり！」"
       },
@@ -996,6 +1227,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "彗星",
         "びっくり",
@@ -1009,7 +1243,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "929975058",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "彗星「しょんぼり」"
       },
@@ -1023,11 +1261,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "彗星",
         "しょんぼり",
         "落ち込む"
-      ]
+      ],
+      "text_ja": "しょんぼり"
     },
     {
       "description": {
@@ -1037,7 +1279,11 @@
         "sadness",
         "surprise"
       ],
+      "has_text": true,
       "id": "929975059",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "彗星「困ったな」"
       },
@@ -1055,7 +1301,8 @@
         "彗星",
         "困った",
         "悩み"
-      ]
+      ],
+      "text_ja": "困ったな"
     },
     {
       "description": {
@@ -1065,6 +1312,10 @@
         "calm"
       ],
       "id": "929975060",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "彗星「おなかすいた」"
       },
@@ -1078,6 +1329,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "彗星",
         "おなかすいた",
@@ -1096,6 +1350,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "彗星「いただきます」"
       },
@@ -1109,6 +1366,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "彗星",
         "いただきます",
@@ -1127,6 +1387,9 @@
         "farewell",
         "comfort"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "彗星「気をつけてね」"
       },
@@ -1140,6 +1403,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "彗星",
         "気をつけて",
@@ -1156,6 +1422,9 @@
       "id": "929975063",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "彗星「また明日」"
@@ -1183,9 +1452,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "929975064",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "彗星「またね」"
@@ -1204,7 +1477,8 @@
         "彗星",
         "またね",
         "バイバイ"
-      ]
+      ],
+      "text_ja": "またね"
     }
   ],
   "license": "CC0-1.0",

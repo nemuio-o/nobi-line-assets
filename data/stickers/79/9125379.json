@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、同意・あいさつ・了解・OKなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -7,10 +17,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "234184814",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "OKおっけーと文字を掲げるキャンプ鳥"
@@ -25,12 +39,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "鳥",
         "キャンプ",
         "OK",
         "帽子"
-      ]
+      ],
+      "text_ja": "O"
     },
     {
       "description": {
@@ -43,6 +61,10 @@
       "id": "234184815",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ありがとうございますとハートを抱えるキャンプ鳥"
@@ -57,6 +79,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "鳥",
         "キャンプ",
@@ -74,6 +100,9 @@
       "id": "234184816",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "おはようございますと鳥を手に挨拶するキャンプ鳥"
@@ -108,6 +137,9 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おやすみなさいとオレンジの寝袋で眠るキャンプ鳥"
       },
@@ -141,6 +173,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "了解ですと指差しするピンクシャツのキャンプ鳥"
       },
@@ -154,6 +189,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "鳥",
         "キャンプ",
@@ -173,6 +211,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "お願いしますと帽子に手を添えて礼するキャンプ鳥"
       },
@@ -186,6 +227,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "鳥",
         "キャンプ",
@@ -205,6 +249,9 @@
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "もちろんですと腕組みするキャンプ鳥"
@@ -238,6 +285,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "わーいと帽子を飛ばして喜ぶキャンプ鳥"
       },
@@ -268,6 +319,9 @@
       "id": "234184822",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "はーいと手を挙げる水色シャツのキャンプ鳥"
@@ -301,6 +355,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ごめん…と汗をかいて謝るキャンプ鳥"
       },
@@ -314,6 +371,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "鳥",
         "キャンプ",
@@ -333,6 +393,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "申し訳ないですと手を合わせて謝るキャンプ鳥"
       },
@@ -346,6 +409,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "鳥",
         "キャンプ",
@@ -363,6 +429,9 @@
       "id": "234184825",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "えーーっ！と黄色い衝撃の中で驚くキャンプ鳥"
@@ -396,6 +465,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "かんぱいと缶ビールを掲げるキャンプ鳥"
       },
@@ -425,6 +498,9 @@
         "tired"
       ],
       "id": "234184827",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "さむーっと腕を抱えて震えるキャンプ鳥"
       },
@@ -453,6 +529,9 @@
         "tired"
       ],
       "id": "234184828",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "あつ…と地面に伸びてバテるキャンプ鳥"
       },
@@ -482,6 +561,9 @@
         "joy"
       ],
       "id": "234184829",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "わくわくとリュックを背負って歩くキャンプ鳥"
       },
@@ -514,6 +596,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "出発！とリュックを背負って手を上げるキャンプ鳥"
       },
@@ -543,6 +628,10 @@
         "joy"
       ],
       "id": "234184831",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "探検と木の枝を杖にして歩くキャンプ鳥"
       },
@@ -571,7 +660,12 @@
         "sadness",
         "calm"
       ],
+      "has_text": false,
       "id": "234184832",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "黄色いレインコートを着て雨に打たれるキャンプ鳥"
       },
@@ -601,6 +695,10 @@
         "excitement"
       ],
       "id": "234184833",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "晴れ！と太陽になりきって輝くキャンプ鳥"
       },
@@ -632,6 +730,10 @@
       "id": "234184834",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "びみょう…と雲に囲まれて腕組みするキャンプ鳥"
@@ -665,6 +767,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "晴れますようにと虹と太陽に祈るてるてる坊主鳥"
       },
@@ -693,10 +799,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "234184836",
       "intent": [
         "farewell",
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "気をつけてね！と口に手を当てて叫ぶキャンプ鳥"
@@ -716,7 +826,8 @@
         "キャンプ",
         "気をつけて",
         "見送り"
-      ]
+      ],
+      "text_ja": "気をつけてね！"
     },
     {
       "description": {
@@ -725,9 +836,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": false,
       "id": "234184837",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "笑顔で両手を振るオレンジシャツのキャンプ鳥"
@@ -758,6 +873,10 @@
         "joy"
       ],
       "id": "234184838",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "買い物かごに野菜を詰めて準備するキャンプ鳥"
       },
@@ -787,6 +906,10 @@
         "joy"
       ],
       "id": "234184839",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "エプロン姿で包丁とまな板で料理するキャンプ鳥"
       },
@@ -816,6 +939,10 @@
         "sadness"
       ],
       "id": "234184840",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "お腹すいたとよだれを垂らして鳴らすキャンプ鳥"
       },
@@ -844,7 +971,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "234184841",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "BBQとグリルで肉や野菜を焼くキャンプ鳥"
       },
@@ -863,7 +994,8 @@
         "キャンプ",
         "BBQ",
         "バーベキュー"
-      ]
+      ],
+      "text_ja": "BBQ"
     },
     {
       "description": {
@@ -874,6 +1006,10 @@
         "calm"
       ],
       "id": "234184842",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "音符を浮かべてソフトクリームを食べるキャンプ鳥"
       },
@@ -887,6 +1023,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "鳥",
         "キャンプ",
@@ -902,7 +1041,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": false,
       "id": "234184843",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "焼いた魚とソーセージを串に刺して喜ぶキャンプ鳥"
       },
@@ -936,6 +1079,9 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "まかせて！と腰に手を当てて胸を張るキャンプ鳥"
       },
@@ -964,7 +1110,11 @@
         "surprise",
         "fear"
       ],
+      "has_text": true,
       "id": "234184845",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "蚊！と飛んでくる蚊に驚くキャンプ鳥"
       },
@@ -983,7 +1133,8 @@
         "蚊",
         "虫",
         "注意"
-      ]
+      ],
+      "text_ja": "蚊！"
     },
     {
       "description": {
@@ -993,7 +1144,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": false,
       "id": "234184846",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "オレンジ色のテントから顔を出して手を上げる鳥"
       },
@@ -1026,6 +1181,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "やっほーと崖の上から空へ向かって叫ぶキャンプ鳥"
       },
@@ -1055,6 +1214,10 @@
         "calm"
       ],
       "id": "234184848",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "自然！と森の中で両手を広げるキャンプ鳥"
       },
@@ -1082,7 +1245,12 @@
       "emotion": [
         "calm"
       ],
+      "has_text": false,
       "id": "234184849",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "満天の星空を見上げて佇むキャンプ鳥"
       },
@@ -1111,7 +1279,12 @@
         "calm",
         "joy"
       ],
+      "has_text": false,
       "id": "234184850",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "木々に囲まれた草むらで大の字で寝転ぶ鳥"
       },
@@ -1139,7 +1312,12 @@
       "emotion": [
         "calm"
       ],
+      "has_text": false,
       "id": "234184851",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "夜に焚き火の前で椅子に座ってくつろぐ鳥"
       },
@@ -1168,7 +1346,11 @@
         "calm",
         "joy"
       ],
+      "has_text": false,
       "id": "234184852",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "キャンプファイヤーの焚き火と顔のある炎"
       },
@@ -1197,7 +1379,11 @@
         "joy",
         "calm"
       ],
+      "has_text": false,
       "id": "234184853",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "スケートボードの横に立つ茶色いカワウソ仲間"
       },

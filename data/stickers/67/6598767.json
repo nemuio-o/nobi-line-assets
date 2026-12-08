@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、了解・OK・同意・返答などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,10 +19,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "152252558",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "手足を広げてYESと跳ねるシャム猫"
@@ -32,7 +47,8 @@
         "YES",
         "賛成",
         "了解"
-      ]
+      ],
+      "text_ja": "YES"
     },
     {
       "description": {
@@ -42,10 +58,14 @@
         "calm",
         "disgust"
       ],
+      "has_text": true,
       "id": "152252559",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "背中を向けて寝そべりNOを示すシャム猫"
@@ -66,7 +86,8 @@
         "NO",
         "拒否",
         "後ろ姿"
-      ]
+      ],
+      "text_ja": "NO"
     },
     {
       "description": {
@@ -76,6 +97,9 @@
         "calm"
       ],
       "id": "152252560",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "寝転がってお尻からぷっとするシャム猫"
       },
@@ -89,6 +113,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "シャム猫",
         "猫",
@@ -105,9 +132,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "152252561",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ポンポンを振って応援するシャム猫"
@@ -128,7 +159,8 @@
         "応援",
         "ポンポン",
         "頑張れ"
-      ]
+      ],
+      "text_ja": "がんばれー！"
     },
     {
       "description": {
@@ -138,7 +170,11 @@
         "calm",
         "disgust"
       ],
+      "has_text": true,
       "id": "152252562",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "片手を口元に当ててふーんと聞くシャム猫"
       },
@@ -158,7 +194,8 @@
         "ふーん",
         "相槌",
         "すまし顔"
-      ]
+      ],
+      "text_ja": "ふーん"
     },
     {
       "description": {
@@ -167,7 +204,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "152252563",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "片目だけ開けてちらみするシャム猫"
       },
@@ -187,7 +228,8 @@
         "ちらみ",
         "覗く",
         "様子見"
-      ]
+      ],
+      "text_ja": "ちらみ"
     },
     {
       "description": {
@@ -197,9 +239,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "152252564",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "湯気の立つお茶を差し出すシャム猫"
@@ -214,13 +261,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シャム猫",
         "猫",
         "お疲れ様",
         "お茶",
         "労い"
-      ]
+      ],
+      "text_ja": "おつかれさま"
     },
     {
       "description": {
@@ -230,6 +281,9 @@
         "calm"
       ],
       "id": "152252565",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "段ボール箱の陰から覗くシャム猫"
       },
@@ -260,6 +314,9 @@
         "fear"
       ],
       "id": "152252566",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "尻尾を逆立ててびっくりするシャム猫"
       },
@@ -288,9 +345,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "152252567",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "片手を挙げて深く共感するシャム猫"
@@ -311,7 +372,8 @@
         "それな",
         "共感",
         "同意"
-      ]
+      ],
+      "text_ja": "それな"
     },
     {
       "description": {
@@ -320,9 +382,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "152252568",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "がま口財布を持って買い物を尋ねるシャム猫"
@@ -343,7 +409,8 @@
         "買い物",
         "財布",
         "確認"
-      ]
+      ],
+      "text_ja": "何か買う？"
     },
     {
       "description": {
@@ -353,9 +420,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "152252569",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "勢いよく走り出して帰宅するシャム猫"
@@ -376,7 +447,8 @@
         "帰る",
         "帰宅",
         "ダッシュ"
-      ]
+      ],
+      "text_ja": "帰る！"
     },
     {
       "description": {
@@ -385,10 +457,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "152252570",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "茶色い猫の手と肉球で挙手する図"
@@ -409,7 +485,8 @@
         "肉球",
         "ハイ",
         "挙手"
-      ]
+      ],
+      "text_ja": "ハイ"
     },
     {
       "description": {
@@ -418,9 +495,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "152252571",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ごめん寝の姿勢で謝るシャム猫"
@@ -441,7 +522,8 @@
         "ごめんね",
         "ごめん寝",
         "謝罪"
-      ]
+      ],
+      "text_ja": "ごめんね"
     },
     {
       "description": {
@@ -451,9 +533,13 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "152252572",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "両手を口元に当てて可愛く頼むシャム猫"
@@ -468,13 +554,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シャム猫",
         "猫",
         "お願い",
         "お頼み",
         "上目遣い"
-      ]
+      ],
+      "text_ja": "おたのみ"
     },
     {
       "description": {
@@ -485,6 +575,10 @@
         "calm"
       ],
       "id": "152252573",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "頭にハートを浮かべて香箱座りするシャム猫"
       },
@@ -514,7 +608,11 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "152252574",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "仰向けになって無言で考え込むシャム猫"
       },
@@ -534,7 +632,8 @@
         "無言",
         "仰向け",
         "ゴロゴロ"
-      ]
+      ],
+      "text_ja": "…"
     },
     {
       "description": {
@@ -543,9 +642,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "152252575",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "赤いピンマークの下で到着を伝えるシャム猫"
@@ -566,7 +669,8 @@
         "到着",
         "着いた",
         "待ち合わせ"
-      ]
+      ],
+      "text_ja": "ついた！"
     },
     {
       "description": {
@@ -576,10 +680,15 @@
         "surprise",
         "tired"
       ],
+      "has_text": true,
       "id": "152252576",
       "intent": [
         "apology",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "布団の上で寝坊に気づいて呆然とするシャム猫"
@@ -600,7 +709,8 @@
         "寝坊",
         "起床",
         "布団"
-      ]
+      ],
+      "text_ja": "たいへん今おきました"
     },
     {
       "description": {
@@ -612,6 +722,9 @@
       "id": "152252577",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "頭に疑問符を浮かべて座るシャム猫"
@@ -642,7 +755,11 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "152252578",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "床にぺたんと伸びきって力尽きるシャム猫"
       },
@@ -662,7 +779,8 @@
         "もう無理",
         "ぐったり",
         "脱力"
-      ]
+      ],
+      "text_ja": "もうムリ"
     },
     {
       "description": {
@@ -673,6 +791,10 @@
         "joy"
       ],
       "id": "152252579",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "電球をピカッと光らせてひらめくシャム猫"
       },
@@ -702,9 +824,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "152252580",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "肉球柄の扇子を両手に持って祝うシャム猫"
@@ -725,7 +851,8 @@
         "祝",
         "お祝い",
         "扇子"
-      ]
+      ],
+      "text_ja": "祝"
     },
     {
       "description": {
@@ -735,9 +862,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "152252581",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "両手を広げて感謝を伝えるシャム猫"
@@ -752,13 +883,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シャム猫",
         "猫",
         "ありがとう",
         "感謝",
         "かわいい"
-      ]
+      ],
+      "text_ja": "ありがとー"
     },
     {
       "description": {
@@ -768,9 +903,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "152252582",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "お寿司を掲げて飛び上がるシャム猫"
@@ -791,7 +931,8 @@
         "寿司",
         "ご飯",
         "リクエスト"
-      ]
+      ],
+      "text_ja": "おすしがいい"
     },
     {
       "description": {
@@ -801,7 +942,12 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "152252583",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "頭の中で寿司を思い浮かべるシャム猫"
       },
@@ -821,7 +967,8 @@
         "寿司",
         "食べたい",
         "妄想"
-      ]
+      ],
+      "text_ja": "←すし"
     },
     {
       "description": {
@@ -831,9 +978,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "152252584",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "くるくる回りながらご飯に誘うシャム猫"
@@ -854,7 +1006,8 @@
         "ご飯",
         "誘い",
         "食事"
-      ]
+      ],
+      "text_ja": "ごはんいこー"
     },
     {
       "description": {
@@ -864,9 +1017,13 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "152252585",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "鼻ちょうちんを出して眠るシャム猫"
@@ -887,7 +1044,8 @@
         "眠い",
         "鼻ちょうちん",
         "おやすみ"
-      ]
+      ],
+      "text_ja": "ねなね"
     },
     {
       "description": {
@@ -897,7 +1055,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "152252586",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "スーツ姿で仕事終わりを喜ぶシャム猫"
       },
@@ -917,7 +1079,8 @@
         "仕事終わり",
         "退勤",
         "スーツ"
-      ]
+      ],
+      "text_ja": "しごおわ"
     },
     {
       "description": {
@@ -927,10 +1090,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "152252587",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "地面を這うように前へ進むシャム猫"
@@ -951,7 +1118,8 @@
         "今行く",
         "移動",
         "連絡"
-      ]
+      ],
+      "text_ja": "いま行く"
     },
     {
       "description": {
@@ -961,7 +1129,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "152252588",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "キラキラに囲まれ目を閉じて喜ぶシャム猫"
       },
@@ -975,13 +1147,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "シャム猫",
         "猫",
         "わーい",
         "喜び",
         "キラキラ"
-      ]
+      ],
+      "text_ja": "わーい"
     },
     {
       "description": {
@@ -991,9 +1167,13 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "152252589",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "白衣と額帯鏡で薬を差し出すお医者さんシャム猫"
@@ -1014,7 +1194,8 @@
         "お大事に",
         "医者",
         "薬"
-      ]
+      ],
+      "text_ja": "お大事に"
     },
     {
       "description": {
@@ -1024,7 +1205,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "152252590",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "目を輝かせて涙を流す尊いシャム猫"
       },
@@ -1044,7 +1230,8 @@
         "尊い",
         "感動",
         "涙"
-      ]
+      ],
+      "text_ja": "尊"
     },
     {
       "description": {
@@ -1054,10 +1241,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "152252591",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "敬礼ポーズでかしこまるシャム猫"
@@ -1072,13 +1263,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シャム猫",
         "猫",
         "かしこまりました",
         "了解",
         "敬礼"
-      ]
+      ],
+      "text_ja": "かしこま"
     },
     {
       "description": {
@@ -1087,7 +1282,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "152252592",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "背を向けてしょんぼり座るシャム猫"
       },
@@ -1107,7 +1306,8 @@
         "しょんぼり",
         "落ち込む",
         "後ろ姿"
-      ]
+      ],
+      "text_ja": "しゅん…"
     },
     {
       "description": {
@@ -1117,7 +1317,12 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "152252593",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "赤いボウルでカリカリを食べるシャム猫"
       },
@@ -1137,7 +1342,8 @@
         "ご飯",
         "食事",
         "先食べてる"
-      ]
+      ],
+      "text_ja": "先食べてる"
     },
     {
       "description": {
@@ -1147,6 +1353,9 @@
         "sadness"
       ],
       "id": "152252594",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "耳を伏せて大粒の涙を流すシャム猫"
       },
@@ -1176,7 +1385,11 @@
         "fear",
         "tired"
       ],
+      "has_text": true,
       "id": "152252595",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "赤いバッテリー残量を見て震えるシャム猫"
       },
@@ -1196,7 +1409,8 @@
         "充電切れ",
         "電池",
         "ピンチ"
-      ]
+      ],
+      "text_ja": "でんちが…"
     },
     {
       "description": {
@@ -1206,6 +1420,10 @@
         "calm"
       ],
       "id": "152252596",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "人の手の後ろからひょっこり覗くシャム猫"
       },
@@ -1219,6 +1437,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シャム猫",
         "猫",
@@ -1235,7 +1456,12 @@
         "excitement",
         "anger"
       ],
+      "has_text": true,
       "id": "152252597",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "高速で猫パンチを連打するシャム猫"
       },
@@ -1249,13 +1475,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "シャム猫",
         "猫",
         "猫パンチ",
         "連打",
         "ツッコミ"
-      ]
+      ],
+      "text_ja": "ババババババ"
     }
   ],
   "license": "CC0-1.0",

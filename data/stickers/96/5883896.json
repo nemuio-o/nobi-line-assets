@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、お願い・返答・別れ・おやすみなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -104,6 +115,9 @@
         "confusion"
       ],
       "id": "126671169",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "背中に山積みの荷物を減らしたいユルパカ"
       },
@@ -161,6 +175,9 @@
         "excitement"
       ],
       "id": "126671171",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "PCでランタンを見てほしいと願うユルパカ"
       },
@@ -188,6 +205,7 @@
       "emotion": [
         "love"
       ],
+      "has_text": true,
       "id": "126671172",
       "intent": [
         "request"
@@ -210,7 +228,8 @@
         "ほしい",
         "物欲",
         "お願い"
-      ]
+      ],
+      "text_ja": "ほしい"
     },
     {
       "description": {
@@ -313,6 +332,7 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "126671176",
       "intent": [
         "answer"
@@ -330,12 +350,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "キャンプ場",
         "混雑",
         "テント",
         "混んでる"
-      ]
+      ],
+      "text_ja": "混んでる"
     },
     {
       "description": {
@@ -344,6 +368,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "126671177",
       "intent": [
         "answer"
@@ -366,7 +391,8 @@
         "完ソロ",
         "ソロキャンプ",
         "テント"
-      ]
+      ],
+      "text_ja": "完ソロ"
     },
     {
       "description": {
@@ -405,6 +431,9 @@
         "tired"
       ],
       "id": "126671179",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "太陽の下であついと溶けるユルパカ"
       },
@@ -434,6 +463,9 @@
         "joy"
       ],
       "id": "126671180",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "スイカを食べてすずしいと喜ぶ2匹"
       },
@@ -521,6 +553,9 @@
         "joy"
       ],
       "id": "126671183",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "寝袋で星がキレイですと眺めるユルパカ"
       },
@@ -548,6 +583,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": false,
       "id": "126671184",
       "name": {
         "ja": "焚き火の前でくつろぐユルパカ"
@@ -578,6 +614,9 @@
         "calm"
       ],
       "id": "126671185",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "お湯を注いでCookingするユルパカ"
       },
@@ -636,6 +675,9 @@
         "excitement"
       ],
       "id": "126671187",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "ビールを飲んでぷはーと喜ぶユルパカ"
       },
@@ -664,6 +706,7 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "126671188",
       "name": {
         "ja": "お腹いっぱいでくつろぐユルパカ"
@@ -683,7 +726,8 @@
         "満腹",
         "くつろぎ",
         "休憩"
-      ]
+      ],
+      "text_ja": "ふぅ"
     },
     {
       "description": {
@@ -694,6 +738,9 @@
         "sadness"
       ],
       "id": "126671189",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "お腹がぐぅーと鳴るユルパカ"
       },
@@ -838,6 +885,9 @@
         "sadness"
       ],
       "id": "126671194",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "テントの中で雨を眺めるユルパカ"
       },
@@ -964,6 +1014,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "紙吹雪の中でほめてと両手を広げるユルパカ"
       },
@@ -1023,6 +1076,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "木にしがみついてかえりたくないのユルパカ"
       },
@@ -1051,6 +1107,7 @@
         "calm",
         "joy"
       ],
+      "has_text": false,
       "id": "126671201",
       "name": {
         "ja": "温泉に入ってほっとするユルパカ"
@@ -1079,7 +1136,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": false,
       "id": "126671202",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "葉っぱのハンモックでくつろぐユルパカ"
       },
@@ -1111,6 +1172,9 @@
       "intent": [
         "farewell",
         "answer"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "黄色い車で今からかえるのユルパカ"
@@ -1172,7 +1236,11 @@
         "love",
         "joy"
       ],
+      "has_text": false,
       "id": "126671205",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "目をハートにして喜ぶユルパカ"
       },
@@ -1186,6 +1254,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "アルパカ",
         "ハート",

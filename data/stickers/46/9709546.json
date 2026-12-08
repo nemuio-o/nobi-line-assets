@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、あいさつ・同意・返答などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,7 +19,11 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "253189806",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "げっぷをする緑の恐竜のケプッ"
       },
@@ -22,13 +37,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "恐竜",
         "けっぷ",
         "満足",
         "ゆるい",
         "水彩風"
-      ]
+      ],
+      "text_ja": "ケプッ"
     },
     {
       "description": {
@@ -38,6 +57,7 @@
         "surprise",
         "fear"
       ],
+      "has_text": true,
       "id": "253189807",
       "name": {
         "ja": "驚いて目を白黒させる恐竜のビクッ"
@@ -52,13 +72,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "恐竜",
         "驚き",
         "ビクッ",
         "びっくり",
         "ゆるい"
-      ]
+      ],
+      "text_ja": "ビクッ"
     },
     {
       "description": {
@@ -68,6 +92,7 @@
         "sadness",
         "surprise"
       ],
+      "has_text": true,
       "id": "253189808",
       "name": {
         "ja": "卵を割ってしまった恐竜のガシャーン"
@@ -82,13 +107,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "恐竜",
         "卵",
         "失敗",
         "ガシャーン",
         "ショック"
-      ]
+      ],
+      "text_ja": "ガシャーン"
     },
     {
       "description": {
@@ -111,6 +140,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "恐竜",
         "涙",
@@ -127,6 +159,9 @@
         "sadness"
       ],
       "id": "253189810",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "涙の海に沈んで泣く恐竜"
       },
@@ -140,6 +175,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "恐竜",
         "号泣",
@@ -156,9 +194,13 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "253189811",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "木の札を掲げる恐竜のごめんね"
@@ -179,7 +221,8 @@
         "謝罪",
         "プラカード",
         "ゆるい"
-      ]
+      ],
+      "text_ja": "ごめんね"
     },
     {
       "description": {
@@ -189,9 +232,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "253189812",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "太陽を見上げる恐竜のおはよー"
@@ -206,13 +253,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "恐竜",
         "おはよう",
         "朝",
         "太陽",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おはよー"
     },
     {
       "description": {
@@ -222,10 +273,14 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "253189813",
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "三日月の上で眠る恐竜のおやすみ"
@@ -246,7 +301,8 @@
         "三日月",
         "睡眠",
         "夜"
-      ]
+      ],
+      "text_ja": "おやすみ"
     },
     {
       "description": {
@@ -256,9 +312,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "253189814",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "カラフルな風船を持つ恐竜のかえる"
@@ -273,13 +333,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "恐竜",
         "帰る",
         "風船",
         "帰宅",
         "ゆるい"
-      ]
+      ],
+      "text_ja": "かえる"
     },
     {
       "description": {
@@ -288,9 +352,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "253189815",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "コーヒーカップに入る恐竜の休けい中"
@@ -311,7 +379,8 @@
         "コーヒー",
         "リラックス",
         "お茶"
-      ]
+      ],
+      "text_ja": "休けい中"
     },
     {
       "description": {
@@ -321,10 +390,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "253189816",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "マグカップを差し出す恐竜のおつかれ"
@@ -339,13 +412,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "恐竜",
         "お疲れ様",
         "コーヒー",
         "労い",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おつかれ"
     },
     {
       "description": {
@@ -355,6 +432,7 @@
         "anger",
         "excitement"
       ],
+      "has_text": true,
       "id": "253189817",
       "name": {
         "ja": "眉を寄せて吠える恐竜のガオー"
@@ -375,7 +453,8 @@
         "吠える",
         "気合",
         "ゆるい"
-      ]
+      ],
+      "text_ja": "ガオー"
     },
     {
       "description": {
@@ -385,6 +464,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "253189818",
       "intent": [
         "answer",
@@ -409,7 +489,8 @@
         "返事",
         "挙手",
         "了解"
-      ]
+      ],
+      "text_ja": "はーい"
     },
     {
       "description": {
@@ -419,6 +500,7 @@
         "disgust",
         "anger"
       ],
+      "has_text": true,
       "id": "253189819",
       "intent": [
         "refuse",
@@ -443,7 +525,8 @@
         "拒否",
         "イヤ",
         "断る"
-      ]
+      ],
+      "text_ja": "ヤダ"
     },
     {
       "description": {
@@ -452,6 +535,7 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "253189820",
       "name": {
         "ja": "顔を黒くして怒る恐竜のおこ!"
@@ -472,7 +556,8 @@
         "怒り",
         "不機嫌",
         "ゆるい"
-      ]
+      ],
+      "text_ja": "おこ!"
     },
     {
       "description": {
@@ -482,9 +567,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "253189821",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "音符を浮かべて喜ぶ恐竜のやったー!"
@@ -505,7 +594,8 @@
         "喜び",
         "音符",
         "笑顔"
-      ]
+      ],
+      "text_ja": "やったー!"
     },
     {
       "description": {
@@ -515,7 +605,11 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "253189822",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "よだれを垂らす恐竜のおなかすいた"
       },
@@ -535,7 +629,8 @@
         "空腹",
         "よだれ",
         "食事"
-      ]
+      ],
+      "text_ja": "おなかすいた"
     },
     {
       "description": {
@@ -563,6 +658,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "恐竜",
         "よろしく",
@@ -611,6 +710,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "253189825",
       "intent": [
         "farewell"
@@ -628,13 +728,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "恐竜",
         "またね",
         "卵",
         "バイバイ",
         "別れ"
-      ]
+      ],
+      "text_ja": "またね"
     },
     {
       "description": {
@@ -644,6 +748,7 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "253189826",
       "intent": [
         "apology"
@@ -667,7 +772,8 @@
         "失敗",
         "気まずい",
         "反省"
-      ]
+      ],
+      "text_ja": "やっちゃった…。"
     },
     {
       "description": {
@@ -677,6 +783,7 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "253189827",
       "intent": [
         "answer"
@@ -700,7 +807,8 @@
         "とぼける",
         "返事",
         "ゆるい"
-      ]
+      ],
+      "text_ja": "わかんなーい"
     },
     {
       "description": {
@@ -739,9 +847,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "253189829",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "青い本を読んで納得する恐竜のふむふむ"
@@ -762,7 +874,8 @@
         "読書",
         "納得",
         "勉強"
-      ]
+      ],
+      "text_ja": "ふむふむ"
     },
     {
       "description": {
@@ -772,6 +885,7 @@
         "sadness",
         "surprise"
       ],
+      "has_text": true,
       "id": "253189830",
       "name": {
         "ja": "縦線の影を落とす恐竜のガーン"
@@ -792,7 +906,8 @@
         "ショック",
         "落ち込む",
         "絶望"
-      ]
+      ],
+      "text_ja": "ガーン"
     },
     {
       "description": {
@@ -802,6 +917,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "253189831",
       "name": {
         "ja": "壁の陰から覗く恐竜のチラッ"
@@ -822,7 +938,8 @@
         "覗く",
         "壁",
         "様子見"
-      ]
+      ],
+      "text_ja": "チラッ"
     },
     {
       "description": {
@@ -846,6 +963,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "恐竜",
         "ご機嫌",
@@ -862,6 +982,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "253189833",
       "intent": [
         "ok",
@@ -880,13 +1001,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "恐竜",
         "OK",
         "了解",
         "返事",
         "ゆるい"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -896,6 +1021,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "253189834",
       "intent": [
         "agree",
@@ -920,7 +1046,8 @@
         "賛成",
         "ゆるい",
         "返事"
-      ]
+      ],
+      "text_ja": "いーね"
     },
     {
       "description": {
@@ -930,6 +1057,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "253189835",
       "intent": [
         "greeting"
@@ -953,7 +1081,8 @@
         "呼びかけ",
         "挨拶",
         "ゆるい"
-      ]
+      ],
+      "text_ja": "おーい"
     },
     {
       "description": {
@@ -963,6 +1092,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "253189836",
       "name": {
         "ja": "お腹が膨らんだ恐竜のおなかいっぱい"
@@ -983,7 +1113,8 @@
         "おなかいっぱい",
         "食事",
         "満足"
-      ]
+      ],
+      "text_ja": "おなかいっぱい"
     },
     {
       "description": {
@@ -993,9 +1124,13 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "253189837",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ハートを添えて頼む恐竜のお願い"
@@ -1010,13 +1145,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "恐竜",
         "お願い",
         "ハート",
         "依頼",
         "かわいい"
-      ]
+      ],
+      "text_ja": "お願い♥"
     },
     {
       "description": {
@@ -1026,6 +1165,7 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "253189838",
       "intent": [
         "greeting",
@@ -1044,13 +1184,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "恐竜",
         "ペコリ",
         "お辞儀",
         "挨拶",
         "礼儀"
-      ]
+      ],
+      "text_ja": "ペコリ"
     },
     {
       "description": {
@@ -1061,6 +1205,9 @@
         "joy"
       ],
       "id": "253189839",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "小さなハートを飛ばす恐竜"
       },
@@ -1074,6 +1221,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "恐竜",
         "ハート",
@@ -1090,6 +1240,7 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "253189840",
       "name": {
         "ja": "目を閉じてうとうとする恐竜のねむい"
@@ -1110,7 +1261,8 @@
         "睡眠",
         "うとうと",
         "疲れ"
-      ]
+      ],
+      "text_ja": "ねむい"
     },
     {
       "description": {
@@ -1150,6 +1302,9 @@
         "joy"
       ],
       "id": "253189842",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "アヒルのおもちゃと泡風呂に入る恐竜"
       },
@@ -1179,7 +1334,11 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "253189843",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "小さな犬のリードを引く恐竜のおさんぽ"
       },
@@ -1199,7 +1358,8 @@
         "犬",
         "お出かけ",
         "日常"
-      ]
+      ],
+      "text_ja": "おさんぽ"
     },
     {
       "description": {
@@ -1209,6 +1369,7 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "253189844",
       "intent": [
         "comfort"
@@ -1232,7 +1393,8 @@
         "スープ",
         "気遣い",
         "優しい"
-      ]
+      ],
+      "text_ja": "どーぞ"
     },
     {
       "description": {
@@ -1242,9 +1404,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "253189845",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "プレゼント箱から飛び出す恐竜のおめでとう"
@@ -1265,7 +1432,8 @@
         "お祝い",
         "プレゼント",
         "紙吹雪"
-      ]
+      ],
+      "text_ja": "おめでとう"
     }
   ],
   "license": "CC0-1.0",

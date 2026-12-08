@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、お願い・質問・同意などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +19,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "943258161",
       "name": {
         "ja": "青い太字の「全休」スタンプ"
@@ -27,7 +39,8 @@
         "大学",
         "休み",
         "文字"
-      ]
+      ],
+      "text_ja": "全休"
     },
     {
       "description": {
@@ -37,6 +50,7 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "943258162",
       "intent": [
         "refuse"
@@ -54,12 +68,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "1限",
         "無理",
         "大学",
         "朝"
-      ]
+      ],
+      "text_ja": "1限むり"
     },
     {
       "description": {
@@ -68,6 +86,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "943258163",
       "name": {
         "ja": "黒い太字の「2限から行く」スタンプ"
@@ -87,7 +106,8 @@
         "大学",
         "連絡",
         "授業"
-      ]
+      ],
+      "text_ja": "2限から行く"
     },
     {
       "description": {
@@ -97,6 +117,7 @@
         "fear",
         "calm"
       ],
+      "has_text": true,
       "id": "943258164",
       "intent": [
         "request"
@@ -119,7 +140,8 @@
         "お願い",
         "大学",
         "授業"
-      ]
+      ],
+      "text_ja": "代返たのむ"
     },
     {
       "description": {
@@ -129,6 +151,7 @@
         "calm",
         "fear"
       ],
+      "has_text": true,
       "id": "943258165",
       "intent": [
         "request"
@@ -151,7 +174,8 @@
         "お願い",
         "大学",
         "授業"
-      ]
+      ],
+      "text_ja": "出席とって"
     },
     {
       "description": {
@@ -160,6 +184,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "943258166",
       "intent": [
         "request"
@@ -177,12 +202,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ノート",
         "お願い",
         "勉強",
         "テスト"
-      ]
+      ],
+      "text_ja": "ノート見せて"
     },
     {
       "description": {
@@ -192,6 +221,7 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "943258167",
       "name": {
         "ja": "黒い太字の「レポート終わらん」スタンプ"
@@ -211,7 +241,8 @@
         "終わらない",
         "課題",
         "大学"
-      ]
+      ],
+      "text_ja": "レポート終わらん"
     },
     {
       "description": {
@@ -221,6 +252,7 @@
         "fear",
         "surprise"
       ],
+      "has_text": true,
       "id": "943258168",
       "name": {
         "ja": "オレンジの太字の「締切今日」スタンプ"
@@ -240,7 +272,8 @@
         "今日",
         "レポート",
         "課題"
-      ]
+      ],
+      "text_ja": "締切今日"
     },
     {
       "description": {
@@ -249,6 +282,7 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "943258169",
       "name": {
         "ja": "青い太字の「徹夜」スタンプ"
@@ -268,7 +302,8 @@
         "睡眠不足",
         "勉強",
         "レポート"
-      ]
+      ],
+      "text_ja": "徹夜"
     },
     {
       "description": {
@@ -278,6 +313,7 @@
         "fear",
         "sadness"
       ],
+      "has_text": true,
       "id": "943258170",
       "name": {
         "ja": "ピンクの太字の「単位やばい」スタンプ"
@@ -292,12 +328,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "単位",
         "やばい",
         "大学",
         "テスト"
-      ]
+      ],
+      "text_ja": "単位やばい"
     },
     {
       "description": {
@@ -307,6 +347,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "943258171",
       "intent": [
         "celebrate"
@@ -329,7 +370,8 @@
         "合格",
         "大学",
         "喜び"
-      ]
+      ],
+      "text_ja": "単位きた"
     },
     {
       "description": {
@@ -339,6 +381,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "943258172",
       "name": {
         "ja": "オレンジの太字の「休講きた」スタンプ"
@@ -358,7 +401,8 @@
         "授業",
         "大学",
         "喜び"
-      ]
+      ],
+      "text_ja": "休講きた"
     },
     {
       "description": {
@@ -368,6 +412,7 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "943258173",
       "intent": [
         "question"
@@ -390,7 +435,8 @@
         "質問",
         "テスト",
         "大学"
-      ]
+      ],
+      "text_ja": "テスト範囲は？"
     },
     {
       "description": {
@@ -400,6 +446,7 @@
         "calm",
         "fear"
       ],
+      "has_text": true,
       "id": "943258174",
       "intent": [
         "question"
@@ -417,12 +464,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "過去問",
         "テスト",
         "質問",
         "大学"
-      ]
+      ],
+      "text_ja": "過去問ある？"
     },
     {
       "description": {
@@ -432,6 +483,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "943258175",
       "intent": [
         "request"
@@ -454,7 +506,8 @@
         "食事",
         "誘い",
         "大学"
-      ]
+      ],
+      "text_ja": "学食行こ"
     },
     {
       "description": {
@@ -463,6 +516,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "943258176",
       "name": {
         "ja": "オレンジの太字の「図書館いる」スタンプ"
@@ -482,7 +536,8 @@
         "勉強",
         "居場所",
         "大学"
-      ]
+      ],
+      "text_ja": "図書館いる"
     },
     {
       "description": {
@@ -491,7 +546,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "943258177",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "青い太字の「空きコマ」スタンプ"
       },
@@ -510,7 +569,8 @@
         "大学",
         "時間",
         "暇"
-      ]
+      ],
+      "text_ja": "空きコマ"
     },
     {
       "description": {
@@ -520,6 +580,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "943258178",
       "name": {
         "ja": "ピンクの太字の「サークル行く」スタンプ"
@@ -534,12 +595,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "サークル",
         "大学",
         "予定",
         "連絡"
-      ]
+      ],
+      "text_ja": "サークル行く"
     },
     {
       "description": {
@@ -549,6 +614,7 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "943258179",
       "name": {
         "ja": "黒い太字の「バイトなう」スタンプ"
@@ -568,7 +634,8 @@
         "アルバイト",
         "仕事",
         "報告"
-      ]
+      ],
+      "text_ja": "バイトなう"
     },
     {
       "description": {
@@ -578,6 +645,7 @@
         "joy",
         "tired"
       ],
+      "has_text": true,
       "id": "943258180",
       "name": {
         "ja": "オレンジの太字の「バイト終わった」スタンプ"
@@ -592,12 +660,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "バイト",
         "終わり",
         "お疲れ様",
         "報告"
-      ]
+      ],
+      "text_ja": "バイト終わった"
     },
     {
       "description": {
@@ -607,6 +679,7 @@
         "fear",
         "calm"
       ],
+      "has_text": true,
       "id": "943258181",
       "intent": [
         "request"
@@ -629,7 +702,8 @@
         "バイト",
         "お願い",
         "相談"
-      ]
+      ],
+      "text_ja": "シフト代わって"
     },
     {
       "description": {
@@ -639,7 +713,11 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "943258182",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ピンクの太字の「金欠」スタンプ"
       },
@@ -653,12 +731,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "金欠",
         "お金",
         "ピンチ",
         "生活"
-      ]
+      ],
+      "text_ja": "金欠"
     },
     {
       "description": {
@@ -668,7 +750,12 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "943258183",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "黒い太字の「仕送りきた」スタンプ"
       },
@@ -687,7 +774,8 @@
         "お金",
         "一人暮らし",
         "喜び"
-      ]
+      ],
+      "text_ja": "仕送りきた"
     },
     {
       "description": {
@@ -696,7 +784,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "943258184",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "オレンジの太字の「一人暮らし」スタンプ"
       },
@@ -715,7 +807,8 @@
         "大学",
         "生活",
         "文字"
-      ]
+      ],
+      "text_ja": "一人暮らし"
     },
     {
       "description": {
@@ -725,6 +818,7 @@
         "surprise",
         "tired"
       ],
+      "has_text": true,
       "id": "943258185",
       "name": {
         "ja": "青い太字の「今起きた」スタンプ"
@@ -744,7 +838,8 @@
         "起床",
         "寝坊",
         "朝"
-      ]
+      ],
+      "text_ja": "今起きた"
     },
     {
       "description": {
@@ -754,6 +849,7 @@
         "fear",
         "surprise"
       ],
+      "has_text": true,
       "id": "943258186",
       "intent": [
         "apology"
@@ -771,12 +867,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "寝坊",
         "遅刻",
         "朝",
         "ピンチ"
-      ]
+      ],
+      "text_ja": "寝坊"
     },
     {
       "description": {
@@ -786,7 +886,11 @@
         "sadness",
         "surprise"
       ],
+      "has_text": true,
       "id": "943258187",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "黒い太字の「電車遅延」スタンプ"
       },
@@ -805,7 +909,8 @@
         "遅刻",
         "通学",
         "連絡"
-      ]
+      ],
+      "text_ja": "電車遅延"
     },
     {
       "description": {
@@ -815,6 +920,7 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "943258188",
       "intent": [
         "question"
@@ -837,7 +943,8 @@
         "質問",
         "大学",
         "場所"
-      ]
+      ],
+      "text_ja": "教室どこ？"
     },
     {
       "description": {
@@ -846,6 +953,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "943258189",
       "name": {
         "ja": "青い太字の「ゼミ」スタンプ"
@@ -865,7 +973,8 @@
         "大学",
         "研究",
         "授業"
-      ]
+      ],
+      "text_ja": "ゼミ"
     },
     {
       "description": {
@@ -875,7 +984,12 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "943258190",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ピンクの太字の「就活つらい」スタンプ"
       },
@@ -889,12 +1003,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "就活",
         "つらい",
         "大学生",
         "悩み"
-      ]
+      ],
+      "text_ja": "就活つらい"
     },
     {
       "description": {
@@ -903,6 +1021,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "943258191",
       "name": {
         "ja": "黒い太字の「インターン」スタンプ"
@@ -922,7 +1041,8 @@
         "就活",
         "大学",
         "予定"
-      ]
+      ],
+      "text_ja": "インターン"
     },
     {
       "description": {
@@ -932,6 +1052,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "943258192",
       "intent": [
         "question"
@@ -954,7 +1075,8 @@
         "誘い",
         "大学",
         "質問"
-      ]
+      ],
+      "text_ja": "飲み会行く？"
     },
     {
       "description": {
@@ -964,6 +1086,7 @@
         "excitement",
         "tired"
       ],
+      "has_text": true,
       "id": "943258193",
       "name": {
         "ja": "青い太字の「オール」スタンプ"
@@ -983,7 +1106,8 @@
         "徹夜",
         "飲み会",
         "遊び"
-      ]
+      ],
+      "text_ja": "オール"
     },
     {
       "description": {
@@ -993,6 +1117,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "943258194",
       "name": {
         "ja": "ピンクの太字の「帰省する」スタンプ"
@@ -1007,12 +1132,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "帰省",
         "実家",
         "休み",
         "連絡"
-      ]
+      ],
+      "text_ja": "帰省する"
     },
     {
       "description": {
@@ -1022,6 +1151,7 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "943258195",
       "intent": [
         "thanks"
@@ -1044,7 +1174,8 @@
         "感謝",
         "お礼",
         "文字"
-      ]
+      ],
+      "text_ja": "ありがと"
     },
     {
       "description": {
@@ -1054,6 +1185,7 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "943258196",
       "intent": [
         "apology"
@@ -1076,7 +1208,8 @@
         "謝罪",
         "お詫び",
         "文字"
-      ]
+      ],
+      "text_ja": "ごめん"
     },
     {
       "description": {
@@ -1086,6 +1219,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "943258197",
       "intent": [
         "agree"
@@ -1108,7 +1242,8 @@
         "了解",
         "返事",
         "文字"
-      ]
+      ],
+      "text_ja": "りょ"
     },
     {
       "description": {
@@ -1118,6 +1253,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "943258198",
       "intent": [
         "agree"
@@ -1135,12 +1271,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "それな",
         "共感",
         "同意",
         "文字"
-      ]
+      ],
+      "text_ja": "それな"
     },
     {
       "description": {
@@ -1149,6 +1289,7 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "943258199",
       "name": {
         "ja": "黒い太字の「まじか」スタンプ"
@@ -1168,7 +1309,8 @@
         "驚き",
         "反応",
         "文字"
-      ]
+      ],
+      "text_ja": "まじか"
     },
     {
       "description": {
@@ -1178,6 +1320,7 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "943258200",
       "intent": [
         "comfort"
@@ -1195,12 +1338,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おつ",
         "お疲れ様",
         "労い",
         "文字"
-      ]
+      ],
+      "text_ja": "おつ"
     }
   ],
   "license": "CC0-1.0",

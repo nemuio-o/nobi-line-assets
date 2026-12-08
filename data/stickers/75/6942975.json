@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、断り・同意・慰め・気遣いなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -13,6 +24,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "OK OK"
       },
@@ -26,6 +40,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "クジラ",
         "シルエット",
@@ -43,6 +60,9 @@
         "fear"
       ],
       "id": "163578919",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "どうしたらいいんだ！"
       },
@@ -56,6 +76,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "クジラ",
         "シルエット",
@@ -72,10 +95,14 @@
         "calm",
         "disgust"
       ],
+      "has_text": true,
       "id": "163578920",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "それはダメです"
@@ -90,13 +117,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "クジラ",
         "シルエット",
         "モノクロ",
         "ダメ",
         "拒否"
-      ]
+      ],
+      "text_ja": "それはダメです"
     },
     {
       "description": {
@@ -106,6 +137,9 @@
         "anger"
       ],
       "id": "163578921",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ナマいってくれんじゃん"
       },
@@ -119,6 +153,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "minimal"
+      ],
       "tags": [
         "クジラ",
         "シルエット",
@@ -135,9 +173,13 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "163578922",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "すみませんねえ"
@@ -158,7 +200,8 @@
         "シルエット",
         "すみません",
         "謝罪"
-      ]
+      ],
+      "text_ja": "すみませんねえ"
     },
     {
       "description": {
@@ -169,6 +212,9 @@
         "tired"
       ],
       "id": "163578923",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "むずかしいですね…"
       },
@@ -197,10 +243,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "163578924",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "了解"
@@ -215,13 +265,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "クジラ",
         "シルエット",
         "モノクロ",
         "了解",
         "承諾"
-      ]
+      ],
+      "text_ja": "了解"
     },
     {
       "description": {
@@ -236,6 +290,9 @@
         "refuse",
         "no"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "拒否"
       },
@@ -249,6 +306,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "クジラ",
         "シルエット",
@@ -266,6 +326,9 @@
         "fear"
       ],
       "id": "163578926",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "気が狂ったとおもった"
       },
@@ -279,6 +342,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "クジラ",
         "シルエット",
@@ -295,6 +361,9 @@
         "fear"
       ],
       "id": "163578927",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "こわい…"
       },
@@ -308,6 +377,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "クジラ",
         "シルエット",
@@ -323,9 +395,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "163578928",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ごめんね"
@@ -340,13 +416,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "クジラ",
         "シルエット",
         "モノクロ",
         "ごめんね",
         "謝罪"
-      ]
+      ],
+      "text_ja": "ごめんね"
     },
     {
       "description": {
@@ -356,10 +436,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "163578929",
       "intent": [
         "comfort",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "それでいいんだよ"
@@ -374,13 +459,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "クジラ",
         "シルエット",
         "モノクロ",
         "肯定",
         "慰め"
-      ]
+      ],
+      "text_ja": "それでいいんだよ"
     },
     {
       "description": {
@@ -390,7 +479,12 @@
         "love",
         "joy"
       ],
+      "has_text": false,
       "id": "163578930",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハートとクジラ"
       },
@@ -404,6 +498,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "クジラ",
         "シルエット",
@@ -424,6 +521,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "なにそれ"
       },
@@ -437,6 +537,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "クジラ",
         "群れ",
@@ -456,6 +559,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "なんでもねぇぜ"
       },
@@ -469,6 +575,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "クジラ",
         "シルエット",
@@ -489,6 +598,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "しずかにしたまえ"
       },
@@ -502,6 +614,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "クジラ",
         "シルエット",
@@ -519,6 +634,10 @@
         "disgust"
       ],
       "id": "163578934",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "めんどくせえ"
       },
@@ -532,6 +651,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "クジラ",
         "シルエット",
@@ -549,6 +671,9 @@
         "surprise"
       ],
       "id": "163578935",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "めちゃくちゃ"
       },
@@ -579,6 +704,9 @@
         "calm"
       ],
       "id": "163578936",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "こじれているみたいね"
       },
@@ -592,6 +720,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "クジラ",
         "シルエット",
@@ -608,10 +739,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "163578937",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "よろしくたのむよ"
@@ -626,13 +761,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "クジラ",
         "シルエット",
         "モノクロ",
         "よろしく",
         "挨拶"
-      ]
+      ],
+      "text_ja": "よろしくたのむよ"
     },
     {
       "description": {
@@ -641,7 +780,11 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "163578938",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "めずらしい"
       },
@@ -655,13 +798,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "クジラ",
         "シルエット",
         "モノクロ",
         "珍しい",
         "驚き"
-      ]
+      ],
+      "text_ja": "めずらしい"
     },
     {
       "description": {
@@ -673,6 +820,9 @@
       "id": "163578939",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "わからん"
@@ -687,6 +837,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "クジラ",
         "シルエット",
@@ -703,7 +856,12 @@
         "excitement",
         "sadness"
       ],
+      "has_text": true,
       "id": "163578940",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "青春をしたいぜ…"
       },
@@ -717,13 +875,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "クジラ",
         "シルエット",
         "モノクロ",
         "青春",
         "願望"
-      ]
+      ],
+      "text_ja": "青春をしたいぜ…"
     },
     {
       "description": {
@@ -733,9 +895,13 @@
         "confusion",
         "surprise"
       ],
+      "has_text": true,
       "id": "163578941",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "なんだ？なんだ？"
@@ -750,13 +916,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "クジラ",
         "シルエット",
         "モノクロ",
         "なんだ",
         "疑問"
-      ]
+      ],
+      "text_ja": "なんだ？ なんだ？"
     },
     {
       "description": {
@@ -766,10 +936,15 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "163578942",
       "intent": [
         "thanks",
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "おつかれさまでーす"
@@ -790,7 +965,8 @@
         "シルエット",
         "おつかれさま",
         "労い"
-      ]
+      ],
+      "text_ja": "おつかれさまでーす"
     },
     {
       "description": {
@@ -805,6 +981,9 @@
         "celebrate",
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "きみはよくやった"
       },
@@ -818,6 +997,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "クジラ",
         "シルエット",
@@ -835,6 +1017,9 @@
         "calm"
       ],
       "id": "163578944",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ヒマだ"
       },
@@ -848,6 +1033,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "クジラ",
         "シルエット",
@@ -864,6 +1052,9 @@
         "anger"
       ],
       "id": "163578945",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "キサマこの野郎"
       },
@@ -897,6 +1088,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ありがとうその一言だ"
       },
@@ -910,6 +1104,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "クジラ",
         "シルエット",
@@ -926,6 +1123,9 @@
         "sadness"
       ],
       "id": "163578947",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "傷ついた 傷ついたぞ"
       },
@@ -939,6 +1139,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "クジラ",
         "シルエット",
@@ -955,6 +1158,9 @@
         "surprise"
       ],
       "id": "163578948",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "!?"
       },
@@ -968,6 +1174,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "クジラ",
         "シルエット",
@@ -988,6 +1197,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "知らない方がいい"
       },
@@ -1001,6 +1213,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "クジラ",
         "シルエット",
@@ -1022,6 +1237,9 @@
         "refuse",
         "no"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "やだぁ"
       },
@@ -1035,6 +1253,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "クジラ",
         "シルエット",
@@ -1052,6 +1273,9 @@
         "joy"
       ],
       "id": "163578951",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "すき"
       },
@@ -1065,6 +1289,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "クジラ",
         "シルエット",
@@ -1080,9 +1307,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "163578952",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "まぁまぁおちついて"
@@ -1103,7 +1335,8 @@
         "シルエット",
         "落ち着いて",
         "なだめる"
-      ]
+      ],
+      "text_ja": "まぁまぁおちついて"
     },
     {
       "description": {
@@ -1113,6 +1346,9 @@
         "tired"
       ],
       "id": "163578953",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "だるい…やる気0"
       },
@@ -1126,6 +1362,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "クジラ",
         "シルエット",
@@ -1143,6 +1382,9 @@
         "excitement"
       ],
       "id": "163578954",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "やばいぜそれ！"
       },
@@ -1156,6 +1398,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "クジラ",
         "シルエット",
@@ -1172,7 +1417,11 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "163578955",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "返信はまだかな"
       },
@@ -1192,7 +1441,8 @@
         "シルエット",
         "返信待ち",
         "待機"
-      ]
+      ],
+      "text_ja": "返信はまだかな"
     },
     {
       "description": {
@@ -1204,6 +1454,9 @@
       "id": "163578956",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "お、喧嘩売ってんの？"
@@ -1218,6 +1471,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "クジラ",
         "シルエット",
@@ -1238,6 +1494,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "だまりなさい"
       },
@@ -1251,6 +1510,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "クジラ",
         "シルエット",

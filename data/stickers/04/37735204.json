@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "partner",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、お願い・質問・同意などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +21,9 @@
       "id": "925568857",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "木槌を掲げて有罪を言い渡す裁判官"
@@ -24,6 +38,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "裁判官",
         "有罪",
@@ -76,6 +93,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "人差し指を立てて異議ありと叫ぶ裁判官"
       },
@@ -89,6 +109,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "裁判官",
         "異議あり",
@@ -108,6 +131,9 @@
         "refuse",
         "no"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "真顔で異議を却下する裁判官"
       },
@@ -121,6 +147,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "裁判官",
         "却下",
@@ -140,6 +169,9 @@
       "intent": [
         "refuse",
         "no"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ジト目で言い訳を却下する裁判官"
@@ -238,6 +270,9 @@
         "question",
         "request"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "木槌を持って正直に答えろと迫る裁判官"
       },
@@ -251,6 +286,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "裁判官",
         "尋問",
@@ -266,6 +304,7 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "925568865",
       "intent": [
         "question",
@@ -289,7 +328,8 @@
         "聞き返し",
         "確認",
         "もう一度"
-      ]
+      ],
+      "text_ja": "もう一度言ってください"
     },
     {
       "description": {
@@ -302,6 +342,9 @@
       "id": "925568866",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "疑わしげに本当か尋ねる裁判官"
@@ -367,6 +410,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "書類の山を見せて証拠ありと笑う裁判官"
       },
@@ -399,6 +445,9 @@
       "intent": [
         "question",
         "agree"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "指を立てて約束を確認する裁判官"
@@ -463,6 +512,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "木槌を振って笑顔で開廷する裁判官"
       },
@@ -494,6 +546,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "書類を見ながら判決を言い渡す裁判官"
       },
@@ -524,6 +579,9 @@
       "id": "925568873",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "目を閉じて閉廷を告げる裁判官"
@@ -557,6 +615,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "笑顔で私を褒める刑を言い渡す裁判官"
       },
@@ -570,6 +631,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "裁判官",
         "褒めて",
@@ -589,6 +653,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "両手を広げてぎゅーの刑を命じる裁判官"
       },
@@ -602,6 +669,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "裁判官",
         "ハグ",
@@ -620,6 +690,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "口を尖らせてちゅーの刑を命じる裁判官"
       },
@@ -633,6 +707,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "裁判官",
         "キス",
@@ -651,6 +728,9 @@
       "id": "925568877",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ハートを飛ばし好きと言う刑を命じる裁判官"
@@ -712,6 +792,7 @@
         "love",
         "sadness"
       ],
+      "has_text": true,
       "id": "925568879",
       "intent": [
         "request"
@@ -734,7 +815,8 @@
         "かまって",
         "甘え",
         "寂しい"
-      ]
+      ],
+      "text_ja": "私にかまう刑に処す"
     },
     {
       "description": {
@@ -747,6 +829,10 @@
       "id": "925568880",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "ハートに囲まれ甘やかす刑を命じる裁判官"
@@ -761,6 +847,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "裁判官",
         "甘やかして",
@@ -812,6 +901,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "スマホと車でお迎えの刑を命じる裁判官"
       },
@@ -844,6 +936,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "アイスを持って買う刑を命じる裁判官"
       },
@@ -857,6 +953,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "裁判官",
         "アイス",
@@ -875,6 +974,10 @@
       "id": "925568884",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "ケーキを差し出しスイーツ献上の刑を命じる裁判官"
@@ -907,6 +1010,9 @@
       "id": "925568885",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "スプーンとオムライスでごはんおごりの刑を命じる裁判官"
@@ -985,6 +1091,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "裁判官",
         "皿洗い",
@@ -1036,6 +1145,9 @@
         "question",
         "request"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "時計とスマホで帰宅予定を聞く裁判官"
       },
@@ -1068,6 +1180,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "スマホの通知を見せて着いたら連絡を促す裁判官"
       },
@@ -1099,6 +1215,9 @@
       "id": "925568891",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ハートを浮かべて会いたいので出廷を求める裁判官"
@@ -1165,6 +1284,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "目を輝かせてかわいすぎ有罪を出す裁判官"
       },
@@ -1178,6 +1301,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "裁判官",
         "かわいい",
@@ -1198,6 +1325,9 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートの中で好きなので許す裁判官"
       },
@@ -1211,6 +1341,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "裁判官",
         "許す",
@@ -1230,6 +1363,9 @@
       "intent": [
         "agree",
         "comfort"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ハートを胸にハグで和解とする裁判官"
@@ -1262,6 +1398,11 @@
       "id": "925568896",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "木槌と指ハートでずっと仲良くする刑を命じる裁判官"

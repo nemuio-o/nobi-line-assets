@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "食べ物・グルメモチーフを中心に、お願い・謝罪・別れ・おやすみなどのやり取りに使えるユーモア・ノリの良い表現のスタンプセット（全40種）。"
+    },
+    "tone": "playful"
+  },
   "items": [
     {
       "description": {
@@ -9,6 +20,10 @@
         "excitement"
       ],
       "id": "244050846",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "両手を上げて「ヒャッホー」と喜ぶおにぎりくん"
       },
@@ -22,6 +37,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おにぎり",
         "ヒャッホー",
@@ -41,6 +59,9 @@
       "id": "244050847",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "手を振って「バーイ」と挨拶するたこちゃん"
@@ -75,6 +96,11 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "food",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "大きな海苔を布団にして「もう寝る」と潜るおにぎりくん"
       },
@@ -107,6 +133,9 @@
       "id": "244050849",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "たこちゃんを頭に乗せて「あそぼー」と誘うおにぎりくん"
@@ -151,6 +180,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "タコ",
         "お風呂",
@@ -170,6 +202,9 @@
       "id": "244050851",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "鮭の切り身を持って「ごはんたべた？」と聞くおにぎりくん"
@@ -203,6 +238,9 @@
       "id": "244050852",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "水色の「？」を浮かべてキョトンとするおにぎりくん"
@@ -247,6 +285,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "タコ",
         "天使",
@@ -263,10 +304,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "244050854",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "水色の「OK」の文字を掲げて応じるおにぎりくん"
@@ -281,13 +326,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おにぎり",
         "OK",
         "了解",
         "承諾",
         "かわいい"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -297,10 +346,14 @@
         "sadness",
         "confusion"
       ],
+      "has_text": true,
       "id": "244050855",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ピンクの「NG」の文字を掲げて断るおにぎりくん"
@@ -315,13 +368,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おにぎり",
         "NG",
         "ダメ",
         "拒否",
         "バツ"
-      ]
+      ],
+      "text_ja": "NG"
     },
     {
       "description": {
@@ -332,6 +389,9 @@
         "confusion"
       ],
       "id": "244050856",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "頭をかいて照れ笑いするおにぎりくん"
       },
@@ -365,6 +425,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "たこちゃんの頭をなでなでするおにぎりくん"
       },
@@ -395,6 +458,9 @@
         "sadness"
       ],
       "id": "244050858",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "体がぐにゃぐにゃになって「がびーん」とショックを受けるおにぎりくん"
       },
@@ -428,6 +494,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "ハチマキ姿でビールジョッキを掲げ「カンパーイ」するおにぎりくん"
       },
@@ -458,6 +527,10 @@
         "calm"
       ],
       "id": "244050860",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "太陽のように黄色く光り輝くおにぎりくん"
       },
@@ -471,6 +544,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "おにぎり",
         "太陽",
@@ -486,9 +562,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "244050861",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "深く頭を下げて「SORRY」と謝罪するおにぎりくん"
@@ -503,13 +583,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おにぎり",
         "ごめんなさい",
         "SORRY",
         "謝罪",
         "お辞儀"
-      ]
+      ],
+      "text_ja": "SORRY"
     },
     {
       "description": {
@@ -522,6 +606,9 @@
       "id": "244050862",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "斜めに勢いよく「飛んでいくよ」と駆けつけるおにぎりくん"
@@ -553,6 +640,9 @@
         "fear"
       ],
       "id": "244050863",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "フライパンの上で焼かれて「あつい…」と汗をかくたこちゃん"
       },
@@ -566,6 +656,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "タコ",
         "フライパン",
@@ -583,6 +676,10 @@
         "fear"
       ],
       "id": "244050864",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "ニット帽をかぶり黒い海苔に包まれて「さむい…」と震えるおにぎりくん"
       },
@@ -613,6 +710,10 @@
         "confusion"
       ],
       "id": "244050865",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "海苔をつけ忘れて「わすれた」と立ち尽くすおにぎりくん"
       },
@@ -626,6 +727,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "おにぎり",
         "わすれた",
@@ -645,6 +749,9 @@
       "id": "244050866",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ピラミッド型に積み重なって「あつまれー」と呼びかけるおにぎりたち"
@@ -675,6 +782,10 @@
         "sadness"
       ],
       "id": "244050867",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "海苔もないまま静かに涙を流して泣くおにぎりくん"
       },
@@ -688,6 +799,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "おにぎり",
         "泣く",
@@ -708,6 +822,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "クロワッサンの姿になって「まちがえた」と気づくおにぎりくん"
       },
@@ -721,6 +838,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "おにぎり",
         "まちがえた",
@@ -738,6 +858,9 @@
         "joy"
       ],
       "id": "244050869",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "緑の湯呑みでお茶を飲んでほっこりするおにぎりくん"
       },
@@ -751,6 +874,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おにぎり",
         "お茶",
@@ -768,6 +894,9 @@
         "surprise"
       ],
       "id": "244050870",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "ひっくり返ってぐるぐる目を回すおにぎりくん"
       },
@@ -781,6 +910,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "おにぎり",
         "目を回す",
@@ -798,6 +930,9 @@
         "confusion"
       ],
       "id": "244050871",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "細長い棒状のおにぎりになって真顔で立つおにぎりくん"
       },
@@ -811,6 +946,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "おにぎり",
         "細長い",
@@ -827,6 +965,7 @@
         "surprise",
         "sadness"
       ],
+      "has_text": true,
       "id": "244050872",
       "name": {
         "ja": "ぷくっと太って「でぶだな」とツッコまれるたこちゃん"
@@ -841,13 +980,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "タコ",
         "でぶ",
         "太った",
         "ダイエット",
         "シュール"
-      ]
+      ],
+      "text_ja": "でぶだな"
     },
     {
       "description": {
@@ -858,6 +1001,10 @@
         "sadness"
       ],
       "id": "244050873",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "色が抜けて線画だけになりガーンと固まるおにぎりくん"
       },
@@ -871,6 +1018,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "minimal"
+      ],
       "tags": [
         "おにぎり",
         "ガーン",
@@ -900,6 +1051,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "タコ",
         "トイレ",
@@ -919,6 +1073,10 @@
       "id": "244050875",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "緑の山と朝日を背に「山行こー！」と誘うおにぎりくん"
@@ -953,6 +1111,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "麦わら帽子と浮き輪で「海行こー！」と誘うたこちゃん"
       },
@@ -983,6 +1144,9 @@
         "sadness"
       ],
       "id": "244050877",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "ひっくり返って汗を流し「うごけない…」とバテるおにぎりくん"
       },
@@ -1012,6 +1176,9 @@
         "surprise"
       ],
       "id": "244050878",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "焼き網の上でこんがり焼かれて驚く焼きおにぎり"
       },
@@ -1025,6 +1192,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "おにぎり",
         "焼きおにぎり",
@@ -1041,6 +1211,9 @@
         "anger"
       ],
       "id": "244050879",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "目を赤く光らせて稲妻を放ち激怒するおにぎりくん"
       },
@@ -1071,6 +1244,10 @@
         "calm"
       ],
       "id": "244050880",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "バッテン印のマスクをして横になるおにぎりくん"
       },
@@ -1101,6 +1278,9 @@
         "confusion"
       ],
       "id": "244050881",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "緑のドアの陰から「ちらっ」と覗くおにぎりくん"
       },
@@ -1131,6 +1311,10 @@
         "joy"
       ],
       "id": "244050882",
+      "motif": [
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "目をハートにして赤いハートを飛ばすおにぎりくん"
       },
@@ -1161,6 +1345,9 @@
         "joy"
       ],
       "id": "244050883",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ヘッドホンを着けて音楽を聴くたこちゃん"
       },
@@ -1191,6 +1378,11 @@
         "calm"
       ],
       "id": "244050884",
+      "motif": [
+        "food",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "黄色い傘をさして雨の中を歩くおにぎりくん"
       },
@@ -1221,6 +1413,10 @@
         "confusion"
       ],
       "id": "244050885",
+      "motif": [
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "虫眼鏡を覗き込んでじっくり観察するおにぎりくん"
       },

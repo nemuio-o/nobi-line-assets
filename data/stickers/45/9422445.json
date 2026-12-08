@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、同意・慰め・気遣い・応援などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -7,9 +18,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "243469822",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "おはよは"
@@ -30,7 +45,8 @@
         "朝",
         "栗",
         "太陽"
-      ]
+      ],
+      "text_ja": "お"
     },
     {
       "description": {
@@ -40,6 +56,7 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "243469823",
       "intent": [
         "farewell"
@@ -63,7 +80,8 @@
         "敬礼",
         "外出",
         "ビシッ"
-      ]
+      ],
+      "text_ja": "いってきます"
     },
     {
       "description": {
@@ -107,6 +125,9 @@
         "excitement"
       ],
       "id": "243469825",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "しゃーっ"
       },
@@ -169,6 +190,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "243469827",
       "name": {
         "ja": "あむあむ甘栗"
@@ -189,7 +211,8 @@
         "食事",
         "もぐもぐ",
         "おやつ"
-      ]
+      ],
+      "text_ja": "甘栗"
     },
     {
       "description": {
@@ -198,6 +221,7 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "243469828",
       "name": {
         "ja": "ねみー"
@@ -218,7 +242,8 @@
         "ねみー",
         "栗",
         "うとうと"
-      ]
+      ],
+      "text_ja": "ねみー"
     },
     {
       "description": {
@@ -228,10 +253,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "243469829",
       "intent": [
         "comfort",
         "encourage"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ひとやすみわすれないでね"
@@ -252,7 +281,8 @@
         "休憩",
         "ひとやすみ",
         "気遣い"
-      ]
+      ],
+      "text_ja": "Coffee Time"
     },
     {
       "description": {
@@ -364,6 +394,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "Good Night..."
       },
@@ -393,6 +427,7 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "243469834",
       "intent": [
         "thanks"
@@ -416,7 +451,8 @@
         "感謝",
         "笑顔",
         "手挙げ"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -426,6 +462,7 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "243469835",
       "intent": [
         "thanks",
@@ -444,13 +481,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ハリネズミ",
         "お辞儀",
         "ぺこっ",
         "礼儀",
         "頭下げ"
-      ]
+      ],
+      "text_ja": "ぺこっ"
     },
     {
       "description": {
@@ -459,6 +500,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": false,
       "id": "243469836",
       "intent": [
         "ok",
@@ -494,6 +536,9 @@
         "joy"
       ],
       "id": "243469837",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートをぎゅっ"
       },
@@ -507,6 +552,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハリネズミ",
         "ハート",
@@ -556,6 +604,9 @@
         "calm"
       ],
       "id": "243469839",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ご機嫌ごろーん"
       },
@@ -585,6 +636,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "243469840",
       "name": {
         "ja": "爆笑"
@@ -605,7 +657,8 @@
         "大笑い",
         "机バンバン",
         "涙"
-      ]
+      ],
+      "text_ja": "爆笑"
     },
     {
       "description": {
@@ -673,7 +726,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": false,
       "id": "243469843",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "スマホ操作中"
       },
@@ -764,6 +821,9 @@
         "confusion"
       ],
       "id": "243469846",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "まじか"
       },
@@ -823,6 +883,7 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "243469848",
       "name": {
         "ja": "べちん"
@@ -843,7 +904,8 @@
         "倒れる",
         "うつぶせ",
         "疲労"
-      ]
+      ],
+      "text_ja": "べちん"
     },
     {
       "description": {
@@ -866,6 +928,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ハリネズミ",
         "泣く",
@@ -910,6 +975,7 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "243469851",
       "name": {
         "ja": "ジュル…"
@@ -924,13 +990,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ハリネズミ",
         "よだれ",
         "ジュル",
         "栗",
         "食べたい"
-      ]
+      ],
+      "text_ja": "ジュル…"
     },
     {
       "description": {
@@ -1070,6 +1140,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "おめでとーっ!!"
       },
@@ -1100,6 +1174,9 @@
         "sadness"
       ],
       "id": "243469857",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "発熱ー"
       },
@@ -1129,7 +1206,11 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "243469858",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "打ち合わせー"
       },
@@ -1149,7 +1230,8 @@
         "メガネ",
         "メモ帳",
         "仕事"
-      ]
+      ],
+      "text_ja": "MEMO"
     },
     {
       "description": {
@@ -1159,6 +1241,10 @@
         "tired"
       ],
       "id": "243469859",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "のみすぎたー"
       },

@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、謝罪・お祝い・否定・NGなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +19,9 @@
         "joy"
       ],
       "id": "11167",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "立って笑う"
       },
@@ -35,6 +49,10 @@
         "love"
       ],
       "id": "11168",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ハートの目で見つめる"
       },
@@ -48,6 +66,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "人物",
         "ハート",
@@ -62,6 +83,9 @@
         "tired"
       ],
       "id": "11169",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "眠そうな表情で立つ"
       },
@@ -90,6 +114,11 @@
         "excitement"
       ],
       "id": "11170",
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "音符と一緒に踊る"
       },
@@ -118,6 +147,9 @@
         "surprise"
       ],
       "id": "11171",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "疑問符を浮かべる"
       },
@@ -146,6 +178,9 @@
         "excitement"
       ],
       "id": "11172",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "飲み物を掲げて笑う"
       },
@@ -174,6 +209,9 @@
         "excitement"
       ],
       "id": "11173",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "勢いよく走る"
       },
@@ -201,6 +239,9 @@
         "confusion"
       ],
       "id": "11174",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "青い容器から顔を出す"
       },
@@ -229,6 +270,9 @@
         "excitement"
       ],
       "id": "11175",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "炎に包まれて怒る"
       },
@@ -256,6 +300,10 @@
         "anger"
       ],
       "id": "11176",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "怒りをあらわにする"
       },
@@ -283,6 +331,9 @@
         "surprise"
       ],
       "id": "11177",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "驚いて口を開ける"
       },
@@ -311,6 +362,9 @@
         "surprise"
       ],
       "id": "11178",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "青ざめて驚く"
       },
@@ -338,6 +392,9 @@
         "sadness"
       ],
       "id": "11179",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "涙を流して座る"
       },
@@ -365,6 +422,9 @@
         "sadness"
       ],
       "id": "11180",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "大泣きする"
       },
@@ -393,6 +453,9 @@
         "surprise"
       ],
       "id": "11181",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "笑いながら涙を流す"
       },
@@ -420,6 +483,9 @@
         "calm"
       ],
       "id": "11182",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "顔を隠して歩く"
       },
@@ -448,6 +514,9 @@
         "tired"
       ],
       "id": "11183",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "寒そうに震える"
       },
@@ -476,6 +545,9 @@
         "excitement"
       ],
       "id": "11184",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "大声で叫ぶ"
       },
@@ -504,6 +576,9 @@
         "calm"
       ],
       "id": "11185",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "横になって眠る"
       },
@@ -532,6 +607,10 @@
         "calm"
       ],
       "id": "11186",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "穏やかに笑う"
       },
@@ -560,6 +639,10 @@
         "excitement"
       ],
       "id": "11187",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "星に囲まれて喜ぶ"
       },
@@ -587,9 +670,13 @@
         "sadness",
         "confusion"
       ],
+      "has_text": true,
       "id": "11188",
       "intent": [
         "no"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "NOと示す"
@@ -608,7 +695,8 @@
         "人物",
         "NO",
         "困った表情"
-      ]
+      ],
+      "text_ja": "NO"
     },
     {
       "description": {
@@ -618,6 +706,9 @@
         "calm"
       ],
       "id": "11189",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "湯気の中で温まる"
       },
@@ -646,6 +737,10 @@
         "calm"
       ],
       "id": "11190",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "箱の中で音楽を聴く"
       },
@@ -674,6 +769,9 @@
         "calm"
       ],
       "id": "11191",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "物陰からのぞく"
       },
@@ -701,6 +799,9 @@
         "calm"
       ],
       "id": "11192",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "目を閉じて立つ"
       },
@@ -729,6 +830,9 @@
         "calm"
       ],
       "id": "11193",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "うつぶせで眠る"
       },
@@ -756,6 +860,9 @@
         "tired"
       ],
       "id": "11194",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "地面で眠りこける"
       },
@@ -784,6 +891,10 @@
         "joy"
       ],
       "id": "11195",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "二人で寄り添う"
       },
@@ -797,6 +908,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "二人",
         "ハート",
@@ -812,6 +926,9 @@
         "joy"
       ],
       "id": "11196",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "楽器を弾いて熱演する"
       },
@@ -840,6 +957,9 @@
         "excitement"
       ],
       "id": "11197",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "きらめいて笑う"
       },
@@ -867,6 +987,9 @@
         "surprise"
       ],
       "id": "11198",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "驚いて振り返る"
       },
@@ -898,6 +1021,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "飲み物で乾杯する"
       },
@@ -926,6 +1053,10 @@
         "tired"
       ],
       "id": "11200",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "パソコンの前で困る"
       },
@@ -957,6 +1088,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "THANK YOUと伝える"
       },
@@ -985,6 +1119,9 @@
         "excitement"
       ],
       "id": "11202",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "文字と一緒に笑う"
       },
@@ -998,6 +1135,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "人物",
         "笑顔",
@@ -1015,6 +1155,9 @@
       "id": "11203",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "Sorryと謝る"
@@ -1044,6 +1187,9 @@
         "surprise"
       ],
       "id": "11204",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "三人で並ぶ"
       },
@@ -1071,6 +1217,9 @@
         "anger"
       ],
       "id": "11205",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "にらみつける"
       },
@@ -1099,6 +1248,10 @@
         "joy"
       ],
       "id": "11206",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "バラと一緒に微笑む"
       },

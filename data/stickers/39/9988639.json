@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・返答・同意などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -9,6 +19,9 @@
         "calm"
       ],
       "id": "261930262",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぐた〜と溶けて寝そべるアザラシ「志村」"
       },
@@ -22,6 +35,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "アザラシ",
         "志村",
@@ -37,10 +53,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "261930263",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "OKと吹き出しを出すアザラシ「志村」"
@@ -60,7 +80,8 @@
         "志村",
         "OK",
         "承諾"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -75,6 +96,10 @@
         "greeting",
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "おつかれ〜とカバンを持って帰るアザラシ「志村」"
       },
@@ -88,6 +113,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "アザラシ",
         "志村",
@@ -105,6 +133,9 @@
       "id": "261930265",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "はいと顔を出して返事するアザラシ「志村」"
@@ -136,6 +167,9 @@
       "id": "261930266",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "はーいと舌を出して片手を挙げるアザラシ「志村」"
@@ -170,6 +204,9 @@
         "request",
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "よろしくおねがいしますとキラキラ頼む「志村」"
       },
@@ -183,6 +220,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "アザラシ",
         "志村",
@@ -198,10 +238,15 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "261930268",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "おつかれさまですと茶の湯呑みを持つ「志村」"
@@ -216,12 +261,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "アザラシ",
         "志村",
         "お疲れ様",
         "お茶"
-      ]
+      ],
+      "text_ja": "茶"
     },
     {
       "description": {
@@ -235,6 +284,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "りょうかいです！と手を広げるアザラシ「志村」"
@@ -267,6 +319,10 @@
       "id": "261930270",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "おはようございますと太陽の下で寝そべる「志村」"
@@ -301,6 +357,10 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "おやすみなさいと三日月の下で眠る「志村」"
       },
@@ -331,6 +391,9 @@
       "id": "261930272",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ばいばーいと黄色い文字で手を振る「志村」"
@@ -365,6 +428,9 @@
         "thanks",
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぺこり。と頭を下げるアザラシ「志村」"
       },
@@ -378,6 +444,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "アザラシ",
         "志村",
@@ -396,6 +465,9 @@
       "id": "261930274",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "こんにちはと傾いて挨拶するアザラシ「志村」"
@@ -429,6 +501,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "うれしい♪と仰向けでバタバタ喜ぶ「志村」"
       },
@@ -458,6 +534,9 @@
         "fear"
       ],
       "id": "261930276",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "うるうると涙目で震えるアザラシ「志村」"
       },
@@ -490,6 +569,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ではまた!!と勢いよく振り返るアザラシ「志村」"
       },
@@ -517,7 +599,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "261930278",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "音符を浮かべてご機嫌に踊るアザラシ「志村」"
       },
@@ -536,7 +623,8 @@
         "志村",
         "ダンス",
         "音符"
-      ]
+      ],
+      "text_ja": "志村"
     },
     {
       "description": {
@@ -546,7 +634,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "261930279",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "キラキラと片手を上げてキメるアザラシ「志村」"
       },
@@ -560,12 +652,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "アザラシ",
         "志村",
         "キラキラ",
         "得意げ"
-      ]
+      ],
+      "text_ja": "志村"
     },
     {
       "description": {
@@ -575,7 +671,11 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "261930280",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "……と吹き出しを出して黙るアザラシ「志村」"
       },
@@ -594,7 +694,8 @@
         "志村",
         "無言",
         "沈黙"
-      ]
+      ],
+      "text_ja": "……"
     },
     {
       "description": {
@@ -607,6 +708,10 @@
       "id": "261930281",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "移動中ですと風船で空を飛ぶアザラシ「志村」"
@@ -637,6 +742,10 @@
         "fear"
       ],
       "id": "261930282",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ギクッと汗をかいて驚くアザラシ「志村」"
       },
@@ -664,7 +773,11 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "261930283",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "湯気を出してぷんぷん怒るアザラシ「志村」"
       },
@@ -683,7 +796,8 @@
         "志村",
         "怒り",
         "ぷんぷん"
-      ]
+      ],
+      "text_ja": "志村"
     },
     {
       "description": {
@@ -695,6 +809,9 @@
       "id": "261930284",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "疑問符を3つ浮かべて首をかしげる「志村」"
@@ -724,9 +841,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "261930285",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "がんばりますと吹き出しで意気込む「志村」"
@@ -746,7 +867,8 @@
         "志村",
         "頑張ります",
         "吹き出し"
-      ]
+      ],
+      "text_ja": "がんばります"
     },
     {
       "description": {
@@ -756,9 +878,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "261930286",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "がんばってーと吹き出しで応援する「志村」"
@@ -778,7 +904,8 @@
         "志村",
         "応援",
         "頑張れ"
-      ]
+      ],
+      "text_ja": "がんばってー"
     },
     {
       "description": {
@@ -789,6 +916,10 @@
         "sadness"
       ],
       "id": "261930287",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "おなかへったと細くなって仰向けになる「志村」"
       },
@@ -817,7 +948,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "261930288",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "にやりと舌を出して企むアザラシ「志村」"
       },
@@ -831,12 +966,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "アザラシ",
         "志村",
         "にやり",
         "企み"
-      ]
+      ],
+      "text_ja": "にやり"
     },
     {
       "description": {
@@ -846,6 +985,9 @@
         "joy"
       ],
       "id": "261930289",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ふふふと口元を押さえて笑うアザラシ「志村」"
       },
@@ -874,7 +1016,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "261930290",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "HAHAと仰向けに大笑いするアザラシ「志村」"
       },
@@ -893,7 +1039,8 @@
         "志村",
         "爆笑",
         "笑い"
-      ]
+      ],
+      "text_ja": "HAHA"
     },
     {
       "description": {
@@ -903,6 +1050,9 @@
         "sadness"
       ],
       "id": "261930291",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ずーんと縦線を浴びて落ち込むアザラシ「志村」"
       },
@@ -931,10 +1081,14 @@
         "fear",
         "calm"
       ],
+      "has_text": true,
       "id": "261930292",
       "intent": [
         "question",
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "大丈夫？と口元に手を当てて心配する「志村」"
@@ -954,7 +1108,8 @@
         "志村",
         "大丈夫",
         "心配"
-      ]
+      ],
+      "text_ja": "大丈夫？"
     },
     {
       "description": {
@@ -968,6 +1123,9 @@
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "おまかせください!!と胸を張る「志村」"
@@ -1002,6 +1160,9 @@
         "answer",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "なんとかします…と汗をかいて踏ん張る「志村」"
       },
@@ -1031,6 +1192,9 @@
         "sadness"
       ],
       "id": "261930295",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ガビーンと黄色い衝撃で固まる「志村」"
       },
@@ -1062,6 +1226,9 @@
       "id": "261930296",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "あそぼーと手を振って誘うアザラシ「志村」"
@@ -1095,6 +1262,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おめでとう!!と頭に「祝」マークを出す「志村」"
       },
@@ -1126,6 +1296,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ありがとうと丸まってお辞儀する「志村」"
       },
@@ -1139,6 +1312,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "アザラシ",
         "志村",
@@ -1155,6 +1331,10 @@
         "joy"
       ],
       "id": "261930299",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "だいすきと目がハートになって転がる「志村」"
       },
@@ -1183,9 +1363,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "261930300",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "感謝と後光を浴びて震えるアザラシ「志村」"
@@ -1205,7 +1389,8 @@
         "志村",
         "感謝",
         "拝む"
-      ]
+      ],
+      "text_ja": "感謝"
     },
     {
       "description": {
@@ -1216,6 +1401,9 @@
         "tired"
       ],
       "id": "261930301",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ごろごろと床を転がり回るアザラシ「志村」"
       },

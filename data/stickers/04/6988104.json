@@ -1,4 +1,16 @@
 {
+  "context": {
+    "audience": [
+      "partner",
+      "family",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、あいさつ・お願い・同意などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -7,9 +19,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "165026996",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "こんにちはと挨拶する赤いリボンの女の子"
@@ -30,7 +47,8 @@
         "こんにちは",
         "赤いリボン",
         "笑顔"
-      ]
+      ],
+      "text_ja": "こんにちは"
     },
     {
       "description": {
@@ -43,6 +61,10 @@
       "id": "165026998",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "今大丈夫と尋ねる眼鏡の女の子"
@@ -73,9 +95,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "165027000",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "木陰からぴょこと顔を出す白ウサギ"
@@ -90,13 +118,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ウサギ",
         "ぴょこ",
         "覗く",
         "かわいい",
         "動物"
-      ]
+      ],
+      "text_ja": "ぴょこ"
     },
     {
       "description": {
@@ -110,6 +142,11 @@
       "intent": [
         "comfort",
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "food"
       ],
       "name": {
         "ja": "お茶を差し出しお疲れさまと労う女の子"
@@ -145,6 +182,10 @@
         "request",
         "greeting"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "よろしくお願いしますとお願いする女の子"
       },
@@ -158,6 +199,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "女の子",
         "お願いします",
@@ -178,6 +222,10 @@
       "intent": [
         "question",
         "request"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "受話器を持ち電話OKか尋ねる女の子"
@@ -212,6 +260,11 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "白ウサギを抱いてあのねと話しかける女の子"
       },
@@ -243,6 +296,10 @@
       "id": "165027010",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "キノコの下で謝る二匹のウサギ"
@@ -276,6 +333,11 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "本を読みながらうんうんと頷く女の子"
       },
@@ -304,7 +366,12 @@
       "emotion": [
         "love"
       ],
+      "has_text": true,
       "id": "165027014",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "目を閉じてCHUとする女の子"
       },
@@ -324,7 +391,8 @@
         "CHU",
         "ハート",
         "赤いリボン"
-      ]
+      ],
+      "text_ja": "CHU"
     },
     {
       "description": {
@@ -334,7 +402,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "165027016",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "大好きのハートを差し出す女の子"
       },
@@ -348,13 +421,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "大好き",
         "ハート",
         "ウインク",
         "告白"
-      ]
+      ],
+      "text_ja": "大好き"
     },
     {
       "description": {
@@ -365,6 +442,11 @@
         "sadness"
       ],
       "id": "165027017",
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "花を持ってあいたいなーと思う女の子"
       },
@@ -394,6 +476,10 @@
         "sadness"
       ],
       "id": "165027018",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "さみしいなとうつむく眼鏡の女の子"
       },
@@ -427,6 +513,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "かまってと両手を広げる女の子"
       },
@@ -457,6 +547,11 @@
         "joy"
       ],
       "id": "165027020",
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ハートの中で仲良く見つめ合う二匹のウサギ"
       },
@@ -470,6 +565,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ウサギ",
         "仲良し",
@@ -489,6 +587,10 @@
       "id": "165027021",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "うるんだ瞳で上目遣いする女の子"
@@ -518,9 +620,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "165027022",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "久しぶりと手を振る眼鏡の女の子"
@@ -541,7 +648,8 @@
         "手を振る",
         "挨拶",
         "眼鏡"
-      ]
+      ],
+      "text_ja": "久しぶり"
     },
     {
       "description": {
@@ -551,7 +659,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "165027023",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "二人でハートを作るLOVEスタンプ"
       },
@@ -571,7 +684,8 @@
         "LOVE",
         "ハート",
         "仲良し"
-      ]
+      ],
+      "text_ja": "LOVE"
     },
     {
       "description": {
@@ -581,6 +695,11 @@
         "sadness"
       ],
       "id": "165027024",
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "しゅんと落ち込む女の子と茶ウサギ"
       },
@@ -613,6 +732,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "はてなを浮かべて首を傾げる女の子"
       },
@@ -642,6 +765,10 @@
         "surprise"
       ],
       "id": "165027026",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "口元に手を当てて驚く眼鏡の女の子"
       },
@@ -671,7 +798,13 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "165027027",
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "白ウサギをGYUと抱きしめる女の子"
       },
@@ -691,7 +824,8 @@
         "ハグ",
         "ぎゅー",
         "ハート"
-      ]
+      ],
+      "text_ja": "GYU"
     },
     {
       "description": {
@@ -701,6 +835,9 @@
         "surprise"
       ],
       "id": "165027028",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "びっくりして向き合う二匹のウサギ"
       },
@@ -729,9 +866,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "165027029",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "またねと手を振る女の子とウサギたち"
@@ -752,7 +895,8 @@
         "またね",
         "別れ",
         "手を振る"
-      ]
+      ],
+      "text_ja": "またね！"
     },
     {
       "description": {
@@ -762,7 +906,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "165027030",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "両手で頬を包んで照れる眼鏡の女の子"
       },
@@ -776,13 +925,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "照れる",
         "恥ずかしい",
         "眼鏡",
         "ピンク"
-      ]
+      ],
+      "text_ja": "照。"
     },
     {
       "description": {
@@ -795,6 +948,10 @@
       "id": "165027031",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "ありがとうと伝え合う二人の女の子"
@@ -829,6 +986,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "両手を広げておかえりと迎える女の子"
       },
@@ -857,11 +1018,17 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "165027033",
       "intent": [
         "agree",
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "YESの看板を掲げる二匹のウサギ"
@@ -882,7 +1049,8 @@
         "賛成",
         "看板",
         "ハート"
-      ]
+      ],
+      "text_ja": "YES"
     },
     {
       "description": {
@@ -892,11 +1060,16 @@
         "sadness",
         "confusion"
       ],
+      "has_text": true,
       "id": "165027034",
       "intent": [
         "refuse",
         "no",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "NOの看板を掲げる二匹のウサギ"
@@ -917,7 +1090,8 @@
         "拒否",
         "看板",
         "雨"
-      ]
+      ],
+      "text_ja": "NO"
     },
     {
       "description": {
@@ -927,9 +1101,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "165027035",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
       ],
       "name": {
         "ja": "いってらっしゃいと見送る女の子と茶ウサギ"
@@ -950,7 +1130,8 @@
         "いってらっしゃい",
         "見送り",
         "手を振る"
-      ]
+      ],
+      "text_ja": "いってらっしゃい"
     },
     {
       "description": {
@@ -959,10 +1140,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "165027036",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "敬礼して了解と答える女の子"
@@ -983,7 +1169,8 @@
         "敬礼",
         "赤いリボン",
         "返事"
-      ]
+      ],
+      "text_ja": "了解"
     },
     {
       "description": {
@@ -993,7 +1180,13 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "165027037",
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "切り株に座って待ってますと伝える女の子"
       },
@@ -1013,7 +1206,8 @@
         "待ち合わせ",
         "待ってます",
         "切り株"
-      ]
+      ],
+      "text_ja": "待ってます♥"
     },
     {
       "description": {
@@ -1025,6 +1219,9 @@
       "id": "165027038",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "カーテンから顔を出しておはよーと言う女の子"
@@ -1039,6 +1236,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "おはよう",
@@ -1059,6 +1259,10 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "両手を握ってがんばってと応援する女の子"
       },
@@ -1072,6 +1276,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "女の子",
         "応援",
@@ -1092,6 +1299,11 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "布団で眠そうにおやすみと言う女の子"
       },
@@ -1105,6 +1317,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "おやすみ",
@@ -1122,6 +1337,11 @@
         "excitement"
       ],
       "id": "165027041",
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ウサギたちとうれしいとバンザイする女の子"
       },
@@ -1152,6 +1372,10 @@
         "excitement"
       ],
       "id": "165027042",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "胸に手を当ててどきどきする眼鏡の女の子"
       },
@@ -1165,6 +1389,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "どきどき",
@@ -1182,6 +1409,10 @@
         "excitement"
       ],
       "id": "165027043",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "頬杖をついて楽しみと微笑む女の子"
       },
@@ -1211,6 +1442,11 @@
         "sadness"
       ],
       "id": "165027044",
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "茶ウサギを抱いてくすんと泣く女の子"
       },
@@ -1240,6 +1476,10 @@
         "joy"
       ],
       "id": "165027045",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "口元に手を当ててくすくす笑う女の子"
       },

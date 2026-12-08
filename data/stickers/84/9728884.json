@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "関西弁",
+    "summary": {
+      "ja": "人物キャラクターを中心に、あいさつ・同意・別れ・おやすみなどのやり取りに使える丁寧な表現（関西弁）のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -13,6 +23,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ウインクして敬礼し「了解しました」と応じる女の子"
       },
@@ -26,6 +40,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "ベレー帽",
@@ -45,6 +62,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "目を閉じてガッツポーズし「おっけー」と喜ぶ女の子"
@@ -80,6 +100,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "敬礼して「がってん承知のすけ」と引き受ける女の子"
       },
@@ -93,6 +116,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "女の子",
         "ベレー帽",
@@ -114,6 +140,9 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ぺこりとお辞儀して「よろしくお願いします」と挨拶する女の子"
       },
@@ -127,6 +156,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "女の子",
         "ベレー帽",
@@ -143,9 +175,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "253718586",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "ハートを浮かべて「ありがとうございます」と感謝する女の子"
@@ -160,13 +197,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "女の子",
         "ベレー帽",
         "ありがとうございます",
         "感謝",
         "敬語"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -181,6 +222,10 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "赤いりんごを抱えて「お疲れ様です」と労う女の子"
       },
@@ -194,6 +239,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "女の子",
         "ベレー帽",
@@ -214,6 +262,10 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "口元に手を添えて「頑張ってね」と応援する女の子"
       },
@@ -227,6 +279,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "ベレー帽",
@@ -247,6 +302,10 @@
       "intent": [
         "encourage",
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "リンゴの中からフクロウと「今日も元気にがんばろー」と叫ぶ女の子"
@@ -281,6 +340,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "輝く太陽の横で「おはよう」と手を振る女の子"
       },
@@ -312,6 +375,9 @@
       "id": "253718591",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "両手を上げて「こんにちは！」と笑顔で挨拶する女の子"
@@ -345,6 +411,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "満月の夜に枝に止まる2羽のフクロウ「こんばんは」スタンプ"
       },
@@ -374,10 +443,15 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "253718593",
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "フクロウの目覚まし時計の横で「おやすみ」と手を振る女の子"
@@ -398,7 +472,8 @@
         "フクロウ",
         "おやすみ",
         "就寝"
-      ]
+      ],
+      "text_ja": "おやすみ"
     },
     {
       "description": {
@@ -410,6 +485,11 @@
       "id": "253718594",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "リンゴの木のブランコに乗って「あそぼっ」と誘う女の子"
@@ -441,6 +521,10 @@
         "excitement"
       ],
       "id": "253718595",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "ブランコを大きくこいで「ルンッ」と楽しむ女の子"
       },
@@ -475,6 +559,10 @@
         "greeting",
         "farewell"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ハートを浮かべて「ごきげんよう」と微笑む女の子"
       },
@@ -488,6 +576,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "ベレー帽",
@@ -507,6 +598,10 @@
       "id": "253718597",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "手を振りながら「またね ばいばい」と別れる女の子"
@@ -541,6 +636,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "花に囲まれウインクして「グッッ」と親指を立てる女の子"
       },
@@ -574,6 +673,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "キラキラの中で「やったね」とガッツポーズする女の子"
       },
@@ -587,6 +690,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "女の子",
         "ベレー帽",
@@ -603,9 +709,14 @@
         "joy",
         "surprise"
       ],
+      "has_text": true,
       "id": "253718600",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "感動の涙を浮かべて「なんとすばらしい」と称える女の子"
@@ -626,7 +737,8 @@
         "すばらしい",
         "感動",
         "涙"
-      ]
+      ],
+      "text_ja": "なんとすばらしい"
     },
     {
       "description": {
@@ -637,6 +749,10 @@
         "excitement"
       ],
       "id": "253718601",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "両手を上げて「ウイィ〜」と飛び跳ねる女の子"
       },
@@ -667,6 +783,10 @@
         "love"
       ],
       "id": "253718602",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ハートに包まれて「わーい」と口元に手を当て喜ぶ女の子"
       },
@@ -697,6 +817,10 @@
         "joy"
       ],
       "id": "253718603",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "目をハートにして「ほほっ」とうっとりする女の子"
       },
@@ -710,6 +834,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "ベレー帽",
@@ -726,6 +853,11 @@
         "joy"
       ],
       "id": "253718604",
+      "motif": [
+        "human",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "舌を出してウインクし「てへっ」と照れ笑いする女の子"
       },
@@ -756,6 +888,10 @@
         "excitement"
       ],
       "id": "253718605",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "星を散らして「キャハッ」と体をよじって笑う女の子"
       },
@@ -769,6 +905,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "女の子",
         "ベレー帽",
@@ -785,6 +924,9 @@
         "confusion"
       ],
       "id": "253718606",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "風船を手に指を口に当て「えっと…」と考え込む女の子"
       },
@@ -814,6 +956,9 @@
         "joy"
       ],
       "id": "253718607",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "悪巧みするように「しめしめっ」とほくそ笑む女の子"
       },
@@ -827,6 +972,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "女の子",
         "ベレー帽",
@@ -846,6 +994,9 @@
       "id": "253718608",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "舌を出して「やっちゃった」と苦笑いする女の子"
@@ -881,6 +1032,9 @@
         "answer",
         "refuse"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "両手を広げてすっとぼけ「知らんがな」と返す女の子"
       },
@@ -894,6 +1048,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "女の子",
         "ベレー帽",
@@ -910,6 +1067,9 @@
         "surprise"
       ],
       "id": "253718610",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "両手を広げて「おっと…」と目を見開いて驚く女の子"
       },
@@ -942,6 +1102,9 @@
       "id": "253718611",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "汗を飛ばして「ごみぇ〜ん」と手を合わせて謝る女の子"
@@ -976,6 +1139,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "汗をかきながら「遅刻する〜」と全力で走る女の子"
       },
@@ -1006,6 +1172,9 @@
         "confusion"
       ],
       "id": "253718613",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ドアの陰から「ちらっ」と様子を覗き込む女の子"
       },
@@ -1035,6 +1204,9 @@
         "sadness"
       ],
       "id": "253718614",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "座り込んで涙を流し「う・・・」と大泣きする女の子"
       },
@@ -1065,6 +1237,9 @@
         "fear"
       ],
       "id": "253718615",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "顔面蒼白で「まじでっ」と仰天する女の子"
       },
@@ -1095,6 +1270,9 @@
         "sadness"
       ],
       "id": "253718616",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "うつ伏せに倒れて「魂ぬかれた」と抜け殻になる女の子"
       },
@@ -1125,6 +1303,9 @@
         "confusion"
       ],
       "id": "253718617",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「welcome」のドアの陰から「じー・・」と見つめる女の子"
       },
@@ -1159,6 +1340,11 @@
         "greeting",
         "farewell"
       ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "公園のベンチで読書しながら「よい休日を」と祝う女の子"
       },
@@ -1189,6 +1375,10 @@
         "tired"
       ],
       "id": "253718619",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "リンゴの木の下でうたた寝する「ひと休み」の女の子"
       },
@@ -1222,6 +1412,11 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "クローバーを持って「お大事にしてね 早く元気になりますように」と祈る女の子"
       },
@@ -1235,6 +1430,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "ベレー帽",
@@ -1253,6 +1451,10 @@
       "id": "253718621",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "いちごケーキの横から「HAPPY BIRTHDAY」と祝う女の子"

@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、同意・お願い・返答などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +19,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "214063798",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "おはよう（Bom Dia）"
@@ -31,7 +47,8 @@
         "おはよう",
         "太陽",
         "挨拶"
-      ]
+      ],
+      "text_ja": "Bom Dia"
     },
     {
       "description": {
@@ -44,6 +61,9 @@
       "intent": [
         "question",
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "元気？（Tudo Bem）"
@@ -58,6 +78,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "サバトラ",
         "猫",
@@ -74,9 +97,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "214063800",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "お願い（Por Favor）"
@@ -97,7 +125,8 @@
         "お願い",
         "星",
         "合掌"
-      ]
+      ],
+      "text_ja": "Favor"
     },
     {
       "description": {
@@ -111,6 +140,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "OK"
@@ -144,6 +176,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "？"
       },
@@ -173,10 +208,14 @@
         "sadness",
         "disgust"
       ],
+      "has_text": true,
       "id": "214063803",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "いいえ（Não）"
@@ -197,7 +236,8 @@
         "いいえ",
         "拒否",
         "目隠し"
-      ]
+      ],
+      "text_ja": "Não"
     },
     {
       "description": {
@@ -210,6 +250,9 @@
       "id": "214063804",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "やったー（Viva!!）"
@@ -239,7 +282,12 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "214063805",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "お腹すいた（Tou com fome）"
       },
@@ -259,7 +307,8 @@
         "空腹",
         "お腹",
         "ぐー"
-      ]
+      ],
+      "text_ja": "Tou com fome"
     },
     {
       "description": {
@@ -269,7 +318,11 @@
         "excitement",
         "joy"
       ],
+      "has_text": false,
       "id": "214063806",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "食事待ち"
       },
@@ -299,9 +352,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "214063807",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "行くよ（Eu vou）"
@@ -322,7 +379,8 @@
         "行くよ",
         "手挙げ",
         "移動"
-      ]
+      ],
+      "text_ja": "Eu vou"
     },
     {
       "description": {
@@ -332,7 +390,11 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "214063808",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "考え中（Pensar）"
       },
@@ -352,7 +414,8 @@
         "考え中",
         "思案",
         "目閉じ"
-      ]
+      ],
+      "text_ja": "Pensar mmm…"
     },
     {
       "description": {
@@ -362,9 +425,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "214063809",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "遊ぼう（Jogar）"
@@ -385,7 +452,8 @@
         "サッカーボール",
         "遊ぶ",
         "スポーツ"
-      ]
+      ],
+      "text_ja": "Jogar"
     },
     {
       "description": {
@@ -394,7 +462,12 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "214063810",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "勉強中（Estudar）"
       },
@@ -408,13 +481,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "サバトラ",
         "猫",
         "メガネ",
         "勉強",
         "ノート"
-      ]
+      ],
+      "text_ja": "Estudar"
     },
     {
       "description": {
@@ -423,7 +500,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "214063811",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "仕事（Trabalhar!）"
       },
@@ -443,7 +525,8 @@
         "枕",
         "仕事",
         "笑顔"
-      ]
+      ],
+      "text_ja": "Trabalhar!"
     },
     {
       "description": {
@@ -453,9 +536,14 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "214063812",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "寝る（Dormir）"
@@ -476,7 +564,8 @@
         "枕",
         "布団",
         "睡眠"
-      ]
+      ],
+      "text_ja": "Dormir"
     },
     {
       "description": {
@@ -486,9 +575,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "214063813",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "出かける（Sair）"
@@ -509,7 +602,8 @@
         "バッグ",
         "お出かけ",
         "外出"
-      ]
+      ],
+      "text_ja": "Sair"
     },
     {
       "description": {
@@ -518,7 +612,12 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "214063814",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "送るね（Mandar）"
       },
@@ -538,7 +637,8 @@
         "手紙",
         "封筒",
         "ハート"
-      ]
+      ],
+      "text_ja": "Mandar"
     },
     {
       "description": {
@@ -549,6 +649,10 @@
         "confusion"
       ],
       "id": "214063815",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "探す（Procurar）"
       },
@@ -577,7 +681,11 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "214063816",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おっと（OPA）"
       },
@@ -591,13 +699,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "サバトラ",
         "猫",
         "びっくり",
         "OPA",
         "驚き"
-      ]
+      ],
+      "text_ja": "OPA"
     },
     {
       "description": {
@@ -606,9 +718,14 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "214063817",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "今すぐ（AGORA!!!）"
@@ -629,7 +746,8 @@
         "腕時計",
         "今すぐ",
         "急ぐ"
-      ]
+      ],
+      "text_ja": "AGORA!!!"
     },
     {
       "description": {
@@ -639,7 +757,11 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "214063818",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "あとで（Depois）"
       },
@@ -659,7 +781,8 @@
         "寝転び",
         "あとで",
         "のんびり"
-      ]
+      ],
+      "text_ja": "Depois"
     },
     {
       "description": {
@@ -669,9 +792,13 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "214063819",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "一緒だよ（Junto com vc）"
@@ -692,7 +819,8 @@
         "一緒",
         "笑顔",
         "寄り添い"
-      ]
+      ],
+      "text_ja": "Junto com vc"
     },
     {
       "description": {
@@ -705,6 +833,9 @@
       "id": "214063820",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "がんばれ（FORÇA!!）"
@@ -734,9 +865,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "214063821",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "どういたしまして（Por nada）"
@@ -757,7 +892,8 @@
         "どういたしまして",
         "ウインク",
         "笑顔"
-      ]
+      ],
+      "text_ja": "Por nada"
     },
     {
       "description": {
@@ -767,9 +903,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "214063822",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "行こう（Vamos）"
@@ -790,7 +930,8 @@
         "万歳",
         "行こう",
         "出発"
-      ]
+      ],
+      "text_ja": "Vamos"
     },
     {
       "description": {
@@ -800,6 +941,9 @@
         "surprise"
       ],
       "id": "214063823",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "わお（Uau）"
       },
@@ -833,6 +977,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "待って（ESPERA!!）"
       },
@@ -862,10 +1009,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "214063825",
       "intent": [
         "agree",
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "いいね（Boa）"
@@ -880,13 +1031,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "サバトラ",
         "猫",
         "キラキラ",
         "いいね",
         "ピンク"
-      ]
+      ],
+      "text_ja": "Boa"
     },
     {
       "description": {
@@ -897,6 +1053,9 @@
         "joy"
       ],
       "id": "214063826",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "大好き（Amo amo amo）"
       },
@@ -930,6 +1089,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "おめでとう（Parabéns）"
       },
@@ -959,9 +1122,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "214063828",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ありがとう（Obrigado）"
@@ -982,7 +1149,8 @@
         "ありがとう",
         "照れ",
         "感謝"
-      ]
+      ],
+      "text_ja": "obrigado"
     },
     {
       "description": {
@@ -992,10 +1160,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "214063829",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "了解（Tá）"
@@ -1010,13 +1182,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "サバトラ",
         "猫",
         "了解",
         "グッド",
         "カーキ"
-      ]
+      ],
+      "text_ja": "Tá"
     },
     {
       "description": {
@@ -1025,7 +1201,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "214063830",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "もう（Já）"
       },
@@ -1045,7 +1225,8 @@
         "もう",
         "手広げ",
         "オレンジ"
-      ]
+      ],
+      "text_ja": "Já"
     },
     {
       "description": {
@@ -1054,10 +1235,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "214063831",
       "intent": [
         "agree",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "はいはい（Sim Sim）"
@@ -1078,7 +1263,8 @@
         "うなずく",
         "腕組み",
         "同意"
-      ]
+      ],
+      "text_ja": "Sim Sim"
     },
     {
       "description": {
@@ -1088,10 +1274,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "214063832",
       "intent": [
         "agree",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "はい！（SiiiM!）"
@@ -1112,7 +1302,8 @@
         "万歳",
         "笑顔",
         "肯定"
-      ]
+      ],
+      "text_ja": "SiiiM!"
     },
     {
       "description": {
@@ -1125,6 +1316,10 @@
       "id": "214063833",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "こんばんは（Boa Noite）"
@@ -1155,9 +1350,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "214063834",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ゆっくり休んで（Bom descanso）"
@@ -1178,7 +1378,8 @@
         "マグカップ",
         "休憩",
         "労い"
-      ]
+      ],
+      "text_ja": "Bom descanso"
     },
     {
       "description": {
@@ -1188,9 +1389,14 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "214063835",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "おやすみ（Boa Noite）"
@@ -1211,7 +1417,8 @@
         "布団",
         "おやすみ",
         "就寝"
-      ]
+      ],
+      "text_ja": "Boa Noite"
     },
     {
       "description": {
@@ -1223,6 +1430,10 @@
       "id": "214063836",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "いい夢を（Bom Sonho）"
@@ -1252,7 +1463,13 @@
       "emotion": [
         "tired"
       ],
+      "has_text": false,
       "id": "214063837",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "寝起きのあくび"
       },
@@ -1266,6 +1483,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "サバトラ",
         "猫",

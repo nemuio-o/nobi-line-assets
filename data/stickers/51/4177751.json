@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、お祝い・お礼・応援などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +20,10 @@
       "id": "66453982",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "柴犬3匹「誕生日おめでとう」"
@@ -39,10 +53,15 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "66453983",
       "intent": [
         "celebrate",
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "黒柴「HAPPY BIRTHDAY あなたに会えて本当によかった」"
@@ -62,7 +81,8 @@
         "誕生日",
         "感謝",
         "プレゼント"
-      ]
+      ],
+      "text_ja": "HAPPY BIRTHDAY"
     },
     {
       "description": {
@@ -71,9 +91,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "66453984",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "ケーキと柴犬「HAPPY BIRTHDAY TO YOU」"
@@ -93,7 +118,8 @@
         "ケーキ",
         "誕生日",
         "お祝い"
-      ]
+      ],
+      "text_ja": "HAPPY BIRTHDAY TO YOU"
     },
     {
       "description": {
@@ -102,9 +128,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "66453985",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "黒柴「ハッピーバースデー」"
@@ -124,7 +155,8 @@
         "誕生日",
         "プレゼント",
         "ハッピーバースデー"
-      ]
+      ],
+      "text_ja": "ハッピーバースデー"
     },
     {
       "description": {
@@ -134,10 +166,14 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "66453986",
       "intent": [
         "celebrate",
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "柴犬2匹「HAPPY BIRTHDAY いつもありがとう」"
@@ -152,12 +188,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "柴犬",
         "誕生日",
         "ありがとう",
         "感謝"
-      ]
+      ],
+      "text_ja": "HAPPY BIRTHDAY"
     },
     {
       "description": {
@@ -166,9 +206,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "66453987",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "茶柴「お誕生日おめでとうございます」"
@@ -183,12 +228,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "柴犬",
         "誕生日",
         "敬語",
         "プレゼント"
-      ]
+      ],
+      "text_ja": "お誕生日おめでとうございます"
     },
     {
       "description": {
@@ -201,6 +250,10 @@
       "intent": [
         "celebrate",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "茶柴「ハッピーバースデー これからもよろしくね」"
@@ -229,9 +282,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "66453989",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "茶柴「お誕生日おめでとー！」"
@@ -246,12 +303,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "柴犬",
         "誕生日",
         "風船",
         "祝"
-      ]
+      ],
+      "text_ja": "祝"
     },
     {
       "description": {
@@ -265,6 +326,9 @@
       "intent": [
         "celebrate",
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "黒柴「ハッピーバースデー 生まれてきてくれてありがとう」"
@@ -293,9 +357,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "66453991",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "茶柴「HAPPY BIRTHDAY」"
@@ -315,7 +384,8 @@
         "誕生日",
         "HAPPY BIRTHDAY",
         "お祝い"
-      ]
+      ],
+      "text_ja": "HAPPY BIRTHDAY"
     },
     {
       "description": {
@@ -327,6 +397,10 @@
       "id": "66453992",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "柴犬3匹とケーキ「お誕生日おめでとう」"
@@ -356,9 +430,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "66453993",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "柴犬3匹「誕生日おめでと だいすきだよ」"
@@ -373,12 +452,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "柴犬",
         "誕生日",
         "大好き",
         "ハート"
-      ]
+      ],
+      "text_ja": "誕生日おめでと だいすきだよ"
     },
     {
       "description": {
@@ -387,9 +470,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "66453994",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "茶柴「CONGRATULATIONS」"
@@ -409,7 +496,8 @@
         "おめでとう",
         "クラッカー",
         "お祝い"
-      ]
+      ],
+      "text_ja": "CONGRATULATIONS"
     },
     {
       "description": {
@@ -418,9 +506,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "66453995",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "柴犬2匹「オメデトー！」"
@@ -440,7 +533,8 @@
         "おめでとう",
         "お菓子",
         "お祝い"
-      ]
+      ],
+      "text_ja": "オメデトー！"
     },
     {
       "description": {
@@ -449,9 +543,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "66453996",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "花とクラッカー「おめでとうございます」"
@@ -466,12 +564,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "おめでとう",
         "敬語",
         "花",
         "クラッカー"
-      ]
+      ],
+      "text_ja": "おめでとうございます"
     },
     {
       "description": {
@@ -480,9 +583,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "66453997",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "花束「おめでとー！」"
@@ -497,11 +604,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "花束",
         "おめでとう",
         "お祝い"
-      ]
+      ],
+      "text_ja": "おめでとー！"
     },
     {
       "description": {
@@ -513,6 +624,10 @@
       "id": "66453998",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "茶柴「おめでとうございます 一生ついていきますっ！」"
@@ -527,6 +642,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "柴犬",
         "おめでとう",
@@ -545,6 +663,10 @@
       "id": "66453999",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "柴犬2匹「おめでとう 幸せいっぱいの1年になりますように」"
@@ -577,6 +699,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "茶柴「オメデトー！ 最高の1年にしようね！」"
       },
@@ -605,9 +730,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "66454001",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "黒柴「お誕生日おめでとう いつまでも元気でいてね」"
@@ -627,7 +756,8 @@
         "誕生日",
         "おめでとう",
         "元気"
-      ]
+      ],
+      "text_ja": "お誕生日おめでとう いつまでも元気でいてね"
     },
     {
       "description": {
@@ -640,6 +770,9 @@
       "intent": [
         "celebrate",
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "柴犬2匹「おめでとう！いつも応援してるよ☆」"
@@ -669,10 +802,14 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "66454003",
       "intent": [
         "celebrate",
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "柴犬2匹「ハピバ！ いつもそばにいてくれてありがとう」"
@@ -692,7 +829,8 @@
         "ハピバ",
         "誕生日",
         "ありがとう"
-      ]
+      ],
+      "text_ja": "ハピバ！"
     },
     {
       "description": {
@@ -701,10 +839,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "66454004",
       "intent": [
         "celebrate",
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "茶柴「オメデトー！ お互い頑張ろー！」"
@@ -724,7 +866,8 @@
         "おめでとう",
         "頑張ろう",
         "旗"
-      ]
+      ],
+      "text_ja": "オメデトー！"
     },
     {
       "description": {
@@ -733,7 +876,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "66454005",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "柴犬3匹「笑顔あふれる毎日を！」"
       },
@@ -752,7 +899,8 @@
         "笑顔",
         "お祝い",
         "メッセージ"
-      ]
+      ],
+      "text_ja": "笑顔あふれる毎日を！"
     },
     {
       "description": {
@@ -764,6 +912,10 @@
       "id": "66454006",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "柴犬3匹「素晴らしい1年になりますように」"
@@ -792,9 +944,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "66454007",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "柴犬2匹「もっともっと人生楽しもうね！」"
@@ -814,7 +971,8 @@
         "楽しい",
         "応援",
         "走る"
-      ]
+      ],
+      "text_ja": "もっともっと人生楽しもうね！"
     },
     {
       "description": {
@@ -824,6 +982,10 @@
         "joy"
       ],
       "id": "66454008",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "茶柴「これからもずっと輝いていてね」"
       },
@@ -852,9 +1014,13 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "66454009",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "柴犬2匹「これからもずーっとよろしくね」"
@@ -873,7 +1039,8 @@
         "柴犬",
         "よろしく",
         "仲良し"
-      ]
+      ],
+      "text_ja": "これからもずーっとよろしくね"
     },
     {
       "description": {
@@ -883,9 +1050,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "66454010",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "涙ぐむ柴犬2匹「どうもありがとう」"
@@ -905,7 +1076,8 @@
         "ありがとう",
         "感謝",
         "嬉し涙"
-      ]
+      ],
+      "text_ja": "どうもありがとう"
     },
     {
       "description": {
@@ -918,6 +1090,9 @@
       "id": "66454011",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "気球の茶柴「Thank you」"
@@ -947,9 +1122,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "66454012",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "柴犬2匹「ありがとうございます」"
@@ -964,12 +1143,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "柴犬",
         "ありがとう",
         "敬語",
         "感謝"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -979,9 +1162,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "66454013",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "星と茶柴「ありがとう」"
@@ -996,12 +1184,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "柴犬",
         "ありがとう",
         "感謝",
         "星"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -1011,9 +1203,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "66454014",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ハートを持つ茶柴「心からおめでとう」"
@@ -1033,7 +1230,8 @@
         "おめでとう",
         "ハート",
         "お祝い"
-      ]
+      ],
+      "text_ja": "心からおめでとう"
     },
     {
       "description": {
@@ -1042,9 +1240,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "66454015",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "花束を持つ茶柴「おめでとう！」"
@@ -1064,7 +1267,8 @@
         "おめでとう",
         "花束",
         "お祝い"
-      ]
+      ],
+      "text_ja": "おめでとう！"
     },
     {
       "description": {
@@ -1074,9 +1278,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "66454016",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "バラをくわえた茶柴「ステキな誕生日になりますように」"
@@ -1096,7 +1305,8 @@
         "誕生日",
         "バラ",
         "お祝い"
-      ]
+      ],
+      "text_ja": "ステキな誕生日になりますように"
     },
     {
       "description": {
@@ -1105,9 +1315,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "66454017",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "乾杯する黒柴「お誕生日に乾杯」"
@@ -1127,7 +1341,8 @@
         "誕生日",
         "乾杯",
         "ワイン"
-      ]
+      ],
+      "text_ja": "お誕生日に乾杯"
     },
     {
       "description": {
@@ -1137,9 +1352,14 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "66454018",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "茶柴「プレゼントありがとう さいこーっ」"
@@ -1159,7 +1379,8 @@
         "プレゼント",
         "ありがとう",
         "最高"
-      ]
+      ],
+      "text_ja": "プレゼントありがとう"
     },
     {
       "description": {
@@ -1169,9 +1390,13 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "66454019",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "黒柴「お祝いメールありがとう うれしいっ」"
@@ -1191,7 +1416,8 @@
         "お祝い",
         "ありがとう",
         "嬉しい"
-      ]
+      ],
+      "text_ja": "お祝いメールありがとう"
     },
     {
       "description": {
@@ -1201,7 +1427,11 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "66454020",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "柴犬2匹「毎日が幸せで満たされますように」"
       },
@@ -1219,7 +1449,8 @@
         "柴犬",
         "幸せ",
         "お祝い"
-      ]
+      ],
+      "text_ja": "毎日が幸せで満たされますように"
     },
     {
       "description": {
@@ -1228,9 +1459,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "66454021",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ジャンプする茶柴「ステキな1日を」"
@@ -1250,7 +1486,8 @@
         "ジャンプ",
         "お祝い",
         "挨拶"
-      ]
+      ],
+      "text_ja": "ステキな1日を"
     }
   ],
   "license": "CC0-1.0",

@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・同意・慰め・気遣いなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,10 +18,15 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "201465518",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "レモネードの横でお疲れ様です"
@@ -26,6 +41,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "クマ",
         "サングラス",
@@ -33,7 +51,8 @@
         "夏",
         "ドリンク",
         "敬語"
-      ]
+      ],
+      "text_ja": "お疲れ様です"
     },
     {
       "description": {
@@ -43,9 +62,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "201465519",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "ビールジョッキに入っておつかれ〜"
@@ -67,7 +92,8 @@
         "ビール",
         "夏",
         "労い"
-      ]
+      ],
+      "text_ja": "おつかれ〜"
     },
     {
       "description": {
@@ -76,9 +102,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "201465520",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ラジオ体操でおはよう"
@@ -100,7 +131,8 @@
         "ラジオ体操",
         "夏",
         "朝"
-      ]
+      ],
+      "text_ja": "おはよう"
     },
     {
       "description": {
@@ -110,9 +142,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "201465521",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "浮き輪で浮かんでこんにちは"
@@ -134,7 +171,8 @@
         "浮き輪",
         "プール",
         "夏"
-      ]
+      ],
+      "text_ja": "こんにちは"
     },
     {
       "description": {
@@ -143,9 +181,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "201465522",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "冷蔵庫からこんにちは"
@@ -167,7 +210,8 @@
         "冷蔵庫",
         "涼しい",
         "夏"
-      ]
+      ],
+      "text_ja": "こんにちは"
     },
     {
       "description": {
@@ -176,9 +220,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "201465523",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ハンモックでこんばんは"
@@ -200,7 +249,8 @@
         "ハンモック",
         "夜",
         "夏"
-      ]
+      ],
+      "text_ja": "こんばんは"
     },
     {
       "description": {
@@ -210,9 +260,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "201465524",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "夏祭りでこんばんは"
@@ -234,7 +289,8 @@
         "夏祭り",
         "ヨーヨー",
         "提灯"
-      ]
+      ],
+      "text_ja": "こんばんは"
     },
     {
       "description": {
@@ -244,9 +300,15 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "201465525",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "蚊帳の中でお休みなさい"
@@ -268,7 +330,8 @@
         "睡眠",
         "蚊帳",
         "夏"
-      ]
+      ],
+      "text_ja": "お休みなさい"
     },
     {
       "description": {
@@ -278,10 +341,16 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "201465526",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "アイスクリームになって了解しました"
@@ -296,6 +365,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "クマ",
         "サングラス",
@@ -303,7 +376,8 @@
         "アイス",
         "夏",
         "敬語"
-      ]
+      ],
+      "text_ja": "了解しました"
     },
     {
       "description": {
@@ -317,6 +391,10 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "浮き輪でOK"
@@ -348,9 +426,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "201465528",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ひまわりからありがとうございます"
@@ -365,6 +448,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "クマ",
         "サングラス",
@@ -372,7 +458,8 @@
         "ひまわり",
         "感謝",
         "夏"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -382,10 +469,15 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "201465529",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "虹の上からよろしくお願い申し上げます"
@@ -400,6 +492,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "クマ",
         "サングラス",
@@ -407,7 +502,8 @@
         "虹",
         "挨拶",
         "敬語"
-      ]
+      ],
+      "text_ja": "よろしくお願い申し上げます"
     },
     {
       "description": {
@@ -417,10 +513,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "201465530",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "スイカの上でピースして大丈夫です"
@@ -442,7 +543,8 @@
         "スイカ",
         "ピース",
         "夏"
-      ]
+      ],
+      "text_ja": "大丈夫です"
     },
     {
       "description": {
@@ -451,10 +553,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "201465531",
       "intent": [
         "question",
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "首を傾げて大丈夫?"
@@ -476,7 +583,8 @@
         "気遣い",
         "ひまわり",
         "心配"
-      ]
+      ],
+      "text_ja": "大丈夫?"
     },
     {
       "description": {
@@ -486,9 +594,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "201465532",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "クマ風鈴でいいね"
@@ -510,7 +623,8 @@
         "風鈴",
         "夏",
         "涼しい"
-      ]
+      ],
+      "text_ja": "いいね"
     },
     {
       "description": {
@@ -523,6 +637,10 @@
       "id": "201465533",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "Goodの文字に乗るクマ"
@@ -537,6 +655,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "クマ",
         "サングラス",
@@ -554,7 +675,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "201465534",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "フラダンスでたのしみ〜"
       },
@@ -575,7 +702,8 @@
         "フラダンス",
         "夏",
         "リゾート"
-      ]
+      ],
+      "text_ja": "たのしみ〜"
     },
     {
       "description": {
@@ -584,9 +712,14 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "201465535",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "朝顔に囲まれてごめんなさい"
@@ -608,7 +741,8 @@
         "謝罪",
         "朝顔",
         "夏"
-      ]
+      ],
+      "text_ja": "ごめんなさい"
     },
     {
       "description": {
@@ -618,9 +752,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "201465536",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "かき氷の上でやっほー"
@@ -642,7 +782,8 @@
         "かき氷",
         "夏",
         "挨拶"
-      ]
+      ],
+      "text_ja": "やっほー"
     },
     {
       "description": {
@@ -651,10 +792,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "201465537",
       "intent": [
         "answer",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "イルカに乗ってはい"
@@ -676,7 +822,8 @@
         "イルカ",
         "海",
         "返事"
-      ]
+      ],
+      "text_ja": "はーい"
     },
     {
       "description": {
@@ -685,7 +832,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "201465538",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "浮き輪に入って滝涙の泣"
       },
@@ -706,7 +857,8 @@
         "涙",
         "浮き輪",
         "悲しい"
-      ]
+      ],
+      "text_ja": "泣"
     },
     {
       "description": {
@@ -716,9 +868,14 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "201465539",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ホタル舞う夜に夜分にすみません"
@@ -740,7 +897,8 @@
         "ホタル",
         "夜",
         "謝罪"
-      ]
+      ],
+      "text_ja": "夜分にすみません"
     },
     {
       "description": {
@@ -750,9 +908,13 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "201465540",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "浮き輪で流されながらお返事遅れてすみません"
@@ -774,7 +936,8 @@
         "すみません",
         "謝罪",
         "浮き輪"
-      ]
+      ],
+      "text_ja": "お返事遅れてすみません"
     },
     {
       "description": {
@@ -784,9 +947,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "201465541",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "朝顔と一緒にお久しぶりです"
@@ -808,7 +976,8 @@
         "朝顔",
         "夏",
         "挨拶"
-      ]
+      ],
+      "text_ja": "お久しぶりです"
     },
     {
       "description": {
@@ -818,9 +987,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "201465542",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ペットボトルを持って熱中症に気を付けてね"
@@ -842,7 +1016,8 @@
         "水分補給",
         "夏",
         "気遣い"
-      ]
+      ],
+      "text_ja": "熱中症に気を付けてね"
     },
     {
       "description": {
@@ -852,7 +1027,12 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "201465543",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "蛇口から水を浴びて水分を補給"
       },
@@ -866,6 +1046,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "クマ",
         "サングラス",
@@ -873,7 +1056,8 @@
         "水",
         "夏",
         "シュール"
-      ]
+      ],
+      "text_ja": "水分を補給"
     },
     {
       "description": {
@@ -882,7 +1066,12 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "201465544",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "うちわで仰いで暑ーい"
       },
@@ -903,7 +1092,8 @@
         "うちわ",
         "汗",
         "夏"
-      ]
+      ],
+      "text_ja": "暑ーい"
     },
     {
       "description": {
@@ -914,6 +1104,10 @@
         "tired"
       ],
       "id": "201465545",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "扇風機に張り付いて涼むクマ"
       },
@@ -944,9 +1138,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "201465546",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "打ち上げ花火とおめでとうございます"
@@ -968,7 +1167,8 @@
         "花火",
         "お祝い",
         "夏"
-      ]
+      ],
+      "text_ja": "おめでとうございます"
     },
     {
       "description": {
@@ -978,9 +1178,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "201465547",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "蚊取り線香の横でいってらっしゃい"
@@ -1002,7 +1207,8 @@
         "蚊取り線香",
         "見送り",
         "夏"
-      ]
+      ],
+      "text_ja": "いってらっしゃい"
     },
     {
       "description": {
@@ -1012,10 +1218,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "201465548",
       "intent": [
         "question",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "プールサイドで元気にしてる?"
@@ -1037,7 +1248,8 @@
         "プール",
         "近況",
         "夏"
-      ]
+      ],
+      "text_ja": "元気にしてる?"
     },
     {
       "description": {
@@ -1046,10 +1258,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "201465549",
       "intent": [
         "question",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "浮き輪に浮かんでお元気ですか?"
@@ -1064,6 +1281,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "クマ",
         "サングラス",
@@ -1071,7 +1291,8 @@
         "浮き輪",
         "敬語",
         "夏"
-      ]
+      ],
+      "text_ja": "お元気ですか?"
     },
     {
       "description": {
@@ -1081,9 +1302,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "201465550",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "水鉄砲であそぼー"
@@ -1105,7 +1331,8 @@
         "水鉄砲",
         "ビニールプール",
         "夏"
-      ]
+      ],
+      "text_ja": "あそぼー"
     },
     {
       "description": {
@@ -1114,7 +1341,12 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "201465551",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "猛暑で溶けそう"
       },
@@ -1135,7 +1367,8 @@
         "猛暑",
         "暑い",
         "夏"
-      ]
+      ],
+      "text_ja": "溶けそう"
     },
     {
       "description": {
@@ -1145,7 +1378,12 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "201465552",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ぐったり夏バテ"
       },
@@ -1166,7 +1404,8 @@
         "疲労",
         "暑い",
         "ぐったり"
-      ]
+      ],
+      "text_ja": "夏バテ"
     },
     {
       "description": {
@@ -1176,9 +1415,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "201465553",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "熱帯魚と暑中お見舞い申し上げます"
@@ -1193,6 +1437,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "クマ",
         "サングラス",
@@ -1200,7 +1447,8 @@
         "海",
         "魚",
         "夏の挨拶"
-      ]
+      ],
+      "text_ja": "暑中お見舞い申し上げます"
     },
     {
       "description": {
@@ -1209,9 +1457,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "201465554",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ビーチチェアで夏の日のご挨拶申し上げます"
@@ -1226,6 +1479,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "クマ",
         "サングラス",
@@ -1233,7 +1489,8 @@
         "海",
         "ビーチ",
         "敬語"
-      ]
+      ],
+      "text_ja": "夏の日のご挨拶申し上げます"
     },
     {
       "description": {
@@ -1242,9 +1499,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "201465555",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "金魚鉢の中で暑中お見舞い申し上げます"
@@ -1266,7 +1528,8 @@
         "金魚鉢",
         "金魚",
         "夏"
-      ]
+      ],
+      "text_ja": "暑中お見舞い申し上げます"
     },
     {
       "description": {
@@ -1276,9 +1539,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "201465556",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "金魚すくいで残暑お見舞い申し上げます"
@@ -1300,7 +1568,8 @@
         "金魚すくい",
         "夏祭り",
         "挨拶"
-      ]
+      ],
+      "text_ja": "残暑お見舞い申し上げます"
     },
     {
       "description": {
@@ -1309,9 +1578,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "201465557",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "線香花火で残暑お見舞い申し上げます"
@@ -1333,7 +1607,8 @@
         "線香花火",
         "夏",
         "挨拶"
-      ]
+      ],
+      "text_ja": "残暑お見舞い申し上げます"
     }
   ],
   "license": "CC0-1.0",

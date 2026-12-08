@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "family"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・同意・お願いなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,10 @@
       "id": "134188182",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "紺色のベレー帽と幼稚園制服を着た白犬の男の子"
@@ -45,6 +60,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "赤いベレー帽と幼稚園制服を着た白犬の女の子"
       },
@@ -75,6 +94,10 @@
         "joy"
       ],
       "id": "134188184",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "水色の襟の体操服と帽子を着た白犬の男の子"
       },
@@ -105,6 +128,10 @@
         "joy"
       ],
       "id": "134188185",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "ピンクの襟の体操服と二つ結びの白犬の女の子"
       },
@@ -118,6 +145,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "幼稚園",
@@ -135,6 +165,9 @@
         "love"
       ],
       "id": "134188186",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "チェック柄のスモックを着て肩を組む2匹の白犬"
       },
@@ -148,6 +181,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "幼稚園",
@@ -168,6 +204,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "花柄の服で「ありがとうございます」と微笑む白犬"
       },
@@ -181,6 +221,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "ありがとうございます",
@@ -197,9 +240,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "134188188",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "赤いセーターで手を挙げ「連絡でーす」と伝える白犬"
@@ -220,7 +268,8 @@
         "幼稚園",
         "お知らせ",
         "ママ友"
-      ]
+      ],
+      "text_ja": "RENRAKU."
     },
     {
       "description": {
@@ -230,6 +279,10 @@
         "calm"
       ],
       "id": "134188189",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "紫の服を着て「お知らせでーす」と呼びかける白犬"
       },
@@ -264,6 +317,10 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "星柄の紺色の服で「よろしくお願いします」と挨拶する白犬"
       },
@@ -277,6 +334,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "よろしくお願いします",
@@ -293,10 +353,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "134188191",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "「OK」柄の黄色い服で両手を上げる白犬"
@@ -317,7 +382,8 @@
         "了解",
         "承諾",
         "笑顔"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -327,6 +393,9 @@
         "sadness"
       ],
       "id": "134188192",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ピンクの服で滝のように涙を流して泣く白犬"
       },
@@ -340,6 +409,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "泣く",
@@ -356,6 +428,10 @@
         "sadness"
       ],
       "id": "134188193",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "スタイをつけて大粒の涙を流して泣く白犬の赤ちゃん"
       },
@@ -386,6 +462,10 @@
         "calm"
       ],
       "id": "134188194",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "エプロンと三角巾でおたまを持つ「給食当番」の白犬"
       },
@@ -416,6 +496,10 @@
         "calm"
       ],
       "id": "134188195",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "おにぎりを掲げて頬に米粒をつけた白犬"
       },
@@ -445,7 +529,11 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "134188196",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "白いマスクをつけて「KAZE」の服を着る白犬"
       },
@@ -465,7 +553,8 @@
         "マスク",
         "体調不良",
         "お休み"
-      ]
+      ],
+      "text_ja": "KAZE"
     },
     {
       "description": {
@@ -478,6 +567,9 @@
       "id": "134188197",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "マスク姿でくしゃみをしながら「お休みしてます」と伝える白犬"
@@ -512,6 +604,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "紫色の花名札をつけて片手を上げる紺制服の白犬"
       },
@@ -544,6 +640,10 @@
       "id": "134188199",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "黄緑色の花名札をつけて片手を上げる紺制服の白犬"
@@ -578,6 +678,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "水色の花名札をつけて片手を上げる紺制服の白犬"
       },
@@ -610,6 +714,10 @@
       "id": "134188201",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "オレンジ色の花名札をつけて片手を上げる紺制服の白犬"
@@ -644,6 +752,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "薄紫色の花名札をつけて片手を上げる紺制服の白犬"
       },
@@ -677,6 +789,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ピンク色の花名札をつけて片手を上げる紺制服の白犬"
       },
@@ -690,6 +806,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "幼稚園",
@@ -709,6 +828,10 @@
       "id": "134188204",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "黄色の花名札をつけて片手を上げる紺制服の白犬"
@@ -743,6 +866,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "赤色の花名札をつけて片手を上げる紺制服の白犬"
       },
@@ -773,6 +900,11 @@
         "joy"
       ],
       "id": "134188206",
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "3時の時計の横でバッグを持つ「お迎え」のお母さん犬"
       },
@@ -786,6 +918,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "お迎え",
@@ -801,7 +936,12 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "134188207",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "サッカーボールと英語の本・音符が並ぶ「おけいこ」の白犬"
       },
@@ -821,7 +961,8 @@
         "習い事",
         "幼稚園",
         "サッカー"
-      ]
+      ],
+      "text_ja": "おけいこ"
     },
     {
       "description": {
@@ -831,6 +972,10 @@
         "calm"
       ],
       "id": "134188208",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "赤いワンピースとパールネックレスで「参観日」に出るお母さん犬"
       },
@@ -844,6 +989,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "参観日",
@@ -860,7 +1008,12 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "134188209",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "「HAPPY」柄の服を着て頬を真っ赤にする白犬"
       },
@@ -874,13 +1027,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "犬",
         "HAPPY",
         "嬉しい",
         "笑顔",
         "キラキラ"
-      ]
+      ],
+      "text_ja": "HAPPY"
     },
     {
       "description": {
@@ -891,6 +1048,11 @@
         "joy"
       ],
       "id": "134188210",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "真っ赤なバラのハート枠から顔を出す白犬"
       },
@@ -904,6 +1066,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "ハート",
@@ -923,6 +1088,9 @@
       "id": "134188211",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "バス柄の服を着て「遊びましょう！」と誘う白犬"
@@ -956,6 +1124,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "水玉の服を着て「なるほどなるほど」と頷く白犬"
       },
@@ -986,6 +1157,9 @@
         "calm"
       ],
       "id": "134188213",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "縞模様の枕を抱えて「zzzz」と居眠りする白犬"
       },
@@ -1019,6 +1193,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "赤いハチマキを巻いて気合を入れる「運動会」の白犬"
       },
@@ -1048,9 +1225,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "134188215",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "王冠をかぶってお祝いする「Happy Birthday」の白犬"
@@ -1065,13 +1246,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "犬",
         "誕生日",
         "お祝い",
         "王冠",
         "幼稚園"
-      ]
+      ],
+      "text_ja": "Happy Birthday"
     },
     {
       "description": {
@@ -1082,6 +1267,9 @@
         "excitement"
       ],
       "id": "134188216",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "リュックを背負って両手を上げる「遠足」の白犬"
       },
@@ -1112,6 +1300,11 @@
         "excitement"
       ],
       "id": "134188217",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "制服姿で並んで歌う3匹の白犬園児たち"
       },
@@ -1144,6 +1337,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「？」柄の赤い服で頭上に「？」を浮かべる白犬"
       },
@@ -1174,6 +1370,10 @@
         "calm"
       ],
       "id": "134188219",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "チューリップを持って「ながーいお休み」と喜ぶ白犬"
       },
@@ -1203,6 +1403,9 @@
         "calm"
       ],
       "id": "134188220",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "緑の市松模様セーターを着て真顔で見つめる白犬"
       },
@@ -1216,6 +1419,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "犬",
         "真顔",
@@ -1232,6 +1438,9 @@
         "calm"
       ],
       "id": "134188221",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "サーモンピンクの服を着てお行儀よく佇む白犬"
       },
@@ -1245,6 +1454,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "犬",
         "真顔",

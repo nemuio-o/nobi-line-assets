@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、同意・返答・断りなどのやり取りに使えるユーモア・ノリの良い表現のスタンプセット（全40種）。"
+    },
+    "tone": "playful"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +19,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "315707702",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "買った方が早インパラ"
@@ -31,7 +46,8 @@
         "料理",
         "時短",
         "ゆるい"
-      ]
+      ],
+      "text_ja": "買った方が早インパラ"
     },
     {
       "description": {
@@ -73,9 +89,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "315707704",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "買った方がうまインパラ"
@@ -96,7 +116,8 @@
         "美味しい",
         "二足立ち",
         "食事"
-      ]
+      ],
+      "text_ja": "買った方がうまインパラ"
     },
     {
       "description": {
@@ -107,6 +128,9 @@
         "surprise"
       ],
       "id": "315707705",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "シッ!!"
       },
@@ -139,6 +163,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "だな。"
       },
@@ -169,6 +196,9 @@
         "surprise"
       ],
       "id": "315707707",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "コンコン"
       },
@@ -198,6 +228,9 @@
         "excitement"
       ],
       "id": "315707708",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ダカッダカッ"
       },
@@ -227,6 +260,10 @@
         "joy"
       ],
       "id": "315707709",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "わーはっは"
       },
@@ -258,6 +295,9 @@
       "id": "315707710",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "お米炊いといて"
@@ -292,6 +332,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "お米炊いてます"
       },
@@ -322,6 +365,11 @@
         "joy"
       ],
       "id": "315707712",
+      "motif": [
+        "animal",
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "今から焼きまーす"
       },
@@ -356,6 +404,10 @@
         "refuse",
         "answer"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "今手がはなせません"
       },
@@ -385,6 +437,11 @@
         "tired"
       ],
       "id": "315707714",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "ごはんつくるのめんどくさい"
       },
@@ -415,6 +472,10 @@
         "excitement"
       ],
       "id": "315707715",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "つくっちゃったよー"
       },
@@ -444,6 +505,11 @@
         "calm"
       ],
       "id": "315707716",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "餃子包み"
       },
@@ -472,7 +538,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": false,
       "id": "315707717",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "パンケーキクッキング"
       },
@@ -503,6 +575,10 @@
         "tired"
       ],
       "id": "315707718",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "……つくるか"
       },
@@ -532,6 +608,10 @@
         "calm"
       ],
       "id": "315707719",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ガサゴソ"
       },
@@ -562,6 +642,9 @@
         "confusion"
       ],
       "id": "315707720",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "賞味期限切れてる"
       },
@@ -591,7 +674,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "315707721",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "できた!!"
       },
@@ -611,7 +699,8 @@
         "ごはん",
         "しゃもじ",
         "完成"
-      ]
+      ],
+      "text_ja": "ごはん"
     },
     {
       "description": {
@@ -621,6 +710,9 @@
         "joy"
       ],
       "id": "315707722",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "自信作"
       },
@@ -634,6 +726,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "白くま",
         "自信作",
@@ -651,6 +746,10 @@
         "tired"
       ],
       "id": "315707723",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "失敗した"
       },
@@ -681,6 +780,10 @@
         "sadness"
       ],
       "id": "315707724",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "辛っ"
       },
@@ -711,6 +814,10 @@
         "sadness"
       ],
       "id": "315707725",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "洗い物"
       },
@@ -741,6 +848,10 @@
         "excitement"
       ],
       "id": "315707726",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ガツガツムシャムシャ"
       },
@@ -769,7 +880,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "315707727",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ナポナポ"
       },
@@ -789,7 +905,8 @@
         "パスタ",
         "食事",
         "ケチャップ"
-      ]
+      ],
+      "text_ja": "ナポナポ"
     },
     {
       "description": {
@@ -799,6 +916,9 @@
         "joy"
       ],
       "id": "315707728",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ガブリ"
       },
@@ -828,7 +948,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "315707729",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "うますぎる"
       },
@@ -848,7 +973,8 @@
         "ごはん",
         "美味しい",
         "感動"
-      ]
+      ],
+      "text_ja": "うますぎる"
     },
     {
       "description": {
@@ -860,6 +986,9 @@
       "id": "315707730",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「なんでもいい」反対!!"
@@ -890,6 +1019,9 @@
         "joy"
       ],
       "id": "315707731",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "チン!!"
       },
@@ -920,6 +1052,10 @@
         "excitement"
       ],
       "id": "315707732",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "カレー!!!!"
       },
@@ -950,6 +1086,9 @@
         "excitement"
       ],
       "id": "315707733",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "パスタッ!!!!"
       },
@@ -984,6 +1123,9 @@
         "question",
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "何食べる？"
       },
@@ -1013,7 +1155,11 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "315707735",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "和食"
       },
@@ -1033,7 +1179,8 @@
         "和食",
         "着物",
         "扇子"
-      ]
+      ],
+      "text_ja": "和"
     },
     {
       "description": {
@@ -1043,7 +1190,11 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "315707736",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "洋食"
       },
@@ -1063,7 +1214,8 @@
         "洋食",
         "スーツ",
         "オムライス"
-      ]
+      ],
+      "text_ja": "洋"
     },
     {
       "description": {
@@ -1073,7 +1225,12 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "315707737",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "中華"
       },
@@ -1093,7 +1250,8 @@
         "中華",
         "チャイナ服",
         "せいろ"
-      ]
+      ],
+      "text_ja": "中"
     },
     {
       "description": {
@@ -1103,6 +1261,9 @@
         "calm"
       ],
       "id": "315707738",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "真顔の顔パーツ"
       },
@@ -1116,6 +1277,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "白くま",
         "顔",
@@ -1133,6 +1297,9 @@
         "love"
       ],
       "id": "315707739",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "照れ驚きの顔パーツ"
       },
@@ -1162,6 +1329,9 @@
         "sadness"
       ],
       "id": "315707740",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "うるうる泣きの顔パーツ"
       },
@@ -1192,6 +1362,9 @@
         "joy"
       ],
       "id": "315707741",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ほっこり顔パーツ"
       },
@@ -1205,6 +1378,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "minimal"
+      ],
       "tags": [
         "白くま",
         "顔",

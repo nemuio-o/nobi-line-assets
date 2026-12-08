@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、同意・あいさつ・お祝いなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +21,9 @@
       "id": "21183",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "りんごからこんにちは"
@@ -41,6 +55,9 @@
       "id": "21184",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "元気に賛成"
@@ -147,6 +164,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "謝罪",
         "涙",
@@ -225,6 +245,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "星つきのおやすみ"
       },
@@ -284,6 +307,9 @@
         "joy"
       ],
       "id": "21192",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートでうれしい"
       },
@@ -314,6 +340,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "向かい合っておしゃべり"
       },
@@ -343,6 +372,9 @@
       "id": "21194",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ハート便を届ける"
@@ -375,6 +407,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "花束を抱えて"
       },
@@ -402,6 +437,10 @@
         "joy"
       ],
       "id": "21196",
+      "motif": [
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "りんごを食べる"
       },
@@ -600,6 +639,9 @@
         "tired"
       ],
       "id": "21203",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "隅でしょんぼり"
       },
@@ -769,6 +811,9 @@
         "calm"
       ],
       "id": "21209",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "読書中にうとうと"
       },
@@ -825,6 +870,9 @@
         "calm"
       ],
       "id": "21211",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ポップコーンで映画気分"
       },
@@ -838,6 +886,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "映画",
         "ポップコーン",
@@ -853,6 +904,9 @@
         "excitement"
       ],
       "id": "21212",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ころころ三人組"
       },
@@ -881,6 +935,10 @@
         "calm"
       ],
       "id": "21213",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "雨の日も音楽"
       },
@@ -894,6 +952,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "雨",
         "傘",
@@ -911,6 +972,9 @@
       "id": "21214",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "紙吹雪でお祝い"
@@ -1029,6 +1093,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "箱から飛び出す"
       },
@@ -1090,6 +1157,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "手書きでこんにちは"
       },
@@ -1103,6 +1173,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "手紙",
         "鉛筆",
@@ -1146,6 +1219,9 @@
         "joy"
       ],
       "id": "21222",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "果物を囲んで乾杯"
       },

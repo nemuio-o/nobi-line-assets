@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、返答・別れ・おやすみ・お願いなどのやり取りに使えるフォーマルな敬語表現のスタンプセット（全40種）。"
+    },
+    "tone": "formal"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +21,11 @@
       "id": "946254441",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "おはようございます"
@@ -25,6 +40,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おはようございます",
         "警察官",
@@ -46,6 +64,11 @@
         "greeting",
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "お疲れさまです"
       },
@@ -59,6 +82,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お疲れ様です",
         "警察官",
@@ -79,6 +105,11 @@
       "intent": [
         "answer",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "出勤しました"
@@ -114,6 +145,10 @@
         "farewell",
         "answer"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "退勤します"
       },
@@ -146,6 +181,10 @@
       "intent": [
         "farewell",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "休憩行ってきます"
@@ -180,6 +219,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "お先に失礼します"
       },
@@ -193,6 +236,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お先に失礼します",
         "退勤",
@@ -214,6 +260,10 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "今日もよろしくお願いします"
       },
@@ -227,6 +277,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "よろしくお願いします",
         "朝",
@@ -248,6 +301,10 @@
         "farewell",
         "request"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "明日もよろしくお願いします"
       },
@@ -261,6 +318,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "明日もよろしく",
         "挨拶",
@@ -281,6 +341,10 @@
       "intent": [
         "answer",
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "パトロール行ってきます"
@@ -313,6 +377,10 @@
       "id": "946254450",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "交番に戻ります"
@@ -348,6 +416,10 @@
         "answer",
         "ok"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "見回り終わりました"
       },
@@ -381,6 +453,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "交通整理しました"
       },
@@ -412,6 +488,10 @@
       "id": "946254453",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "聞き取りしました"
@@ -446,6 +526,11 @@
         "answer",
         "ok"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "書類作成しました"
       },
@@ -478,6 +563,10 @@
       "id": "946254455",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "当直入りです"
@@ -512,6 +601,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "交代しました"
       },
@@ -543,6 +636,10 @@
       "id": "946254457",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "引き継ぎお願いします"
@@ -577,6 +674,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "確認お願いします"
       },
@@ -590,6 +691,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "確認お願いします",
         "チェック",
@@ -608,6 +712,10 @@
       "id": "946254459",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "報告します"
@@ -643,6 +751,10 @@
         "request",
         "question"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "相談したいです"
       },
@@ -676,6 +788,10 @@
         "question",
         "request"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "時間調整できますか"
       },
@@ -689,6 +805,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "時間調整",
         "スケジュール",
@@ -708,6 +827,10 @@
       "id": "946254462",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "応援お願いします"
@@ -740,6 +863,10 @@
       "id": "946254463",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "待機中です"
@@ -775,6 +902,10 @@
         "ok",
         "answer"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "準備できました"
       },
@@ -808,6 +939,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "ありがとうございます"
       },
@@ -821,6 +956,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ありがとうございます",
         "感謝",
@@ -840,6 +978,10 @@
       "id": "946254466",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "助かりました"
@@ -875,6 +1017,10 @@
         "farewell",
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "お疲れさまでした"
       },
@@ -888,6 +1034,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お疲れ様でした",
         "挨拶",
@@ -908,6 +1057,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "フォロー感謝です"
       },
@@ -921,6 +1074,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "フォロー感謝",
         "お辞儀",
@@ -940,6 +1096,10 @@
       "id": "946254469",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "一緒に頑張りましょう"
@@ -975,6 +1135,10 @@
         "answer",
         "ok"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "無事に終わりました"
       },
@@ -1007,6 +1171,10 @@
       "intent": [
         "answer",
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "ほっとしました"
@@ -1042,6 +1210,10 @@
         "answer",
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "今日もいい仕事でした"
       },
@@ -1073,6 +1245,10 @@
       "id": "946254473",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "夜のパトロール眠い"
@@ -1107,6 +1283,11 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "文鳥に癒されたい"
       },
@@ -1120,6 +1301,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "癒し",
         "文鳥",
@@ -1139,6 +1323,10 @@
       "id": "946254475",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "今日も街は平和"
@@ -1173,6 +1361,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "正義感が強いタイプ"
       },
@@ -1206,6 +1398,10 @@
         "request",
         "refuse"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "ちょっと待ってください"
       },
@@ -1219,6 +1415,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ちょっと待って",
         "ストップ",
@@ -1239,6 +1438,9 @@
       "intent": [
         "answer",
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "バタバタしてます"
@@ -1274,6 +1476,10 @@
         "encourage",
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "明日も頑張りましょう"
       },
@@ -1308,6 +1514,10 @@
         "comfort",
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "今日もお疲れさま"
       },
@@ -1321,6 +1531,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お疲れ様",
         "労い",

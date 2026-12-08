@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、お礼・別れ・おやすみ・同意などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -7,9 +18,14 @@
       "emotion": [
         "gratitude"
       ],
+      "has_text": true,
       "id": "11623",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "お礼を伝える"
@@ -28,7 +44,8 @@
         "ウサギ",
         "二人",
         "Merci"
-      ]
+      ],
+      "text_ja": "Merci!"
     },
     {
       "description": {
@@ -37,9 +54,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "11624",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "あいさつする"
@@ -58,7 +80,8 @@
         "ウサギ",
         "二人",
         "Bonjour"
-      ]
+      ],
+      "text_ja": "Bonjour"
     },
     {
       "description": {
@@ -67,7 +90,12 @@
       "emotion": [
         "love"
       ],
+      "has_text": true,
       "id": "11625",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハートを描く"
       },
@@ -85,7 +113,8 @@
         "ウサギ",
         "ハート",
         "LOVE"
-      ]
+      ],
+      "text_ja": "LOVE"
     },
     {
       "description": {
@@ -94,9 +123,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "11626",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "返事をする"
@@ -115,7 +148,8 @@
         "白いウサギ",
         "赤いマフラー",
         "Oui"
-      ]
+      ],
+      "text_ja": "Oui!"
     },
     {
       "description": {
@@ -125,6 +159,9 @@
         "calm"
       ],
       "id": "11627",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "座って休む"
       },
@@ -152,7 +189,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "11628",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "乾杯する"
       },
@@ -170,7 +211,8 @@
         "ウサギ",
         "グラス",
         "C'est bon"
-      ]
+      ],
+      "text_ja": "C'est bon!"
     },
     {
       "description": {
@@ -179,9 +221,14 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "11629",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "別れのあいさつ"
@@ -200,7 +247,8 @@
         "ウサギ",
         "二人",
         "Bye Bye"
-      ]
+      ],
+      "text_ja": "Bye Bye!"
     },
     {
       "description": {
@@ -210,6 +258,9 @@
         "confusion"
       ],
       "id": "11630",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "目を回す"
       },
@@ -236,9 +287,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "11631",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "了解する"
@@ -257,7 +312,8 @@
         "白いウサギ",
         "赤いマフラー",
         "OK"
-      ]
+      ],
+      "text_ja": "OK!"
     },
     {
       "description": {
@@ -267,6 +323,10 @@
         "calm"
       ],
       "id": "11632",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "荷物を運ぶ"
       },
@@ -294,9 +354,14 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "11633",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "おやすみ"
@@ -315,7 +380,8 @@
         "白いウサギ",
         "布団",
         "Good Night"
-      ]
+      ],
+      "text_ja": "Good Night"
     },
     {
       "description": {
@@ -325,6 +391,10 @@
         "calm"
       ],
       "id": "11634",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "背を向けて並ぶ"
       },
@@ -352,7 +422,11 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "11635",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "抱きつく"
       },
@@ -370,7 +444,8 @@
         "ウサギ",
         "抱擁",
         "Non"
-      ]
+      ],
+      "text_ja": "Non!"
     },
     {
       "description": {
@@ -381,6 +456,10 @@
         "calm"
       ],
       "id": "11636",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "寄り添って座る"
       },
@@ -408,7 +487,11 @@
         "surprise",
         "sadness"
       ],
+      "has_text": true,
       "id": "11637",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "転んでしまう"
       },
@@ -426,7 +509,8 @@
         "ウサギ",
         "転倒",
         "Catastrophe"
-      ]
+      ],
+      "text_ja": "Catastrophe!"
     },
     {
       "description": {
@@ -437,6 +521,10 @@
         "tired"
       ],
       "id": "11638",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "浮き輪で休む"
       },
@@ -464,6 +552,9 @@
         "excitement"
       ],
       "id": "11639",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "カメラを構える"
       },
@@ -491,7 +582,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "11640",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "楽しく並ぶ"
       },
@@ -509,7 +605,8 @@
         "ウサギ",
         "二人",
         "Happy"
-      ]
+      ],
+      "text_ja": "Happy"
     },
     {
       "description": {
@@ -519,6 +616,11 @@
         "calm"
       ],
       "id": "11641",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "傘を差して歩く"
       },
@@ -546,6 +648,11 @@
         "calm"
       ],
       "id": "11642",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "赤い傘を差す"
       },
@@ -572,7 +679,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "11643",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "風船を持つ"
       },
@@ -590,7 +701,8 @@
         "黒いウサギ",
         "風船",
         "Good"
-      ]
+      ],
+      "text_ja": "Good!"
     },
     {
       "description": {
@@ -601,6 +713,10 @@
         "excitement"
       ],
       "id": "11644",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "音楽に乗る"
       },
@@ -627,9 +743,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "11645",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ボールを抱える"
@@ -648,7 +768,8 @@
         "白いウサギ",
         "赤いボール",
         "Thank you"
-      ]
+      ],
+      "text_ja": "Thank you"
     },
     {
       "description": {
@@ -659,6 +780,10 @@
         "excitement"
       ],
       "id": "11646",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "集まって遊ぶ"
       },
@@ -686,7 +811,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "11647",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ごちそうを食べる"
       },
@@ -704,7 +834,8 @@
         "白いウサギ",
         "料理",
         "Yummy"
-      ]
+      ],
+      "text_ja": "Yummy!"
     },
     {
       "description": {
@@ -714,6 +845,10 @@
         "love"
       ],
       "id": "11648",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "抱きしめる"
       },
@@ -741,6 +876,10 @@
         "calm"
       ],
       "id": "11649",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "荷物を持って歩く"
       },
@@ -768,9 +907,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "11650",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "誕生日を祝う"
@@ -789,7 +933,8 @@
         "白いウサギ",
         "ケーキ",
         "Happy Birthday"
-      ]
+      ],
+      "text_ja": "Happy Birth Day!"
     },
     {
       "description": {
@@ -799,6 +944,9 @@
         "confusion"
       ],
       "id": "11651",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "疑問を持つ"
       },
@@ -826,6 +974,9 @@
         "surprise"
       ],
       "id": "11652",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "驚いて振り向く"
       },
@@ -853,9 +1004,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "11653",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "出発する"
@@ -874,7 +1029,8 @@
         "白いウサギ",
         "スケートボード",
         "Let's GO"
-      ]
+      ],
+      "text_ja": "Let's GO!"
     },
     {
       "description": {
@@ -885,6 +1041,9 @@
         "confusion"
       ],
       "id": "11654",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "物陰から顔を出す"
       },
@@ -911,9 +1070,14 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "11655",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "謝る"
@@ -932,7 +1096,8 @@
         "ウサギ",
         "二人",
         "Pardon"
-      ]
+      ],
+      "text_ja": "Pardon?"
     },
     {
       "description": {
@@ -943,6 +1108,10 @@
         "excitement"
       ],
       "id": "11656",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "楽器を弾く"
       },
@@ -971,6 +1140,10 @@
         "joy"
       ],
       "id": "11657",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "肩を組む"
       },
@@ -998,6 +1171,10 @@
         "calm"
       ],
       "id": "11658",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "並んで立つ"
       },
@@ -1024,7 +1201,13 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "11659",
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "車で走る"
       },
@@ -1042,7 +1225,8 @@
         "赤い車",
         "二人",
         "Oui Oui"
-      ]
+      ],
+      "text_ja": "Oui Oui!"
     },
     {
       "description": {
@@ -1079,9 +1263,13 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "11661",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "贈り物を渡す"
@@ -1100,7 +1288,8 @@
         "プレゼント",
         "リボン",
         "for you"
-      ]
+      ],
+      "text_ja": "for you!"
     },
     {
       "description": {

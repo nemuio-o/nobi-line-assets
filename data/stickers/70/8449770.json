@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、返答・お礼・あいさつなどのやり取りに使えるフォーマルな敬語表現のスタンプセット（全40種）。"
+    },
+    "tone": "formal"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +21,9 @@
       "id": "211966638",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ピンクと黄色の水玉ハートで感謝するシール"
@@ -25,6 +38,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "シール",
         "マスキングテープ",
@@ -45,6 +62,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "たくさんの水玉ハートに感謝を込めるシール"
       },
@@ -58,6 +78,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "シール",
         "マスキングテープ",
@@ -78,6 +102,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "黄色の花と葉のマステ風ありがとう"
       },
@@ -91,6 +118,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シール",
         "マスキングテープ",
@@ -111,6 +141,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "オレンジの丸い果実風お気遣い感謝"
       },
@@ -124,6 +157,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シール",
         "マスキングテープ",
@@ -144,6 +180,9 @@
         "thanks",
         "answer"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "オレンジとピンクのテープのこちらこそ感謝"
       },
@@ -157,6 +196,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "シール",
         "マスキングテープ",
@@ -176,6 +219,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "黄色とオレンジのマステの助かりました"
       },
@@ -189,6 +235,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シール",
         "マスキングテープ",
@@ -209,6 +258,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ピンクと黄色の花柄マステの嬉しかったです"
       },
@@ -222,6 +274,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "シール",
         "マスキングテープ",
@@ -242,6 +298,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ピンクの花と緑の葉のお世話になります"
       },
@@ -255,6 +314,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "シール",
         "マスキングテープ",
@@ -271,6 +334,7 @@
         "fear",
         "gratitude"
       ],
+      "has_text": true,
       "id": "211966646",
       "intent": [
         "request",
@@ -289,12 +353,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シール",
         "マスキングテープ",
         "お手数おかけします",
         "敬語"
-      ]
+      ],
+      "text_ja": "お手数おかけします"
     },
     {
       "description": {
@@ -309,6 +377,9 @@
         "question",
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "オレンジストライプのお手伝いできますか"
       },
@@ -322,6 +393,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シール",
         "マスキングテープ",
@@ -340,6 +414,9 @@
       "id": "211966648",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "オレンジの太陽デザインのおはようございます"
@@ -374,6 +451,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "黄色い太陽シールのこんにちは"
       },
@@ -403,9 +483,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "211966650",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "三日月と星の夜デザインのこんばんは"
@@ -426,7 +510,8 @@
         "こんばんは",
         "月",
         "夜"
-      ]
+      ],
+      "text_ja": "こんばんは！"
     },
     {
       "description": {
@@ -453,6 +538,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シール",
         "マスキングテープ",
@@ -475,6 +563,9 @@
         "ok",
         "answer"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ピンクの花びらと黄色の星の大丈夫です"
       },
@@ -488,6 +579,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "シール",
         "マスキングテープ",
@@ -508,6 +603,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ピンクと黄色のテープのお疲れ様です"
       },
@@ -521,6 +619,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "シール",
         "マスキングテープ",
@@ -553,6 +655,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シール",
         "マスキングテープ",
@@ -585,6 +690,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シール",
         "マスキングテープ",
@@ -619,6 +727,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シール",
         "マスキングテープ",
@@ -653,6 +764,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シール",
         "マスキングテープ",
@@ -685,6 +799,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シール",
         "マスキングテープ",
@@ -718,6 +835,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "シール",
         "マスキングテープ",
@@ -739,6 +860,9 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "緑の葉っぱシールのよろしくお願いします"
       },
@@ -752,6 +876,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シール",
         "マスキングテープ",
@@ -772,6 +899,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "黄色とピンクの花のおめでとうございます"
       },
@@ -785,6 +915,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シール",
         "マスキングテープ",
@@ -805,6 +938,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ピンクの桜シールのめでとうございます"
       },
@@ -818,6 +954,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シール",
         "マスキングテープ",
@@ -835,6 +974,9 @@
         "excitement"
       ],
       "id": "211966663",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "黄色とオレンジの星シールのステキです"
       },
@@ -882,6 +1024,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "シール",
         "マスキングテープ",
@@ -912,6 +1058,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シール",
         "マスキングテープ",
@@ -945,6 +1094,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シール",
         "マスキングテープ",
@@ -965,6 +1117,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "オレンジのフリル花のお大事にしてください"
       },
@@ -978,6 +1133,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シール",
         "マスキングテープ",
@@ -994,6 +1152,7 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "211966668",
       "intent": [
         "apology"
@@ -1017,7 +1176,8 @@
         "すみません",
         "謝罪",
         "汗"
-      ]
+      ],
+      "text_ja": "すみません"
     },
     {
       "description": {
@@ -1044,6 +1204,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シール",
         "マスキングテープ",
@@ -1060,6 +1223,7 @@
         "calm",
         "sadness"
       ],
+      "has_text": true,
       "id": "211966670",
       "intent": [
         "answer"
@@ -1077,13 +1241,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シール",
         "マスキングテープ",
         "延期です",
         "予定変更",
         "敬語"
-      ]
+      ],
+      "text_ja": "延期です"
     },
     {
       "description": {
@@ -1110,6 +1278,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シール",
         "マスキングテープ",
@@ -1143,6 +1314,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シール",
         "マスキングテープ",
@@ -1172,6 +1346,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シール",
         "マスキングテープ",
@@ -1193,6 +1370,9 @@
         "request",
         "farewell"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ピンクの花シールのまたお願いします"
       },
@@ -1206,6 +1386,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "シール",
         "マスキングテープ",
@@ -1222,10 +1406,14 @@
         "confusion",
         "sadness"
       ],
+      "has_text": true,
       "id": "211966675",
       "intent": [
         "refuse",
         "answer"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "グレーの雲と紫の汗のなかなか難しいです"
@@ -1240,13 +1428,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シール",
         "マスキングテープ",
         "難しいです",
         "雲",
         "敬語"
-      ]
+      ],
+      "text_ja": "なかなか難しいです"
     },
     {
       "description": {
@@ -1259,6 +1451,9 @@
       "id": "211966676",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "3本の旗が立つ応援してますスタンプ"
@@ -1273,6 +1468,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シール",
         "マスキングテープ",
@@ -1292,6 +1490,9 @@
       "id": "211966677",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "夜空の星と月のおやすみなさい"

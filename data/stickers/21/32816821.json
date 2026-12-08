@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "family"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、あいさつ・同意・お礼などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,10 +19,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "815565305",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "敬礼して了解ですと答えるオレンジ服の女の子"
@@ -26,13 +41,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "了解です",
         "敬語",
         "敬礼",
         "3D",
         "女の子"
-      ]
+      ],
+      "text_ja": "了解です"
     },
     {
       "description": {
@@ -41,10 +60,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "815565306",
       "intent": [
         "answer",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "小鳥たちと手を挙げてはーいと返事する女の子"
@@ -64,7 +88,8 @@
         "返事",
         "小鳥",
         "女の子"
-      ]
+      ],
+      "text_ja": "はーい"
     },
     {
       "description": {
@@ -74,10 +99,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "815565307",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ピンクの大きなOKの文字を抱える女の子"
@@ -92,12 +121,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "OKです",
         "了解",
         "敬語",
         "女の子"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -110,6 +144,9 @@
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "目を閉じて承知しましたとお辞儀する女の子"
@@ -124,6 +161,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "承知しました",
         "お辞儀",
@@ -140,9 +180,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "815565309",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "太陽のマークと朝のおはようございますの挨拶"
@@ -157,13 +202,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おはようございます",
         "朝",
         "太陽",
         "敬語",
         "女の子"
-      ]
+      ],
+      "text_ja": "おはようございます"
     },
     {
       "description": {
@@ -172,9 +221,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "815565310",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "ニワトリを抱えておはようございますと挨拶する女の子"
@@ -189,13 +243,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おはようございます",
         "ニワトリ",
         "朝",
         "敬語",
         "女の子"
-      ]
+      ],
+      "text_ja": "おはよう"
     },
     {
       "description": {
@@ -205,9 +263,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "815565311",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "赤いハート風船を持つ女の子のこんにちは"
@@ -228,7 +291,8 @@
         "ハート",
         "挨拶",
         "女の子"
-      ]
+      ],
+      "text_ja": "こんにちは"
     },
     {
       "description": {
@@ -237,9 +301,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "815565312",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "星に囲まれて光を抱える女の子のこんばんは"
@@ -260,7 +329,8 @@
         "星",
         "挨拶",
         "女の子"
-      ]
+      ],
+      "text_ja": "こんばんは"
     },
     {
       "description": {
@@ -270,11 +340,15 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "815565313",
       "intent": [
         "greeting",
         "thanks",
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "目を閉じてぺこりとお辞儀する女の子"
@@ -289,12 +363,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ぺこり",
         "お辞儀",
         "丁寧",
         "女の子"
-      ]
+      ],
+      "text_ja": "ぺこり"
     },
     {
       "description": {
@@ -304,9 +382,14 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "815565314",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "大きな赤いハートを抱えて感謝する女の子"
@@ -321,13 +404,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ありがとうございます",
         "ハート",
         "感謝",
         "敬語",
         "女の子"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -337,9 +424,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "815565315",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "2つの赤いハート風船を持ってありがとうと伝える女の子"
@@ -360,7 +452,8 @@
         "ハート",
         "感謝",
         "女の子"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -370,9 +463,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "815565316",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "キラキラの中で手を合わせて感謝ですと喜ぶ女の子"
@@ -387,12 +484,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "感謝です",
         "キラキラ",
         "敬語",
         "女の子"
-      ]
+      ],
+      "text_ja": "感謝です"
     },
     {
       "description": {
@@ -402,10 +504,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "815565317",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "CHAIマグカップを持って労う女の子"
@@ -420,13 +526,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おつかれさまです",
         "チャイ",
         "マグカップ",
         "労い",
         "敬語"
-      ]
+      ],
+      "text_ja": "CHAI"
     },
     {
       "description": {
@@ -436,10 +546,15 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "815565318",
       "intent": [
         "comfort",
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "緑茶の湯飲みをお盆で運ぶおつかれさまでした"
@@ -454,13 +569,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おつかれさまでした",
         "お茶",
         "労い",
         "敬語",
         "女の子"
-      ]
+      ],
+      "text_ja": "おつかれ"
     },
     {
       "description": {
@@ -470,9 +589,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "815565319",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "目を閉じてうんうんと大きく頷く女の子"
@@ -493,7 +616,8 @@
         "同意",
         "共感",
         "女の子"
-      ]
+      ],
+      "text_ja": "うん うん うん"
     },
     {
       "description": {
@@ -503,10 +627,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "815565320",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "キラキラと一緒によろしくおねがいしますと頭を下げる女の子"
@@ -521,12 +649,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "よろしくおねがいします",
         "お辞儀",
         "敬語",
         "女の子"
-      ]
+      ],
+      "text_ja": "よろしくおねがいします"
     },
     {
       "description": {
@@ -536,10 +669,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "815565321",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "目を閉じて親指を立てるぐっとサインの女の子"
@@ -554,12 +691,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ぐっ",
         "グッド",
         "いいね",
         "女の子"
-      ]
+      ],
+      "text_ja": "ぐっ"
     },
     {
       "description": {
@@ -568,10 +709,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "815565322",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "キラキラの中でいいですねと微笑む女の子"
@@ -586,12 +731,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "いいですね",
         "賛成",
         "敬語",
         "女の子"
-      ]
+      ],
+      "text_ja": "いいですね"
     },
     {
       "description": {
@@ -601,9 +751,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "815565323",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "ピンクのハートを浮かべてうれしいですと喜ぶ女の子"
@@ -618,13 +773,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "うれしいです",
         "喜び",
         "ハート",
         "敬語",
         "女の子"
-      ]
+      ],
+      "text_ja": "うれしいです"
     },
     {
       "description": {
@@ -634,9 +794,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "815565324",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "両手を合わせておねがいしますと頼む女の子"
@@ -651,13 +816,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "おねがいします",
         "お願い",
         "依頼",
         "敬語",
         "女の子"
-      ]
+      ],
+      "text_ja": "おねがい"
     },
     {
       "description": {
@@ -666,7 +836,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "815565325",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "口元を押さえてぷぷぷと忍び笑いする女の子"
       },
@@ -685,7 +859,8 @@
         "笑い",
         "くすくす",
         "女の子"
-      ]
+      ],
+      "text_ja": "ぷぷぷ"
     },
     {
       "description": {
@@ -695,7 +870,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "815565326",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "3つの赤いハート風船を持つwith Loveの女の子"
       },
@@ -715,7 +895,8 @@
         "風船",
         "愛情",
         "女の子"
-      ]
+      ],
+      "text_ja": "with Love"
     },
     {
       "description": {
@@ -726,6 +907,10 @@
         "joy"
       ],
       "id": "815565327",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ピンクのハートを3つ吹き飛ばす投げキッスの女の子"
       },
@@ -739,6 +924,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "投げキッス",
         "ハート",
@@ -754,9 +942,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "815565328",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "紙吹雪の中でクラッカーを鳴らしてお祝いする女の子"
@@ -771,13 +964,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "おめでとうございます",
         "お祝い",
         "紙吹雪",
         "敬語",
         "女の子"
-      ]
+      ],
+      "text_ja": "おめでとうございます"
     },
     {
       "description": {
@@ -787,10 +985,15 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "815565329",
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "ピンクの布団でぬいぐるみと眠るおやすみなさい"
@@ -805,13 +1008,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "おやすみなさい",
         "布団",
         "夜",
         "敬語",
         "女の子"
-      ]
+      ],
+      "text_ja": "おやすみなさい"
     },
     {
       "description": {
@@ -821,9 +1029,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "815565330",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "ニワトリと一緒にまたねーと手を振る女の子"
@@ -844,7 +1057,8 @@
         "ニワトリ",
         "挨拶",
         "女の子"
-      ]
+      ],
+      "text_ja": "またねー"
     },
     {
       "description": {
@@ -854,9 +1068,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "815565331",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ドアから顔を出してまた連らくしますと告げる女の子"
@@ -871,13 +1089,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "また連絡します",
         "ドア",
         "退室",
         "敬語",
         "女の子"
-      ]
+      ],
+      "text_ja": "また連らくします"
     },
     {
       "description": {
@@ -887,9 +1109,13 @@
         "confusion",
         "sadness"
       ],
+      "has_text": true,
       "id": "815565332",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "汗をかいてあちゃーと頬を押さえる女の子"
@@ -909,7 +1135,8 @@
         "失敗",
         "焦り",
         "女の子"
-      ]
+      ],
+      "text_ja": "あちゃー"
     },
     {
       "description": {
@@ -919,6 +1146,9 @@
         "surprise"
       ],
       "id": "815565333",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "目を丸くして口を押さえて驚く女の子"
       },
@@ -947,9 +1177,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "815565334",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "キラキラに囲まれて楽しみですと期待する女の子"
@@ -964,13 +1198,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "楽しみです",
         "わくわく",
         "キラキラ",
         "敬語",
         "女の子"
-      ]
+      ],
+      "text_ja": "楽しみです"
     },
     {
       "description": {
@@ -979,9 +1218,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "815565335",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ドアを開けてやほーと顔を出す女の子"
@@ -1001,7 +1244,8 @@
         "挨拶",
         "ドア",
         "女の子"
-      ]
+      ],
+      "text_ja": "やほー"
     },
     {
       "description": {
@@ -1011,7 +1255,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "815565336",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "花びらの中で飛び跳ねてわーいと喜ぶ女の子"
       },
@@ -1025,13 +1274,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わーい",
         "喜び",
         "ジャンプ",
         "花びら",
         "女の子"
-      ]
+      ],
+      "text_ja": "わーい"
     },
     {
       "description": {
@@ -1041,10 +1294,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "815565337",
       "intent": [
         "farewell",
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "頭に小鳥を乗せていってらっしゃいと見送る女の子"
@@ -1064,7 +1322,8 @@
         "見送り",
         "小鳥",
         "女の子"
-      ]
+      ],
+      "text_ja": "いってらっしゃい"
     },
     {
       "description": {
@@ -1074,9 +1333,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "815565338",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "リュックを背負っていってきまーすと出かける女の子"
@@ -1096,7 +1359,8 @@
         "出発",
         "リュック",
         "女の子"
-      ]
+      ],
+      "text_ja": "いってきまーす"
     },
     {
       "description": {
@@ -1106,9 +1370,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "815565339",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "茶色のバッグを持ってただいまと帰る女の子"
@@ -1128,7 +1396,8 @@
         "帰宅",
         "バッグ",
         "女の子"
-      ]
+      ],
+      "text_ja": "ただいま"
     },
     {
       "description": {
@@ -1138,9 +1407,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "815565340",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "ハートに囲まれておかえりなさいと迎える女の子"
@@ -1155,12 +1429,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おかえりなさい",
         "出迎え",
         "ハート",
         "女の子"
-      ]
+      ],
+      "text_ja": "おかえりなさい"
     },
     {
       "description": {
@@ -1170,9 +1448,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "815565341",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "ハートを浮かべてよかったですと安堵する女の子"
@@ -1187,13 +1470,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "よかったです",
         "安心",
         "ホッとする",
         "敬語",
         "女の子"
-      ]
+      ],
+      "text_ja": "よかったです"
     },
     {
       "description": {
@@ -1203,10 +1491,14 @@
         "fear",
         "excitement"
       ],
+      "has_text": true,
       "id": "815565342",
       "intent": [
         "apology",
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "汗を飛ばしていそぎますと全力疾走する女の子"
@@ -1221,13 +1513,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "いそぎます",
         "急ぐ",
         "走る",
         "敬語",
         "女の子"
-      ]
+      ],
+      "text_ja": "いそぎます"
     },
     {
       "description": {
@@ -1237,9 +1533,13 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "815565343",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "バッグを持って走るもうすぐ着きますの女の子"
@@ -1254,13 +1554,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "もうすぐ着きます",
         "待ち合わせ",
         "走る",
         "敬語",
         "女の子"
-      ]
+      ],
+      "text_ja": "もうすぐ着きます"
     },
     {
       "description": {
@@ -1270,9 +1574,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "815565344",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ピンクのポンポンを振って応えんしてますと言う女の子"
@@ -1287,13 +1595,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "応援してます",
         "ポンポン",
         "エール",
         "敬語",
         "女の子"
-      ]
+      ],
+      "text_ja": "応えんしてます"
     }
   ],
   "license": "CC0-1.0",

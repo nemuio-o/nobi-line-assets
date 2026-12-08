@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、あいさつ・慰め・気遣い・別れ・おやすみなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -7,9 +17,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "208385502",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "麦わら帽子でおはよう"
@@ -31,7 +46,8 @@
         "ひまわり",
         "麦わら帽子",
         "夏"
-      ]
+      ],
+      "text_ja": "おはよう"
     },
     {
       "description": {
@@ -40,9 +56,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "208385503",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ひまわりとニワトリのおはようございます!!"
@@ -57,6 +78,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おはよう",
         "おはようございます",
@@ -64,7 +88,8 @@
         "ひまわり",
         "夏",
         "敬語"
-      ]
+      ],
+      "text_ja": "おはようございます!!"
     },
     {
       "description": {
@@ -73,9 +98,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "208385504",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "イルカと貝殻でおはよ〜!"
@@ -97,7 +128,8 @@
         "貝殻",
         "夏",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おはよ〜!"
     },
     {
       "description": {
@@ -107,9 +139,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "208385505",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "スイカの陰からこんにちは"
@@ -131,7 +169,8 @@
         "猫",
         "夏",
         "挨拶"
-      ]
+      ],
+      "text_ja": "こんにちは"
     },
     {
       "description": {
@@ -141,9 +180,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "208385506",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "打ち上げ花火の下でこんばんは〜"
@@ -165,7 +210,8 @@
         "夏祭り",
         "夜",
         "挨拶"
-      ]
+      ],
+      "text_ja": "こんばんは〜"
     },
     {
       "description": {
@@ -175,9 +221,15 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "208385507",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "布団でぐっすりおやすみ"
@@ -199,7 +251,8 @@
         "布団",
         "蚊取り豚",
         "夜"
-      ]
+      ],
+      "text_ja": "おやすみ"
     },
     {
       "description": {
@@ -209,9 +262,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "208385509",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "かき氷でおつかれさま♪"
@@ -232,7 +290,8 @@
         "かき氷",
         "夏",
         "労い"
-      ]
+      ],
+      "text_ja": "おつかれさま♪"
     },
     {
       "description": {
@@ -242,10 +301,15 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "208385511",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "冷たいグラスにつかまっておつかれ様です"
@@ -260,6 +324,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "男の子",
         "おつかれ様です",
@@ -267,7 +334,8 @@
         "夏",
         "労い",
         "敬語"
-      ]
+      ],
+      "text_ja": "おつかれ様です"
     },
     {
       "description": {
@@ -277,10 +345,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "208385513",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "朝顔と一緒によろしくお願いします。"
@@ -295,6 +367,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "男の子",
         "よろしくお願いします",
@@ -302,7 +377,8 @@
         "お辞儀",
         "挨拶",
         "敬語"
-      ]
+      ],
+      "text_ja": "よろしくお願いします。"
     },
     {
       "description": {
@@ -312,9 +388,15 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "208385515",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "ひまわりに囲まれてありがとう"
@@ -336,7 +418,8 @@
         "ひまわり",
         "ハート",
         "夏"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -345,9 +428,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "208385517",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "涙の池でごめんなさい"
@@ -368,7 +455,8 @@
         "謝罪",
         "泣く",
         "涙"
-      ]
+      ],
+      "text_ja": "ごめんなさい"
     },
     {
       "description": {
@@ -378,10 +466,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "208385519",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "法被姿でOKです!"
@@ -402,7 +495,8 @@
         "了解",
         "法被",
         "夏祭り"
-      ]
+      ],
+      "text_ja": "OKです!"
     },
     {
       "description": {
@@ -411,10 +505,16 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "208385521",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "イルカと浮き輪で了解です!"
@@ -429,6 +529,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "男の子",
         "了解です",
@@ -436,7 +539,8 @@
         "イルカ",
         "浮き輪",
         "夏"
-      ]
+      ],
+      "text_ja": "了解です!"
     },
     {
       "description": {
@@ -448,6 +552,10 @@
       "id": "208385523",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "兄弟で手を振るまたLINEするね"
@@ -479,9 +587,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "208385525",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "蝶々とひまわりでまたね"
@@ -503,7 +616,8 @@
         "ひまわり",
         "蝶",
         "夏"
-      ]
+      ],
+      "text_ja": "またね"
     },
     {
       "description": {
@@ -513,10 +627,15 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "208385527",
       "intent": [
         "thanks",
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "カエルのまたね!今日はありがとう"
@@ -538,7 +657,8 @@
         "感謝",
         "別れ",
         "夏"
-      ]
+      ],
+      "text_ja": "またね!今日はありがとう"
     },
     {
       "description": {
@@ -548,9 +668,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "208385529",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "プレゼントを掲げておめでとう"
@@ -572,7 +698,8 @@
         "プレゼント",
         "誕生日",
         "ひまわり"
-      ]
+      ],
+      "text_ja": "おめでとう"
     },
     {
       "description": {
@@ -582,9 +709,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "208385531",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "クラッカーを鳴らす猫のおめでとう"
@@ -605,7 +737,8 @@
         "お祝い",
         "クラッカー",
         "ひまわり"
-      ]
+      ],
+      "text_ja": "おめでとう"
     },
     {
       "description": {
@@ -614,7 +747,12 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "208385533",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "汗だくであ〜あつい"
       },
@@ -635,7 +773,8 @@
         "猛暑",
         "汗",
         "夏"
-      ]
+      ],
+      "text_ja": "あ〜あつい"
     },
     {
       "description": {
@@ -644,7 +783,13 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "208385535",
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "うちわで仰ぐあついね〜!"
       },
@@ -664,7 +809,8 @@
         "暑い",
         "うちわ",
         "夏"
-      ]
+      ],
+      "text_ja": "あついね〜!"
     },
     {
       "description": {
@@ -674,9 +820,15 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "208385537",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "food"
       ],
       "name": {
         "ja": "アイスを食べながら涼んですごしてね"
@@ -697,7 +849,8 @@
         "アイス",
         "気遣い",
         "夏"
-      ]
+      ],
+      "text_ja": "涼んですごしてね"
     },
     {
       "description": {
@@ -707,9 +860,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "208385539",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "ストロー付きドリンクで水分補給してね"
@@ -730,7 +888,8 @@
         "熱中症対策",
         "夏",
         "気遣い"
-      ]
+      ],
+      "text_ja": "水分補給してね"
     },
     {
       "description": {
@@ -740,9 +899,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "208385541",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "浮き輪を持ってプール行こう!"
@@ -764,7 +928,8 @@
         "浮き輪",
         "水着",
         "夏"
-      ]
+      ],
+      "text_ja": "プール行こう!"
     },
     {
       "description": {
@@ -774,9 +939,15 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "208385543",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "浴衣姿でお祭り行こう"
@@ -798,7 +969,8 @@
         "浴衣",
         "花火",
         "誘い"
-      ]
+      ],
+      "text_ja": "お祭り行こう"
     },
     {
       "description": {
@@ -808,9 +980,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "208385545",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "金魚鉢と猫の暑中お見舞い申し上げます"
@@ -832,7 +1009,8 @@
         "金魚",
         "夏",
         "挨拶"
-      ]
+      ],
+      "text_ja": "暑中お見舞い申し上げます"
     },
     {
       "description": {
@@ -842,9 +1020,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "208385547",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "丸ごとスイカと暑中お見舞い申し上げます"
@@ -866,7 +1049,8 @@
         "青空",
         "夏",
         "挨拶"
-      ]
+      ],
+      "text_ja": "暑中お見舞い申し上げます"
     },
     {
       "description": {
@@ -875,9 +1059,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "208385549",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "スイカにかぶりつく暑中お見舞い申し上げます"
@@ -898,7 +1087,8 @@
         "スイカ",
         "ひまわり",
         "夏"
-      ]
+      ],
+      "text_ja": "暑中お見舞い申し上げます"
     },
     {
       "description": {
@@ -910,6 +1100,9 @@
       "id": "208385551",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "風鈴と朝顔の残暑お見舞い申し上げます"
@@ -941,9 +1134,14 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "208385553",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "カエルの暑いので無理しないでね"
@@ -964,7 +1162,8 @@
         "暑い",
         "気遣い",
         "夏"
-      ]
+      ],
+      "text_ja": "暑いので無理しないでね"
     },
     {
       "description": {
@@ -974,9 +1173,14 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "208385555",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "汗をかく少年と熱中症に気をつけて"
@@ -998,7 +1202,8 @@
         "暑い",
         "気遣い",
         "夏"
-      ]
+      ],
+      "text_ja": "水分とってね〜"
     },
     {
       "description": {
@@ -1008,9 +1213,14 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "208385556",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "炎天下で熱中症に注意してね"
@@ -1031,7 +1241,8 @@
         "注意",
         "夏",
         "気遣い"
-      ]
+      ],
+      "text_ja": "熱中症に注意してね"
     },
     {
       "description": {
@@ -1044,6 +1255,11 @@
       "id": "208385557",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "少年と猫の暑いので体調に気をつけてね"
@@ -1076,6 +1292,10 @@
         "joy"
       ],
       "id": "208385558",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "麦わら帽子と白い猫"
       },
@@ -1089,6 +1309,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "麦わら帽子",
@@ -1106,6 +1329,10 @@
         "joy"
       ],
       "id": "208385559",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "しゃがんで手持ち花火をする少年"
       },
@@ -1136,6 +1363,10 @@
         "excitement"
       ],
       "id": "208385560",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "浮き輪で水遊びする少年"
       },
@@ -1165,6 +1396,10 @@
         "tired"
       ],
       "id": "208385561",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "扇風機の前で「あつい」と伸びる猫"
       },
@@ -1194,6 +1429,10 @@
         "joy"
       ],
       "id": "208385562",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "スイカをあーんと食べる少年"
       },
@@ -1224,6 +1463,9 @@
         "joy"
       ],
       "id": "208385563",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "両手をバタバタさせて喜ぶ少年"
       },
@@ -1254,6 +1496,10 @@
         "joy"
       ],
       "id": "208385564",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ぎゅっと抱きしめる兄弟"
       },
@@ -1267,6 +1513,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "男の子",
         "兄弟",
@@ -1284,7 +1533,12 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "208385565",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "バナナをもぐもぐ食べる少年"
       },
@@ -1304,7 +1558,8 @@
         "バナナ",
         "食べる",
         "おやつ"
-      ]
+      ],
+      "text_ja": "もぐもぐ"
     }
   ],
   "license": "CC0-1.0",

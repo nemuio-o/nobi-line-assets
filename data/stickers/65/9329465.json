@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、別れ・おやすみ・お願い・同意などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -7,6 +18,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "240467534",
       "intent": [
         "greeting"
@@ -30,7 +42,8 @@
         "挨拶",
         "顔出し",
         "紫"
-      ]
+      ],
+      "text_ja": "こんにちは♥"
     },
     {
       "description": {
@@ -130,6 +143,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "240467538",
       "intent": [
         "farewell"
@@ -153,7 +167,8 @@
         "外出",
         "出発",
         "散歩"
-      ]
+      ],
+      "text_ja": "行ってきます♪"
     },
     {
       "description": {
@@ -254,6 +269,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "240467542",
       "name": {
         "ja": "もぐもぐ"
@@ -274,7 +290,8 @@
         "もぐもぐ",
         "エサ",
         "2匹"
-      ]
+      ],
+      "text_ja": "もぐもぐ♪"
     },
     {
       "description": {
@@ -283,6 +300,7 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "240467543",
       "intent": [
         "question"
@@ -306,7 +324,8 @@
         "はてな",
         "首かしげ",
         "不思議"
-      ]
+      ],
+      "text_ja": "？"
     },
     {
       "description": {
@@ -316,6 +335,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "240467544",
       "intent": [
         "encourage"
@@ -339,7 +359,8 @@
         "頑張れ",
         "ガッツポーズ",
         "元気"
-      ]
+      ],
+      "text_ja": "ガンバッ!!!"
     },
     {
       "description": {
@@ -407,6 +428,7 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "240467547",
       "intent": [
         "celebrate"
@@ -430,7 +452,8 @@
         "お祝い",
         "2匹",
         "笑顔"
-      ]
+      ],
+      "text_ja": "おめでとう♥"
     },
     {
       "description": {
@@ -440,6 +463,9 @@
         "sadness"
       ],
       "id": "240467548",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "かなしい"
       },
@@ -528,6 +554,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "240467551",
       "name": {
         "ja": "きゃははっ"
@@ -548,7 +575,8 @@
         "大笑い",
         "転げ回る",
         "楽しい"
-      ]
+      ],
+      "text_ja": "きゃははっ♥"
     },
     {
       "description": {
@@ -588,6 +616,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "240467553",
       "name": {
         "ja": "忙しいの"
@@ -602,13 +631,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "フェレット",
         "忙しい",
         "スリッパ",
         "いたずら",
         "運び屋"
-      ]
+      ],
+      "text_ja": "忙しいの♪"
     },
     {
       "description": {
@@ -650,6 +683,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "遊ぼ♪"
       },
@@ -663,6 +699,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "フェレット",
         "遊ぼ",
@@ -678,6 +717,7 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "240467556",
       "intent": [
         "question"
@@ -701,7 +741,8 @@
         "2匹",
         "興味津々",
         "疑問"
-      ]
+      ],
+      "text_ja": "…何かしら？"
     },
     {
       "description": {
@@ -711,6 +752,7 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "240467557",
       "name": {
         "ja": "う〜ん"
@@ -731,7 +773,8 @@
         "横顔",
         "うーん",
         "思案"
-      ]
+      ],
+      "text_ja": "…う〜ん…。"
     },
     {
       "description": {
@@ -771,9 +814,13 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "240467559",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "さすが"
@@ -794,7 +841,8 @@
         "称賛",
         "ハート",
         "笑顔"
-      ]
+      ],
+      "text_ja": "さすが♥"
     },
     {
       "description": {
@@ -832,6 +880,7 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "240467561",
       "name": {
         "ja": "コソコソ"
@@ -852,7 +901,8 @@
         "コソコソ",
         "潜り込み",
         "いたずら"
-      ]
+      ],
+      "text_ja": "コソコソ…♪"
     },
     {
       "description": {
@@ -862,6 +912,7 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "240467562",
       "name": {
         "ja": "休憩なのら"
@@ -882,7 +933,8 @@
         "伸び",
         "仰向け",
         "リラックス"
-      ]
+      ],
+      "text_ja": "ビロ〜ン♪"
     },
     {
       "description": {
@@ -1039,6 +1091,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "フェレット",
         "お願い",
@@ -1089,6 +1144,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "おやすみなさい"
       },
@@ -1102,6 +1160,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "フェレット",
         "おやすみ",
@@ -1119,6 +1180,9 @@
         "love"
       ],
       "id": "240467570",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "わ〜い"
       },
@@ -1148,7 +1212,11 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "240467571",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "すき"
       },
@@ -1168,7 +1236,8 @@
         "仲良し",
         "ハート",
         "2匹"
-      ]
+      ],
+      "text_ja": "すき♥"
     },
     {
       "description": {
@@ -1211,6 +1280,7 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "240467573",
       "intent": [
         "thanks",
@@ -1229,13 +1299,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "フェレット",
         "お疲れさま",
         "お辞儀",
         "丁寧",
         "挨拶"
-      ]
+      ],
+      "text_ja": "お疲れさまです。"
     }
   ],
   "license": "CC0-1.0",

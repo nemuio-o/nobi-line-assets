@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、応援・お祝い・あいさつなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -184,6 +195,10 @@
         "excitement"
       ],
       "id": "13149",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "二人で楽しく踊る"
       },
@@ -321,6 +336,7 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "13154",
       "intent": [
         "refuse",
@@ -343,7 +359,8 @@
         "断る",
         "NO",
         "拒否"
-      ]
+      ],
+      "text_ja": "NO"
     },
     {
       "description": {
@@ -356,6 +373,9 @@
       "id": "13155",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ポンポンを持って応援"
@@ -385,6 +405,9 @@
         "excitement"
       ],
       "id": "13156",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "華やかに歌う"
       },
@@ -413,6 +436,9 @@
         "joy"
       ],
       "id": "13157",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "投げキッス"
       },
@@ -497,6 +523,9 @@
         "calm"
       ],
       "id": "13160",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "二人で肩を組む"
       },
@@ -581,6 +610,9 @@
         "joy"
       ],
       "id": "13163",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "寝転んで音楽を聴く"
       },
@@ -637,6 +669,10 @@
         "tired"
       ],
       "id": "13165",
+      "motif": [
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "お茶でひと休み"
       },
@@ -693,6 +729,9 @@
         "joy"
       ],
       "id": "13167",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートに囲まれて喜ぶ"
       },
@@ -776,6 +815,9 @@
         "excitement"
       ],
       "id": "13170",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "音楽に合わせて踊る"
       },
@@ -831,6 +873,9 @@
         "joy"
       ],
       "id": "13172",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートを届ける"
       },
@@ -859,6 +904,10 @@
         "calm"
       ],
       "id": "13173",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "布団でおやすみ"
       },
@@ -1005,6 +1054,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "誕生日を祝う"
       },
@@ -1033,6 +1086,10 @@
         "excitement"
       ],
       "id": "13179",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "みんなで楽しく歌う"
       },
@@ -1116,6 +1173,9 @@
         "joy"
       ],
       "id": "13182",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートいっぱいの笑顔"
       },

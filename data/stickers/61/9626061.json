@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "食べ物・グルメモチーフを中心に、お願い・返答・質問などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +19,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "250580102",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "旦那キャラ「今日のご飯はなに？」"
@@ -31,7 +46,8 @@
         "今日のご飯",
         "質問",
         "食事"
-      ]
+      ],
+      "text_ja": "旦那"
     },
     {
       "description": {
@@ -41,7 +57,11 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "250580103",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "旦那キャラ「ハラへったあ〜」"
       },
@@ -61,7 +81,8 @@
         "空腹",
         "ハラへった",
         "食事"
-      ]
+      ],
+      "text_ja": "旦那"
     },
     {
       "description": {
@@ -72,6 +93,10 @@
         "sadness"
       ],
       "id": "250580104",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "旦那キャラ「おなかペコペコやねん」"
       },
@@ -101,6 +126,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "250580105",
       "intent": [
         "request"
@@ -124,7 +150,8 @@
         "がっつり",
         "食事",
         "リクエスト"
-      ]
+      ],
+      "text_ja": "がっつり食いたいっス"
     },
     {
       "description": {
@@ -133,10 +160,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "250580106",
       "intent": [
         "answer",
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "旦那キャラ「和食」"
@@ -157,7 +188,8 @@
         "ご飯",
         "リクエスト",
         "夫婦"
-      ]
+      ],
+      "text_ja": "旦那"
     },
     {
       "description": {
@@ -167,10 +199,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "250580107",
       "intent": [
         "answer",
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "旦那キャラ「中華」"
@@ -191,7 +227,8 @@
         "ラーメン",
         "リクエスト",
         "夫婦"
-      ]
+      ],
+      "text_ja": "中華"
     },
     {
       "description": {
@@ -201,10 +238,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "250580108",
       "intent": [
         "answer",
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "旦那キャラ「洋食」"
@@ -225,7 +266,8 @@
         "肉",
         "ピザ",
         "夫婦"
-      ]
+      ],
+      "text_ja": "洋食"
     },
     {
       "description": {
@@ -235,6 +277,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "250580109",
       "intent": [
         "request"
@@ -257,7 +300,8 @@
         "食べたい",
         "リクエスト",
         "食事"
-      ]
+      ],
+      "text_ja": "が食べたーい"
     },
     {
       "description": {
@@ -326,6 +370,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "250580112",
       "intent": [
         "question"
@@ -348,7 +393,8 @@
         "買い物",
         "質問",
         "夫婦"
-      ]
+      ],
+      "text_ja": "買いに行かんの？"
     },
     {
       "description": {
@@ -357,6 +403,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": false,
       "id": "250580113",
       "name": {
         "ja": "無言で見つめる旦那キャラ"
@@ -371,6 +418,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "旦那",
         "無言",
@@ -404,6 +454,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "旦那",
         "豪華",
@@ -420,6 +473,7 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "250580115",
       "intent": [
         "thanks",
@@ -444,7 +498,8 @@
         "喜び",
         "感謝",
         "夫婦"
-      ]
+      ],
+      "text_ja": "最高や"
     },
     {
       "description": {
@@ -554,6 +609,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "250580119",
       "intent": [
         "question"
@@ -577,7 +633,8 @@
         "質問",
         "おつかい",
         "夫婦"
-      ]
+      ],
+      "text_ja": "何か買うものある？"
     },
     {
       "description": {
@@ -747,6 +804,7 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "250580125",
       "intent": [
         "apology",
@@ -765,13 +823,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "旦那",
         "遅くなる",
         "連絡",
         "残業",
         "夫婦"
-      ]
+      ],
+      "text_ja": "ちとおそくなる"
     },
     {
       "description": {
@@ -848,6 +910,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "旦那キャラ「肉くいてぇ肉!!」"
       },
@@ -877,9 +942,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "250580129",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "旦那キャラ「ビールものみてぇ…」"
@@ -900,7 +969,8 @@
         "晩酌",
         "お酒",
         "夫婦"
-      ]
+      ],
+      "text_ja": "ビールものみてぇ…"
     },
     {
       "description": {
@@ -980,6 +1050,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "旦那キャラ「こってり！」"
       },
@@ -1042,6 +1115,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "魚着ぐるみの旦那キャラ「さかなさかな」"
       },
@@ -1075,6 +1151,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ニワトリ着ぐるみの旦那キャラ「コケッコッコー」"
       },
@@ -1104,9 +1183,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "250580136",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "牛着ぐるみの旦那キャラ「旦那牛」"
@@ -1127,7 +1210,8 @@
         "牛",
         "着ぐるみ",
         "夫婦"
-      ]
+      ],
+      "text_ja": "旦那牛"
     },
     {
       "description": {
@@ -1140,6 +1224,9 @@
       "id": "250580137",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ブタの被り物をした旦那キャラ"
@@ -1154,6 +1241,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "旦那",
         "豚肉",
@@ -1170,7 +1260,11 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "250580138",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "旦那キャラ「あげ物は人を幸せにするね」"
       },
@@ -1190,7 +1284,8 @@
         "幸せ",
         "食事",
         "夫婦"
-      ]
+      ],
+      "text_ja": "あげ物は人を幸せにするね"
     },
     {
       "description": {
@@ -1199,10 +1294,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "250580139",
       "intent": [
         "answer",
         "refuse"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "旦那キャラ「今日ご飯いらないです」"
@@ -1223,7 +1322,8 @@
         "連絡",
         "飲み会",
         "夫婦"
-      ]
+      ],
+      "text_ja": "今日ご飯いらないです"
     },
     {
       "description": {
@@ -1233,6 +1333,7 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "250580140",
       "intent": [
         "apology"
@@ -1256,7 +1357,8 @@
         "謝罪",
         "冷や汗",
         "夫婦"
-      ]
+      ],
+      "text_ja": "すみません"
     },
     {
       "description": {

@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、同意・了解・OK・謝罪などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +18,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "235371934",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "かぼちゃ衣装でHAPPY HALLOWEEN"
@@ -32,7 +47,8 @@
         "仮装",
         "秋",
         "お祝い"
-      ]
+      ],
+      "text_ja": "HAPPY HALLOWEEN"
     },
     {
       "description": {
@@ -42,6 +58,9 @@
         "joy"
       ],
       "id": "235371935",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "キャンディを持つドレス姿のリス"
       },
@@ -71,7 +90,11 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "235371936",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ミイラ姿でふひひ"
       },
@@ -92,7 +115,8 @@
         "ハロウィン",
         "仮装",
         "不気味"
-      ]
+      ],
+      "text_ja": "ふひひ"
     },
     {
       "description": {
@@ -103,6 +127,9 @@
         "confusion"
       ],
       "id": "235371937",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "かぼちゃをかぶって真顔"
       },
@@ -116,6 +143,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "リス",
         "かぼちゃ",
@@ -133,6 +163,10 @@
         "excitement"
       ],
       "id": "235371938",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ステッキを振る魔法使いリス"
       },
@@ -146,6 +180,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "リス",
         "魔法",
@@ -163,6 +200,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "235371939",
       "intent": [
         "ok",
@@ -187,7 +225,8 @@
         "ハロウィン",
         "キャンディ",
         "了解"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -196,10 +235,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "235371940",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "お化けと一緒に了解です"
@@ -220,7 +263,8 @@
         "了解",
         "お化け",
         "ハロウィン"
-      ]
+      ],
+      "text_ja": "了解です"
     },
     {
       "description": {
@@ -230,10 +274,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "235371941",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "マント姿でよろしくお願いします"
@@ -254,7 +302,8 @@
         "マント",
         "ハロウィン",
         "挨拶"
-      ]
+      ],
+      "text_ja": "よろしくお願いします"
     },
     {
       "description": {
@@ -265,6 +314,9 @@
         "joy"
       ],
       "id": "235371942",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "キャンディに囲まれてジャンプ"
       },
@@ -293,9 +345,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "235371943",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ほうきで飛ぶGOOD NIGHT"
@@ -317,7 +374,8 @@
         "ほうき",
         "ハロウィン",
         "夜"
-      ]
+      ],
+      "text_ja": "GOOD NIGHT"
     },
     {
       "description": {
@@ -327,9 +385,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "235371944",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "朝日を浴びておはよう!"
@@ -351,7 +414,8 @@
         "朝",
         "太陽",
         "元気"
-      ]
+      ],
+      "text_ja": "おはよう!"
     },
     {
       "description": {
@@ -361,9 +425,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "235371945",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "マグカップでおつかれさまです"
@@ -385,7 +454,8 @@
         "マグカップ",
         "イチョウ",
         "秋"
-      ]
+      ],
+      "text_ja": "おつかれさまです"
     },
     {
       "description": {
@@ -395,9 +465,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "235371946",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "体操服でがんばってー"
@@ -418,7 +492,8 @@
         "応援",
         "運動会",
         "エール"
-      ]
+      ],
+      "text_ja": "がんばってー"
     },
     {
       "description": {
@@ -427,9 +502,13 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "235371947",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "鉢巻き姿でがんばる"
@@ -451,7 +530,8 @@
         "鉢巻き",
         "走る",
         "やる気"
-      ]
+      ],
+      "text_ja": "がんばる"
     },
     {
       "description": {
@@ -461,9 +541,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "235371948",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "組体操でいいね"
@@ -484,7 +568,8 @@
         "組体操",
         "運動会",
         "称賛"
-      ]
+      ],
+      "text_ja": "いいね"
     },
     {
       "description": {
@@ -493,9 +578,13 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "235371949",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "猛ダッシュで秒で!"
@@ -516,7 +605,8 @@
         "ダッシュ",
         "急ぐ",
         "運動会"
-      ]
+      ],
+      "text_ja": "秒で!"
     },
     {
       "description": {
@@ -527,6 +617,10 @@
         "excitement"
       ],
       "id": "235371950",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "星に向かって跳ぶリス"
       },
@@ -557,6 +651,10 @@
         "excitement"
       ],
       "id": "235371951",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "うさぎと仲良くダンス"
       },
@@ -570,6 +668,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "リス",
         "うさぎ",
@@ -586,9 +687,13 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "235371952",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "汗をかいてごめんなさい"
@@ -603,13 +708,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "リス",
         "ごめんなさい",
         "謝罪",
         "汗",
         "反省"
-      ]
+      ],
+      "text_ja": "ごめんなさい"
     },
     {
       "description": {
@@ -619,9 +728,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "235371953",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "モンブランとおめでとう!!"
@@ -636,6 +751,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "おめでとう",
@@ -643,7 +761,8 @@
         "モンブラン",
         "誕生日",
         "秋"
-      ]
+      ],
+      "text_ja": "おめでとう!!"
     },
     {
       "description": {
@@ -654,6 +773,11 @@
         "love"
       ],
       "id": "235371954",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "秋の味覚に囲まれるリス"
       },
@@ -683,7 +807,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "235371955",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "おにぎりを頬張るおいしい!!"
       },
@@ -703,7 +833,8 @@
         "おにぎり",
         "食欲の秋",
         "ご飯"
-      ]
+      ],
+      "text_ja": "おいしい!!"
     },
     {
       "description": {
@@ -712,9 +843,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "235371956",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "ごちそうを前に食欲の秋やん?"
@@ -729,6 +866,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "dialect"
+      ],
       "tags": [
         "リス",
         "うさぎ",
@@ -736,7 +877,8 @@
         "秋",
         "食べ物",
         "関西弁"
-      ]
+      ],
+      "text_ja": "食欲の秋やん?"
     },
     {
       "description": {
@@ -747,6 +889,10 @@
         "fear"
       ],
       "id": "235371957",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "体重計に乗ってショックを受けるリス"
       },
@@ -775,7 +921,12 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "235371958",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "秋風に吹かれてすずしい"
       },
@@ -796,7 +947,8 @@
         "風",
         "落ち葉",
         "天気"
-      ]
+      ],
+      "text_ja": "すずしい"
     },
     {
       "description": {
@@ -806,9 +958,14 @@
         "calm",
         "fear"
       ],
+      "has_text": true,
       "id": "235371959",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "雨風の中で気をつけて"
@@ -830,7 +987,8 @@
         "雨",
         "天気",
         "気遣い"
-      ]
+      ],
+      "text_ja": "気をつけて"
     },
     {
       "description": {
@@ -840,7 +998,12 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "235371960",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "もこもこ姿でさむい"
       },
@@ -861,7 +1024,8 @@
         "焼き芋",
         "冬支度",
         "防寒"
-      ]
+      ],
+      "text_ja": "さむい"
     },
     {
       "description": {
@@ -872,6 +1036,10 @@
         "calm"
       ],
       "id": "235371961",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "満月の夜にお月見するうさぎ"
       },
@@ -885,6 +1053,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "お月見",
@@ -903,6 +1074,10 @@
         "joy"
       ],
       "id": "235371962",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "さつまいも顔で目を輝かせるリス"
       },
@@ -916,6 +1091,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "pop"
+      ],
       "tags": [
         "リス",
         "さつまいも",
@@ -933,6 +1112,10 @@
         "surprise"
       ],
       "id": "235371963",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "栗の頭でびっくりするリス"
       },
@@ -946,6 +1129,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "リス",
         "栗",
@@ -963,7 +1149,12 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "235371964",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "紅葉の中でずこーっ"
       },
@@ -977,13 +1168,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "リス",
         "ずこーっ",
         "ズッコケ",
         "ツッコミ",
         "紅葉"
-      ]
+      ],
+      "text_ja": "ずこーっ"
     },
     {
       "description": {
@@ -992,7 +1187,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "235371965",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "涙を流して大笑い"
       },
@@ -1012,7 +1211,8 @@
         "爆笑",
         "大笑い",
         "嬉しい"
-      ]
+      ],
+      "text_ja": "笑"
     },
     {
       "description": {
@@ -1022,7 +1222,11 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "235371966",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "しみじみ感動するじーん"
       },
@@ -1042,7 +1246,8 @@
         "感動",
         "しみじみ",
         "さつまいも"
-      ]
+      ],
+      "text_ja": "じーん"
     },
     {
       "description": {
@@ -1053,6 +1258,9 @@
         "surprise"
       ],
       "id": "235371967",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "顔を真っ赤にして照れるリス"
       },
@@ -1066,6 +1274,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "リス",
         "照れ",
@@ -1082,6 +1293,10 @@
         "sadness"
       ],
       "id": "235371968",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "紅葉が落ちてしょんぼり泣くリス"
       },
@@ -1111,7 +1326,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "235371969",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "口元を押さえてぐふ"
       },
@@ -1131,7 +1350,8 @@
         "ニヤリ",
         "含み笑い",
         "企み"
-      ]
+      ],
+      "text_ja": "ぐふ"
     },
     {
       "description": {
@@ -1141,9 +1361,14 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "235371970",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ハートに囲まれていつもありがとう!"
@@ -1164,7 +1389,8 @@
         "ありがとう",
         "感謝",
         "ハート"
-      ]
+      ],
+      "text_ja": "いつもありがとう!"
     },
     {
       "description": {
@@ -1174,9 +1400,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "235371971",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "うさぎのありがとうございます"
@@ -1191,13 +1422,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "うさぎ",
         "ありがとうございます",
         "感謝",
         "お礼",
         "敬語"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -1206,9 +1442,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "235371972",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "栗の横でちょこんとごめん"
@@ -1229,7 +1469,8 @@
         "謝罪",
         "栗",
         "反省"
-      ]
+      ],
+      "text_ja": "ごめん"
     },
     {
       "description": {
@@ -1238,10 +1479,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "235371973",
       "intent": [
         "answer",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "うさぎが軽やかにはぁい♡"
@@ -1256,13 +1501,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "はぁい",
         "返事",
         "了解",
         "明るい"
-      ]
+      ],
+      "text_ja": "はぁい♡"
     }
   ],
   "license": "CC0-1.0",

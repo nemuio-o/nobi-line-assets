@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、お祝い・応援・お礼などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +21,9 @@
       "id": "657995286",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "「はぴば」とプレゼント箱を抱える丸キャラ"
@@ -56,6 +69,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お祝い",
         "誕生日",
@@ -105,6 +121,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "「HAPPY BIRTHDAY」とガーランドの下で喜ぶ丸キャラ"
       },
@@ -118,6 +137,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "お祝い",
         "誕生日",
@@ -135,6 +157,9 @@
       "id": "657995290",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「おたんじょうびおめでとう」と大きなケーキを運ぶ丸キャラ"
@@ -163,6 +188,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "657995291",
       "intent": [
         "celebrate"
@@ -183,7 +209,8 @@
       "tags": [
         "お祝い",
         "祝"
-      ]
+      ],
+      "text_ja": "祝"
     },
     {
       "description": {
@@ -197,6 +224,9 @@
       "intent": [
         "celebrate",
         "encourage"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "「すてきな一年になりますように」とクローバーを持つ丸キャラ"
@@ -230,6 +260,9 @@
         "celebrate",
         "encourage"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "「すてきな一日を」とハートを飛ばす丸キャラ"
       },
@@ -243,6 +276,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "お祝い",
         "ハート",
@@ -260,6 +296,9 @@
       "id": "657995294",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "「結婚おめでとう」と花冠とブーケを持つ丸キャラ"
@@ -292,6 +331,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「出産おめでとう」とおしゃぶりを咥える赤ちゃん丸キャラ"
       },
@@ -319,9 +361,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "657995296",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "「合格おめでとう」と合格証を持つ丸キャラ"
@@ -340,7 +386,8 @@
         "お祝い",
         "合格祝い",
         "合格"
-      ]
+      ],
+      "text_ja": "合格"
     },
     {
       "description": {
@@ -353,6 +400,9 @@
       "id": "657995297",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "「入学おめでとう」と黄色い帽子とランドセルの丸キャラ"
@@ -385,6 +435,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "「卒業おめでとう」と卒業証書の筒を持つ丸キャラ"
       },
@@ -416,6 +470,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「就職おめでとう」とネクタイと鞄を持つ丸キャラ"
       },
@@ -429,6 +486,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お祝い",
         "就職祝い",
@@ -448,6 +508,9 @@
         "greeting",
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "「あけましておめでとうございます」と正座する丸キャラ"
       },
@@ -461,6 +524,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お祝い",
         "お正月",
@@ -479,6 +545,9 @@
       "intent": [
         "celebrate",
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "「HAPPY NEW YEAR」と赤い扇子を持って踊る丸キャラ"
@@ -507,6 +576,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "657995302",
       "intent": [
         "celebrate"
@@ -528,7 +598,8 @@
         "お祝い",
         "寿",
         "結婚祝い"
-      ]
+      ],
+      "text_ja": "寿"
     },
     {
       "description": {
@@ -541,6 +612,9 @@
       "id": "657995303",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "くす玉を割って「おめでとう」の垂れ幕を出す丸キャラ"
@@ -573,6 +647,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "「おめでとー」と花の鉢植えを持って喜ぶ丸キャラ"
       },
@@ -586,6 +663,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "お祝い",
         "おめでとう",
@@ -617,6 +697,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お祝い",
         "おめでとう",
@@ -635,6 +718,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "「Congratulations」と目を輝かせてジャンプする丸キャラ"
       },
@@ -648,6 +734,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "お祝い",
         "Congratulations"
@@ -665,6 +754,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "「バンザーイ」と紙吹雪の中で両手を上げる丸キャラ"
       },
@@ -678,6 +770,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "お祝い",
         "バンザイ",
@@ -772,6 +867,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お祝い",
         "ありがとう",
@@ -803,6 +901,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お祝い",
         "ありがとう",
@@ -866,6 +967,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お祝い",
         "よろしく",
@@ -883,6 +987,9 @@
       "id": "657995314",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「お祝い受付中」とウインクして手を差し出す丸キャラ"
@@ -915,6 +1022,9 @@
       "intent": [
         "celebrate",
         "encourage"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "「よくがんばりました」と花丸のテストを見せる丸キャラ"
@@ -978,6 +1088,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "「お幸せに…」とハートを抱えて涙ぐむ丸キャラ"
       },
@@ -1023,6 +1136,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "お祝い",
         "いいね",
@@ -1073,6 +1189,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "「すごーい」と目をキラキラさせて驚く丸キャラ"
       },
@@ -1086,6 +1205,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "お祝い",
         "すごい",
@@ -1117,6 +1239,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "お祝い",
         "キラキラ",

@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・同意・お祝いなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -7,9 +17,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "249839902",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "バスケットボールとクマ・ウサギのおはよう"
@@ -24,13 +38,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "バスケットボール",
         "クマ",
         "ウサギ",
         "おはよう",
         "朝の挨拶"
-      ]
+      ],
+      "text_ja": "おはよう"
     },
     {
       "description": {
@@ -39,9 +57,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "249839903",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "花とバスケットボールのクマが言うこんにちは"
@@ -62,7 +85,8 @@
         "こんにちは",
         "花",
         "挨拶"
-      ]
+      ],
+      "text_ja": "こんにちは"
     },
     {
       "description": {
@@ -72,9 +96,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "249839904",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "夜空の紫背景とライオンのこんばんは"
@@ -95,7 +124,8 @@
         "こんばんは",
         "挨拶",
         "紫"
-      ]
+      ],
+      "text_ja": "こんばんは"
     },
     {
       "description": {
@@ -110,6 +140,9 @@
         "greeting",
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "バスケットボールの前でぺこりとお辞儀するウサギ"
       },
@@ -123,6 +156,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "バスケットボール",
         "ウサギ",
@@ -143,6 +180,9 @@
         "celebrate",
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぱちぱちと拍手するピンクのウサギ"
       },
@@ -156,6 +196,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "バスケットボール",
         "ウサギ",
@@ -173,6 +216,10 @@
         "excitement"
       ],
       "id": "249839907",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハートを浮かべてわーいと喜ぶウサギ"
       },
@@ -186,6 +233,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "バスケットボール",
         "ウサギ",
@@ -202,10 +252,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "249839908",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ボールを掲げてヨロシクお願いしますと言うクマ"
@@ -220,13 +274,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "バスケットボール",
         "クマ",
         "ヨロシクお願いします",
         "挨拶",
         "敬語"
-      ]
+      ],
+      "text_ja": "ヨロシクお願いします"
     },
     {
       "description": {
@@ -235,10 +293,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "249839909",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ピンクの吹き出しでよろしくと言うウサギ"
@@ -253,13 +316,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "バスケットボール",
         "ウサギ",
         "よろしく",
         "挨拶",
         "吹き出し"
-      ]
+      ],
+      "text_ja": "よろしく"
     },
     {
       "description": {
@@ -269,9 +336,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "249839910",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "黄色いメモ風枠と二匹のウサギのありがとうございます"
@@ -286,13 +357,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "バスケットボール",
         "ウサギ",
         "ありがとうございます",
         "感謝",
         "敬語"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -305,6 +380,10 @@
       "id": "249839911",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "花背景にボールと並ぶウサギのありがとう"
@@ -319,6 +398,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "バスケットボール",
         "ウサギ",
@@ -334,7 +416,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "249839912",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ライオンが優しく伝える返信不要です"
       },
@@ -348,13 +434,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "バスケットボール",
         "ライオン",
         "返信不要です",
         "気遣い",
         "敬語"
-      ]
+      ],
+      "text_ja": "返信不要です"
     },
     {
       "description": {
@@ -364,9 +454,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "249839913",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "動物3匹が並ぶお大事にのイラスト"
@@ -387,7 +482,8 @@
         "ライオン",
         "ウサギ",
         "お大事に"
-      ]
+      ],
+      "text_ja": "お大事に"
     },
     {
       "description": {
@@ -402,6 +498,9 @@
         "celebrate",
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "キラキラに囲まれてすごいと褒めるクマ"
       },
@@ -415,6 +514,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "バスケットボール",
         "クマ",
@@ -431,10 +533,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "249839915",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "キリッとした顔で了解ですと答えるウサギ"
@@ -449,13 +555,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "バスケットボール",
         "ウサギ",
         "了解です",
         "敬語",
         "承諾"
-      ]
+      ],
+      "text_ja": "了解"
     },
     {
       "description": {
@@ -464,10 +575,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "249839916",
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "大きなボールの前では〜いと答えるクマ"
@@ -488,7 +603,8 @@
         "はーい",
         "返事",
         "笑顔"
-      ]
+      ],
+      "text_ja": "は〜い"
     },
     {
       "description": {
@@ -497,10 +613,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "249839917",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "垂れ耳の白い犬がOKですと答えるイラスト"
@@ -515,13 +635,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "バスケットボール",
         "犬",
         "OKです",
         "了解",
         "敬語"
-      ]
+      ],
+      "text_ja": "OKです"
     },
     {
       "description": {
@@ -532,6 +657,9 @@
         "confusion"
       ],
       "id": "249839918",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ピンクの三点リーダーと無言のライオン"
       },
@@ -545,6 +673,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "バスケットボール",
         "ライオン",
@@ -560,7 +692,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "249839919",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぱぁ〜と明るく微笑む白いクマ"
       },
@@ -580,7 +716,8 @@
         "ぱぁ",
         "笑顔",
         "嬉しい"
-      ]
+      ],
+      "text_ja": "ぱぁ〜"
     },
     {
       "description": {
@@ -590,7 +727,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "249839920",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "赤いハートを抱えてらぶと言うクマ"
       },
@@ -610,7 +752,8 @@
         "らぶ",
         "ハート",
         "愛情"
-      ]
+      ],
+      "text_ja": "らぶ"
     },
     {
       "description": {
@@ -620,7 +763,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "249839921",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "赤いハートを挟むウサギとクマのだいすき"
       },
@@ -640,7 +788,8 @@
         "クマ",
         "だいすき",
         "ハート"
-      ]
+      ],
+      "text_ja": "だいすき"
     },
     {
       "description": {
@@ -653,6 +802,9 @@
       "id": "249839922",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "両手を合わせてお願いしますと頼むウサギ"
@@ -667,6 +819,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "バスケットボール",
         "ウサギ",
@@ -683,7 +839,11 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "249839923",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ボールの前で待ってまーすと言うクマとウサギ"
       },
@@ -697,13 +857,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "バスケットボール",
         "クマ",
         "ウサギ",
         "待ってまーす",
         "待ち合わせ"
-      ]
+      ],
+      "text_ja": "待ってまーす"
     },
     {
       "description": {
@@ -712,7 +876,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "249839924",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "青い涙を流して泣と伝える白い犬"
       },
@@ -726,13 +894,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "バスケットボール",
         "犬",
         "泣",
         "涙",
         "悲しい"
-      ]
+      ],
+      "text_ja": "泣"
     },
     {
       "description": {
@@ -741,7 +913,11 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "249839925",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "怒りマークを浮かべて許さん！と怒るライオン"
       },
@@ -761,7 +937,8 @@
         "許さん",
         "怒り",
         "ぷんぷん"
-      ]
+      ],
+      "text_ja": "許さん！"
     },
     {
       "description": {
@@ -770,7 +947,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "249839926",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "笑い涙を浮かべてウケると笑うウサギ"
       },
@@ -784,13 +965,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "バスケットボール",
         "ウサギ",
         "ウケる",
         "爆笑",
         "笑い涙"
-      ]
+      ],
+      "text_ja": "ウケる"
     },
     {
       "description": {
@@ -799,7 +984,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "249839927",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "頬を赤らめて嬉しいと喜ぶウサギ"
       },
@@ -813,13 +1002,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "バスケットボール",
         "ウサギ",
         "嬉しい",
         "喜び",
         "キラキラ"
-      ]
+      ],
+      "text_ja": "嬉しい"
     },
     {
       "description": {
@@ -829,7 +1023,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "249839928",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "音符を飛ばしてるんるんとご機嫌なウサギ"
       },
@@ -843,13 +1042,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "バスケットボール",
         "ウサギ",
         "るんるん",
         "音符",
         "ご機嫌"
-      ]
+      ],
+      "text_ja": "るんるん"
     },
     {
       "description": {
@@ -859,6 +1062,9 @@
         "sadness"
       ],
       "id": "249839929",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "大きな涙をこぼして悲しいと泣くウサギ"
       },
@@ -872,6 +1078,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "バスケットボール",
         "ウサギ",
@@ -891,6 +1100,9 @@
       "id": "249839930",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "黄色枠にクマとウサギが並ぶいえいえ"
@@ -921,9 +1133,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "249839931",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ピンク枠と白い犬のどういたしまして♡"
@@ -938,13 +1155,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "バスケットボール",
         "犬",
         "どういたしまして",
         "ハート",
         "敬語"
-      ]
+      ],
+      "text_ja": "どういたしまして♥"
     },
     {
       "description": {
@@ -956,6 +1178,9 @@
       "id": "249839932",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "笑顔のウサギがいいねと賛同するイラスト"
@@ -970,6 +1195,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "バスケットボール",
         "ウサギ",
@@ -986,10 +1214,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "249839933",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "水玉と白いクマがいいよと快諾するイラスト"
@@ -1004,13 +1236,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "バスケットボール",
         "クマ",
         "いいよ",
         "承諾",
         "OK"
-      ]
+      ],
+      "text_ja": "いいよ"
     },
     {
       "description": {
@@ -1021,6 +1257,9 @@
         "sadness"
       ],
       "id": "249839934",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "顔に縦線を引いてショックを受ける白いクマ"
       },
@@ -1050,7 +1289,12 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "249839935",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "フォークとスプーンを持ちお腹すいたと言うクマ"
       },
@@ -1070,7 +1314,8 @@
         "お腹すいた",
         "空腹",
         "よだれ"
-      ]
+      ],
+      "text_ja": "お腹すいた…"
     },
     {
       "description": {
@@ -1081,6 +1326,9 @@
         "sadness"
       ],
       "id": "249839936",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "頭上に3つのボールを並べて呆然とする灰色のクマ"
       },
@@ -1110,9 +1358,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "249839937",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "キャンディとボールの横でごちそうさまでしたと言うクマ"
@@ -1133,7 +1385,8 @@
         "ごちそうさまでした",
         "食事",
         "感謝"
-      ]
+      ],
+      "text_ja": "ごちそうさまでした"
     },
     {
       "description": {
@@ -1146,6 +1399,9 @@
       "id": "249839938",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ガーランドの下でお誕生日おめでとうと祝うクマとウサギ"
@@ -1160,6 +1416,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "バスケットボール",
         "クマ",
@@ -1176,9 +1435,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "249839939",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ハート風船を持っておめでとうと祝うウサギ"
@@ -1193,13 +1457,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "バスケットボール",
         "ウサギ",
         "おめでとう",
         "風船",
         "お祝い"
-      ]
+      ],
+      "text_ja": "おめでとう"
     },
     {
       "description": {
@@ -1209,9 +1477,13 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "249839940",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "お疲れ様ですと微笑むピンクのウサギ"
@@ -1226,13 +1498,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "バスケットボール",
         "ウサギ",
         "お疲れ様です",
         "敬語",
         "労い"
-      ]
+      ],
+      "text_ja": "お疲れ様です"
     },
     {
       "description": {
@@ -1242,9 +1519,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "249839941",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ピンク枠とハートのお疲れ様ウサギ"
@@ -1259,13 +1541,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "バスケットボール",
         "ウサギ",
         "お疲れ様",
         "ハート",
         "労い"
-      ]
+      ],
+      "text_ja": "お疲れ様"
     }
   ],
   "license": "CC0-1.0",

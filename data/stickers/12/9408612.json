@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "関西弁",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、あいさつ・同意・了解・OKなどのやり取りに使える親しみやすい日常表現（関西弁）のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,7 +19,11 @@
         "surprise",
         "fear"
       ],
+      "has_text": true,
       "id": "242949142",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "サングラス姿で手を伸ばしやばいのマッチョ"
       },
@@ -22,13 +37,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "マッチョ",
         "筋肉",
         "やばい",
         "サングラス",
         "関西弁"
-      ]
+      ],
+      "text_ja": "やばい"
     },
     {
       "description": {
@@ -38,9 +57,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "242949143",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "砂浜でポーズを決めおはようさんのマッチョ"
@@ -55,13 +78,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "マッチョ",
         "筋肉",
         "おはようさん",
         "海",
         "関西弁"
-      ]
+      ],
+      "text_ja": "おはようさん"
     },
     {
       "description": {
@@ -105,6 +132,9 @@
         "excitement"
       ],
       "id": "242949145",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハート背景で飛び跳ね愛が止まらんわのマッチョ"
       },
@@ -118,6 +148,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "マッチョ",
         "筋肉",
@@ -152,6 +185,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "pop"
+      ],
       "tags": [
         "マッチョ",
         "筋肉",
@@ -182,6 +219,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "マッチョ",
         "筋肉",
@@ -202,6 +242,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "雨の中で両手を広げもうあきまへんと嘆くマッチョ"
       },
@@ -215,6 +258,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "マッチョ",
         "筋肉",
@@ -231,10 +277,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "242949149",
       "intent": [
         "request",
         "greeting"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "セダンの後ろでお迎えよろしゅうと手を振るマッチョ"
@@ -249,13 +299,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "マッチョ",
         "筋肉",
         "車",
         "お迎え",
         "関西弁"
-      ]
+      ],
+      "text_ja": "お迎えよろしゅう"
     },
     {
       "description": {
@@ -283,6 +337,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "pop"
+      ],
       "tags": [
         "マッチョ",
         "筋肉",
@@ -316,6 +374,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "マッチョ",
         "筋肉",
@@ -332,6 +393,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "242949152",
       "intent": [
         "greeting",
@@ -350,13 +412,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "マッチョ",
         "筋肉",
         "よろしくやで",
         "挨拶",
         "関西弁"
-      ]
+      ],
+      "text_ja": "よろしくやで"
     },
     {
       "description": {
@@ -366,6 +432,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "242949153",
       "intent": [
         "farewell"
@@ -383,13 +450,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "マッチョ",
         "筋肉",
         "ほね",
         "バイバイ",
         "関西弁"
-      ]
+      ],
+      "text_ja": "ほね"
     },
     {
       "description": {
@@ -398,6 +469,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "242949154",
       "intent": [
         "agree",
@@ -422,7 +494,8 @@
         "よきよき",
         "ピース",
         "満足"
-      ]
+      ],
+      "text_ja": "よき"
     },
     {
       "description": {
@@ -432,6 +505,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "242949155",
       "intent": [
         "celebrate"
@@ -455,7 +529,8 @@
         "やったぜ",
         "ジャンプ",
         "喜び"
-      ]
+      ],
+      "text_ja": "やったぜ"
     },
     {
       "description": {
@@ -467,6 +542,9 @@
       "id": "242949156",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "腰を落としてビキッと構えまじでのマッチョ"
@@ -497,6 +575,7 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "242949157",
       "intent": [
         "farewell"
@@ -520,7 +599,8 @@
         "おやすみ",
         "夜",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おやすみ"
     },
     {
       "description": {
@@ -533,6 +613,9 @@
       "id": "242949158",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "激しい炎の中で指を立ててもえてきたでのマッチョ"
@@ -547,6 +630,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "マッチョ",
         "筋肉",
@@ -566,6 +652,9 @@
       "id": "242949159",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "青空の下で両腕を広げおはようございますのマッチョ"
@@ -613,6 +702,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "minimal"
+      ],
       "tags": [
         "マッチョ",
         "筋肉",
@@ -630,6 +723,9 @@
         "excitement"
       ],
       "id": "242949161",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "空中で大の字に開脚して！と驚くマッチョ"
       },
@@ -659,6 +755,7 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "242949162",
       "name": {
         "ja": "床に仰向けで倒れ込みしんどいっす…のマッチョ"
@@ -679,7 +776,8 @@
         "しんどい",
         "疲れ",
         "ぐったり"
-      ]
+      ],
+      "text_ja": "しんどいっす…"
     },
     {
       "description": {
@@ -692,6 +790,9 @@
       "id": "242949163",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "大開脚ジャンプでなんやとー！？と驚くマッチョ"
@@ -706,6 +807,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "マッチョ",
         "筋肉",
@@ -740,6 +844,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "マッチョ",
         "筋肉",
@@ -755,6 +862,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "242949165",
       "intent": [
         "answer"
@@ -772,13 +880,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "マッチョ",
         "筋肉",
         "待っとるで",
         "体育座り",
         "関西弁"
-      ]
+      ],
+      "text_ja": "待っとるで"
     },
     {
       "description": {
@@ -788,6 +900,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "242949166",
       "intent": [
         "comfort",
@@ -812,7 +925,8 @@
         "おつかれさま",
         "逆立ち",
         "労い"
-      ]
+      ],
+      "text_ja": "おつかれさーん"
     },
     {
       "description": {
@@ -822,6 +936,7 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "242949167",
       "intent": [
         "comfort",
@@ -840,13 +955,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "マッチョ",
         "筋肉",
         "乙でした",
         "おつかれ",
         "挨拶"
-      ]
+      ],
+      "text_ja": "乙でした"
     },
     {
       "description": {
@@ -873,6 +992,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "マッチョ",
         "筋肉",
@@ -893,6 +1015,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "片足立ちのボディビルポーズでええやんのマッチョ"
       },
@@ -906,6 +1031,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "マッチョ",
         "筋肉",
@@ -936,6 +1064,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "マッチョ",
         "筋肉",
@@ -952,6 +1083,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "242949171",
       "name": {
         "ja": "ピンクのキラキラ背景でウェーイウェーイと踊るマッチョ"
@@ -966,13 +1098,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "マッチョ",
         "筋肉",
         "ウェーイ",
         "パリピ",
         "ダンス"
-      ]
+      ],
+      "text_ja": "ウェーイ"
     },
     {
       "description": {
@@ -998,6 +1135,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "マッチョ",
         "筋肉",
@@ -1028,6 +1168,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "マッチョ",
         "筋肉",
@@ -1061,6 +1204,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "dialect"
+      ],
       "tags": [
         "マッチョ",
         "筋肉",
@@ -1078,6 +1225,9 @@
         "joy"
       ],
       "id": "242949175",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "両手で自分を指さずにワイはしらんで〜ととぼけるマッチョ"
       },
@@ -1091,6 +1241,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "マッチョ",
         "筋肉",
@@ -1121,6 +1274,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "マッチョ",
         "筋肉",
@@ -1141,6 +1297,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "星が舞う中でピースしサンキューやでのマッチョ"
       },
@@ -1154,6 +1313,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "マッチョ",
         "筋肉",
@@ -1171,6 +1333,9 @@
         "fear"
       ],
       "id": "242949178",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "氷の背景で震えながら寒いと叫ぶマッチョ"
       },
@@ -1200,9 +1365,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "242949179",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "クリスマスツリーに掴まってメリクリやでのマッチョ"
@@ -1217,13 +1386,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "マッチョ",
         "筋肉",
         "クリスマス",
         "メリクリ",
         "関西弁"
-      ]
+      ],
+      "text_ja": "メリクリやで"
     },
     {
       "description": {
@@ -1238,6 +1411,9 @@
         "celebrate",
         "greeting"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "だるまや富士山に囲まれあけおめやでのマッチョ"
       },
@@ -1251,6 +1427,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "マッチョ",
         "筋肉",
@@ -1271,6 +1450,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "門松の間で正座しことしもよろしゅうのマッチョ"
       },
@@ -1284,6 +1466,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "マッチョ",
         "筋肉",

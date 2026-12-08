@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "partner",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、同意・返答・了解・OKなどのやり取りに使えるくだけたネット・若者風表現のスタンプセット（全40種）。"
+    },
+    "tone": "slang"
+  },
   "items": [
     {
       "description": {
@@ -8,10 +19,14 @@
         "tired",
         "gratitude"
       ],
+      "has_text": true,
       "id": "786611217",
       "intent": [
         "farewell",
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "大波に立ち向かいお疲れ様ぁぁと背を見せるゴリラ"
@@ -26,13 +41,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "サーフィン",
         "ゴリラ",
         "お疲れ様",
         "後ろ姿",
         "大波"
-      ]
+      ],
+      "text_ja": "お疲れ様ぁぁ"
     },
     {
       "description": {
@@ -80,6 +99,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ボードに胡座をかいてありがとうとピースするゴリラ"
       },
@@ -126,6 +148,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "サーフィン",
         "ゴリラ",
@@ -142,6 +167,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "786611221",
       "intent": [
         "agree",
@@ -166,7 +192,8 @@
         "YES",
         "ジャンプ",
         "歓喜"
-      ]
+      ],
+      "text_ja": "YeeeeS"
     },
     {
       "description": {
@@ -204,9 +231,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "786611223",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "夕日の海へ歩き出しまたなと去るゴリラ"
@@ -227,7 +258,8 @@
         "またな",
         "夕日",
         "別れ"
-      ]
+      ],
+      "text_ja": "またな"
     },
     {
       "description": {
@@ -236,9 +268,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "786611224",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "雨の中で体育座りしごめんなさいと謝るゴリラ"
@@ -259,7 +295,8 @@
         "謝罪",
         "雨",
         "体育座り"
-      ]
+      ],
+      "text_ja": "ごめんなさい"
     },
     {
       "description": {
@@ -272,6 +309,9 @@
       "id": "786611225",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "朝日を背にOKサインでおはようと挨拶するゴリラ"
@@ -306,6 +346,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ボード上で寝袋にくるまりおやすみと眠るゴリラ"
       },
@@ -335,6 +378,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "786611227",
       "intent": [
         "celebrate"
@@ -358,7 +402,8 @@
         "神",
         "チューブ",
         "称賛"
-      ]
+      ],
+      "text_ja": "神"
     },
     {
       "description": {
@@ -463,6 +508,7 @@
         "sadness",
         "confusion"
       ],
+      "has_text": true,
       "id": "786611231",
       "intent": [
         "question"
@@ -486,7 +532,8 @@
         "既読スルー",
         "返信待ち",
         "質問"
-      ]
+      ],
+      "text_ja": "既読スルー？"
     },
     {
       "description": {
@@ -496,7 +543,11 @@
         "surprise",
         "disgust"
       ],
+      "has_text": true,
       "id": "786611232",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "海水を吹き出してマジかよ…とショックを受けるゴリラ"
       },
@@ -516,7 +567,8 @@
         "マジかよ",
         "衝撃",
         "ショック"
-      ]
+      ],
+      "text_ja": "マジかよ…"
     },
     {
       "description": {
@@ -530,6 +582,9 @@
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ボード上で腕立て構えをし準備OKと伝えるゴリラ"
@@ -624,6 +679,7 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "786611236",
       "intent": [
         "answer"
@@ -647,7 +703,8 @@
         "向かってる",
         "移動中",
         "波乗り"
-      ]
+      ],
+      "text_ja": "向かってる"
     },
     {
       "description": {
@@ -689,7 +746,12 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "786611238",
+      "motif": [
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "波上でスマホを見ながら待ってると伝えるゴリラ"
       },
@@ -709,7 +771,8 @@
         "待ってる",
         "スマホ",
         "サングラス"
-      ]
+      ],
+      "text_ja": "待ってる"
     },
     {
       "description": {
@@ -719,7 +782,11 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "786611239",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ボード上で横になりふて寝するゴリラ"
       },
@@ -739,7 +806,8 @@
         "ふて寝",
         "不貞腐れ",
         "ゴロゴロ"
-      ]
+      ],
+      "text_ja": "ふて寝"
     },
     {
       "description": {
@@ -752,6 +820,9 @@
       "id": "786611240",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "海面から顔だけ出してまだ？と見つめるゴリラ"
@@ -781,6 +852,7 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "786611241",
       "intent": [
         "encourage"
@@ -804,7 +876,8 @@
         "ファイト",
         "応援",
         "気合"
-      ]
+      ],
+      "text_ja": "ファイトォォ"
     },
     {
       "description": {
@@ -844,9 +917,13 @@
         "calm",
         "excitement"
       ],
+      "has_text": true,
       "id": "786611243",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "真剣な眼差しで波に乗り共感！と賛同するゴリラ"
@@ -867,7 +944,8 @@
         "共感",
         "賛成",
         "同意"
-      ]
+      ],
+      "text_ja": "共感！"
     },
     {
       "description": {
@@ -877,7 +955,11 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "786611244",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "虹を背に穏やかな顔で尊と噛みしめるゴリラ"
       },
@@ -897,7 +979,8 @@
         "尊い",
         "虹",
         "推し"
-      ]
+      ],
+      "text_ja": "尊"
     },
     {
       "description": {
@@ -907,6 +990,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "786611245",
       "intent": [
         "celebrate"
@@ -930,7 +1014,8 @@
         "最高",
         "ガッツポーズ",
         "歓喜"
-      ]
+      ],
+      "text_ja": "最高"
     },
     {
       "description": {
@@ -940,6 +1025,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "786611246",
       "name": {
         "ja": "波の頂点で大きくターンし感動と伝えるゴリラ"
@@ -960,7 +1046,8 @@
         "感動",
         "ターン",
         "ダイナミック"
-      ]
+      ],
+      "text_ja": "感動"
     },
     {
       "description": {
@@ -1000,6 +1087,7 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "786611248",
       "name": {
         "ja": "手を取り合って波に乗るラブラブな2頭のゴリラ"
@@ -1014,13 +1102,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "サーフィン",
         "ゴリラ",
         "ラブラブ",
         "仲良し",
         "手つなぎ"
-      ]
+      ],
+      "text_ja": "ラブラブ"
     },
     {
       "description": {
@@ -1030,6 +1122,7 @@
         "sadness",
         "surprise"
       ],
+      "has_text": true,
       "id": "786611249",
       "intent": [
         "no"
@@ -1053,7 +1146,8 @@
         "NO",
         "絶望",
         "破損"
-      ]
+      ],
+      "text_ja": "Noooooo"
     },
     {
       "description": {
@@ -1062,9 +1156,13 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "786611250",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "両腕を広げてシャーラップ!!と咆哮するゴリラ"
@@ -1085,7 +1183,8 @@
         "怒り",
         "黙れ",
         "咆哮"
-      ]
+      ],
+      "text_ja": "シャーラップ!!"
     },
     {
       "description": {
@@ -1099,6 +1198,9 @@
       "intent": [
         "refuse",
         "no"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "雨の海を見つめて無理と立ち尽くす後ろ姿のゴリラ"
@@ -1130,6 +1232,9 @@
         "fear"
       ],
       "id": "786611252",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "波に吹っ飛ばされてオワタと宙に浮くゴリラ"
       },
@@ -1194,6 +1299,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ボードから落ちてまじ？と叫ぶゴリラ"
       },
@@ -1224,6 +1332,9 @@
         "joy"
       ],
       "id": "786611255",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "海に浮かぶボードで仰向けにのんびり〜とくつろぐゴリラ"
       },
@@ -1254,6 +1365,9 @@
         "calm"
       ],
       "id": "786611256",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "曇り空の砂浜に座り静かに海を見つめるゴリラ"
       },

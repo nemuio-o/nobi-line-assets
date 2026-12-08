@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・了解・OK・同意などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -7,10 +17,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "160900806",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "海模様のOKとイルカ・ペンギン"
@@ -25,6 +40,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "水彩",
         "イルカ",
@@ -32,7 +50,8 @@
         "OK",
         "了解",
         "海"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -42,10 +61,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "160900807",
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "はーいと返事するエイ"
@@ -60,13 +83,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "水彩",
         "エイ",
         "はーい",
         "返事",
         "海の生き物"
-      ]
+      ],
+      "text_ja": "はーい"
     },
     {
       "description": {
@@ -81,6 +108,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "敬礼してりょーかいですと言うペンギン"
       },
@@ -94,6 +124,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "水彩",
         "ペンギン",
@@ -115,6 +148,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "片手を上げてりょーと言うアザラシ"
       },
@@ -128,6 +164,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "水彩",
         "アザラシ",
@@ -147,6 +186,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "手を合わせてありがとうございますと言うカワウソ"
       },
@@ -160,6 +202,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "handdrawn"
+      ],
       "tags": [
         "水彩",
         "カワウソ",
@@ -176,6 +222,7 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "160900811",
       "intent": [
         "thanks"
@@ -193,13 +240,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "水彩",
         "ラッコ",
         "ありがとう",
         "感謝",
         "ほっこり"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -212,6 +264,9 @@
       "id": "160900812",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "感涙してありがとうううと言うカピバラ"
@@ -226,6 +281,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "pop"
+      ],
       "tags": [
         "水彩",
         "カピバラ",
@@ -243,6 +302,9 @@
         "love"
       ],
       "id": "160900813",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "キラキラに囲まれて微笑むエイ"
       },
@@ -256,6 +318,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "pop"
+      ],
       "tags": [
         "水彩",
         "エイ",
@@ -271,10 +337,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "160900814",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "頭上で丸を作るペンギン"
@@ -289,6 +359,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "水彩",
         "ペンギン",
@@ -296,7 +369,8 @@
         "マル",
         "正解",
         "OK"
-      ]
+      ],
+      "text_ja": "マル"
     },
     {
       "description": {
@@ -306,10 +380,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "160900815",
       "intent": [
         "greeting",
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ぺこりとお辞儀するペンギン"
@@ -324,13 +402,19 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "水彩",
         "ペンギン",
         "ぺこり",
         "お辞儀",
         "挨拶"
-      ]
+      ],
+      "text_ja": "ぺこり"
     },
     {
       "description": {
@@ -339,10 +423,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "160900816",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "よろしくと泳ぐ赤いタコ"
@@ -357,13 +445,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "水彩",
         "タコ",
         "よろしく",
         "挨拶",
         "海の生き物"
-      ]
+      ],
+      "text_ja": "よろ"
     },
     {
       "description": {
@@ -376,6 +468,9 @@
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "よろしくお願いしますとお辞儀するペンギン"
@@ -390,6 +485,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "handdrawn"
+      ],
       "tags": [
         "水彩",
         "ペンギン",
@@ -405,10 +504,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "160900818",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "親指を立ててイイネと言うカピバラ"
@@ -423,13 +526,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "水彩",
         "カピバラ",
         "イイネ",
         "グッド",
         "称賛"
-      ]
+      ],
+      "text_ja": "イイネ"
     },
     {
       "description": {
@@ -442,6 +549,10 @@
       "id": "160900819",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "たい焼きを掲げてやったーと喜ぶペンギン"
@@ -456,6 +567,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "水彩",
         "ペンギン",
@@ -487,6 +601,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "水彩",
         "エイ",
@@ -504,6 +621,9 @@
         "excitement"
       ],
       "id": "160900821",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "蝶々と一緒に飛び跳ねるペンギン"
       },
@@ -517,6 +637,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "水彩",
         "ペンギン",
@@ -538,6 +662,9 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "マグカップを頭に乗せておつかれさまと言うペンギン"
       },
@@ -551,6 +678,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "水彩",
         "ペンギン",
@@ -567,6 +697,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "160900823",
       "intent": [
         "celebrate"
@@ -584,13 +715,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "pop"
+      ],
       "tags": [
         "水彩",
         "エイ",
         "風船",
         "おめでとう",
         "お祝い"
-      ]
+      ],
+      "text_ja": "おめでとーう"
     },
     {
       "description": {
@@ -606,6 +742,11 @@
         "celebrate",
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "カラフルな花束を差し出すカワウソ"
       },
@@ -619,6 +760,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "pop"
+      ],
       "tags": [
         "水彩",
         "カワウソ",
@@ -652,6 +797,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "水彩",
         "ラッコ",
@@ -682,6 +830,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "水彩",
         "ニシキアナゴ",
@@ -697,7 +848,11 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "160900827",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "だッと駆け出すペンギン"
       },
@@ -711,6 +866,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "水彩",
         "ペンギン",
@@ -718,7 +876,8 @@
         "ダッシュ",
         "急ぐ",
         "だッ"
-      ]
+      ],
+      "text_ja": "だッ"
     },
     {
       "description": {
@@ -730,6 +889,9 @@
       "id": "160900828",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "しょんぼりごめんねと言うアザラシ"
@@ -744,6 +906,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "水彩",
         "アザラシ",
@@ -765,6 +930,9 @@
         "comfort",
         "ok"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "両手を広げてだいじょうぶですと言うカワウソ"
       },
@@ -778,6 +946,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "pop"
+      ],
       "tags": [
         "水彩",
         "カワウソ",
@@ -795,6 +967,9 @@
         "calm"
       ],
       "id": "160900830",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "お腹がぐうっと鳴るペンギン親子"
       },
@@ -808,6 +983,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "水彩",
         "ペンギン",
@@ -837,6 +1015,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "水彩",
         "ラッコ",
@@ -853,6 +1034,9 @@
         "joy"
       ],
       "id": "160900832",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "わろたと微笑むペンギン"
       },
@@ -866,6 +1050,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "水彩",
         "ペンギン",
@@ -899,6 +1086,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "水彩",
         "エイ",
@@ -914,7 +1104,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "160900834",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "穴からじーっと見つめるアザラシ"
       },
@@ -928,13 +1122,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "水彩",
         "アザラシ",
         "じーっ",
         "観察",
         "覗き見"
-      ]
+      ],
+      "text_ja": "じーっ"
     },
     {
       "description": {
@@ -944,9 +1142,13 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "160900835",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "小窓から手を出してねーと誘うカワウソ"
@@ -961,13 +1163,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "水彩",
         "カワウソ",
         "握手",
         "ねー",
         "かまって"
-      ]
+      ],
+      "text_ja": "カワウソと握手"
     },
     {
       "description": {
@@ -994,6 +1200,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "水彩",
         "ニシキアナゴ",
@@ -1011,6 +1220,10 @@
         "surprise"
       ],
       "id": "160900837",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "イルカに頭を撫でられて照れるペンギン"
       },
@@ -1024,6 +1237,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "水彩",
         "イルカ",
@@ -1044,6 +1260,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "食パンの陰からおはようございますと言うカワウソ"
       },
@@ -1057,6 +1277,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "水彩",
         "カワウソ",
@@ -1089,6 +1312,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "水彩",
         "ニシキアナゴ",
@@ -1108,6 +1334,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "星空の海でこんばんはと手を振るカワウソ"
       },
@@ -1121,6 +1351,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "水彩",
         "カワウソ",
@@ -1139,6 +1372,9 @@
         "surprise"
       ],
       "id": "160900841",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "頭上に電球が灯ってひらめくラッコ"
       },
@@ -1152,6 +1388,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "水彩",
         "ラッコ",
@@ -1168,6 +1407,7 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "160900842",
       "intent": [
         "comfort"
@@ -1185,13 +1425,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "水彩",
         "ラッコ",
         "あったかい",
         "癒やし",
         "ほっこり"
-      ]
+      ],
+      "text_ja": "ぼくのあたま あったかいよ"
     },
     {
       "description": {
@@ -1201,10 +1446,14 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "160900843",
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "アザラシの上で眠るペンギンのおやすみなさい"
@@ -1219,13 +1468,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "水彩",
         "アザラシ",
         "ペンギン",
         "おやすみなさい",
         "睡眠"
-      ]
+      ],
+      "text_ja": "おやすみなさい"
     },
     {
       "description": {
@@ -1235,9 +1488,13 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "160900844",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ナイトキャップを被っておやすみと言うペンギン"
@@ -1252,13 +1509,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "水彩",
         "ペンギン",
         "おやすみ",
         "ナイトキャップ",
         "就寝"
-      ]
+      ],
+      "text_ja": "おやすみ"
     },
     {
       "description": {
@@ -1273,6 +1534,9 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "手を振って見送るアザラシ"
       },
@@ -1286,6 +1550,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "水彩",
         "アザラシ",

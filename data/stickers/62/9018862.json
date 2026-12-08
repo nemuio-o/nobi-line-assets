@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・別れ・おやすみ・お願いなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +20,9 @@
       "id": "230888742",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "顎に手を当てところでと切り出す白猫"
@@ -41,6 +54,9 @@
         "surprise"
       ],
       "id": "230888743",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "振り返ってそういえばと話す白猫"
       },
@@ -73,6 +89,9 @@
       "id": "230888744",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "手を振って聞いて聞いてとアピールする白猫"
@@ -107,6 +126,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "両手をブンブン振ってねえねえと迫る白猫"
       },
@@ -120,6 +142,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "白猫",
         "猫",
@@ -140,6 +165,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "目を輝かせてん？なになに？と聞く白猫"
       },
@@ -153,6 +181,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "白猫",
         "猫",
@@ -169,9 +200,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "230888747",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "壁からひょこっと顔を出す白猫"
@@ -192,7 +227,8 @@
         "ひょこっ",
         "覗く",
         "登場"
-      ]
+      ],
+      "text_ja": "ひょこっ"
     },
     {
       "description": {
@@ -203,6 +239,9 @@
         "joy"
       ],
       "id": "230888748",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "黄色いメガホンでお知らせだよっ!!と叫ぶ白猫"
       },
@@ -236,6 +275,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "両手を合わせお忙しいところごめんねと謝る白猫"
       },
@@ -249,6 +291,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白猫",
         "猫",
@@ -269,6 +314,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "お世話になっております〜とお辞儀するグレーの猫"
       },
@@ -282,6 +330,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "グレーの猫",
         "猫",
@@ -301,6 +353,9 @@
       "id": "230888751",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "笑顔でご無沙汰しております〜と手を挙げるグレーの猫"
@@ -331,9 +386,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "230888752",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "まん丸の目で久しぶり。と座る茶白の垂れ耳猫"
@@ -348,13 +407,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "茶白猫",
         "垂れ耳猫",
         "猫",
         "久しぶり",
         "挨拶"
-      ]
+      ],
+      "text_ja": "久しぶり。"
     },
     {
       "description": {
@@ -367,6 +430,9 @@
       "id": "230888753",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "縁から覗いて度々すみませんと謝る白猫"
@@ -401,6 +467,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "窓を開けておはようございますと挨拶する白猫"
       },
@@ -429,9 +498,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "230888755",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "2匹並んでこんにちはと手を挙げる白猫とグレーの猫"
@@ -452,7 +525,8 @@
         "猫",
         "こんにちは",
         "挨拶"
-      ]
+      ],
+      "text_ja": "こんにちは"
     },
     {
       "description": {
@@ -465,6 +539,10 @@
       "id": "230888756",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "三日月の下でこんばんはと覗く2匹の猫"
@@ -500,6 +578,9 @@
         "greeting",
         "thanks"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "並んでぺこり〜とお辞儀する2匹の猫"
       },
@@ -513,6 +594,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白猫",
         "グレーの猫",
@@ -532,6 +616,10 @@
       "id": "230888758",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "太陽の下で朝早くからすみませんと謝る白猫"
@@ -566,6 +654,10 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "三日月の下で夜分遅くにすみませんと謝る白猫"
       },
@@ -599,6 +691,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "片手を挙げあとはよろしく！と託す白猫"
       },
@@ -628,9 +723,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "230888761",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "歩きながらまた明日。と挨拶する茶白の垂れ耳猫"
@@ -651,7 +750,8 @@
         "猫",
         "また明日",
         "別れ"
-      ]
+      ],
+      "text_ja": "また明日。"
     },
     {
       "description": {
@@ -660,9 +760,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "230888762",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "目を細めてでは。と挨拶する茶白の垂れ耳猫"
@@ -683,7 +788,8 @@
         "猫",
         "では",
         "挨拶"
-      ]
+      ],
+      "text_ja": "では。"
     },
     {
       "description": {
@@ -693,10 +799,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "230888763",
       "intent": [
         "farewell",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ボールを抱えてまた遊びましょ〜と笑うグレーの猫"
@@ -711,13 +821,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "グレーの猫",
         "猫",
         "また遊びましょ",
         "約束",
         "笑顔"
-      ]
+      ],
+      "text_ja": "また遊びましょ〜"
     },
     {
       "description": {
@@ -727,9 +841,13 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "230888764",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "楽しかったです〜と満面の笑みのグレーの猫"
@@ -750,7 +868,8 @@
         "楽しかったです",
         "感想",
         "笑顔"
-      ]
+      ],
+      "text_ja": "楽しかったです〜"
     },
     {
       "description": {
@@ -763,6 +882,9 @@
       "id": "230888765",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "勢いよく走り去っていく茶白の垂れ耳猫"
@@ -796,6 +918,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "振り返ってまたあとでと伝える白猫"
       },
@@ -824,9 +949,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "230888767",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "後ろ姿でまたねと見送る白猫"
@@ -847,7 +976,8 @@
         "またね",
         "後ろ姿",
         "バイバイ"
-      ]
+      ],
+      "text_ja": "またね"
     },
     {
       "description": {
@@ -857,10 +987,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "230888768",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "深々と頭を下げる今後ともよろしくお願いしますのグレー猫"
@@ -875,13 +1009,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "グレーの猫",
         "猫",
         "今後ともよろしくお願いします",
         "お辞儀",
         "丁寧"
-      ]
+      ],
+      "text_ja": "今後とも"
     },
     {
       "description": {
@@ -895,6 +1033,9 @@
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "笑顔でこれからもよろしくと座る白猫"
@@ -929,6 +1070,9 @@
         "farewell",
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "横向きでまた連絡しますと伝える白猫"
       },
@@ -962,6 +1106,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "お辞儀してありがとうございましたと感謝する白猫"
       },
@@ -975,6 +1122,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白猫",
         "猫",
@@ -996,6 +1146,10 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハート柄マグカップを持つおつかれさまでしたの白猫"
       },
@@ -1009,6 +1163,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "白猫",
         "猫",
@@ -1026,6 +1183,9 @@
         "joy"
       ],
       "id": "230888773",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "キラキラ輝いて楽しみにしてます〜と喜ぶグレーの猫"
       },
@@ -1039,6 +1199,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "グレーの猫",
         "猫",
@@ -1059,6 +1222,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ピンクのハートを抱えて無理しないでねと気遣う白猫"
       },
@@ -1072,6 +1239,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "白猫",
         "猫",
@@ -1092,6 +1262,10 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ウインクして了解しました！と手を挙げる白猫"
@@ -1126,6 +1300,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "片足と片手を上げてではまた！と去る白猫"
       },
@@ -1158,6 +1335,9 @@
       "id": "230888777",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "赤いハチマキ姿でファイトだよ！と応援する白猫"
@@ -1192,6 +1372,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "伏せながらゆっくり休んでねと労う白猫"
       },
@@ -1224,6 +1407,10 @@
       "id": "230888779",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "四つ葉のクローバーを持ちお大事にねと気遣う白猫"
@@ -1258,6 +1445,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "はっと気づきそろそろ寝なきゃ！と焦る白猫"
       },
@@ -1290,6 +1480,9 @@
       "id": "230888781",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "横になっておやすみなさい。と眠る白猫"

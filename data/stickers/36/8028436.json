@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、あいさつ・返答・お願いなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -22,6 +32,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ユニコーン",
         "嬉しい",
@@ -56,6 +69,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ユニコーン",
         "ペコリ",
@@ -141,6 +158,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "眼鏡をかけて本を読むユニコーンの勉強中"
       },
@@ -154,6 +174,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ユニコーン",
         "勉強中",
@@ -221,6 +244,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ユニコーン",
         "遊ぼ",
@@ -236,9 +262,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "198389741",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "泡風呂に浸かるユニコーンのお取り込み中"
@@ -259,7 +289,8 @@
         "お取り込み中",
         "入浴",
         "リラックス"
-      ]
+      ],
+      "text_ja": "お取り込み中"
     },
     {
       "description": {
@@ -268,6 +299,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "198389742",
       "name": {
         "ja": "床に伏せて泣くユニコーンの(泣)"
@@ -288,7 +320,8 @@
         "涙",
         "落ち込む",
         "悲しい"
-      ]
+      ],
+      "text_ja": "(泣)"
     },
     {
       "description": {
@@ -341,6 +374,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ユニコーン",
         "ぷんすこ",
@@ -371,6 +407,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ユニコーン",
         "キラキラ",
@@ -401,6 +440,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ユニコーン",
         "ジト目",
@@ -449,6 +491,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "198389748",
       "intent": [
         "agree",
@@ -473,7 +516,8 @@
         "賛成",
         "プラカード",
         "笑顔"
-      ]
+      ],
+      "text_ja": "いいね!"
     },
     {
       "description": {
@@ -483,6 +527,7 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "198389749",
       "name": {
         "ja": "緑色のボードを掲げるユニコーンのうーん"
@@ -503,7 +548,8 @@
         "悩み",
         "保留",
         "プラカード"
-      ]
+      ],
+      "text_ja": "うーん"
     },
     {
       "description": {
@@ -526,6 +572,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ユニコーン",
         "あっかんべー",
@@ -580,6 +629,9 @@
         "greeting",
         "question"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "スマホを耳に当てるユニコーンのもしもし?"
       },
@@ -614,6 +666,9 @@
         "greeting",
         "answer"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "布団から起き上がるユニコーンの今起きた"
       },
@@ -644,6 +699,9 @@
         "sadness"
       ],
       "id": "198389754",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "エラー画面のパソコンの前で固まるユニコーン"
       },
@@ -674,6 +732,10 @@
         "fear"
       ],
       "id": "198389755",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "空の財布を眺めるユニコーンの金欠…"
       },
@@ -707,6 +769,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "タピオカドリンクを飲むユニコーンのタピる?"
       },
@@ -736,6 +801,7 @@
         "fear",
         "sadness"
       ],
+      "has_text": true,
       "id": "198389757",
       "name": {
         "ja": "ゲームに熱中して焦るユニコーンの明日…テスト"
@@ -756,7 +822,8 @@
         "テスト",
         "現実逃避",
         "焦り"
-      ]
+      ],
+      "text_ja": "明日…"
     },
     {
       "description": {
@@ -766,7 +833,11 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "198389758",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "緑の本を読んで自信を持つユニコーンのなんかいける気がする"
       },
@@ -786,7 +857,8 @@
         "勉強",
         "前向き",
         "読書"
-      ]
+      ],
+      "text_ja": "なんかいける気がする"
     },
     {
       "description": {
@@ -799,6 +871,9 @@
       "id": "198389759",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "唐揚げと飲み物を持つユニコーンの唐揚げ食べて落ち着こ"
@@ -829,6 +904,7 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "198389760",
       "name": {
         "ja": "壁に向かって佇むユニコーンのふるさとに帰りたい"
@@ -843,13 +919,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ユニコーン",
         "帰りたい",
         "ホームシック",
         "寂しい",
         "後ろ姿"
-      ]
+      ],
+      "text_ja": "ふるさとに"
     },
     {
       "description": {
@@ -950,6 +1030,10 @@
         "joy"
       ],
       "id": "198389764",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "ヘッドホンで音楽を聴きながら口ずさむユニコーン"
       },
@@ -992,6 +1076,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ユニコーン",
         "横顔",
@@ -1022,6 +1109,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ユニコーン",
         "お座り",
@@ -1051,6 +1141,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "ユニコーン",
         "後ろ姿",
@@ -1068,6 +1162,9 @@
         "excitement"
       ],
       "id": "198389768",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "トロンボーンを吹いて演奏するユニコーン"
       },
@@ -1110,6 +1207,11 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal",
+        "realistic"
+      ],
       "tags": [
         "ユニコーン",
         "リアル",
@@ -1127,6 +1229,9 @@
         "calm"
       ],
       "id": "198389770",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "桜の下でお花見しながらお団子を食べるユニコーン"
       },
@@ -1157,6 +1262,9 @@
         "joy"
       ],
       "id": "198389771",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ビーチパラソルの下で昼寝するユニコーン"
       },
@@ -1187,6 +1295,9 @@
         "joy"
       ],
       "id": "198389772",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "紅葉を手に持って眺める秋のユニコーン"
       },
@@ -1219,6 +1330,11 @@
       "id": "198389773",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "サンタ帽で煙突から顔を出すユニコーン"

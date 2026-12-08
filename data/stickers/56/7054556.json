@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "family",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、あいさつ・同意・質問などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +21,9 @@
       "id": "167151110",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "赤い太陽とこんにちはする白いオバケ"
@@ -24,6 +38,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "オバケ",
         "こんにちは",
@@ -41,6 +58,9 @@
       "id": "167151111",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "三日月の夜空でこんばんはするオバケ"
@@ -73,6 +93,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "青い布団から起きておはようのオバケ"
       },
@@ -104,6 +127,9 @@
       "id": "167151113",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "青い布団で眠っておやすみのオバケ"
@@ -226,6 +252,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "167151117",
       "intent": [
         "ok",
@@ -249,7 +276,8 @@
         "了解",
         "OK",
         "返事"
-      ]
+      ],
+      "text_ja": "了解"
     },
     {
       "description": {
@@ -262,6 +290,9 @@
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ベンチに座って待ちますと言うオバケ"
@@ -353,9 +384,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "167151121",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "青空の四角枠から行ってきますのオバケ"
@@ -375,7 +410,8 @@
         "行ってきます",
         "出発",
         "挨拶"
-      ]
+      ],
+      "text_ja": "行ってきます"
     },
     {
       "description": {
@@ -418,6 +454,9 @@
         "calm"
       ],
       "id": "167151123",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "枕に寝そべってスマホを見るひまオバケ"
       },
@@ -445,6 +484,7 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "167151124",
       "name": {
         "ja": "魂が抜けて疲れたと浮くオバケ"
@@ -464,7 +504,8 @@
         "疲れた",
         "ぐったり",
         "疲労"
-      ]
+      ],
+      "text_ja": "疲れた"
     },
     {
       "description": {
@@ -473,6 +514,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "167151125",
       "intent": [
         "agree"
@@ -495,7 +537,8 @@
         "NICE",
         "いいね",
         "褒める"
-      ]
+      ],
+      "text_ja": "NICE！"
     },
     {
       "description": {
@@ -504,7 +547,11 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "167151126",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "暑さで溶けているオバケ"
       },
@@ -523,7 +570,8 @@
         "暑い",
         "溶ける",
         "夏"
-      ]
+      ],
+      "text_ja": "暑い"
     },
     {
       "description": {
@@ -533,6 +581,9 @@
         "calm"
       ],
       "id": "167151127",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "氷の中に入って涼しいオバケ"
       },
@@ -561,6 +612,10 @@
         "calm"
       ],
       "id": "167151128",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "こたつに潜ってあたたかいオバケ"
       },
@@ -589,6 +644,10 @@
         "calm"
       ],
       "id": "167151129",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "茶碗のご飯になったオバケ"
       },
@@ -617,7 +676,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "167151130",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "スマホを持って最高と笑うオバケ"
       },
@@ -636,7 +699,8 @@
         "最高",
         "スマホ",
         "喜び"
-      ]
+      ],
+      "text_ja": "最高"
     },
     {
       "description": {
@@ -645,6 +709,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "167151131",
       "name": {
         "ja": "口元を拭いておいしいと言うオバケ"
@@ -664,7 +729,8 @@
         "おいしい",
         "食事",
         "満足"
-      ]
+      ],
+      "text_ja": "おいしい"
     },
     {
       "description": {
@@ -676,6 +742,10 @@
       "id": "167151132",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "お寿司になりきって寿司たべたいのオバケ"
@@ -708,6 +778,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "腕時計を見ていつ？と聞くオバケ"
       },
@@ -736,6 +809,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": false,
       "id": "167151134",
       "name": {
         "ja": "大口を開けて大笑いするオバケ"
@@ -878,6 +952,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "オバケ",
         "信じる",
@@ -925,6 +1002,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "鼻が伸びて本当ですと言うオバケ"
       },
@@ -953,6 +1033,7 @@
         "disgust",
         "confusion"
       ],
+      "has_text": false,
       "id": "167151141",
       "name": {
         "ja": "ジト目で無言で見つめるオバケ"
@@ -982,6 +1063,7 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "167151142",
       "name": {
         "ja": "壁からちらっと覗くオバケ"
@@ -1001,7 +1083,8 @@
         "ちらっ",
         "壁",
         "覗く"
-      ]
+      ],
+      "text_ja": "壁"
     },
     {
       "description": {
@@ -1073,6 +1156,9 @@
         "excitement"
       ],
       "id": "167151145",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "和風の屋根付き車でドライブするオバケ"
       },
@@ -1104,6 +1190,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "真っ直ぐ見つめて送ってと頼むオバケ"
       },
@@ -1117,6 +1206,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "オバケ",
         "送って",
@@ -1131,9 +1223,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "167151147",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "看板を持ってちょっとまってのオバケ"
@@ -1153,7 +1249,8 @@
         "ちょっとまって",
         "看板",
         "待機"
-      ]
+      ],
+      "text_ja": "ちょっとまって"
     },
     {
       "description": {
@@ -1165,6 +1262,9 @@
       "id": "167151148",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "口に指を当てて静かにするオバケ"

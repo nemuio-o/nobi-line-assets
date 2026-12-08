@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、同意・あいさつ・慰め・気遣いなどのやり取りに使えるユーモア・ノリの良い表現のスタンプセット（全40種）。"
+    },
+    "tone": "playful"
+  },
   "items": [
     {
       "description": {
@@ -7,9 +18,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "14248454",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "コーンスープで挨拶"
@@ -29,7 +44,8 @@
         "挨拶",
         "ダジャレ",
         "料理"
-      ]
+      ],
+      "text_ja": "コーンにちは"
     },
     {
       "description": {
@@ -39,6 +55,7 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "14248455",
       "intent": [
         "comfort",
@@ -57,12 +74,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ちゃんこ鍋",
         "お疲れ様",
         "鍋",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "おつかれちゃんこ！"
     },
     {
       "description": {
@@ -71,9 +92,13 @@
       "emotion": [
         "gratitude"
       ],
+      "has_text": true,
       "id": "14248456",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "豚汁で感謝"
@@ -93,7 +118,8 @@
         "ありがとう",
         "感謝",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "ありが豚汁"
     },
     {
       "description": {
@@ -102,9 +128,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "14248457",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "焼き餅で落ち着かせる"
@@ -124,7 +154,8 @@
         "磯辺焼き",
         "落ち着く",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "もちつけ。"
     },
     {
       "description": {
@@ -134,10 +165,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "14248458",
       "intent": [
         "farewell",
         "encourage"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "ラーメンで見送り"
@@ -157,7 +193,8 @@
         "いってらっしゃい",
         "見送り",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "いってラーメン！"
     },
     {
       "description": {
@@ -167,6 +204,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "14248459",
       "intent": [
         "greeting"
@@ -189,7 +227,8 @@
         "ただいま",
         "帰宅",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "ただいマーボー"
     },
     {
       "description": {
@@ -199,6 +238,7 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "14248460",
       "intent": [
         "farewell"
@@ -221,7 +261,8 @@
         "おやすみ",
         "就寝",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "おやす味噌煮込み"
     },
     {
       "description": {
@@ -231,6 +272,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "14248461",
       "intent": [
         "greeting",
@@ -254,7 +296,8 @@
         "よろしく",
         "挨拶",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "よろしクリームシチュー"
     },
     {
       "description": {
@@ -263,6 +306,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "14248462",
       "intent": [
         "answer",
@@ -286,7 +330,8 @@
         "大丈夫",
         "和菓子",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "ぜんぜんぜんざい"
     },
     {
       "description": {
@@ -295,6 +340,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "14248463",
       "intent": [
         "ok",
@@ -318,7 +364,8 @@
         "ムニエル",
         "了解",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "わかりま舌平目。"
     },
     {
       "description": {
@@ -328,6 +375,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "14248464",
       "intent": [
         "ok",
@@ -351,7 +399,8 @@
         "了解",
         "yes",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "YES"
     },
     {
       "description": {
@@ -361,6 +410,7 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "14248465",
       "intent": [
         "ok",
@@ -379,12 +429,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "焼きリンゴ",
         "かしこまりました",
         "了解",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "かしこまリンゴ"
     },
     {
       "description": {
@@ -394,6 +448,7 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "14248466",
       "intent": [
         "question"
@@ -416,7 +471,8 @@
         "疑問",
         "驚き",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "そうカナッペ!?"
     },
     {
       "description": {
@@ -426,6 +482,7 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "14248467",
       "intent": [
         "question"
@@ -448,7 +505,8 @@
         "疑問",
         "驚き",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "そうカニ!?"
     },
     {
       "description": {
@@ -458,6 +516,7 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "14248468",
       "intent": [
         "agree",
@@ -481,7 +540,8 @@
         "そば",
         "納得",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "そうカモ南蛮"
     },
     {
       "description": {
@@ -491,10 +551,14 @@
         "calm",
         "surprise"
       ],
+      "has_text": true,
       "id": "14248469",
       "intent": [
         "agree",
         "answer"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "カツ丼で納得する"
@@ -514,7 +578,8 @@
         "なるほど",
         "納得",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "なるほ丼。"
     },
     {
       "description": {
@@ -524,9 +589,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "14248470",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "サーモン棒寿司で遊びに誘う"
@@ -546,7 +616,8 @@
         "サーモン",
         "お誘い",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "遊ぼう寿司！"
     },
     {
       "description": {
@@ -556,7 +627,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "14248471",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "山盛りみかんで楽しみにする"
       },
@@ -575,7 +650,8 @@
         "楽しみ",
         "冬",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "たのしミカン"
     },
     {
       "description": {
@@ -585,7 +661,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "14248472",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "クラムチャウダーで絡む"
       },
@@ -604,7 +684,8 @@
         "スープ",
         "ダジャレ",
         "料理"
-      ]
+      ],
+      "text_ja": "絡むチャウダー"
     },
     {
       "description": {
@@ -614,9 +695,13 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "14248473",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "笹かまぼこでかまってほしい"
@@ -636,7 +721,8 @@
         "かまって",
         "甘え",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "ささカマチョ。"
     },
     {
       "description": {
@@ -646,6 +732,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "14248474",
       "intent": [
         "ok",
@@ -669,7 +756,8 @@
         "もちろん",
         "了解",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "モツろん！"
     },
     {
       "description": {
@@ -679,6 +767,7 @@
         "surprise",
         "excitement"
       ],
+      "has_text": true,
       "id": "14248475",
       "name": {
         "ja": "タンシチューで驚きを伝える"
@@ -698,7 +787,8 @@
         "やばい",
         "驚き",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "やばタンシチュー"
     },
     {
       "description": {
@@ -708,6 +798,7 @@
         "anger",
         "disgust"
       ],
+      "has_text": true,
       "id": "14248476",
       "intent": [
         "no",
@@ -731,7 +822,8 @@
         "否定",
         "違う",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "チゲーよ。"
     },
     {
       "description": {
@@ -741,7 +833,11 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "14248477",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "殻付き牡蠣でツッコむ"
       },
@@ -755,12 +851,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "牡蠣",
         "ツッコミ",
         "魚介",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "カキってる。"
     },
     {
       "description": {
@@ -770,7 +870,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "14248478",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "トリュフチョコで含み笑い"
       },
@@ -789,7 +893,8 @@
         "チョコレート",
         "含み笑い",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "トリュフフフ…"
     },
     {
       "description": {
@@ -798,7 +903,11 @@
       "emotion": [
         "disgust"
       ],
+      "has_text": true,
       "id": "14248479",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "あん肝ポン酢で嫌悪を示す"
       },
@@ -812,12 +921,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "あん肝",
         "嫌悪",
         "ツッコミ",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "あんキモ〜い"
     },
     {
       "description": {
@@ -827,7 +940,11 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "14248480",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ふぐ刺しで嬉しそうに笑う"
       },
@@ -846,7 +963,8 @@
         "笑顔",
         "うふふ",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "ふぐふふふふ♡"
     },
     {
       "description": {
@@ -855,6 +973,7 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "14248481",
       "name": {
         "ja": "雷おこしで怒りを伝える"
@@ -874,7 +993,8 @@
         "怒り",
         "おこ",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "\\雷おこです。/"
     },
     {
       "description": {
@@ -884,9 +1004,14 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "14248482",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "キャロットケーキで気遣う"
@@ -906,7 +1031,8 @@
         "お大事に",
         "気遣い",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "お大事にんじん"
     },
     {
       "description": {
@@ -916,7 +1042,11 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "14248483",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "バナナタルトで驚く"
       },
@@ -935,7 +1065,8 @@
         "スイーツ",
         "驚き",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "そんなバナナタルト"
     },
     {
       "description": {
@@ -945,10 +1076,14 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "14248484",
       "intent": [
         "comfort",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "生姜焼きで仕方ないと受け入れる"
@@ -968,7 +1103,8 @@
         "仕方ない",
         "諦め",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "しょうがない焼き"
     },
     {
       "description": {
@@ -978,7 +1114,12 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "14248485",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "しゃぶしゃぶで寒がる"
       },
@@ -997,7 +1138,8 @@
         "寒い",
         "冬",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "しゃぶい…"
     },
     {
       "description": {
@@ -1007,6 +1149,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "14248486",
       "name": {
         "ja": "栗きんとんで浮かれる"
@@ -1026,7 +1169,8 @@
         "うきうき",
         "おせち",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "うきうキントン♪"
     },
     {
       "description": {
@@ -1036,9 +1180,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "14248487",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "お菓子の家でハイテンション"
@@ -1053,12 +1201,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "お菓子の家",
         "イェーイ",
         "お菓子",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "家〜〜ィ!!"
     },
     {
       "description": {
@@ -1068,9 +1220,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "14248488",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ターキーレッグで喜ぶ"
@@ -1085,12 +1241,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ターキー",
         "やったー",
         "お祝い",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "やっターキー！"
     },
     {
       "description": {
@@ -1100,10 +1260,15 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "14248489",
       "intent": [
         "celebrate",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "ブッシュドノエルでクリスマス祝い"
@@ -1123,7 +1288,8 @@
         "クリスマス",
         "お祝い",
         "ケーキ"
-      ]
+      ],
+      "text_ja": "メリクリ"
     },
     {
       "description": {
@@ -1133,10 +1299,14 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "14248490",
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "年越しそばで年末の挨拶"
@@ -1156,7 +1326,8 @@
         "年末",
         "挨拶",
         "そば"
-      ]
+      ],
+      "text_ja": "よいお年を〜！"
     },
     {
       "description": {
@@ -1166,10 +1337,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "14248491",
       "intent": [
         "celebrate",
         "greeting"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "おせち料理で新年の挨拶"
@@ -1189,7 +1365,8 @@
         "正月",
         "あけおめ",
         "お祝い"
-      ]
+      ],
+      "text_ja": "あけおめ！"
     },
     {
       "description": {
@@ -1199,9 +1376,13 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "14248492",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ローストビーフで新年の挨拶"
@@ -1221,7 +1402,8 @@
         "ことよろ",
         "正月",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "ことよローストビーフ"
     },
     {
       "description": {
@@ -1231,9 +1413,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "14248493",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "温かい冬料理に囲まれてほっとする"
@@ -1253,7 +1440,8 @@
         "冬料理",
         "安心",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "HOTした〜♨"
     }
   ],
   "license": "CC0-1.0",

@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、慰め・気遣い・お礼・あいさつなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +21,11 @@
       "id": "790741561",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "目覚まし時計を抱えておはようございますと言う三毛猫"
@@ -44,6 +59,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "かぼちゃに手を乗せこんにちはと挨拶する三毛猫"
       },
@@ -75,6 +94,10 @@
       "id": "790741563",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "魔女帽でほうきに乗りこんばんはと飛ぶ三毛猫"
@@ -109,6 +132,11 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "チェック布団のベッドでおやすみなさいと眠る三毛猫"
       },
@@ -137,10 +165,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "790741565",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "OKかぼちゃの横で親指を立て了解ですと応じる三毛猫"
@@ -161,7 +193,8 @@
         "了解です",
         "OK",
         "かぼちゃ"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -174,6 +207,9 @@
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "キジトラ猫と並んではーいと返事する三毛猫"
@@ -209,6 +245,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "紅葉のかごから手を挙げ承知しましたと応じる三毛猫"
       },
@@ -222,6 +262,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "三毛猫",
         "猫",
@@ -237,10 +280,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "790741568",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "OKのプラカードを掲げ大丈夫ですと応える三毛猫"
@@ -261,7 +308,8 @@
         "OK",
         "大丈夫です",
         "ウインク"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -274,6 +322,10 @@
       "id": "790741569",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ベレー帽で両手を合わせありがとうございますと感謝する三毛猫"
@@ -288,6 +340,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "三毛猫",
         "猫",
@@ -308,6 +363,11 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "お菓子のバケツを抱えて感謝ありがとうございますと言う三毛猫"
       },
@@ -321,6 +381,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "三毛猫",
         "猫",
@@ -337,9 +400,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "790741571",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "THANK YOUかぼちゃの札を掲げありがとーと言う三毛猫"
@@ -360,7 +427,8 @@
         "ありがとー",
         "感謝",
         "かぼちゃ"
-      ]
+      ],
+      "text_ja": "THANK YOU"
     },
     {
       "description": {
@@ -373,6 +441,11 @@
       "id": "790741572",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "リスと一緒にどういたしましてと微笑む三毛猫"
@@ -408,6 +481,10 @@
         "farewell",
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "パンプキンパイと紅茶を運びおつかれさまですと労う三毛猫"
       },
@@ -421,6 +498,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "三毛猫",
         "猫",
@@ -442,6 +522,9 @@
         "farewell",
         "thanks"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "クッションに丸まり今日も1日おつかれさまでしたと労う三毛猫"
       },
@@ -455,6 +538,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "三毛猫",
         "猫",
@@ -473,6 +559,10 @@
       "id": "790741575",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "温かい飲み物を手にゆっくり休んでくださいと気遣う三毛猫"
@@ -507,6 +597,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "リスに背中をもみもみされおつかれとれますようにと願う三毛猫"
       },
@@ -520,6 +613,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "三毛猫",
         "猫",
@@ -537,6 +633,9 @@
         "calm"
       ],
       "id": "790741577",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "麦わら帽子とハンディファンでまだまだ暑いですね〜と涼む三毛猫"
       },
@@ -567,6 +666,10 @@
         "sadness"
       ],
       "id": "790741578",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "どんぐりを抱えて秋がこない…と汗をかく三毛猫"
       },
@@ -600,6 +703,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "黄色いマフラーを巻き涼しくなってきましたね〜と微笑む三毛猫"
       },
@@ -630,6 +737,9 @@
         "fear"
       ],
       "id": "790741580",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "チェック毛布にくるまって寒〜っと震える三毛猫"
       },
@@ -663,6 +773,10 @@
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "黒猫とマフラーを巻いてよろしくお願いしますと挨拶する三毛猫"
@@ -698,6 +812,10 @@
         "greeting",
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "赤いベレー帽でぺこっとお辞儀する三毛猫"
       },
@@ -711,6 +829,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "三毛猫",
         "猫",
@@ -728,6 +849,11 @@
         "joy"
       ],
       "id": "790741583",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "赤いハートを抱えてごろんと喜ぶ三毛猫"
       },
@@ -758,6 +884,10 @@
         "excitement"
       ],
       "id": "790741584",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "キジトラ猫と手をつなぎうれしい〜！と踊る三毛猫"
       },
@@ -792,6 +922,10 @@
         "question",
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "マフラーとニット帽で体調はいかがですか？と気遣う三毛猫"
       },
@@ -824,6 +958,11 @@
       "id": "790741586",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "落ち葉の上でお茶を持ち身体を大切にしてねと伝える三毛猫"
@@ -858,6 +997,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ひよこを毛布で包みお大事にしてくださいと気遣う三毛猫"
       },
@@ -871,6 +1013,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "三毛猫",
         "猫",
@@ -889,6 +1034,10 @@
       "id": "790741588",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "かごベッドで休み無理しないでねと気遣う三毛猫"
@@ -919,6 +1068,9 @@
         "surprise"
       ],
       "id": "790741589",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "びっくり飛び上がってええ〜と驚く三毛猫"
       },
@@ -950,6 +1102,10 @@
       "id": "790741590",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "紅葉の中で大きなはてなを浮かべ首を傾げる三毛猫"
@@ -984,6 +1140,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "目を輝かせて両手を上げすご〜い！と称賛する三毛猫"
       },
@@ -997,6 +1156,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "三毛猫",
         "猫",
@@ -1016,6 +1178,10 @@
       "id": "790741592",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "かぼちゃの着ぐるみでやったー！と喜ぶ三毛猫"
@@ -1049,6 +1215,10 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "落ち葉の上で涙目になり申し訳ありません…と謝る三毛猫"
       },
@@ -1062,6 +1232,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "三毛猫",
         "猫",
@@ -1079,6 +1252,10 @@
         "tired"
       ],
       "id": "790741594",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "落ち葉の山に埋もれてず〜んと落ち込む三毛猫"
       },
@@ -1108,6 +1285,10 @@
         "confusion"
       ],
       "id": "790741595",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "セーターと半袖を持って着るものどうしようと悩む三毛猫"
       },
@@ -1141,6 +1322,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "コック帽でかぼちゃスープを作り身体を温めてねと言う三毛猫"
       },
@@ -1171,6 +1356,11 @@
         "sadness"
       ],
       "id": "790741597",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "落ち葉柄の傘を差して雨ですね〜と空を見上げる三毛猫"
       },
@@ -1204,6 +1394,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "おばあちゃんに抱きしめられいつもありがとうと感謝する三毛猫"
       },
@@ -1234,6 +1428,10 @@
         "joy"
       ],
       "id": "790741599",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "お団子を持って満月を見上げ月がきれいですね〜と語る三毛猫"
       },
@@ -1266,6 +1464,10 @@
       "id": "790741600",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "魔女の仮装でHAPPY HALLOWEENと祝う三毛猫"

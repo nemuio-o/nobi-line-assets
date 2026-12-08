@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "partner",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、返答・お願い・同意などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -13,6 +24,9 @@
         "greeting",
         "comfort"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "おつかれさま！"
       },
@@ -26,6 +40,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お疲れ様",
         "労い",
@@ -46,6 +63,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "ごはんにする？"
       },
@@ -59,6 +80,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ご飯",
         "エプロン",
@@ -78,6 +102,9 @@
       "id": "82379312",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "おふろにする？"
@@ -112,6 +139,11 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "それともわたし？♡"
       },
@@ -125,6 +157,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "それとも私",
         "ラブラブ",
@@ -144,6 +179,10 @@
       "id": "82379314",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "えっ ごはん…いらない？"
@@ -176,6 +215,9 @@
       "id": "82379315",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ごめんね。"
@@ -211,6 +253,9 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "よろしく!!"
       },
@@ -243,6 +288,9 @@
       "id": "82379317",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "具合わるいかも。"
@@ -277,6 +325,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "先に寝るね"
       },
@@ -290,6 +341,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "先に寝るね",
         "おやすみ",
@@ -310,6 +364,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "おやすみ"
       },
@@ -323,6 +380,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おやすみ",
         "パジャマ",
@@ -344,6 +404,9 @@
         "apology",
         "answer"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ちょっと遅くなる。"
       },
@@ -357,6 +420,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "遅くなる",
         "連絡",
@@ -378,6 +444,9 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ねえねえ"
       },
@@ -391,6 +460,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ねえねえ",
         "呼びかけ",
@@ -411,6 +483,9 @@
       "intent": [
         "answer",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "あるよー。"
@@ -445,6 +520,9 @@
         "answer",
         "no"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ないです。"
       },
@@ -476,6 +554,9 @@
       "id": "82379324",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "何時になる？"
@@ -509,6 +590,10 @@
       "id": "82379325",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "帰るときれんらくしてね"
@@ -544,6 +629,10 @@
         "refuse",
         "answer"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "めんどうくさ。"
       },
@@ -578,6 +667,9 @@
         "agree",
         "comfort"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "うん うん"
       },
@@ -611,6 +703,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "おはようございます"
       },
@@ -624,6 +719,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "おはようございます",
         "朝",
@@ -644,6 +743,9 @@
       "intent": [
         "farewell",
         "comfort"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "気をつけてね"
@@ -679,6 +781,9 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "おーい"
       },
@@ -713,6 +818,9 @@
         "answer",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "そうなのね"
       },
@@ -746,6 +854,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ありがとう♡"
       },
@@ -759,6 +871,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ありがとう",
         "感謝",
@@ -779,6 +894,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "りょーかいっ"
@@ -814,6 +932,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "まかせて！"
       },
@@ -847,6 +968,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "ごはんないよ"
       },
@@ -879,6 +1004,9 @@
       "id": "82379336",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "見て!!"
@@ -914,6 +1042,9 @@
         "ok",
         "answer"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "準備OKだよ"
       },
@@ -946,6 +1077,9 @@
       "id": "82379338",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "がんばってね"
@@ -980,6 +1114,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "冷蔵庫に入ってるよ"
       },
@@ -1013,6 +1151,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "洗濯したよー"
       },
@@ -1044,6 +1185,9 @@
       "id": "82379341",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "なんか荷物届いてる"
@@ -1079,6 +1223,9 @@
         "apology",
         "answer"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "アレ 買い忘れた"
       },
@@ -1111,6 +1258,9 @@
       "intent": [
         "celebrate",
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "えっへん!!"
@@ -1145,6 +1295,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "おねがいがあるの"
       },
@@ -1158,6 +1311,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "お願い",
         "おねだり",
@@ -1177,6 +1333,10 @@
       "id": "82379345",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "あまいもの食べたいな"
@@ -1210,6 +1370,9 @@
       "id": "82379346",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "スイッチ…入れ忘れた"
@@ -1245,6 +1408,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "OK!"
       },
@@ -1277,6 +1443,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "怒りマークでムッとする"
       },
@@ -1308,6 +1477,9 @@
       "id": "82379349",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "涙を流してしょんぼり"

@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、返答・あいさつ・同意などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +21,11 @@
       "id": "99850942",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "おは"
@@ -25,6 +40,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おはよう",
         "挨拶",
@@ -41,9 +59,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "99850943",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "おはよっ"
@@ -58,13 +81,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おはよう",
         "挨拶",
         "富士山",
         "太陽",
         "朝"
-      ]
+      ],
+      "text_ja": "おはよっ"
     },
     {
       "description": {
@@ -77,6 +104,10 @@
       "id": "99850944",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "おはようございます"
@@ -91,6 +122,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おはようございます",
         "挨拶",
@@ -111,6 +145,9 @@
       "intent": [
         "greeting",
         "question"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "チラ…"
@@ -146,6 +183,9 @@
         "question",
         "greeting"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "およびかな？"
       },
@@ -179,6 +219,9 @@
         "question",
         "answer"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "よんだ？"
       },
@@ -208,10 +251,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "99850948",
       "intent": [
         "agree",
         "answer"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "なるほど"
@@ -226,13 +273,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "なるほど",
         "納得",
         "相槌",
         "富士山",
         "カラフル"
-      ]
+      ],
+      "text_ja": "なるほど"
     },
     {
       "description": {
@@ -246,6 +298,9 @@
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "イイネ（グー）"
@@ -276,10 +331,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "99850950",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "OK"
@@ -300,7 +359,8 @@
         "了解",
         "丸",
         "富士山"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -310,10 +370,14 @@
         "disgust",
         "anger"
       ],
+      "has_text": true,
       "id": "99850951",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "NO"
@@ -334,7 +398,8 @@
         "拒否",
         "バツ",
         "富士山"
-      ]
+      ],
+      "text_ja": "NO"
     },
     {
       "description": {
@@ -344,10 +409,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "99850952",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "りょーかい"
@@ -368,7 +437,8 @@
         "花",
         "グッド",
         "富士山"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -383,6 +453,9 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ヨロシク"
       },
@@ -396,6 +469,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "よろしく",
         "お願い",
@@ -415,6 +491,10 @@
       "id": "99850954",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "こんにちは"
@@ -445,10 +525,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "99850955",
       "intent": [
         "celebrate",
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "キラキラ"
@@ -463,13 +547,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "キラキラ",
         "星目",
         "憧れ",
         "嬉しい",
         "富士山"
-      ]
+      ],
+      "text_ja": "キラキラ"
     },
     {
       "description": {
@@ -479,9 +567,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "99850956",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "たのしみ"
@@ -502,7 +595,8 @@
         "ワクワク",
         "ハート",
         "富士山"
-      ]
+      ],
+      "text_ja": "たのしみ"
     },
     {
       "description": {
@@ -511,9 +605,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "99850957",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "です…"
@@ -528,13 +626,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "です",
         "語尾",
         "小鳥",
         "ツッコミ",
         "シュール"
-      ]
+      ],
+      "text_ja": "です…"
     },
     {
       "description": {
@@ -547,6 +649,10 @@
       "id": "99850958",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "ありがとう"
@@ -581,6 +687,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "ありがとうございマス"
       },
@@ -594,6 +704,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ありがとうございます",
         "感謝",
@@ -613,6 +727,9 @@
       "id": "99850960",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ドキッ…"
@@ -647,6 +764,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "チラッ…"
       },
@@ -675,9 +795,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "99850962",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "テヘペロ"
@@ -698,7 +823,8 @@
         "照れ",
         "ハート",
         "富士山"
-      ]
+      ],
+      "text_ja": "テヘペロ"
     },
     {
       "description": {
@@ -711,6 +837,10 @@
       "id": "99850963",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "んー それ悩むなぁ…"
@@ -746,6 +876,10 @@
         "refuse",
         "no"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "んー それはちょっと…"
       },
@@ -777,6 +911,9 @@
       "id": "99850965",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "なーんちゃって"
@@ -810,6 +947,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "すみません"
       },
@@ -823,6 +963,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "すみません",
         "謝罪",
@@ -842,6 +985,9 @@
       "id": "99850967",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "すみましぇん"
@@ -875,6 +1021,10 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "申し訳ネエ"
       },
@@ -888,6 +1038,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "申し訳ない",
         "謝罪",
@@ -907,6 +1060,10 @@
       "id": "99850969",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ずーん"
@@ -939,6 +1096,9 @@
       "id": "99850970",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "んぬぐー"
@@ -973,6 +1133,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ちーん"
       },
@@ -986,6 +1149,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ちーん",
         "虚無",
@@ -1005,6 +1171,9 @@
       "id": "99850972",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "がーん"
@@ -1038,6 +1207,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "どっぴゃー マジっすか"
       },
@@ -1069,6 +1241,9 @@
       "id": "99850974",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "なんですとー な…"
@@ -1103,6 +1278,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "おや（寝る）"
       },
@@ -1135,6 +1314,11 @@
       "id": "99850976",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "おやすみ"
@@ -1169,6 +1353,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "おやすみなさい"
       },
@@ -1182,6 +1370,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "おやすみなさい",
         "敬語",
@@ -1201,6 +1393,10 @@
       "id": "99850978",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "ちょいと おまち♡"
@@ -1236,6 +1432,10 @@
         "farewell",
         "answer"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "のちほど♡"
       },
@@ -1270,6 +1470,9 @@
         "celebrate",
         "greeting"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "元旦"
       },
@@ -1299,10 +1502,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "99850981",
       "intent": [
         "celebrate",
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "謹賀新年"
@@ -1323,7 +1530,8 @@
         "正月",
         "富士山",
         "新年"
-      ]
+      ],
+      "text_ja": "謹賀新年"
     }
   ],
   "license": "CC0-1.0",

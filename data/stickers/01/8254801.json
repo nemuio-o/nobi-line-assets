@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、慰め・気遣い・あいさつ・了解・OKなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -9,6 +20,10 @@
         "excitement"
       ],
       "id": "205850142",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ひまわり畑の麦わら帽子カエル"
       },
@@ -39,6 +54,11 @@
         "calm"
       ],
       "id": "205850143",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "アイスを分け合う2匹のカエル「ちゅーちゅー おいしいね」"
       },
@@ -68,10 +88,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "205850144",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "水玉文字のカエル「OK」"
@@ -91,7 +115,8 @@
         "OK",
         "了解",
         "承諾"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -104,6 +129,10 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "フラダンスを踊るカエル「かしこまりました〜」"
@@ -118,6 +147,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "カエル",
         "かしこまりました",
@@ -134,9 +166,14 @@
         "joy",
         "tired"
       ],
+      "has_text": true,
       "id": "205850146",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "2匹のカエル「おはよー 今日も暑いね」"
@@ -157,7 +194,8 @@
         "今日も暑いね",
         "挨拶",
         "夏"
-      ]
+      ],
+      "text_ja": "おはよー 今日も暑いね"
     },
     {
       "description": {
@@ -170,6 +208,10 @@
       "id": "205850147",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "カエルとヤドカリ「おはよう」"
@@ -199,10 +241,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "205850148",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "寝転がるカエル「いいよ OK」"
@@ -223,7 +269,8 @@
         "OK",
         "承諾",
         "了解"
-      ]
+      ],
+      "text_ja": "いいよ"
     },
     {
       "description": {
@@ -232,10 +279,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "205850149",
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "手を挙げる3匹のカエル「はーい」"
@@ -255,7 +306,8 @@
         "はーい",
         "返事",
         "了解"
-      ]
+      ],
+      "text_ja": "はーい"
     },
     {
       "description": {
@@ -268,6 +320,10 @@
       "id": "205850150",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "うちわで扇ぐカエル「毎日暑いですね」"
@@ -299,6 +355,9 @@
         "sadness"
       ],
       "id": "205850151",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "汗を飛ばすカエル「あつーい」"
       },
@@ -329,6 +388,10 @@
         "sadness"
       ],
       "id": "205850152",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ぐったりするカエル「夏バテ〜」"
       },
@@ -359,6 +422,11 @@
         "surprise"
       ],
       "id": "205850153",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "天気予報をするカエル「明日も30℃越え!!」"
       },
@@ -392,6 +460,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "金魚うちわとカエル「暑中お見舞い申し上げます」"
       },
@@ -421,10 +492,15 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "205850155",
       "intent": [
         "comfort",
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "枝豆の中の3匹のカエル「おつかれさま」"
@@ -445,7 +521,8 @@
         "枝豆",
         "労い",
         "夏"
-      ]
+      ],
+      "text_ja": "おつかれさま"
     },
     {
       "description": {
@@ -459,6 +536,11 @@
       "intent": [
         "comfort",
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "カレーとカエル「おつカレーSummer」"
@@ -489,7 +571,12 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "205850157",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "そうめんを食べるカエル「夏だねぇ〜」"
       },
@@ -509,7 +596,8 @@
         "夏だねぇ",
         "食事",
         "夏"
-      ]
+      ],
+      "text_ja": "つるつる〜"
     },
     {
       "description": {
@@ -522,6 +610,10 @@
       "id": "205850158",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "水を飲むカエル「水分補給忘れずに」"
@@ -556,6 +648,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "日焼け止めと虫よけを持つカエル「忘れずにね」"
       },
@@ -589,6 +685,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "飛び跳ねるカエル「休みだー」"
       },
@@ -602,6 +702,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "カエル",
         "休みだー",
@@ -622,6 +725,9 @@
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "小旗を振るカエル「よろしく」"
@@ -652,6 +758,9 @@
         "love"
       ],
       "id": "205850162",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "手を繋いで歩く2匹のカエル「おでかけ日和」"
       },
@@ -682,6 +791,10 @@
         "excitement"
       ],
       "id": "205850163",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "山頂に登るカエル「登山日和」"
       },
@@ -712,6 +825,10 @@
         "excitement"
       ],
       "id": "205850164",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "砂浜の2匹のカエル「海日和〜」"
       },
@@ -742,6 +859,9 @@
         "joy"
       ],
       "id": "205850165",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "パラソルの下のカエル「のんびりバカンス中」"
       },
@@ -770,9 +890,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "205850166",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "空を見上げるカエル「あしたは晴れるかな〜」"
@@ -792,7 +918,8 @@
         "あしたは晴れるかな",
         "天気",
         "期待"
-      ]
+      ],
+      "text_ja": "あしたは晴れるかな〜"
     },
     {
       "description": {
@@ -805,6 +932,9 @@
       "id": "205850167",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "てるてる坊主を作るカエル「晴れますように」"
@@ -839,6 +969,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "手を合わせて祈るカエル「お願い晴れて」"
       },
@@ -869,6 +1003,9 @@
         "joy"
       ],
       "id": "205850169",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "そよ風に吹かれるカエル「今日は涼しいね」"
       },
@@ -899,6 +1036,11 @@
         "disgust"
       ],
       "id": "205850170",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "不機嫌なカエル「天気悪っ」"
       },
@@ -929,6 +1071,10 @@
         "fear"
       ],
       "id": "205850171",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "豪雨に打たれるカエル「ゲリラ豪雨すごいよー」"
       },
@@ -959,6 +1105,11 @@
         "fear"
       ],
       "id": "205850172",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "黄色い傘で耐えるカエル「雨すっごー!!」"
       },
@@ -989,6 +1140,10 @@
         "surprise"
       ],
       "id": "205850173",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "強風に飛ばされるカエル「台風きたー」"
       },
@@ -1019,6 +1174,11 @@
         "excitement"
       ],
       "id": "205850174",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "風鈴とカエル「楽しみね」"
       },
@@ -1053,6 +1213,10 @@
         "celebrate",
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "花束を持つカエル「よかったね」"
       },
@@ -1086,6 +1250,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "法被姿のカエルと花火「わーい」"
       },
@@ -1099,6 +1267,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "カエル",
         "花火",
@@ -1115,9 +1286,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "205850177",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "カエル花火「ありがとう」"
@@ -1138,7 +1314,8 @@
         "ありがとう",
         "感謝",
         "夜空"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -1148,9 +1325,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "205850178",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "砂浜の落書きカエル「Thank you」"
@@ -1165,13 +1347,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "カエル",
         "砂浜",
         "Thank you",
         "感謝",
         "海"
-      ]
+      ],
+      "text_ja": "Thank you"
     },
     {
       "description": {
@@ -1185,6 +1371,10 @@
       "intent": [
         "farewell",
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ビーチサンダル「また行こうね」"
@@ -1219,6 +1409,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "蚊取り線香と眠るカエル「おやすみなさい」"
       },
@@ -1232,6 +1426,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "カエル",
         "おやすみなさい",
@@ -1251,6 +1448,9 @@
       "id": "205850181",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "寄り添って眠る2匹のカエル「おやすみ」"

@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "family",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、同意・あいさつ・了解・OKなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,9 @@
       "id": "945649385",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "片手を挙げて朝の挨拶をするおでんキャラ"
@@ -45,6 +59,9 @@
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "湯気を噴いてバツを作るおでんキャラ"
@@ -148,6 +165,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "片足立ちで敬礼するおでんキャラ"
       },
@@ -214,6 +234,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "両手を頬に当ててお願いするおでんキャラ"
       },
@@ -278,6 +301,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ピンクの花を持って喜ぶおでんキャラ"
       },
@@ -291,6 +317,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おでん",
         "たすかる",
@@ -324,6 +353,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おでん",
         "ごめんね",
@@ -472,6 +504,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "腕時計を見て湯気を噴き出し待つおでんキャラ"
       },
@@ -616,6 +651,9 @@
         "sadness"
       ],
       "id": "945649404",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "よだれを垂らしてお腹をさするおでんキャラ"
       },
@@ -646,6 +684,9 @@
       "id": "945649405",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "お茶碗とおでん串を持って喜ぶおでんキャラ"
@@ -818,6 +859,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おでん",
         "ただいま",
@@ -835,6 +879,9 @@
         "joy"
       ],
       "id": "945649411",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートを両側に浮かべて甘えるおでんキャラ"
       },
@@ -848,6 +895,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おでん",
         "だいすき",
@@ -896,6 +946,9 @@
         "excitement"
       ],
       "id": "945649413",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "キラキラの中でドヤ顔を決めるおでんキャラ"
       },
@@ -909,6 +962,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "おでん",
         "どうだ",
@@ -1003,6 +1059,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "おでん",
         "えっ",
@@ -1019,6 +1078,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "945649417",
       "intent": [
         "agree",
@@ -1037,12 +1097,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おでん",
         "なるほど",
         "納得",
         "ほっこり"
-      ]
+      ],
+      "text_ja": "なるほど、ほっこり"
     },
     {
       "description": {
@@ -1055,6 +1119,9 @@
       "id": "945649418",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "にっこり微笑んで共感するおでんキャラ"
@@ -1150,6 +1217,9 @@
         "comfort",
         "encourage"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "赤いポンポンを振って気遣うおでんキャラ"
       },
@@ -1212,6 +1282,9 @@
         "calm"
       ],
       "id": "945649423",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "口元に指を当てて秘密を囁くおでんキャラ"
       },

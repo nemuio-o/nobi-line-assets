@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、お祝い・質問・同意などのやり取りに使えるくだけたネット・若者風表現のスタンプセット（全40種）。"
+    },
+    "tone": "slang"
+  },
   "items": [
     {
       "description": {
@@ -67,6 +78,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "花に囲まれて喜ぶ"
       },
@@ -125,6 +139,10 @@
       "id": "6243",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "花の中で踊る"
@@ -237,6 +255,9 @@
         "tired"
       ],
       "id": "6247",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "雨の中で震える"
       },
@@ -332,6 +353,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "拳",
         "怒りの印",
@@ -349,6 +373,9 @@
       "id": "6251",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "星と疑問符の困り顔"
@@ -438,6 +465,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "6254",
       "intent": [
         "ok",
@@ -460,7 +488,8 @@
         "片手",
         "OK",
         "笑顔"
-      ]
+      ],
+      "text_ja": "OK!"
     },
     {
       "description": {
@@ -469,6 +498,7 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "6255",
       "intent": [
         "no",
@@ -491,7 +521,8 @@
         "NO",
         "二体",
         "拒む"
-      ]
+      ],
+      "text_ja": "NO!"
     },
     {
       "description": {
@@ -501,6 +532,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "6256",
       "intent": [
         "agree",
@@ -523,7 +555,8 @@
         "Yes",
         "二体",
         "喜び"
-      ]
+      ],
+      "text_ja": "Yes!!"
     },
     {
       "description": {
@@ -532,6 +565,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "6257",
       "intent": [
         "apology"
@@ -553,7 +587,8 @@
         "Sorry",
         "頭を下げる",
         "二体"
-      ]
+      ],
+      "text_ja": "Sorry..."
     },
     {
       "description": {
@@ -563,6 +598,7 @@
         "surprise",
         "sadness"
       ],
+      "has_text": true,
       "id": "6258",
       "name": {
         "ja": "Oh…と立ち尽くす"
@@ -581,7 +617,8 @@
         "Oh",
         "座り込む",
         "白い姿"
-      ]
+      ],
+      "text_ja": "Oh..."
     },
     {
       "description": {
@@ -591,6 +628,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "6259",
       "intent": [
         "celebrate"
@@ -612,7 +650,8 @@
         "Congratulations",
         "二体",
         "旗"
-      ]
+      ],
+      "text_ja": "Congratulations!"
     },
     {
       "description": {
@@ -622,9 +661,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "6260",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "Thank Youと感謝"
@@ -643,7 +686,8 @@
         "Thank You",
         "花",
         "白い姿"
-      ]
+      ],
+      "text_ja": "Thank You"
     },
     {
       "description": {
@@ -653,6 +697,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "6261",
       "name": {
         "ja": "勢いよく走る"
@@ -671,7 +716,8 @@
         "走る",
         "風",
         "Fwoooosh"
-      ]
+      ],
+      "text_ja": "Fwoooosh"
     },
     {
       "description": {
@@ -681,6 +727,7 @@
         "surprise",
         "joy"
       ],
+      "has_text": true,
       "id": "6262",
       "name": {
         "ja": "Wowと驚く二体"
@@ -699,7 +746,8 @@
         "Wow",
         "二体",
         "驚き"
-      ]
+      ],
+      "text_ja": "Wow!!!"
     },
     {
       "description": {
@@ -710,6 +758,9 @@
         "calm"
       ],
       "id": "6263",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "光を浴びて立つ"
       },
@@ -765,6 +816,7 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "6265",
       "name": {
         "ja": "枕で眠る"
@@ -783,7 +835,8 @@
         "睡眠",
         "枕",
         "Zzz"
-      ]
+      ],
+      "text_ja": "Zzz..."
     },
     {
       "description": {
@@ -796,6 +849,9 @@
       "id": "6266",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "花を運ぶ三体"
@@ -825,6 +881,9 @@
         "calm"
       ],
       "id": "6267",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "布団で眠る"
       },
@@ -909,6 +968,9 @@
         "joy"
       ],
       "id": "6270",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "赤い車で走る"
       },
@@ -993,6 +1055,9 @@
         "tired"
       ],
       "id": "6273",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "皿とグラスのそばで休む"
       },
@@ -1049,6 +1114,10 @@
         "calm"
       ],
       "id": "6275",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "熱い料理を食べる"
       },
@@ -1105,6 +1174,9 @@
         "confusion"
       ],
       "id": "6277",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "木の陰から顔を出す"
       },
@@ -1133,6 +1205,9 @@
         "surprise"
       ],
       "id": "6278",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "積み重なって運ばれる"
       },

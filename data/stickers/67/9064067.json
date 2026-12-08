@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、同意・慰め・気遣い・別れ・おやすみなどのやり取りに使えるユーモア・ノリの良い表現のスタンプセット（全40種）。"
+    },
+    "tone": "playful"
+  },
   "items": [
     {
       "description": {
@@ -49,6 +60,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "おやすみかん 布団のみかん"
       },
@@ -86,6 +101,9 @@
       "id": "232318464",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ありがとうがらし 唐辛子トリオ"
@@ -125,6 +143,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "ありがとーすと 食パン"
       },
@@ -162,6 +184,9 @@
       "id": "232318466",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "おつかれもん レモンとビール"
@@ -201,6 +226,9 @@
       "intent": [
         "ok"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おっカメ 亀のOK"
       },
@@ -236,6 +264,9 @@
         "sadness"
       ],
       "id": "232318468",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "かなしいたけ 泣く椎茸"
       },
@@ -309,6 +340,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "うれぴーなっつ ピーナッツトリオ"
       },
@@ -346,6 +381,10 @@
       "id": "232318471",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "よろこんぶ 昆布トリオ"
@@ -404,6 +443,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "あり",
         "アリ",
@@ -419,6 +461,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "232318473",
       "intent": [
         "no"
@@ -448,7 +491,8 @@
         "だじゃれ",
         "否定",
         "フルーツ"
-      ]
+      ],
+      "text_ja": "なし"
     },
     {
       "description": {
@@ -458,6 +502,9 @@
         "tired"
       ],
       "id": "232318474",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ヘビーですね 緑のヘビ"
       },
@@ -477,6 +524,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ヘビー",
         "ヘビ",
@@ -492,7 +542,11 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "232318475",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "おこりんご 怒るリンゴ"
       },
@@ -518,7 +572,8 @@
         "だじゃれ",
         "不機嫌",
         "フルーツ"
-      ]
+      ],
+      "text_ja": "おこりんご"
     },
     {
       "description": {
@@ -528,6 +583,9 @@
         "surprise"
       ],
       "id": "232318476",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "びっくり 驚く栗"
       },
@@ -565,6 +623,9 @@
       "id": "232318477",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "いってきマラカス ドアとマラカス"
@@ -604,6 +665,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ただいマラカス ドアとマラカス"
       },
@@ -638,9 +702,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "232318479",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "かえる 小花とカエル"
@@ -667,7 +736,8 @@
         "だじゃれ",
         "帰宅",
         "連絡"
-      ]
+      ],
+      "text_ja": "かえる"
     },
     {
       "description": {
@@ -679,6 +749,9 @@
       "id": "232318480",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "そうカモ 頷くカモ"
@@ -753,6 +826,9 @@
         "tired"
       ],
       "id": "232318482",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "時すでにおすし マグロと玉子"
       },
@@ -772,6 +848,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "時すでにお寿司",
         "寿司",
@@ -788,6 +867,9 @@
         "surprise"
       ],
       "id": "232318483",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "カブった 双子のカブ"
       },
@@ -823,6 +905,9 @@
         "calm"
       ],
       "id": "232318484",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "まぁいっか ため息のイカ"
       },
@@ -860,6 +945,9 @@
       "id": "232318485",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "おひさしぷりん スプーンとプリン"
@@ -934,6 +1022,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "は？ 2本の白い歯"
       },
@@ -953,6 +1044,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "は？",
         "歯",
@@ -1007,6 +1101,9 @@
         "surprise"
       ],
       "id": "232318489",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "そんなバナナ 皮をむいたバナナ"
       },
@@ -1096,6 +1193,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "電話",
         "出ない",
@@ -1114,6 +1214,9 @@
       "id": "232318492",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "どうじょどうじょ 泳ぐドジョウ"
@@ -1153,6 +1256,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "けっこう ニワトリ"
       },
@@ -1191,6 +1297,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ドンマイケル 茶髪のマイケル"
       },
@@ -1226,6 +1335,9 @@
         "confusion"
       ],
       "id": "232318495",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "くまった 青ざめるクマ"
       },
@@ -1318,6 +1430,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "退屈",
         "靴",
@@ -1334,6 +1449,9 @@
         "fear"
       ],
       "id": "232318498",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "いっトイレ トイレマーク男女"
       },
@@ -1353,6 +1471,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "行ってきます",
         "トイレ",
@@ -1371,6 +1493,10 @@
       "id": "232318499",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "きになる 3本の木"
@@ -1409,6 +1535,9 @@
       "id": "232318500",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "なんかようかい 一つ目傘お化け"

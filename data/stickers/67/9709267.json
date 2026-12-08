@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、返答・あいさつ・了解・OKなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +18,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "253182582",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "車で到着して手を振る棒人間"
@@ -25,13 +40,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "到着",
         "車",
         "着いた",
         "シンプル"
-      ]
+      ],
+      "text_ja": "ついた"
     },
     {
       "description": {
@@ -41,9 +60,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "253182583",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "片手を上げて気軽に挨拶する棒人間"
@@ -58,13 +81,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "やあ",
         "挨拶",
         "手を上げる",
         "シンプル"
-      ]
+      ],
+      "text_ja": "やあ"
     },
     {
       "description": {
@@ -74,7 +101,11 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "253182584",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "腕を組んで切り出す棒人間"
       },
@@ -88,13 +119,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "俺は",
         "相談",
         "意見",
         "腕組み"
-      ]
+      ],
+      "text_ja": "俺はー、、"
     },
     {
       "description": {
@@ -103,7 +138,11 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "253182585",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "両手を上げて話題を切り出す棒人間"
       },
@@ -117,13 +156,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "ちなみに",
         "話題",
         "補足",
         "シンプル"
-      ]
+      ],
+      "text_ja": "ちなみに！"
     },
     {
       "description": {
@@ -133,9 +176,13 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "253182586",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "寝そべって待ちくたびれる棒人間"
@@ -150,13 +197,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "まだ",
         "待つ",
         "寝そべる",
         "催促"
-      ]
+      ],
+      "text_ja": "まだ？"
     },
     {
       "description": {
@@ -166,9 +217,13 @@
         "excitement",
         "anger"
       ],
+      "has_text": true,
       "id": "253182587",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "両腕を突き上げて叫ぶよう促す棒人間"
@@ -183,13 +238,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "叫ぶ",
         "煽り",
         "テンション高い",
         "勢い"
-      ]
+      ],
+      "text_ja": "叫べよ！！"
     },
     {
       "description": {
@@ -199,9 +258,13 @@
         "fear",
         "excitement"
       ],
+      "has_text": true,
       "id": "253182588",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "頭上で手を合わせて必死に頼む棒人間"
@@ -216,13 +279,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "頼む",
         "お願い",
         "必死",
         "懇願"
-      ]
+      ],
+      "text_ja": "頼むっ！！"
     },
     {
       "description": {
@@ -233,6 +300,9 @@
         "confusion"
       ],
       "id": "253182589",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "無言で立ち尽くす棒人間"
       },
@@ -246,6 +316,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "無言",
@@ -262,10 +335,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "253182590",
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "片手を挙げてあると答える棒人間"
@@ -280,13 +357,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "ある",
         "返事",
         "肯定",
         "挙手"
-      ]
+      ],
+      "text_ja": "ある！"
     },
     {
       "description": {
@@ -295,10 +376,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "253182591",
       "intent": [
         "answer",
         "no"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "片手を挙げてないと答える棒人間"
@@ -313,13 +398,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "ない",
         "返事",
         "否定",
         "挙手"
-      ]
+      ],
+      "text_ja": "ない！"
     },
     {
       "description": {
@@ -329,7 +418,11 @@
         "tired",
         "disgust"
       ],
+      "has_text": true,
       "id": "253182592",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "肩をすくめてため息をつく棒人間"
       },
@@ -343,13 +436,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "やれやれ",
         "ため息",
         "呆れる",
         "脱力"
-      ]
+      ],
+      "text_ja": "やれやれ"
     },
     {
       "description": {
@@ -359,9 +456,13 @@
         "surprise",
         "calm"
       ],
+      "has_text": true,
       "id": "253182593",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "汗を飛ばして落ち着きを促す棒人間"
@@ -376,13 +477,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "落ち着け",
         "なだめる",
         "焦る",
         "ツッコミ"
-      ]
+      ],
+      "text_ja": "落ち着けっ！"
     },
     {
       "description": {
@@ -392,10 +498,14 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "253182594",
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "全力疾走で向かう棒人間"
@@ -410,13 +520,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "向かいます",
         "走る",
         "移動",
         "連絡"
-      ]
+      ],
+      "text_ja": "今から向かいます。"
     },
     {
       "description": {
@@ -425,10 +539,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "253182595",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "敬礼ポーズで了解する棒人間"
@@ -443,13 +561,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "了解",
         "敬礼",
         "承知",
         "シンプル"
-      ]
+      ],
+      "text_ja": "了解！"
     },
     {
       "description": {
@@ -459,9 +582,13 @@
         "tired",
         "fear"
       ],
+      "has_text": true,
       "id": "253182596",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "頭を抱えて勘弁を求める棒人間"
@@ -476,13 +603,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "勘弁して",
         "困る",
         "頭を抱える",
         "やめて"
-      ]
+      ],
+      "text_ja": "勘弁してくれ"
     },
     {
       "description": {
@@ -491,7 +622,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "253182597",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "口元を押さえて笑う棒人間"
       },
@@ -505,13 +640,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "笑",
         "くすくす",
         "リアクション",
         "シンプル"
-      ]
+      ],
+      "text_ja": "(笑)"
     },
     {
       "description": {
@@ -520,9 +659,13 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "253182598",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "腕を曲げて応援する棒人間"
@@ -537,13 +680,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "頑張れ",
         "応援",
         "エール",
         "ガッツポーズ"
-      ]
+      ],
+      "text_ja": "頑張れ！"
     },
     {
       "description": {
@@ -552,9 +699,13 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "253182599",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "両手を広げて選択を尋ねる棒人間"
@@ -569,13 +720,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "どうする",
         "質問",
         "相談",
         "迷う"
-      ]
+      ],
+      "text_ja": "どうする？"
     },
     {
       "description": {
@@ -585,9 +740,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "253182600",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "両手を大きく広げて呼びかける棒人間"
@@ -602,13 +761,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "おーい",
         "呼びかけ",
         "挨拶",
         "手を振る"
-      ]
+      ],
+      "text_ja": "おーい！"
     },
     {
       "description": {
@@ -617,10 +780,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "253182601",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "親指を立てていいねと褒める棒人間"
@@ -635,13 +802,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "いいね",
         "サムズアップ",
         "賛成",
         "褒める"
-      ]
+      ],
+      "text_ja": "いいね！"
     },
     {
       "description": {
@@ -651,9 +822,13 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "253182602",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "寝息を立てて眠りにつく棒人間"
@@ -668,13 +843,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "おやすみ",
         "睡眠",
         "挨拶",
         "就寝"
-      ]
+      ],
+      "text_ja": "おやすみ。"
     },
     {
       "description": {
@@ -683,9 +862,13 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "253182603",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "両手を広げて気合を入れる棒人間"
@@ -700,13 +883,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "さあ",
         "開始",
         "気合",
         "前向き"
-      ]
+      ],
+      "text_ja": "さあ！"
     },
     {
       "description": {
@@ -716,7 +903,11 @@
         "surprise",
         "joy"
       ],
+      "has_text": true,
       "id": "253182604",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "胸に手を当てて感心する棒人間"
       },
@@ -730,13 +921,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "すごい",
         "感心",
         "褒める",
         "シンプル"
-      ]
+      ],
+      "text_ja": "すごいな。"
     },
     {
       "description": {
@@ -745,10 +941,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "253182605",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "頭に手を当てて丁寧に挨拶する棒人間"
@@ -763,13 +963,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "よろしくお願いします",
         "挨拶",
         "敬語",
         "シンプル"
-      ]
+      ],
+      "text_ja": "よろしくお願いします。"
     },
     {
       "description": {
@@ -779,9 +984,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "253182606",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "飛び跳ねて注目を集める棒人間"
@@ -796,13 +1005,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "聞いて",
         "呼びかけ",
         "報告",
         "興奮"
-      ]
+      ],
+      "text_ja": "みんな！聞いて！"
     },
     {
       "description": {
@@ -812,9 +1026,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "253182607",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "手足を広げて感謝を表現する棒人間"
@@ -829,13 +1047,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "ありがとう",
         "感謝",
         "全身",
         "シンプル"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -845,9 +1067,13 @@
         "excitement",
         "anger"
       ],
+      "has_text": true,
       "id": "253182608",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "正座して急かす棒人間"
@@ -862,13 +1088,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "早く",
         "急かす",
         "催促",
         "焦る"
-      ]
+      ],
+      "text_ja": "早くっ！！"
     },
     {
       "description": {
@@ -878,7 +1108,11 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "253182609",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "大の字に倒れて終了を告げる棒人間"
       },
@@ -892,13 +1126,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "終わった",
         "脱力",
         "疲労",
         "絶望"
-      ]
+      ],
+      "text_ja": "終わった。"
     },
     {
       "description": {
@@ -907,10 +1145,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "253182610",
       "intent": [
         "refuse",
         "no"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "片手を振って辞退する棒人間"
@@ -925,13 +1167,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "やめておきます",
         "断る",
         "辞退",
         "敬語"
-      ]
+      ],
+      "text_ja": "やめておきます"
     },
     {
       "description": {
@@ -941,7 +1188,11 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "253182611",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "顎に手を当てて呆然とする棒人間"
       },
@@ -955,13 +1206,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "まじか",
         "驚き",
         "呆然",
         "リアクション"
-      ]
+      ],
+      "text_ja": "まじか・・。"
     },
     {
       "description": {
@@ -971,9 +1226,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "253182612",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "片腕を天に突き上げて最高を叫ぶ棒人間"
@@ -988,13 +1247,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "最高",
         "喜び",
         "ポーズ",
         "盛り上がる"
-      ]
+      ],
+      "text_ja": "最高！"
     },
     {
       "description": {
@@ -1004,10 +1267,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "253182613",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "真っ直ぐ挙手して返事する棒人間"
@@ -1022,13 +1289,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "はい",
         "返事",
         "挙手",
         "シンプル"
-      ]
+      ],
+      "text_ja": "はい！"
     },
     {
       "description": {
@@ -1037,9 +1308,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "253182614",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "自分を指し示して名乗り出る棒人間"
@@ -1054,13 +1329,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "私です",
         "名乗り",
         "返事",
         "シンプル"
-      ]
+      ],
+      "text_ja": "私です。"
     },
     {
       "description": {
@@ -1070,7 +1349,12 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "253182615",
+      "motif": [
+        "human",
+        "text_only"
+      ],
       "name": {
         "ja": "隅っこで小さく羨ましがる棒人間"
       },
@@ -1084,13 +1368,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "いいな",
         "羨ましい",
         "控えめ",
         "シンプル"
-      ]
+      ],
+      "text_ja": "いいな〜"
     },
     {
       "description": {
@@ -1100,9 +1388,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "253182616",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "飛び跳ねて元気に朝の挨拶をする棒人間"
@@ -1117,13 +1409,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "おはよう",
         "挨拶",
         "ジャンプ",
         "敬語"
-      ]
+      ],
+      "text_ja": "おはようございます"
     },
     {
       "description": {
@@ -1133,7 +1430,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "253182617",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "片手を掲げてどや顔ポーズをとる棒人間"
       },
@@ -1147,13 +1448,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "どや",
         "自慢",
         "得意げ",
         "ポーズ"
-      ]
+      ],
+      "text_ja": "どやっ！？"
     },
     {
       "description": {
@@ -1163,9 +1468,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "253182618",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "3人並んで声を合わせて同意する棒人間"
@@ -1180,13 +1489,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "そうだ",
         "賛成",
         "同意",
         "3人"
-      ]
+      ],
+      "text_ja": "そーだ！そーだ！"
     },
     {
       "description": {
@@ -1195,9 +1508,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "253182619",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "パチパチ拍手してお祝いする棒人間"
@@ -1212,13 +1529,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "おめでとう",
         "拍手",
         "お祝い",
         "祝福"
-      ]
+      ],
+      "text_ja": "おめでとう"
     },
     {
       "description": {
@@ -1228,10 +1549,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "253182620",
       "intent": [
         "greeting",
         "comfort"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "片手を挙げて労う棒人間"
@@ -1246,13 +1571,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "お疲れ様",
         "労い",
         "挨拶",
         "敬語"
-      ]
+      ],
+      "text_ja": "お疲れ様です。"
     },
     {
       "description": {
@@ -1262,7 +1592,11 @@
         "calm",
         "sadness"
       ],
+      "has_text": true,
       "id": "253182621",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "頬杖をついて話しかける棒人間"
       },
@@ -1276,13 +1610,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "なあ",
         "相談",
         "呼びかけ",
         "しみじみ"
-      ]
+      ],
+      "text_ja": "なあ・・。"
     }
   ],
   "license": "CC0-1.0",

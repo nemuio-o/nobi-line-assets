@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、お祝い・慰め・気遣い・了解・OKなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,11 @@
       "id": "243554102",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "ピンクの背景で頬に手を当てて微笑む女の子"
@@ -25,6 +41,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パステル",
         "女の子",
@@ -43,6 +62,9 @@
       "intent": [
         "no"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "水色の背景で頬を膨らませて怒る女の子"
       },
@@ -56,6 +78,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パステル",
         "女の子",
@@ -73,6 +98,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "うつむいて涙ぐむ三つ編みの女の子"
       },
@@ -86,6 +114,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パステル",
         "女の子",
@@ -103,6 +134,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "顔を覆って大泣きするポニーテールの女の子"
       },
@@ -116,6 +150,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パステル",
         "女の子",
@@ -134,6 +171,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "太陽の下で大きく伸びをする女の子"
       },
@@ -147,6 +188,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パステル",
         "女の子",
@@ -165,6 +209,11 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "月と星の下で枕を抱えて眠る女の子"
       },
@@ -178,6 +227,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パステル",
         "女の子",
@@ -192,10 +244,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "243554108",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "赤いマルのボードを掲げる三つ編みの女の子"
@@ -210,11 +266,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パステル",
         "女の子",
         "マル"
-      ]
+      ],
+      "text_ja": "○"
     },
     {
       "description": {
@@ -224,10 +284,14 @@
         "anger",
         "calm"
       ],
+      "has_text": true,
       "id": "243554109",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "青いバツのボードを掲げる女の子"
@@ -242,11 +306,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パステル",
         "女の子",
         "バツ"
-      ]
+      ],
+      "text_ja": "×"
     },
     {
       "description": {
@@ -256,9 +324,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "243554110",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "「Thank you!!」とお辞儀するリボンの女の子"
@@ -273,11 +346,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "パステル",
         "女の子",
         "ありがとう"
-      ]
+      ],
+      "text_ja": "Thank you!!"
     },
     {
       "description": {
@@ -290,6 +368,9 @@
       "id": "243554111",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "「Sorry…」と涙目で謝る女の子"
@@ -304,6 +385,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "パステル",
         "女の子",
@@ -321,6 +406,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「！！」と目を見開いて驚く女の子"
       },
@@ -334,6 +422,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パステル",
         "女の子",
@@ -351,6 +442,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「？」に囲まれて首を傾げる女の子"
       },
@@ -364,6 +458,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パステル",
         "女の子",
@@ -383,6 +480,10 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "「いいね！」とウインクしてサムズアップする女の子"
       },
@@ -396,6 +497,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パステル",
         "女の子",
@@ -415,6 +519,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「了解！！」とOKサインを作る三つ編みの女の子"
       },
@@ -428,6 +535,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パステル",
         "女の子",
@@ -446,6 +556,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "「ヘトヘト」と暗い雲の中でぐったりする女の子"
       },
@@ -459,6 +573,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パステル",
         "女の子",
@@ -477,6 +594,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "「おめでとう！！」と花に囲まれて拍手する女の子"
       },
@@ -490,6 +611,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パステル",
         "女の子",
@@ -508,6 +632,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "「ばいばい」と手を振るリボンの女の子"
       },
@@ -521,6 +649,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パステル",
         "女の子",
@@ -539,6 +670,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「わくわく」と胸を弾ませる女の子"
       },
@@ -552,6 +686,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "パステル",
         "女の子",
@@ -571,6 +709,9 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「うんうん」と優しく頷く女の子"
       },
@@ -584,6 +725,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パステル",
         "女の子",
@@ -602,6 +746,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "顔面蒼白で震える三つ編みの女の子"
       },
@@ -615,6 +762,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パステル",
         "女の子",
@@ -633,6 +783,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "「LOVE」とハートを抱える白うさぎ"
       },
@@ -646,6 +800,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パステル",
         "うさぎ",
@@ -660,10 +817,14 @@
         "anger",
         "sadness"
       ],
+      "has_text": true,
       "id": "243554123",
       "intent": [
         "refuse",
         "no"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「キライ」とそっぽを向くトラ猫"
@@ -678,11 +839,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パステル",
         "猫",
         "キライ"
-      ]
+      ],
+      "text_ja": "キライ"
     },
     {
       "description": {
@@ -695,6 +860,11 @@
       "id": "243554124",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "花と音符に囲まれて鼻歌を歌う女の子"
@@ -709,6 +879,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パステル",
         "女の子",
@@ -727,6 +900,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「Help me!!」と泣き叫ぶ三つ編みの女の子"
       },
@@ -740,6 +916,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パステル",
         "女の子",
@@ -758,6 +937,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "「HAPPY☆」と紙吹雪の中で万歳する女の子"
       },
@@ -771,6 +954,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "パステル",
         "女の子",
@@ -785,9 +972,13 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "243554127",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "「祝」の丸い札を掲げる女の子"
@@ -802,11 +993,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "パステル",
         "女の子",
         "お祝い"
-      ]
+      ],
+      "text_ja": "祝"
     },
     {
       "description": {
@@ -819,6 +1015,10 @@
       "id": "243554128",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "「ぐ〜」とお腹を鳴らして恥ずかしがる女の子"
@@ -833,6 +1033,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パステル",
         "女の子",
@@ -851,6 +1054,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "フォークとスプーンを持って食べ物に囲まれる女の子"
       },
@@ -864,6 +1071,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パステル",
         "女の子",
@@ -882,6 +1092,10 @@
       "intent": [
         "ok"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "「キラーン☆」と星の前でポーズする女の子"
       },
@@ -895,6 +1109,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パステル",
         "女の子",
@@ -913,6 +1130,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "爽やかな風の中で目を閉じて深呼吸する女の子"
       },
@@ -926,6 +1147,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パステル",
         "女の子",
@@ -944,6 +1168,10 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "「Fight!!」と拳を握って応援する女の子"
       },
@@ -957,6 +1185,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パステル",
         "女の子",
@@ -976,6 +1207,9 @@
         "refuse",
         "no"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「ムリ…」と汗を流して断念する女の子"
       },
@@ -989,6 +1223,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パステル",
         "女の子",
@@ -1007,6 +1244,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "「ウトウト」と居眠りする白うさぎ"
       },
@@ -1020,6 +1261,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パステル",
         "うさぎ",
@@ -1037,6 +1281,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「wwwwww」と口元を隠して笑うトラ猫"
       },
@@ -1050,6 +1297,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パステル",
         "猫",
@@ -1068,6 +1318,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「うーーん…」と腕を組んで悩む女の子"
       },
@@ -1081,6 +1334,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パステル",
         "女の子",
@@ -1099,6 +1355,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "「キュンキュン」と頬を赤らめてときめく女の子"
       },
@@ -1112,6 +1372,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パステル",
         "女の子",
@@ -1129,6 +1392,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「しーーー…」と口に指を当てる女の子"
       },
@@ -1142,6 +1408,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パステル",
         "女の子",
@@ -1160,6 +1429,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "マスクを着けて鼻水をすする風邪気味の女の子"
       },
@@ -1173,6 +1445,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パステル",
         "女の子",
@@ -1191,6 +1466,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "アヒルと一緒にピンクのバスタブに入る女の子"
       },
@@ -1204,6 +1482,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パステル",
         "女の子",
@@ -1222,6 +1503,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "「shopping」と買い物に出かけて喜ぶ女の子"
       },
@@ -1235,6 +1520,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パステル",
         "女の子",

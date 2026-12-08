@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、同意・否定・NG・お礼などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -7,6 +18,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "8191",
       "name": {
         "ja": "OKを示す"
@@ -25,7 +37,8 @@
         "OK",
         "親指",
         "片手"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -36,6 +49,9 @@
         "joy"
       ],
       "id": "8192",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートに囲まれる"
       },
@@ -92,6 +108,9 @@
         "joy"
       ],
       "id": "8194",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートを抱える"
       },
@@ -105,6 +124,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハート",
         "抱える",
@@ -119,6 +141,9 @@
         "calm"
       ],
       "id": "8195",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "手を合わせて頼む"
       },
@@ -282,6 +307,9 @@
         "joy"
       ],
       "id": "8201",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "横から手を伸ばす"
       },
@@ -337,6 +365,9 @@
         "joy"
       ],
       "id": "8203",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "頬を寄せて喜ぶ"
       },
@@ -365,6 +396,9 @@
         "joy"
       ],
       "id": "8204",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "大きなハートを示す"
       },
@@ -420,9 +454,15 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "8206",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "text_only"
       ],
       "name": {
         "ja": "感謝を伝える"
@@ -441,7 +481,8 @@
         "THANK YOU",
         "2人",
         "花"
-      ]
+      ],
+      "text_ja": "THANK YOU"
     },
     {
       "description": {
@@ -452,6 +493,9 @@
         "excitement"
       ],
       "id": "8207",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "一緒に買い物へ行く"
       },
@@ -479,6 +523,9 @@
         "joy"
       ],
       "id": "8208",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "横から手を振る"
       },
@@ -560,6 +607,11 @@
         "joy"
       ],
       "id": "8211",
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "2人で盛り上がる"
       },
@@ -616,6 +668,9 @@
         "joy"
       ],
       "id": "8213",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "花に囲まれて照れる"
       },
@@ -670,6 +725,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "8215",
       "intent": [
         "agree"
@@ -691,7 +747,8 @@
         "YES",
         "同意",
         "頬に手"
-      ]
+      ],
+      "text_ja": "YES"
     },
     {
       "description": {
@@ -700,6 +757,7 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "8216",
       "intent": [
         "no"
@@ -721,7 +779,8 @@
         "NO",
         "拒否",
         "腰に手"
-      ]
+      ],
+      "text_ja": "NO"
     },
     {
       "description": {
@@ -731,6 +790,9 @@
         "joy"
       ],
       "id": "8217",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "2人で買い物をする"
       },
@@ -759,6 +821,9 @@
         "joy"
       ],
       "id": "8218",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートを広げて喜ぶ"
       },
@@ -787,6 +852,9 @@
         "joy"
       ],
       "id": "8219",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ポンポンを持って踊る"
       },
@@ -800,6 +868,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ポンポン",
         "踊る",
@@ -897,6 +968,9 @@
         "joy"
       ],
       "id": "8223",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートを飛ばして歩く"
       },
@@ -925,6 +999,10 @@
         "joy"
       ],
       "id": "8224",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "食卓で向かい合う"
       },
@@ -1091,6 +1169,9 @@
         "tired"
       ],
       "id": "8230",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "座って困る"
       },

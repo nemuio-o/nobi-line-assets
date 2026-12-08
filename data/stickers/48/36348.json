@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "family"
+    ],
+    "dialect": "関西弁",
+    "summary": {
+      "ja": "人物キャラクターを中心に、お祝い・あいさつ・了解・OKなどのやり取りに使える丁寧な表現（関西弁）のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +19,10 @@
         "joy"
       ],
       "id": "803684945",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "後頭部をかいてえへへ〜と照れ笑いする眼鏡の少年"
       },
@@ -40,6 +55,9 @@
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "2人並んでぐっ！と親指を立てるスーツ姿の男女"
@@ -74,6 +92,11 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "紙吹雪の中でぱちぱちぱちと拍手する2人"
       },
@@ -106,6 +129,9 @@
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "元気に片手を挙げてはーい！と返事する眼鏡の少年"
@@ -140,6 +166,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "顎に手を当てなるほど！と閃く眼鏡の少年"
       },
@@ -172,6 +201,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ウインクしてさすがだねえと称えるスーツの男性"
       },
@@ -185,6 +217,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "男性",
         "スーツ",
@@ -205,6 +240,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "目を輝かせておおー!!と感激する茶髪の女性"
       },
@@ -218,6 +256,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "女性",
         "おおー",
@@ -234,7 +275,11 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "803684952",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "両手でピースを決めるくせ毛のスーツ男性"
       },
@@ -248,13 +293,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "男性",
         "スーツ",
         "ピース",
         "キラキラ",
         "決めポーズ"
-      ]
+      ],
+      "text_ja": "ピース"
     },
     {
       "description": {
@@ -265,6 +314,9 @@
         "anger"
       ],
       "id": "803684953",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "汗を流してくっ…と悔しがる黒髪の人物"
       },
@@ -295,6 +347,9 @@
         "anger"
       ],
       "id": "803684954",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "眉間に皺を寄せておいおい…と呆れる短髪の男性"
       },
@@ -308,6 +363,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "男性",
         "おいおい",
@@ -392,6 +450,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "首を傾げてあれれ〜？ととぼける眼鏡の少年"
       },
@@ -421,6 +482,9 @@
         "joy"
       ],
       "id": "803684958",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "エプロン姿でにこにこと輝く金髪の青年"
       },
@@ -449,7 +513,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "803684959",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "満面の笑みで新一兄ちゃんが言ってた！と伝える眼鏡の少年"
       },
@@ -469,7 +537,8 @@
         "笑顔",
         "伝言",
         "セリフ"
-      ]
+      ],
+      "text_ja": "…って新一兄ちゃんが言ってた！"
     },
     {
       "description": {
@@ -479,9 +548,14 @@
         "joy",
         "confusion"
       ],
+      "has_text": true,
       "id": "803684960",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "無邪気にボク子供だからよくわかんないととぼける少年"
@@ -502,7 +576,8 @@
         "わからない",
         "とぼける",
         "笑顔"
-      ]
+      ],
+      "text_ja": "ボク子供だからよくわかんない"
     },
     {
       "description": {
@@ -513,6 +588,9 @@
         "excitement"
       ],
       "id": "803684961",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "スケートボードですい〜っと移動する眼鏡の少年"
       },
@@ -543,6 +621,9 @@
         "calm"
       ],
       "id": "803684962",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "白いマントとシルクハットでしゅたっと着地する少年"
       },
@@ -573,6 +654,10 @@
         "excitement"
       ],
       "id": "803684963",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "手を取り合ってきゃ〜〜〜と盛り上がる制服の女子2人"
       },
@@ -603,6 +688,10 @@
         "joy"
       ],
       "id": "803684964",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "頬を赤らめて寄り添う男女のイラスト"
       },
@@ -635,6 +724,9 @@
       "id": "803684965",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "コートと帽子姿でよろしく頼むと微笑む口ひげの男性"
@@ -669,6 +761,9 @@
       "intent": [
         "ok"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "揃ってびしっと敬礼するスーツの男女"
       },
@@ -701,6 +796,10 @@
       "id": "803684967",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "音符の中でいえ〜いと跳ねるスーツ姿の2人"
@@ -749,6 +848,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "青年",
         "金髪",
@@ -795,6 +897,9 @@
         "tired"
       ],
       "id": "803684970",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "大の字で寝転びやれやれ…とため息をつく眼鏡の少年"
       },
@@ -824,6 +929,10 @@
         "joy"
       ],
       "id": "803684971",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "ビールジョッキを飲みくぅ〜!!と堪能する口ひげの男性"
       },
@@ -837,6 +946,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "男性",
         "ビール",
@@ -854,6 +966,9 @@
         "joy"
       ],
       "id": "803684972",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ニット帽姿でふっと不敵に笑う男性"
       },
@@ -888,6 +1003,11 @@
         "greeting",
         "celebrate"
       ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "着物で正座しあけましておめでとうございますと挨拶する2人"
       },
@@ -901,6 +1021,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お正月",
         "あけましておめでとう",
@@ -922,6 +1045,10 @@
         "greeting",
         "celebrate"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "両手を広げてあけおめと元気よく祝う眼鏡の少年"
       },
@@ -935,6 +1062,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "お正月",
         "あけおめ",
@@ -954,6 +1084,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "笑顔で手を挙げ今年もよろしゅうと挨拶する少年"
       },
@@ -967,6 +1100,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "pop"
+      ],
       "tags": [
         "お正月",
         "今年もよろしく",
@@ -987,6 +1124,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "両手を合わせてええこといっぱいありますようにと願う少女"
       },
@@ -1000,6 +1141,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "願い",
         "関西弁",
@@ -1020,6 +1164,9 @@
       "intent": [
         "greeting",
         "question"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "鍋を持って穏やかにお元気ですか？と尋ねる眼鏡の青年"
@@ -1054,6 +1201,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "桜の舞う中でステキな一年になりますようにと微笑む2人"
       },
@@ -1067,6 +1218,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "お正月",
         "ステキな一年",
@@ -1086,6 +1240,10 @@
       "id": "803684979",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "3人揃ってお年玉くれちょうだいくださいとねだる子どもたち"
@@ -1120,6 +1278,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "お茶を飲みながらウマくいくといいのォ〜！と微笑む白髪の博士"
       },
@@ -1152,6 +1313,10 @@
       "id": "803684981",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "food",
+        "object"
       ],
       "name": {
         "ja": "ケーキを囲んでHAPPY BIRTHDAY!と祝う少年と少女"
@@ -1186,6 +1351,11 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "仮装姿でトリックオアトリート！と盛り上がる3人の子どもたち"
       },
@@ -1218,6 +1388,10 @@
       "id": "803684983",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "サンタ帽をかぶりツリーの前でメリクリ！と祝う眼鏡の少年"
@@ -1253,6 +1427,10 @@
         "thanks",
         "farewell"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "3人並んでお世話になりましたと感謝を伝えるスーツ姿の面々"
       },
@@ -1266,6 +1444,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お世話になりました",
         "感謝",

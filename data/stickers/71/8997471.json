@@ -1,4 +1,16 @@
 {
+  "context": {
+    "audience": [
+      "partner",
+      "family",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、あいさつ・同意・お願いなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,10 +20,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "230231126",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ウインクして親指を立てる赤ジャージ少女「ぐっ」"
@@ -32,7 +48,8 @@
         "ぶどう",
         "グッド",
         "ウインク"
-      ]
+      ],
+      "text_ja": "ぶどう"
     },
     {
       "description": {
@@ -46,6 +63,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "両手でグッドサインする赤ジャージ少女「OK」"
@@ -76,10 +96,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "230231128",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "敬礼する赤ジャージ少女「了解」"
@@ -100,7 +124,8 @@
         "ぶどう",
         "了解",
         "敬礼"
-      ]
+      ],
+      "text_ja": "了"
     },
     {
       "description": {
@@ -110,7 +135,12 @@
         "joy",
         "love"
       ],
+      "has_text": false,
       "id": "230231129",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ハートに囲まれてバンザイする赤ジャージ少女"
       },
@@ -124,6 +154,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "赤ジャージ",
@@ -143,6 +176,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "布団から伸びをする赤ジャージ少女「おはよう」"
       },
@@ -156,6 +193,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "赤ジャージ",
@@ -176,6 +216,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "目をこすりながら布団に入る少女「おやすみ」"
       },
@@ -189,6 +233,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "赤ジャージ",
@@ -208,6 +255,9 @@
       "id": "230231132",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "両手を合わせて頼む赤ジャージ少女「おねがい」"
@@ -242,6 +292,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "正座して懇願する赤ジャージ少女「どうかお願いします」"
       },
@@ -275,6 +328,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "両手をブンブン振って感謝する少女「ありがと」"
       },
@@ -288,6 +345,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "赤ジャージ",
@@ -308,6 +368,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "花に囲まれて微笑む赤ジャージ少女「どうもありがとう」"
       },
@@ -321,6 +385,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "赤ジャージ",
@@ -340,6 +407,9 @@
       "id": "230231136",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "涙を浮かべて謝る赤ジャージ少女「ごめんね」"
@@ -374,6 +444,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "号泣して正座する赤ジャージ少女「ごめんなさい」"
       },
@@ -403,7 +476,11 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "230231138",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "壁から覗き込む赤ジャージ少女「チラッ」"
       },
@@ -423,7 +500,8 @@
         "ぶどう",
         "チラッ",
         "様子見"
-      ]
+      ],
+      "text_ja": "チラッ"
     },
     {
       "description": {
@@ -437,6 +515,10 @@
       "intent": [
         "question",
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "小首を傾げて尋ねる赤ジャージ少女「ねーねー なにしてる？」"
@@ -471,6 +553,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "草むらから探す赤ジャージ少女「いまどこ？」"
       },
@@ -504,6 +589,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "甘えて手を振る赤ジャージ少女「ねーねー かまって♡」"
       },
@@ -533,6 +621,9 @@
         "anger"
       ],
       "id": "230231142",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "炎を背に頬を膨らませる少女「むー」"
       },
@@ -566,6 +657,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "地団駄を踏んで急かす少女「はよ！はよ！」"
       },
@@ -595,6 +689,9 @@
         "anger"
       ],
       "id": "230231144",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "小さな角を生やして怒る少女「もー！」"
       },
@@ -625,6 +722,10 @@
         "anger"
       ],
       "id": "230231145",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "照れながら怒る赤ジャージ少女「ばか♡ばか♡」"
       },
@@ -657,6 +758,9 @@
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "黄色いリュックで出かける少女「いってきます」"
@@ -691,6 +795,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ポンポンで応援する赤ジャージ少女「ふぁいとー♪」"
       },
@@ -723,6 +830,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "元気よく帰宅する赤ジャージ少女「ただいまー」"
       },
@@ -754,6 +865,10 @@
         "love"
       ],
       "id": "230231149",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "飛びついて喜ぶ赤ジャージ少女「わあああ びゅん」"
       },
@@ -767,6 +882,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "赤ジャージ",
@@ -787,6 +905,9 @@
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "温かい飲み物を差し出す少女「おつかれさま♡」"
@@ -817,9 +938,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "230231151",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "花束を差し出す赤ジャージ少女「おめでとう」"
@@ -834,13 +960,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "女の子",
         "赤ジャージ",
         "ぶどう",
         "おめでとう",
         "花束"
-      ]
+      ],
+      "text_ja": "おめでとう"
     },
     {
       "description": {
@@ -853,6 +984,9 @@
       "id": "230231152",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "膝枕で頭を撫でる少女「なでなで」"
@@ -887,6 +1021,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ぎゅっと抱きしめて慰める少女「よしよし いーこいーこ」"
       },
@@ -920,6 +1057,10 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ときめいて褒める赤ジャージ少女「かっこいい♡」"
       },
@@ -949,7 +1090,12 @@
         "love",
         "excitement"
       ],
+      "has_text": true,
       "id": "230231155",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ハートうちわを振る赤ジャージ少女「すき」"
       },
@@ -969,7 +1115,8 @@
         "ぶどう",
         "すき",
         "うちわ"
-      ]
+      ],
+      "text_ja": "す"
     },
     {
       "description": {
@@ -980,6 +1127,10 @@
         "joy"
       ],
       "id": "230231156",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "大きなハートを抱く赤ジャージ少女「だいすき」"
       },
@@ -993,6 +1144,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "赤ジャージ",
@@ -1008,7 +1162,11 @@
       "emotion": [
         "love"
       ],
+      "has_text": true,
       "id": "230231157",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "頬にキスする赤ジャージ少女「ちゅー」"
       },
@@ -1028,7 +1186,8 @@
         "ぶどう",
         "ちゅー",
         "カップル"
-      ]
+      ],
+      "text_ja": "ちゅー"
     },
     {
       "description": {
@@ -1038,7 +1197,11 @@
         "sadness",
         "tired"
       ],
+      "has_text": false,
       "id": "230231158",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "うつむいて落ち込む赤ジャージ少女"
       },
@@ -1069,6 +1232,9 @@
         "love"
       ],
       "id": "230231159",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "毛布にくるまる赤ジャージ少女「さみしい」"
       },
@@ -1082,6 +1248,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "女の子",
         "赤ジャージ",
@@ -1098,7 +1268,11 @@
         "sadness",
         "anger"
       ],
+      "has_text": true,
       "id": "230231160",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "背中を向けて体育座りする赤ジャージ少女"
       },
@@ -1118,7 +1292,8 @@
         "ぶどう",
         "拗ねる",
         "後ろ姿"
-      ]
+      ],
+      "text_ja": "ぶどう"
     },
     {
       "description": {
@@ -1128,6 +1303,9 @@
         "sadness"
       ],
       "id": "230231161",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "滝のように泣きじゃくる少女「えーんえーん」"
       },
@@ -1157,7 +1335,11 @@
         "tired",
         "sadness"
       ],
+      "has_text": false,
       "id": "230231162",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "長い影を落として棒立ちする赤ジャージ少女"
       },
@@ -1188,6 +1370,9 @@
         "calm"
       ],
       "id": "230231163",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "床を転がり回る赤ジャージ少女「ゴロゴロ」"
       },
@@ -1218,6 +1403,9 @@
         "calm"
       ],
       "id": "230231164",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "横向きに寝そべってぼーっとする赤ジャージ少女"
       },
@@ -1249,6 +1437,9 @@
       "id": "230231165",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "笑顔で手を振る赤ジャージ少女「ぶどうだよ〜♡」"

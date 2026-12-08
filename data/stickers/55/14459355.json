@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、同意・あいさつ・お礼などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -7,6 +18,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "379192598",
       "intent": [
         "answer",
@@ -31,7 +43,8 @@
         "はーい",
         "返事",
         "手挙げ"
-      ]
+      ],
+      "text_ja": "はーい"
     },
     {
       "description": {
@@ -41,6 +54,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "379192599",
       "intent": [
         "ok",
@@ -65,7 +79,8 @@
         "了解しました",
         "敬礼",
         "承諾"
-      ]
+      ],
+      "text_ja": "了解しました"
     },
     {
       "description": {
@@ -74,6 +89,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "379192600",
       "intent": [
         "ok",
@@ -98,7 +114,8 @@
         "OK",
         "ジャンプ",
         "了解"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -107,6 +124,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "379192601",
       "intent": [
         "agree"
@@ -130,7 +148,8 @@
         "うんうん",
         "うなずく",
         "納得"
-      ]
+      ],
+      "text_ja": "うんうん"
     },
     {
       "description": {
@@ -140,10 +159,15 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "379192602",
       "intent": [
         "thanks",
         "comfort"
+      ],
+      "motif": [
+        "food",
+        "object"
       ],
       "name": {
         "ja": "おつかれさまです"
@@ -164,7 +188,8 @@
         "おつかれさま",
         "お茶",
         "座布団"
-      ]
+      ],
+      "text_ja": "おつかれさまです"
     },
     {
       "description": {
@@ -174,10 +199,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "379192603",
       "intent": [
         "thanks",
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "おつかれさま"
@@ -198,7 +227,8 @@
         "おつかれさま",
         "伏せ",
         "花"
-      ]
+      ],
+      "text_ja": "おつかれさま"
     },
     {
       "description": {
@@ -211,6 +241,9 @@
       "id": "379192604",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ありがとう"
@@ -225,6 +258,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "恐竜",
         "着ぐるみ",
@@ -258,6 +294,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "サメ",
         "着ぐるみ",
@@ -273,9 +312,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "379192606",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "おはよー"
@@ -296,7 +339,8 @@
         "おはよう",
         "太陽",
         "朝"
-      ]
+      ],
+      "text_ja": "おはよー"
     },
     {
       "description": {
@@ -306,9 +350,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "379192607",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "おはようございます"
@@ -329,7 +377,8 @@
         "おはよう",
         "こたつ",
         "朝"
-      ]
+      ],
+      "text_ja": "おはよう"
     },
     {
       "description": {
@@ -338,6 +387,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": false,
       "id": "379192608",
       "intent": [
         "agree",
@@ -356,6 +406,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "サメ",
         "着ぐるみ",
@@ -404,6 +457,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "379192610",
       "name": {
         "ja": "ちらっ"
@@ -424,7 +478,8 @@
         "ちらっ",
         "覗き見",
         "壁"
-      ]
+      ],
+      "text_ja": "ちらっ"
     },
     {
       "description": {
@@ -438,6 +493,9 @@
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "よろしくおねがいします"
@@ -468,7 +526,11 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "379192612",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "わくわく"
       },
@@ -482,13 +544,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "恐竜",
         "着ぐるみ",
         "わくわく",
         "キラキラ",
         "ハート"
-      ]
+      ],
+      "text_ja": "わく"
     },
     {
       "description": {
@@ -498,7 +564,11 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "379192613",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "えへへ"
       },
@@ -518,7 +588,8 @@
         "えへへ",
         "照れ",
         "ハート"
-      ]
+      ],
+      "text_ja": "えへへ"
     },
     {
       "description": {
@@ -528,7 +599,11 @@
         "love",
         "joy"
       ],
+      "has_text": false,
       "id": "379192614",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "大きなハート"
       },
@@ -542,6 +617,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "サメ",
         "着ぐるみ",
@@ -559,6 +637,9 @@
         "excitement"
       ],
       "id": "379192615",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "わーいわーい"
       },
@@ -589,6 +670,9 @@
         "joy"
       ],
       "id": "379192616",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "CHU"
       },
@@ -602,6 +686,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "サメ",
         "着ぐるみ",
@@ -618,7 +705,11 @@
         "joy",
         "love"
       ],
+      "has_text": false,
       "id": "379192617",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートを送りながらスマホ"
       },
@@ -651,6 +742,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "こんにちは"
       },
@@ -680,7 +774,11 @@
         "love",
         "joy"
       ],
+      "has_text": false,
       "id": "379192619",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "うっとり照れ"
       },
@@ -714,6 +812,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "こんばんは"
       },
@@ -743,10 +844,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "379192621",
       "intent": [
         "thanks",
         "apology"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ぺこりんちょ"
@@ -761,13 +866,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "サメ",
         "着ぐるみ",
         "お辞儀",
         "ぺこりんちょ",
         "ハート"
-      ]
+      ],
+      "text_ja": "ぺこりんちょ"
     },
     {
       "description": {
@@ -777,6 +886,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "379192622",
       "name": {
         "ja": "笑"
@@ -797,7 +907,8 @@
         "爆笑",
         "笑い涙",
         "笑"
-      ]
+      ],
+      "text_ja": "笑"
     },
     {
       "description": {
@@ -868,7 +979,11 @@
         "excitement",
         "joy"
       ],
+      "has_text": false,
       "id": "379192625",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "キラキラおねだり"
       },
@@ -882,6 +997,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "恐竜",
         "着ぐるみ",
@@ -931,6 +1049,7 @@
         "calm",
         "sadness"
       ],
+      "has_text": false,
       "id": "379192627",
       "name": {
         "ja": "ぽつん"
@@ -961,6 +1080,7 @@
         "joy",
         "love"
       ],
+      "has_text": false,
       "id": "379192628",
       "name": {
         "ja": "うるうる震え"
@@ -991,6 +1111,7 @@
         "calm",
         "tired"
       ],
+      "has_text": false,
       "id": "379192629",
       "name": {
         "ja": "ごろーん"
@@ -1064,6 +1185,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "恐竜",
         "着ぐるみ",
@@ -1079,6 +1203,7 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": false,
       "id": "379192632",
       "name": {
         "ja": "びっくりジャンプ"
@@ -1108,6 +1233,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": false,
       "id": "379192633",
       "name": {
         "ja": "ニヤリ顔"
@@ -1197,6 +1323,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": false,
       "id": "379192636",
       "name": {
         "ja": "大泣き"
@@ -1230,6 +1357,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "またねー"
       },
@@ -1243,6 +1373,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "サメ",
         "着ぐるみ",

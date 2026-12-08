@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "partner",
+      "friends"
+    ],
+    "dialect": "関西弁",
+    "summary": {
+      "ja": "人物キャラクターを中心に、返答・同意・応援などのやり取りに使えるユーモア・ノリの良い表現（関西弁）のスタンプセット（全40種）。"
+    },
+    "tone": "playful"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,10 @@
       "id": "225181974",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "ソシャゲ 廃課金"
@@ -25,6 +40,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ソシャゲ",
         "廃課金",
@@ -45,6 +63,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "課金するのさ"
       },
@@ -58,6 +79,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "課金",
         "ソシャゲ",
@@ -78,6 +102,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "課金力 ハンパないって"
       },
@@ -91,6 +118,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "課金力",
         "ハンパない",
@@ -110,6 +140,9 @@
       "id": "225181977",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "運営〜"
@@ -145,6 +178,9 @@
         "encourage",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "無理ゲーなんて無い！"
       },
@@ -177,6 +213,10 @@
       "id": "225181979",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "ソシャゲに全振り"
@@ -211,6 +251,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "だばー"
       },
@@ -224,6 +267,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "だばー",
         "涙",
@@ -244,6 +290,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "了解道中 廃課金栗毛"
@@ -278,6 +327,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "キタコレ！"
       },
@@ -307,9 +359,13 @@
         "surprise",
         "joy"
       ],
+      "has_text": true,
       "id": "225181983",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ぶわっ！"
@@ -324,13 +380,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ぶわっ",
         "吹き出す",
         "驚き",
         "爆笑",
         "シュール"
-      ]
+      ],
+      "text_ja": "ぶわっ！"
     },
     {
       "description": {
@@ -343,6 +403,9 @@
       "id": "225181984",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "やばたにえんの楽園"
@@ -357,6 +420,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "やばたにえん",
         "楽園",
@@ -407,6 +473,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "225181986",
       "intent": [
         "answer"
@@ -430,7 +497,8 @@
         "文字",
         "ソシャゲ",
         "ネタ"
-      ]
+      ],
+      "text_ja": "廃"
     },
     {
       "description": {
@@ -443,6 +511,10 @@
       "id": "225181987",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "越えられない壁なんて無い"
@@ -477,6 +549,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "がっつりかぶってまんがな"
       },
@@ -490,6 +565,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "ガチャ",
         "被り",
@@ -510,6 +588,10 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "秒速で課金"
@@ -540,6 +622,7 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "225181990",
       "intent": [
         "encourage"
@@ -563,7 +646,8 @@
         "俳句",
         "ソシャゲ",
         "ネタ"
-      ]
+      ],
+      "text_ja": "廃"
     },
     {
       "description": {
@@ -576,6 +660,9 @@
       "id": "225181991",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "廃課金に勝るものなし"
@@ -590,6 +677,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "廃課金",
         "最強",
@@ -606,6 +696,7 @@
         "calm",
         "disgust"
       ],
+      "has_text": true,
       "id": "225181992",
       "intent": [
         "answer"
@@ -629,7 +720,8 @@
         "課金",
         "格言",
         "ネタ"
-      ]
+      ],
+      "text_ja": "廃"
     },
     {
       "description": {
@@ -642,6 +734,9 @@
       "id": "225181993",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "人生は課金力なり"
@@ -656,6 +751,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "課金力",
         "人生",
@@ -672,6 +770,7 @@
         "gratitude",
         "sadness"
       ],
+      "has_text": true,
       "id": "225181994",
       "intent": [
         "answer"
@@ -695,7 +794,8 @@
         "ソシャゲ",
         "感謝",
         "ネタ"
-      ]
+      ],
+      "text_ja": "廃"
     },
     {
       "description": {
@@ -708,6 +808,9 @@
       "id": "225181995",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ガチャに使った総額運百万円"
@@ -743,6 +846,9 @@
         "answer",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ガチ勢・コンプ勢の常識です"
       },
@@ -775,6 +881,9 @@
       "id": "225181997",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "廃課金 それな！"
@@ -809,6 +918,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "オッス オラ、廃課金"
       },
@@ -837,6 +949,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "225181999",
       "intent": [
         "answer"
@@ -854,13 +967,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "廃",
         "ハンコ",
         "文字",
         "廃課金",
         "シュール"
-      ]
+      ],
+      "text_ja": "廃"
     },
     {
       "description": {
@@ -873,6 +990,11 @@
       "id": "225182000",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "課金上限に達してからが本当の戦いだ"
@@ -908,6 +1030,9 @@
         "encourage",
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "考えるな 課金するんだ"
       },
@@ -942,6 +1067,9 @@
         "request",
         "answer"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "イベントガチャも要チェックやで"
       },
@@ -955,6 +1083,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "イベントガチャ",
         "ガチャ",
@@ -976,6 +1107,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "おけまる 廃課金"
       },
@@ -989,6 +1124,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おけまる",
         "OK",
@@ -1010,6 +1148,9 @@
         "request",
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "廃課金の先に何があるのか"
       },
@@ -1023,6 +1164,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "廃課金",
         "沼",
@@ -1042,6 +1186,9 @@
       "id": "225182005",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "廃課金王に俺はなるっ！"
@@ -1077,6 +1224,9 @@
         "ok",
         "greeting"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "押忍！"
       },
@@ -1090,6 +1240,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "押忍",
         "了解",
@@ -1105,9 +1258,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "225182007",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "廃課金（縦書き）"
@@ -1122,13 +1279,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "廃課金",
         "文字",
         "シンプル",
         "ソシャゲ",
         "ガチャ"
-      ]
+      ],
+      "text_ja": "廃課金"
     },
     {
       "description": {
@@ -1141,6 +1302,9 @@
       "id": "225182008",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "あきらめたらそこでゲームオーバー"
@@ -1171,6 +1335,7 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "225182009",
       "intent": [
         "answer"
@@ -1194,7 +1359,8 @@
         "課金",
         "ソシャゲ",
         "あるある"
-      ]
+      ],
+      "text_ja": "サンクコスト効果"
     },
     {
       "description": {
@@ -1204,6 +1370,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "225182010",
       "intent": [
         "ok",
@@ -1228,7 +1395,8 @@
         "廃課金",
         "オッケー",
         "ソシャゲ"
-      ]
+      ],
+      "text_ja": "廃"
     },
     {
       "description": {
@@ -1243,6 +1411,9 @@
         "agree",
         "answer"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "輝く廃マークの笑顔"
       },
@@ -1256,6 +1427,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "笑顔",
         "廃",
@@ -1272,6 +1446,7 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "225182012",
       "intent": [
         "answer"
@@ -1295,7 +1470,8 @@
         "反省",
         "ソシャゲ",
         "あるある"
-      ]
+      ],
+      "text_ja": "廃"
     },
     {
       "description": {
@@ -1309,6 +1485,10 @@
       "intent": [
         "encourage",
         "answer"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "給料日になったら本気出す！"

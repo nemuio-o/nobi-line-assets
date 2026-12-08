@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、慰め・気遣い・あいさつ・同意などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -13,6 +23,10 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "頭にハリネズミを乗せて「おつかれさまです」とコーヒーを持つパンダ"
       },
@@ -26,6 +40,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "パンダ",
         "ハリネズミ",
@@ -47,6 +64,10 @@
         "comfort",
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ティーカップに入って「今日も1日おつかれさまでしたー!!!」と労うペア"
       },
@@ -60,6 +81,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "パンダ",
         "ハリネズミ",
@@ -79,6 +103,11 @@
       "id": "250990368",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "眠るハリネズミを抱っこして「ゆっくり休んでね」と微笑むパンダ"
@@ -113,6 +142,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "「ムリしないでネ」と跳ねるハリネズミの隣で心配するパンダ"
       },
@@ -145,6 +178,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "頭にハリネズミを乗せて「おはようございます」と挨拶するパンダ"
       },
@@ -158,6 +195,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "パンダ",
         "ハリネズミ",
@@ -177,6 +217,10 @@
       "id": "250990371",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "クッションに座って「おはよーっ」と飲み物を飲むパンダとハリネズミ"
@@ -206,10 +250,16 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "250990372",
       "intent": [
         "greeting",
         "question"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "「こんにちは」と手を振るパンダと顔を出すハリネズミ"
@@ -230,7 +280,8 @@
         "こんにちは",
         "挨拶",
         "日常"
-      ]
+      ],
+      "text_ja": "How are you?"
     },
     {
       "description": {
@@ -243,6 +294,10 @@
       "id": "250990373",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "ドアから顔を出して「こんばんは」と挨拶するパンダとハリネズミ"
@@ -273,9 +328,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "250990374",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "「イイネ」とハートを飛ばして喜ぶパンダとハリネズミ"
@@ -290,13 +351,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "パンダ",
         "ハリネズミ",
         "いいね",
         "ハート",
         "賛成"
-      ]
+      ],
+      "text_ja": "イイネ"
     },
     {
       "description": {
@@ -309,6 +375,10 @@
       "id": "250990375",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "「それはそれは」と両手を合わせて感心するパンダとハリネズミ"
@@ -323,6 +393,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "パンダ",
         "ハリネズミ",
@@ -340,6 +414,10 @@
         "sadness"
       ],
       "id": "250990376",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "床に倒れ込んで「つらい…。」と青ざめるパンダとハリネズミ"
       },
@@ -369,9 +447,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "250990377",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "「どうもありがとう」と書かれた手紙を抱えるハリネズミ"
@@ -386,13 +468,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハリネズミ",
         "ありがとう",
         "手紙",
         "感謝",
         "お礼"
-      ]
+      ],
+      "text_ja": "どうもありがとう"
     },
     {
       "description": {
@@ -405,6 +491,11 @@
       "id": "250990378",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "お花とハートに囲まれて「かんしゃしてマス!!!」と拝むパンダ"
@@ -436,6 +527,11 @@
         "joy"
       ],
       "id": "250990379",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "風船を持って「たのしみにしてるね!!」と笑うパンダとハリネズミ"
       },
@@ -449,6 +545,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "パンダ",
         "ハリネズミ",
@@ -466,6 +565,11 @@
         "tired"
       ],
       "id": "250990380",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "「ひえてるね〜」と白い息を吐いて手をこするパンダ"
       },
@@ -495,6 +599,11 @@
         "tired"
       ],
       "id": "250990381",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "「あつーい」と顔を赤くして扇ぐパンダ"
       },
@@ -528,6 +637,10 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ピンクのポンポンを振って「がんばってね」と応援するペア"
       },
@@ -541,6 +654,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パンダ",
         "ハリネズミ",
@@ -558,6 +674,10 @@
         "calm"
       ],
       "id": "250990383",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "「がんばります」とシャキッと敬礼するパンダとハリネズミ"
       },
@@ -591,6 +711,11 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "黄色い花とお見舞いカゴを持って「おだいじにね」と泣くペア"
       },
@@ -621,6 +746,11 @@
         "tired"
       ],
       "id": "250990385",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "「体調わるい」と青い顔で布団にうずくまるパンダ"
       },
@@ -655,6 +785,11 @@
         "comfort",
         "ok"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "花とマルの札を持って「大丈夫だよー」と励ますペア"
       },
@@ -688,6 +823,11 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "大きなハートを添えて「よろしくネ!!」とウインクするペア"
       },
@@ -701,6 +841,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パンダ",
         "ハリネズミ",
@@ -722,6 +865,10 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ぺこりと頭を下げて「よろしくおねがいします」と挨拶するペア"
       },
@@ -735,6 +882,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "パンダ",
         "ハリネズミ",
@@ -754,6 +904,10 @@
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "「はーーい」と元気よく手を挙げるパンダ"
@@ -784,10 +938,16 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "250990390",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "「了解です！」の木札を掲げるパンダとハリネズミ"
@@ -802,13 +962,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "パンダ",
         "ハリネズミ",
         "了解",
         "敬語",
         "返事"
-      ]
+      ],
+      "text_ja": "了解です！"
     },
     {
       "description": {
@@ -820,6 +984,10 @@
       "id": "250990391",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "床にひれ伏して「ごめんなさい」と涙を流すパンダ"
@@ -853,6 +1021,10 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "涙を浮かべて手を合わせ「ごめんね」と謝るパンダとハリネズミ"
       },
@@ -882,7 +1054,13 @@
         "fear",
         "surprise"
       ],
+      "has_text": true,
       "id": "250990393",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "稲妻に打たれたように「ギクッ」と青ざめるペア"
       },
@@ -902,7 +1080,8 @@
         "ギクッ",
         "焦り",
         "驚き"
-      ]
+      ],
+      "text_ja": "ギクッ"
     },
     {
       "description": {
@@ -915,6 +1094,11 @@
       "id": "250990394",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "クラッカーを鳴らして「おめでとうございます」と祝うペア"
@@ -945,9 +1129,15 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "250990395",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "「祝」の文字と赤い一輪の花を差し出すパンダとハリネズミ"
@@ -968,7 +1158,8 @@
         "祝",
         "お祝い",
         "花"
-      ]
+      ],
+      "text_ja": "祝"
     },
     {
       "description": {
@@ -979,6 +1170,10 @@
         "confusion"
       ],
       "id": "250990396",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "「……。」と無言でじっと見つめるパンダとハリネズミ"
       },
@@ -992,6 +1187,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "パンダ",
         "ハリネズミ",
@@ -1011,6 +1209,11 @@
       "id": "250990397",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "「ありがとう」とハートや星に囲まれて笑うペア"
@@ -1042,6 +1245,10 @@
         "joy"
       ],
       "id": "250990398",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "「涙腺決壊」と大粒の涙をダバーッと流すパンダ"
       },
@@ -1070,9 +1277,14 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "250990399",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "「？ はて。」と首をかしげるパンダとハリネズミ"
@@ -1093,7 +1305,8 @@
         "はてな",
         "疑問",
         "質問"
-      ]
+      ],
+      "text_ja": "？"
     },
     {
       "description": {
@@ -1104,6 +1317,11 @@
         "joy"
       ],
       "id": "250990400",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "目をハートにしてうっとり舞い上がるパンダ"
       },
@@ -1117,6 +1335,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パンダ",
         "ハート",
@@ -1136,6 +1357,10 @@
       "id": "250990401",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "「まってるねー!!」とそわそわしながら待つパンダとハリネズミ"
@@ -1171,6 +1396,10 @@
         "question",
         "request"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "「お茶できるカナ？」とジュースを飲みながら誘うペア"
       },
@@ -1203,6 +1432,10 @@
       "id": "250990403",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "「ムリは禁物だよ」と優しく諭すパンダとハリネズミ"
@@ -1237,6 +1470,11 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "スマホを見ながら「また連絡するねー!!」と伝えるペア"
       },
@@ -1270,6 +1508,11 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "ピンクの布団で仲良く「おやすみなさい」と眠るペア"
       },
@@ -1283,6 +1526,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パンダ",
         "ハリネズミ",

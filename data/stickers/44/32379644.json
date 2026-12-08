@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・お祝い・慰め・気遣いなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +18,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "805475417",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "大漁の旗を掲げてたい焼きに乗る白いひよこ"
@@ -25,13 +39,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ひよこ",
         "大漁",
         "たい焼き",
         "縁起物",
         "キラキラ"
-      ]
+      ],
+      "text_ja": "大漁"
     },
     {
       "description": {
@@ -40,9 +58,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "805475418",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "千万両の小判を抱えて招福する白いひよこ"
@@ -63,7 +86,8 @@
         "小判",
         "千万両",
         "縁起物"
-      ]
+      ],
+      "text_ja": "千万両"
     },
     {
       "description": {
@@ -76,6 +100,10 @@
       "id": "805475419",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "扇子を持ってズンドコ踊る2羽のひよこ"
@@ -110,6 +138,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "扇子を広げてパァァッと飛び跳ねる黄色いひよこ"
       },
@@ -138,9 +169,13 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "805475421",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "厄年か尋ねる神主姿の黄色いひよこ"
@@ -161,7 +196,8 @@
         "厄年",
         "お祓い",
         "質問"
-      ]
+      ],
+      "text_ja": "厄年？"
     },
     {
       "description": {
@@ -173,6 +209,9 @@
       "id": "805475422",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "大幣をばっさばっさと振ってお祓いする黄色いひよこ"
@@ -206,6 +245,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "赤い鯛に乗って「おめで鯛」と祝う2羽のひよこ"
       },
@@ -219,6 +261,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ひよこ",
         "鯛",
@@ -238,6 +283,9 @@
       "id": "805475424",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "たい焼きを差し出して「ありがタイ」と伝える黄色いひよこ"
@@ -273,6 +321,9 @@
         "greeting",
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "大きなマグカップの横で「お疲れさまです」と労う白いひよこ"
       },
@@ -303,6 +354,10 @@
         "fear"
       ],
       "id": "805475426",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "防寒姿で「寒スンギ」とぶるぶる震える黄色いひよこ"
       },
@@ -336,6 +391,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "白いひよこにマフラーをぐるぐる巻く黄色いひよこ"
       },
@@ -349,6 +408,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ひよこ",
         "マフラー",
@@ -366,6 +428,10 @@
         "calm"
       ],
       "id": "805475428",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "マフラーに顔をうずめて「フフッ」と微笑む白いひよこ"
       },
@@ -379,6 +445,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ひよこ",
         "微笑み",
@@ -399,6 +468,10 @@
       "intent": [
         "agree",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "片羽を上げて「はーい」と返事する黄色いひよこ"
@@ -429,6 +502,10 @@
         "confusion"
       ],
       "id": "805475430",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "腕を組んで「うーん」と考え込む白いひよこ"
       },
@@ -442,6 +519,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ひよこ",
         "考える",
@@ -459,6 +539,10 @@
         "excitement"
       ],
       "id": "805475431",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ピースサインで「じゃーん」と決める黄色いひよこ"
       },
@@ -472,6 +556,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ひよこ",
         "ピース",
@@ -488,6 +575,10 @@
         "sadness"
       ],
       "id": "805475432",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "滝のように涙を流して「ぴょえええーん」と泣く白いひよこ"
       },
@@ -501,6 +592,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ひよこ",
         "泣く",
@@ -518,6 +612,10 @@
         "joy"
       ],
       "id": "805475433",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ちゃぶ台でお茶を飲んで「ほっ」とする黄色いひよこ"
       },
@@ -548,6 +646,10 @@
         "joy"
       ],
       "id": "805475434",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "富士山の被り物をした白いひよこ"
       },
@@ -578,6 +680,10 @@
         "fear"
       ],
       "id": "805475435",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "鷹に頭をつかまれて空へ運ばれる白いひよこ"
       },
@@ -608,6 +714,10 @@
         "joy"
       ],
       "id": "805475436",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "なすびの被り物をした黄色いひよこ"
       },
@@ -637,7 +747,11 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "805475437",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "バケツを被って無言で立ち尽くす白いひよこ"
       },
@@ -651,13 +765,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ひよこ",
         "無言",
         "バケツ",
         "シュール",
         "困惑"
-      ]
+      ],
+      "text_ja": "も"
     },
     {
       "description": {
@@ -670,6 +788,9 @@
       "id": "805475438",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "モップとバケツを持って「頑張ろうね！」と励ます黄色いひよこ"
@@ -701,6 +822,9 @@
         "tired"
       ],
       "id": "805475439",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「えっほっ」と雑巾がけに励む黄色いひよこ"
       },
@@ -730,6 +854,9 @@
         "excitement"
       ],
       "id": "805475440",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "フロアモップを押して「ダダダッ」と走る白いひよこ"
       },
@@ -764,6 +891,10 @@
         "greeting",
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "花飾りをつけて「ぺこり」とお辞儀する白いひよこ"
       },
@@ -777,6 +908,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ひよこ",
         "ぺこり",
@@ -793,7 +927,12 @@
         "surprise",
         "calm"
       ],
+      "has_text": true,
       "id": "805475442",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "「トラップ！」と叫びながらこたつに潜る黄色いひよこ"
       },
@@ -813,7 +952,8 @@
         "トラップ",
         "冬",
         "ぬくぬく"
-      ]
+      ],
+      "text_ja": "トラップ！"
     },
     {
       "description": {
@@ -824,6 +964,11 @@
         "calm"
       ],
       "id": "805475443",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "「脱出不可能」とこたつでとろける黄色いひよこ"
       },
@@ -857,6 +1002,10 @@
       "intent": [
         "celebrate",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "サンタ姿で「めりーくりすまーす」と祝う白いひよこ"
@@ -892,6 +1041,9 @@
         "greeting",
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "年越しそばを食べて「よいお年を〜」と挨拶する黄色いひよこ"
       },
@@ -922,6 +1074,10 @@
         "calm"
       ],
       "id": "805475446",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "えび天の年越しそばを「まぐまぐ」頬張る黄色いひよこ"
       },
@@ -954,6 +1110,10 @@
       "intent": [
         "greeting",
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "門松の間で「あけましておめでとうございます」と祝う白いひよこ"
@@ -989,6 +1149,11 @@
         "greeting",
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "座布団で寄り添い「謹賀新年」と挨拶する2羽のひよこ"
       },
@@ -1023,6 +1188,10 @@
         "celebrate",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "鳥に乗って「今年も幸せいっぱいの年になりますように」と願うひよこ"
       },
@@ -1053,6 +1222,11 @@
         "love"
       ],
       "id": "805475450",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "お年玉袋を抱えて「ほくほく」喜ぶ黄色いひよこ"
       },
@@ -1083,6 +1257,9 @@
         "confusion"
       ],
       "id": "805475451",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "やかんの陰から「ちらっ」とのぞく白いひよこ"
       },
@@ -1113,6 +1290,9 @@
         "excitement"
       ],
       "id": "805475452",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「おおおーっ」と感動して口を大きく開ける黄色いひよこ"
       },
@@ -1126,6 +1306,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ひよこ",
         "おおおーっ",
@@ -1146,6 +1329,10 @@
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "こたつで「よろしくお願いします」と挨拶する2羽のひよこ"
@@ -1177,6 +1364,10 @@
         "joy"
       ],
       "id": "805475454",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "アヒルの乗り物で「ドゥルン」と走る白いひよこ"
       },
@@ -1190,6 +1381,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ひよこ",
         "アヒル",
@@ -1209,6 +1403,10 @@
       "id": "805475455",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "防寒姿で「おはよう〜」と挨拶する黄色いひよこ"
@@ -1243,6 +1441,11 @@
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "ナイトキャップで「おやすみなさい」と寝る白いひよこ"

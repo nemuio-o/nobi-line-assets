@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、あいさつ・了解・OK・返答などのやり取りに使えるフォーマルな敬語表現のスタンプセット（全40種）。"
+    },
+    "tone": "formal"
+  },
   "items": [
     {
       "description": {
@@ -13,6 +23,9 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "左手を挙げてお疲れ様ですと挨拶するスーツの男性"
       },
@@ -26,6 +39,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ビジネス",
         "スーツ",
@@ -46,6 +62,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "黄色い背景でOKサインを出しOKです！の男性"
       },
@@ -59,6 +78,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ビジネス",
         "スーツ",
@@ -80,6 +102,9 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "目を閉じてお辞儀するよろしくお願いしますの男性"
       },
@@ -93,6 +118,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ビジネス",
         "スーツ",
@@ -113,6 +141,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "緑の円の中で合掌しありがとうございますの男性"
       },
@@ -126,6 +157,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ビジネス",
         "スーツ",
@@ -142,9 +176,13 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "250085778",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "名札を持って挨拶するお世話になっておりますの男性"
@@ -159,13 +197,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ビジネス",
         "スーツ",
         "お世話になっております",
         "挨拶",
         "敬語"
-      ]
+      ],
+      "text_ja": "浦野"
     },
     {
       "description": {
@@ -178,6 +220,10 @@
       "id": "250085779",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "太陽マーク付きでおはようございますと挨拶する男性"
@@ -192,6 +238,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ビジネス",
         "スーツ",
@@ -213,6 +262,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "黄緑の丸背景でOKサインの承知しました男性"
       },
@@ -226,6 +278,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ビジネス",
         "スーツ",
@@ -247,6 +302,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "キラキラを添えてかしこまりましたと答える男性"
       },
@@ -260,6 +318,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "ビジネス",
         "スーツ",
@@ -276,10 +338,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "250085782",
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "片手を挙げて駆け出しすぐ行きます！の男性"
@@ -294,13 +360,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ビジネス",
         "スーツ",
         "すぐ行きます",
         "移動",
         "走る"
-      ]
+      ],
+      "text_ja": "すぐ行きます！"
     },
     {
       "description": {
@@ -313,6 +383,9 @@
       "id": "250085783",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "冷や汗をかき両手を合わせお願いしますの男性"
@@ -327,6 +400,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ビジネス",
         "スーツ",
@@ -347,6 +423,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "キラキラの中で両手を広げ感謝いたします！の男性"
       },
@@ -360,6 +439,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "ビジネス",
         "スーツ",
@@ -375,9 +458,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "250085785",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "車のハンドルを握り運転中ですと伝える男性"
@@ -392,13 +480,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ビジネス",
         "スーツ",
         "運転中です",
         "車",
         "連絡"
-      ]
+      ],
+      "text_ja": "運転中です"
     },
     {
       "description": {
@@ -407,9 +499,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "250085786",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "車に乗って移動中ですと知らせるスーツの男性"
@@ -424,13 +521,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ビジネス",
         "スーツ",
         "移動中です",
         "通勤",
         "連絡"
-      ]
+      ],
+      "text_ja": "移動中です"
     },
     {
       "description": {
@@ -445,6 +546,10 @@
         "greeting",
         "answer"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "カバンを持って立ちお待ちしておりますの男性"
       },
@@ -458,6 +563,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ビジネス",
         "スーツ",
@@ -474,9 +582,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "250085788",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "緑の円の中で手を挙げ後ほど連絡しますの男性"
@@ -491,13 +603,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ビジネス",
         "スーツ",
         "後ほど連絡します",
         "連絡",
         "敬語"
-      ]
+      ],
+      "text_ja": "後ほど連絡します"
     },
     {
       "description": {
@@ -507,9 +623,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "250085789",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "壁の陰からひょっこり覗き浦野です！と名乗る男性"
@@ -524,13 +644,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ビジネス",
         "スーツ",
         "挨拶",
         "自己紹介",
         "覗く"
-      ]
+      ],
+      "text_ja": "浦野です！"
     },
     {
       "description": {
@@ -545,6 +669,9 @@
         "ok",
         "answer"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "親指を立てて確認しましたと答えるスーツの男性"
       },
@@ -558,6 +685,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ビジネス",
         "スーツ",
@@ -578,6 +708,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "緑背景の前で手を合わせご確認お願いしますの男性"
       },
@@ -591,6 +724,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ビジネス",
         "スーツ",
@@ -612,6 +748,9 @@
         "no",
         "refuse"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "頭を抱えてNGです！と断るスーツの男性"
       },
@@ -625,6 +764,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ビジネス",
         "スーツ",
@@ -646,6 +788,10 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "カバンを持って手を挙げ行ってきます！の男性"
       },
@@ -659,6 +805,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ビジネス",
         "スーツ",
@@ -675,9 +824,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "250085794",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "手を挙げてお先に失礼しますと帰るスーツの男性"
@@ -692,13 +845,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ビジネス",
         "スーツ",
         "お先に失礼します",
         "退勤",
         "敬語"
-      ]
+      ],
+      "text_ja": "お先に失礼します"
     },
     {
       "description": {
@@ -707,7 +864,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "250085795",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ピンクの丸の前でお返事不要ですと伝える男性"
       },
@@ -721,13 +882,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ビジネス",
         "スーツ",
         "お返事不要です",
         "気遣い",
         "敬語"
-      ]
+      ],
+      "text_ja": "お返事不要です"
     },
     {
       "description": {
@@ -737,9 +903,14 @@
         "calm",
         "sadness"
       ],
+      "has_text": true,
       "id": "250085796",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "星の夜空背景で遅くにすみませんと頭を下げる男性"
@@ -754,13 +925,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ビジネス",
         "スーツ",
         "遅くにすみません",
         "夜",
         "謝罪"
-      ]
+      ],
+      "text_ja": "遅くにすみません"
     },
     {
       "description": {
@@ -773,6 +948,9 @@
       "id": "250085797",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "オレンジ背景で冷や汗をかき申し訳ありませんの男性"
@@ -787,6 +965,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ビジネス",
         "スーツ",
@@ -804,6 +985,11 @@
         "love"
       ],
       "id": "250085798",
+      "motif": [
+        "human",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "両目をハートにしていただきます！と喜ぶ男性"
       },
@@ -817,6 +1003,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ビジネス",
         "スーツ",
@@ -832,7 +1021,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "250085799",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "汗を流してうつむきがっかりですと落ち込む男性"
       },
@@ -846,13 +1039,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ビジネス",
         "スーツ",
         "がっかりです",
         "落ち込む",
         "残念"
-      ]
+      ],
+      "text_ja": "がっかりです"
     },
     {
       "description": {
@@ -863,6 +1060,9 @@
         "confusion"
       ],
       "id": "250085800",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "目を閉じて両手を広げお手上げポーズをとる男性"
       },
@@ -876,6 +1076,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ビジネス",
         "スーツ",
@@ -897,6 +1100,10 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "四つ葉のクローバーと親指を立てていいねする男性"
       },
@@ -910,6 +1117,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ビジネス",
         "スーツ",
@@ -930,6 +1140,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "オレンジ円の中で合掌しごちそうさまでしたの男性"
       },
@@ -943,6 +1157,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ビジネス",
         "スーツ",
@@ -960,6 +1177,10 @@
         "excitement"
       ],
       "id": "250085803",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "音符を浮かべてバンザイしうれしいです！！の男性"
       },
@@ -973,6 +1194,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "ビジネス",
         "スーツ",
@@ -989,6 +1214,9 @@
         "joy"
       ],
       "id": "250085804",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "両手を組んで満面の笑みで笑うスーツの男性"
       },
@@ -1002,6 +1230,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ビジネス",
         "スーツ",
@@ -1018,6 +1250,9 @@
         "anger"
       ],
       "id": "250085805",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "燃え盛る炎の中で腕組みして怒るスーツの男性"
       },
@@ -1031,6 +1266,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ビジネス",
         "スーツ",
@@ -1051,6 +1289,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "プレゼント箱から飛び出しお誕生日おめでとうございます！"
       },
@@ -1064,6 +1306,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ビジネス",
         "スーツ",
@@ -1084,6 +1329,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "真剣な顔で左手を前に出し止めるスーツの男性"
       },
@@ -1097,6 +1345,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "polite"
+      ],
       "tags": [
         "ビジネス",
         "スーツ",
@@ -1114,6 +1366,10 @@
         "confusion"
       ],
       "id": "250085808",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "夕暮れの窓辺の机で頬杖をついて退屈そうな男性"
       },
@@ -1127,6 +1383,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ビジネス",
         "スーツ",
@@ -1145,6 +1404,9 @@
         "sadness"
       ],
       "id": "250085809",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "目を閉じて頭を抱え困り果てるスーツの男性"
       },
@@ -1158,6 +1420,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ビジネス",
         "スーツ",
@@ -1174,10 +1439,15 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "250085810",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "マグカップを持ってほっとお疲れ様でしたの男性"
@@ -1192,13 +1462,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ビジネス",
         "スーツ",
         "お疲れ様でした",
         "コーヒー",
         "労い"
-      ]
+      ],
+      "text_ja": "お疲れ様でした"
     },
     {
       "description": {
@@ -1209,6 +1483,11 @@
         "sadness"
       ],
       "id": "250085811",
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "深夜のオフィスでパソコンに向かい残業です！の男性"
       },
@@ -1222,6 +1501,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ビジネス",
         "スーツ",
@@ -1242,6 +1524,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "ビールジョッキを持ち一杯行きましょうと誘う男性"
       },
@@ -1255,6 +1541,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ビジネス",
         "スーツ",
@@ -1276,6 +1565,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "胸に手を当てお任せください！と笑顔で答える男性"
       },
@@ -1289,6 +1581,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "ビジネス",
         "スーツ",

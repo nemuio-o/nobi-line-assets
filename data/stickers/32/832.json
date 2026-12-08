@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、別れ・おやすみ・質問・謝罪などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +19,13 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "11903",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "気づかうポーズ"
@@ -25,11 +40,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハローキティ",
         "座る",
         "Take care"
-      ]
+      ],
+      "text_ja": "Take care"
     },
     {
       "description": {
@@ -40,6 +59,10 @@
         "love"
       ],
       "id": "11904",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "小さな人形と並ぶ"
       },
@@ -68,6 +91,9 @@
         "joy"
       ],
       "id": "11905",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ぬいぐるみを抱く"
       },
@@ -81,6 +107,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハローキティ",
         "ぬいぐるみ",
@@ -108,6 +137,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハローキティ",
         "電話",
@@ -122,9 +154,13 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "11907",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "おやすみのあいさつ"
@@ -143,7 +179,8 @@
         "ハローキティ",
         "パジャマ",
         "GOOD NIGHT"
-      ]
+      ],
+      "text_ja": "GOOD NIGHT"
     },
     {
       "description": {
@@ -152,6 +189,7 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "11908",
       "intent": [
         "request"
@@ -169,11 +207,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハローキティ",
         "指差し",
         "Check it out!"
-      ]
+      ],
+      "text_ja": "Check it out!"
     },
     {
       "description": {
@@ -183,6 +225,7 @@
         "joy",
         "sadness"
       ],
+      "has_text": true,
       "id": "11909",
       "intent": [
         "farewell"
@@ -204,7 +247,8 @@
         "ハローキティ",
         "手を振る",
         "Bye Bye"
-      ]
+      ],
+      "text_ja": "Bye Bye"
     },
     {
       "description": {
@@ -244,6 +288,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "11911",
       "intent": [
         "apology"
@@ -265,7 +310,8 @@
         "ハローキティ",
         "青い服",
         "sorry"
-      ]
+      ],
+      "text_ja": "sorry..."
     },
     {
       "description": {
@@ -304,6 +350,9 @@
         "love"
       ],
       "id": "11913",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "窓から顔を出す"
       },
@@ -317,6 +366,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハローキティ",
         "窓",
@@ -331,6 +383,9 @@
         "surprise"
       ],
       "id": "11914",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "驚いて声を上げる"
       },
@@ -358,7 +413,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "11915",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "LOVEを囲む"
       },
@@ -376,7 +436,8 @@
         "ハローキティ",
         "テディベア",
         "LOVE"
-      ]
+      ],
+      "text_ja": "LOVE"
     },
     {
       "description": {
@@ -387,6 +448,9 @@
         "calm"
       ],
       "id": "11916",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "きらめきの中で座る"
       },
@@ -400,6 +464,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハローキティ",
         "きらめき",
@@ -415,6 +482,10 @@
         "excitement"
       ],
       "id": "11917",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "風船とぬいぐるみを持つ"
       },
@@ -428,6 +499,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハローキティ",
         "風船",
@@ -443,6 +517,9 @@
         "love"
       ],
       "id": "11918",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "手を合わせて座る"
       },
@@ -456,6 +533,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハローキティ",
         "座る",
@@ -499,6 +579,9 @@
         "joy"
       ],
       "id": "11920",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "カメラで撮る"
       },
@@ -512,6 +595,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハローキティ",
         "カメラ",
@@ -526,6 +612,7 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "11921",
       "intent": [
         "encourage"
@@ -547,7 +634,8 @@
         "ハローキティ",
         "GOOD JOB",
         "HELLO KITTY"
-      ]
+      ],
+      "text_ja": "GOOD JOB!"
     },
     {
       "description": {
@@ -558,6 +646,9 @@
         "calm"
       ],
       "id": "11922",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "きらめきの中で微笑む"
       },
@@ -571,6 +662,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハローキティ",
         "笑顔",
@@ -614,6 +708,9 @@
         "calm"
       ],
       "id": "11924",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "料理を囲んで座る"
       },
@@ -642,6 +739,9 @@
         "excitement"
       ],
       "id": "11925",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ギターを弾く"
       },
@@ -655,6 +755,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハローキティ",
         "ギター",
@@ -697,6 +800,9 @@
         "joy"
       ],
       "id": "11927",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "きらめきの中で走る"
       },
@@ -738,6 +844,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハローキティ",
         "ラッパ",
@@ -753,6 +862,9 @@
         "joy"
       ],
       "id": "11929",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "お茶を運ぶ"
       },
@@ -766,6 +878,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハローキティ",
         "紅茶",
@@ -781,6 +896,9 @@
         "excitement"
       ],
       "id": "11930",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "指で合図する"
       },
@@ -794,6 +912,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハローキティ",
         "指の合図",
@@ -809,6 +930,9 @@
         "excitement"
       ],
       "id": "11931",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "手を掲げて合図する"
       },
@@ -836,6 +960,9 @@
         "calm"
       ],
       "id": "11932",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "カップを持つ"
       },
@@ -849,6 +976,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハローキティ",
         "カップ",
@@ -866,6 +996,9 @@
       "id": "11933",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "虫眼鏡を掲げる"
@@ -895,6 +1028,9 @@
         "joy"
       ],
       "id": "11934",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "勢いよく走る"
       },
@@ -922,6 +1058,9 @@
         "calm"
       ],
       "id": "11935",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "カップを運ぶ"
       },
@@ -952,6 +1091,11 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "food",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "ケーキを差し出す"
       },
@@ -979,6 +1123,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "11937",
       "intent": [
         "greeting"
@@ -1000,7 +1145,8 @@
         "ハローキティ",
         "HELLO",
         "あいさつ"
-      ]
+      ],
+      "text_ja": "HELLO"
     },
     {
       "description": {
@@ -1011,6 +1157,10 @@
         "calm"
       ],
       "id": "11938",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "ハートの中で横になる"
       },
@@ -1024,6 +1174,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハローキティ",
         "横になる",
@@ -1052,6 +1205,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハローキティ",
         "手を合わせる",
@@ -1067,6 +1223,9 @@
         "calm"
       ],
       "id": "11940",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "傘を差して立つ"
       },
@@ -1080,6 +1239,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハローキティ",
         "傘",
@@ -1095,6 +1257,9 @@
         "tired"
       ],
       "id": "11941",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "本を読む"
       },
@@ -1123,6 +1288,9 @@
         "joy"
       ],
       "id": "11942",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートを抱える"
       },
@@ -1136,6 +1304,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハローキティ",
         "ハート",

@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、質問・断り・同意などのやり取りに使えるユーモア・ノリの良い表現のスタンプセット（全40種）。"
+    },
+    "tone": "playful"
+  },
   "items": [
     {
       "description": {
@@ -7,9 +18,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "189888422",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "テングハギ「おはよう」"
@@ -29,7 +44,8 @@
         "魚",
         "おはよう",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おはよう"
     },
     {
       "description": {
@@ -40,6 +56,9 @@
         "joy"
       ],
       "id": "189888423",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "テングハギ「ふっ…」"
       },
@@ -72,6 +91,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "テングハギ「なにが？」"
       },
@@ -100,10 +122,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "189888425",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "テングハギ「了解した」"
@@ -124,7 +150,8 @@
         "了解した",
         "承諾",
         "OK"
-      ]
+      ],
+      "text_ja": "了解した"
     },
     {
       "description": {
@@ -139,6 +166,9 @@
         "refuse",
         "no"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "テングハギ「んな訳あるかい」"
       },
@@ -152,6 +182,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "テングハギ",
         "魚",
@@ -168,10 +201,14 @@
         "disgust",
         "anger"
       ],
+      "has_text": true,
       "id": "189888427",
       "intent": [
         "refuse",
         "no"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "テングハギ「い・や・だ」"
@@ -192,7 +229,8 @@
         "いやだ",
         "拒否",
         "わがまま"
-      ]
+      ],
+      "text_ja": "い・や・だ"
     },
     {
       "description": {
@@ -204,6 +242,9 @@
       "id": "189888428",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "テングハギ「んだと」"
@@ -233,9 +274,13 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "189888429",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "テングハギ「ん？」"
@@ -256,7 +301,8 @@
         "ん？",
         "疑問",
         "聞き返し"
-      ]
+      ],
+      "text_ja": "ん？"
     },
     {
       "description": {
@@ -267,6 +313,9 @@
         "sadness"
       ],
       "id": "189888430",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "テングハギ「魚が涙なんて流すかよ」"
       },
@@ -280,6 +329,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "テングハギ",
         "魚",
@@ -296,6 +348,9 @@
         "sadness"
       ],
       "id": "189888431",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "テングハギ「だばーん」"
       },
@@ -324,9 +379,13 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "189888432",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "テングハギ「うるせぇ」"
@@ -347,7 +406,8 @@
         "うるせぇ",
         "怒り",
         "叫び"
-      ]
+      ],
+      "text_ja": "うるせぇ"
     },
     {
       "description": {
@@ -360,6 +420,9 @@
       "id": "189888433",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "テングハギ「ありがとうって言ってんだ感謝しろよ」"
@@ -394,6 +457,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "テングハギ「いいぞもっと褒めろ」"
       },
@@ -423,7 +489,11 @@
         "fear",
         "surprise"
       ],
+      "has_text": true,
       "id": "189888435",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "テングハギ「やべっ」"
       },
@@ -443,7 +513,8 @@
         "やべっ",
         "焦り",
         "冷や汗"
-      ]
+      ],
+      "text_ja": "やべっ"
     },
     {
       "description": {
@@ -456,6 +527,10 @@
       "id": "189888436",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "テングハギ「本当に？」"
@@ -490,6 +565,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "テングハギ「何だと」"
       },
@@ -519,6 +597,9 @@
         "anger"
       ],
       "id": "189888438",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "テングハギ「それがどうした！！」"
       },
@@ -553,6 +634,9 @@
         "greeting",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "テングハギ「はいはいよろしく」"
       },
@@ -586,6 +670,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "テングハギ「すっすっすす…す…すまん」"
       },
@@ -616,6 +703,9 @@
         "calm"
       ],
       "id": "189888441",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "テングハギ「むしゃむしゃ」"
       },
@@ -644,7 +734,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "189888442",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "テングハギ「にかっ」"
       },
@@ -664,7 +758,8 @@
         "にかっ",
         "笑顔",
         "ニヤリ"
-      ]
+      ],
+      "text_ja": "にかっ"
     },
     {
       "description": {
@@ -675,6 +770,9 @@
         "surprise"
       ],
       "id": "189888443",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "テングハギ「笑いすぎて歯とれた」"
       },
@@ -707,6 +805,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "正面テングハギ「見方を変えるのだ」"
       },
@@ -737,6 +838,9 @@
         "joy"
       ],
       "id": "189888445",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "テングハギ「天才ここに降臨」"
       },
@@ -767,6 +871,9 @@
         "confusion"
       ],
       "id": "189888446",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "テングハギ「・・・」"
       },
@@ -780,6 +887,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "テングハギ",
         "魚",
@@ -797,6 +907,9 @@
         "excitement"
       ],
       "id": "189888447",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "テングハギ「ほら！言っただろう！」"
       },
@@ -826,7 +939,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "189888448",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "テングハギ大爆笑「WWWWW」"
       },
@@ -846,7 +963,8 @@
         "大爆笑",
         "草",
         "笑う"
-      ]
+      ],
+      "text_ja": "WWWWW"
     },
     {
       "description": {
@@ -856,6 +974,9 @@
         "excitement"
       ],
       "id": "189888449",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "テングハギ「俺のマッハパワーなめんなよ」"
       },
@@ -890,6 +1011,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "テングハギ「そんなの朝飯前だ」"
       },
@@ -921,6 +1045,9 @@
       "id": "189888451",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "テングハギ「この俺を待たせるつもりか」"
@@ -954,6 +1081,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "テングハギ「何様じゃ」"
       },
@@ -967,6 +1097,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "テングハギ",
         "魚",
@@ -982,7 +1115,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "189888453",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "テングハギ「俺は俺だ」"
       },
@@ -1002,7 +1139,8 @@
         "俺は俺だ",
         "マイペース",
         "強気"
-      ]
+      ],
+      "text_ja": "俺は俺だ"
     },
     {
       "description": {
@@ -1013,6 +1151,9 @@
         "disgust"
       ],
       "id": "189888454",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "テングハギ「呆れた」"
       },
@@ -1043,6 +1184,9 @@
         "calm"
       ],
       "id": "189888455",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "テングハギ「やれやれ」"
       },
@@ -1076,6 +1220,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "テングハギ「知ったことか！」"
       },
@@ -1106,6 +1253,9 @@
         "calm"
       ],
       "id": "189888457",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "テングハギ「エーナニイッテルカワカラナーイ」"
       },
@@ -1139,6 +1289,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "テングハギ「別にぃ？」"
       },
@@ -1168,7 +1321,12 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "189888459",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "テングハギ「ぐぅ〜」"
       },
@@ -1188,7 +1346,8 @@
         "ぐぅ",
         "空腹",
         "お腹すいた"
-      ]
+      ],
+      "text_ja": "ぐぅ〜"
     },
     {
       "description": {
@@ -1199,6 +1358,9 @@
         "tired"
       ],
       "id": "189888460",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "テングハギ「ずん」"
       },
@@ -1230,6 +1392,9 @@
       "id": "189888461",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "テングハギ「じゃあな」"

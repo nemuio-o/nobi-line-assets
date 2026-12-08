@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "family",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、慰め・気遣い・あいさつ・同意などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +21,9 @@
       "id": "174469990",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "おはよう〜"
@@ -44,6 +58,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "おやすみ…"
       },
@@ -72,6 +89,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "174469992",
       "intent": [
         "ok",
@@ -96,7 +114,8 @@
         "蝶ネクタイ",
         "肯定",
         "札"
-      ]
+      ],
+      "text_ja": "〇"
     },
     {
       "description": {
@@ -105,10 +124,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "174469993",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "×"
@@ -129,7 +152,8 @@
         "ネクタイ",
         "否定",
         "黒ヤギ"
-      ]
+      ],
+      "text_ja": "×"
     },
     {
       "description": {
@@ -142,6 +166,10 @@
       "id": "174469994",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "イエーイ!"
@@ -172,7 +200,11 @@
         "love",
         "confusion"
       ],
+      "has_text": false,
       "id": "174469995",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "照れ"
       },
@@ -186,6 +218,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ヒツジ",
         "照れ",
@@ -203,6 +238,9 @@
         "joy"
       ],
       "id": "174469996",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "わくわく"
       },
@@ -216,6 +254,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ヒヨコ",
         "わくわく",
@@ -231,7 +272,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": false,
       "id": "174469997",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "涙ふき"
       },
@@ -294,6 +339,9 @@
         "sadness"
       ],
       "id": "174469999",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ガーン"
       },
@@ -375,6 +423,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ヒツジ",
         "お辞儀",
@@ -424,7 +476,11 @@
         "confusion",
         "anger"
       ],
+      "has_text": false,
       "id": "174470003",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "むむむ"
       },
@@ -483,7 +539,11 @@
         "love",
         "joy"
       ],
+      "has_text": false,
       "id": "174470005",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ほっこりハート"
       },
@@ -497,6 +557,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ヒツジ",
         "ハート",
@@ -513,7 +576,12 @@
         "surprise",
         "excitement"
       ],
+      "has_text": false,
       "id": "174470006",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ひらめき"
       },
@@ -542,6 +610,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": false,
       "id": "174470007",
       "name": {
         "ja": "ころころジャンプ"
@@ -556,6 +625,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ヒツジ",
         "もこもこ",
@@ -576,6 +648,9 @@
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "おつかれさま"
@@ -609,6 +684,9 @@
       "id": "174470009",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "よしよし"
@@ -672,7 +750,11 @@
       "emotion": [
         "anger"
       ],
+      "has_text": false,
       "id": "174470011",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぷんぷん"
       },
@@ -733,6 +815,9 @@
         "calm"
       ],
       "id": "174470013",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "こっそり…"
       },
@@ -763,6 +848,9 @@
         "confusion"
       ],
       "id": "174470014",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ぐ〜"
       },
@@ -792,6 +880,10 @@
         "calm"
       ],
       "id": "174470015",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "むしゃむしゃ"
       },
@@ -822,6 +914,10 @@
         "love"
       ],
       "id": "174470016",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "しあわせ…"
       },
@@ -851,7 +947,11 @@
         "excitement",
         "fear"
       ],
+      "has_text": false,
       "id": "174470017",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "急げ急げ"
       },
@@ -881,7 +981,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": false,
       "id": "174470018",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "るんるんダンス"
       },
@@ -915,6 +1020,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぎゅむ〜"
       },
@@ -944,7 +1052,11 @@
         "joy",
         "love"
       ],
+      "has_text": false,
       "id": "174470020",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "キラキラ蝶ネクタイ"
       },
@@ -958,6 +1070,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ヤギ",
         "蝶ネクタイ",
@@ -974,7 +1089,13 @@
         "joy",
         "calm"
       ],
+      "has_text": false,
       "id": "174470021",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "雨の日お散歩"
       },
@@ -1005,6 +1126,9 @@
         "love"
       ],
       "id": "174470022",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぽかぽか"
       },
@@ -1034,6 +1158,10 @@
         "tired"
       ],
       "id": "174470023",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "あつい…"
       },
@@ -1064,6 +1192,9 @@
         "sadness"
       ],
       "id": "174470024",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "さむい〜〜"
       },
@@ -1093,7 +1224,12 @@
         "tired",
         "calm"
       ],
+      "has_text": false,
       "id": "174470025",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "お勉強中"
       },
@@ -1123,6 +1259,9 @@
         "tired"
       ],
       "id": "174470026",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "つかれた…"
       },
@@ -1169,6 +1308,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ヒツジ",
         "おかえりなさい",
@@ -1221,6 +1363,9 @@
       "id": "174470029",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "またね〜"

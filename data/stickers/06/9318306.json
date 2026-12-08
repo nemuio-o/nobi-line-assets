@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "partner",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、質問・応援・あいさつなどのやり取りに使えるくだけたネット・若者風表現のスタンプセット（全40種）。"
+    },
+    "tone": "slang"
+  },
   "items": [
     {
       "description": {
@@ -8,7 +19,11 @@
         "anger",
         "surprise"
       ],
+      "has_text": true,
       "id": "240140238",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "青ざめて叫ぶなんて事しやがる!!!"
       },
@@ -28,7 +43,8 @@
         "ショック",
         "青ざめる",
         "漫画風"
-      ]
+      ],
+      "text_ja": "なんて事しやがる!!!"
     },
     {
       "description": {
@@ -41,6 +57,9 @@
       "id": "240140239",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "暗闇で疑問符を並べる青い髪の男子"
@@ -71,7 +90,11 @@
         "anger",
         "surprise"
       ],
+      "has_text": true,
       "id": "240140240",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ツッコミを入れる無邪気にディスるな"
       },
@@ -85,13 +108,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "男子高校生",
         "ツッコミ",
         "ディスるな",
         "焦り",
         "会話"
-      ]
+      ],
+      "text_ja": "無邪気にディスるな"
     },
     {
       "description": {
@@ -100,9 +127,14 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "240140241",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "スマホを見てなんだこれ呪文か?"
@@ -123,7 +155,8 @@
         "呪文",
         "困惑",
         "漫画風"
-      ]
+      ],
+      "text_ja": "なんだこれ呪文か?"
     },
     {
       "description": {
@@ -133,9 +166,14 @@
         "anger",
         "calm"
       ],
+      "has_text": true,
       "id": "240140242",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "真顔で煽るボッコボコにしてこいよ"
@@ -150,13 +188,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "男子高校生",
         "眼鏡",
         "真顔",
         "煽り",
         "漫画風"
-      ]
+      ],
+      "text_ja": "ボッコボコにしてこいよ"
     },
     {
       "description": {
@@ -166,7 +208,11 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "240140243",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "泡立て器を持ってマジかよ…"
       },
@@ -186,7 +232,8 @@
         "学ラン",
         "呆然",
         "困惑"
-      ]
+      ],
+      "text_ja": "マジかよ…"
     },
     {
       "description": {
@@ -196,7 +243,12 @@
         "confusion",
         "tired"
       ],
+      "has_text": true,
       "id": "240140244",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "スマホを見ながらや〜っべ全然わからん"
       },
@@ -216,7 +268,8 @@
         "全然わからん",
         "スマホ",
         "勉強"
-      ]
+      ],
+      "text_ja": "や〜っべ全然わからん"
     },
     {
       "description": {
@@ -226,7 +279,12 @@
         "anger",
         "disgust"
       ],
+      "has_text": true,
       "id": "240140245",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "冷たく言い放つ廊下に立ってろ"
       },
@@ -246,7 +304,8 @@
         "廊下に立ってろ",
         "学校",
         "注意"
-      ]
+      ],
+      "text_ja": "廊下に立ってろ"
     },
     {
       "description": {
@@ -256,9 +315,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "240140246",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "勢いよく聞き返すなーんでー?"
@@ -273,13 +337,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "男子高校生",
         "眼鏡",
         "なんで",
         "質問",
         "ハイテンション"
-      ]
+      ],
+      "text_ja": "なーんでー?"
     },
     {
       "description": {
@@ -290,6 +358,10 @@
         "calm"
       ],
       "id": "240140247",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "真顔で告白する好きです"
       },
@@ -303,6 +375,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "男子高校生",
         "眼鏡",
@@ -319,9 +394,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "240140248",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "集中線の中で叫ぶバンザーイッ!!"
@@ -342,7 +422,8 @@
         "バンザイ",
         "大喜び",
         "集中線"
-      ]
+      ],
+      "text_ja": "バンザーイッ!!"
     },
     {
       "description": {
@@ -352,10 +433,14 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "240140249",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "2人で起こす起きなさい・早くしないと遅刻するわよ!"
@@ -376,7 +461,8 @@
         "遅刻",
         "朝",
         "学校"
-      ]
+      ],
+      "text_ja": "起きなさい"
     },
     {
       "description": {
@@ -386,9 +472,13 @@
         "confusion",
         "surprise"
       ],
+      "has_text": true,
       "id": "240140250",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "困惑するあれっそーいう流れ?"
@@ -403,13 +493,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "男子高校生",
         "困惑",
         "流れ",
         "ツッコミ",
         "会話"
-      ]
+      ],
+      "text_ja": "あれっそーいう流れ?"
     },
     {
       "description": {
@@ -419,7 +513,12 @@
         "anger",
         "calm"
       ],
+      "has_text": true,
       "id": "240140251",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "クールに言い放つはっ倒せ"
       },
@@ -433,13 +532,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "男子高校生",
         "眼鏡",
         "クール",
         "ツッコミ",
         "漫画風"
-      ]
+      ],
+      "text_ja": "はっ倒せ"
     },
     {
       "description": {
@@ -449,9 +552,13 @@
         "excitement",
         "love"
       ],
+      "has_text": true,
       "id": "240140252",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "目を輝かせるメッチャ可愛くないですか!?"
@@ -466,13 +573,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "男子高校生",
         "可愛い",
         "興奮",
         "推し活",
         "笑顔"
-      ]
+      ],
+      "text_ja": "メッチャ可愛くないですか!?"
     },
     {
       "description": {
@@ -482,9 +593,14 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "240140253",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "寝起き顔で今起きた"
@@ -505,7 +621,8 @@
         "寝起き",
         "朝",
         "報告"
-      ]
+      ],
+      "text_ja": "今起きた"
     },
     {
       "description": {
@@ -515,9 +632,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "240140254",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "無邪気に誘うあーそーぼーっ!"
@@ -538,7 +659,8 @@
         "誘い",
         "笑顔",
         "休日"
-      ]
+      ],
+      "text_ja": "あーそーぼーっ!"
     },
     {
       "description": {
@@ -549,6 +671,10 @@
         "disgust"
       ],
       "id": "240140255",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "本音が漏れる同情するわ（してない）"
       },
@@ -562,6 +688,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "男子高校生",
         "眼鏡",
@@ -581,6 +710,9 @@
       "id": "240140256",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "インタビュー風のずっと前から応援してます大好きです!"
@@ -611,7 +743,12 @@
         "fear",
         "surprise"
       ],
+      "has_text": true,
       "id": "240140257",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "2人で怯える逃げろガチ勢だ!!"
       },
@@ -631,7 +768,8 @@
         "逃げろ",
         "オタク",
         "漫画風"
-      ]
+      ],
+      "text_ja": "逃げろガチ勢だ!!"
     },
     {
       "description": {
@@ -641,9 +779,13 @@
         "fear",
         "surprise"
       ],
+      "has_text": true,
       "id": "240140258",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "必死に訴えるアイアム無実だ!!"
@@ -664,7 +806,8 @@
         "言い訳",
         "必死",
         "漫画風"
-      ]
+      ],
+      "text_ja": "アイアム無実だ!!"
     },
     {
       "description": {
@@ -674,7 +817,12 @@
         "excitement",
         "tired"
       ],
+      "has_text": true,
       "id": "240140259",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "両手を挙げて叫ぶ遊びてぇー!!"
       },
@@ -694,7 +842,8 @@
         "遊びたい",
         "叫ぶ",
         "テスト期間"
-      ]
+      ],
+      "text_ja": "遊びてぇー!!"
     },
     {
       "description": {
@@ -705,6 +854,10 @@
         "joy"
       ],
       "id": "240140260",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "本を差し出す布教用の原作があるぞ〜!!"
       },
@@ -734,9 +887,13 @@
         "confusion",
         "fear"
       ],
+      "has_text": true,
       "id": "240140261",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "心の中で心配するこの人大丈夫かな?"
@@ -751,13 +908,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "男子高校生",
         "大丈夫かな",
         "心配",
         "ツッコミ",
         "漫画風"
-      ]
+      ],
+      "text_ja": "この人大丈夫かな?"
     },
     {
       "description": {
@@ -768,6 +929,9 @@
         "surprise"
       ],
       "id": "240140262",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "2人揃って真っ青に驚愕する男子高校生"
       },
@@ -797,6 +961,9 @@
         "surprise"
       ],
       "id": "240140263",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ペットボトルの水を吹き出す男子高校生"
       },
@@ -826,9 +993,13 @@
         "confusion",
         "fear"
       ],
+      "has_text": true,
       "id": "240140264",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "戸惑う…あれ場所間違えた?"
@@ -849,7 +1020,8 @@
         "迷子",
         "困惑",
         "会話"
-      ]
+      ],
+      "text_ja": "…あれ場所間違えた?"
     },
     {
       "description": {
@@ -860,6 +1032,10 @@
         "excitement"
       ],
       "id": "240140265",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "不敵にニヤリと笑う眼鏡の男子高校生"
       },
@@ -889,7 +1065,12 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "240140266",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "ほっこり微笑む平和だな〜"
       },
@@ -903,13 +1084,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "男子高校生",
         "平和だな",
         "ほっこり",
         "笑顔",
         "穏やか"
-      ]
+      ],
+      "text_ja": "平和だな〜"
     },
     {
       "description": {
@@ -918,7 +1103,12 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "240140267",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ゲームしながら話終わったら呼んでくれ"
       },
@@ -938,7 +1128,8 @@
         "ゲーム",
         "マイペース",
         "塩対応"
-      ]
+      ],
+      "text_ja": "話終わったら呼んでくれ"
     },
     {
       "description": {
@@ -948,7 +1139,11 @@
         "disgust",
         "anger"
       ],
+      "has_text": true,
       "id": "240140268",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "呆れて叫ぶなんて大人げない奴"
       },
@@ -962,13 +1157,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "男子高校生",
         "大人げない",
         "ツッコミ",
         "呆れ",
         "漫画風"
-      ]
+      ],
+      "text_ja": "なんて大人げない奴"
     },
     {
       "description": {
@@ -978,9 +1177,13 @@
         "calm",
         "excitement"
       ],
+      "has_text": true,
       "id": "240140269",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ペンライトを差し出すえ、使うか?"
@@ -1001,7 +1204,8 @@
         "ライブ",
         "推し活",
         "RPG風"
-      ]
+      ],
+      "text_ja": "え 使うか?"
     },
     {
       "description": {
@@ -1011,7 +1215,12 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "240140270",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "虚無の真顔で働きたくねぇ〜"
       },
@@ -1025,13 +1234,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "男子高校生",
         "眼鏡",
         "働きたくない",
         "真顔",
         "やる気ない"
-      ]
+      ],
+      "text_ja": "働きたくねぇ〜"
     },
     {
       "description": {
@@ -1042,6 +1255,10 @@
         "confusion"
       ],
       "id": "240140271",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "スマホを握って固まる眼鏡の男子高校生"
       },
@@ -1055,6 +1272,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "男子高校生",
         "眼鏡",
@@ -1072,6 +1292,10 @@
         "tired"
       ],
       "id": "240140272",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "魂が抜けて白く消えかける眼鏡の男子高校生"
       },
@@ -1101,7 +1325,11 @@
         "surprise",
         "fear"
       ],
+      "has_text": true,
       "id": "240140273",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "引いた表情でエグい…"
       },
@@ -1121,7 +1349,8 @@
         "ドン引き",
         "驚き",
         "リアクション"
-      ]
+      ],
+      "text_ja": "エグい…"
     },
     {
       "description": {
@@ -1131,9 +1360,13 @@
         "fear",
         "sadness"
       ],
+      "has_text": true,
       "id": "240140274",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "2人で勢いよく頭を下げるスンマセンでしたぁっ"
@@ -1148,13 +1381,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "男子高校生",
         "すみませんでした",
         "謝罪",
         "お辞儀",
         "2人"
-      ]
+      ],
+      "text_ja": "スンマセンでしたぁっ"
     },
     {
       "description": {
@@ -1164,7 +1401,12 @@
         "surprise",
         "calm"
       ],
+      "has_text": true,
       "id": "240140275",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "余韻に浸る…すごかったね…"
       },
@@ -1184,7 +1426,8 @@
         "すごかった",
         "圧倒",
         "感想"
-      ]
+      ],
+      "text_ja": "…すごかったね…"
     },
     {
       "description": {
@@ -1194,9 +1437,13 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "240140276",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "苦笑いする話がマニアックすぎねぇ?"
@@ -1211,13 +1458,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "男子高校生",
         "マニアック",
         "ツッコミ",
         "オタク",
         "会話"
-      ]
+      ],
+      "text_ja": "話がマニアックすぎねぇ?"
     },
     {
       "description": {
@@ -1228,6 +1479,9 @@
         "love"
       ],
       "id": "240140277",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "後頭部をかいて照れ笑いする青い髪の男子"
       },

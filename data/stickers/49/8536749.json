@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、返答・同意・了解・OKなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,10 +19,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "214804326",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "すずめ把握したと花に囲まれる白キャラ"
@@ -26,12 +41,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "すずめ",
         "ゆるキャラ",
         "把握",
         "了解"
-      ]
+      ],
+      "text_ja": "すずめ把握した"
     },
     {
       "description": {
@@ -59,6 +78,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "すずめ",
         "ゆるキャラ",
@@ -91,6 +113,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "すずめ",
         "ゆるキャラ",
@@ -106,6 +131,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "214804329",
       "intent": [
         "agree",
@@ -124,12 +150,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "すずめ",
         "ゆるキャラ",
         "いいね",
         "賛成"
-      ]
+      ],
+      "text_ja": "ぐ〜っ"
     },
     {
       "description": {
@@ -142,6 +172,10 @@
       "id": "214804330",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "おはよ〜すずめだよと食パンをくわえて跳ねるキャラ"
@@ -176,6 +210,9 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "すずめねますとナイトキャップと枕の白キャラ"
       },
@@ -205,6 +242,9 @@
         "joy"
       ],
       "id": "214804332",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "すずめの愛をあげると赤いハートを持つ白キャラ"
       },
@@ -218,6 +258,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "すずめ",
         "ゆるキャラ",
@@ -237,6 +280,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "すずめは感謝しておりますと手を合わせる白キャラ"
       },
@@ -250,6 +296,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "すずめ",
         "ゆるキャラ",
@@ -268,6 +317,9 @@
       "id": "214804334",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "すずめ子供だからわかんないと園児帽の白キャラ"
@@ -343,6 +395,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "すずめ",
         "ゆるキャラ",
@@ -451,6 +507,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "皆さん待望のすずめですと椅子に座る白キャラ"
       },
@@ -480,6 +539,9 @@
         "joy"
       ],
       "id": "214804341",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "すずめの事スキにな〜れと魔法の杖を振る白キャラ"
       },
@@ -493,6 +555,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "すずめ",
         "ゆるキャラ",
@@ -577,6 +642,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "すずめからのおねがいと手を合わせる白キャラ"
       },
@@ -640,6 +708,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "すずめ待ってると正座して見つめる白キャラ"
       },
@@ -669,6 +741,9 @@
         "excitement"
       ],
       "id": "214804347",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "すずめ今からスタンプ連打しますとスマホを持つ白キャラ"
       },
@@ -702,6 +777,9 @@
         "thanks",
         "greeting"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "すずめペコリとハートを浮かべてお辞儀する白キャラ"
       },
@@ -715,6 +793,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "すずめ",
         "ゆるキャラ",
@@ -762,6 +843,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "214804350",
       "name": {
         "ja": "すずめチラッと茶色い柱から覗く白キャラ"
@@ -781,7 +863,8 @@
         "ゆるキャラ",
         "チラッ",
         "覗く"
-      ]
+      ],
+      "text_ja": "すずめ"
     },
     {
       "description": {
@@ -878,6 +961,9 @@
         "excitement"
       ],
       "id": "214804354",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "すずめズッキューンとハートに矢が刺さる白キャラ"
       },
@@ -905,6 +991,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "214804355",
       "name": {
         "ja": "すずめウケると口元を押さえて笑う白キャラ"
@@ -924,7 +1011,8 @@
         "ゆるキャラ",
         "ウケる",
         "笑い"
-      ]
+      ],
+      "text_ja": "W"
     },
     {
       "description": {
@@ -952,6 +1040,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "すずめ",
         "ゆるキャラ",
@@ -1002,6 +1093,10 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "すずめテヘペロと舌を出して照れる白キャラ"
       },
@@ -1015,6 +1110,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "すずめ",
         "ゆるキャラ",
@@ -1095,6 +1193,9 @@
         "joy"
       ],
       "id": "214804361",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "すずめ幸せと赤いハートを抱きしめる白キャラ"
       },
@@ -1140,6 +1241,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "すずめ",
         "ゆるキャラ",
@@ -1172,6 +1276,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "すずめ",
         "ゆるキャラ",
@@ -1223,6 +1330,9 @@
         "farewell",
         "answer"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "以上、すずめでしたと手を振る白キャラ"
       },
@@ -1236,6 +1346,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "すずめ",
         "ゆるキャラ",

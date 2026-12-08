@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、あいさつ・同意・返答などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +19,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "234793358",
       "intent": [
         "greeting"
@@ -25,13 +37,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "シーズー",
         "写真",
         "HELLO",
         "挨拶",
         "伏せ"
-      ]
+      ],
+      "text_ja": "HELLO"
     },
     {
       "description": {
@@ -40,9 +56,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "234793359",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "おはよう"
@@ -57,13 +77,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "シーズー",
         "写真",
         "おはよう",
         "朝",
         "太陽"
-      ]
+      ],
+      "text_ja": "おはよう"
     },
     {
       "description": {
@@ -73,10 +97,14 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "234793360",
       "intent": [
         "thanks",
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "おつかれ〜"
@@ -91,13 +119,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "シーズー",
         "写真",
         "おつかれ",
         "伏せ",
         "花飾り"
-      ]
+      ],
+      "text_ja": "おつかれ〜"
     },
     {
       "description": {
@@ -107,9 +139,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "234793361",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "こんばんは"
@@ -124,13 +160,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "シーズー",
         "写真",
         "こんばんは",
         "ハート柄",
         "夜"
-      ]
+      ],
+      "text_ja": "こんばんは"
     },
     {
       "description": {
@@ -139,6 +179,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "234793362",
       "intent": [
         "farewell"
@@ -156,13 +197,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "シーズー",
         "写真",
         "帰ります",
         "後ろ姿",
         "帰宅"
-      ]
+      ],
+      "text_ja": "帰ります"
     },
     {
       "description": {
@@ -172,6 +217,7 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "234793363",
       "intent": [
         "farewell"
@@ -189,13 +235,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "シーズー",
         "写真",
         "寝る",
         "へそ天",
         "睡眠"
-      ]
+      ],
+      "text_ja": "Zzz"
     },
     {
       "description": {
@@ -205,6 +255,7 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "234793364",
       "intent": [
         "farewell"
@@ -222,13 +273,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "シーズー",
         "写真",
         "おやすみ",
         "枕",
         "就寝"
-      ]
+      ],
+      "text_ja": "おやすみ"
     },
     {
       "description": {
@@ -238,9 +294,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "234793365",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "どういたしまして"
@@ -255,13 +316,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "シーズー",
         "写真",
         "どういたしまして",
         "リボン",
         "正面"
-      ]
+      ],
+      "text_ja": "どういたしまして"
     },
     {
       "description": {
@@ -270,9 +336,13 @@
       "emotion": [
         "gratitude"
       ],
+      "has_text": true,
       "id": "234793366",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "感謝"
@@ -287,13 +357,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "シーズー",
         "写真",
         "感謝",
         "ハート",
         "お礼"
-      ]
+      ],
+      "text_ja": "感謝"
     },
     {
       "description": {
@@ -303,9 +377,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "234793367",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ありがとう"
@@ -320,13 +398,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "シーズー",
         "写真",
         "ありがとう",
         "笑顔",
         "花"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -339,6 +421,9 @@
       "id": "234793368",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "お願いします"
@@ -353,6 +438,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "シーズー",
         "写真",
@@ -368,6 +457,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "234793369",
       "intent": [
         "ok",
@@ -386,13 +476,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "シーズー",
         "写真",
         "了解",
         "真剣",
         "承諾"
-      ]
+      ],
+      "text_ja": "了解!!"
     },
     {
       "description": {
@@ -402,9 +496,13 @@
         "confusion",
         "joy"
       ],
+      "has_text": true,
       "id": "234793370",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "いかが？"
@@ -419,13 +517,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "シーズー",
         "写真",
         "いかが",
         "二足立ち",
         "迷彩柄"
-      ]
+      ],
+      "text_ja": "？"
     },
     {
       "description": {
@@ -451,6 +553,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "シーズー",
         "写真",
@@ -467,7 +572,11 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "234793372",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ちーん。"
       },
@@ -481,13 +590,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "シーズー",
         "写真",
         "ちーん",
         "後ろ姿",
         "落ち込み"
-      ]
+      ],
+      "text_ja": "ちーん。"
     },
     {
       "description": {
@@ -496,6 +609,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "234793373",
       "intent": [
         "apology"
@@ -513,13 +627,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "シーズー",
         "写真",
         "ごめん",
         "謝罪",
         "うずまき"
-      ]
+      ],
+      "text_ja": "ごめん"
     },
     {
       "description": {
@@ -528,6 +646,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "234793374",
       "intent": [
         "agree",
@@ -546,13 +665,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop",
+        "realistic"
+      ],
       "tags": [
         "シーズー",
         "写真",
         "いいね",
         "キラキラ",
         "満足"
-      ]
+      ],
+      "text_ja": "いいね"
     },
     {
       "description": {
@@ -562,9 +686,13 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "234793375",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "いいね"
@@ -579,13 +707,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "シーズー",
         "写真",
         "いいね",
         "おやつ",
         "ハート"
-      ]
+      ],
+      "text_ja": "いいね"
     },
     {
       "description": {
@@ -594,6 +726,7 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "234793376",
       "intent": [
         "answer"
@@ -611,13 +744,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "シーズー",
         "写真",
         "ペットカート",
         "向かってます",
         "散歩"
-      ]
+      ],
+      "text_ja": "今向かってます"
     },
     {
       "description": {
@@ -626,6 +763,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "234793377",
       "intent": [
         "answer"
@@ -643,13 +781,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "シーズー",
         "写真",
         "着いた",
         "走る",
         "到着"
-      ]
+      ],
+      "text_ja": "着いた"
     },
     {
       "description": {
@@ -658,6 +800,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "234793378",
       "intent": [
         "greeting"
@@ -675,13 +818,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "シーズー",
         "写真",
         "お久しぶり",
         "水玉",
         "挨拶"
-      ]
+      ],
+      "text_ja": "お久しぶり"
     },
     {
       "description": {
@@ -691,6 +838,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "234793379",
       "intent": [
         "question",
@@ -709,13 +857,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "シーズー",
         "写真",
         "元気",
         "舌出し",
         "挨拶"
-      ]
+      ],
+      "text_ja": "元気?!"
     },
     {
       "description": {
@@ -725,9 +877,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "234793380",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ファイト"
@@ -742,13 +898,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "シーズー",
         "写真",
         "ファイト",
         "応援",
         "花飾り"
-      ]
+      ],
+      "text_ja": "ファイト"
     },
     {
       "description": {
@@ -758,6 +918,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "234793381",
       "intent": [
         "agree"
@@ -775,13 +936,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "シーズー",
         "写真",
         "頑張ります",
         "食事",
         "ピース"
-      ]
+      ],
+      "text_ja": "頑張ります"
     },
     {
       "description": {
@@ -791,6 +956,7 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "234793382",
       "intent": [
         "question",
@@ -809,13 +975,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "シーズー",
         "写真",
         "大丈夫",
         "心配",
         "散歩"
-      ]
+      ],
+      "text_ja": "大丈夫？"
     },
     {
       "description": {
@@ -825,9 +996,13 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "234793383",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "お大事に"
@@ -842,13 +1017,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "シーズー",
         "写真",
         "お大事に",
         "見舞い",
         "星"
-      ]
+      ],
+      "text_ja": "お大事に"
     },
     {
       "description": {
@@ -859,6 +1038,9 @@
         "joy"
       ],
       "id": "234793384",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "楽しみ"
       },
@@ -872,6 +1054,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "シーズー",
         "写真",
@@ -888,10 +1073,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "234793385",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "よろしく"
@@ -906,13 +1095,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "シーズー",
         "写真",
         "よろしく",
         "黄色い花",
         "挨拶"
-      ]
+      ],
+      "text_ja": "よろしく"
     },
     {
       "description": {
@@ -921,6 +1114,7 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "234793386",
       "name": {
         "ja": "…マジ!?"
@@ -935,13 +1129,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "シーズー",
         "写真",
         "マジ",
         "驚き",
         "雷"
-      ]
+      ],
+      "text_ja": "…マジ!?"
     },
     {
       "description": {
@@ -951,7 +1149,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "234793387",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "かわいい"
       },
@@ -965,13 +1168,19 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal",
+        "realistic"
+      ],
       "tags": [
         "シーズー",
         "写真",
         "かわいい",
         "ケーキ",
         "花"
-      ]
+      ],
+      "text_ja": "かわいい"
     },
     {
       "description": {
@@ -980,6 +1189,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "234793388",
       "name": {
         "ja": "(笑)"
@@ -994,13 +1204,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "シーズー",
         "写真",
         "笑",
         "吹き出し",
         "ひょっこり"
-      ]
+      ],
+      "text_ja": "(笑)"
     },
     {
       "description": {
@@ -1010,10 +1224,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "234793389",
       "intent": [
         "comfort",
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "気をつけて"
@@ -1028,13 +1246,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "シーズー",
         "写真",
         "気をつけて",
         "肉球",
         "ピンク"
-      ]
+      ],
+      "text_ja": "気をつけて"
     },
     {
       "description": {
@@ -1044,6 +1267,7 @@
         "calm",
         "sadness"
       ],
+      "has_text": true,
       "id": "234793390",
       "name": {
         "ja": "いいなぁ…"
@@ -1058,13 +1282,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "シーズー",
         "写真",
         "いいなぁ",
         "うっとり",
         "羨望"
-      ]
+      ],
+      "text_ja": "いいなぁ…"
     },
     {
       "description": {
@@ -1074,6 +1302,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "234793391",
       "intent": [
         "agree"
@@ -1091,13 +1320,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "シーズー",
         "写真",
         "それな",
         "共感",
         "ドアップ"
-      ]
+      ],
+      "text_ja": "それな！"
     },
     {
       "description": {
@@ -1107,9 +1340,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "234793392",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "やったぁ"
@@ -1124,13 +1361,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "シーズー",
         "写真",
         "やったぁ",
         "紙吹雪",
         "舌出し"
-      ]
+      ],
+      "text_ja": "やったぁ"
     },
     {
       "description": {
@@ -1140,6 +1381,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "234793393",
       "name": {
         "ja": "わ〜い"
@@ -1154,13 +1396,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "シーズー",
         "写真",
         "わーい",
         "笑顔",
         "手挙げ"
-      ]
+      ],
+      "text_ja": "わ〜い"
     },
     {
       "description": {
@@ -1169,10 +1415,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "234793394",
       "intent": [
         "answer",
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "はーい"
@@ -1187,13 +1437,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "シーズー",
         "写真",
         "はーい",
         "花畑",
         "返事"
-      ]
+      ],
+      "text_ja": "はーい"
     },
     {
       "description": {
@@ -1203,10 +1458,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "234793395",
       "intent": [
         "greeting",
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "謹賀新年"
@@ -1221,13 +1480,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "シーズー",
         "写真",
         "謹賀新年",
         "鏡餅",
         "正月"
-      ]
+      ],
+      "text_ja": "謹賀新年"
     },
     {
       "description": {
@@ -1237,9 +1500,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "234793396",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "Happy Birthday"
@@ -1254,13 +1521,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "シーズー",
         "写真",
         "誕生日",
         "ケーキ",
         "お祝い"
-      ]
+      ],
+      "text_ja": "Happy Birthday"
     },
     {
       "description": {
@@ -1269,10 +1541,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "234793397",
       "intent": [
         "celebrate",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "Merry Christmas"
@@ -1287,13 +1564,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop",
+        "realistic"
+      ],
       "tags": [
         "シーズー",
         "写真",
         "クリスマス",
         "コート",
         "キラキラ"
-      ]
+      ],
+      "text_ja": "Merry Christmas"
     }
   ],
   "license": "CC0-1.0",

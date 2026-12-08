@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、お礼・あいさつ・謝罪などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -13,6 +23,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "了解しました！と手を上げるピンクのウサギ"
       },
@@ -26,6 +39,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ウサギ",
         "動物",
@@ -46,6 +63,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "かしこまりました！と深々頭を下げるクマ"
       },
@@ -59,6 +79,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "クマ",
         "動物",
@@ -79,6 +102,9 @@
         "thanks",
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ペコリと頭を下げる灰色のゾウ"
       },
@@ -92,6 +118,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ゾウ",
         "動物",
@@ -107,10 +136,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "764188052",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "はい！承知しましたと親指を立てるヒヨコ"
@@ -125,12 +158,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "ヒヨコ",
         "鳥",
         "敬語",
         "承知しました"
-      ]
+      ],
+      "text_ja": "はい！承知しました"
     },
     {
       "description": {
@@ -143,6 +181,10 @@
       "id": "764188053",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ありがとうございます！と跳ねるリス"
@@ -157,6 +199,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "リス",
         "動物",
@@ -172,9 +217,14 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "764188054",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "いつも本当にありがとうございます!!と礼するハチワレ猫"
@@ -189,12 +239,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
         "敬語",
         "感謝"
-      ]
+      ],
+      "text_ja": "いつも本当にありがとうございます!!"
     },
     {
       "description": {
@@ -207,6 +261,9 @@
       "id": "764188055",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "感謝です!!と嬉し涙を流すピンクのウサギ"
@@ -221,6 +278,11 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite",
+        "pop"
+      ],
       "tags": [
         "ウサギ",
         "動物",
@@ -236,7 +298,12 @@
         "love",
         "joy"
       ],
+      "has_text": false,
       "id": "764188056",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "大きな赤いハートを抱きしめる緑のカエル"
       },
@@ -265,10 +332,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "764188057",
       "intent": [
         "request",
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "よろしくおねがいします！と頭を下げるクマ"
@@ -283,12 +354,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "クマ",
         "動物",
         "敬語",
         "よろしく"
-      ]
+      ],
+      "text_ja": "よろしくおねがいします！"
     },
     {
       "description": {
@@ -303,6 +379,9 @@
         "request",
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "今後ともよろしくおねがいしますと手を振るライオン"
       },
@@ -316,6 +395,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ライオン",
         "動物",
@@ -331,9 +413,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "764188059",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "よろしくお伝えくださいと微笑むヒヨコ"
@@ -348,12 +435,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ヒヨコ",
         "鳥",
         "敬語",
         "よろしく"
-      ]
+      ],
+      "text_ja": "よろしくお伝えください"
     },
     {
       "description": {
@@ -368,6 +459,9 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おまかせくださいと胸を張るゾウ"
       },
@@ -381,6 +475,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ゾウ",
         "動物",
@@ -396,10 +493,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "764188061",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "おつかれさまですと温かい飲み物を持つクマ"
@@ -414,12 +515,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "クマ",
         "動物",
         "敬語",
         "お疲れ様"
-      ]
+      ],
+      "text_ja": "HOT ひといき"
     },
     {
       "description": {
@@ -434,6 +539,9 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "今日も1日おつかれさまでした!!と微笑むリス"
       },
@@ -447,6 +555,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "リス",
         "動物",
@@ -467,6 +578,10 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "お世話になります!!とカバンを持つウサギ"
       },
@@ -480,6 +595,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ウサギ",
         "動物",
@@ -500,6 +619,9 @@
         "thanks",
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "お世話になりました!!と手を合わせるライオン"
       },
@@ -513,6 +635,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ライオン",
         "動物",
@@ -528,10 +653,15 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "764188065",
       "intent": [
         "thanks",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "こちらこそとハートを浮かべるハチワレ猫"
@@ -546,12 +676,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
         "敬語",
         "こちらこそ"
-      ]
+      ],
+      "text_ja": "こちらこそ"
     },
     {
       "description": {
@@ -564,6 +698,9 @@
       "id": "764188066",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "いえいえ〜と照れる緑のカエル"
@@ -578,6 +715,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "カエル",
         "動物",
@@ -593,10 +734,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "764188067",
       "intent": [
         "apology",
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "お手数おかけしましたとペコリとするヒヨコ"
@@ -611,12 +756,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ヒヨコ",
         "鳥",
         "敬語",
         "お手数"
-      ]
+      ],
+      "text_ja": "ペコリ"
     },
     {
       "description": {
@@ -629,6 +778,9 @@
       "id": "764188068",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "お世話になっております!!と駆け寄るクマ"
@@ -643,6 +795,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "クマ",
         "動物",
@@ -662,6 +817,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ご迷惑おかけしましたと汗をかいて謝るウサギ"
       },
@@ -675,6 +833,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ウサギ",
         "動物",
@@ -693,6 +855,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "すみませんと滝の涙で泣くクマ"
       },
@@ -706,6 +871,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "クマ",
         "動物",
@@ -724,6 +892,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ごめんなさいと涙目で謝るヒヨコ"
       },
@@ -737,6 +908,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ヒヨコ",
         "鳥",
@@ -756,6 +930,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "お許し下さいと土下座して平伏すクマ"
       },
@@ -769,6 +946,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "クマ",
         "動物",
@@ -788,6 +968,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ご心配おかけしましたと恐縮するゾウ"
       },
@@ -801,6 +984,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ゾウ",
         "動物",
@@ -820,6 +1006,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おさわがせしましたと冷や汗のハチワレ猫"
       },
@@ -833,6 +1022,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
@@ -852,6 +1044,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "助かります!!と手を合わせて喜ぶリス"
       },
@@ -865,6 +1060,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "リス",
         "動物",
@@ -880,9 +1078,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "764188076",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "どういたしましてとハートを飛ばすウサギ"
@@ -897,12 +1100,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ウサギ",
         "動物",
         "敬語",
         "どういたしまして"
-      ]
+      ],
+      "text_ja": "どういたしまして"
     },
     {
       "description": {
@@ -915,6 +1123,10 @@
       "id": "764188077",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "待ってます！と音符を浮かべるライオン"
@@ -929,6 +1141,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ライオン",
         "動物",
@@ -949,6 +1164,9 @@
         "farewell",
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "お気をつけてと手を振るヒヨコ"
       },
@@ -962,6 +1180,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ヒヨコ",
         "鳥",
@@ -982,6 +1203,9 @@
         "question",
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "大丈夫ですか？と汗をかいて心配するクマ"
       },
@@ -995,6 +1219,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "クマ",
         "動物",
@@ -1014,6 +1241,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "早く良くなりますようにと祈るピンクのウサギ"
       },
@@ -1027,6 +1257,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ウサギ",
         "動物",
@@ -1046,6 +1280,10 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "カゲながら応援してます!!とハートを飛ばすヒヨコ"
       },
@@ -1059,6 +1297,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ヒヨコ",
         "鳥",
@@ -1078,6 +1319,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "すごいです!!とキラキラを放つゾウ"
       },
@@ -1091,6 +1335,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "ゾウ",
         "動物",
@@ -1106,9 +1354,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "764188083",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "とてもうれしいです！と頬に手を当てる猫"
@@ -1123,12 +1376,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "猫",
         "ハチワレ",
         "敬語",
         "嬉しい"
-      ]
+      ],
+      "text_ja": "とてもうれしいです！"
     },
     {
       "description": {
@@ -1141,6 +1398,10 @@
       "id": "764188084",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "おめでとうございます!!と紙吹雪を撒くカエル"
@@ -1155,6 +1416,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "カエル",
         "動物",
@@ -1173,6 +1437,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "それでは失礼しますとお辞儀するリス"
       },
@@ -1186,6 +1453,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "リス",
         "動物",
@@ -1201,10 +1471,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "764188086",
       "intent": [
         "greeting",
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "よい1日になりますようにと親指を立てるクマ"
@@ -1219,12 +1493,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "クマ",
         "動物",
         "敬語",
         "良い一日を"
-      ]
+      ],
+      "text_ja": "よい1日になりますように"
     },
     {
       "description": {
@@ -1239,6 +1518,9 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "気をつけておこしくださいと手を振るヒヨコ"
       },
@@ -1252,6 +1534,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ヒヨコ",
         "鳥",
@@ -1272,6 +1557,9 @@
         "farewell",
         "thanks"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おじゃましましたと壁から手を振るウサギ"
       },
@@ -1285,6 +1573,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ウサギ",
         "動物",

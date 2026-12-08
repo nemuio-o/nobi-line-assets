@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、慰め・気遣い・別れ・おやすみ・あいさつなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +20,9 @@
       "id": "588968046",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ありがとう"
@@ -24,6 +37,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "ありがとう",
         "感謝",
@@ -70,6 +86,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "588968048",
       "intent": [
         "ok"
@@ -93,7 +110,8 @@
         "ダンボ",
         "ジャンボ",
         "ゾウ"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -119,6 +137,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "よろしくお願いします",
         "お辞儀",
@@ -151,6 +172,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "賛成です",
         "同意",
@@ -169,6 +194,9 @@
       "id": "588968051",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "いいね！"
@@ -214,6 +242,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "承知しました",
         "了解",
@@ -230,6 +261,9 @@
         "joy"
       ],
       "id": "588968053",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "花に囲まれて空を飛ぶダンボ"
       },
@@ -293,6 +327,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "おやすみなさい"
       },
@@ -325,6 +362,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "おつかれさま"
       },
@@ -353,6 +393,9 @@
         "love"
       ],
       "id": "588968057",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "大きなハートを抱えるダンボ"
       },
@@ -381,6 +424,9 @@
         "surprise"
       ],
       "id": "588968058",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "おー！"
       },
@@ -394,6 +440,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "おー",
         "感心",
@@ -412,6 +461,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ステキです"
       },
@@ -425,6 +477,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ステキです",
         "褒める",
@@ -457,6 +513,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ペこり",
         "お辞儀",
@@ -475,6 +534,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "おめでとうございます"
       },
@@ -488,6 +550,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おめでとうございます",
         "お祝い",
@@ -551,6 +616,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ごめんなさい",
         "謝罪",
@@ -569,6 +637,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "応援してます"
       },
@@ -582,6 +653,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "応援してます",
         "エール",
@@ -610,6 +684,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "楽しみです",
         "期待",
@@ -629,6 +706,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ゆっくり休んでね"
       },
@@ -642,6 +722,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ゆっくり休んでね",
         "休息",
@@ -660,6 +743,9 @@
       "id": "588968067",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "お大事に"
@@ -703,6 +789,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "心配です",
         "不安",
@@ -748,6 +837,9 @@
       "id": "588968070",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "こんにちは"
@@ -932,6 +1024,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "本当ですか？"
       },
@@ -945,6 +1040,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "本当ですか",
         "驚き",
@@ -991,6 +1089,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "588968078",
       "intent": [
         "request"
@@ -1008,12 +1107,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "少々お待ちください",
         "敬語",
         "連絡",
         "ダンボ"
-      ]
+      ],
+      "text_ja": "少々おまちください"
     },
     {
       "description": {
@@ -1070,6 +1173,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "どうかしましたか",
         "心配",
@@ -1099,6 +1205,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "よかったです",
         "安心",

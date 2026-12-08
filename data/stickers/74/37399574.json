@@ -1,4 +1,17 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "partner",
+      "family",
+      "friends"
+    ],
+    "dialect": "名古屋弁",
+    "summary": {
+      "ja": "人物キャラクターを中心に、お願い・質問・慰め・気遣いなどのやり取りに使える親しみやすい日常表現（名古屋弁）のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -12,6 +25,10 @@
       "intent": [
         "question",
         "request"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "冷蔵庫の前で返信を待つ女の子"
@@ -46,6 +63,9 @@
         "question",
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "予定を消して今ひまか聞く女の子"
       },
@@ -78,6 +98,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ヘッドホン姿で何してるか聞く女の子"
       },
@@ -109,6 +133,9 @@
       "id": "917404076",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "玄関で座って会いたいと待つ女の子"
@@ -143,6 +170,9 @@
         "question",
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "カレンダーに丸をつけて今日会えるか聞く女の子"
       },
@@ -176,6 +206,10 @@
         "question",
         "request"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "スマホを持って電話できるか聞く女の子"
       },
@@ -206,6 +240,10 @@
       "id": "917404079",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "ハート付きで声ききたいと伝える女の子"
@@ -239,6 +277,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "うつ伏せで写真ほしいとねだる女の子"
       },
@@ -252,6 +293,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "女の子",
         "写真",
@@ -268,6 +312,10 @@
         "love"
       ],
       "id": "917404081",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "既読がついてそわそわする女の子"
       },
@@ -297,6 +345,10 @@
         "tired"
       ],
       "id": "917404082",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "スマホを置いて未読を待つ女の子"
       },
@@ -328,6 +380,10 @@
       "id": "917404083",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "布団の中からおはようを送る女の子"
@@ -362,6 +418,10 @@
         "greeting",
         "question"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "ドアから覗いて起きたか確認する女の子"
       },
@@ -390,9 +450,14 @@
         "love",
         "tired"
       ],
+      "has_text": true,
       "id": "917404085",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "深夜にちゃんと寝たか聞く女の子"
@@ -412,7 +477,8 @@
         "夜更かし",
         "布団",
         "心配"
-      ]
+      ],
+      "text_ja": "AM 2:43"
     },
     {
       "description": {
@@ -426,6 +492,9 @@
       "intent": [
         "question",
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "番号札を持ってまだ話したい女の子"
@@ -459,6 +528,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "枕元にスマホを置いておやすみする女の子"
       },
@@ -491,6 +564,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "布団から顔を出してまだ寝ないでと頼む女の子"
       },
@@ -519,9 +596,14 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "917404089",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "雲の上で眠り夢で会おうと言う女の子"
@@ -536,12 +618,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "夢で会おう",
         "おやすみ",
         "雲"
-      ]
+      ],
+      "text_ja": "夢で会おう 現実より集合しやすそうなので"
     },
     {
       "description": {
@@ -555,6 +641,10 @@
       "intent": [
         "ok",
         "farewell"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "布団で手を振り先に寝ていいよと言う女の子"
@@ -584,10 +674,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "917404091",
       "intent": [
         "encourage",
         "comfort"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "えらい札を持っておつかれと労う女の子"
@@ -607,7 +701,8 @@
         "おつかれ",
         "労わり",
         "えらい"
-      ]
+      ],
+      "text_ja": "えらい"
     },
     {
       "description": {
@@ -620,6 +715,10 @@
       "id": "917404092",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "ノートPCと時計の前で仕事終わったか聞く女の子"
@@ -634,6 +733,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "女の子",
         "仕事終わり",
@@ -652,6 +754,10 @@
       "id": "917404093",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "家の吹き出しを浮かべて帰ったか聞く女の子"
@@ -681,10 +787,14 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "917404094",
       "intent": [
         "farewell",
         "comfort"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "電柱の横で気をつけて帰ってねと願う女の子"
@@ -704,7 +814,8 @@
         "気をつけて",
         "帰宅",
         "見送り"
-      ]
+      ],
+      "text_ja": "気をつけて帰ってね 電柱には勝たないでください"
     },
     {
       "description": {
@@ -717,6 +828,11 @@
       "id": "917404095",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "玄関マットでただいまを送る女の子"
@@ -746,9 +862,13 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "917404096",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "おかえり札を持って迎える女の子"
@@ -768,7 +888,8 @@
         "おかえり",
         "歓迎",
         "恋人"
-      ]
+      ],
+      "text_ja": "おかえり"
     },
     {
       "description": {
@@ -781,6 +902,9 @@
       "id": "917404097",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "体育座りで会えてよかったと余韻に浸る女の子"
@@ -814,6 +938,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "片手を上げて楽しかったと振り返る女の子"
       },
@@ -845,6 +972,10 @@
       "id": "917404099",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "夜空の窓辺でもう会いたいと呟く女の子"
@@ -879,6 +1010,10 @@
         "question",
         "request"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "手帳を開いて次いつ会うか聞く女の子"
       },
@@ -911,6 +1046,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "カレンダーを掲げて予定あけといてと頼む女の子"
       },
@@ -939,10 +1077,15 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "917404102",
       "intent": [
         "question",
         "request"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "5の札を持って5分だけ会えるか聞く女の子"
@@ -962,7 +1105,8 @@
         "5分だけ",
         "会いたい",
         "本音"
-      ]
+      ],
+      "text_ja": "5"
     },
     {
       "description": {
@@ -975,6 +1119,10 @@
       "id": "917404103",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "コップを持ってかわいいと言ってとねだる女の子"
@@ -989,6 +1137,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "かわいい",
@@ -1007,6 +1158,10 @@
       "id": "917404104",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "チェック表を持って好きと言ってと迫る女の子"
@@ -1036,9 +1191,14 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "917404105",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "昨日のチェック表を見せて今日も好きか聞く女の子"
@@ -1058,7 +1218,8 @@
         "好き",
         "確認",
         "チェックリスト"
-      ]
+      ],
+      "text_ja": "昨日"
     },
     {
       "description": {
@@ -1067,9 +1228,14 @@
       "emotion": [
         "love"
       ],
+      "has_text": true,
       "id": "917404106",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "すき？の用紙を持って私のこと好きか聞く女の子"
@@ -1089,7 +1255,8 @@
         "好き",
         "確認",
         "恋人"
-      ]
+      ],
+      "text_ja": "すき？"
     },
     {
       "description": {
@@ -1102,6 +1269,10 @@
       "id": "917404107",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "スマホの横で体育座りしてちょっと寂しい女の子"
@@ -1136,6 +1307,9 @@
         "request",
         "comfort"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "青い毛布にくるまって甘やかしてと頼む女の子"
       },
@@ -1149,6 +1323,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "甘やかして",
@@ -1168,6 +1345,10 @@
       "intent": [
         "request",
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "頭を撫でられてなでてほしいと頼む女の子"
@@ -1201,6 +1382,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "両手を広げてぎゅーしてと待つ女の子"
       },
@@ -1230,6 +1415,10 @@
         "sadness"
       ],
       "id": "917404111",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "スマホの横でむっとして嫉妬を報告する女の子"
       },
@@ -1258,7 +1447,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "917404112",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ハートを浮かべてだいすきと伝える女の子"
       },
@@ -1272,12 +1466,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "大好き",
         "愛情表現",
         "ハート"
-      ]
+      ],
+      "text_ja": "だいすき 結局いつもこれが本題です"
     }
   ],
   "license": "CC0-1.0",

@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、別れ・おやすみ・返答・お願いなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +20,10 @@
       "id": "211266422",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "あー起きてます起きてます"
@@ -45,6 +59,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "りょうか〜い"
       },
@@ -76,6 +94,10 @@
       "id": "211266424",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "あと5分…"
@@ -110,6 +132,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "あとでもう一度連絡ください。"
       },
@@ -123,6 +148,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "布団",
         "お辞儀",
@@ -142,6 +170,10 @@
       "id": "211266426",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "ありがとー"
@@ -177,6 +209,10 @@
         "thanks",
         "apology"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ぺこり"
       },
@@ -190,6 +226,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "布団",
         "ぺこり",
@@ -206,10 +245,15 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "211266428",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "よろしく〜"
@@ -230,7 +274,8 @@
         "手挙げ",
         "眠い",
         "挨拶"
-      ]
+      ],
+      "text_ja": "よろしく〜"
     },
     {
       "description": {
@@ -240,6 +285,9 @@
         "tired"
       ],
       "id": "211266429",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "うとうと"
       },
@@ -269,6 +317,9 @@
         "tired"
       ],
       "id": "211266430",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ぐらぐら"
       },
@@ -297,7 +348,11 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "211266431",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ぐわんぐわん"
       },
@@ -317,7 +372,8 @@
         "眠い",
         "限界",
         "睡眠"
-      ]
+      ],
+      "text_ja": "ぐわんぐわん"
     },
     {
       "description": {
@@ -328,6 +384,9 @@
         "calm"
       ],
       "id": "211266432",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "壁に寄りかかりZzz"
       },
@@ -358,6 +417,9 @@
         "calm"
       ],
       "id": "211266433",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "机に突っ伏してZzz"
       },
@@ -391,6 +453,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "おはよう"
       },
@@ -420,6 +485,10 @@
         "tired"
       ],
       "id": "211266435",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ねむい。"
       },
@@ -449,6 +518,10 @@
         "tired"
       ],
       "id": "211266436",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "布団に突っ伏してZ"
       },
@@ -478,6 +551,10 @@
         "tired"
       ],
       "id": "211266437",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "うと…"
       },
@@ -507,6 +584,10 @@
         "surprise"
       ],
       "id": "211266438",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "はっ"
       },
@@ -539,6 +620,10 @@
       "id": "211266439",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "そろそろねます。"
@@ -573,6 +658,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "おやすみー"
       },
@@ -603,6 +692,9 @@
         "confusion"
       ],
       "id": "211266441",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ねむれない…"
       },
@@ -635,6 +727,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "まだ起きてる"
       },
@@ -663,7 +758,11 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "211266443",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "Zzzだらけ"
       },
@@ -683,7 +782,8 @@
         "眠い",
         "居眠り",
         "限界"
-      ]
+      ],
+      "text_ja": "Z"
     },
     {
       "description": {
@@ -693,7 +793,12 @@
         "tired",
         "sadness"
       ],
+      "has_text": false,
       "id": "211266444",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "しょんぼり眠い"
       },
@@ -722,7 +827,11 @@
       "emotion": [
         "tired"
       ],
+      "has_text": false,
       "id": "211266445",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "うとうと居眠り"
       },
@@ -753,6 +862,10 @@
         "calm"
       ],
       "id": "211266446",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "スマホを置いてZzz"
       },
@@ -783,6 +896,9 @@
         "calm"
       ],
       "id": "211266447",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "だらだら"
       },
@@ -813,6 +929,9 @@
         "tired"
       ],
       "id": "211266448",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ごろごろ"
       },
@@ -842,6 +961,9 @@
         "calm"
       ],
       "id": "211266449",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ぴた"
       },
@@ -872,6 +994,9 @@
         "calm"
       ],
       "id": "211266450",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ぐーー"
       },
@@ -900,9 +1025,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "211266451",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "すやすや"
@@ -923,7 +1052,8 @@
         "安眠",
         "就寝",
         "夜"
-      ]
+      ],
+      "text_ja": "すやすや"
     },
     {
       "description": {
@@ -936,6 +1066,9 @@
       "id": "211266452",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "今起きた"
@@ -966,6 +1099,9 @@
         "tired"
       ],
       "id": "211266453",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "まだねてたい"
       },
@@ -995,9 +1131,13 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "211266454",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "仮眠します。"
@@ -1018,7 +1158,8 @@
         "昼寝",
         "休憩",
         "睡眠"
-      ]
+      ],
+      "text_ja": "仮眠します。"
     },
     {
       "description": {
@@ -1029,6 +1170,9 @@
         "sadness"
       ],
       "id": "211266455",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "具合が悪いので寝てます"
       },
@@ -1057,7 +1201,11 @@
       "emotion": [
         "tired"
       ],
+      "has_text": false,
       "id": "211266456",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "腕を組んでうとうと"
       },
@@ -1087,7 +1235,11 @@
         "tired",
         "surprise"
       ],
+      "has_text": true,
       "id": "211266457",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ガクッ"
       },
@@ -1107,7 +1259,8 @@
         "寝落ち",
         "びっくり",
         "眠い"
-      ]
+      ],
+      "text_ja": "ガクッ"
     },
     {
       "description": {
@@ -1147,7 +1300,11 @@
         "calm",
         "tired"
       ],
+      "has_text": false,
       "id": "211266459",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "肘枕でうたた寝"
       },
@@ -1177,6 +1334,9 @@
         "calm"
       ],
       "id": "211266460",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ちらっ"
       },
@@ -1206,10 +1366,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "211266461",
       "intent": [
         "thanks",
         "comfort"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "おつかれさまです"
@@ -1224,13 +1388,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "布団",
         "おつかれさまです",
         "正座",
         "お辞儀",
         "労い"
-      ]
+      ],
+      "text_ja": "おつかれさまです"
     }
   ],
   "license": "CC0-1.0",

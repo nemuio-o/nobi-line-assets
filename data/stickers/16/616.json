@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、同意・否定・NG・了解・OKなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +19,9 @@
         "calm"
       ],
       "id": "5751",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "横たわるくま"
       },
@@ -35,6 +49,9 @@
         "sadness"
       ],
       "id": "5752",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "うつむくくま"
       },
@@ -62,6 +79,9 @@
         "joy"
       ],
       "id": "5753",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "にっこりひよこ"
       },
@@ -89,6 +109,9 @@
         "sadness"
       ],
       "id": "5754",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "泣き顔の白いくま"
       },
@@ -116,6 +139,9 @@
         "calm"
       ],
       "id": "5755",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "立つひよこ"
       },
@@ -144,6 +170,9 @@
         "tired"
       ],
       "id": "5756",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "背を向けるくま"
       },
@@ -171,6 +200,9 @@
         "anger"
       ],
       "id": "5757",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "怒り顔のひよこ"
       },
@@ -198,6 +230,9 @@
         "joy"
       ],
       "id": "5758",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "寝そべるくま"
       },
@@ -226,6 +261,9 @@
         "excitement"
       ],
       "id": "5759",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "歩くくま"
       },
@@ -254,6 +292,9 @@
         "excitement"
       ],
       "id": "5760",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "手を上げるひよこ"
       },
@@ -282,6 +323,9 @@
         "tired"
       ],
       "id": "5761",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "黙り込むくま"
       },
@@ -312,6 +356,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "手を組む白いくま"
       },
@@ -340,6 +387,10 @@
         "calm"
       ],
       "id": "5763",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "黄色い布団で眠る"
       },
@@ -367,6 +418,9 @@
         "joy"
       ],
       "id": "5764",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ピンクの服でポーズ"
       },
@@ -380,6 +434,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "白いくま",
         "ピンク",
@@ -394,6 +451,9 @@
         "joy"
       ],
       "id": "5765",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "伸びるくま"
       },
@@ -422,6 +482,9 @@
         "joy"
       ],
       "id": "5766",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "黄色とピンクの抱擁"
       },
@@ -435,6 +498,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ひよこ",
         "ピンク",
@@ -450,6 +516,11 @@
         "excitement"
       ],
       "id": "5767",
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "音符と踊る二人"
       },
@@ -477,6 +548,9 @@
         "joy"
       ],
       "id": "5768",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "転がるくま"
       },
@@ -505,6 +579,10 @@
         "joy"
       ],
       "id": "5769",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハートに囲まれる白いくま"
       },
@@ -533,6 +611,9 @@
         "joy"
       ],
       "id": "5770",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ひよこを抱く白いくま"
       },
@@ -559,10 +640,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "5771",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "OKを示すひよこ"
@@ -581,7 +666,8 @@
         "ひよこ",
         "OK",
         "片手"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -590,9 +676,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "5772",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "YESと返事する白いくま"
@@ -611,7 +701,8 @@
         "白いくま",
         "YES",
         "片手"
-      ]
+      ],
+      "text_ja": "YES"
     },
     {
       "description": {
@@ -620,10 +711,14 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "5773",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "NOを示すくま"
@@ -642,7 +737,8 @@
         "くま",
         "NO",
         "腕を交差"
-      ]
+      ],
+      "text_ja": "NO"
     },
     {
       "description": {
@@ -652,9 +748,14 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "5774",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ハートを添える感謝"
@@ -673,7 +774,8 @@
         "白いくま",
         "ハート",
         "Thank you"
-      ]
+      ],
+      "text_ja": "Thank you"
     },
     {
       "description": {
@@ -684,6 +786,10 @@
         "excitement"
       ],
       "id": "5775",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ヘッドホンで音楽"
       },
@@ -711,6 +817,10 @@
         "joy"
       ],
       "id": "5776",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "音楽を聴くひよこ"
       },
@@ -741,6 +851,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "疑問符の白いくま"
       },
@@ -769,6 +882,9 @@
         "joy"
       ],
       "id": "5778",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "蜂の衣装で飛ぶひよこ"
       },
@@ -797,6 +913,9 @@
         "sadness"
       ],
       "id": "5779",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "床に伏せるくま"
       },
@@ -824,6 +943,9 @@
         "excitement"
       ],
       "id": "5780",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "飛び込むくま"
       },
@@ -851,6 +973,9 @@
         "sadness"
       ],
       "id": "5781",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "涙を流すくま"
       },
@@ -879,6 +1004,10 @@
         "excitement"
       ],
       "id": "5782",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "花飾りで乗り物に乗る"
       },
@@ -906,6 +1035,10 @@
         "calm"
       ],
       "id": "5783",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "背中を向けて立つ"
       },
@@ -934,6 +1067,9 @@
         "tired"
       ],
       "id": "5784",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "汗をかくくま"
       },
@@ -961,6 +1097,9 @@
         "confusion"
       ],
       "id": "5785",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "糸を引くくま"
       },
@@ -988,6 +1127,9 @@
         "joy"
       ],
       "id": "5786",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "丸いひよこのポーズ"
       },
@@ -1016,6 +1158,10 @@
         "love"
       ],
       "id": "5787",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "花に囲まれるくま"
       },
@@ -1044,6 +1190,9 @@
         "disgust"
       ],
       "id": "5788",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "顔をしかめるくま"
       },
@@ -1072,6 +1221,9 @@
         "tired"
       ],
       "id": "5789",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "水玉の布をかぶるくま"
       },
@@ -1100,6 +1252,10 @@
         "excitement"
       ],
       "id": "5790",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "走って逃げるくま"
       },

@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、お祝い・あいさつ・お願いなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -13,6 +24,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ニット帽でりょうかーいと言う恐竜"
       },
@@ -26,6 +40,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "恐竜",
         "冬",
@@ -59,6 +76,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "恐竜",
         "パラサウロロフス",
@@ -78,6 +98,9 @@
       "id": "259142144",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "防寒姿であったかくしてねと気遣う恐竜"
@@ -108,6 +131,7 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "259142145",
       "intent": [
         "comfort"
@@ -125,13 +149,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "恐竜",
         "ステゴサウルス",
         "マグカップ",
         "おつかれさま",
         "労い"
-      ]
+      ],
+      "text_ja": "おつかれさまー"
     },
     {
       "description": {
@@ -144,6 +172,9 @@
       "id": "259142146",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "毛布にくるまってさむいからムリと震える恐竜"
@@ -175,6 +206,10 @@
         "calm"
       ],
       "id": "259142147",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "布団から出られずさむいからまってと言うトリケラトプス"
       },
@@ -188,6 +223,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "恐竜",
         "トリケラトプス",
@@ -204,7 +242,11 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "259142148",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ニット帽でさむいと震えるステゴサウルス"
       },
@@ -218,13 +260,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "恐竜",
         "ステゴサウルス",
         "さむい",
         "冬",
         "ニット帽"
-      ]
+      ],
+      "text_ja": "さむい…"
     },
     {
       "description": {
@@ -265,6 +311,9 @@
         "calm"
       ],
       "id": "259142150",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "雪だるまに抱きつくピンクの恐竜"
       },
@@ -278,6 +327,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "恐竜",
         "雪だるま",
@@ -298,6 +350,10 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "こたつに潜ってちょっといま忙しいと言う恐竜"
       },
@@ -311,6 +367,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "恐竜",
         "こたつ",
@@ -327,6 +386,9 @@
         "surprise"
       ],
       "id": "259142152",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "雪玉が顔にびしゃっと当たる恐竜"
       },
@@ -356,6 +418,9 @@
         "joy"
       ],
       "id": "259142153",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "しゅっと雪玉を投げる恐竜"
       },
@@ -385,6 +450,10 @@
         "calm"
       ],
       "id": "259142154",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "雪の中で黄色い傘をさして白い息を吐く恐竜"
       },
@@ -414,6 +483,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "259142155",
       "name": {
         "ja": "赤いリュックを背負って帰省しますと言うトリケラトプス"
@@ -434,7 +504,8 @@
         "帰省します",
         "リュック",
         "旅行"
-      ]
+      ],
+      "text_ja": "帰省します"
     },
     {
       "description": {
@@ -445,6 +516,9 @@
         "joy"
       ],
       "id": "259142156",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "泡風呂でアヒルと入浴する恐竜"
       },
@@ -478,6 +552,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "ショートケーキを持っておまちしていますと言う恐竜"
       },
@@ -508,6 +585,10 @@
         "joy"
       ],
       "id": "259142158",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "プレゼント箱を積み上げて運ぶ恐竜"
       },
@@ -541,6 +622,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "プレゼント受付中と背中に箱を乗せる首長竜"
       },
@@ -554,6 +639,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "恐竜",
         "ブラキオサウルス",
@@ -569,10 +657,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "259142160",
       "intent": [
         "greeting",
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "トナカイの被り物でメリクリと言う恐竜"
@@ -593,7 +685,8 @@
         "メリクリ",
         "クリスマス",
         "鈴"
-      ]
+      ],
+      "text_ja": "メリクリ"
     },
     {
       "description": {
@@ -606,6 +699,10 @@
       "intent": [
         "greeting",
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "サンタ姿でメリークリスマスと言う恐竜"
@@ -636,6 +733,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "259142162",
       "intent": [
         "celebrate"
@@ -659,7 +757,8 @@
         "クラッカー",
         "お祝い",
         "三角帽"
-      ]
+      ],
+      "text_ja": "パーティー"
     },
     {
       "description": {
@@ -670,6 +769,9 @@
         "calm"
       ],
       "id": "259142163",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "クリスマスツリーを飾り付ける二匹の恐竜"
       },
@@ -703,6 +805,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "グラスを掲げてイエーイと乾杯する恐竜"
       },
@@ -732,6 +837,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "259142165",
       "intent": [
         "celebrate"
@@ -755,7 +861,8 @@
         "乾杯",
         "カクテル",
         "お祝い"
-      ]
+      ],
+      "text_ja": "CHEERS!"
     },
     {
       "description": {
@@ -764,9 +871,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "259142166",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "サンタ靴下からベルを鳴らすジングルベルの恐竜"
@@ -787,7 +898,8 @@
         "靴下",
         "ベル",
         "クリスマス"
-      ]
+      ],
+      "text_ja": "ジングルベル"
     },
     {
       "description": {
@@ -798,6 +910,10 @@
         "surprise"
       ],
       "id": "259142167",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "プレゼント箱からひょっこり覗く恐竜"
       },
@@ -828,6 +944,11 @@
         "calm"
       ],
       "id": "259142168",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "クリスマスリースに収まる水色の恐竜"
       },
@@ -841,6 +962,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "恐竜",
         "クリスマスリース",
@@ -875,6 +999,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "恐竜",
         "お世話になりました",
@@ -895,6 +1022,9 @@
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "雪の結晶と来年もよろしくおねがいしますの翼竜"
@@ -928,6 +1058,9 @@
       "intent": [
         "greeting",
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "門松を頭に乗せてあけおめと言う恐竜"
@@ -963,6 +1096,10 @@
         "greeting",
         "celebrate"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "座布団で深くお辞儀して明けましておめでとうございますの恐竜"
       },
@@ -976,6 +1113,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "恐竜",
         "明けましておめでとうございます",
@@ -996,6 +1136,10 @@
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "お雑煮の器から今年もよろしくおねがいしますと言う恐竜"
@@ -1026,6 +1170,9 @@
         "calm"
       ],
       "id": "259142174",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "鏡餅をそっと運ぶ水色の恐竜"
       },
@@ -1039,6 +1186,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "恐竜",
         "鏡餅",
@@ -1055,6 +1205,9 @@
         "calm"
       ],
       "id": "259142175",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "背中に鏡餅を乗せて歩く首長竜"
       },
@@ -1084,7 +1237,11 @@
         "surprise",
         "sadness"
       ],
+      "has_text": true,
       "id": "259142176",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "体重計に乗って無言で汗をかく恐竜"
       },
@@ -1104,7 +1261,8 @@
         "正月太り",
         "ダイエット",
         "汗"
-      ]
+      ],
+      "text_ja": "……"
     },
     {
       "description": {
@@ -1113,6 +1271,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "259142177",
       "intent": [
         "encourage"
@@ -1136,7 +1295,8 @@
         "絵馬",
         "受験",
         "応援"
-      ]
+      ],
+      "text_ja": "合格祈願"
     },
     {
       "description": {
@@ -1146,10 +1306,14 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "259142178",
       "intent": [
         "celebrate",
         "greeting"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ハートを掲げるHAPPY VALENTINE'S DAYの恐竜"
@@ -1164,13 +1328,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "恐竜",
         "バレンタイン",
         "ハート",
         "愛情",
         "お祝い"
-      ]
+      ],
+      "text_ja": "HAPPY VALENTINE'S DAY"
     },
     {
       "description": {
@@ -1183,6 +1351,10 @@
       "id": "259142179",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food",
+        "object"
       ],
       "name": {
         "ja": "ハートを持ってチョコまってますと言う恐竜"
@@ -1213,7 +1385,11 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "259142180",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "リボンをつけてFOR YOUとハートを贈る恐竜"
       },
@@ -1227,13 +1403,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "恐竜",
         "FOR YOU",
         "ハート",
         "プレゼント",
         "バレンタイン"
-      ]
+      ],
+      "text_ja": "FOR YOU"
     },
     {
       "description": {
@@ -1244,6 +1424,11 @@
         "joy"
       ],
       "id": "259142181",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "鬼パンツと金棒で鬼は外！！と言う恐竜"
       },

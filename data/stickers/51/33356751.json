@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、同意・お祝い・別れ・おやすみなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +19,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "828272857",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "朝食と豆乳を持つ帽子の人物のおはよう"
@@ -31,7 +46,8 @@
         "朝食",
         "名画風",
         "挨拶"
-      ]
+      ],
+      "text_ja": "早安"
     },
     {
       "description": {
@@ -40,7 +56,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "828272858",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "扇子で口元を隠して含み笑いする和装女性"
       },
@@ -60,7 +80,8 @@
         "扇子",
         "名画風",
         "和装"
-      ]
+      ],
+      "text_ja": "呵呵"
     },
     {
       "description": {
@@ -70,7 +91,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "828272859",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "お腹を抱えて大笑いするモナリザ風女性"
       },
@@ -89,7 +114,8 @@
         "爆笑",
         "モナリザ",
         "名画風"
-      ]
+      ],
+      "text_ja": "哈哈哈"
     },
     {
       "description": {
@@ -99,9 +125,13 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "828272860",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "麦わら帽子で手を合わせて感謝する画家風人物"
@@ -121,7 +151,8 @@
         "ありがとう",
         "感謝",
         "名画風"
-      ]
+      ],
+      "text_ja": "謝謝"
     },
     {
       "description": {
@@ -131,7 +162,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "828272861",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "お弁当を持って笑顔のターバン少女"
       },
@@ -150,7 +185,8 @@
         "ごはん",
         "弁当",
         "名画風"
-      ]
+      ],
+      "text_ja": "呷奔"
     },
     {
       "description": {
@@ -161,6 +197,10 @@
         "fear"
       ],
       "id": "828272862",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "赤い帽子と眼鏡で驚愕する人物"
       },
@@ -189,6 +229,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "828272863",
       "intent": [
         "agree",
@@ -212,7 +253,8 @@
         "いいね",
         "自由の女神",
         "名画風"
-      ]
+      ],
+      "text_ja": "讚讚"
     },
     {
       "description": {
@@ -222,10 +264,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "828272864",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "指でOKサインを作るヴィーナス風女性"
@@ -245,7 +291,8 @@
         "ヴィーナス",
         "了解",
         "名画風"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -255,9 +302,13 @@
         "fear",
         "sadness"
       ],
+      "has_text": true,
       "id": "828272865",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "大粒の冷や汗を流して謝る人物"
@@ -278,7 +329,8 @@
         "謝罪",
         "冷や汗",
         "名画風"
-      ]
+      ],
+      "text_ja": "Sorry"
     },
     {
       "description": {
@@ -288,7 +340,12 @@
         "love",
         "excitement"
       ],
+      "has_text": true,
       "id": "828272866",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "大きな赤いハートを差し出す浮世絵風役者"
       },
@@ -302,13 +359,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "愛你",
         "ハート",
         "浮世絵",
         "愛情",
         "名画風"
-      ]
+      ],
+      "text_ja": "愛你"
     },
     {
       "description": {
@@ -321,6 +382,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "人差し指を立てて了解する白髭の賢者"
@@ -335,6 +399,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "收到",
         "了解",
@@ -349,9 +416,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "828272868",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "手を振ってHelloと挨拶するヴィーナス風女性"
@@ -371,7 +442,8 @@
         "挨拶",
         "ヴィーナス",
         "名画風"
-      ]
+      ],
+      "text_ja": "Hello"
     },
     {
       "description": {
@@ -381,6 +453,7 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "828272869",
       "intent": [
         "comfort"
@@ -398,13 +471,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "辛苦了",
         "お疲れ様",
         "労い",
         "サングラス",
         "名画風"
-      ]
+      ],
+      "text_ja": "辛苦了"
     },
     {
       "description": {
@@ -414,10 +491,16 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "828272870",
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "星月夜の下で眠る赤毛の人物のおやすみ"
@@ -438,7 +521,8 @@
         "星空",
         "夜",
         "名画風"
-      ]
+      ],
+      "text_ja": "晚安"
     },
     {
       "description": {
@@ -449,6 +533,10 @@
         "joy"
       ],
       "id": "828272871",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "白いオコジョを抱き上げて喜ぶ貴婦人"
       },
@@ -476,7 +564,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "828272872",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "ショートケーキを持って嬉しそうな貴婦人"
       },
@@ -495,7 +588,8 @@
         "嬉しい",
         "ケーキ",
         "名画風"
-      ]
+      ],
+      "text_ja": "開勳"
     },
     {
       "description": {
@@ -505,6 +599,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "828272873",
       "intent": [
         "agree",
@@ -528,7 +623,8 @@
         "よかった",
         "ドレス",
         "名画風"
-      ]
+      ],
+      "text_ja": "太好了"
     },
     {
       "description": {
@@ -538,6 +634,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "828272874",
       "intent": [
         "farewell"
@@ -560,7 +657,8 @@
         "バイバイ",
         "退室",
         "名画風"
-      ]
+      ],
+      "text_ja": "bye"
     },
     {
       "description": {
@@ -570,6 +668,7 @@
         "fear",
         "sadness"
       ],
+      "has_text": true,
       "id": "828272875",
       "intent": [
         "request"
@@ -592,7 +691,8 @@
         "お願い",
         "依頼",
         "名画風"
-      ]
+      ],
+      "text_ja": "麻煩你了"
     },
     {
       "description": {
@@ -602,9 +702,13 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "828272876",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "両手を合わせて深く感謝する白髭の老人"
@@ -624,7 +728,8 @@
         "ありがとう",
         "感謝",
         "名画風"
-      ]
+      ],
+      "text_ja": "非常"
     },
     {
       "description": {
@@ -635,6 +740,10 @@
         "joy"
       ],
       "id": "828272877",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "頭の上で大きなハートを作るモナリザ風女性"
       },
@@ -663,7 +772,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "828272878",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "涙を流して爆笑する白い襟の人物"
       },
@@ -682,7 +795,8 @@
         "爆笑",
         "大笑い",
         "名画風"
-      ]
+      ],
+      "text_ja": "笑爛"
     },
     {
       "description": {
@@ -692,9 +806,13 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "828272879",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "壁からひょっこり覗いて呼びかける人物"
@@ -714,7 +832,8 @@
         "いる？",
         "確認",
         "名画風"
-      ]
+      ],
+      "text_ja": "在嗎？"
     },
     {
       "description": {
@@ -724,10 +843,14 @@
         "calm",
         "disgust"
       ],
+      "has_text": true,
       "id": "828272880",
       "intent": [
         "refuse",
         "no"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "杯を手で押し返して断る哲学者風老人"
@@ -748,7 +871,8 @@
         "断る",
         "哲学者",
         "名画風"
-      ]
+      ],
+      "text_ja": "免"
     },
     {
       "description": {
@@ -758,9 +882,13 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "828272881",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "片手を前に出して待ってと止める貴婦人"
@@ -780,7 +908,8 @@
         "ちょっと待って",
         "制止",
         "名画風"
-      ]
+      ],
+      "text_ja": "等一下"
     },
     {
       "description": {
@@ -790,9 +919,14 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "828272882",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "赤いバラの花束を差し出す羽根帽子の人物"
@@ -812,7 +946,8 @@
         "おめでとう",
         "花束",
         "名画風"
-      ]
+      ],
+      "text_ja": "祝福你"
     },
     {
       "description": {
@@ -825,6 +960,10 @@
       "id": "828272883",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "ろうそく付きケーキで誕生日を祝う女性"
@@ -857,6 +996,9 @@
         "tired"
       ],
       "id": "828272884",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "沸騰する温度計の前で絶叫するムンク風人物"
       },
@@ -889,6 +1031,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "羽根ペンで熱心にメモを取る文豪風人物"
       },
@@ -918,9 +1063,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "828272886",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "車の鍵を掲げて出発する自由の女神風キャラ"
@@ -941,7 +1090,8 @@
         "お出かけ",
         "自由の女神",
         "名画風"
-      ]
+      ],
+      "text_ja": "出發"
     },
     {
       "description": {
@@ -951,9 +1101,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "828272887",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "2本のペンライトを振って突撃する女神風キャラ"
@@ -974,7 +1128,8 @@
         "応援",
         "ペンライト",
         "名画風"
-      ]
+      ],
+      "text_ja": "衝啊"
     },
     {
       "description": {
@@ -984,6 +1139,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "828272888",
       "intent": [
         "agree"
@@ -1006,7 +1162,8 @@
         "購入",
         "カード",
         "名画風"
-      ]
+      ],
+      "text_ja": "買了"
     },
     {
       "description": {
@@ -1016,9 +1173,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "828272889",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "落ちた紙幣を拾い集めて感謝する3人の女性"
@@ -1038,7 +1199,8 @@
         "感謝",
         "落ち穂拾い",
         "名画風"
-      ]
+      ],
+      "text_ja": "謝謝乾爹"
     },
     {
       "description": {
@@ -1047,9 +1209,13 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "828272890",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "楽譜を虫眼鏡で見て困惑するピアノの少女たち"
@@ -1070,7 +1236,8 @@
         "ピアノ",
         "困惑",
         "名画風"
-      ]
+      ],
+      "text_ja": "看不懂"
     },
     {
       "description": {
@@ -1080,9 +1247,15 @@
         "tired",
         "anger"
       ],
+      "has_text": true,
       "id": "828272891",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "絵筆を放り投げてストライキする画家風人物"
@@ -1102,7 +1275,8 @@
         "ストライキ",
         "仕事放棄",
         "名画風"
-      ]
+      ],
+      "text_ja": "罷工"
     },
     {
       "description": {
@@ -1112,9 +1286,13 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "828272892",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ピアノを激しく弾きながら待つ作曲家風人物"
@@ -1135,7 +1313,8 @@
         "ピアノ",
         "ベートーヴェン",
         "名画風"
-      ]
+      ],
+      "text_ja": "等等等等"
     },
     {
       "description": {
@@ -1145,9 +1324,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "828272893",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "タピオカドリンクを掲げて乾杯する月桂冠の青年"
@@ -1167,7 +1350,8 @@
         "乾杯",
         "タピオカ",
         "名画風"
-      ]
+      ],
+      "text_ja": "拎啦！拎啦！"
     },
     {
       "description": {
@@ -1178,6 +1362,9 @@
         "sadness"
       ],
       "id": "828272894",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "金色の模様の服で抱き合うカップル"
       },
@@ -1207,7 +1394,13 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "828272895",
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "壺からピンクのハートを注ぐ牛乳を注ぐ女風"
       },
@@ -1221,12 +1414,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "滿滿的愛",
         "ハート",
         "愛情",
         "名画風"
-      ]
+      ],
+      "text_ja": "滿滿的愛"
     },
     {
       "description": {
@@ -1236,9 +1433,13 @@
         "confusion",
         "surprise"
       ],
+      "has_text": true,
       "id": "828272896",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "白い布で顔を隠しながら聞き返す修道女風人物"
@@ -1258,7 +1459,8 @@
         "何だって",
         "疑問",
         "名画風"
-      ]
+      ],
+      "text_ja": "蝦款？"
     }
   ],
   "license": "CC0-1.0",

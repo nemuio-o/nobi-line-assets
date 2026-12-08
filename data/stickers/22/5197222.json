@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、お祝い・あいさつ・慰め・気遣いなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -12,6 +23,9 @@
       "intent": [
         "greeting",
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "日の出を背に「あけましておめでとうございます」と笑う青いキャラ"
@@ -42,9 +56,13 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "102304503",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "「今年も宜しくお願い致します」とお年玉のポチ袋を頭に載せるキャラ"
@@ -65,7 +83,8 @@
         "ことよろ",
         "新年",
         "挨拶"
-      ]
+      ],
+      "text_ja": "お年玉"
     },
     {
       "description": {
@@ -79,6 +98,9 @@
       "intent": [
         "greeting",
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "「Happy new year!」と梅の花に囲まれて笑う青いキャラ"
@@ -114,6 +136,9 @@
         "greeting",
         "comfort"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "「寒中お見舞い申し上げます」と雪だるまと並ぶ青いキャラ"
       },
@@ -142,7 +167,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "102304506",
+      "motif": [
+        "nature",
+        "text_only"
+      ],
       "name": {
         "ja": "ネズミの帽子をかぶり「子」と並ぶ干支の青いキャラ"
       },
@@ -156,13 +186,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "干支",
         "子",
         "ネズミ",
         "正月",
         "十二支"
-      ]
+      ],
+      "text_ja": "子"
     },
     {
       "description": {
@@ -171,7 +205,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "102304507",
+      "motif": [
+        "animal",
+        "nature",
+        "text_only"
+      ],
       "name": {
         "ja": "牛の帽子をかぶり「丑」と並ぶ干支の青いキャラ"
       },
@@ -185,13 +225,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro",
+        "minimal"
+      ],
       "tags": [
         "干支",
         "丑",
         "牛",
         "正月",
         "十二支"
-      ]
+      ],
+      "text_ja": "丑"
     },
     {
       "description": {
@@ -200,7 +245,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "102304508",
+      "motif": [
+        "animal",
+        "nature",
+        "text_only"
+      ],
       "name": {
         "ja": "トラの帽子をかぶり「寅」と並ぶ干支の青いキャラ"
       },
@@ -214,13 +265,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "干支",
         "寅",
         "虎",
         "正月",
         "十二支"
-      ]
+      ],
+      "text_ja": "寅"
     },
     {
       "description": {
@@ -229,7 +284,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "102304509",
+      "motif": [
+        "animal",
+        "nature",
+        "text_only"
+      ],
       "name": {
         "ja": "ウサギの帽子をかぶり「卯」と並ぶ干支の青いキャラ"
       },
@@ -243,13 +304,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "干支",
         "卯",
         "ウサギ",
         "正月",
         "十二支"
-      ]
+      ],
+      "text_ja": "卯"
     },
     {
       "description": {
@@ -258,7 +323,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "102304510",
+      "motif": [
+        "nature",
+        "text_only"
+      ],
       "name": {
         "ja": "龍の帽子をかぶり「辰」と並ぶ干支の青いキャラ"
       },
@@ -272,13 +342,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "干支",
         "辰",
         "龍",
         "正月",
         "十二支"
-      ]
+      ],
+      "text_ja": "辰"
     },
     {
       "description": {
@@ -287,7 +361,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "102304511",
+      "motif": [
+        "nature",
+        "text_only"
+      ],
       "name": {
         "ja": "ヘビの帽子をかぶり「巳」と並ぶ干支の青いキャラ"
       },
@@ -301,13 +380,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "干支",
         "巳",
         "ヘビ",
         "正月",
         "十二支"
-      ]
+      ],
+      "text_ja": "巳"
     },
     {
       "description": {
@@ -316,7 +399,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "102304512",
+      "motif": [
+        "nature",
+        "text_only"
+      ],
       "name": {
         "ja": "馬の帽子をかぶり「午」と並ぶ干支の青いキャラ"
       },
@@ -330,13 +418,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "干支",
         "午",
         "馬",
         "正月",
         "十二支"
-      ]
+      ],
+      "text_ja": "午"
     },
     {
       "description": {
@@ -345,7 +437,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "102304513",
+      "motif": [
+        "animal",
+        "nature",
+        "text_only"
+      ],
       "name": {
         "ja": "羊の帽子をかぶり「未」と並ぶ干支の青いキャラ"
       },
@@ -359,13 +457,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "干支",
         "未",
         "羊",
         "正月",
         "十二支"
-      ]
+      ],
+      "text_ja": "未"
     },
     {
       "description": {
@@ -374,7 +476,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "102304514",
+      "motif": [
+        "animal",
+        "nature",
+        "text_only"
+      ],
       "name": {
         "ja": "サルの帽子をかぶり「申」と並ぶ干支の青いキャラ"
       },
@@ -388,13 +496,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "干支",
         "申",
         "サル",
         "正月",
         "十二支"
-      ]
+      ],
+      "text_ja": "申"
     },
     {
       "description": {
@@ -403,7 +515,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "102304515",
+      "motif": [
+        "animal",
+        "nature",
+        "text_only"
+      ],
       "name": {
         "ja": "ニワトリの帽子をかぶり「酉」と並ぶ干支の青いキャラ"
       },
@@ -417,13 +535,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "干支",
         "酉",
         "鳥",
         "正月",
         "十二支"
-      ]
+      ],
+      "text_ja": "酉"
     },
     {
       "description": {
@@ -432,7 +554,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "102304516",
+      "motif": [
+        "animal",
+        "nature",
+        "text_only"
+      ],
       "name": {
         "ja": "犬の帽子をかぶり「戌」と並ぶ干支の青いキャラ"
       },
@@ -446,13 +574,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "干支",
         "戌",
         "犬",
         "正月",
         "十二支"
-      ]
+      ],
+      "text_ja": "戌"
     },
     {
       "description": {
@@ -461,7 +593,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "102304517",
+      "motif": [
+        "nature",
+        "text_only"
+      ],
       "name": {
         "ja": "イノシシの帽子をかぶり「亥」と並ぶ干支の青いキャラ"
       },
@@ -475,13 +612,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "干支",
         "亥",
         "イノシシ",
         "正月",
         "十二支"
-      ]
+      ],
+      "text_ja": "亥"
     },
     {
       "description": {
@@ -491,7 +632,11 @@
         "surprise",
         "fear"
       ],
+      "has_text": true,
       "id": "102304518",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "鬼のツノを着けて「鬼は外」と豆をぶつけられる青いキャラ"
       },
@@ -511,7 +656,8 @@
         "豆まき",
         "鬼",
         "季節行事"
-      ]
+      ],
+      "text_ja": "鬼は外"
     },
     {
       "description": {
@@ -523,6 +669,9 @@
       "id": "102304519",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "お多福姿で枡を抱え「福は内」と豆をまく青いキャラ"
@@ -553,9 +702,15 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "102304520",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "food",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "「Happy Valentine」とLOVE入りのチョコを抱える青いキャラ"
@@ -570,13 +725,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "バレンタイン",
         "チョコ",
         "ハート",
         "LOVE",
         "季節行事"
-      ]
+      ],
+      "text_ja": "LOVE"
     },
     {
       "description": {
@@ -589,6 +748,10 @@
       "id": "102304521",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "「ひなまつり」とお内裏様とお雛様に扮した二匹のキャラ"
@@ -624,6 +787,11 @@
         "celebrate",
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "「Happy White Day」と愛のクッキーを抱える白いアザラシ"
       },
@@ -637,6 +805,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ホワイトデー",
         "クッキー",
@@ -656,6 +827,10 @@
       "id": "102304523",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "「卒業おめでとう！」と角帽と卒業証書を持つ青いキャラ"
@@ -686,6 +861,9 @@
         "joy"
       ],
       "id": "102304524",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "「エイプリルフールですよ」といたずらっぽく笑う青いキャラ"
       },
@@ -720,6 +898,10 @@
         "celebrate",
         "encourage"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "「新たな門出ですね」と白い鳥たちと飛び立つ青いキャラ"
       },
@@ -750,6 +932,9 @@
         "calm"
       ],
       "id": "102304526",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "「春ですね」と満開の桜の下で三色団子を持つ青いキャラ"
       },
@@ -779,6 +964,9 @@
         "joy"
       ],
       "id": "102304527",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "「こいの〜ぼ〜り〜♪」と鯉のぼりに紛れる青いキャラ"
       },
@@ -813,6 +1001,9 @@
         "thanks",
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "「母の日」と真っ赤なカーネーションを抱える青いキャラ"
       },
@@ -842,6 +1033,11 @@
         "calm"
       ],
       "id": "102304529",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "「雨ですね」と大きな葉を傘にしてカエルと雨宿りするキャラ"
       },
@@ -876,6 +1072,9 @@
         "celebrate",
         "thanks"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "「父の日」とヒゲとネクタイを着けて笑う青いキャラ"
       },
@@ -908,6 +1107,10 @@
       "id": "102304531",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "「七夕です」と織姫と彦星に扮した二匹のキャラ"
@@ -943,6 +1146,10 @@
         "greeting",
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "「暑中お見舞い申し上げます」とスイカの種を飛ばし合うキャラ"
       },
@@ -973,6 +1180,10 @@
         "excitement"
       ],
       "id": "102304533",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "「海日和ですね」と浮き輪に乗って海へ浮かぶ青いキャラ"
       },
@@ -1003,6 +1214,9 @@
         "excitement"
       ],
       "id": "102304534",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "「夏ですね」と花火を背に祭うちわを振る青いキャラ"
       },
@@ -1033,6 +1247,10 @@
         "joy"
       ],
       "id": "102304535",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "「お盆ですね」と精霊馬のキュウリに乗る青いキャラ"
       },
@@ -1067,6 +1285,10 @@
         "greeting",
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "「残暑お見舞い申し上げます」とホースで水を掛け合うキャラ"
       },
@@ -1100,6 +1322,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "「敬老の日じゃ」と白いヒゲと杖を持つご長寿風の青いキャラ"
       },
@@ -1130,6 +1355,10 @@
         "calm"
       ],
       "id": "102304538",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "「秋ですね」とベレー帽で紅葉の絵を描き焼き芋を食べるキャラ"
       },
@@ -1159,6 +1388,9 @@
         "calm"
       ],
       "id": "102304539",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "「月見日和ですね」とススキとお団子を並べて満月を見上げるキャラ"
       },
@@ -1191,6 +1423,10 @@
       "id": "102304540",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "「Trick or Treat?」とカボチャと吸血鬼に仮装するキャラ"
@@ -1225,6 +1461,11 @@
       "intent": [
         "celebrate",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "「Merry Christmas」とトナカイのソリで空を飛ぶサンタ姿のキャラ"

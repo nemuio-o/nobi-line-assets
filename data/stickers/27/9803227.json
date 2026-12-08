@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、同意・了解・OK・謝罪などのやり取りに使えるユーモア・ノリの良い表現のスタンプセット（全40種）。"
+    },
+    "tone": "playful"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +19,10 @@
         "joy"
       ],
       "id": "256051214",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "花に囲まれてご機嫌に笑う赤ちゃん"
       },
@@ -21,6 +36,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "赤ちゃん",
         "笑顔",
@@ -38,6 +56,10 @@
         "joy"
       ],
       "id": "256051215",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "赤いハートを添えて微笑む赤ちゃん"
       },
@@ -51,6 +73,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "赤ちゃん",
         "ハート",
@@ -68,6 +93,9 @@
         "excitement"
       ],
       "id": "256051216",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "キラキラに囲まれ目を輝かせる赤ちゃん"
       },
@@ -81,6 +109,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "赤ちゃん",
         "キラキラ",
@@ -98,6 +129,9 @@
         "calm"
       ],
       "id": "256051217",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "口をすぼめてとぼける赤ちゃん"
       },
@@ -111,6 +145,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "赤ちゃん",
         "ちゅっ",
@@ -128,6 +165,10 @@
         "joy"
       ],
       "id": "256051218",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "投げキッスを送るツンツン髪の赤ちゃん"
       },
@@ -141,6 +182,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "赤ちゃん",
         "投げキッス",
@@ -156,10 +200,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "256051219",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "両手を上げてOKを伝える赤ちゃん"
@@ -180,7 +228,8 @@
         "了解",
         "バンザイ",
         "元気"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -189,7 +238,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "256051220",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "壁の陰からチラッと覗く赤ちゃん"
       },
@@ -209,7 +262,8 @@
         "覗く",
         "様子見",
         "壁"
-      ]
+      ],
+      "text_ja": "チラッ"
     },
     {
       "description": {
@@ -219,7 +273,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "256051221",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "Yeahと両手を広げてノリノリの赤ちゃん"
       },
@@ -239,7 +297,8 @@
         "ノリノリ",
         "ダンス",
         "喜び"
-      ]
+      ],
+      "text_ja": "Yeah"
     },
     {
       "description": {
@@ -249,6 +308,9 @@
         "anger"
       ],
       "id": "256051222",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ぷんっと鼻息を荒くして怒る赤ちゃん"
       },
@@ -278,6 +340,9 @@
         "joy"
       ],
       "id": "256051223",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "後頭部をかいて照れる赤ちゃん"
       },
@@ -291,6 +356,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "赤ちゃん",
         "照れる",
@@ -306,10 +374,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "256051224",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ぐっと親指を立てて称賛する赤ちゃん"
@@ -330,7 +402,8 @@
         "サムズアップ",
         "いいね",
         "賛成"
-      ]
+      ],
+      "text_ja": "ぐっ"
     },
     {
       "description": {
@@ -339,9 +412,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "256051225",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "半顔で真顔のまま共感する赤ちゃん"
@@ -356,13 +433,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "赤ちゃん",
         "それな",
         "共感",
         "真顔",
         "シュール"
-      ]
+      ],
+      "text_ja": "それな。"
     },
     {
       "description": {
@@ -371,10 +452,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "256051226",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "目を閉じてうんうんと頷く赤ちゃん"
@@ -395,7 +480,8 @@
         "頷く",
         "同意",
         "納得"
-      ]
+      ],
+      "text_ja": "うんうん"
     },
     {
       "description": {
@@ -409,6 +495,9 @@
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "首を横に振っていやいやする赤ちゃん"
@@ -439,7 +528,11 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "256051228",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "よだれを垂らしてぼーっとする赤ちゃん"
       },
@@ -453,13 +546,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "赤ちゃん",
         "よだれ",
         "ぼーっと",
         "脱力",
         "かわいい"
-      ]
+      ],
+      "text_ja": "だー"
     },
     {
       "description": {
@@ -470,6 +567,9 @@
         "tired"
       ],
       "id": "256051229",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "鼻水をすすりながら指をくわえる赤ちゃん"
       },
@@ -483,6 +583,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "赤ちゃん",
         "鼻水",
@@ -500,6 +603,9 @@
         "sadness"
       ],
       "id": "256051230",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "黒いもやもやを浮かべて悩む赤ちゃん"
       },
@@ -528,7 +634,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "256051231",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ハイハイしながらじりじり近づく赤ちゃん"
       },
@@ -542,13 +652,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "赤ちゃん",
         "ハイハイ",
         "じりじり",
         "近づく",
         "かわいい"
-      ]
+      ],
+      "text_ja": "じり…"
     },
     {
       "description": {
@@ -559,6 +673,9 @@
         "calm"
       ],
       "id": "256051232",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "仰向けで自分の足を掴んで遊ぶ赤ちゃん"
       },
@@ -572,6 +689,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "赤ちゃん",
         "ゴロゴロ",
@@ -587,7 +707,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "256051233",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "無言でじーっと見つめ続ける赤ちゃん"
       },
@@ -607,7 +731,8 @@
         "無言",
         "観察",
         "凝視"
-      ]
+      ],
+      "text_ja": "じ〜〜〜"
     },
     {
       "description": {
@@ -618,6 +743,9 @@
         "sadness"
       ],
       "id": "256051234",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "涙目で両手を握りしめて怖がる赤ちゃん"
       },
@@ -647,6 +775,9 @@
         "sadness"
       ],
       "id": "256051235",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "両手を広げて大声で泣き叫ぶ赤ちゃん"
       },
@@ -678,6 +809,9 @@
       "id": "256051236",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "はてなマークを浮かべて首を傾げる赤ちゃん"
@@ -712,6 +846,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "大の字になってすやすや眠る赤ちゃん"
       },
@@ -741,9 +878,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "256051238",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "うつ伏せで笑顔を見せて感謝する赤ちゃん"
@@ -758,13 +900,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "赤ちゃん",
         "ありがとう",
         "Thank you",
         "感謝",
         "ハート"
-      ]
+      ],
+      "text_ja": "Thank you"
     },
     {
       "description": {
@@ -774,10 +920,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "256051239",
       "intent": [
         "thanks",
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "お座りしてペコリとお辞儀する赤ちゃん"
@@ -792,13 +942,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "赤ちゃん",
         "ペコリ",
         "お辞儀",
         "挨拶",
         "かわいい"
-      ]
+      ],
+      "text_ja": "ペコリ"
     },
     {
       "description": {
@@ -807,9 +962,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "256051240",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "困り顔でゴメンネと謝る赤ちゃん"
@@ -824,13 +983,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "赤ちゃん",
         "ごめんね",
         "謝罪",
         "困り顔",
         "かわいい"
-      ]
+      ],
+      "text_ja": "ゴメンネ。"
     },
     {
       "description": {
@@ -840,7 +1004,11 @@
         "fear",
         "surprise"
       ],
+      "has_text": true,
       "id": "256051241",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "冷や汗をかいてぎくりとする赤ちゃん"
       },
@@ -860,7 +1028,8 @@
         "冷や汗",
         "焦る",
         "バレた"
-      ]
+      ],
+      "text_ja": "ぎくり"
     },
     {
       "description": {
@@ -870,7 +1039,11 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "256051242",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ポカーンと口を開けて呆然とする赤ちゃん"
       },
@@ -890,7 +1063,8 @@
         "呆然",
         "驚き",
         "脱力"
-      ]
+      ],
+      "text_ja": "ポカーン"
     },
     {
       "description": {
@@ -900,7 +1074,11 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "256051243",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "背中を向けて寝返りを打ち沈黙する赤ちゃん"
       },
@@ -920,7 +1098,8 @@
         "無言",
         "すねる",
         "寝返り"
-      ]
+      ],
+      "text_ja": "…。"
     },
     {
       "description": {
@@ -929,9 +1108,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "256051244",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "片手を振ってまたねと別れる赤ちゃん"
@@ -952,7 +1136,8 @@
         "バイバイ",
         "手を振る",
         "ハート"
-      ]
+      ],
+      "text_ja": "またね"
     },
     {
       "description": {
@@ -962,9 +1147,13 @@
         "calm",
         "fear"
       ],
+      "has_text": true,
       "id": "256051245",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ハイハイしながら待機を頼む赤ちゃん"
@@ -985,7 +1174,8 @@
         "ハイハイ",
         "急ぐ",
         "お願い"
-      ]
+      ],
+      "text_ja": "ちょっと待ってネ"
     },
     {
       "description": {
@@ -996,6 +1186,9 @@
         "excitement"
       ],
       "id": "256051246",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ピンクのガラガラを振って喜ぶ赤ちゃん"
       },
@@ -1009,6 +1202,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "赤ちゃん",
         "ガラガラ",
@@ -1025,9 +1221,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "256051247",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "クラッカーと紙吹雪でお祝いする赤ちゃん"
@@ -1048,7 +1249,8 @@
         "お祝い",
         "クラッカー",
         "誕生日"
-      ]
+      ],
+      "text_ja": "おめでとう！"
     },
     {
       "description": {
@@ -1058,9 +1260,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "256051248",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "温かい緑茶を添えて労う赤ちゃん"
@@ -1075,13 +1282,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "赤ちゃん",
         "お疲れ様",
         "お茶",
         "労い",
         "笑顔"
-      ]
+      ],
+      "text_ja": "おつかれさま"
     },
     {
       "description": {
@@ -1090,7 +1301,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "256051249",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "目を閉じてケラケラ笑う赤ちゃん"
       },
@@ -1110,7 +1325,8 @@
         "爆笑",
         "楽しい",
         "笑顔"
-      ]
+      ],
+      "text_ja": "笑"
     },
     {
       "description": {
@@ -1120,7 +1336,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "256051250",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "両目をハートにしてときめく赤ちゃん"
       },
@@ -1140,7 +1361,8 @@
         "ハート目",
         "ときめき",
         "大好き"
-      ]
+      ],
+      "text_ja": "きゅーん"
     },
     {
       "description": {
@@ -1150,9 +1372,14 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "256051251",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "うさぎのぬいぐるみをなでなでする赤ちゃん"
@@ -1173,7 +1400,8 @@
         "うさぎ",
         "慰め",
         "優しい"
-      ]
+      ],
+      "text_ja": "なでなで"
     },
     {
       "description": {
@@ -1182,7 +1410,11 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "256051252",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "目をバッテンにして息切れする赤ちゃん"
       },
@@ -1202,7 +1434,8 @@
         "息切れ",
         "疲れた",
         "限界"
-      ]
+      ],
+      "text_ja": "ハァハァ"
     },
     {
       "description": {
@@ -1212,7 +1445,13 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "256051253",
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "赤い一輪の花をサッと差し出す赤ちゃん"
       },
@@ -1232,7 +1471,8 @@
         "プレゼント",
         "差し出す",
         "キメ顔"
-      ]
+      ],
+      "text_ja": "サッ"
     }
   ],
   "license": "CC0-1.0",

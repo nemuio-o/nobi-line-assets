@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "partner"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、お願い・あいさつ・同意などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,10 +19,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "220457110",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "「了解」と赤い唇で微笑む茶髪の女性イラスト"
@@ -33,7 +49,8 @@
         "茶髪",
         "ハート",
         "おしゃれ"
-      ]
+      ],
+      "text_ja": "了解"
     },
     {
       "description": {
@@ -42,7 +59,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "220457111",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「嬉しい〜」と微笑む緑髪の女性イラスト"
       },
@@ -62,7 +83,8 @@
         "緑髪",
         "アート",
         "笑顔"
-      ]
+      ],
+      "text_ja": "嬉しい〜"
     },
     {
       "description": {
@@ -75,6 +97,10 @@
       "id": "220457112",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "ワイングラスを添えて「一緒にのみましょ〜」と誘う女性イラスト"
@@ -89,6 +115,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "女性",
         "ワイン",
@@ -105,7 +134,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "220457113",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「うふふあははは」と目を細めて笑うモノクロの女性イラスト"
       },
@@ -119,13 +152,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "女性",
         "笑い",
         "うふふ",
         "モノクロ",
         "アート"
-      ]
+      ],
+      "text_ja": "うふふあははは"
     },
     {
       "description": {
@@ -138,6 +175,10 @@
       "id": "220457114",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "目を伏せて「失礼しました」と丁寧に詫びる女性イラスト"
@@ -152,6 +193,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "女性",
         "失礼しました",
@@ -169,9 +214,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "220457115",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "緑のアイシャドウで「どうぞよろしくね」と挨拶する女性イラスト"
@@ -192,7 +241,8 @@
         "挨拶",
         "メイク",
         "アート"
-      ]
+      ],
+      "text_ja": "どうぞよろしくね"
     },
     {
       "description": {
@@ -202,10 +252,16 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "220457116",
       "intent": [
         "request",
         "question"
+      ],
+      "motif": [
+        "human",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "赤髪の女性が「飲みましょ！いかが？」と誘うイラスト"
@@ -227,7 +283,8 @@
         "お酒",
         "誘い",
         "ハート"
-      ]
+      ],
+      "text_ja": "飲みましょ！いかが？"
     },
     {
       "description": {
@@ -236,9 +293,14 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "220457117",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "黒髪の女性が「ごめんなさい」と伏し目がちに謝るイラスト"
@@ -259,7 +321,8 @@
         "謝罪",
         "黒髪",
         "アート"
-      ]
+      ],
+      "text_ja": "ごめんなさい"
     },
     {
       "description": {
@@ -272,6 +335,9 @@
       "id": "220457118",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "茶髪ボブの女性が「お願いします」と微笑むイラスト"
@@ -286,6 +352,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "女性",
         "お願いします",
@@ -307,6 +377,9 @@
         "greeting",
         "thanks"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "繊細な白線画の女性が「お疲れ様です」と労うイラスト"
       },
@@ -320,6 +393,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "女性",
         "お疲れ様です",
@@ -336,9 +413,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "220457120",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "片目のクローズアップで「どこにする？」と尋ねる女性イラスト"
@@ -353,13 +434,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女性",
         "どこにする",
         "質問",
         "相談",
         "アート"
-      ]
+      ],
+      "text_ja": "どこにする？"
     },
     {
       "description": {
@@ -369,9 +454,13 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "220457121",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "青いアイシャドウで目を閉じ「ありがとうございます」と感謝する女性"
@@ -386,13 +475,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "女性",
         "ありがとうございます",
         "感謝",
         "お礼",
         "アート"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -406,6 +499,9 @@
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "黒髪の横顔で「いいんじゃな〜い」と肯定する女性イラスト"
@@ -437,6 +533,9 @@
         "excitement"
       ],
       "id": "220457123",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "紫のアイシャドウの女性が「ステキ！ステキ」と褒めるイラスト"
       },
@@ -450,6 +549,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "女性",
         "ステキ",
@@ -471,6 +573,9 @@
         "greeting",
         "thanks"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "黄と青のメッシュが入った黒髪女性の「お疲れさまです」イラスト"
       },
@@ -484,6 +589,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "女性",
         "お疲れさまです",
@@ -501,6 +609,10 @@
         "joy"
       ],
       "id": "220457125",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "カールした黒髪とハートの「すご〜い」女性イラスト"
       },
@@ -514,6 +626,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女性",
         "すごい",
@@ -531,6 +646,9 @@
         "joy"
       ],
       "id": "220457126",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "真っ赤な髪の女性が「大好き！」と伝えるイラスト"
       },
@@ -563,6 +681,9 @@
       "id": "220457127",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "黒髪ショートの女性が「頑張って！」と励ますイラスト"
@@ -597,6 +718,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "巻き髪の女性がハート付きで「ハッピーバースディ」と祝うイラスト"
       },
@@ -625,9 +750,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "220457129",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "長い巻き髪の女性が「ごはんたべよ！」と誘うイラスト"
@@ -642,13 +772,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女性",
         "ごはんたべよ",
         "食事",
         "誘い",
         "アート"
-      ]
+      ],
+      "text_ja": "ごはんたべよ！"
     },
     {
       "description": {
@@ -658,7 +792,11 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "220457130",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "黄色い縁取りの黒髪女性が「しあわせ！」と微笑むイラスト"
       },
@@ -678,7 +816,8 @@
         "幸福",
         "黒髪",
         "アート"
-      ]
+      ],
+      "text_ja": "しあわせ！"
     },
     {
       "description": {
@@ -688,7 +827,11 @@
         "excitement",
         "surprise"
       ],
+      "has_text": true,
       "id": "220457131",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "目を輝かせた女性が「きゃあ〜」と歓声を上げるイラスト"
       },
@@ -708,7 +851,8 @@
         "喜び",
         "驚き",
         "アート"
-      ]
+      ],
+      "text_ja": "きゃあ〜"
     },
     {
       "description": {
@@ -718,10 +862,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "220457132",
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ウェーブヘアの女性が「は〜い」と返事するイラスト"
@@ -736,13 +884,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "女性",
         "はーい",
         "返事",
         "ウェーブヘア",
         "アート"
-      ]
+      ],
+      "text_ja": "は〜い"
     },
     {
       "description": {
@@ -753,6 +905,9 @@
         "excitement"
       ],
       "id": "220457133",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "青いアイラインの瞳を強調した「凄い！」イラスト"
       },
@@ -788,6 +943,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ウインクする口元のほくろが印象的な「o.k.」イラスト"
       },
@@ -801,6 +959,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "minimal"
+      ],
       "tags": [
         "女性",
         "OK",
@@ -817,7 +979,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "220457135",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "カラフルな多重線画の女性が「楽しみ！」と待つイラスト"
       },
@@ -831,13 +998,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal",
+        "pop"
+      ],
       "tags": [
         "女性",
         "楽しみ",
         "カラフル",
         "線画",
         "アート"
-      ]
+      ],
+      "text_ja": "楽しみ！"
     },
     {
       "description": {
@@ -846,7 +1018,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "220457136",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "上品な線画の女性が「ウフフうふふ」と微笑むイラスト"
       },
@@ -860,13 +1036,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "女性",
         "ウフフ",
         "微笑み",
         "笑い",
         "アート"
-      ]
+      ],
+      "text_ja": "ウフフうふふ"
     },
     {
       "description": {
@@ -879,6 +1059,9 @@
       "id": "220457137",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "丸い黒髪の輪郭から目を丸くして「ほんと？」と聞く女性イラスト"
@@ -909,7 +1092,12 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "220457138",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "目を閉じた横顔にハート付きの「好き」を添えた女性イラスト"
       },
@@ -929,7 +1117,8 @@
         "ハート",
         "横顔",
         "愛情"
-      ]
+      ],
+      "text_ja": "好き"
     },
     {
       "description": {
@@ -939,9 +1128,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "220457139",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "ハート型の髪輪郭の女性が「いいねいいね」と賛同するイラスト"
@@ -956,13 +1150,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女性",
         "いいね",
         "ハート",
         "賛成",
         "アート"
-      ]
+      ],
+      "text_ja": "いいねいいね"
     },
     {
       "description": {
@@ -975,6 +1173,9 @@
       "id": "220457140",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "おかっぱ風の黒髪女性が目を閉じて「おやすみなさい」と言うイラスト"
@@ -1009,6 +1210,11 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "赤ワイングラスと目を閉じた女性の「飲みにいきましょ」イラスト"
       },
@@ -1042,6 +1248,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ぱっつん前髪の女性が明るく「おはようおはよう」と挨拶するイラスト"
       },
@@ -1055,6 +1264,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女性",
         "おはよう",
@@ -1071,9 +1283,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "220457143",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "巻き髪線画の女性が「頑張って！」とエールを送るイラスト"
@@ -1088,13 +1305,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "minimal"
+      ],
       "tags": [
         "女性",
         "頑張って",
         "応援",
         "線画",
         "巻き髪"
-      ]
+      ],
+      "text_ja": "頑張って！"
     },
     {
       "description": {
@@ -1106,6 +1328,9 @@
       "id": "220457144",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "黒髪ボブの女性が上品に「おめでとう」と祝うイラスト"
@@ -1136,7 +1361,11 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "220457145",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "目を閉じて投げキッス風の口元で「最高！」と喜ぶ女性イラスト"
       },
@@ -1150,13 +1379,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女性",
         "最高",
         "喜び",
         "リップ",
         "アート"
-      ]
+      ],
+      "text_ja": "最高！"
     },
     {
       "description": {
@@ -1165,9 +1398,14 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "220457146",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "線画のストレートヘア女性が赤いハート付きで「ごめんなさい」と謝るイラスト"
@@ -1182,13 +1420,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "女性",
         "ごめんなさい",
         "謝罪",
         "ハート",
         "線画"
-      ]
+      ],
+      "text_ja": "ごめんなさい"
     },
     {
       "description": {
@@ -1199,6 +1441,9 @@
         "excitement"
       ],
       "id": "220457147",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「ルンるんルン」と軽やかに微笑む黒髪女性のイラスト"
       },
@@ -1228,10 +1473,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "220457148",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "流れる線画の女性が「よろしくネ」と挨拶するイラスト"
@@ -1246,13 +1495,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "女性",
         "よろしくネ",
         "挨拶",
         "線画",
         "アート"
-      ]
+      ],
+      "text_ja": "よろしくネ"
     },
     {
       "description": {
@@ -1262,9 +1515,13 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "220457149",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "青いアイシャドウの女性が「おめでとう！ございます」と祝うイラスト"
@@ -1279,13 +1536,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "女性",
         "おめでとうございます",
         "お祝い",
         "線画",
         "丁寧"
-      ]
+      ],
+      "text_ja": "おめでとう！ございます"
     }
   ],
   "license": "CC0-1.0",

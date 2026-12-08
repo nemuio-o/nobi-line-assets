@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、別れ・おやすみ・同意・了解・OKなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +18,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "944126145",
       "intent": [
         "ok",
@@ -26,6 +37,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お嬢様",
         "縦ロール",
@@ -33,7 +47,8 @@
         "了解",
         "制服",
         "学園"
-      ]
+      ],
+      "text_ja": "承知いたしましたわ"
     },
     {
       "description": {
@@ -43,6 +58,7 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "944126146",
       "intent": [
         "thanks"
@@ -60,13 +76,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お嬢様",
         "感謝",
         "お礼",
         "お辞儀",
         "制服"
-      ]
+      ],
+      "text_ja": "感謝いたしますわ"
     },
     {
       "description": {
@@ -75,6 +95,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "944126147",
       "intent": [
         "ok",
@@ -99,7 +120,8 @@
         "手帳",
         "チェック",
         "制服"
-      ]
+      ],
+      "text_ja": "確認いたしますわ"
     },
     {
       "description": {
@@ -108,9 +130,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "944126148",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "人差し指を立てて少々お待ちなさいな"
@@ -131,7 +157,8 @@
         "待機",
         "お願い",
         "制服"
-      ]
+      ],
+      "text_ja": "少々お待ちなさいな"
     },
     {
       "description": {
@@ -141,6 +168,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "944126149",
       "intent": [
         "ok",
@@ -165,7 +193,8 @@
         "敬礼",
         "報告",
         "制服"
-      ]
+      ],
+      "text_ja": "完了いたしましたわ"
     },
     {
       "description": {
@@ -175,6 +204,7 @@
         "anger",
         "calm"
       ],
+      "has_text": true,
       "id": "944126150",
       "intent": [
         "refuse",
@@ -199,7 +229,8 @@
         "お断り",
         "拒否",
         "学校"
-      ]
+      ],
+      "text_ja": "居残りはお断りしますわ!"
     },
     {
       "description": {
@@ -208,6 +239,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "944126151",
       "intent": [
         "greeting"
@@ -231,7 +263,8 @@
         "挨拶",
         "朝",
         "制服"
-      ]
+      ],
+      "text_ja": "おはようございますわ"
     },
     {
       "description": {
@@ -241,6 +274,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "944126152",
       "intent": [
         "farewell"
@@ -264,7 +298,8 @@
         "学校",
         "通学",
         "鞄"
-      ]
+      ],
+      "text_ja": "登校いたしますわ"
     },
     {
       "description": {
@@ -274,6 +309,7 @@
         "calm",
         "excitement"
       ],
+      "has_text": true,
       "id": "944126153",
       "name": {
         "ja": "腰に手を当てて遅刻はいたしませんわ"
@@ -294,7 +330,8 @@
         "自信",
         "学校",
         "時間厳守"
-      ]
+      ],
+      "text_ja": "遅刻はいたしませんわ"
     },
     {
       "description": {
@@ -303,6 +340,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "944126154",
       "name": {
         "ja": "教科書を開いて授業をはじめますわ"
@@ -323,7 +361,8 @@
         "教科書",
         "勉強",
         "学園"
-      ]
+      ],
+      "text_ja": "授業をはじめますわ"
     },
     {
       "description": {
@@ -332,9 +371,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "944126155",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "口元に指を当てて静かになさいな"
@@ -355,7 +398,8 @@
         "シーッ",
         "注意",
         "学園"
-      ]
+      ],
+      "text_ja": "静かになさいな"
     },
     {
       "description": {
@@ -365,6 +409,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "944126156",
       "name": {
         "ja": "開いたノートを見せるノートは完璧ですわ"
@@ -385,7 +430,8 @@
         "完璧",
         "勉強",
         "授業"
-      ]
+      ],
+      "text_ja": "ノートは完璧ですわ"
     },
     {
       "description": {
@@ -395,6 +441,7 @@
         "calm",
         "excitement"
       ],
+      "has_text": true,
       "id": "944126157",
       "intent": [
         "question"
@@ -418,7 +465,8 @@
         "挙手",
         "授業",
         "学園"
-      ]
+      ],
+      "text_ja": "質問がございますわ"
     },
     {
       "description": {
@@ -427,6 +475,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "944126158",
       "intent": [
         "agree",
@@ -451,7 +500,8 @@
         "了解",
         "納得",
         "笑顔"
-      ]
+      ],
+      "text_ja": "わかりましたわ!"
     },
     {
       "description": {
@@ -461,6 +511,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "944126159",
       "name": {
         "ja": "腕組みして試験は余裕ですわ"
@@ -482,7 +533,8 @@
         "余裕",
         "自信",
         "勉強"
-      ]
+      ],
+      "text_ja": "試験は余裕ですわ"
     },
     {
       "description": {
@@ -492,6 +544,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "944126160",
       "intent": [
         "encourage"
@@ -515,7 +568,8 @@
         "やる気",
         "気合",
         "ガッツポーズ"
-      ]
+      ],
+      "text_ja": "全力で臨みますわ"
     },
     {
       "description": {
@@ -525,7 +579,11 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "944126161",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "本を手に予習は済んでおりますわ"
       },
@@ -545,7 +603,8 @@
         "勉強",
         "読書",
         "優等生"
-      ]
+      ],
+      "text_ja": "予習は済んでおりますわ"
     },
     {
       "description": {
@@ -555,6 +614,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "944126162",
       "name": {
         "ja": "ノートを開いて復習も完璧ですわ"
@@ -575,7 +635,8 @@
         "勉強",
         "完璧",
         "ノート"
-      ]
+      ],
+      "text_ja": "復習も完璧ですわ"
     },
     {
       "description": {
@@ -584,7 +645,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "944126163",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "本を抱えて図書室へ参りますわ"
       },
@@ -604,7 +669,8 @@
         "本",
         "読書",
         "学校"
-      ]
+      ],
+      "text_ja": "図書室へ参りますわ"
     },
     {
       "description": {
@@ -614,9 +680,13 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "944126164",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "一冊の本を持って本をお借りしますわ"
@@ -637,7 +707,8 @@
         "借りる",
         "図書室",
         "読書"
-      ]
+      ],
+      "text_ja": "本をお借りしますわ"
     },
     {
       "description": {
@@ -647,6 +718,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "944126165",
       "name": {
         "ja": "プリントを差し出す宿題は提出しますわ"
@@ -667,7 +739,8 @@
         "提出",
         "プリント",
         "学校"
-      ]
+      ],
+      "text_ja": "宿題は提出しますわ"
     },
     {
       "description": {
@@ -677,6 +750,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "944126166",
       "name": {
         "ja": "鞄を抱えて忘れ物はございませんわ"
@@ -697,7 +771,8 @@
         "確認",
         "鞄",
         "学校"
-      ]
+      ],
+      "text_ja": "忘れ物はございませんわ"
     },
     {
       "description": {
@@ -707,6 +782,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "944126167",
       "name": {
         "ja": "飾りを持って文化祭の準備ですわ"
@@ -721,13 +797,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "お嬢様",
         "文化祭",
         "準備",
         "飾り付け",
         "学園祭"
-      ]
+      ],
+      "text_ja": "文化祭の準備ですわ"
     },
     {
       "description": {
@@ -737,6 +817,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "944126168",
       "intent": [
         "encourage",
@@ -761,7 +842,8 @@
         "協力",
         "団結",
         "学園"
-      ]
+      ],
+      "text_ja": "クラスで協力しますわ"
     },
     {
       "description": {
@@ -771,6 +853,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "944126169",
       "intent": [
         "ok",
@@ -795,7 +878,8 @@
         "任せて",
         "仕事",
         "学校"
-      ]
+      ],
+      "text_ja": "係の仕事は任せてですわ"
     },
     {
       "description": {
@@ -805,7 +889,11 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "944126170",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "ティーカップで放課後はお茶会ですわ"
       },
@@ -825,7 +913,8 @@
         "お茶会",
         "紅茶",
         "誘い"
-      ]
+      ],
+      "text_ja": "放課後はお茶会ですわ"
     },
     {
       "description": {
@@ -834,6 +923,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "944126171",
       "intent": [
         "request",
@@ -858,7 +948,8 @@
         "帰り道",
         "誘い",
         "放課後"
-      ]
+      ],
+      "text_ja": "一緒に帰りましょうですわ"
     },
     {
       "description": {
@@ -867,6 +958,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "944126172",
       "intent": [
         "farewell"
@@ -890,7 +982,8 @@
         "明日",
         "笑顔",
         "学校"
-      ]
+      ],
+      "text_ja": "明日も登校しますわ"
     },
     {
       "description": {
@@ -900,6 +993,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "944126173",
       "intent": [
         "celebrate"
@@ -923,7 +1017,8 @@
         "テスト",
         "結果",
         "満足"
-      ]
+      ],
+      "text_ja": "成績は上々ですわ"
     },
     {
       "description": {
@@ -933,9 +1028,13 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "944126174",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "深く頭を下げる先生にご挨拶ですわ"
@@ -950,13 +1049,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お嬢様",
         "先生",
         "挨拶",
         "お辞儀",
         "礼儀"
-      ]
+      ],
+      "text_ja": "先生にご挨拶ですわ"
     },
     {
       "description": {
@@ -966,6 +1069,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "944126175",
       "intent": [
         "ok",
@@ -990,7 +1094,8 @@
         "プレゼン",
         "任せて",
         "自信"
-      ]
+      ],
+      "text_ja": "発表はお任せなさいな"
     },
     {
       "description": {
@@ -1000,6 +1105,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "944126176",
       "intent": [
         "encourage"
@@ -1023,7 +1129,8 @@
         "エール",
         "バンザイ",
         "励まし"
-      ]
+      ],
+      "text_ja": "応援いたしますわ"
     },
     {
       "description": {
@@ -1033,6 +1140,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "944126177",
       "intent": [
         "agree"
@@ -1056,7 +1164,8 @@
         "協力",
         "優しい",
         "学園"
-      ]
+      ],
+      "text_ja": "お手伝いしますわ"
     },
     {
       "description": {
@@ -1066,6 +1175,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "944126178",
       "name": {
         "ja": "伸びをして休み時間ですわ"
@@ -1086,7 +1196,8 @@
         "休憩",
         "リラックス",
         "学校"
-      ]
+      ],
+      "text_ja": "休み時間ですわ"
     },
     {
       "description": {
@@ -1096,7 +1207,11 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "944126179",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "弁当箱を抱えてお昼は優雅にですわ"
       },
@@ -1116,7 +1231,8 @@
         "お弁当",
         "ランチ",
         "優雅"
-      ]
+      ],
+      "text_ja": "お昼は優雅にですわ"
     },
     {
       "description": {
@@ -1126,6 +1242,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "944126180",
       "name": {
         "ja": "ほうきを持って掃除も完璧ですわ"
@@ -1146,7 +1263,8 @@
         "ほうき",
         "当番",
         "学校"
-      ]
+      ],
+      "text_ja": "掃除も完璧ですわ"
     },
     {
       "description": {
@@ -1156,6 +1274,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "944126181",
       "intent": [
         "farewell"
@@ -1179,7 +1298,8 @@
         "下校",
         "挨拶",
         "別れ"
-      ]
+      ],
+      "text_ja": "気をつけて帰りますわ"
     },
     {
       "description": {
@@ -1189,6 +1309,7 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "944126182",
       "intent": [
         "thanks",
@@ -1213,7 +1334,8 @@
         "感想",
         "笑顔",
         "満足"
-      ]
+      ],
+      "text_ja": "今日も楽しかったですわ"
     },
     {
       "description": {
@@ -1223,6 +1345,7 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "944126183",
       "intent": [
         "comfort",
@@ -1241,13 +1364,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お嬢様",
         "お疲れさま",
         "労い",
         "挨拶",
         "お辞儀"
-      ]
+      ],
+      "text_ja": "お疲れさまですわ"
     },
     {
       "description": {
@@ -1256,6 +1383,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "944126184",
       "intent": [
         "farewell"
@@ -1279,7 +1407,8 @@
         "バイバイ",
         "別れ",
         "挨拶"
-      ]
+      ],
+      "text_ja": "また明日ですわね"
     }
   ],
   "license": "CC0-1.0",

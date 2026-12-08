@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・了解・OK・お祝いなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +20,11 @@
       "id": "198263646",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "おはよ〜 音符布団から起きる白うさぎ"
@@ -49,6 +64,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "おはようございます グランドピアノと白うさぎ"
       },
@@ -68,6 +87,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おはようございます",
         "白うさぎ",
@@ -86,6 +108,9 @@
       "id": "198263648",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "おつかれ〜 ピアノ椅子で振り返る白うさぎ"
@@ -125,6 +150,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おつかれさまです♪ ピアノと白うさぎ"
       },
@@ -144,6 +172,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おつかれさまです",
         "白うさぎ",
@@ -162,6 +193,9 @@
       "id": "198263650",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "どぉも〜 椅子に座る白うさぎ"
@@ -201,6 +235,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "こんにちは 鍵盤の後ろの白うさぎ"
       },
@@ -235,9 +273,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "198263652",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "よろしく カラフル丸と白うさぎ"
@@ -258,13 +300,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "よろしく",
         "白うさぎ",
         "ピアノ",
         "挨拶",
         "音楽"
-      ]
+      ],
+      "text_ja": "よ"
     },
     {
       "description": {
@@ -276,6 +322,9 @@
       "id": "198263653",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "よろしくお願いします グランドピアノと白うさぎ"
@@ -296,6 +345,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "よろしくお願いします",
         "白うさぎ",
@@ -311,9 +363,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "198263654",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "OK ピンク文字ピアノと白うさぎ"
@@ -334,13 +390,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "OK",
         "白うさぎ",
         "ピアノ",
         "了解",
         "音楽"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -352,6 +412,9 @@
       "id": "198263655",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "はーい グランドピアノで手を挙げる白うさぎ"
@@ -391,6 +454,9 @@
       "intent": [
         "ok"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぐ〜ぅ 親指を立てる白うさぎ"
       },
@@ -425,9 +491,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "198263657",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "だね〜 ピアノにもたれる白うさぎ"
@@ -454,7 +524,8 @@
         "同意",
         "白うさぎ",
         "ピアノ"
-      ]
+      ],
+      "text_ja": "だね〜"
     },
     {
       "description": {
@@ -463,9 +534,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "198263658",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "了解 白うさぎと茶クマ"
@@ -492,7 +567,8 @@
         "クマ",
         "ピアノ",
         "連弾"
-      ]
+      ],
+      "text_ja": "了"
     },
     {
       "description": {
@@ -504,6 +580,9 @@
       "id": "198263659",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "了解です 椅子に座る白うさぎ"
@@ -524,6 +603,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "了解です",
         "白うさぎ",
@@ -539,9 +621,14 @@
       "emotion": [
         "gratitude"
       ],
+      "has_text": true,
       "id": "198263660",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ありがとう♪ 鍵盤を弾く白うさぎ"
@@ -568,7 +655,8 @@
         "ピアノ",
         "感謝",
         "音符"
-      ]
+      ],
+      "text_ja": "ありがとう♪"
     },
     {
       "description": {
@@ -577,9 +665,13 @@
       "emotion": [
         "gratitude"
       ],
+      "has_text": true,
       "id": "198263661",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ありがとうございます♪ ピアノを弾く白うさぎ"
@@ -600,13 +692,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ありがとうございます",
         "白うさぎ",
         "ピアノ",
         "感謝",
         "敬語"
-      ]
+      ],
+      "text_ja": "ありがとうございます♪"
     },
     {
       "description": {
@@ -618,6 +715,10 @@
       "id": "198263662",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "ハッピバースデ〜♪トゥーユー ケーキピアノ白うさぎ"
@@ -657,6 +758,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おめでとう くす玉を割る白うさぎ"
       },
@@ -692,6 +796,9 @@
         "gratitude"
       ],
       "id": "198263664",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "かんげき！！ 鍵盤の前で泣く白うさぎ"
       },
@@ -727,6 +834,10 @@
         "love"
       ],
       "id": "198263665",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "うるうる キラキラ目の白うさぎ"
       },
@@ -746,6 +857,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "うるうる",
         "キラキラ目",
@@ -764,6 +878,9 @@
       "id": "198263666",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "がんばってね！！ ピアノの白うさぎとクマ"
@@ -803,6 +920,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "がんばろ〜！！ 肩を組むクマと白うさぎ"
       },
@@ -841,6 +961,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "いえい！！ 飛び跳ねる白うさぎとクマ"
       },
@@ -875,7 +998,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": false,
       "id": "198263669",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "音符に乗って踊る白うさぎとクマ"
       },
@@ -910,7 +1038,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "198263670",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "笑 椅子に座って爆笑する白うさぎ"
       },
@@ -936,7 +1068,8 @@
         "白うさぎ",
         "ピアノ",
         "楽しい"
-      ]
+      ],
+      "text_ja": "笑"
     },
     {
       "description": {
@@ -945,7 +1078,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "198263671",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "うふ♥ 音符の中で笑う白うさぎ"
       },
@@ -971,7 +1109,8 @@
         "音符",
         "ピアノ",
         "白うさぎ"
-      ]
+      ],
+      "text_ja": "うふ♥"
     },
     {
       "description": {
@@ -981,6 +1120,9 @@
         "joy"
       ],
       "id": "198263672",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "てへっ 舌を出して照れる白うさぎ"
       },
@@ -1015,7 +1157,12 @@
       "emotion": [
         "love"
       ],
+      "has_text": false,
       "id": "198263673",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ピンクのハートを浮かべて鍵盤を愛でる白うさぎ"
       },
@@ -1035,6 +1182,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハート",
         "うっとり",
@@ -1051,6 +1201,9 @@
         "excitement"
       ],
       "id": "198263674",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "キリッ 真剣にピアノを弾く白うさぎ"
       },
@@ -1070,6 +1223,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "キリッ",
         "演奏",
@@ -1086,6 +1242,9 @@
         "surprise"
       ],
       "id": "198263675",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "！！ 冷や汗をかいて驚く白うさぎ"
       },
@@ -1124,6 +1283,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "？ 鍵盤の前で首をかしげる白うさぎ"
       },
@@ -1158,7 +1320,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": false,
       "id": "198263677",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "Vサインを決める白うさぎとクマ"
       },
@@ -1193,7 +1359,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": false,
       "id": "198263678",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "鍵盤の前で青い涙を流して泣く白うさぎ"
       },
@@ -1229,6 +1399,9 @@
         "surprise"
       ],
       "id": "198263679",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "がーん ショックを受ける白うさぎ"
       },
@@ -1264,6 +1437,10 @@
         "tired"
       ],
       "id": "198263680",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ちーん 枯葉が舞う鍵盤と白うさぎ"
       },
@@ -1298,7 +1475,11 @@
       "emotion": [
         "fear"
       ],
+      "has_text": false,
       "id": "198263681",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "鍵盤の前で滝汗をかいて固まる白うさぎ"
       },
@@ -1318,6 +1499,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "冷や汗",
         "焦り",
@@ -1333,9 +1517,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "198263682",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "SORRY… ピアノから謝る白うさぎ"
@@ -1362,7 +1550,8 @@
         "謝罪",
         "ピアノ",
         "白うさぎ"
-      ]
+      ],
+      "text_ja": "SORRY…"
     },
     {
       "description": {
@@ -1374,6 +1563,9 @@
       "id": "198263683",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ごめんなさい 汗を垂らして謝る白うさぎ"
@@ -1394,6 +1586,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ごめんなさい",
         "謝罪",
@@ -1410,6 +1605,9 @@
         "tired"
       ],
       "id": "198263684",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "つかれた… 椅子に座り込む白うさぎ"
       },
@@ -1448,6 +1646,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "おやすみなさい 音符布団で眠る白うさぎ"
       },
@@ -1467,6 +1669,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おやすみなさい",
         "睡眠",

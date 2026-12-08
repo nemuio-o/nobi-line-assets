@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、慰め・気遣い・あいさつ・了解・OKなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -7,9 +17,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "181982598",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "並んで朝の挨拶をするマスクマン2人"
@@ -24,13 +39,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "マスクマン",
         "おはよう",
         "挨拶",
         "敬語",
         "かわいい"
-      ]
+      ],
+      "text_ja": "おはようございます"
     },
     {
       "description": {
@@ -40,10 +60,15 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "181982599",
       "intent": [
         "greeting",
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "星の隣で労う赤いマスクマン"
@@ -58,13 +83,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "マスクマン",
         "お疲れ様",
         "労い",
         "星",
         "敬語"
-      ]
+      ],
+      "text_ja": "おつかれさまです"
     },
     {
       "description": {
@@ -74,9 +103,15 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "181982600",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
       ],
       "name": {
         "ja": "寄り添って深く労うマスクマン2人"
@@ -91,13 +126,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "マスクマン",
         "お疲れ様でした",
         "労い",
         "敬語",
         "優しい"
-      ]
+      ],
+      "text_ja": "本当にお疲れ様でした"
     },
     {
       "description": {
@@ -107,7 +146,12 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "181982601",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "嬉し泣きで涙を流すマスクマン2人"
       },
@@ -127,7 +171,8 @@
         "感動",
         "涙",
         "喜び"
-      ]
+      ],
+      "text_ja": "うれしすぎて涙がでました"
     },
     {
       "description": {
@@ -137,10 +182,14 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "181982602",
       "intent": [
         "apology",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "恐縮しながら前置きする黄色マスクマン"
@@ -155,13 +204,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "マスクマン",
         "申し訳ない",
         "お詫び",
         "敬語",
         "お願い"
-      ]
+      ],
+      "text_ja": "大変申し訳ないのですが"
     },
     {
       "description": {
@@ -171,9 +224,13 @@
         "fear",
         "calm"
       ],
+      "has_text": true,
       "id": "181982603",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "不安そうに相手を気遣う緑マスクマン"
@@ -188,13 +245,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "マスクマン",
         "心配",
         "気遣い",
         "敬語",
         "見守り"
-      ]
+      ],
+      "text_ja": "心配しております"
     },
     {
       "description": {
@@ -204,10 +265,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "181982604",
       "intent": [
         "greeting",
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "手を振って安否を尋ねる黄色マスクマン"
@@ -222,13 +287,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "マスクマン",
         "お元気ですか",
         "挨拶",
         "久しぶり",
         "敬語"
-      ]
+      ],
+      "text_ja": "お元気でしょうか？"
     },
     {
       "description": {
@@ -238,10 +307,16 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "181982605",
       "intent": [
         "celebrate",
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "赤い花束を差し出す緑マスクマン"
@@ -262,7 +337,8 @@
         "お祝い",
         "感謝",
         "プレゼント"
-      ]
+      ],
+      "text_ja": "あなたに花束を"
     },
     {
       "description": {
@@ -271,7 +347,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "181982606",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "壁の隙間に挟まって安心する緑マスクマン"
       },
@@ -291,7 +371,8 @@
         "落ち着く",
         "狭い場所",
         "癒し"
-      ]
+      ],
+      "text_ja": "すみっこがおちつくんです"
     },
     {
       "description": {
@@ -300,9 +381,13 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "181982607",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "頭をカクカクさせて眠る緑マスクマン"
@@ -323,7 +408,8 @@
         "おやすみ",
         "眠い",
         "就寝"
-      ]
+      ],
+      "text_ja": "もうすぐ寝ます。"
     },
     {
       "description": {
@@ -332,9 +418,13 @@
       "emotion": [
         "gratitude"
       ],
+      "has_text": true,
       "id": "181982608",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ペコッと頭を下げて感謝する赤マスクマン"
@@ -349,13 +439,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "マスクマン",
         "感謝",
         "お辞儀",
         "ありがとう",
         "敬語"
-      ]
+      ],
+      "text_ja": "大変感謝しております。"
     },
     {
       "description": {
@@ -364,10 +458,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "181982609",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "星を並べて承る黄色マスクマン"
@@ -382,13 +481,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "マスクマン",
         "承りました",
         "了解",
         "承知",
         "敬語"
-      ]
+      ],
+      "text_ja": "承りました"
     },
     {
       "description": {
@@ -397,9 +500,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "181982610",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ノートPCを開いて確認する黄色マスクマン"
@@ -414,13 +522,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "マスクマン",
         "確認",
         "パソコン",
         "仕事",
         "敬語"
-      ]
+      ],
+      "text_ja": "確認します"
     },
     {
       "description": {
@@ -429,7 +541,12 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "181982611",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "疲れの俵を積み上げる赤マスクマン"
       },
@@ -443,13 +560,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "マスクマン",
         "疲労",
         "疲れた",
         "積み上がる",
         "敬語"
-      ]
+      ],
+      "text_ja": "疲れがたまっています"
     },
     {
       "description": {
@@ -458,9 +579,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "181982612",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "鞄を持って帰宅する黄色マスクマン"
@@ -481,7 +606,8 @@
         "帰ります",
         "退勤",
         "連絡"
-      ]
+      ],
+      "text_ja": "帰ります。"
     },
     {
       "description": {
@@ -495,6 +621,9 @@
       "intent": [
         "greeting",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "片手を挙げて合図する二色マスクマン"
@@ -526,6 +655,11 @@
         "joy"
       ],
       "id": "181982614",
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ハートを運ぶ3人の緑マスクマン"
       },
@@ -539,6 +673,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "マスクマン",
         "ハート",
@@ -554,10 +691,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "181982615",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "直立不動で了解する緑マスクマン"
@@ -572,13 +713,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "マスクマン",
         "了解",
         "承知",
         "直立",
         "敬語"
-      ]
+      ],
+      "text_ja": "了解致しました"
     },
     {
       "description": {
@@ -587,7 +732,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "181982616",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "口元を押さえてくすくす笑う黄色マスクマン"
       },
@@ -607,7 +756,8 @@
         "くすくす",
         "笑顔",
         "リアクション"
-      ]
+      ],
+      "text_ja": "(笑)"
     },
     {
       "description": {
@@ -617,9 +767,13 @@
         "fear",
         "surprise"
       ],
+      "has_text": true,
       "id": "181982617",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "汗を飛ばして急ぐ遅刻の黄色マスクマン"
@@ -634,13 +788,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "マスクマン",
         "遅刻",
         "遅れます",
         "急ぐ",
         "敬語"
-      ]
+      ],
+      "text_ja": "すみませんが遅れます"
     },
     {
       "description": {
@@ -650,10 +808,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "181982618",
       "intent": [
         "farewell",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ペコリとお辞儀して締める黄色マスクマン"
@@ -668,13 +830,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "マスクマン",
         "またよろしく",
         "お辞儀",
         "挨拶",
         "敬語"
-      ]
+      ],
+      "text_ja": "また宜しくお願いします"
     },
     {
       "description": {
@@ -684,9 +850,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "181982619",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "3人並んで手を上げて感謝するマスクマン"
@@ -701,13 +872,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "マスクマン",
         "ありがとう",
         "感謝",
         "3人",
         "敬語"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -717,9 +892,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "181982620",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "吹き出しの中で感謝する緑マスクマン"
@@ -734,13 +914,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "マスクマン",
         "感謝",
         "星",
         "ありがとう",
         "敬語"
-      ]
+      ],
+      "text_ja": "感謝です"
     },
     {
       "description": {
@@ -750,10 +934,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "181982621",
       "intent": [
         "comfort",
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "両手を上げて励ますマスクマン2人"
@@ -768,13 +957,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "マスクマン",
         "どんまい",
         "励まし",
         "慰め",
         "敬語"
-      ]
+      ],
+      "text_ja": "どんまいです"
     },
     {
       "description": {
@@ -783,9 +976,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "181982622",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "パソコン作業中で待機を頼む黄色マスクマン"
@@ -800,13 +998,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "マスクマン",
         "少々お待ちください",
         "パソコン",
         "待機",
         "敬語"
-      ]
+      ],
+      "text_ja": "少々お待ち下さい"
     },
     {
       "description": {
@@ -816,7 +1018,12 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "181982623",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "音符を浮かべて別途連絡を伝えるマスクマン"
       },
@@ -830,13 +1037,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "マスクマン",
         "詳細は別途",
         "連絡",
         "仕事",
         "敬語"
-      ]
+      ],
+      "text_ja": "詳細は別途"
     },
     {
       "description": {
@@ -846,10 +1057,14 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "181982624",
       "intent": [
         "question",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "はてなの紙を掲げて意見を尋ねるマスクマン"
@@ -864,13 +1079,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "マスクマン",
         "意見",
         "相談",
         "質問",
         "敬語"
-      ]
+      ],
+      "text_ja": "御意見を伺えますか？"
     },
     {
       "description": {
@@ -881,6 +1101,11 @@
         "excitement"
       ],
       "id": "181982625",
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "音符の中で楽しく踊る赤いマスクマン2人"
       },
@@ -910,7 +1135,11 @@
         "surprise",
         "sadness"
       ],
+      "has_text": true,
       "id": "181982626",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "真っ白に燃え尽きて驚くマスクマン"
       },
@@ -930,7 +1159,8 @@
         "ショック",
         "真っ白",
         "驚き"
-      ]
+      ],
+      "text_ja": "ガボーン"
     },
     {
       "description": {
@@ -941,6 +1171,9 @@
         "tired"
       ],
       "id": "181982627",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "長い影を落としてうなだれる緑マスクマン"
       },
@@ -970,9 +1203,13 @@
         "sadness",
         "confusion"
       ],
+      "has_text": true,
       "id": "181982628",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "潤んだ目で間違いを詫びる緑マスクマン"
@@ -987,13 +1224,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "マスクマン",
         "間違えました",
         "誤送信",
         "謝罪",
         "敬語"
-      ]
+      ],
+      "text_ja": "間違えました"
     },
     {
       "description": {
@@ -1002,9 +1243,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "181982629",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "しょんぼり謝罪する黄色マスクマン"
@@ -1019,13 +1264,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "マスクマン",
         "ご迷惑",
         "謝罪",
         "お詫び",
         "敬語"
-      ]
+      ],
+      "text_ja": "ご迷惑をおかけしました"
     },
     {
       "description": {
@@ -1034,9 +1283,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "181982630",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "流れ星に乗って外出を伝える緑マスクマン"
@@ -1051,13 +1305,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "マスクマン",
         "外出中",
         "移動",
         "連絡",
         "敬語"
-      ]
+      ],
+      "text_ja": "外出中になります"
     },
     {
       "description": {
@@ -1066,10 +1324,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "181982631",
       "intent": [
         "farewell",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "封筒を持って駆け出す赤マスクマン"
@@ -1084,13 +1347,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "マスクマン",
         "後で連絡",
         "手紙",
         "連絡",
         "敬語"
-      ]
+      ],
+      "text_ja": "後で連絡致します"
     },
     {
       "description": {
@@ -1100,10 +1367,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "181982632",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "3人揃って問題ないと答える黄色マスクマン"
@@ -1118,13 +1390,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "マスクマン",
         "問題ありません",
         "大丈夫",
         "3人",
         "敬語"
-      ]
+      ],
+      "text_ja": "問題ございません"
     },
     {
       "description": {
@@ -1134,9 +1410,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "181982633",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "星の隣で連絡に感謝する緑マスクマン"
@@ -1151,13 +1432,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "マスクマン",
         "ご連絡ありがとう",
         "感謝",
         "星",
         "敬語"
-      ]
+      ],
+      "text_ja": "ご連絡ありがとうございます"
     },
     {
       "description": {
@@ -1167,9 +1452,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "181982634",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "フレーフレーと声援を送る二色マスクマン"
@@ -1184,13 +1473,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "マスクマン",
         "応援",
         "フレーフレー",
         "エール",
         "敬語"
-      ]
+      ],
+      "text_ja": "応援しています"
     },
     {
       "description": {
@@ -1199,9 +1492,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "181982635",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "星の横で久しぶりに挨拶する赤マスクマン"
@@ -1216,13 +1514,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "マスクマン",
         "ご無沙汰",
         "久しぶり",
         "挨拶",
         "敬語"
-      ]
+      ],
+      "text_ja": "ご無沙汰しております。"
     },
     {
       "description": {
@@ -1232,6 +1534,7 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "181982636",
       "intent": [
         "comfort",
@@ -1250,13 +1553,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "リンゴ",
         "元気出して",
         "差し入れ",
         "励まし",
         "敬語"
-      ]
+      ],
+      "text_ja": "これで元気だして下さい。"
     },
     {
       "description": {
@@ -1266,6 +1573,9 @@
         "calm"
       ],
       "id": "181982637",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "無言で見つめるモノクロのマスクマン"
       },
@@ -1279,6 +1589,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "minimal"
+      ],
       "tags": [
         "マスクマン",
         "無言",

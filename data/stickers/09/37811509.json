@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "family"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、あいさつ・お祝い・慰め・気遣いなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,9 @@
       "id": "927398657",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "雪だるまカップでおはようございます"
@@ -25,6 +39,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ホットドリンク",
         "雪だるま",
@@ -42,10 +59,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "927398658",
       "intent": [
         "greeting",
         "encourage"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "モーニングプレートでおはよー"
@@ -67,7 +88,8 @@
         "おはよう",
         "応援",
         "朝"
-      ]
+      ],
+      "text_ja": "おはよー 今日も一日がんばってね"
     },
     {
       "description": {
@@ -80,6 +102,9 @@
       "id": "927398659",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "マフラーの雪だるまでこんにちは"
@@ -112,6 +137,9 @@
       "id": "927398660",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ろうそくと松ぼっくりでこんばんは"
@@ -160,6 +188,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ドーナツ",
         "ココア",
@@ -181,6 +213,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ニット帽のシマエナガで了解しました"
       },
@@ -194,6 +229,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シマエナガ",
         "鳥",
@@ -215,6 +253,10 @@
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "ハート模様の編み物でいいね"
@@ -249,6 +291,11 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "ジンジャーブレッドマンがわーい"
       },
@@ -282,6 +329,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "いちご大福でありがとうございます"
       },
@@ -295,6 +345,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "いちご大福",
         "和菓子",
@@ -311,9 +365,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "927398666",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "雪だるまクッキーのThank You"
@@ -335,7 +393,8 @@
         "ありがとう",
         "感謝",
         "冬"
-      ]
+      ],
+      "text_ja": "Thank You"
     },
     {
       "description": {
@@ -351,6 +410,10 @@
         "thanks",
         "apology"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハートを持つクマクッキーでペこり"
       },
@@ -364,6 +427,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "クマ",
         "クッキー",
@@ -385,6 +451,9 @@
         "request",
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ニット帽の羊でよろしくお願いします"
       },
@@ -398,6 +467,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "羊",
         "ニット帽",
@@ -414,10 +487,15 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "927398669",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "雪だるまマシュマロのココアでおつかれさまです"
@@ -432,6 +510,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ココア",
         "雪だるま",
@@ -439,7 +520,8 @@
         "おつかれさま",
         "労い",
         "敬語"
-      ]
+      ],
+      "text_ja": "おつかれさまです"
     },
     {
       "description": {
@@ -452,6 +534,11 @@
       "id": "927398670",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "雪だるまシチューで寒い中おつかれさまでした"
@@ -466,6 +553,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シチュー",
         "雪だるま",
@@ -486,6 +576,10 @@
       "id": "927398671",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "赤いドアからシマエナガがただいま"
@@ -521,6 +615,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "カニ鍋でおかえりなさい"
       },
@@ -554,6 +651,10 @@
       "intent": [
         "farewell",
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "編み物をする羊が帰り道気をつけてね"
@@ -590,6 +691,9 @@
         "comfort",
         "farewell"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ムートンブーツで足元に気をつけてね"
       },
@@ -625,6 +729,9 @@
         "question",
         "comfort"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "花柄の湯呑みで体調はいかがですか"
       },
@@ -638,6 +745,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "緑茶",
         "湯呑み",
@@ -655,9 +766,13 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "927398676",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "はちみつレモンでお大事になさってください"
@@ -672,13 +787,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "はちみつレモン",
         "ミツバチ",
         "お大事に",
         "気遣い",
         "敬語"
-      ]
+      ],
+      "text_ja": "お大事になさってください"
     },
     {
       "description": {
@@ -691,6 +810,9 @@
       "id": "927398677",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "寄り添うシマエナガがさむいね"
@@ -724,6 +846,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ゆず湯の露天風呂でゆっくり休んでね"
       },
@@ -755,6 +880,9 @@
         "sadness"
       ],
       "id": "927398679",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "吹雪に耐える雪だるま最強寒波"
       },
@@ -784,6 +912,9 @@
         "sadness"
       ],
       "id": "927398680",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ハンカチを持って泣く羊"
       },
@@ -797,6 +928,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "羊",
         "泣く",
@@ -813,10 +947,16 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "927398681",
       "intent": [
         "celebrate",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "サンタのラテアートでステキなクリスマスに"
@@ -837,7 +977,8 @@
         "クリスマス",
         "祝福",
         "冬"
-      ]
+      ],
+      "text_ja": "ステキなクリスマスになりますように"
     },
     {
       "description": {
@@ -847,10 +988,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "927398682",
       "intent": [
         "celebrate",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "ブッシュドノエルでMerry Christmas"
@@ -871,7 +1017,8 @@
         "クリスマス",
         "サンタ",
         "お祝い"
-      ]
+      ],
+      "text_ja": "Merry Christmas"
     },
     {
       "description": {
@@ -884,6 +1031,11 @@
       "id": "927398683",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "food",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "ハートを飛ばすイチゴ雪だるま"
@@ -918,6 +1070,11 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "こたつで眠る黒猫と今年もあと少し"
       },
@@ -947,6 +1104,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "927398685",
       "intent": [
         "greeting",
@@ -971,7 +1129,8 @@
         "年末",
         "よいお年を",
         "挨拶"
-      ]
+      ],
+      "text_ja": "よいお年を"
     },
     {
       "description": {
@@ -986,6 +1145,9 @@
         "thanks",
         "farewell"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "おせち料理で今年一年ありがとうございました"
       },
@@ -999,6 +1161,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おせち",
         "重箱",
@@ -1021,6 +1186,10 @@
         "celebrate",
         "greeting"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "鏡餅であけましておめでとうございます"
       },
@@ -1034,6 +1203,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "鏡餅",
         "正月",
@@ -1056,6 +1228,11 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "雪うさぎと抹茶で今年もよろしくお願いします"
       },
@@ -1069,6 +1246,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "雪うさぎ",
         "抹茶",
@@ -1090,6 +1270,9 @@
       "intent": [
         "celebrate",
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "おみくじと大吉でよい年になりますように"
@@ -1125,6 +1308,10 @@
         "celebrate",
         "encourage"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "三色だるまで笑う門には福来る"
       },
@@ -1158,6 +1345,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "縁起物満載の宝船"
       },
@@ -1188,6 +1378,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "927398692",
       "intent": [
         "encourage"
@@ -1211,7 +1402,8 @@
         "ポンポン",
         "応援",
         "受験"
-      ]
+      ],
+      "text_ja": "合格"
     },
     {
       "description": {
@@ -1221,10 +1413,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "927398693",
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ポインセチアの鉢植えでステキな休日を"
@@ -1245,7 +1441,8 @@
         "休日",
         "冬",
         "挨拶"
-      ]
+      ],
+      "text_ja": "ステキな休日を"
     },
     {
       "description": {
@@ -1258,6 +1455,10 @@
       "id": "927398694",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "food",
+        "object"
       ],
       "name": {
         "ja": "ハート型チョコボックスでいつもありがとう"
@@ -1293,6 +1494,10 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "三日月で眠る羊がおやすみなさい"
       },
@@ -1325,6 +1530,9 @@
       "id": "927398696",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "スノードームの雪だるまでではまたねー"

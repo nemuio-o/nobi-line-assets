@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、慰め・気遣い・謝罪・別れ・おやすみなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +18,7 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "247662254",
       "intent": [
         "greeting"
@@ -25,13 +36,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ミツバチ",
         "おはよう",
         "挨拶",
         "眠い",
         "敬語"
-      ]
+      ],
+      "text_ja": "おはようございます"
     },
     {
       "description": {
@@ -40,6 +55,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "247662255",
       "intent": [
         "farewell"
@@ -63,7 +79,8 @@
         "見送り",
         "蜂の巣",
         "笑顔"
-      ]
+      ],
+      "text_ja": "いってらっしゃい"
     },
     {
       "description": {
@@ -73,6 +90,7 @@
         "fear",
         "calm"
       ],
+      "has_text": true,
       "id": "247662256",
       "intent": [
         "comfort",
@@ -97,7 +115,8 @@
         "心配",
         "気遣い",
         "見送り"
-      ]
+      ],
+      "text_ja": "気をつけて"
     },
     {
       "description": {
@@ -107,10 +126,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "247662257",
       "intent": [
         "greeting",
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "蜂蜜壺を持って労うミツバチ"
@@ -125,13 +148,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ミツバチ",
         "お疲れ様",
         "蜂蜜",
         "労い",
         "敬語"
-      ]
+      ],
+      "text_ja": "おつかれさまです"
     },
     {
       "description": {
@@ -140,6 +167,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "247662258",
       "intent": [
         "comfort"
@@ -163,7 +191,8 @@
         "休息",
         "労い",
         "気遣い"
-      ]
+      ],
+      "text_ja": "ゆっくり休んでね"
     },
     {
       "description": {
@@ -172,7 +201,11 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "247662259",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "葉陰で冷えピタを貼るミツバチ"
       },
@@ -192,7 +225,8 @@
         "夏バテ",
         "冷却シート",
         "ぐったり"
-      ]
+      ],
+      "text_ja": "あっい…"
     },
     {
       "description": {
@@ -202,6 +236,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "247662260",
       "intent": [
         "comfort"
@@ -225,7 +260,8 @@
         "涼しい",
         "暑さ対策",
         "気遣い"
-      ]
+      ],
+      "text_ja": "涼しくしてね"
     },
     {
       "description": {
@@ -234,9 +270,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "247662261",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "水分と塩分の補給を促すミツバチ"
@@ -257,7 +297,8 @@
         "塩分",
         "熱中症対策",
         "夏"
-      ]
+      ],
+      "text_ja": "水分補給してね 塩分も！"
     },
     {
       "description": {
@@ -267,7 +308,12 @@
         "surprise",
         "fear"
       ],
+      "has_text": true,
       "id": "247662262",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "葉っぱの傘で豪雨をしのぐミツバチ"
       },
@@ -287,7 +333,8 @@
         "雨",
         "葉っぱ",
         "傘"
-      ]
+      ],
+      "text_ja": "すごい雨ー!!"
     },
     {
       "description": {
@@ -297,6 +344,9 @@
         "fear"
       ],
       "id": "247662263",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "雷雲に怯えて頭を隠すミツバチ"
       },
@@ -326,6 +376,7 @@
         "fear",
         "surprise"
       ],
+      "has_text": true,
       "id": "247662264",
       "intent": [
         "apology"
@@ -349,7 +400,8 @@
         "遅れる",
         "急ぐ",
         "連絡"
-      ]
+      ],
+      "text_ja": "少し遅れます"
     },
     {
       "description": {
@@ -358,6 +410,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "247662265",
       "intent": [
         "apology"
@@ -375,13 +428,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ミツバチ",
         "すみません",
         "謝罪",
         "落ち込む",
         "敬語"
-      ]
+      ],
+      "text_ja": "すみません…"
     },
     {
       "description": {
@@ -391,6 +448,7 @@
         "fear",
         "sadness"
       ],
+      "has_text": true,
       "id": "247662266",
       "intent": [
         "apology"
@@ -414,7 +472,8 @@
         "土下座",
         "謝罪",
         "必死"
-      ]
+      ],
+      "text_ja": "すいませんでしたぁ！"
     },
     {
       "description": {
@@ -423,9 +482,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "247662267",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "花に到着して報告するミツバチ"
@@ -446,7 +509,8 @@
         "着きました",
         "花",
         "報告"
-      ]
+      ],
+      "text_ja": "着きました！"
     },
     {
       "description": {
@@ -455,9 +519,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "247662268",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "蜂蜜を抱えて帰路につくミツバチ"
@@ -478,7 +546,8 @@
         "帰ります",
         "蜂蜜",
         "連絡"
-      ]
+      ],
+      "text_ja": "帰ります"
     },
     {
       "description": {
@@ -487,6 +556,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "247662269",
       "intent": [
         "ok",
@@ -505,13 +575,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ミツバチ",
         "了解",
         "敬礼",
         "承知",
         "敬語"
-      ]
+      ],
+      "text_ja": "了解です"
     },
     {
       "description": {
@@ -521,9 +595,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "247662270",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ピンクの花を差し出して感謝するミツバチ"
@@ -538,13 +616,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ミツバチ",
         "ありがとう",
         "花",
         "感謝",
         "敬語"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -554,6 +637,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "247662271",
       "intent": [
         "greeting",
@@ -578,7 +662,8 @@
         "挨拶",
         "お願い",
         "笑顔"
-      ]
+      ],
+      "text_ja": "よろしく！"
     },
     {
       "description": {
@@ -588,6 +673,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "247662272",
       "intent": [
         "encourage"
@@ -605,13 +691,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ミツバチ",
         "頑張る",
         "やる気",
         "ウインク",
         "敬語"
-      ]
+      ],
+      "text_ja": "頑張ります"
     },
     {
       "description": {
@@ -620,6 +710,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "247662273",
       "intent": [
         "agree",
@@ -644,7 +735,8 @@
         "サムズアップ",
         "賛成",
         "仲良し"
-      ]
+      ],
+      "text_ja": "いいね"
     },
     {
       "description": {
@@ -653,6 +745,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "247662274",
       "intent": [
         "ok",
@@ -671,13 +764,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ミツバチ",
         "OK",
         "了解",
         "バンザイ",
         "敬語"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -687,6 +784,7 @@
         "fear",
         "sadness"
       ],
+      "has_text": true,
       "id": "247662275",
       "intent": [
         "refuse",
@@ -711,7 +809,8 @@
         "拒否",
         "首を振る",
         "困る"
-      ]
+      ],
+      "text_ja": "ムリです…"
     },
     {
       "description": {
@@ -721,6 +820,7 @@
         "surprise",
         "fear"
       ],
+      "has_text": true,
       "id": "247662276",
       "intent": [
         "apology"
@@ -744,7 +844,8 @@
         "誤送信",
         "訂正",
         "焦る"
-      ]
+      ],
+      "text_ja": "まちがいました"
     },
     {
       "description": {
@@ -754,9 +855,13 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "247662277",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "蜂の巣のベッドで眠るミツバチ親子"
@@ -777,7 +882,8 @@
         "睡眠",
         "蜂の巣",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おやすみなさい"
     },
     {
       "description": {
@@ -786,9 +892,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "247662278",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "木の看板を掲げて再連絡を伝えるミツバチ"
@@ -803,13 +913,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ミツバチ",
         "また連絡します",
         "看板",
         "連絡",
         "敬語"
-      ]
+      ],
+      "text_ja": "また連絡します"
     },
     {
       "description": {
@@ -833,6 +947,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ミツバチ",
         "キラキラ",
@@ -849,7 +966,11 @@
         "anger",
         "excitement"
       ],
+      "has_text": true,
       "id": "247662280",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "大群で熱殺蜂球を作るミツバチ"
       },
@@ -863,13 +984,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "ミツバチ",
         "熱殺蜂球",
         "大群",
         "迫力",
         "集中線"
-      ]
+      ],
+      "text_ja": "熱殺蜂球"
     },
     {
       "description": {
@@ -879,7 +1004,11 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "247662281",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "星の杖を振って開き直るミツバチ"
       },
@@ -899,7 +1028,8 @@
         "魔法の杖",
         "どうにでもなれ",
         "脱力"
-      ]
+      ],
+      "text_ja": "もうどうにでもなーれぇ"
     },
     {
       "description": {
@@ -909,10 +1039,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "247662282",
       "intent": [
         "encourage",
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "四つ葉のクローバーで励ますミツバチ"
@@ -933,7 +1067,8 @@
         "クローバー",
         "なんとかなる",
         "応援"
-      ]
+      ],
+      "text_ja": "なんとかなるよぉ"
     },
     {
       "description": {
@@ -943,6 +1078,7 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "247662283",
       "name": {
         "ja": "感極まって涙を流すミツバチ"
@@ -963,7 +1099,8 @@
         "感動",
         "涙",
         "推し"
-      ]
+      ],
+      "text_ja": "尊い…"
     },
     {
       "description": {
@@ -1003,6 +1140,7 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "247662285",
       "name": {
         "ja": "疲れ果てて倒れ込むミツバチ"
@@ -1023,7 +1161,8 @@
         "疲労",
         "疲れた",
         "脱力"
-      ]
+      ],
+      "text_ja": "ぐったり…"
     },
     {
       "description": {
@@ -1094,6 +1233,7 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "247662288",
       "intent": [
         "thanks",
@@ -1112,13 +1252,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ミツバチ",
         "お辞儀",
         "ぺこり",
         "感謝",
         "挨拶"
-      ]
+      ],
+      "text_ja": "ペコー"
     },
     {
       "description": {
@@ -1142,6 +1286,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ミツバチ",
         "キラキラ",
@@ -1161,6 +1308,9 @@
       "id": "247662290",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "パーティー帽をかぶって祝うミツバチ"
@@ -1192,6 +1342,9 @@
         "calm"
       ],
       "id": "247662291",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "花に囲まれてご機嫌なミツバチ"
       },
@@ -1205,6 +1358,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ミツバチ",
         "花",
@@ -1222,6 +1378,9 @@
         "joy"
       ],
       "id": "247662292",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "大きなハートに包まれて喜ぶミツバチ"
       },
@@ -1235,6 +1394,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ミツバチ",
         "ハート",

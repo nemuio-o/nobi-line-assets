@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "関西弁",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、お願い・同意・質問などのやり取りに使える丁寧な表現（関西弁）のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +18,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "240348638",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "ハート型の頭でうんうんと頷く人"
@@ -25,13 +40,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハート",
         "うんうん",
         "相槌",
         "ゆるかわ",
         "頷き"
-      ]
+      ],
+      "text_ja": "うん"
     },
     {
       "description": {
@@ -41,9 +60,14 @@
         "confusion",
         "surprise"
       ],
+      "has_text": true,
       "id": "240348639",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "ハート型の頭でえ？と聞き返す人"
@@ -58,13 +82,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "ハート",
         "え？",
         "疑問",
         "ゆるかわ",
         "聞き返し"
-      ]
+      ],
+      "text_ja": "え？"
     },
     {
       "description": {
@@ -75,6 +104,9 @@
         "joy"
       ],
       "id": "240348640",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "手足を生やしてシュタッと着地するハート"
       },
@@ -88,6 +120,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ハート",
         "シュタッ",
@@ -104,7 +139,12 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "240348641",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "月曜日…と座り込むチーズケーキ"
       },
@@ -124,7 +164,8 @@
         "憂鬱",
         "仕事",
         "脱力"
-      ]
+      ],
+      "text_ja": "月曜日…"
     },
     {
       "description": {
@@ -135,6 +176,9 @@
         "joy"
       ],
       "id": "240348642",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "金曜の夜…と猛ダッシュするチーズケーキ"
       },
@@ -181,6 +225,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "polite"
+      ],
       "tags": [
         "肉",
         "骨付き肉",
@@ -200,6 +248,10 @@
       "intent": [
         "question",
         "request"
+      ],
+      "motif": [
+        "food",
+        "object"
       ],
       "name": {
         "ja": "二本足で立ってにく？と誘う骨付き肉"
@@ -234,6 +286,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "雲に寄り添う星のだいじょうぶだよ"
       },
@@ -263,6 +318,7 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "240348646",
       "intent": [
         "greeting"
@@ -280,13 +336,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "肉まん",
         "お世話になります",
         "ほかほか",
         "挨拶",
         "敬語"
-      ]
+      ],
+      "text_ja": "ほかほか"
     },
     {
       "description": {
@@ -296,10 +357,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "240348647",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "富士山と太陽の何卒よろしくお願いします"
@@ -314,13 +379,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "富士山",
         "太陽",
         "よろしくお願いします",
         "何卒",
         "敬語"
-      ]
+      ],
+      "text_ja": "何卒"
     },
     {
       "description": {
@@ -330,7 +399,12 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "240348648",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "富士山と鳥がポテトを食べるジャンキーな気分"
       },
@@ -344,13 +418,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "富士山",
         "ポテト",
         "ジャンキー",
         "食事",
         "シュール"
-      ]
+      ],
+      "text_ja": "ジャンキーな気分"
     },
     {
       "description": {
@@ -359,9 +437,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "240348649",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "玉子寿司を抱えてみなまで言うなと制する鳥"
@@ -376,13 +459,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "鳥",
         "寿司",
         "玉子",
         "みなまで言うな",
         "シュール"
-      ]
+      ],
+      "text_ja": "みなまで言うな"
     },
     {
       "description": {
@@ -392,7 +479,12 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "240348650",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "音符を浮かべて軽やかに歩くダックスフンド"
       },
@@ -412,7 +504,8 @@
         "音符",
         "散歩",
         "ご機嫌"
-      ]
+      ],
+      "text_ja": "♪"
     },
     {
       "description": {
@@ -423,6 +516,9 @@
         "love"
       ],
       "id": "240348651",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "頬を染めて嬉しそうに輝く黄色い星"
       },
@@ -436,6 +532,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "星",
         "照れ",
@@ -453,6 +553,9 @@
         "confusion"
       ],
       "id": "240348652",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "足を伸ばしてエェ…と斜めに飛ぶ白い鳥"
       },
@@ -466,6 +569,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "鳥",
         "エェ",
@@ -483,6 +589,9 @@
         "calm"
       ],
       "id": "240348653",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "徳利とお猪口の飲酒イラスト"
       },
@@ -528,6 +637,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "桃",
         "またね",
@@ -543,9 +655,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "240348655",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "CHILLしよと寛ぐ富士山"
@@ -560,13 +676,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "富士山",
         "CHILL",
         "リラックス",
         "休憩",
         "ゆるかわ"
-      ]
+      ],
+      "text_ja": "CHILLしよ"
     },
     {
       "description": {
@@ -579,6 +699,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "水面から3羽並んで御意と答える白い鳥"
@@ -593,6 +716,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "鳥",
         "御意",
@@ -609,9 +735,13 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "240348657",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "もふもふの茶色い犬がにゃにと鳴くイラスト"
@@ -626,13 +756,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "ポメラニアン",
         "にゃに",
         "疑問",
         "ゆるかわ"
-      ]
+      ],
+      "text_ja": "にゃに"
     },
     {
       "description": {
@@ -643,6 +777,9 @@
         "excitement"
       ],
       "id": "240348658",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "わ〜〜〜と浮き上がる黄色い星"
       },
@@ -656,6 +793,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "星",
         "わー",
@@ -675,6 +815,10 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "せやなと同意する芽ねぎ寿司"
       },
@@ -688,6 +832,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "寿司",
         "芽ねぎ",
@@ -705,6 +852,11 @@
         "joy"
       ],
       "id": "240348660",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "雲と星と鳥が積み重なるキュンのイラスト"
       },
@@ -734,7 +886,11 @@
         "sadness",
         "surprise"
       ],
+      "has_text": true,
       "id": "240348661",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "首に輪っかをはめてしょ、しょんな…とショックな犬"
       },
@@ -754,7 +910,8 @@
         "しょんな",
         "ショック",
         "ドーナツ"
-      ]
+      ],
+      "text_ja": "しょ、しょんな…"
     },
     {
       "description": {
@@ -764,7 +921,12 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "240348662",
+      "motif": [
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "二本足で歩くクリームラテのTea time"
       },
@@ -778,13 +940,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ドリンク",
         "カフェ",
         "Tea time",
         "休憩",
         "ゆるかわ"
-      ]
+      ],
+      "text_ja": "Tea time"
     },
     {
       "description": {
@@ -797,6 +963,11 @@
       "id": "240348663",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "空の食器を叩いてごはん！！とねだる犬"
@@ -826,7 +997,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "240348664",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ポゥポゥと鳴くもふもふの大きな犬"
       },
@@ -840,13 +1015,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "犬",
         "もふもふ",
         "ポゥポゥ",
         "ゆるかわ",
         "シュール"
-      ]
+      ],
+      "text_ja": "ポゥポゥポゥポゥ"
     },
     {
       "description": {
@@ -859,6 +1039,9 @@
       "id": "240348665",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "3つ並んであの〜〜と控えめに呼ぶタピオカ"
@@ -873,6 +1056,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "タピオカ",
         "あのー",
@@ -905,6 +1091,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "タピオカ",
         "あのー",
@@ -922,6 +1111,9 @@
         "disgust"
       ],
       "id": "240348667",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "渋い顔で腕組みする桃キャラと小さな鳥"
       },
@@ -935,6 +1127,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "桃",
         "鳥",
@@ -951,9 +1146,13 @@
         "calm",
         "excitement"
       ],
+      "has_text": true,
       "id": "240348668",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "筋肉質な体で一生のお願いと手を合わせる鳥"
@@ -968,13 +1167,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "鳥",
         "一生のお願い",
         "マッチョ",
         "お願い",
         "シュール"
-      ]
+      ],
+      "text_ja": "一生のお願い"
     },
     {
       "description": {
@@ -985,6 +1188,9 @@
         "joy"
       ],
       "id": "240348669",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "正座して尊敬と称える桃キャラ"
       },
@@ -998,6 +1204,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "桃",
         "尊敬",
@@ -1014,9 +1223,13 @@
         "confusion",
         "sadness"
       ],
+      "has_text": true,
       "id": "240348670",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "忘れてましたととぼける桃"
@@ -1031,13 +1244,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "桃",
         "忘れてました",
         "うっかり",
         "謝罪",
         "ゆるかわ"
-      ]
+      ],
+      "text_ja": "忘れてました"
     },
     {
       "description": {
@@ -1048,6 +1265,9 @@
         "tired"
       ],
       "id": "240348671",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "虚無の瞳で正面を見つめる桃キャラ"
       },
@@ -1061,6 +1281,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "桃",
         "真顔",
@@ -1077,7 +1300,11 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "240348672",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "モニョ〜〜と伸びる白いアザラシ"
       },
@@ -1091,13 +1318,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "アザラシ",
         "モニョ",
         "リラックス",
         "脱力",
         "ゆるかわ"
-      ]
+      ],
+      "text_ja": "モニョ〜〜"
     },
     {
       "description": {
@@ -1110,6 +1341,10 @@
       "id": "240348673",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "湯気を立ててごはんなにと聞くお茶碗"
@@ -1141,6 +1376,9 @@
         "calm"
       ],
       "id": "240348674",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "斜めに傾いて微笑む赤いハート"
       },
@@ -1154,6 +1392,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "minimal"
+      ],
       "tags": [
         "ハート",
         "笑顔",
@@ -1171,6 +1413,10 @@
         "calm"
       ],
       "id": "240348675",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "布団を掛けてフトンから出れないと言う富士山"
       },
@@ -1201,6 +1447,9 @@
         "calm"
       ],
       "id": "240348676",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "梅干しをぺっと吐き出すおにぎり"
       },
@@ -1214,6 +1463,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "おにぎり",
         "梅干し",
@@ -1230,6 +1482,10 @@
         "calm"
       ],
       "id": "240348677",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "黒い塊の中にぎっしり並ぶ3つのおにぎり"
       },
@@ -1243,6 +1499,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "おにぎり",
         "3つ",

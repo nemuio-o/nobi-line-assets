@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、応援・お祝い・慰め・気遣いなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +19,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "146987950",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "開運招福 2019（銅色ハート）"
@@ -31,7 +46,8 @@
         "お守り",
         "開運招福",
         "2019"
-      ]
+      ],
+      "text_ja": "開運招福 2019"
     },
     {
       "description": {
@@ -45,6 +61,9 @@
       "intent": [
         "celebrate",
         "encourage"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "商売繁盛 2019（赤いハート）"
@@ -75,7 +94,11 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "146987952",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "家内安全 2019（緑のハート）"
       },
@@ -95,7 +118,8 @@
         "家内安全",
         "お守り",
         "緑"
-      ]
+      ],
+      "text_ja": "家内安全 2019"
     },
     {
       "description": {
@@ -108,6 +132,9 @@
       "id": "146987953",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "千客万来 2019（青いハート）"
@@ -138,7 +165,11 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "146987954",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "縁結び 2019（濃いピンクのハート）"
       },
@@ -152,13 +183,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "開運",
         "ハート",
         "縁結び",
         "恋愛運",
         "ピンク"
-      ]
+      ],
+      "text_ja": "縁結び 2019"
     },
     {
       "description": {
@@ -171,6 +206,9 @@
       "id": "146987955",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "出世成功 2019（黄色いハート）"
@@ -205,6 +243,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "昇格昇進 2019（エメラルドグリーンのハート）"
       },
@@ -234,7 +275,11 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "146987957",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "恋愛成就 2019（淡いピンクのハート）"
       },
@@ -248,13 +293,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "開運",
         "ハート",
         "恋愛成就",
         "恋愛運",
         "ピンク"
-      ]
+      ],
+      "text_ja": "恋愛成就 2019"
     },
     {
       "description": {
@@ -267,6 +316,10 @@
       "id": "146987958",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "人気絶頂 2019（鮮やかな青のハート）"
@@ -296,9 +349,13 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "146987959",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "一発逆転 2019（紫のハート）"
@@ -319,7 +376,8 @@
         "一発逆転",
         "勝負運",
         "紫"
-      ]
+      ],
+      "text_ja": "一発逆転 2019"
     },
     {
       "description": {
@@ -329,6 +387,9 @@
         "joy"
       ],
       "id": "146987960",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "抱腹絶倒 2019（深緑のハート）"
       },
@@ -358,9 +419,13 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "146987961",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "安産祈願 2019（ベージュのハート）"
@@ -381,7 +446,8 @@
         "安産祈願",
         "お守り",
         "ベージュ"
-      ]
+      ],
+      "text_ja": "安産祈願 2019"
     },
     {
       "description": {
@@ -393,6 +459,9 @@
       "id": "146987962",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "交通安全 2019（薄緑のハート）"
@@ -422,9 +491,13 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "146987963",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "健康祈願 2019（銀色のハート）"
@@ -445,7 +518,8 @@
         "健康祈願",
         "お守り",
         "シルバー"
-      ]
+      ],
+      "text_ja": "健康祈願 2019"
     },
     {
       "description": {
@@ -458,6 +532,9 @@
       "id": "146987964",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "長寿祈願 2019（薄紫のハート）"
@@ -487,10 +564,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "146987965",
       "intent": [
         "comfort",
         "encourage"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "病気平癒 2019（青緑のハート）"
@@ -511,7 +592,8 @@
         "病気平癒",
         "お守り",
         "回復"
-      ]
+      ],
+      "text_ja": "病気平癒 2019"
     },
     {
       "description": {
@@ -521,7 +603,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "146987966",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "金運上昇 2019（黄金色のハート）"
       },
@@ -541,7 +627,8 @@
         "金運上昇",
         "金運",
         "ゴールド"
-      ]
+      ],
+      "text_ja": "金運上昇 2019"
     },
     {
       "description": {
@@ -552,6 +639,9 @@
         "excitement"
       ],
       "id": "146987967",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "財産上昇 2019（黄土色のハート）"
       },
@@ -581,9 +671,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "146987968",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "合格祈願 2019（鮮やかな緑のハート）"
@@ -604,7 +698,8 @@
         "合格祈願",
         "受験",
         "応援"
-      ]
+      ],
+      "text_ja": "合格祈願 2019"
     },
     {
       "description": {
@@ -617,6 +712,9 @@
       "id": "146987969",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "学業成就 2019（水色のハート）"
@@ -646,7 +744,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "146987970",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "開運除災 2019（薄紫のハート）"
       },
@@ -666,7 +768,8 @@
         "開運除災",
         "厄除け",
         "紫"
-      ]
+      ],
+      "text_ja": "開運除災 2019"
     },
     {
       "description": {
@@ -677,6 +780,9 @@
         "joy"
       ],
       "id": "146987971",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "一攫千金 2019（藤色のハート）"
       },
@@ -710,6 +816,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "百戦百勝 2019（ローズピンクのハート）"
       },
@@ -723,6 +832,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "開運",
         "ハート",
@@ -739,9 +851,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "146987973",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "無病息災 2019（山吹色のハート）"
@@ -762,7 +879,8 @@
         "無病息災",
         "健康",
         "オレンジ"
-      ]
+      ],
+      "text_ja": "無病息災 2019"
     },
     {
       "description": {
@@ -773,6 +891,9 @@
         "calm"
       ],
       "id": "146987974",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "家庭円満 2019（黄緑のハート）"
       },
@@ -801,9 +922,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "146987975",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "千福万来 2019（シアン色のハート）"
@@ -824,7 +949,8 @@
         "千福万来",
         "幸福",
         "水色"
-      ]
+      ],
+      "text_ja": "千福万来 2019"
     },
     {
       "description": {
@@ -837,6 +963,10 @@
       "id": "146987976",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "諸芸上達 2019（桜ピンクのハート）"
@@ -851,6 +981,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "開運",
         "ハート",
@@ -867,9 +1000,14 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "146987977",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "food",
+        "object"
       ],
       "name": {
         "ja": "七転八起 2019（抹茶グリーンのハート）"
@@ -890,7 +1028,8 @@
         "七転八起",
         "応援",
         "黄緑"
-      ]
+      ],
+      "text_ja": "七転八起 2019"
     },
     {
       "description": {
@@ -903,6 +1042,9 @@
       "id": "146987978",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "運気改善 2019（青緑のハート）"
@@ -933,7 +1075,11 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "146987979",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "名聞利益 2019（薄青のハート）"
       },
@@ -953,7 +1099,8 @@
         "名聞利益",
         "お守り",
         "青"
-      ]
+      ],
+      "text_ja": "名聞利益 2019"
     },
     {
       "description": {
@@ -966,6 +1113,9 @@
       "id": "146987980",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "好機到来 2019（薄ピンクのハート）"
@@ -980,6 +1130,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "開運",
         "ハート",
@@ -995,7 +1148,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "146987981",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "お守り 2019（黒いハート）"
       },
@@ -1014,7 +1171,8 @@
         "ハート",
         "お守り",
         "黒"
-      ]
+      ],
+      "text_ja": "お守り 2019"
     },
     {
       "description": {
@@ -1026,6 +1184,10 @@
       "id": "146987982",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "food",
+        "object"
       ],
       "name": {
         "ja": "HAPPY 2019（シャンパンベージュのハート）"
@@ -1056,7 +1218,11 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "146987983",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "PEACE 2019（青いハート）"
       },
@@ -1076,7 +1242,8 @@
         "PEACE",
         "平和",
         "青"
-      ]
+      ],
+      "text_ja": "PEACE 2019"
     },
     {
       "description": {
@@ -1087,6 +1254,9 @@
         "joy"
       ],
       "id": "146987984",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "LOVE 2019（濃いピンクのハート）"
       },
@@ -1100,6 +1270,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "開運",
         "ハート",
@@ -1116,7 +1289,11 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "146987985",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "世界平和 2019（ミントグリーンのハート）"
       },
@@ -1135,7 +1312,8 @@
         "ハート",
         "世界平和",
         "ミント"
-      ]
+      ],
+      "text_ja": "世界平和 2019"
     },
     {
       "description": {
@@ -1148,6 +1326,11 @@
       "id": "146987986",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "人生最高 2019（淡い水色のハート）"
@@ -1177,9 +1360,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "146987987",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "人生楽勝 2019（メタリックシルバーのハート）"
@@ -1199,7 +1387,8 @@
         "ハート",
         "人生楽勝",
         "シルバー"
-      ]
+      ],
+      "text_ja": "人生楽勝 2019"
     },
     {
       "description": {
@@ -1212,6 +1401,9 @@
       "id": "146987988",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "心願成就 2019（深紅のハート）"
@@ -1242,6 +1434,9 @@
         "calm"
       ],
       "id": "146987989",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "厄除け 2019（白いハート）"
       },

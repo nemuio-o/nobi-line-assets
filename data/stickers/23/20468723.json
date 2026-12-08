@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、返答・慰め・気遣い・了解・OKなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -7,10 +17,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "523894822",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "OKと満面の笑みを見せる女の子"
@@ -25,13 +40,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "女の子",
         "OK",
         "笑顔",
         "了解",
         "線画"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -46,6 +65,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "了解ですと親指を立てる女の子"
       },
@@ -59,6 +81,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "女の子",
         "了解",
@@ -80,6 +105,9 @@
         "answer",
         "ok"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "はーいと元気に手を挙げる女の子"
       },
@@ -93,6 +121,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "女の子",
         "はーい",
@@ -114,6 +145,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "承知しましたと丁寧にお辞儀する女の子"
       },
@@ -127,6 +162,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "女の子",
         "承知しました",
@@ -146,6 +184,10 @@
       "id": "523894826",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "おはようございますと布団から起きる女の子"
@@ -180,6 +222,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "こんにちはと手を振る女の子"
       },
@@ -193,6 +238,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "女の子",
         "こんにちは",
@@ -214,6 +262,10 @@
         "comfort",
         "thanks"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "おつかれさまですと温かい飲み物を差し出す女の子"
       },
@@ -227,6 +279,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "女の子",
         "おつかれさま",
@@ -247,6 +302,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "今日もおつかれさまでしたとくつろぐ女の子"
       },
@@ -260,6 +318,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "女の子",
         "おつかれさま",
@@ -281,6 +342,9 @@
         "greeting",
         "thanks"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ぺこりと頭を下げる女の子"
       },
@@ -294,6 +358,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "女の子",
         "ぺこり",
@@ -314,6 +381,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "こんばんはと雲の上で挨拶する女の子"
       },
@@ -327,6 +398,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "こんばんは",
@@ -347,6 +421,10 @@
       "id": "523894832",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "おやすみなさいとクマを引きずって歩く女の子"
@@ -378,6 +456,9 @@
         "calm"
       ],
       "id": "523894833",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "スヤァ…と枕で眠る女の子"
       },
@@ -411,6 +492,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "何卒よろしくおねがいしますと正座でお辞儀する女の子"
       },
@@ -424,6 +508,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "女の子",
         "よろしくお願いします",
@@ -445,6 +532,9 @@
         "request",
         "apology"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "お手数おかけしますと恐縮する女の子"
       },
@@ -458,6 +548,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "女の子",
         "お手数おかけします",
@@ -478,6 +571,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "助かりました!と嬉し涙を流す女の子"
       },
@@ -491,6 +587,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "女の子",
         "助かりました",
@@ -511,6 +610,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ありがとうございますとハートを飛ばす女の子"
       },
@@ -524,6 +627,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "女の子",
         "ありがとう",
@@ -544,6 +650,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "どういたしましてと微笑む女の子"
       },
@@ -557,6 +666,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "女の子",
         "どういたしまして",
@@ -578,6 +690,10 @@
         "thanks",
         "answer"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "こちらこそですと花に囲まれて微笑む女の子"
       },
@@ -591,6 +707,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "女の子",
         "こちらこそ",
@@ -607,6 +726,9 @@
         "surprise"
       ],
       "id": "523894840",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "なんと…!!と衝撃を受ける女の子"
       },
@@ -637,6 +759,10 @@
         "excitement"
       ],
       "id": "523894841",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "わーいわーいと音符の中で踊る女の子"
       },
@@ -667,6 +793,10 @@
         "joy"
       ],
       "id": "523894842",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "たのしみですと寝転がって喜ぶ女の子"
       },
@@ -680,6 +810,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "女の子",
         "楽しみ",
@@ -696,6 +829,9 @@
         "joy"
       ],
       "id": "523894843",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "上を向いて大笑いする女の子"
       },
@@ -729,6 +865,10 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "いいですね!とハートに囲まれて賛成する女の子"
       },
@@ -742,6 +882,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "女の子",
         "いいですね",
@@ -758,9 +902,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "523894845",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "応援してますの旗を振る女の子"
@@ -775,13 +923,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "女の子",
         "応援",
         "旗",
         "エール",
         "敬語"
-      ]
+      ],
+      "text_ja": "応援してます"
     },
     {
       "description": {
@@ -792,6 +944,9 @@
         "confusion"
       ],
       "id": "523894846",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "壁からちらりっとのぞく女の子"
       },
@@ -825,6 +980,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "壁の陰から心配です…とのぞく女の子"
       },
@@ -838,6 +996,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "女の子",
         "心配",
@@ -859,6 +1020,9 @@
         "ok",
         "answer"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "大丈夫です!と胸を叩いて応じる女の子"
       },
@@ -872,6 +1036,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "女の子",
         "大丈夫",
@@ -889,6 +1056,9 @@
         "tired"
       ],
       "id": "523894849",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ちーんと床に突っ伏して落ち込む女の子"
       },
@@ -917,7 +1087,11 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "523894850",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ぷんすかと怒りマークを出して怒る女の子"
       },
@@ -937,7 +1111,8 @@
         "怒る",
         "怒りマーク",
         "プンプン"
-      ]
+      ],
+      "text_ja": "ぷんすか"
     },
     {
       "description": {
@@ -948,6 +1123,9 @@
         "sadness"
       ],
       "id": "523894851",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "もやもやと悩む女の子"
       },
@@ -981,6 +1159,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "すみませんと涙を飛ばして謝る女の子"
       },
@@ -994,6 +1175,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "女の子",
         "すみません",
@@ -1010,6 +1194,9 @@
         "tired"
       ],
       "id": "523894853",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "つかれたーっと床に倒れ込む女の子"
       },
@@ -1043,6 +1230,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "ゆっくり休んでくださいねとクマと座る女の子"
       },
@@ -1056,6 +1247,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "女の子",
         "ゆっくり休んで",
@@ -1073,6 +1267,10 @@
         "sadness"
       ],
       "id": "523894855",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "寝こんでます…と布団で休む女の子"
       },
@@ -1086,6 +1284,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "寝込む",
@@ -1106,6 +1307,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "ご無理なさらずと四つ葉を持つ女の子"
       },
@@ -1119,6 +1324,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "女の子",
         "ご無理なさらず",
@@ -1139,6 +1347,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "おめでとうございますと花束を持つ女の子"
       },
@@ -1152,6 +1364,11 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite",
+        "pop"
+      ],
       "tags": [
         "女の子",
         "おめでとう",
@@ -1172,6 +1389,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "いま行きますっっと汗をかいて走る女の子"
       },
@@ -1185,6 +1405,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "女の子",
         "今行きます",
@@ -1205,6 +1428,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "おまちしてますと草むらでくつろぐ女の子"
       },
@@ -1218,6 +1444,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "女の子",
         "お待ちしてます",
@@ -1239,6 +1468,10 @@
         "farewell",
         "encourage"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "よい1日をを星ステッキで願う女の子"
       },
@@ -1252,6 +1485,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "女の子",
         "よい1日を",
@@ -1272,6 +1508,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "では、また〜と風船で浮かぶ女の子"
       },
@@ -1285,6 +1525,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "女の子",
         "ではまた",

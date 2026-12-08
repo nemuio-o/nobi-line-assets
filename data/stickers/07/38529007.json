@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、了解・OK・質問・返答などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -30,6 +40,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おはようございます",
         "保護者",
@@ -68,6 +81,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お疲れさまです",
         "保護者",
@@ -106,6 +122,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "了解しました",
         "OK",
@@ -144,6 +163,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ありがとうございます",
         "お辞儀",
@@ -201,6 +223,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "練習はお休みします マグカップ母ちゃん"
       },
@@ -238,6 +263,9 @@
       "id": "945479167",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "少し遅れます 腕時計を見る母ちゃん"
@@ -277,6 +305,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "集合は何時ですか？ スマホ母ちゃん"
       },
@@ -315,6 +346,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "集合場所はどこですか？ 地図スマホ母ちゃん"
       },
@@ -350,6 +384,9 @@
         "calm"
       ],
       "id": "945479170",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "持ち物を確認します チェック表母ちゃん"
       },
@@ -387,6 +424,9 @@
       "id": "945479171",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "車を出せます 車の鍵を持つ母ちゃん"
@@ -426,6 +466,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "送迎をお願いできますか？ 合掌母ちゃん"
       },
@@ -464,6 +507,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "あと1人乗れます ドアを開ける母ちゃん"
       },
@@ -498,9 +545,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "945479174",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "乗せていただけますか？ バッグ母ちゃん"
@@ -527,7 +578,8 @@
         "車",
         "お願い",
         "部活"
-      ]
+      ],
+      "text_ja": "乗せていただけますか？"
     },
     {
       "description": {
@@ -537,6 +589,9 @@
         "calm"
       ],
       "id": "945479175",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "迎えに向かっています 運転する母ちゃん"
       },
@@ -613,6 +668,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "現地に着きました 体育館前母ちゃん"
       },
@@ -650,6 +708,9 @@
       "id": "945479178",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "駐車場はどこですか？ 駐車場前母ちゃん"
@@ -689,6 +750,9 @@
       "intent": [
         "ok"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "帰りも送迎できます 鍵とOK母ちゃん"
       },
@@ -726,6 +790,9 @@
       "id": "945479180",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "解散時間を教えてください 時計母ちゃん"
@@ -822,6 +889,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "試合は欠席します",
         "欠席",
@@ -838,6 +908,9 @@
         "calm"
       ],
       "id": "945479183",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "試合会場を確認します 地図スマホ母ちゃん"
       },
@@ -875,6 +948,10 @@
       "id": "945479184",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "雨天時はどうなりますか？ 紫傘母ちゃん"
@@ -914,6 +991,9 @@
       "intent": [
         "ok"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "中止、了解しました バツボールスマホ母ちゃん"
       },
@@ -952,6 +1032,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "試合開始は何時ですか？ 予定表母ちゃん"
       },
@@ -989,6 +1072,9 @@
       "id": "945479187",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "結果を教えてください スマホと？母ちゃん"
@@ -1062,6 +1148,9 @@
       "id": "945479189",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "お弁当は必要ですか？ お弁当箱母ちゃん"
@@ -1139,6 +1228,9 @@
       "intent": [
         "ok"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "当番に入れます 当番表母ちゃん"
       },
@@ -1196,6 +1288,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "当番交代",
         "お願い",
@@ -1402,6 +1497,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "送迎ありがとうございました 笑顔お辞儀母ちゃん"
       },
@@ -1421,6 +1519,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "送迎ありがとうございました",
         "感謝",
@@ -1459,6 +1560,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お世話になりました",
         "お辞儀",
@@ -1477,6 +1581,9 @@
       "id": "945479200",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "今日もお疲れさまでした グラウンドとマグカップ母ちゃん"

@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、応援・あいさつ・質問などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -7,6 +18,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "27122",
       "intent": [
         "greeting"
@@ -24,11 +36,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "Hello",
         "手を振る",
         "ピンク"
-      ]
+      ],
+      "text_ja": "Hello!"
     },
     {
       "description": {
@@ -38,7 +54,11 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "27123",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ほっぺにキス"
       },
@@ -56,7 +76,8 @@
         "キス",
         "ハート",
         "頬"
-      ]
+      ],
+      "text_ja": "Chu"
     },
     {
       "description": {
@@ -94,6 +115,10 @@
         "joy"
       ],
       "id": "27125",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "ハートを背ににっこり"
       },
@@ -107,6 +132,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "笑顔",
         "ハート",
@@ -121,6 +149,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "27126",
       "intent": [
         "agree"
@@ -142,7 +171,8 @@
         "YES",
         "両手",
         "喜び"
-      ]
+      ],
+      "text_ja": "YES!"
     },
     {
       "description": {
@@ -152,6 +182,7 @@
         "sadness",
         "anger"
       ],
+      "has_text": true,
       "id": "27127",
       "intent": [
         "no"
@@ -173,7 +204,8 @@
         "NO",
         "拒否",
         "揺れ"
-      ]
+      ],
+      "text_ja": "NO!"
     },
     {
       "description": {
@@ -196,6 +228,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "笑顔",
         "きらめき",
@@ -211,6 +246,9 @@
         "joy"
       ],
       "id": "27129",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "花を差し出す"
       },
@@ -252,6 +290,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "手を振る",
         "笑顔",
@@ -326,6 +367,9 @@
         "joy"
       ],
       "id": "27133",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートに囲まれて笑う"
       },
@@ -339,6 +383,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハート",
         "笑顔",
@@ -353,6 +400,7 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "27134",
       "intent": [
         "thanks"
@@ -370,11 +418,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "Thank you",
         "お礼",
         "笑顔"
-      ]
+      ],
+      "text_ja": "Thank you!"
     },
     {
       "description": {
@@ -383,6 +435,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "27135",
       "intent": [
         "apology"
@@ -400,11 +453,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "SORRY",
         "謝罪",
         "お辞儀"
-      ]
+      ],
+      "text_ja": "SORRY"
     },
     {
       "description": {
@@ -456,6 +513,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ジャンプ",
         "笑顔",
@@ -511,6 +571,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "笑顔",
         "舌",
@@ -554,6 +617,9 @@
         "joy"
       ],
       "id": "27141",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートを抱える"
       },
@@ -567,6 +633,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハート",
         "抱える",
@@ -598,6 +667,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "応援",
         "ポンポン",
@@ -640,6 +712,9 @@
         "tired"
       ],
       "id": "27144",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ため息をつく"
       },
@@ -752,6 +827,9 @@
         "excitement"
       ],
       "id": "27148",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "音楽に合わせて踊る"
       },
@@ -765,6 +843,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ダンス",
         "音符",
@@ -780,6 +861,9 @@
         "joy"
       ],
       "id": "27149",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "車輪の乗り物に乗る"
       },
@@ -793,6 +877,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "乗り物",
         "車輪",
@@ -836,6 +923,9 @@
         "love"
       ],
       "id": "27151",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "音符とハートで踊る"
       },
@@ -849,6 +939,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ダンス",
         "音符",
@@ -863,9 +956,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "27152",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "グッドモーニング"
@@ -884,7 +981,8 @@
         "Good morning",
         "朝",
         "挨拶"
-      ]
+      ],
+      "text_ja": "Good morning"
     },
     {
       "description": {
@@ -895,6 +993,9 @@
         "excitement"
       ],
       "id": "27153",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "歌いながら揺れる"
       },
@@ -908,6 +1009,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "歌う",
         "音符",
@@ -922,6 +1026,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "27154",
       "intent": [
         "encourage"
@@ -939,11 +1044,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "Good luck",
         "旗",
         "応援"
-      ]
+      ],
+      "text_ja": "Good luck!"
     },
     {
       "description": {
@@ -1013,6 +1122,9 @@
         "joy"
       ],
       "id": "27157",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "みんなに囲まれる"
       },
@@ -1026,6 +1138,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "仲間",
         "ハート",
@@ -1069,6 +1184,9 @@
         "excitement"
       ],
       "id": "27159",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "きらめいて決める"
       },
@@ -1082,6 +1200,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ポーズ",
         "きらめき",
@@ -1123,9 +1244,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "27161",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "手を振ってバイバイ"
@@ -1140,11 +1265,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "Bye",
         "手を振る",
         "ハート"
-      ]
+      ],
+      "text_ja": "Bye"
     }
   ],
   "license": "CC0-1.0",

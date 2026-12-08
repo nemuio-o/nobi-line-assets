@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、お願い・質問・謝罪などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,9 @@
       "id": "940455361",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "終電どこ?"
@@ -41,6 +55,10 @@
         "joy"
       ],
       "id": "940455362",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "飲みすぎた"
       },
@@ -70,6 +88,9 @@
         "confusion"
       ],
       "id": "940455363",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "記憶ない"
       },
@@ -101,6 +122,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "まだ飲む"
       },
@@ -114,6 +139,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "まだ飲む",
         "ビール",
@@ -132,6 +160,10 @@
       "id": "940455365",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "もう無理"
@@ -165,6 +197,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "帰れる?"
       },
@@ -196,6 +231,9 @@
       "id": "940455367",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "やらかした"
@@ -229,6 +267,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "財布どこ?"
       },
@@ -258,6 +299,11 @@
         "joy"
       ],
       "id": "940455369",
+      "motif": [
+        "human",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "3軒目突入"
       },
@@ -288,6 +334,9 @@
       "id": "940455370",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "水ください"
@@ -321,6 +370,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "2軒目いこ"
       },
@@ -334,6 +387,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "2軒目",
         "はしご酒",
@@ -352,6 +408,9 @@
       "id": "940455372",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ごめんって"
@@ -385,6 +444,9 @@
       "intent": [
         "no"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "酔ってない"
       },
@@ -416,6 +478,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "迎えきて"
       },
@@ -445,6 +510,9 @@
         "sadness"
       ],
       "id": "940455375",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "頭いたい"
       },
@@ -474,6 +542,9 @@
         "calm"
       ],
       "id": "940455376",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "眠い…"
       },
@@ -505,6 +576,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "テンションMAX"
       },
@@ -518,6 +592,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "テンションMAX",
         "盛り上がり",
@@ -534,6 +611,10 @@
         "excitement"
       ],
       "id": "940455378",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "踊るぞ!"
       },
@@ -563,6 +644,11 @@
         "love"
       ],
       "id": "940455379",
+      "motif": [
+        "human",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "でも楽しい"
       },
@@ -595,6 +681,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "写真けして"
       },
@@ -608,6 +698,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "写真",
         "スマホ",
@@ -626,6 +719,10 @@
       "id": "940455381",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "誰これ?"
@@ -656,6 +753,10 @@
         "joy"
       ],
       "id": "940455382",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "歌うよー!"
       },
@@ -688,6 +789,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ほんとごめん"
       },
@@ -717,6 +821,11 @@
         "joy"
       ],
       "id": "940455384",
+      "motif": [
+        "human",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "絡み酒です"
       },
@@ -748,6 +857,10 @@
       "id": "940455385",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "ラーメン行こ"
@@ -781,6 +894,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "お会計まだ?"
       },
@@ -813,6 +930,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "飲ませすぎ!"
       },
@@ -826,6 +946,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "飲ませすぎ",
         "ツッコミ",
@@ -843,6 +966,10 @@
       "id": "940455388",
       "intent": [
         "no"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "泣いてない"
@@ -875,6 +1002,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "一口ちょうだい"
       },
@@ -905,6 +1036,10 @@
       "id": "940455390",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "寝たら負け"
@@ -938,6 +1073,10 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "店員さんすみません"
       },
@@ -969,6 +1108,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "これは水"
       },
@@ -982,6 +1125,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "水",
         "焼酎",
@@ -999,6 +1145,10 @@
       "id": "940455393",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "チェイサー大事"
@@ -1032,6 +1182,11 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "カラオケ行く"
       },
@@ -1061,6 +1216,10 @@
         "sadness"
       ],
       "id": "940455395",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "二日酔い確定"
       },
@@ -1093,6 +1252,10 @@
       "intent": [
         "ok"
       ],
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "まだいける"
       },
@@ -1106,6 +1269,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "まだいける",
         "ビール",
@@ -1125,6 +1291,10 @@
       "intent": [
         "question",
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "家ついた?"
@@ -1158,6 +1328,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "化粧どこいった"
       },
@@ -1190,6 +1363,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "今日は伝説"
       },
@@ -1203,6 +1379,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "伝説",
         "楽しい",
@@ -1222,6 +1401,10 @@
       "intent": [
         "celebrate",
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "おつかれ乾杯!"

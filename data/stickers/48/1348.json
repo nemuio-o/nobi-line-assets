@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、質問・同意・応援などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -7,9 +18,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "24226",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "元気にハロー"
@@ -28,7 +43,8 @@
         "あいさつ",
         "オレンジ色の魚",
         "水色の文字"
-      ]
+      ],
+      "text_ja": "HELLO"
     },
     {
       "description": {
@@ -38,9 +54,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "24227",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "魚たちからありがとう"
@@ -59,7 +79,8 @@
         "ありがとう",
         "魚",
         "黄色い文字"
-      ]
+      ],
+      "text_ja": "THANK YOU!"
     },
     {
       "description": {
@@ -100,6 +121,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "魚が首をかしげる"
       },
@@ -127,9 +151,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "24230",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "笑顔でイエス"
@@ -148,7 +176,8 @@
         "肯定",
         "オレンジ色の魚",
         "YES"
-      ]
+      ],
+      "text_ja": "YES"
     },
     {
       "description": {
@@ -159,6 +188,10 @@
         "joy"
       ],
       "id": "24231",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "ハートに囲まれて泳ぐ"
       },
@@ -172,6 +205,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハート",
         "泳ぐ",
@@ -186,6 +222,9 @@
         "calm"
       ],
       "id": "24232",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "三羽そろって"
       },
@@ -214,6 +253,9 @@
         "joy"
       ],
       "id": "24233",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "魚が寄り添う"
       },
@@ -240,9 +282,13 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "24234",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "今すぐ行こう"
@@ -257,11 +303,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "NOW",
         "黄色い魚",
         "水しぶき"
-      ]
+      ],
+      "text_ja": "NOW!"
     },
     {
       "description": {
@@ -272,6 +322,9 @@
         "tired"
       ],
       "id": "24235",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぶるぶる震える"
       },
@@ -298,9 +351,14 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "24236",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "こっちへ来て"
@@ -315,11 +373,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "呼ぶ",
         "魚",
         "FOLLOW ME"
-      ]
+      ],
+      "text_ja": "FOLLOW ME!"
     },
     {
       "description": {
@@ -330,6 +392,9 @@
         "joy"
       ],
       "id": "24237",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "きらりと見つめる"
       },
@@ -357,6 +422,9 @@
         "calm"
       ],
       "id": "24238",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "青い魚が泳ぐ"
       },
@@ -384,6 +452,7 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "24239",
       "intent": [
         "farewell"
@@ -401,11 +470,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "またね",
         "ヒトデ",
         "ピンク"
-      ]
+      ],
+      "text_ja": "See you"
     },
     {
       "description": {
@@ -414,10 +487,14 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "24240",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ふくらんでノー"
@@ -436,7 +513,8 @@
         "拒否",
         "ふぐ",
         "NO"
-      ]
+      ],
+      "text_ja": "NO!"
     },
     {
       "description": {
@@ -446,6 +524,9 @@
         "joy"
       ],
       "id": "24241",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "音符と一緒に泳ぐ"
       },
@@ -473,7 +554,11 @@
         "tired",
         "excitement"
       ],
+      "has_text": true,
       "id": "24242",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "おなかがすいたサメ"
       },
@@ -491,7 +576,8 @@
         "サメ",
         "空腹",
         "I'm hungry"
-      ]
+      ],
+      "text_ja": "I'm HUNGRY"
     },
     {
       "description": {
@@ -502,6 +588,9 @@
         "surprise"
       ],
       "id": "24243",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "大きなサメにびっくり"
       },
@@ -529,7 +618,11 @@
         "fear",
         "excitement"
       ],
+      "has_text": true,
       "id": "24244",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "魚たちが大声で叫ぶ"
       },
@@ -547,7 +640,8 @@
         "二匹",
         "叫ぶ",
         "NOOOO"
-      ]
+      ],
+      "text_ja": "NOOOO!"
     },
     {
       "description": {
@@ -557,6 +651,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "24245",
       "name": {
         "ja": "サメが大笑い"
@@ -575,7 +670,8 @@
         "サメ",
         "笑い",
         "HA HA HA"
-      ]
+      ],
+      "text_ja": "HA HA HA"
     },
     {
       "description": {
@@ -585,7 +681,11 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "24246",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "魚は仲間"
       },
@@ -603,7 +703,8 @@
         "サメ",
         "仲間",
         "魚"
-      ]
+      ],
+      "text_ja": "FISH ARE FRIENDS"
     },
     {
       "description": {
@@ -613,6 +714,9 @@
         "confusion"
       ],
       "id": "24247",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "考え込む魚"
       },
@@ -639,9 +743,13 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "24248",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "勢いよくゴー"
@@ -660,7 +768,8 @@
         "GO",
         "魚",
         "勢い"
-      ]
+      ],
+      "text_ja": "GO!!!"
     },
     {
       "description": {
@@ -697,10 +806,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "24250",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "魚がオーケー"
@@ -715,11 +828,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "OK",
         "カラフルな魚",
         "肯定"
-      ]
+      ],
+      "text_ja": "OK!"
     },
     {
       "description": {
@@ -756,9 +873,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "24252",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "タツノオトシゴのごめんね"
@@ -777,7 +898,8 @@
         "ごめんね",
         "タツノオトシゴ",
         "謝る"
-      ]
+      ],
+      "text_ja": "Sorry..."
     },
     {
       "description": {
@@ -788,6 +910,10 @@
         "love"
       ],
       "id": "24253",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "海の仲間たち"
       },
@@ -814,10 +940,14 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "24254",
       "intent": [
         "question",
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "大丈夫かたずねる"
@@ -836,7 +966,8 @@
         "大丈夫",
         "二匹",
         "問いかけ"
-      ]
+      ],
+      "text_ja": "Are you OK?"
     },
     {
       "description": {
@@ -846,9 +977,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "24255",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "一緒に行こう"
@@ -867,7 +1002,8 @@
         "LET'S GO",
         "カメ",
         "海藻"
-      ]
+      ],
+      "text_ja": "LET'S GO!"
     },
     {
       "description": {
@@ -877,9 +1013,13 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "24256",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "魚がびっくり"
@@ -898,7 +1038,8 @@
         "驚き",
         "オレンジ色の魚",
         "WHAT"
-      ]
+      ],
+      "text_ja": "WHAT?"
     },
     {
       "description": {
@@ -908,6 +1049,10 @@
         "joy"
       ],
       "id": "24257",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "音楽に合わせて泳ぐ"
       },
@@ -935,9 +1080,13 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "24258",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "今の聞いた？"
@@ -956,7 +1105,8 @@
         "聞き返す",
         "青い魚",
         "驚き"
-      ]
+      ],
+      "text_ja": "DID I SAY THAT?"
     },
     {
       "description": {
@@ -966,9 +1116,13 @@
         "anger",
         "excitement"
       ],
+      "has_text": true,
       "id": "24259",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ぼくのもの"
@@ -987,7 +1141,8 @@
         "主張",
         "鳥",
         "MINE"
-      ]
+      ],
+      "text_ja": "MINE!"
     },
     {
       "description": {
@@ -997,9 +1152,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "24260",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "花を添えておめでとう"
@@ -1014,11 +1174,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "お祝い",
         "青い魚",
         "花"
-      ]
+      ],
+      "text_ja": "CONGRATS!"
     },
     {
       "description": {
@@ -1028,9 +1192,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "24261",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "海の仲間がお出迎え"
@@ -1049,7 +1218,8 @@
         "歓迎",
         "魚たち",
         "WELCOME"
-      ]
+      ],
+      "text_ja": "WELCOME"
     },
     {
       "description": {
@@ -1059,6 +1229,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "24262",
       "intent": [
         "encourage"
@@ -1080,7 +1251,8 @@
         "幸運",
         "カメ",
         "GOOD LUCK"
-      ]
+      ],
+      "text_ja": "GOOD LUCK!"
     },
     {
       "description": {
@@ -1090,9 +1262,13 @@
         "surprise",
         "joy"
       ],
+      "has_text": true,
       "id": "24263",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "魚がサプライズ"
@@ -1111,7 +1287,8 @@
         "驚き",
         "オレンジ色の魚",
         "SURPRISE"
-      ]
+      ],
+      "text_ja": "SURPRISE!"
     },
     {
       "description": {
@@ -1121,10 +1298,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "24264",
       "intent": [
         "answer",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "鳥が了解"
@@ -1143,7 +1324,8 @@
         "了解",
         "鳥",
         "ROGER"
-      ]
+      ],
+      "text_ja": "ROGER"
     },
     {
       "description": {
@@ -1154,6 +1336,10 @@
         "joy"
       ],
       "id": "24265",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "魚たちのラブ"
       },
@@ -1167,6 +1353,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "愛情",
         "二匹",

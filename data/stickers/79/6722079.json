@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、返答・お願い・あいさつなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +19,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "156515374",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "おはようございますと目玉焼き・ソーセージのイラスト"
@@ -25,12 +40,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "目玉焼き",
         "朝食",
         "おはよう"
-      ]
+      ],
+      "text_ja": "おはようございます"
     },
     {
       "description": {
@@ -40,9 +59,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "156515375",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "アリガトウゴザイマスと3色の花イラスト"
@@ -57,12 +80,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "花",
         "ありがとう",
         "感謝"
-      ]
+      ],
+      "text_ja": "アリガトウ"
     },
     {
       "description": {
@@ -72,10 +99,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "156515376",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "いいねとカラフルな金平糖のイラスト"
@@ -90,12 +121,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn",
+        "pop"
+      ],
       "tags": [
         "手描き",
         "金平糖",
         "いいね",
         "カラフル"
-      ]
+      ],
+      "text_ja": "いいね"
     },
     {
       "description": {
@@ -104,10 +141,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "156515377",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "わかりましたと紫陽花の花イラスト"
@@ -122,12 +163,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "紫陽花",
         "花",
         "わかりました"
-      ]
+      ],
+      "text_ja": "わかりました"
     },
     {
       "description": {
@@ -137,6 +183,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "156515378",
       "intent": [
         "request"
@@ -154,12 +201,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "realistic"
+      ],
       "tags": [
         "手描き",
         "カメラ",
         "写真",
         "誘い"
-      ]
+      ],
+      "text_ja": "写真撮ろう！"
     },
     {
       "description": {
@@ -169,10 +221,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "156515379",
       "intent": [
         "farewell",
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "Have a nice trip!と飛行機のイラスト"
@@ -187,12 +243,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "飛行機",
         "旅行",
         "英語"
-      ]
+      ],
+      "text_ja": "Have a nice trip!"
     },
     {
       "description": {
@@ -202,9 +262,14 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "156515380",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "いただきますと2つのおにぎりイラスト"
@@ -219,12 +284,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "おにぎり",
         "いただきます",
         "食事"
-      ]
+      ],
+      "text_ja": "いただきます"
     },
     {
       "description": {
@@ -234,10 +303,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "156515381",
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "いってらっしゃいと麦わら帽子のイラスト"
@@ -252,11 +326,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "麦わら帽子",
         "いってらっしゃい"
-      ]
+      ],
+      "text_ja": "いってらっしゃい"
     },
     {
       "description": {
@@ -265,7 +343,11 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "156515382",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "つかれたと3匹の青い魚イラスト"
       },
@@ -279,12 +361,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "魚",
         "疲れた",
         "シュール"
-      ]
+      ],
+      "text_ja": "つかれた"
     },
     {
       "description": {
@@ -294,9 +381,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "156515383",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "あのねと3本のマッチ棒のような花イラスト"
@@ -311,12 +403,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "花",
         "あのね",
         "呼びかけ"
-      ]
+      ],
+      "text_ja": "あ の ね"
     },
     {
       "description": {
@@ -326,9 +423,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "156515384",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "頑張ってねと鉢植えサボテンのイラスト"
@@ -343,12 +444,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "サボテン",
         "頑張って",
         "応援"
-      ]
+      ],
+      "text_ja": "頑張ってね"
     },
     {
       "description": {
@@ -358,9 +463,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "156515385",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "オメデトウゴザイマスと花かごのイラスト"
@@ -375,12 +485,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "花かご",
         "おめでとう",
         "お祝い"
-      ]
+      ],
+      "text_ja": "オメデトウゴザイマス"
     },
     {
       "description": {
@@ -390,9 +505,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "156515386",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "好き嫌いある？？と2本のアスパラガス"
@@ -407,12 +526,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "アスパラガス",
         "野菜",
         "質問"
-      ]
+      ],
+      "text_ja": "好き嫌いある？？"
     },
     {
       "description": {
@@ -422,6 +545,7 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "156515387",
       "intent": [
         "comfort",
@@ -440,12 +564,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "ジュース",
         "応援",
         "メッセージ"
-      ]
+      ],
+      "text_ja": "君にいいことがあるように"
     },
     {
       "description": {
@@ -454,9 +582,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "156515388",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ごめんなさい…と割れた卵の殻のイラスト"
@@ -471,12 +603,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "卵",
         "ごめんなさい",
         "謝罪"
-      ]
+      ],
+      "text_ja": "ごめんなさい…"
     },
     {
       "description": {
@@ -486,9 +622,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "156515389",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "おいでと空を飛ぶ青い鳥のイラスト"
@@ -503,12 +644,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "青い鳥",
         "鳥",
         "おいで"
-      ]
+      ],
+      "text_ja": "おいで"
     },
     {
       "description": {
@@ -518,9 +663,13 @@
         "calm",
         "excitement"
       ],
+      "has_text": true,
       "id": "156515390",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "移動中と走る赤い車のイラスト"
@@ -535,11 +684,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "車",
         "移動中"
-      ]
+      ],
+      "text_ja": "移動中"
     },
     {
       "description": {
@@ -548,6 +701,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "156515391",
       "intent": [
         "question",
@@ -566,12 +720,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "retro"
+      ],
       "tags": [
         "手描き",
         "黒電話",
         "電話",
         "質問"
-      ]
+      ],
+      "text_ja": "今TELできる？"
     },
     {
       "description": {
@@ -581,10 +740,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "156515392",
       "intent": [
         "request",
         "celebrate"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "飲みましょうと乾杯するビールジョッキ"
@@ -599,12 +762,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "ビール",
         "乾杯",
         "飲み会"
-      ]
+      ],
+      "text_ja": "＼飲みましょう／"
     },
     {
       "description": {
@@ -614,10 +781,14 @@
         "fear",
         "sadness"
       ],
+      "has_text": true,
       "id": "156515393",
       "intent": [
         "apology",
         "answer"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ちょっと遅れます…と時計のイラスト"
@@ -632,12 +803,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "時計",
         "遅刻",
         "謝罪"
-      ]
+      ],
+      "text_ja": "ちょっと遅れます…"
     },
     {
       "description": {
@@ -646,9 +821,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "156515394",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "仕事中とノートパソコン・マウスのイラスト"
@@ -663,11 +842,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "パソコン",
         "仕事中"
-      ]
+      ],
+      "text_ja": "仕事中"
     },
     {
       "description": {
@@ -677,6 +860,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "156515395",
       "name": {
         "ja": "ワクワクドキドキと蜂蜜壺とミツバチのイラスト"
@@ -691,12 +875,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "蜂蜜",
         "ミツバチ",
         "ワクワク"
-      ]
+      ],
+      "text_ja": "HONEY"
     },
     {
       "description": {
@@ -706,6 +894,7 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "156515396",
       "intent": [
         "no",
@@ -724,12 +913,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "カブトムシ",
         "虫",
         "NG"
-      ]
+      ],
+      "text_ja": "NGです…"
     },
     {
       "description": {
@@ -739,7 +932,12 @@
         "tired",
         "excitement"
       ],
+      "has_text": true,
       "id": "156515397",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "オナカスイタと3段アイスクリームのイラスト"
       },
@@ -753,11 +951,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "アイスクリーム",
         "お腹すいた"
-      ]
+      ],
+      "text_ja": "オナカスイタ"
     },
     {
       "description": {
@@ -767,10 +970,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "156515398",
       "intent": [
         "request",
         "greeting"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "よろしくねと2本のニンジンのイラスト"
@@ -785,12 +992,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "ニンジン",
         "野菜",
         "よろしく"
-      ]
+      ],
+      "text_ja": "よろしくね"
     },
     {
       "description": {
@@ -800,10 +1011,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "156515399",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "了解と2つのなると巻きのイラスト"
@@ -818,12 +1033,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "なると",
         "了解",
         "承諾"
-      ]
+      ],
+      "text_ja": "了解"
     },
     {
       "description": {
@@ -833,6 +1053,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "156515400",
       "intent": [
         "farewell"
@@ -850,12 +1071,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "pop"
+      ],
       "tags": [
         "手描き",
         "キャンディ",
         "またね",
         "さよなら"
-      ]
+      ],
+      "text_ja": "またね"
     },
     {
       "description": {
@@ -865,10 +1091,15 @@
         "calm",
         "surprise"
       ],
+      "has_text": true,
       "id": "156515401",
       "intent": [
         "agree",
         "answer"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "なるほどと光る電球のイラスト"
@@ -883,12 +1114,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "電球",
         "なるほど",
         "納得"
-      ]
+      ],
+      "text_ja": "なるほど"
     },
     {
       "description": {
@@ -898,10 +1133,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "156515402",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "お疲れ様でした！とひまわりのイラスト"
@@ -916,12 +1155,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "ひまわり",
         "花",
         "お疲れ様"
-      ]
+      ],
+      "text_ja": "お疲れ様"
     },
     {
       "description": {
@@ -930,6 +1174,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "156515403",
       "intent": [
         "answer"
@@ -947,11 +1192,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "歯ブラシ",
         "準備中"
-      ]
+      ],
+      "text_ja": "準備中"
     },
     {
       "description": {
@@ -964,6 +1213,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "OKです!!とドーナツのイラスト"
@@ -978,6 +1230,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "ドーナツ",
@@ -993,7 +1248,11 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "156515405",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "LOVEと手でハートを作るイラスト"
       },
@@ -1007,12 +1266,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "ハート",
         "LOVE",
         "手"
-      ]
+      ],
+      "text_ja": "LOVE"
     },
     {
       "description": {
@@ -1021,7 +1284,11 @@
       "emotion": [
         "fear"
       ],
+      "has_text": true,
       "id": "156515406",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "コワイヨと緑のヘビのイラスト"
       },
@@ -1035,12 +1302,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "ヘビ",
         "爬虫類",
         "怖い"
-      ]
+      ],
+      "text_ja": "コワイヨ"
     },
     {
       "description": {
@@ -1050,10 +1321,14 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "156515407",
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "おやすみなさいと三日月・星のイラスト"
@@ -1068,12 +1343,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "三日月",
         "星",
         "おやすみ"
-      ]
+      ],
+      "text_ja": "おやすみなさい"
     },
     {
       "description": {
@@ -1082,9 +1361,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "156515408",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "待ってますと開いた緑の本のイラスト"
@@ -1099,12 +1383,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "本",
         "読書",
         "待ってます"
-      ]
+      ],
+      "text_ja": "待ってます"
     },
     {
       "description": {
@@ -1113,7 +1401,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "156515409",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "嬉とぶどう・りんごのイラスト"
       },
@@ -1127,12 +1419,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "ぶどう",
         "りんご",
         "嬉しい"
-      ]
+      ],
+      "text_ja": "嬉"
     },
     {
       "description": {
@@ -1142,10 +1438,15 @@
         "calm",
         "fear"
       ],
+      "has_text": true,
       "id": "156515410",
       "intent": [
         "comfort",
         "farewell"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "気をつけて!!と自転車のイラスト"
@@ -1160,11 +1461,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "手描き",
         "自転車",
         "気をつけて"
-      ]
+      ],
+      "text_ja": "気をつけて!!"
     },
     {
       "description": {
@@ -1174,9 +1480,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "156515411",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "映画みようよとポップコーン・ドリンク"
@@ -1191,12 +1502,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "pop"
+      ],
       "tags": [
         "手描き",
         "映画",
         "ポップコーン",
         "誘い"
-      ]
+      ],
+      "text_ja": "映画みようよ"
     },
     {
       "description": {
@@ -1205,10 +1521,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "156515412",
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "確認しますと青いレンズの眼鏡イラスト"
@@ -1223,11 +1544,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "眼鏡",
         "確認します"
-      ]
+      ],
+      "text_ja": "確認します"
     },
     {
       "description": {
@@ -1237,6 +1562,7 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "156515413",
       "intent": [
         "comfort"
@@ -1254,12 +1580,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "ティッシュ",
         "お大事に",
         "気遣い"
-      ]
+      ],
+      "text_ja": "お大事に"
     }
   ],
   "license": "CC0-1.0",

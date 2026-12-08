@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、同意・了解・OK・お礼などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -13,6 +23,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "敬礼して「かしこまりました」と答えるエプロン姿のパーマ女性"
       },
@@ -26,6 +39,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おばちゃん",
         "エプロン",
@@ -47,6 +63,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "スーツ姿でビシッと敬礼し「了解しました」と答えるパーマ女性"
       },
@@ -60,6 +79,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おばちゃん",
         "スーツ",
@@ -79,6 +101,9 @@
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "右手を高く挙げて「はーい」と返事するエプロン姿の女性"
@@ -109,10 +134,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "398920641",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "両手を上げてガッツポーズし「OKです」と答えるエプロン姿の女性"
@@ -127,13 +156,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おばちゃん",
         "エプロン",
         "OKです",
         "了解",
         "笑顔"
-      ]
+      ],
+      "text_ja": "OKです"
     },
     {
       "description": {
@@ -148,6 +181,9 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "片膝をついて「よろしくおねがいします」と挨拶するエプロン姿の女性"
       },
@@ -161,6 +197,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おばちゃん",
         "エプロン",
@@ -182,6 +221,9 @@
         "request",
         "apology"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "頭をかいて「すみませんがよろしくおねがいします」と頼む女性"
       },
@@ -195,6 +237,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おばちゃん",
         "エプロン",
@@ -216,6 +261,10 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "白い犬を抱えて「お世話になります」と挨拶するエプロン姿の女性"
       },
@@ -229,6 +278,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おばちゃん",
         "犬",
@@ -249,6 +301,11 @@
       "intent": [
         "thanks",
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "白い犬と並んで正座し「お世話になりました」と感謝する女性"
@@ -279,10 +336,14 @@
         "gratitude",
         "excitement"
       ],
+      "has_text": true,
       "id": "398920646",
       "intent": [
         "thanks",
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "赤いジャージ姿で口に手を当て「今日はありがとうございました！」と叫ぶ女性"
@@ -297,13 +358,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "おばちゃん",
         "ジャージ",
         "今日はありがとうございました",
         "感謝",
         "元気"
-      ]
+      ],
+      "text_ja": "今日はありがとうございました！"
     },
     {
       "description": {
@@ -316,6 +382,10 @@
       "id": "398920647",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "花に囲まれ嬉し涙を流して「感謝です…」と手を合わせる女性"
@@ -330,6 +400,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "おばちゃん",
         "感謝です",
@@ -350,6 +423,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "胸に手を当てて「ありがとうございます」と微笑むエプロン姿の女性"
       },
@@ -363,6 +439,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おばちゃん",
         "エプロン",
@@ -383,6 +462,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "正座して「ペコ」と頭を下げ「ありがとうございました」と礼をする女性"
       },
@@ -396,6 +478,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おばちゃん",
         "エプロン",
@@ -416,6 +501,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "灰色の猫を抱っこして「いつもありがとうございます」と感謝する女性"
       },
@@ -429,6 +518,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おばちゃん",
         "猫",
@@ -451,6 +543,9 @@
         "thanks",
         "apology"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "両手を前で揃えて「ペコリ」と立礼するエプロン姿の女性"
       },
@@ -464,6 +559,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おばちゃん",
         "エプロン",
@@ -483,6 +581,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "汗を垂らして手を合わせ「ごめんなさい」と謝るエプロン姿の女性"
       },
@@ -496,6 +597,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おばちゃん",
         "エプロン",
@@ -514,6 +618,9 @@
       "id": "398920653",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "涙を流して土下座し「すみませんでした」と深く詫びる女性"
@@ -549,6 +656,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ピンクの布団とナイトキャップで「おやすみなさい」と眠る女性"
       },
@@ -562,6 +673,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おばちゃん",
         "おやすみなさい",
@@ -577,9 +691,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "398920655",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "大きな目玉焼きの黄身の中から「おはようございます」と挨拶する女性"
@@ -600,7 +718,8 @@
         "目玉焼き",
         "朝食",
         "朝"
-      ]
+      ],
+      "text_ja": "おはようございます"
     },
     {
       "description": {
@@ -613,6 +732,10 @@
       "id": "398920656",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "小花を添えて手を振り「いえいえ〜」と謙遜するエプロン姿の女性"
@@ -627,6 +750,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おばちゃん",
         "エプロン",
@@ -642,9 +768,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "398920657",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "サムズアップして「いいですね！」と賛成するエプロン姿の女性"
@@ -659,13 +789,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "おばちゃん",
         "エプロン",
         "いいですね",
         "サムズアップ",
         "キラキラ"
-      ]
+      ],
+      "text_ja": "いいですね！"
     },
     {
       "description": {
@@ -680,6 +814,9 @@
         "comfort",
         "ok"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "両手を前に出して「お気遣いなく」と優しく応じる女性"
       },
@@ -693,6 +830,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おばちゃん",
         "エプロン",
@@ -710,6 +850,10 @@
         "excitement"
       ],
       "id": "398920659",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "音符を飛ばしてそわそわ踊り「楽しみにしてます」と喜ぶ女性"
       },
@@ -723,6 +867,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "おばちゃん",
         "エプロン",
@@ -743,6 +890,10 @@
       "intent": [
         "greeting",
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "ケーキと飲み物のトレイを運び「おつかれ様です」と労う女性"
@@ -779,6 +930,9 @@
         "ok",
         "comfort"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "寝そべって片手を挙げ「大丈夫ですよ〜」と気楽に応じる女性"
       },
@@ -811,6 +965,9 @@
       "id": "398920662",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ハチマキと赤ジャージで駆け出し「がんばりましょう」と鼓舞する女性"
@@ -845,6 +1002,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "チアリーダー姿でポンポンを振り「応援してます」とエールを送る女性"
       },
@@ -858,6 +1018,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おばちゃん",
         "チアリーダー",
@@ -879,6 +1042,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "体を傾けて片手を差し出し「ぜひどうぞ」と勧める女性"
       },
@@ -892,6 +1058,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おばちゃん",
         "エプロン",
@@ -911,6 +1080,9 @@
       "id": "398920665",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "赤いリンゴを両手に持ち「お大事になさって下さい」と見舞う女性"
@@ -941,10 +1113,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "398920666",
       "intent": [
         "agree",
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "人差し指を立てて「そうです！」と勢いよく肯定する女性"
@@ -965,7 +1141,8 @@
         "肯定",
         "吹き出し",
         "指さし"
-      ]
+      ],
+      "text_ja": "そうです！"
     },
     {
       "description": {
@@ -977,6 +1154,9 @@
       "id": "398920667",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "「賛成」の札を掲げて「でーす」と同意するエプロン姿の女性"
@@ -1007,6 +1187,10 @@
         "joy"
       ],
       "id": "398920668",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "カップケーキを前にフォークを持ち「いただきます」と喜ぶ女性"
       },
@@ -1020,6 +1204,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "おばちゃん",
         "いただきます",
@@ -1039,6 +1226,11 @@
       "id": "398920669",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "空のお皿を前にハートを浮かべ「ごちそうさまでした」と満足する女性"
@@ -1073,6 +1265,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ピンクのハートを抱えて「心中お察しします」と寄り添う女性"
       },
@@ -1086,6 +1282,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おばちゃん",
         "エプロン",
@@ -1106,6 +1305,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "灰色の猫と一緒に手を挙げ「ごぶさたしてます」と挨拶する女性"
       },
@@ -1119,6 +1322,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おばちゃん",
         "猫",
@@ -1139,6 +1345,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "胸を叩いて「もちろんです」と快諾するエプロン姿の女性"
@@ -1172,6 +1381,9 @@
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "足を渦巻きにして猛スピードで「急ぎます！」と走る女性"
@@ -1207,6 +1419,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "胸をドンドンと叩いて「お任せください」と請け負う女性"
       },
@@ -1220,6 +1435,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おばちゃん",
         "エプロン",
@@ -1240,6 +1458,10 @@
       "intent": [
         "agree",
         "answer"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "電球をひらめかせて「なるほどです」と納得する女性"
@@ -1269,10 +1491,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "398920676",
       "intent": [
         "request",
         "question"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "眼鏡をかけて「ご意見お待ちしてます」の看板を掲げる女性"
@@ -1293,7 +1520,8 @@
         "ご意見お待ちしてます",
         "看板",
         "相談"
-      ]
+      ],
+      "text_ja": "ご意見お待ちしてます"
     },
     {
       "description": {
@@ -1306,6 +1534,9 @@
       "id": "398920677",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ドアから顔を出して「それではまた」と退室する女性"

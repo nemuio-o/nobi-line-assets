@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "family"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・お願い・慰め・気遣いなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +19,13 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "77690598",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "おはようと眠そうに目をこする白クマ"
@@ -30,7 +45,8 @@
         "白クマ",
         "おはよう",
         "眠い"
-      ]
+      ],
+      "text_ja": "おはよう"
     },
     {
       "description": {
@@ -41,6 +57,10 @@
         "excitement"
       ],
       "id": "77690599",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "かいものとピンクのがま口財布を持つ白クマ"
       },
@@ -54,6 +74,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "クマ",
         "白クマ",
@@ -70,6 +93,10 @@
         "excitement"
       ],
       "id": "77690600",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ネットショッピングとスマホを見つめる茶色いクマ"
       },
@@ -83,6 +110,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "クマ",
         "スマホ",
@@ -98,7 +129,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": false,
       "id": "77690601",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "スマホ画面に夢中で目を輝かせる茶色いクマ"
       },
@@ -112,6 +148,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "クマ",
         "スマホ",
@@ -127,7 +167,13 @@
         "joy",
         "calm"
       ],
+      "has_text": false,
       "id": "77690602",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "寝転んでスマホをいじる白クマ"
       },
@@ -141,6 +187,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "クマ",
         "白クマ",
@@ -157,6 +206,10 @@
         "joy"
       ],
       "id": "77690603",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "まだかなまだかなと荷物を待つ白クマ"
       },
@@ -188,6 +241,10 @@
       "id": "77690604",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "とどいたと段ボール箱を抱えて喜ぶ白クマ"
@@ -222,6 +279,9 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "いってきますと片手を上げて歩く白クマ"
       },
@@ -253,6 +313,10 @@
       "id": "77690606",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "いこうと星を浮かべて振り返る白クマ"
@@ -286,6 +350,10 @@
         "request",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ヨロシク!!とウィンクして手を振る白クマ"
       },
@@ -318,6 +386,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "さそって♪と手を合わせる白クマ"
       },
@@ -331,6 +403,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "クマ",
         "白クマ",
@@ -350,6 +425,9 @@
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "いくいく♪と両手を上げて喜ぶ白クマ"
@@ -383,6 +461,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "いそいでまーすとカタツムリに乗って走る白クマ"
       },
@@ -415,6 +496,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ちょっとぉー!?と青ざめて突っ込む白クマ"
       },
@@ -428,6 +512,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "クマ",
         "白クマ",
@@ -446,6 +533,9 @@
       "id": "77690612",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "マッテーー!!と青ざめて追いかける白クマ"
@@ -476,6 +566,9 @@
         "sadness"
       ],
       "id": "77690613",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぱたり…と床に突っ伏して倒れる白クマ"
       },
@@ -504,10 +597,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "77690614",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "YESと黄色い星に囲まれて喜ぶ白クマ"
@@ -527,7 +625,8 @@
         "白クマ",
         "YES",
         "承諾"
-      ]
+      ],
+      "text_ja": "YES"
     },
     {
       "description": {
@@ -541,6 +640,9 @@
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "NO!と両腕を交差させて断る白クマ"
@@ -573,6 +675,9 @@
       "id": "77690616",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ごめんねと汗をかいて謝る白クマ"
@@ -607,6 +712,9 @@
         "thanks",
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ペコリと深々とお辞儀する白クマ"
       },
@@ -620,6 +728,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "クマ",
         "白クマ",
@@ -635,6 +746,9 @@
         "sadness"
       ],
       "id": "77690618",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "いきたかったなぁ…と石を蹴って落ち込む白クマ"
       },
@@ -666,6 +780,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ざんねんと一粒の涙を流す白クマ"
       },
@@ -694,10 +811,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "77690620",
       "intent": [
         "farewell",
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "きをつけてね★と口に手を当てて呼ぶ白クマ"
@@ -717,7 +838,8 @@
         "白クマ",
         "気をつけて",
         "見送り"
-      ]
+      ],
+      "text_ja": "きをつけてね★"
     },
     {
       "description": {
@@ -732,6 +854,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "りょうかいとピースサインをする白クマ"
       },
@@ -745,6 +870,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "クマ",
         "白クマ",
@@ -760,7 +888,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "77690622",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "SALEの赤い看板を掲げて目を輝かせる白クマ"
       },
@@ -780,7 +912,8 @@
         "SALE",
         "買い物",
         "セール"
-      ]
+      ],
+      "text_ja": "SALE"
     },
     {
       "description": {
@@ -791,6 +924,9 @@
         "fear"
       ],
       "id": "77690623",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "たかい…と青ざめて目玉が飛び出る白クマ"
       },
@@ -821,6 +957,9 @@
         "gratitude"
       ],
       "id": "77690624",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "やすいと感涙して手を合わせる白クマ"
       },
@@ -834,6 +973,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "クマ",
         "白クマ",
@@ -851,6 +993,10 @@
         "joy"
       ],
       "id": "77690625",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "はっけんと双眼鏡を覗く白クマ"
       },
@@ -883,6 +1029,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "みせて♪と赤い虫眼鏡を構える白クマ"
       },
@@ -896,6 +1046,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "クマ",
         "白クマ",
@@ -912,6 +1065,9 @@
         "sadness"
       ],
       "id": "77690627",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "いいなあ…とよだれを垂らして羨む白クマ"
       },
@@ -925,6 +1081,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "クマ",
         "白クマ",
@@ -944,6 +1103,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "かして♪と音符を浮かべて微笑む白クマ"
       },
@@ -957,6 +1120,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "クマ",
         "白クマ",
@@ -976,6 +1142,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ちょーだいとキラキラしながら拝む白クマ"
       },
@@ -989,6 +1158,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "クマ",
         "白クマ",
@@ -1004,9 +1176,15 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "77690630",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "ありがとうとリボンの上で微笑む白クマ"
@@ -1021,13 +1199,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "クマ",
         "白クマ",
         "ありがとう",
         "リボン",
         "感謝"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -1038,6 +1221,10 @@
         "fear"
       ],
       "id": "77690631",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "こんなじかん!!と腕時計を見て焦る白クマ"
       },
@@ -1067,9 +1254,14 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "77690632",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ゆっくりとクローバーの中で寝転ぶ白クマ"
@@ -1090,7 +1282,8 @@
         "ゆっくり",
         "クローバー",
         "休憩"
-      ]
+      ],
+      "text_ja": "ゆっくり"
     },
     {
       "description": {
@@ -1101,6 +1294,11 @@
         "excitement"
       ],
       "id": "77690633",
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "おとながいと反物・生地を3本抱える白クマ"
       },
@@ -1114,6 +1312,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "クマ",
         "白クマ",
@@ -1133,6 +1334,9 @@
       "id": "77690634",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ただいまと買い物袋を2つ持って飛び跳ねる白クマ"
@@ -1167,6 +1371,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おかえりっ!!と両手を広げて迎える白クマ"
       },
@@ -1200,6 +1407,10 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "おつかれさまですと丁寧にお辞儀する白クマ"
       },
@@ -1213,6 +1424,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "クマ",
         "白クマ",
@@ -1233,6 +1447,10 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "おやすみ〜★と大きな黄色い星を抱く白クマ"
       },
@@ -1246,6 +1464,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "クマ",
         "白クマ",

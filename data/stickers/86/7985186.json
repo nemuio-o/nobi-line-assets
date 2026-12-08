@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "食べ物・グルメモチーフを中心に、同意・別れ・おやすみ・了解・OKなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +21,10 @@
       "id": "197042430",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "山﨑ビールのおは山﨑〜"
@@ -24,6 +39,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "ビール",
         "山﨑",
@@ -39,9 +57,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "197042431",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "山﨑ビールのありが山﨑〜"
@@ -61,7 +84,8 @@
         "山﨑",
         "ありがとう",
         "感謝"
-      ]
+      ],
+      "text_ja": "ありが山﨑〜"
     },
     {
       "description": {
@@ -71,9 +95,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "197042432",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "山﨑ビールのおめ山﨑〜"
@@ -93,7 +122,8 @@
         "山﨑",
         "おめでとう",
         "お祝い"
-      ]
+      ],
+      "text_ja": "おめ山﨑〜"
     },
     {
       "description": {
@@ -103,9 +133,14 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "197042433",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "山﨑ビールのおつかれ山﨑"
@@ -125,7 +160,8 @@
         "山﨑",
         "おつかれ",
         "労い"
-      ]
+      ],
+      "text_ja": "おつかれ山﨑"
     },
     {
       "description": {
@@ -135,9 +171,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "197042434",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "山﨑ビールですの自己紹介"
@@ -157,7 +198,8 @@
         "山﨑",
         "自己紹介",
         "挨拶"
-      ]
+      ],
+      "text_ja": "山﨑です"
     },
     {
       "description": {
@@ -167,9 +209,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "197042435",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "山﨑ビールのまたね山﨑"
@@ -189,7 +236,8 @@
         "山﨑",
         "またね",
         "挨拶"
-      ]
+      ],
+      "text_ja": "またね山﨑"
     },
     {
       "description": {
@@ -198,7 +246,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "197042436",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "山﨑ビールうすっ とりっ〜"
       },
@@ -217,7 +270,8 @@
         "山﨑",
         "枝豆",
         "おつまみ"
-      ]
+      ],
+      "text_ja": "山﨑うすっ とりっ〜"
     },
     {
       "description": {
@@ -227,7 +281,12 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "197042437",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "山﨑ビールの一番旗"
       },
@@ -246,7 +305,8 @@
         "山﨑",
         "一番",
         "応援"
-      ]
+      ],
+      "text_ja": "山﨑一番"
     },
     {
       "description": {
@@ -255,9 +315,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "197042438",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "山﨑ビールのバイバイ"
@@ -277,7 +342,8 @@
         "山﨑",
         "バイバイ",
         "お別れ"
-      ]
+      ],
+      "text_ja": "山﨑バイバイ"
     },
     {
       "description": {
@@ -286,9 +352,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "197042439",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "山﨑ビールのわかりみ"
@@ -308,7 +379,8 @@
         "山﨑",
         "わかりみ",
         "共感"
-      ]
+      ],
+      "text_ja": "山﨑わかりみ"
     },
     {
       "description": {
@@ -318,9 +390,14 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "197042440",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "山﨑ビールの寝る姿"
@@ -340,7 +417,8 @@
         "山﨑",
         "睡眠",
         "酔い"
-      ]
+      ],
+      "text_ja": "山﨑寝"
     },
     {
       "description": {
@@ -349,10 +427,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "197042441",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "山﨑ビールの了解よ"
@@ -372,7 +455,8 @@
         "山﨑",
         "了解",
         "OK"
-      ]
+      ],
+      "text_ja": "山﨑了解よ"
     },
     {
       "description": {
@@ -382,7 +466,12 @@
         "fear",
         "confusion"
       ],
+      "has_text": true,
       "id": "197042442",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "山﨑ビールの心配…"
       },
@@ -401,7 +490,8 @@
         "山﨑",
         "心配",
         "不安"
-      ]
+      ],
+      "text_ja": "山﨑心配…"
     },
     {
       "description": {
@@ -411,6 +501,10 @@
         "surprise"
       ],
       "id": "197042443",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "山﨑ビールのサングラス！？"
       },
@@ -439,9 +533,14 @@
         "confusion",
         "surprise"
       ],
+      "has_text": true,
       "id": "197042444",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "山﨑ビールのまじ山﨑？"
@@ -456,12 +555,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ビール",
         "山﨑",
         "マジ",
         "疑問"
-      ]
+      ],
+      "text_ja": "まじ山﨑？"
     },
     {
       "description": {
@@ -471,7 +574,12 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "197042445",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "山﨑ビールのまじ山﨑〜"
       },
@@ -490,7 +598,8 @@
         "山﨑",
         "相槌",
         "飲み会"
-      ]
+      ],
+      "text_ja": "まじ山﨑〜"
     },
     {
       "description": {
@@ -500,7 +609,13 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "197042446",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "猫耳山﨑ビールのニャーン"
       },
@@ -514,12 +629,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ビール",
         "山﨑",
         "猫耳",
         "かわいい"
-      ]
+      ],
+      "text_ja": "ニャーン"
     },
     {
       "description": {
@@ -528,9 +647,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "197042447",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "山﨑ビールのいいね山﨑"
@@ -550,7 +674,8 @@
         "山﨑",
         "いいね",
         "賛成"
-      ]
+      ],
+      "text_ja": "いいね山﨑"
     },
     {
       "description": {
@@ -560,10 +685,15 @@
         "disgust",
         "anger"
       ],
+      "has_text": true,
       "id": "197042448",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "山﨑ビールのよくない山﨑"
@@ -583,7 +713,8 @@
         "山﨑",
         "よくない",
         "不満"
-      ]
+      ],
+      "text_ja": "よくない山﨑"
     },
     {
       "description": {
@@ -593,7 +724,12 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "197042449",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "山﨑ビールのTHINKING YAMASAKI"
       },
@@ -612,7 +748,8 @@
         "山﨑",
         "考える",
         "思案"
-      ]
+      ],
+      "text_ja": "THINKING YAMASAKI"
     },
     {
       "description": {
@@ -622,9 +759,14 @@
         "joy",
         "confusion"
       ],
+      "has_text": true,
       "id": "197042450",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "山﨑ビールのどこながですか？"
@@ -644,7 +786,8 @@
         "山﨑",
         "質問",
         "飲み会"
-      ]
+      ],
+      "text_ja": "どこながですか？"
     },
     {
       "description": {
@@ -654,9 +797,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "197042451",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "山﨑ビールのハッピーニュー山﨑"
@@ -676,7 +824,8 @@
         "山﨑",
         "お祝い",
         "パーティー"
-      ]
+      ],
+      "text_ja": "ハッピーニュー山﨑"
     },
     {
       "description": {
@@ -686,9 +835,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "197042452",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "山﨑ビールのダンケシェン山﨑"
@@ -708,7 +862,8 @@
         "山﨑",
         "ソーセージ",
         "ありがとう"
-      ]
+      ],
+      "text_ja": "ダンケシェン山﨑"
     },
     {
       "description": {
@@ -719,6 +874,10 @@
         "tired"
       ],
       "id": "197042453",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "逆さまに無言になる山﨑ビール"
       },
@@ -746,9 +905,14 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "197042454",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "山﨑ビールのごめん"
@@ -768,7 +932,8 @@
         "山﨑",
         "ごめん",
         "謝罪"
-      ]
+      ],
+      "text_ja": "山﨑ごめん"
     },
     {
       "description": {
@@ -781,6 +946,10 @@
       "id": "197042455",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "山﨑ビールのカンパイ！"
@@ -809,9 +978,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "197042456",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "山﨑ビールのGood NIGHT"
@@ -831,7 +1005,8 @@
         "山﨑",
         "おやすみ",
         "夜"
-      ]
+      ],
+      "text_ja": "Good NIGHT"
     },
     {
       "description": {
@@ -841,10 +1016,15 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "197042457",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "山﨑ビールの任せろ山﨑に"
@@ -864,7 +1044,8 @@
         "山﨑",
         "任せろ",
         "頼もしい"
-      ]
+      ],
+      "text_ja": "任せろ山﨑に"
     },
     {
       "description": {
@@ -873,10 +1054,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "197042458",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "山﨑ビールのうん"
@@ -896,7 +1082,8 @@
         "山﨑",
         "うん",
         "相槌"
-      ]
+      ],
+      "text_ja": "うん"
     },
     {
       "description": {
@@ -905,9 +1092,15 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "197042459",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "food",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "傘をさしてどういうこと？の山﨑ビール"
@@ -927,7 +1120,8 @@
         "山﨑",
         "どういうこと",
         "疑問"
-      ]
+      ],
+      "text_ja": "どういうこと？"
     },
     {
       "description": {
@@ -936,7 +1130,12 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "197042460",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "山﨑ビールの悲しみ"
       },
@@ -955,7 +1154,8 @@
         "山﨑",
         "悲しい",
         "涙"
-      ]
+      ],
+      "text_ja": "山﨑悲しみ"
     },
     {
       "description": {
@@ -965,7 +1165,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "197042461",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "山﨑ビールのウニョウ山﨑"
       },
@@ -984,7 +1189,8 @@
         "山﨑",
         "泡",
         "ハイテンション"
-      ]
+      ],
+      "text_ja": "ウニョウ山﨑"
     },
     {
       "description": {
@@ -993,10 +1199,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "197042462",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "山﨑ビールのハイッ！"
@@ -1016,7 +1227,8 @@
         "山﨑",
         "はい",
         "返事"
-      ]
+      ],
+      "text_ja": "ハイッ！"
     },
     {
       "description": {
@@ -1025,9 +1237,14 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "197042463",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "山﨑ビールいくぞ！！"
@@ -1047,7 +1264,8 @@
         "山﨑",
         "いくぞ",
         "飲み会"
-      ]
+      ],
+      "text_ja": "山﨑いくぞ！！"
     },
     {
       "description": {
@@ -1057,7 +1275,13 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "197042464",
+      "motif": [
+        "food",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "山﨑ビールの崎が埼になっても許す心"
       },
@@ -1076,7 +1300,8 @@
         "山﨑",
         "漢字",
         "許す"
-      ]
+      ],
+      "text_ja": "崎が埼になっても許す心"
     },
     {
       "description": {
@@ -1086,7 +1311,12 @@
         "tired",
         "confusion"
       ],
+      "has_text": true,
       "id": "197042465",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "さまよう山﨑ビール"
       },
@@ -1105,7 +1335,8 @@
         "山﨑",
         "さまよう",
         "酔い"
-      ]
+      ],
+      "text_ja": "さまよう山﨑"
     },
     {
       "description": {
@@ -1114,9 +1345,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "197042466",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "山﨑に相談しようかのビール"
@@ -1136,7 +1372,8 @@
         "山﨑",
         "相談",
         "飲み会"
-      ]
+      ],
+      "text_ja": "山﨑に相談しようか"
     },
     {
       "description": {
@@ -1146,10 +1383,15 @@
         "disgust",
         "calm"
       ],
+      "has_text": true,
       "id": "197042467",
       "intent": [
         "refuse",
         "no"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "山﨑ビールのヤメトコ"
@@ -1164,12 +1406,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ビール",
         "山﨑",
         "やめとこ",
         "お断り"
-      ]
+      ],
+      "text_ja": "ヤメトコ"
     },
     {
       "description": {
@@ -1179,7 +1425,12 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "197042468",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "そして山﨑は潰されるのビール"
       },
@@ -1198,7 +1449,8 @@
         "山﨑",
         "酔いつぶれ",
         "二日酔い"
-      ]
+      ],
+      "text_ja": "そして山﨑は潰される"
     },
     {
       "description": {
@@ -1208,7 +1460,12 @@
         "fear",
         "surprise"
       ],
+      "has_text": true,
       "id": "197042469",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "山﨑ビールのヒェ〜"
       },
@@ -1227,7 +1484,8 @@
         "山﨑",
         "ヒェー",
         "驚き"
-      ]
+      ],
+      "text_ja": "ヒェ〜"
     }
   ],
   "license": "CC0-1.0",

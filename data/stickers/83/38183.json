@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、慰め・気遣い・応援・同意などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +21,9 @@
       "id": "923395137",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "並んで感謝"
@@ -44,6 +57,10 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "元気な丸印"
       },
@@ -75,6 +92,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "花を添えたお願い"
       },
@@ -88,6 +109,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お願い",
         "花",
@@ -106,6 +130,10 @@
       "intent": [
         "agree",
         "answer"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "納得のうなずき"
@@ -139,6 +167,9 @@
         "answer",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "丁寧な受け答え"
       },
@@ -152,6 +183,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "返事",
         "お辞儀",
@@ -167,6 +201,10 @@
         "excitement"
       ],
       "id": "923395142",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "弾む気持ち"
       },
@@ -197,6 +235,9 @@
       "id": "923395143",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ほっとするお礼"
@@ -229,6 +270,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "朝のひと声"
       },
@@ -259,6 +304,9 @@
       "id": "923395145",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "入口で歓迎"
@@ -291,6 +339,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ベンチで気遣い"
       },
@@ -319,6 +370,10 @@
         "joy"
       ],
       "id": "923395147",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "待ち遠しい時間"
       },
@@ -347,6 +402,9 @@
         "love"
       ],
       "id": "923395148",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "にっこり喜び"
       },
@@ -378,6 +436,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "背中を押す声"
       },
@@ -406,6 +467,9 @@
         "calm"
       ],
       "id": "923395150",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "敬意のお辞儀"
       },
@@ -419,6 +483,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "敬意",
         "お辞儀",
@@ -436,6 +503,10 @@
       "id": "923395151",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "久しぶりの再会"
@@ -467,6 +538,9 @@
       "id": "923395152",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "そっと見守る"
@@ -500,6 +574,9 @@
         "farewell",
         "apology"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "先に失礼"
       },
@@ -513,6 +590,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "別れ",
         "お辞儀",
@@ -530,6 +610,9 @@
       "id": "923395154",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ひと休みの午後"
@@ -559,6 +642,9 @@
         "excitement"
       ],
       "id": "923395155",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "一緒に楽しく"
       },
@@ -589,6 +675,11 @@
       "id": "923395156",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "夜のまどろみ"
@@ -621,6 +712,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "気にしないで"
       },
@@ -652,6 +747,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "湯気の休息"
       },
@@ -680,6 +779,10 @@
         "joy"
       ],
       "id": "923395159",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "大切な贈り物"
       },
@@ -710,6 +813,9 @@
       "id": "923395160",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "腰掛けて遊ぼう"
@@ -742,6 +848,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "様子をたずねる"
       },
@@ -770,6 +879,10 @@
         "tired"
       ],
       "id": "923395162",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "静かな時期"
       },
@@ -801,6 +914,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "隣で安心"
       },
@@ -831,6 +947,11 @@
       "id": "923395164",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "色とりどりの便り"
@@ -864,6 +985,11 @@
         "encourage",
         "ok"
       ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "雨の日も大丈夫"
       },
@@ -895,6 +1021,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "いつも応援"
       },
@@ -923,6 +1052,9 @@
         "excitement"
       ],
       "id": "923395167",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "自分のペース"
       },
@@ -951,6 +1083,9 @@
         "excitement"
       ],
       "id": "923395168",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "光を見つける"
       },
@@ -981,6 +1116,10 @@
       "id": "923395169",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "健やかな願い"
@@ -1013,6 +1152,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ゆるやかな休み"
       },
@@ -1043,6 +1185,10 @@
       "id": "923395171",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "また会おうね"
@@ -1075,6 +1221,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "祝いのひと皿"
       },
@@ -1103,6 +1253,10 @@
         "love"
       ],
       "id": "923395173",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "柔らかな笑顔"
       },
@@ -1131,6 +1285,10 @@
         "excitement"
       ],
       "id": "923395174",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "明るい合図"
       },
@@ -1159,6 +1317,9 @@
         "tired"
       ],
       "id": "923395175",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ゆったり過ごす"
       },
@@ -1189,6 +1350,10 @@
       "id": "923395176",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "祝福のケーキ"

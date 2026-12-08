@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、あいさつ・お祝い・質問などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -44,6 +54,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "太陽の下で挨拶するロボット"
       },
@@ -76,6 +89,9 @@
       "intent": [
         "greeting",
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "三日月の下で挨拶するロボット"
@@ -248,6 +264,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ロボット",
         "お疲れ様",
@@ -343,6 +362,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ロボット",
         "ありがとうございます",
@@ -472,6 +494,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ロボット",
         "バンザイ",
@@ -575,6 +600,9 @@
         "calm"
       ],
       "id": "238654768",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "赤いマグカップを持つロボット"
       },
@@ -619,6 +647,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ロボット",
         "申し訳ございません",
@@ -698,6 +729,9 @@
         "confusion"
       ],
       "id": "238654772",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "顎に手を当てて考えるロボット"
       },
@@ -787,6 +821,9 @@
         "joy"
       ],
       "id": "238654775",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "ケーキを食べる黄色いロボット"
       },
@@ -877,6 +914,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "目が星の興奮するロボット"
       },
@@ -890,6 +930,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ロボット",
         "興奮",
@@ -934,7 +977,11 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "238654780",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ドリル腕のロボット「ドリルは男子のロマン」"
       },
@@ -953,7 +1000,8 @@
         "ドリル",
         "ロマン",
         "メカ"
-      ]
+      ],
+      "text_ja": "ドリルは男子のロマン"
     },
     {
       "description": {
@@ -963,6 +1011,7 @@
         "excitement",
         "anger"
       ],
+      "has_text": true,
       "id": "238654781",
       "name": {
         "ja": "目から光線を出すロボット「ビーム」"
@@ -982,7 +1031,8 @@
         "ビーム",
         "レーザー",
         "メカ"
-      ]
+      ],
+      "text_ja": "ビーム"
     },
     {
       "description": {
@@ -1168,6 +1218,9 @@
         "sadness"
       ],
       "id": "238654788",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "パーツが崩れる黄色いロボット"
       },
@@ -1197,10 +1250,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "238654789",
       "intent": [
         "question",
         "request"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "黄色いロボット「合体？」"
@@ -1220,7 +1277,8 @@
         "合体",
         "メカ",
         "お誘い"
-      ]
+      ],
+      "text_ja": "合体？"
     }
   ],
   "license": "CC0-1.0",

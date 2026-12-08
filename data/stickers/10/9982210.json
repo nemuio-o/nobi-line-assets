@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・了解・OK・お祝いなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +20,10 @@
       "id": "261734638",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "花に囲まれて昼の挨拶をするシマリス"
@@ -43,6 +57,10 @@
       "id": "261734639",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "三日月に寄り添って夜の挨拶をするシマリス"
@@ -78,6 +96,11 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "おにぎりを持って朝の挨拶をするシマリス"
       },
@@ -91,6 +114,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "リス",
         "シマリス",
@@ -111,6 +137,10 @@
       "id": "261734641",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "緑の枕を抱えて眠るシマリス"
@@ -142,9 +172,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "261734642",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "湯気の立つ緑茶を差し出して労うシマリス"
@@ -159,6 +194,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "リス",
         "シマリス",
@@ -166,7 +204,8 @@
         "お茶",
         "労い",
         "敬語"
-      ]
+      ],
+      "text_ja": "茶"
     },
     {
       "description": {
@@ -181,6 +220,10 @@
         "comfort",
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "笑顔のコーヒーカップを運ぶシマリス"
       },
@@ -194,6 +237,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "リス",
         "シマリス",
@@ -215,6 +261,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "両手を胸に当てて感謝するシマリス"
       },
@@ -228,6 +278,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "リス",
         "シマリス",
@@ -248,6 +301,11 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "四つ葉のクローバーと座布団で感謝するシマリス"
       },
@@ -261,6 +319,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "リス",
         "シマリス",
@@ -277,10 +338,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "261734646",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "OKの看板から顔を出すシマリス"
@@ -295,6 +361,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "リス",
         "シマリス",
@@ -302,7 +371,8 @@
         "看板",
         "了解",
         "敬語"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -317,6 +387,9 @@
         "no",
         "refuse"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "NGの看板の前で汗をかくシマリス"
       },
@@ -330,6 +403,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "リス",
         "シマリス",
@@ -352,6 +428,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "クローバーの中でウインクして承知するシマリス"
       },
@@ -365,6 +445,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "リス",
         "シマリス",
@@ -382,10 +465,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "261734649",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ピンクの旗を掲げて了解するシマリス"
@@ -400,6 +488,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "リス",
         "シマリス",
@@ -407,7 +499,8 @@
         "旗",
         "OK",
         "敬語"
-      ]
+      ],
+      "text_ja": "了解です"
     },
     {
       "description": {
@@ -422,6 +515,10 @@
         "greeting",
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "目を閉じてお辞儀するシマリス"
       },
@@ -435,6 +532,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "リス",
         "シマリス",
@@ -451,6 +551,10 @@
         "joy"
       ],
       "id": "261734651",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "花の中で明るく大笑いするシマリス"
       },
@@ -484,6 +588,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "書類を差し出して確認を促すシマリス"
       },
@@ -497,6 +604,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "リス",
         "シマリス",
@@ -519,6 +629,9 @@
         "ok",
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ペンと書類を持って確認を請け負うシマリス"
       },
@@ -532,6 +645,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "リス",
         "シマリス",
@@ -553,6 +669,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "緑の黒電話で通話するシマリス"
       },
@@ -566,6 +685,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "リス",
         "シマリス",
@@ -586,6 +708,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "黄色いスマホを持って折り返しを伝えるシマリス"
       },
@@ -599,6 +725,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "リス",
         "シマリス",
@@ -619,6 +748,11 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "ピンクの座布団に正座して待つシマリス"
       },
@@ -632,6 +766,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "リス",
         "シマリス",
@@ -653,6 +791,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "汗を飛ばして少し待つよう頼むシマリス"
       },
@@ -666,6 +807,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "リス",
         "シマリス",
@@ -683,6 +827,9 @@
         "anger"
       ],
       "id": "261734658",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "腕を組んで湯気を出して怒るシマリス"
       },
@@ -712,6 +859,9 @@
         "sadness"
       ],
       "id": "261734659",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "大粒の涙を流して悲しむシマリス"
       },
@@ -725,6 +875,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "リス",
         "シマリス",
@@ -743,6 +896,9 @@
         "sadness"
       ],
       "id": "261734660",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "顔色を青くしてショックを受けるシマリス"
       },
@@ -756,6 +912,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "リス",
         "シマリス",
@@ -774,6 +933,9 @@
         "sadness"
       ],
       "id": "261734661",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "目を回して床に倒れ込むシマリス"
       },
@@ -787,6 +949,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "リス",
         "シマリス",
@@ -805,6 +970,11 @@
         "joy"
       ],
       "id": "261734662",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "温かいマグカップで一息つくシマリス"
       },
@@ -836,6 +1006,10 @@
         "joy"
       ],
       "id": "261734663",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "木桶の温泉でアヒルと入浴するシマリス"
       },
@@ -867,6 +1041,10 @@
         "excitement"
       ],
       "id": "261734664",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "音符に囲まれてスキップするシマリス"
       },
@@ -898,6 +1076,9 @@
         "joy"
       ],
       "id": "261734665",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "エレキギターをかき鳴らすシマリス"
       },
@@ -929,6 +1110,11 @@
         "joy"
       ],
       "id": "261734666",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "ピンクのハートを抱きしめて微笑むシマリス"
       },
@@ -942,6 +1128,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "リス",
         "シマリス",
@@ -962,6 +1151,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "笑顔で拍手して称賛するシマリス"
       },
@@ -975,6 +1167,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "リス",
         "シマリス",
@@ -995,6 +1190,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "両手を上げて快く引き受けるシマリス"
       },
@@ -1008,6 +1207,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "リス",
         "シマリス",
@@ -1025,9 +1227,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "261734669",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "おくすり袋を持って気遣うシマリス"
@@ -1049,7 +1256,8 @@
         "おくすり",
         "お見舞い",
         "気遣い"
-      ]
+      ],
+      "text_ja": "おくすり"
     },
     {
       "description": {
@@ -1065,6 +1273,9 @@
         "ok",
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "親指を立てて励ますグレーのクマ"
       },
@@ -1078,6 +1289,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "クマ",
         "大丈夫です",
@@ -1098,6 +1312,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "壁から2匹で覗いて応援するクマとシマリス"
       },
@@ -1111,6 +1328,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "リス",
         "シマリス",
@@ -1132,6 +1352,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "クラッカーを鳴らして祝福するグレーのクマ"
       },
@@ -1145,6 +1369,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "クマ",
         "おめでとうございます",
@@ -1164,6 +1391,11 @@
       "id": "261734673",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "イチゴケーキで誕生日を祝うシマリスとクマ"
@@ -1200,6 +1432,10 @@
         "celebrate",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "サンタ姿でツリーと並ぶシマリス"
       },
@@ -1235,6 +1471,9 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "年越しそばを前に年末の挨拶をするシマリス"
       },
@@ -1248,6 +1487,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "リス",
         "シマリス",
@@ -1269,6 +1511,10 @@
       "intent": [
         "celebrate",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "着物姿で富士山の上から新年を祝うシマリス"
@@ -1304,6 +1550,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "緑のバッグを持って別れを告げるシマリス"
       },
@@ -1317,6 +1567,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "リス",
         "シマリス",

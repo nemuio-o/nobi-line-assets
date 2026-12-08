@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、同意・否定・NG・了解・OKなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -9,6 +20,9 @@
         "excitement"
       ],
       "id": "28320",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "きらめきを掲げる"
       },
@@ -36,6 +50,9 @@
         "calm"
       ],
       "id": "28321",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "黄色い台に横たわる"
       },
@@ -63,6 +80,10 @@
         "confusion"
       ],
       "id": "28322",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "葉を抱えて考える"
       },
@@ -91,6 +112,9 @@
         "surprise"
       ],
       "id": "28323",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "疑問符に戸惑う"
       },
@@ -118,6 +142,9 @@
         "surprise"
       ],
       "id": "28324",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "手を上げて驚く"
       },
@@ -146,6 +173,11 @@
         "joy"
       ],
       "id": "28325",
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "花に囲まれて寄り添う"
       },
@@ -159,6 +191,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "二人",
         "花",
@@ -172,9 +207,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "28326",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "YESを掲げる"
@@ -189,11 +228,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "YES",
         "札",
         "同意"
-      ]
+      ],
+      "text_ja": "YES!"
     },
     {
       "description": {
@@ -202,9 +245,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "28327",
       "intent": [
         "no"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "NOを掲げる"
@@ -223,7 +270,8 @@
         "NO",
         "札",
         "拒否"
-      ]
+      ],
+      "text_ja": "NO!"
     },
     {
       "description": {
@@ -233,9 +281,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "28328",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "K!と元気に返す"
@@ -250,11 +302,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "K!",
         "返事",
         "カラフル"
-      ]
+      ],
+      "text_ja": "K!"
     },
     {
       "description": {
@@ -265,6 +321,9 @@
         "confusion"
       ],
       "id": "28329",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "横になってぼんやりする"
       },
@@ -292,6 +351,9 @@
         "joy"
       ],
       "id": "28330",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "丸いものを抱える"
       },
@@ -319,6 +381,9 @@
         "joy"
       ],
       "id": "28331",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "青い服で微笑む"
       },
@@ -332,6 +397,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "青い服",
         "手を合わせる",
@@ -347,6 +415,10 @@
         "excitement"
       ],
       "id": "28332",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ひらめきを掲げる"
       },
@@ -374,6 +446,9 @@
         "excitement"
       ],
       "id": "28333",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "バーベルを持ち上げる"
       },
@@ -402,6 +477,9 @@
         "tired"
       ],
       "id": "28334",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "汗をかいて力む"
       },
@@ -429,6 +507,11 @@
         "calm"
       ],
       "id": "28335",
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "傘を差して雨宿り"
       },
@@ -457,6 +540,10 @@
         "excitement"
       ],
       "id": "28336",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "贈り物を運ぶ"
       },
@@ -470,6 +557,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "贈り物",
         "箱",
@@ -485,6 +575,9 @@
         "joy"
       ],
       "id": "28337",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "小さなものに抱きつく"
       },
@@ -513,6 +606,9 @@
         "joy"
       ],
       "id": "28338",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "黄色い姿に寄り添う"
       },
@@ -541,6 +637,9 @@
         "sadness"
       ],
       "id": "28339",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "床に伏せて休む"
       },
@@ -568,6 +667,10 @@
         "anger"
       ],
       "id": "28340",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "腕を組んで立つ"
       },
@@ -596,6 +699,10 @@
         "excitement"
       ],
       "id": "28341",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "音符と一緒に運ぶ"
       },
@@ -609,6 +716,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "音符",
         "黄色",
@@ -623,6 +733,9 @@
         "excitement"
       ],
       "id": "28342",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "勢いよく走る"
       },
@@ -650,6 +763,9 @@
         "sadness"
       ],
       "id": "28343",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "水色の涙を流す"
       },
@@ -678,6 +794,10 @@
         "joy"
       ],
       "id": "28344",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "二人で抱き合う"
       },
@@ -691,6 +811,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "二人",
         "抱き合う",
@@ -706,6 +829,10 @@
         "love"
       ],
       "id": "28345",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "丸いものに囲まれる"
       },
@@ -719,6 +846,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "横になる",
         "ハート",
@@ -733,6 +863,9 @@
         "joy"
       ],
       "id": "28346",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "飲み物を掲げる"
       },
@@ -761,6 +894,9 @@
         "tired"
       ],
       "id": "28347",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "石に囲まれて休む"
       },
@@ -789,6 +925,9 @@
         "tired"
       ],
       "id": "28348",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "頬杖で考える"
       },
@@ -817,6 +956,9 @@
         "excitement"
       ],
       "id": "28349",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "水しぶきを上げる"
       },
@@ -844,6 +986,9 @@
         "excitement"
       ],
       "id": "28350",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "メガホンで呼びかける"
       },
@@ -872,6 +1017,9 @@
         "tired"
       ],
       "id": "28351",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "箱を抱えて走る"
       },
@@ -899,6 +1047,9 @@
         "joy"
       ],
       "id": "28352",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "小さな黄色い姿を持つ"
       },
@@ -927,6 +1078,9 @@
         "calm"
       ],
       "id": "28353",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "丸いものを大切に抱く"
       },
@@ -954,6 +1108,9 @@
         "tired"
       ],
       "id": "28354",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "汗をぬぐう"
       },
@@ -982,6 +1139,9 @@
         "excitement"
       ],
       "id": "28355",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "勢いよく横になる"
       },
@@ -1010,6 +1170,9 @@
         "calm"
       ],
       "id": "28356",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "座ってにっこりする"
       },
@@ -1038,6 +1201,10 @@
         "joy"
       ],
       "id": "28357",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ハートに囲まれて抱く"
       },
@@ -1051,6 +1218,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハート",
         "抱える",
@@ -1065,6 +1235,11 @@
         "joy"
       ],
       "id": "28358",
+      "motif": [
+        "human",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "ハンバーガーを抱える"
       },
@@ -1078,6 +1253,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハンバーガー",
         "食べ物",
@@ -1093,6 +1271,9 @@
         "calm"
       ],
       "id": "28359",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "小さなものを抱いて眠る"
       },

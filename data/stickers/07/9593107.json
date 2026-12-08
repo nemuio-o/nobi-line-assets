@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、返答・あいさつ・お願いなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -13,6 +24,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ぐっと両手で親指を立てるリボン付きサル"
       },
@@ -26,6 +41,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "サル",
         "リボン",
@@ -46,6 +64,10 @@
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "よろぴこと手を合わせるリボン付きサル"
@@ -76,10 +98,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "249516040",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "りょと敬礼するリボン付きサル"
@@ -100,7 +127,8 @@
         "了解",
         "りょ",
         "敬礼"
-      ]
+      ],
+      "text_ja": "りょ"
     },
     {
       "description": {
@@ -110,9 +138,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "249516041",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "HELLOと柱の陰から挨拶するサル"
@@ -133,7 +166,8 @@
         "ハロー",
         "挨拶",
         "ひょっこり"
-      ]
+      ],
+      "text_ja": "HELLO"
     },
     {
       "description": {
@@ -147,6 +181,10 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "OK～と両手でOKサインを作るサル"
@@ -182,6 +220,10 @@
         "refuse",
         "no"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ベリ～ベリ～NO～と断るサル"
       },
@@ -216,6 +258,11 @@
         "greeting",
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "おつかれとお茶を運ぶサル"
       },
@@ -229,6 +276,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "サル",
         "リボン",
@@ -245,9 +295,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "249516045",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "オクサンきいてぇ～と噂話をするサル"
@@ -268,7 +323,8 @@
         "聞いて",
         "雑談",
         "噂話"
-      ]
+      ],
+      "text_ja": "オクサンきいてぇ～"
     },
     {
       "description": {
@@ -281,6 +337,9 @@
       "id": "249516046",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "おまたせ参上!!とヒーロー姿のサル"
@@ -316,6 +375,11 @@
         "encourage",
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "黄色いポンポンで応援するサル"
       },
@@ -346,6 +410,10 @@
         "confusion"
       ],
       "id": "249516048",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "じい…と電柱の陰から覗くサル"
       },
@@ -359,6 +427,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "サル",
         "リボン",
@@ -376,6 +447,10 @@
         "surprise"
       ],
       "id": "249516049",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "なぬう!?と炎を背負うサル"
       },
@@ -405,6 +480,10 @@
         "surprise"
       ],
       "id": "249516050",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "目を丸くして大口を開けて驚くサル"
       },
@@ -435,6 +514,10 @@
         "confusion"
       ],
       "id": "249516051",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "冷や汗だくで立ち尽くすサル"
       },
@@ -465,6 +548,11 @@
         "sadness"
       ],
       "id": "249516052",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "ち～んと夕焼けを背に脱力するサル"
       },
@@ -497,6 +585,10 @@
       "id": "249516053",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ベリ～ベリ～HELPと縄に縛られるサル"
@@ -531,6 +623,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "やばっすと氷嚢と体温計で寝込むサル"
       },
@@ -561,6 +657,10 @@
         "sadness"
       ],
       "id": "249516055",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "がぁ～ンと頭に岩が落ちるサル"
       },
@@ -591,6 +691,10 @@
         "calm"
       ],
       "id": "249516056",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ひま～とフラフープを回すサル"
       },
@@ -621,6 +725,10 @@
         "joy"
       ],
       "id": "249516057",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "Chu★と大きな唇で投げキッスするサル"
       },
@@ -654,6 +762,10 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "汗を飛ばして深々と土下座するサル"
       },
@@ -683,6 +795,11 @@
         "sadness"
       ],
       "id": "249516059",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "うぅっ…と涙を流してしょんぼりするサル"
       },
@@ -716,6 +833,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ありがと～と丁寧にお辞儀するサル"
       },
@@ -729,6 +850,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "サル",
         "リボン",
@@ -746,6 +870,10 @@
         "excitement"
       ],
       "id": "249516061",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "きゃきゃとハートを飛ばして喜ぶサル"
       },
@@ -776,6 +904,10 @@
         "excitement"
       ],
       "id": "249516062",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ひゃっほ～とブランコを漕ぐサル"
       },
@@ -805,6 +937,10 @@
         "anger"
       ],
       "id": "249516063",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ぷんぷんっと鼻から湯気を出すサル"
       },
@@ -837,6 +973,11 @@
       "id": "249516064",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "ベリ～ベリ～いそがしいとバナナに乗るサル"
@@ -871,6 +1012,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "いまいく～と三輪車を漕ぐサル"
       },
@@ -903,6 +1048,11 @@
       "id": "249516066",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "あそぼ～と窓から顔を出すサル"
@@ -937,6 +1087,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "いっしょに行こ～と車で誘うサル"
       },
@@ -969,6 +1123,11 @@
       "id": "249516068",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "おめで！と誕生日ケーキで祝うサル"
@@ -1003,6 +1162,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "トォッ～!!と拳を突き出すヒーローサル"
       },
@@ -1035,6 +1197,10 @@
       "id": "249516070",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "まじ神～と涙を流して拝むサル"
@@ -1069,6 +1235,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "はい！ちゅ～もくと拡声器で叫ぶサル"
       },
@@ -1098,9 +1268,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "249516072",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "返信不要デス♥と看板を掲げるサル"
@@ -1121,7 +1296,8 @@
         "返信不要",
         "気遣い",
         "連絡"
-      ]
+      ],
+      "text_ja": "返信不要デス♥"
     },
     {
       "description": {
@@ -1134,6 +1310,10 @@
       "id": "249516073",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "連絡ありがと～と封筒を持つサル"
@@ -1168,6 +1348,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "あとで連絡するネッとスマホを持つサル"
       },
@@ -1200,6 +1384,10 @@
       "id": "249516075",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "只今とりこみ中と目を回すサル"
@@ -1234,6 +1422,11 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "おはよんと布団でパンを食べるサル"
       },
@@ -1267,6 +1460,11 @@
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "おやすみんとバナナを抱いて眠るサル"

@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、謝罪・お祝い・あいさつなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -9,6 +20,9 @@
         "joy"
       ],
       "id": "16343",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートを抱く"
       },
@@ -37,6 +51,9 @@
         "excitement"
       ],
       "id": "16344",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "自転車に乗る"
       },
@@ -65,6 +82,9 @@
         "excitement"
       ],
       "id": "16345",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ひらめく"
       },
@@ -93,6 +113,9 @@
         "calm"
       ],
       "id": "16346",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "雨に濡れる"
       },
@@ -149,6 +172,9 @@
         "excitement"
       ],
       "id": "16348",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ポンポンで応援する"
       },
@@ -162,6 +188,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "応援",
         "ポンポン",
@@ -175,6 +204,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "16349",
       "intent": [
         "greeting"
@@ -196,7 +226,8 @@
         "HELLO",
         "挨拶",
         "笑顔"
-      ]
+      ],
+      "text_ja": "HELLO"
     },
     {
       "description": {
@@ -206,9 +237,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "16350",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "THANK YOUと伝える"
@@ -227,7 +262,8 @@
         "THANK YOU",
         "感謝",
         "笑顔"
-      ]
+      ],
+      "text_ja": "THANK YOU"
     },
     {
       "description": {
@@ -327,6 +363,9 @@
         "calm"
       ],
       "id": "16354",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "飲み物を楽しむ"
       },
@@ -355,6 +394,9 @@
         "joy"
       ],
       "id": "16355",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートを送る"
       },
@@ -383,6 +425,9 @@
         "confusion"
       ],
       "id": "16356",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "木の後ろからのぞく"
       },
@@ -426,6 +471,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お辞儀",
         "謝る",
@@ -496,6 +544,9 @@
         "excitement"
       ],
       "id": "16360",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "夢中で食べる"
       },
@@ -635,6 +686,9 @@
         "joy"
       ],
       "id": "16365",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "飲み物と一緒にくつろぐ"
       },
@@ -775,6 +829,9 @@
         "joy"
       ],
       "id": "16370",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "箱から飛び出す"
       },
@@ -857,6 +914,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "16373",
       "intent": [
         "apology"
@@ -874,11 +932,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "SORRY",
         "謝る",
         "お辞儀"
-      ]
+      ],
+      "text_ja": "SORRY"
     },
     {
       "description": {
@@ -889,6 +951,10 @@
         "excitement"
       ],
       "id": "16374",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "音符と花を持つ"
       },
@@ -973,6 +1039,9 @@
         "fear"
       ],
       "id": "16377",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "倒れて驚く"
       },
@@ -1085,6 +1154,9 @@
         "joy"
       ],
       "id": "16381",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートの手紙を送る"
       },
@@ -1115,6 +1187,9 @@
       "id": "16382",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "紙吹雪で祝う"

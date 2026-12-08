@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、慰め・気遣い・応援・同意などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,10 +18,14 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "178467430",
       "intent": [
         "agree",
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "パーカーの女性ランナー「Nice Run!」"
@@ -32,7 +46,8 @@
         "Nice Run",
         "称賛",
         "ランナー"
-      ]
+      ],
+      "text_ja": "Nice Run!"
     },
     {
       "description": {
@@ -47,6 +62,9 @@
         "comfort",
         "thanks"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "バンザイする女性ランナー「おつかれさま」"
       },
@@ -60,6 +78,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ランニング",
         "おつかれさま",
@@ -79,6 +100,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "丸を作る女性ランナー「オッケー」"
@@ -111,6 +135,9 @@
       "intent": [
         "apology",
         "no"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "バツ印の女性ランナー「ごめんなさい」"
@@ -145,6 +172,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "決めポーズの女性ランナー「了解しました」"
       },
@@ -158,6 +188,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ランニング",
         "了解しました",
@@ -173,9 +206,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "178467435",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "タオルを掲げるランナー「FINISHER じゃーん」"
@@ -196,7 +233,8 @@
         "完走",
         "FINISHER",
         "達成"
-      ]
+      ],
+      "text_ja": "FINISHER"
     },
     {
       "description": {
@@ -209,6 +247,9 @@
       "id": "178467436",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "跳ねる女性ランナー「やったー」"
@@ -241,6 +282,9 @@
       "id": "178467437",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "気合を入れるランナー「自分に負けるな！」"
@@ -275,6 +319,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "朝ランの女性「おはようございます」"
       },
@@ -288,6 +335,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ランニング",
         "おはようございます",
@@ -308,6 +358,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "手を振る女性ランナー「ありがとうございます」"
       },
@@ -321,6 +374,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ランニング",
         "ありがとうございます",
@@ -339,6 +395,9 @@
       "id": "178467440",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "たすき掛けの女性ランナー「Thank you!」"
@@ -373,6 +432,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "感心する女性ランナー「すごーい」"
       },
@@ -406,6 +468,9 @@
         "question",
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "走る女性ランナー「一緒にどう？」"
       },
@@ -419,6 +484,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ランニング",
         "一緒にどう",
@@ -436,6 +504,9 @@
       "id": "178467443",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ダブルグッドの女性「good いいね！」"
@@ -471,6 +542,9 @@
         "encourage",
         "comfort"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "走る女性ランナー「頑張ってるね」"
       },
@@ -503,6 +577,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "拳を上げる女性「頑張りましょう」"
       },
@@ -516,6 +593,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ランニング",
         "頑張りましょう",
@@ -536,6 +616,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "女性ランナー「調子はどう？」"
       },
@@ -549,6 +632,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ランニング",
         "調子はどう？",
@@ -569,6 +655,9 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "たすきを持つ女性ランナー「よろしくお願いします」"
       },
@@ -582,6 +671,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ランニング",
         "駅伝",
@@ -601,6 +694,9 @@
       "id": "178467448",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "スティックバルーンを持つ女性「ファイトー！」"
@@ -634,6 +730,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "法被姿の女性「おめでとう バンザーイ」"
       },
@@ -664,6 +764,9 @@
         "sadness"
       ],
       "id": "178467450",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "フラフラの女性ランナー「もうダメ」"
       },
@@ -695,6 +798,9 @@
       "id": "178467451",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "タスキを渡す女性ランナー「お願い！」"
@@ -730,6 +836,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "タスキを受け取る女性ランナー「まかせて」"
       },
@@ -764,6 +873,10 @@
         "celebrate",
         "comfort"
       ],
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "ビールで乾杯する女性「おつかれさまです」"
       },
@@ -794,6 +907,9 @@
         "calm"
       ],
       "id": "178467454",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "腕組みして悩む女性「考え中…」"
       },
@@ -823,6 +939,9 @@
         "calm"
       ],
       "id": "178467455",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "笑顔の女性ランナー「余裕です」"
       },
@@ -853,6 +972,9 @@
       "id": "178467456",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "キョロキョロ探す女性「どこにいるの？」"
@@ -887,6 +1009,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "リュック姿の女性「到着しました」"
       },
@@ -918,6 +1043,9 @@
       "id": "178467458",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "フォローする女性ランナー「気にしないで」"
@@ -951,6 +1079,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "両手を広げる女性「どうしたの？」"
       },
@@ -980,6 +1111,9 @@
         "joy"
       ],
       "id": "178467460",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "軽快に走る女性ランナー「仕上がりました」"
       },
@@ -993,6 +1127,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ランニング",
         "仕上がりました",
@@ -1011,6 +1148,9 @@
       "id": "178467461",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ダウンベストの女性ランナー「かっこいい」"
@@ -1045,6 +1185,9 @@
         "encourage",
         "comfort"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "笑顔の女性「まだまだ大丈夫」"
       },
@@ -1073,10 +1216,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "178467463",
       "intent": [
         "comfort",
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ボードを持つ女性「マイペースでいきましょう」"
@@ -1096,7 +1243,8 @@
         "マイペース",
         "焦らない",
         "励まし"
-      ]
+      ],
+      "text_ja": "あせらないあせらない"
     },
     {
       "description": {
@@ -1109,6 +1257,10 @@
       "id": "178467464",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "指を突き上げる女性ランナー「自己ベスト」"
@@ -1143,6 +1295,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "金メダルと花束の女性「目標達成」"
       },
@@ -1176,6 +1332,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "メガホンを持つ女性「熱中症に注意！」"
       },
@@ -1189,6 +1349,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ランニング",
         "熱中症に注意",
@@ -1208,6 +1371,9 @@
       "id": "178467467",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "振り返る女性ランナー「ケガしないようにね」"
@@ -1240,6 +1406,9 @@
       "id": "178467468",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ゴールする女性ランナー「簡単ではないが不可能ではない」"
@@ -1274,6 +1443,9 @@
       "intent": [
         "comfort",
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "微笑む女性「きっといいことあるよ」"

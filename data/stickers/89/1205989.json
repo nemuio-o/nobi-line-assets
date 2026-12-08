@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、お願い・返答・質問などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -13,6 +23,9 @@
         "greeting",
         "comfort"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "おつかれさまと手を振るお団子ヘアの女性"
       },
@@ -26,6 +39,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "女性",
         "飲み会",
@@ -44,6 +60,11 @@
       "id": "8367861",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "food"
       ],
       "name": {
         "ja": "飲みに行こうと料理に囲まれる女性"
@@ -78,6 +99,10 @@
         "celebrate",
         "encourage"
       ],
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "パーッといきましょとビールを掲げる女性"
       },
@@ -107,6 +132,11 @@
         "joy"
       ],
       "id": "8367863",
+      "motif": [
+        "human",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "今日は飲むぞーっと拳を上げる女性"
       },
@@ -138,6 +168,10 @@
       "intent": [
         "answer",
         "agree"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "はーいと手を挙げるボブヘアの女性"
@@ -171,6 +205,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "了解ですと頭上で丸を作る女性"
       },
@@ -202,6 +239,10 @@
       "id": "8367866",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "飲みたい気分♪と舌を出す女性"
@@ -235,6 +276,10 @@
         "request",
         "agree"
       ],
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "とことん飲もう♪とビールと笑う女性"
       },
@@ -267,6 +312,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "どこにする？とお店のイラストに囲まれる女性"
       },
@@ -298,6 +346,9 @@
       "id": "8367869",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "いつにする？と手帳とペンを持つ女性"
@@ -332,6 +383,9 @@
         "question",
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "いいお店知ってる？と尋ねる女性"
       },
@@ -365,6 +419,9 @@
         "celebrate",
         "answer"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "決定と両手を上げて喜ぶ女性"
       },
@@ -397,6 +454,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "詳細は後ほどと花枠から顔を出す女性"
       },
@@ -410,6 +471,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "女性",
         "飲み会",
@@ -428,6 +492,10 @@
       "id": "8367873",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "詳細はコチラと下矢印を示す女性"
@@ -457,10 +525,14 @@
         "fear",
         "surprise"
       ],
+      "has_text": true,
       "id": "8367874",
       "intent": [
         "apology",
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "変更アリと看板を持って焦る女性"
@@ -480,7 +552,8 @@
         "飲み会",
         "変更",
         "連絡"
-      ]
+      ],
+      "text_ja": "変更アリ"
     },
     {
       "description": {
@@ -494,6 +567,9 @@
       "intent": [
         "question",
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "確認です！とメモ帳を持つ女性"
@@ -523,10 +599,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "8367876",
       "intent": [
         "question",
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "参加できる人！？と手を挙げる女性"
@@ -546,7 +626,8 @@
         "飲み会",
         "出欠",
         "募集"
-      ]
+      ],
+      "text_ja": "参加できる人！？"
     },
     {
       "description": {
@@ -560,6 +641,9 @@
       "intent": [
         "request",
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "現地集合でと街並みの前に立つ女性"
@@ -594,6 +678,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "途中参加OK!と親指を立てる女性"
       },
@@ -627,6 +714,9 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ぜひぜひときらきら笑う女性"
       },
@@ -640,6 +730,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "女性",
         "ぜひぜひ",
@@ -659,6 +752,9 @@
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "予約完了とOKサインを出す女性"
@@ -692,6 +788,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "着いたら連絡してねとスマホを掲げる女性"
       },
@@ -723,6 +823,11 @@
       "id": "8367882",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "始めてるよー!!とビールを持って手を振る女性"
@@ -756,6 +861,11 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "盛り上がってるよー！と乾杯する2人の女性"
       },
@@ -784,10 +894,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "8367884",
       "intent": [
         "request",
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "多数決するよー！と黒板を指す女性"
@@ -807,7 +921,8 @@
         "飲み会",
         "多数決",
         "幹事"
-      ]
+      ],
+      "text_ja": "多数決するよー！"
     },
     {
       "description": {
@@ -818,6 +933,10 @@
         "joy"
       ],
       "id": "8367885",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "飲み放題と4種のグラスを並べる女性"
       },
@@ -850,6 +969,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "移動しますとバッグを持って手を振る女性"
       },
@@ -879,6 +1001,10 @@
         "joy"
       ],
       "id": "8367887",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "楽しみっ！と両手を広げて喜ぶ女性"
       },
@@ -911,6 +1037,9 @@
         "encourage",
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "朝までいこー！と肩を組む2人の女性"
       },
@@ -942,6 +1071,9 @@
       "id": "8367889",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "宅飲みしよっと家の窓からジョッキを出す女性"
@@ -976,6 +1108,10 @@
         "ok",
         "answer"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "準備OKとハートとキラキラに囲まれる女性"
       },
@@ -989,6 +1125,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "女性",
         "準備OK",
@@ -1006,6 +1145,10 @@
       "id": "8367891",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "語りたい気分…と雨粒の中で伏せる女性"
@@ -1039,6 +1182,10 @@
         "request",
         "farewell"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "また誘ってねと手を振る女性"
       },
@@ -1071,6 +1218,10 @@
         "farewell",
         "request"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "また飲もうね！とクローバーに囲まれる女性"
       },
@@ -1101,6 +1252,9 @@
       "id": "8367894",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "楽しかったと両手を胸に当てる女性"
@@ -1134,6 +1288,9 @@
         "farewell",
         "comfort"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "気をつけて帰ってねと両手を振る女性"
       },
@@ -1165,6 +1322,9 @@
         "apology",
         "refuse"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "今回は、ごめんなさい。と頭を下げる女性"
       },
@@ -1178,6 +1338,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "女性",
         "飲み会",
@@ -1197,6 +1360,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "幹事さんありがとうとお辞儀する女性"
       },
@@ -1210,6 +1376,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "女性",
         "飲み会",
@@ -1229,6 +1398,10 @@
       "intent": [
         "farewell",
         "request"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "近いうちに、また!!とリボンの枠で手を振る女性"
@@ -1261,6 +1434,10 @@
       "intent": [
         "question",
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "二日酔い大丈夫？とお茶を差し出す女性"

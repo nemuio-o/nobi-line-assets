@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、応援・同意・了解・OKなどのやり取りに使えるユーモア・ノリの良い表現のスタンプセット（全40種）。"
+    },
+    "tone": "playful"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +21,9 @@
       "id": "932868145",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "めんごめんご"
@@ -24,6 +38,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "昭和レトロ",
         "看板風",
@@ -40,10 +57,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "932868146",
       "intent": [
         "comfort",
         "thanks"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "おつかれちゃん"
@@ -58,13 +79,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro"
+      ],
       "tags": [
         "昭和レトロ",
         "看板風",
         "女性",
         "敬礼",
         "お疲れ様"
-      ]
+      ],
+      "text_ja": "おつかれちゃん"
     },
     {
       "description": {
@@ -79,6 +105,10 @@
         "ok",
         "encourage"
       ],
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "だいじょーV"
       },
@@ -92,6 +122,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "昭和レトロ",
         "看板風",
@@ -112,6 +145,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "ありがトン"
       },
@@ -125,6 +162,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "retro"
+      ],
       "tags": [
         "昭和レトロ",
         "看板風",
@@ -142,7 +183,11 @@
         "surprise",
         "love"
       ],
+      "has_text": true,
       "id": "932868149",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "まいっちんぐ"
       },
@@ -156,13 +201,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "昭和レトロ",
         "看板風",
         "女性",
         "照れ",
         "水玉"
-      ]
+      ],
+      "text_ja": "まいっちんぐ"
     },
     {
       "description": {
@@ -172,10 +221,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "932868150",
       "intent": [
         "encourage",
         "request"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "やってミソ！"
@@ -190,13 +244,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "昭和レトロ",
         "看板風",
         "女性",
         "味噌",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "味噌"
     },
     {
       "description": {
@@ -207,6 +265,9 @@
         "excitement"
       ],
       "id": "932868151",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "マブい！"
       },
@@ -220,6 +281,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "昭和レトロ",
         "看板風",
@@ -236,6 +300,10 @@
         "surprise"
       ],
       "id": "932868152",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "そんなバナナ"
       },
@@ -249,6 +317,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "昭和レトロ",
         "看板風",
@@ -270,6 +341,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ありがとちゃ〜ん"
       },
@@ -283,6 +357,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "昭和レトロ",
         "看板風",
@@ -299,7 +376,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "932868154",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "メロメロ"
       },
@@ -313,13 +395,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "昭和レトロ",
         "看板風",
         "女性",
         "ハート",
         "うっとり"
-      ]
+      ],
+      "text_ja": "メロメロ"
     },
     {
       "description": {
@@ -334,6 +420,9 @@
         "agree",
         "answer"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "そうどぇ〜す"
       },
@@ -347,6 +436,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "昭和レトロ",
         "看板風",
@@ -367,6 +459,10 @@
         "request",
         "greeting"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "よろぴく"
       },
@@ -380,6 +476,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "昭和レトロ",
         "看板風",
@@ -396,7 +495,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "932868157",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "ナウい！"
       },
@@ -410,13 +514,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "昭和レトロ",
         "看板風",
         "女性",
         "おしゃれ",
         "レトロファッション"
-      ]
+      ],
+      "text_ja": "ナウい！"
     },
     {
       "description": {
@@ -429,6 +537,10 @@
       "id": "932868158",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "てへっ"
@@ -443,6 +555,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "昭和レトロ",
         "看板風",
@@ -462,6 +577,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "しもしも〜"
       },
@@ -475,6 +593,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "昭和レトロ",
         "看板風",
@@ -492,6 +613,9 @@
         "fear"
       ],
       "id": "932868160",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ガビーン"
       },
@@ -505,6 +629,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "昭和レトロ",
         "看板風",
@@ -521,9 +648,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "932868161",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "おつかれサマンサ"
@@ -538,13 +670,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro"
+      ],
       "tags": [
         "昭和レトロ",
         "看板風",
         "女性",
         "クリームソーダ",
         "お疲れ様"
-      ]
+      ],
+      "text_ja": "おつかれサマンサ"
     },
     {
       "description": {
@@ -557,6 +694,10 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "OKどぇーす"
@@ -571,6 +712,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "昭和レトロ",
         "看板風",
@@ -592,6 +736,9 @@
         "ok",
         "encourage"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "余裕のよっちゃん"
       },
@@ -605,6 +752,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "昭和レトロ",
         "看板風",
@@ -623,6 +773,10 @@
         "joy"
       ],
       "id": "932868164",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ぞっこん！"
       },
@@ -636,6 +790,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "昭和レトロ",
         "看板風",
@@ -652,9 +809,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "932868165",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ソーダね！"
@@ -669,6 +830,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "昭和レトロ",
         "看板風",
@@ -676,7 +840,8 @@
         "クリームソーダ",
         "ダジャレ",
         "同意"
-      ]
+      ],
+      "text_ja": "ソーダね！"
     },
     {
       "description": {
@@ -687,6 +852,10 @@
         "excitement"
       ],
       "id": "932868166",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "うそぴょ〜ん"
       },
@@ -700,6 +869,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "昭和レトロ",
         "看板風",
@@ -716,10 +888,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "932868167",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "OK牧場"
@@ -734,6 +910,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "昭和レトロ",
         "看板風",
@@ -741,7 +920,8 @@
         "麦わら帽子",
         "OK",
         "牧場"
-      ]
+      ],
+      "text_ja": "OK牧場"
     },
     {
       "description": {
@@ -752,6 +932,10 @@
         "excitement"
       ],
       "id": "932868168",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "うれピー"
       },
@@ -765,6 +949,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "昭和レトロ",
         "看板風",
@@ -787,6 +974,9 @@
         "no",
         "refuse"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "チョベリバ！"
       },
@@ -800,6 +990,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "昭和レトロ",
         "看板風",
@@ -821,6 +1014,10 @@
         "agree",
         "encourage"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "チョベリグ！"
       },
@@ -834,6 +1031,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "昭和レトロ",
         "看板風",
@@ -850,9 +1050,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "932868171",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "すたこらさっさ"
@@ -867,13 +1072,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "昭和レトロ",
         "看板風",
         "女性",
         "走る",
         "急ぐ"
-      ]
+      ],
+      "text_ja": "すたこらさっさ"
     },
     {
       "description": {
@@ -882,9 +1091,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "932868172",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ごめんなチャイナ"
@@ -899,6 +1112,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "昭和レトロ",
         "看板風",
@@ -906,7 +1122,8 @@
         "チャイナドレス",
         "謝罪",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "ごめんなチャイナ"
     },
     {
       "description": {
@@ -919,6 +1136,9 @@
       "id": "932868173",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "がんばりマウス"
@@ -933,6 +1153,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "昭和レトロ",
         "看板風",
@@ -954,6 +1177,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "がんばルンバ"
       },
@@ -967,6 +1193,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "昭和レトロ",
         "看板風",
@@ -984,6 +1213,9 @@
         "sadness"
       ],
       "id": "932868175",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "おセンチ"
       },
@@ -997,6 +1229,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "昭和レトロ",
         "看板風",
@@ -1014,9 +1249,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "932868176",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ちょっちね"
@@ -1031,13 +1270,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "昭和レトロ",
         "看板風",
         "女性",
         "少し",
         "照れ"
-      ]
+      ],
+      "text_ja": "少し"
     },
     {
       "description": {
@@ -1048,6 +1291,11 @@
         "excitement"
       ],
       "id": "932868177",
+      "motif": [
+        "human",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "いただきマンモス"
       },
@@ -1061,6 +1309,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "昭和レトロ",
         "看板風",
@@ -1082,6 +1333,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "イケイケ〜！"
       },
@@ -1095,6 +1349,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "retro"
+      ],
       "tags": [
         "昭和レトロ",
         "看板風",
@@ -1116,6 +1374,9 @@
         "request",
         "refuse"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ちょっとタンマ"
       },
@@ -1129,6 +1390,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "昭和レトロ",
         "看板風",
@@ -1145,6 +1409,9 @@
         "tired"
       ],
       "id": "932868180",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "バタンキュー"
       },
@@ -1158,6 +1425,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "昭和レトロ",
         "看板風",
@@ -1179,6 +1449,9 @@
         "refuse",
         "no"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "アウトオブ眼中"
       },
@@ -1192,6 +1465,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "昭和レトロ",
         "看板風",
@@ -1209,6 +1485,9 @@
         "calm"
       ],
       "id": "932868182",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "よっこいしょーいち"
       },
@@ -1222,6 +1501,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "昭和レトロ",
         "看板風",
@@ -1237,7 +1519,11 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "932868183",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "おったまげ〜"
       },
@@ -1251,13 +1537,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "昭和レトロ",
         "看板風",
         "女性",
         "台所",
         "驚き"
-      ]
+      ],
+      "text_ja": "おったまげ〜"
     },
     {
       "description": {
@@ -1269,6 +1559,9 @@
       "id": "932868184",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "バイビー"
@@ -1283,6 +1576,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "昭和レトロ",
         "看板風",

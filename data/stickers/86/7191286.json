@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、お願い・質問・同意などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,10 +19,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "171517862",
       "intent": [
         "question",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ゲーム箱を持ってやっちゃう?"
@@ -32,7 +47,8 @@
         "ボドゲ",
         "やっちゃう",
         "誘い"
-      ]
+      ],
+      "text_ja": "やっちゃう?"
     },
     {
       "description": {
@@ -42,10 +58,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "171517863",
       "intent": [
         "question",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "重ゲーの箱でやっちゃう?"
@@ -66,7 +86,8 @@
         "重ゲー",
         "ボドゲ",
         "誘い"
-      ]
+      ],
+      "text_ja": "やっちゃう?"
     },
     {
       "description": {
@@ -76,7 +97,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "171517864",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ビール片手に飲みながら"
       },
@@ -96,7 +122,8 @@
         "飲みながら",
         "ビール",
         "乾杯"
-      ]
+      ],
+      "text_ja": "飲みながら"
     },
     {
       "description": {
@@ -106,7 +133,12 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "171517865",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "お菓子を頬張る食べながら"
       },
@@ -126,7 +158,8 @@
         "食べながら",
         "食事",
         "パーティ"
-      ]
+      ],
+      "text_ja": "食べながら"
     },
     {
       "description": {
@@ -136,7 +169,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "171517866",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "3匹で卓を囲んでたのしーっ"
       },
@@ -156,7 +193,8 @@
         "たのしー",
         "楽しい",
         "3匹"
-      ]
+      ],
+      "text_ja": "たのしーっ"
     },
     {
       "description": {
@@ -166,9 +204,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "171517867",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ゲームを積んで現地集合!"
@@ -189,7 +231,8 @@
         "現地集合",
         "集合",
         "待ち合わせ"
-      ]
+      ],
+      "text_ja": "現地集合!"
     },
     {
       "description": {
@@ -199,7 +242,11 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "171517868",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "サイコロを振っていっきまーす"
       },
@@ -219,7 +266,8 @@
         "サイコロ",
         "ダイス",
         "開始"
-      ]
+      ],
+      "text_ja": "いっきまーす"
     },
     {
       "description": {
@@ -229,9 +277,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "171517869",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "和太鼓を叩くボドゲ祭だっ"
@@ -252,7 +304,8 @@
         "ボドゲ祭",
         "祭り",
         "太鼓"
-      ]
+      ],
+      "text_ja": "ボドゲ祭だっ"
     },
     {
       "description": {
@@ -262,10 +315,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "171517870",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "勢いよく挙手するやるやるーっ"
@@ -286,7 +343,8 @@
         "参加",
         "挙手",
         "乗り気"
-      ]
+      ],
+      "text_ja": "やるやるーっ"
     },
     {
       "description": {
@@ -296,9 +354,13 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "171517871",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "卓の前で一礼するよろしくー"
@@ -313,13 +375,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "猫",
         "ボードゲーム",
         "よろしく",
         "挨拶",
         "お辞儀"
-      ]
+      ],
+      "text_ja": "よろしくー"
     },
     {
       "description": {
@@ -329,9 +395,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "171517872",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "拳を合わせる良い勝負だったね…"
@@ -352,7 +422,8 @@
         "良い勝負",
         "健闘",
         "友情"
-      ]
+      ],
+      "text_ja": "良い勝負だったね…"
     },
     {
       "description": {
@@ -362,9 +433,13 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "171517873",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "犬を抱えてワンチャンある?"
@@ -385,7 +460,8 @@
         "ワンチャン",
         "逆転",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "ワンチャンある?"
     },
     {
       "description": {
@@ -394,7 +470,12 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "171517874",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "怪しげな取引をする交渉中"
       },
@@ -414,7 +495,8 @@
         "交渉中",
         "取引",
         "駆け引き"
-      ]
+      ],
+      "text_ja": "交渉中"
     },
     {
       "description": {
@@ -428,6 +510,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "魚を受け取りO.K.と応じる猫"
@@ -457,9 +542,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "171517876",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "もっと魚を求めるmoreの猫"
@@ -480,7 +569,8 @@
         "交渉",
         "要求",
         "もっと"
-      ]
+      ],
+      "text_ja": "more"
     },
     {
       "description": {
@@ -490,7 +580,11 @@
         "confusion",
         "fear"
       ],
+      "has_text": true,
       "id": "171517877",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "顔を覆ってこまる…"
       },
@@ -510,7 +604,8 @@
         "困る",
         "悩み",
         "困惑"
-      ]
+      ],
+      "text_ja": "こまる…"
     },
     {
       "description": {
@@ -520,9 +615,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "171517878",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "スマホを持ってついたら電話してー"
@@ -543,7 +643,8 @@
         "連絡",
         "待ち合わせ",
         "ボードゲーム"
-      ]
+      ],
+      "text_ja": "ついたら電話してー"
     },
     {
       "description": {
@@ -553,9 +654,14 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "171517879",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "寝込む仲間にお大事にしてー。"
@@ -576,7 +682,8 @@
         "気遣い",
         "看病",
         "体調"
-      ]
+      ],
+      "text_ja": "お大事にしてー。"
     },
     {
       "description": {
@@ -586,9 +693,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "171517880",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "3人で呼びかけるあつまろーっ!"
@@ -609,7 +721,8 @@
         "集合",
         "誘い",
         "ボードゲーム"
-      ]
+      ],
+      "text_ja": "あつまろーっ!"
     },
     {
       "description": {
@@ -619,9 +732,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "171517881",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "拳を掲げてオススメ!"
@@ -642,7 +759,8 @@
         "おすすめ",
         "紹介",
         "ボードゲーム"
-      ]
+      ],
+      "text_ja": "オススメ!"
     },
     {
       "description": {
@@ -652,7 +770,11 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "171517882",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "シルクハット姿で紳士だ!"
       },
@@ -672,7 +794,8 @@
         "称賛",
         "シルクハット",
         "ネタ"
-      ]
+      ],
+      "text_ja": "紳士だ!"
     },
     {
       "description": {
@@ -682,7 +805,11 @@
         "excitement",
         "gratitude"
       ],
+      "has_text": true,
       "id": "171517883",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "天使の輪を浮かべて神だ!"
       },
@@ -702,7 +829,8 @@
         "称賛",
         "すごい",
         "ネタ"
-      ]
+      ],
+      "text_ja": "神だ!"
     },
     {
       "description": {
@@ -712,7 +840,11 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "171517884",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "王冠をかぶって王だ!"
       },
@@ -732,7 +864,8 @@
         "王様",
         "称賛",
         "勝者"
-      ]
+      ],
+      "text_ja": "王だ!"
     },
     {
       "description": {
@@ -742,10 +875,14 @@
         "calm",
         "excitement"
       ],
+      "has_text": true,
       "id": "171517885",
       "intent": [
         "question",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "挙手してルール教えて!"
@@ -766,7 +903,8 @@
         "ルール",
         "質問",
         "初心者"
-      ]
+      ],
+      "text_ja": "ルール教えて!"
     },
     {
       "description": {
@@ -776,9 +914,13 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "171517886",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "握手を交わすまた戦おう"
@@ -799,7 +941,8 @@
         "また戦おう",
         "再戦",
         "握手"
-      ]
+      ],
+      "text_ja": "また戦おう"
     },
     {
       "description": {
@@ -808,7 +951,12 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "171517887",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "狼の被り物でかむよ。"
       },
@@ -828,7 +976,8 @@
         "狼",
         "かむよ",
         "ボードゲーム"
-      ]
+      ],
+      "text_ja": "かむよ。"
     },
     {
       "description": {
@@ -837,7 +986,11 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "171517888",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "毛を逆立ててうそっ!?"
       },
@@ -857,7 +1010,8 @@
         "驚き",
         "衝撃",
         "リアクション"
-      ]
+      ],
+      "text_ja": "うそっ!?"
     },
     {
       "description": {
@@ -868,6 +1022,10 @@
         "anger"
       ],
       "id": "171517889",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "真っ赤な炎に燃える猫"
       },
@@ -897,7 +1055,11 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "171517890",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "カードを握って勝つる!"
       },
@@ -917,7 +1079,8 @@
         "勝つる",
         "勝利",
         "カード"
-      ]
+      ],
+      "text_ja": "勝つる!"
     },
     {
       "description": {
@@ -927,9 +1090,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "171517891",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "両手を挙げてやったあWIN"
@@ -950,7 +1117,8 @@
         "やったあ",
         "勝利",
         "バンザイ"
-      ]
+      ],
+      "text_ja": "やったあ"
     },
     {
       "description": {
@@ -960,7 +1128,11 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "171517892",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "机に突っ伏してまいった"
       },
@@ -980,7 +1152,8 @@
         "降参",
         "敗北",
         "脱力"
-      ]
+      ],
+      "text_ja": "まいった"
     },
     {
       "description": {
@@ -990,7 +1163,11 @@
         "sadness",
         "anger"
       ],
+      "has_text": true,
       "id": "171517893",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "机を叩いてやられた"
       },
@@ -1010,7 +1187,8 @@
         "悔しい",
         "敗北",
         "ボードゲーム"
-      ]
+      ],
+      "text_ja": "やられた"
     },
     {
       "description": {
@@ -1020,7 +1198,11 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "171517894",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "カードを睨んでほしい…"
       },
@@ -1034,13 +1216,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "ボードゲーム",
         "ほしい",
         "カード",
         "物欲"
-      ]
+      ],
+      "text_ja": "ほしい…"
     },
     {
       "description": {
@@ -1050,9 +1236,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "171517895",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "両手を振ってほしいーっ"
@@ -1073,7 +1263,8 @@
         "ほしい",
         "おねだり",
         "必死"
-      ]
+      ],
+      "text_ja": "ほしいーっ"
     },
     {
       "description": {
@@ -1083,7 +1274,11 @@
         "fear",
         "surprise"
       ],
+      "has_text": true,
       "id": "171517896",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "暗い背景でげっと冷や汗をかく猫"
       },
@@ -1103,7 +1298,8 @@
         "ピンチ",
         "冷や汗",
         "焦り"
-      ]
+      ],
+      "text_ja": "げっ"
     },
     {
       "description": {
@@ -1113,9 +1309,13 @@
         "sadness",
         "confusion"
       ],
+      "has_text": true,
       "id": "171517897",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "手札を持ってやらかしたー"
@@ -1136,7 +1336,8 @@
         "失敗",
         "ミス",
         "ボードゲーム"
-      ]
+      ],
+      "text_ja": "やらかしたー"
     },
     {
       "description": {
@@ -1146,9 +1347,14 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "171517898",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "長考するどれが最良…?"
@@ -1169,7 +1375,8 @@
         "長考",
         "戦略",
         "悩み"
-      ]
+      ],
+      "text_ja": "どれが最良…?"
     },
     {
       "description": {
@@ -1179,7 +1386,11 @@
         "fear",
         "excitement"
       ],
+      "has_text": true,
       "id": "171517899",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "緊迫した表情の…ゴクリ"
       },
@@ -1199,7 +1410,8 @@
         "緊張",
         "駆け引き",
         "ボードゲーム"
-      ]
+      ],
+      "text_ja": "…ゴクリ"
     },
     {
       "description": {
@@ -1209,7 +1421,11 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "171517900",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "魂が抜ける(詰んだ…)"
       },
@@ -1229,7 +1445,8 @@
         "絶望",
         "魂",
         "敗北"
-      ]
+      ],
+      "text_ja": "(詰んだ…)"
     },
     {
       "description": {
@@ -1239,10 +1456,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "171517901",
       "intent": [
         "request",
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "両手を合わせて次さそって!"
@@ -1263,7 +1484,8 @@
         "お誘い",
         "お願い",
         "ボードゲーム"
-      ]
+      ],
+      "text_ja": "次さそって!"
     }
   ],
   "license": "CC0-1.0",

@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、質問・同意・お祝いなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +19,7 @@
         "joy",
         "love"
       ],
+      "has_text": false,
       "id": "230062046",
       "name": {
         "ja": "ウインク"
@@ -38,7 +50,11 @@
         "fear",
         "sadness"
       ],
+      "has_text": false,
       "id": "230062047",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ふるふる震えるうさぎ"
       },
@@ -52,6 +68,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "もふもふ",
@@ -72,6 +91,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "Thanks!"
       },
@@ -85,6 +107,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "魔法少女",
         "うさぎ",
@@ -101,9 +126,13 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "230062049",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "うさぎのことを考える"
@@ -124,7 +153,8 @@
         "疑問",
         "考え中",
         "文字なし"
-      ]
+      ],
+      "text_ja": "？"
     },
     {
       "description": {
@@ -133,6 +163,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "230062050",
       "intent": [
         "ok",
@@ -157,7 +188,8 @@
         "プラカード",
         "承諾",
         "笑顔"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -166,7 +198,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": false,
       "id": "230062051",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "にんじん畑"
       },
@@ -195,7 +231,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": false,
       "id": "230062052",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "杖を持って待機"
       },
@@ -225,7 +265,11 @@
         "calm",
         "joy"
       ],
+      "has_text": false,
       "id": "230062053",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "うさぎの銅像と一緒"
       },
@@ -255,7 +299,12 @@
         "surprise",
         "excitement"
       ],
+      "has_text": false,
       "id": "230062054",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ひらめきうさぎ"
       },
@@ -269,6 +318,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "ひらめき",
@@ -284,9 +336,14 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "230062056",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "わからないうさぎ"
@@ -301,13 +358,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "はてな",
         "疑問",
         "電球消灯",
         "文字なし"
-      ]
+      ],
+      "text_ja": "？"
     },
     {
       "description": {
@@ -317,7 +378,11 @@
         "love",
         "joy"
       ],
+      "has_text": false,
       "id": "230062057",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぎゅっと抱っこ"
       },
@@ -331,6 +396,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "魔法少女",
         "うさぎ",
@@ -347,7 +415,11 @@
         "calm",
         "tired"
       ],
+      "has_text": false,
       "id": "230062058",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ふぅっと一息"
       },
@@ -361,6 +433,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "ため息",
@@ -377,7 +452,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": false,
       "id": "230062059",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ぴょんと大ジャンプ"
       },
@@ -391,6 +471,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "ジャンプ",
@@ -407,9 +490,13 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "230062060",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "すやすや睡眠"
@@ -424,13 +511,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "睡眠",
         "Zzz",
         "お昼寝",
         "文字なし"
-      ]
+      ],
+      "text_ja": "Zzz"
     },
     {
       "description": {
@@ -440,7 +531,12 @@
         "excitement",
         "joy"
       ],
+      "has_text": false,
       "id": "230062061",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "にんじんくわえてダッシュ"
       },
@@ -454,6 +550,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "にんじん",
@@ -470,7 +569,11 @@
         "confusion",
         "calm"
       ],
+      "has_text": false,
       "id": "230062062",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "壁からひょっこり"
       },
@@ -500,7 +603,13 @@
         "joy",
         "love"
       ],
+      "has_text": false,
       "id": "230062064",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "いちごケーキとうさぎ"
       },
@@ -514,6 +623,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "ケーキ",
@@ -530,7 +642,11 @@
         "surprise",
         "excitement"
       ],
+      "has_text": false,
       "id": "230062066",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "にんじん発見！"
       },
@@ -544,6 +660,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "にんじん",
@@ -560,6 +679,7 @@
         "calm",
         "joy"
       ],
+      "has_text": false,
       "id": "230062068",
       "name": {
         "ja": "優雅にティータイム"
@@ -590,7 +710,11 @@
         "calm",
         "joy"
       ],
+      "has_text": false,
       "id": "230062070",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ゆらゆらうさぎ"
       },
@@ -604,6 +728,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "もふもふ",
@@ -620,7 +747,11 @@
         "surprise",
         "fear"
       ],
+      "has_text": false,
       "id": "230062072",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぶるぶる驚き"
       },
@@ -634,6 +765,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "驚き",
@@ -649,6 +783,7 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "230062074",
       "intent": [
         "question"
@@ -672,7 +807,8 @@
         "疑問",
         "考える",
         "文字なし"
-      ]
+      ],
+      "text_ja": "？"
     },
     {
       "description": {
@@ -682,9 +818,14 @@
         "joy",
         "love"
       ],
+      "has_text": false,
       "id": "230062076",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "プレゼントボックス"
@@ -699,6 +840,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "プレゼント",
@@ -715,7 +859,12 @@
         "joy",
         "calm"
       ],
+      "has_text": false,
       "id": "230062078",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "日向ぼっこキラキラ"
       },
@@ -729,6 +878,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "うさぎ",
         "太陽",
@@ -745,7 +898,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": false,
       "id": "230062080",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "ケーキ箱を持ってルンルン"
       },
@@ -775,6 +934,7 @@
         "excitement",
         "love"
       ],
+      "has_text": false,
       "id": "230062082",
       "intent": [
         "request"
@@ -792,6 +952,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "魔法少女",
         "キラキラ",
@@ -808,7 +971,13 @@
         "calm",
         "joy"
       ],
+      "has_text": false,
       "id": "230062084",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "おやつタイム"
       },
@@ -822,6 +991,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "魔法少女",
         "うさぎ",
@@ -838,7 +1010,11 @@
         "tired",
         "sadness"
       ],
+      "has_text": false,
       "id": "230062086",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "モヤモヤため息"
       },
@@ -868,7 +1044,11 @@
         "love",
         "calm"
       ],
+      "has_text": false,
       "id": "230062088",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "お手紙"
       },
@@ -897,7 +1077,11 @@
       "emotion": [
         "anger"
       ],
+      "has_text": false,
       "id": "230062090",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぷんぷん魔法"
       },
@@ -926,6 +1110,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": false,
       "id": "230062092",
       "name": {
         "ja": "しくしく泣き"
@@ -955,6 +1140,7 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": false,
       "id": "230062094",
       "name": {
         "ja": "ハッとする"
@@ -985,7 +1171,12 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "230062096",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "雪うさぎと無言"
       },
@@ -999,13 +1190,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "雪うさぎ",
         "無言",
         "見つめ合い",
         "文字なし"
-      ]
+      ],
+      "text_ja": "…"
     },
     {
       "description": {
@@ -1015,7 +1210,13 @@
         "love",
         "joy"
       ],
+      "has_text": false,
       "id": "230062098",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "ケーキを差し出す"
       },
@@ -1044,6 +1245,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": false,
       "id": "230062100",
       "intent": [
         "ok",
@@ -1062,6 +1264,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "魔法少女",
         "サムズアップ",
@@ -1078,10 +1283,14 @@
         "calm",
         "disgust"
       ],
+      "has_text": false,
       "id": "230062102",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "両手でバツ"
@@ -1112,7 +1321,11 @@
         "excitement",
         "fear"
       ],
+      "has_text": false,
       "id": "230062104",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "慌てて駆けつける"
       },
@@ -1142,7 +1355,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": false,
       "id": "230062106",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "魔法少女の笑顔"
       },
@@ -1156,6 +1373,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "魔法少女",
         "うさぎ",
@@ -1172,9 +1392,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": false,
       "id": "230062108",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ろうそくケーキでお祝い"
@@ -1189,6 +1413,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "魔法少女",
         "ケーキ",
@@ -1205,7 +1432,11 @@
         "joy",
         "calm"
       ],
+      "has_text": false,
       "id": "230062110",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "こっそりピース"
       },
@@ -1219,6 +1450,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "魔法少女",
         "うさぎ",

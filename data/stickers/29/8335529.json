@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、返答・お祝い・了解・OKなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,11 @@
       "id": "208346894",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "food"
       ],
       "name": {
         "ja": "「ラーメン食べたい…」と丼を持つトライアスリート"
@@ -43,6 +59,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "「体力回復食」と肉を頬張るトライアスリート"
       },
@@ -73,6 +93,11 @@
       "id": "208346896",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "food"
       ],
       "name": {
         "ja": "「パン食べたい！」と興奮するトライアスリート"
@@ -105,6 +130,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "「ちょっと太ったかも」と走るトライアスリート"
       },
@@ -135,6 +164,10 @@
       "id": "208346898",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "「かなり太ったー」と冷や汗をかくトライアスリート"
@@ -167,6 +200,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "「やせた！」とキラキラ喜ぶトライアスリート"
       },
@@ -180,6 +217,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "トライアスロン",
         "ダイエット",
@@ -194,9 +234,14 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "208346900",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "「断・食・中」と我慢して座禅するトライアスリート"
@@ -215,7 +260,8 @@
         "トライアスロン",
         "断食",
         "我慢"
-      ]
+      ],
+      "text_ja": "がまん"
     },
     {
       "description": {
@@ -228,6 +274,11 @@
       "id": "208346901",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
       ],
       "name": {
         "ja": "「キツイ（泣）」と自転車で急坂を登るトライアスリート"
@@ -261,6 +312,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "「りょーかい！GOOD!」と親指を立てるトライアスリート"
       },
@@ -291,6 +346,10 @@
       "id": "208346903",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "「マジで？」と驚くトライアスリート"
@@ -323,6 +382,10 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "「ですね。その通り！」と頷くトライアスリート"
       },
@@ -353,6 +416,11 @@
       "id": "208346905",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "「おはよー 今日も良い1日を！」と手を振るトライアスリート"
@@ -386,6 +454,10 @@
         "thanks",
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "「お疲れさま」と肩を叩くトライアスリート"
       },
@@ -399,6 +471,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "トライアスロン",
         "お疲れ様",
@@ -416,6 +491,10 @@
       "id": "208346907",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "「ありがとう 感謝！感激！」と手を合わせるトライアスリート"
@@ -448,6 +527,10 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "「ごめんなさい ペコリッ」と土下座するトライアスリート"
       },
@@ -461,6 +544,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "トライアスロン",
         "ごめんなさい",
@@ -478,6 +564,10 @@
       "id": "208346909",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "「またね！ウィッス」とウインクするトライアスリート"
@@ -510,6 +600,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "「いただきまーす」と合掌するトライアスリート"
       },
@@ -541,6 +635,11 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "「おやすみ〜 お疲れ様！」と布団で寝るトライアスリート"
       },
@@ -554,6 +653,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "トライアスロン",
         "おやすみ",
@@ -572,6 +674,10 @@
       "intent": [
         "greeting",
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "「行ってらっしゃい bye bye」と手を振るトライアスリート"
@@ -602,6 +708,10 @@
       "id": "208346913",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "「あっつい！バテバテ」とタオルで汗を拭くトライアスリート"
@@ -634,6 +744,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "「超寒い…。ブルッ」と水中で震えるトライアスリート"
       },
@@ -664,6 +778,10 @@
       "id": "208346915",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "「ガーン 泣。。。」とショックを受けるトライアスリート"
@@ -697,6 +815,10 @@
         "no",
         "refuse"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "「びみょ〜 ポリポリ」と頬をかくトライアスリート"
       },
@@ -728,6 +850,10 @@
         "agree",
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "「いいね！」と両拳を上げて喜ぶトライアスリート"
       },
@@ -758,6 +884,11 @@
       "id": "208346918",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "「腹へった〜 お〜い…」と呼ぶトライアスリート"
@@ -791,6 +922,10 @@
         "question",
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "「大丈夫？」と心配そうに覗き込むトライアスリート"
       },
@@ -821,6 +956,10 @@
       "id": "208346920",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "「頑張れ！もっと！」と拳を握るトライアスリート"
@@ -854,6 +993,10 @@
         "encourage",
         "ok"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "「頑張ります いっぽいっぽ」と走るトライアスリート"
       },
@@ -885,6 +1028,11 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
       ],
       "name": {
         "ja": "「OK！」と自転車に乗りながらポーズするトライアスリート"
@@ -918,6 +1066,11 @@
         "refuse",
         "no"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "「無理っ」と海でサメを前にバツを作るトライアスリート"
       },
@@ -947,6 +1100,10 @@
       "id": "208346924",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "「中止になりました」と泣くトライアスリート"
@@ -980,6 +1137,10 @@
         "ok",
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "「問題なし チッチッチ」と指を振るトライアスリート"
       },
@@ -1012,6 +1173,11 @@
         "celebrate",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "「Merry Christmas!」と自転車でトナカイを引くトライアスリート"
       },
@@ -1043,6 +1209,10 @@
         "comfort",
         "ok"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "「気にしない まったく！1ミリも！」と肩をすくめるトライアスリート"
       },
@@ -1071,6 +1241,11 @@
       "id": "208346928",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
       ],
       "name": {
         "ja": "「ね…ねむい…」と自転車で居眠りしかけるトライアスリート"
@@ -1103,6 +1278,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "「おめでとう！FINISH!」とゴールテープを切るトライアスリート"
       },
@@ -1133,6 +1312,10 @@
       "id": "208346930",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "「稼ぐぜ！」とお札を持って目を光らせるトライアスリート"
@@ -1166,6 +1349,10 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "「よろしくお願いします 頼みます」と敬礼するトライアスリート"
       },
@@ -1193,9 +1380,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "208346932",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "「トライアスリート増殖中」と並ぶイラスト"
@@ -1214,7 +1406,8 @@
         "トライアスロン",
         "仲間",
         "集合"
-      ]
+      ],
+      "text_ja": "トライアスリート増殖中"
     },
     {
       "description": {
@@ -1227,6 +1420,10 @@
       "id": "208346933",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "「苦しい…」と天を仰ぐトライアスリート"

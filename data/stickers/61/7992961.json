@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "大きな文字表現を中心に、返答・同意・了解・OKなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -7,10 +18,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "197298846",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "赤い丸印の了解ハンコ"
@@ -25,13 +40,19 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro",
+        "minimal"
+      ],
       "tags": [
         "了解",
         "ハンコ",
         "ビジネス",
         "シンプル",
         "赤"
-      ]
+      ],
+      "text_ja": "了解"
     },
     {
       "description": {
@@ -40,10 +61,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "197298847",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "赤い丸印の許可ハンコ"
@@ -58,12 +83,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro",
+        "minimal"
+      ],
       "tags": [
         "許可",
         "承認",
         "ハンコ",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "許可"
     },
     {
       "description": {
@@ -73,10 +104,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "197298848",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "赤い丸印の快諾ハンコ"
@@ -91,12 +126,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro",
+        "minimal"
+      ],
       "tags": [
         "快諾",
         "承諾",
         "ハンコ",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "快諾"
     },
     {
       "description": {
@@ -106,9 +147,13 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "197298849",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "赤い丸印の検討ハンコ"
@@ -123,12 +168,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro",
+        "minimal"
+      ],
       "tags": [
         "検討",
         "保留",
         "ハンコ",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "検討"
     },
     {
       "description": {
@@ -137,9 +188,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "197298850",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "赤い丸印の同意ハンコ"
@@ -154,12 +209,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro",
+        "minimal"
+      ],
       "tags": [
         "同意",
         "賛成",
         "ハンコ",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "同意"
     },
     {
       "description": {
@@ -169,10 +230,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "197298851",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "赤い丸印の賛成ハンコ"
@@ -187,12 +252,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro",
+        "minimal"
+      ],
       "tags": [
         "賛成",
         "同意",
         "ハンコ",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "賛成"
     },
     {
       "description": {
@@ -202,10 +273,14 @@
         "anger",
         "disgust"
       ],
+      "has_text": true,
       "id": "197298852",
       "intent": [
         "refuse",
         "no"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "赤い丸印の反対ハンコ"
@@ -220,12 +295,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro",
+        "minimal"
+      ],
       "tags": [
         "反対",
         "不同意",
         "ハンコ",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "反対"
     },
     {
       "description": {
@@ -235,10 +316,14 @@
         "calm",
         "disgust"
       ],
+      "has_text": true,
       "id": "197298853",
       "intent": [
         "refuse",
         "no"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "赤い丸印の却下ハンコ"
@@ -253,12 +338,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro",
+        "minimal"
+      ],
       "tags": [
         "却下",
         "不承認",
         "ハンコ",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "却下"
     },
     {
       "description": {
@@ -268,10 +359,14 @@
         "anger",
         "disgust"
       ],
+      "has_text": true,
       "id": "197298854",
       "intent": [
         "refuse",
         "no"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "赤い丸印の拒否ハンコ"
@@ -286,12 +381,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro",
+        "minimal"
+      ],
       "tags": [
         "拒否",
         "断る",
         "ハンコ",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "拒否"
     },
     {
       "description": {
@@ -300,10 +401,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "197298855",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "赤い丸印の確認ハンコ"
@@ -318,12 +423,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro",
+        "minimal"
+      ],
       "tags": [
         "確認",
         "検印",
         "ハンコ",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "確認"
     },
     {
       "description": {
@@ -332,9 +443,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "197298856",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "赤い丸印の謝罪ハンコ"
@@ -349,12 +464,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro",
+        "minimal"
+      ],
       "tags": [
         "謝罪",
         "お詫び",
         "ハンコ",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "謝罪"
     },
     {
       "description": {
@@ -364,9 +485,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "197298857",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "赤い丸印の勝利ハンコ"
@@ -381,12 +506,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro",
+        "minimal"
+      ],
       "tags": [
         "勝利",
         "成功",
         "ハンコ",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "勝利"
     },
     {
       "description": {
@@ -395,7 +526,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "197298858",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "赤い丸印の敗北ハンコ"
       },
@@ -409,12 +544,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro",
+        "minimal"
+      ],
       "tags": [
         "敗北",
         "負け",
         "ハンコ",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "敗北"
     },
     {
       "description": {
@@ -423,9 +564,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "197298859",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "赤い丸印の起床ハンコ"
@@ -440,12 +585,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro",
+        "minimal"
+      ],
       "tags": [
         "起床",
         "朝",
         "おはよう",
         "ハンコ"
-      ]
+      ],
+      "text_ja": "起床"
     },
     {
       "description": {
@@ -455,9 +605,13 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "197298860",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "赤い丸印の就寝ハンコ"
@@ -472,12 +626,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro",
+        "minimal"
+      ],
       "tags": [
         "就寝",
         "夜",
         "おやすみ",
         "ハンコ"
-      ]
+      ],
+      "text_ja": "就寝"
     },
     {
       "description": {
@@ -487,7 +646,11 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "197298861",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "赤い丸印の爆睡ハンコ"
       },
@@ -501,11 +664,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro",
+        "minimal"
+      ],
       "tags": [
         "爆睡",
         "睡眠",
         "ハンコ"
-      ]
+      ],
+      "text_ja": "爆睡"
     },
     {
       "description": {
@@ -515,9 +683,13 @@
         "fear",
         "sadness"
       ],
+      "has_text": true,
       "id": "197298862",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "赤い丸印の寝坊ハンコ"
@@ -532,12 +704,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro",
+        "minimal"
+      ],
       "tags": [
         "寝坊",
         "遅刻",
         "ハンコ",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "寝坊"
     },
     {
       "description": {
@@ -547,10 +725,14 @@
         "calm",
         "excitement"
       ],
+      "has_text": true,
       "id": "197298863",
       "intent": [
         "farewell",
         "answer"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "赤い丸印の出発ハンコ"
@@ -565,12 +747,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro",
+        "minimal"
+      ],
       "tags": [
         "出発",
         "移動",
         "ハンコ",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "出発"
     },
     {
       "description": {
@@ -579,10 +767,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "197298864",
       "intent": [
         "answer",
         "greeting"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "赤い丸印の到着ハンコ"
@@ -597,12 +789,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro",
+        "minimal"
+      ],
       "tags": [
         "到着",
         "連絡",
         "ハンコ",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "到着"
     },
     {
       "description": {
@@ -611,10 +809,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "197298865",
       "intent": [
         "greeting",
         "answer"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "赤い丸印の帰宅ハンコ"
@@ -629,12 +831,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro",
+        "minimal"
+      ],
       "tags": [
         "帰宅",
         "ただいま",
         "ハンコ",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "帰宅"
     },
     {
       "description": {
@@ -643,10 +851,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "197298866",
       "intent": [
         "agree",
         "answer"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "赤い丸印の出席ハンコ"
@@ -661,12 +873,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro",
+        "minimal"
+      ],
       "tags": [
         "出席",
         "参加",
         "ハンコ",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "出席"
     },
     {
       "description": {
@@ -676,10 +894,14 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "197298867",
       "intent": [
         "refuse",
         "answer"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "赤い丸印の欠席ハンコ"
@@ -694,12 +916,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro",
+        "minimal"
+      ],
       "tags": [
         "欠席",
         "不参加",
         "ハンコ",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "欠席"
     },
     {
       "description": {
@@ -709,9 +937,13 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "197298868",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "赤い丸印の風邪ハンコ"
@@ -726,12 +958,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro",
+        "minimal"
+      ],
       "tags": [
         "風邪",
         "体調不良",
         "休み",
         "ハンコ"
-      ]
+      ],
+      "text_ja": "風邪"
     },
     {
       "description": {
@@ -740,9 +977,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "197298869",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "赤い丸印の休憩ハンコ"
@@ -757,12 +998,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro",
+        "minimal"
+      ],
       "tags": [
         "休憩",
         "一休み",
         "ハンコ",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "休憩"
     },
     {
       "description": {
@@ -771,9 +1018,13 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "197298870",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "赤い丸印の残業ハンコ"
@@ -788,12 +1039,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro",
+        "minimal"
+      ],
       "tags": [
         "残業",
         "仕事",
         "ハンコ",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "残業"
     },
     {
       "description": {
@@ -803,9 +1060,13 @@
         "calm",
         "excitement"
       ],
+      "has_text": true,
       "id": "197298871",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "赤い丸印の開始ハンコ"
@@ -820,12 +1081,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro",
+        "minimal"
+      ],
       "tags": [
         "開始",
         "スタート",
         "ハンコ",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "開始"
     },
     {
       "description": {
@@ -834,10 +1101,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "197298872",
       "intent": [
         "answer",
         "farewell"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "赤い丸印の終了ハンコ"
@@ -852,12 +1123,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro",
+        "minimal"
+      ],
       "tags": [
         "終了",
         "完了",
         "ハンコ",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "終了"
     },
     {
       "description": {
@@ -866,9 +1143,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "197298873",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "赤い丸印の好調ハンコ"
@@ -883,12 +1164,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro",
+        "minimal"
+      ],
       "tags": [
         "好調",
         "順調",
         "ハンコ",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "好調"
     },
     {
       "description": {
@@ -898,9 +1185,13 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "197298874",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "赤い丸印の不調ハンコ"
@@ -915,12 +1206,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro",
+        "minimal"
+      ],
       "tags": [
         "不調",
         "体調不良",
         "ハンコ",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "不調"
     },
     {
       "description": {
@@ -929,7 +1226,11 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "197298875",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "赤い丸印の迷走ハンコ"
       },
@@ -943,12 +1244,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro",
+        "minimal"
+      ],
       "tags": [
         "迷走",
         "迷い",
         "ハンコ",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "迷走"
     },
     {
       "description": {
@@ -957,7 +1264,11 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "197298876",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "赤い丸印の仰天ハンコ"
       },
@@ -971,12 +1282,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro",
+        "minimal"
+      ],
       "tags": [
         "仰天",
         "驚き",
         "びっくり",
         "ハンコ"
-      ]
+      ],
+      "text_ja": "仰天"
     },
     {
       "description": {
@@ -986,9 +1302,13 @@
         "fear",
         "sadness"
       ],
+      "has_text": true,
       "id": "197298877",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "赤い丸印の懇願ハンコ"
@@ -1003,12 +1323,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro",
+        "minimal"
+      ],
       "tags": [
         "懇願",
         "お願い",
         "ハンコ",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "懇願"
     },
     {
       "description": {
@@ -1017,7 +1343,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "197298878",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "赤い丸印の号泣ハンコ"
       },
@@ -1031,12 +1361,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro",
+        "minimal"
+      ],
       "tags": [
         "号泣",
         "泣く",
         "悲しい",
         "ハンコ"
-      ]
+      ],
+      "text_ja": "号泣"
     },
     {
       "description": {
@@ -1046,9 +1381,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "197298879",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "赤い丸印の感涙ハンコ"
@@ -1063,12 +1402,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro",
+        "minimal"
+      ],
       "tags": [
         "感涙",
         "感動",
         "感謝",
         "ハンコ"
-      ]
+      ],
+      "text_ja": "感涙"
     },
     {
       "description": {
@@ -1078,7 +1422,11 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "197298880",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "赤い丸印の唖然ハンコ"
       },
@@ -1092,12 +1440,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro",
+        "minimal"
+      ],
       "tags": [
         "唖然",
         "呆然",
         "驚き",
         "ハンコ"
-      ]
+      ],
+      "text_ja": "唖然"
     },
     {
       "description": {
@@ -1107,7 +1460,11 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "197298881",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "赤い丸印の我慢ハンコ"
       },
@@ -1121,12 +1478,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro",
+        "minimal"
+      ],
       "tags": [
         "我慢",
         "忍耐",
         "ハンコ",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "我慢"
     },
     {
       "description": {
@@ -1135,7 +1498,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "197298882",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "赤い丸印の落胆ハンコ"
       },
@@ -1149,11 +1516,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro",
+        "minimal"
+      ],
       "tags": [
         "落胆",
         "がっかり",
         "ハンコ"
-      ]
+      ],
+      "text_ja": "落胆"
     },
     {
       "description": {
@@ -1163,9 +1535,13 @@
         "fear",
         "sadness"
       ],
+      "has_text": true,
       "id": "197298883",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "赤い丸印の心配ハンコ"
@@ -1180,11 +1556,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro",
+        "minimal"
+      ],
       "tags": [
         "心配",
         "気遣い",
         "ハンコ"
-      ]
+      ],
+      "text_ja": "心配"
     },
     {
       "description": {
@@ -1194,9 +1575,13 @@
         "disgust",
         "anger"
       ],
+      "has_text": true,
       "id": "197298884",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "赤い丸印の無視ハンコ"
@@ -1211,11 +1596,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro",
+        "minimal"
+      ],
       "tags": [
         "無視",
         "スルー",
         "ハンコ"
-      ]
+      ],
+      "text_ja": "無視"
     },
     {
       "description": {
@@ -1224,10 +1614,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "197298885",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "赤い丸印の既読ハンコ"
@@ -1242,12 +1636,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro",
+        "minimal"
+      ],
       "tags": [
         "既読",
         "確認",
         "ハンコ",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "既読"
     }
   ],
   "license": "CC0-1.0",

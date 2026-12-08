@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、お礼・あいさつ・了解・OKなどのやり取りに使えるフォーマルな敬語表現のスタンプセット（全40種）。"
+    },
+    "tone": "formal"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +20,9 @@
       "id": "763405369",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "花輪の中で「おはようございます」と微笑む丸い白キャラ"
@@ -24,6 +37,11 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite",
+        "pop"
+      ],
       "tags": [
         "ゆるキャラ",
         "おはようございます",
@@ -44,6 +62,9 @@
       "id": "763405370",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "夜空の丸の中で鼻ちょうちんを出し「おやすみなさい」と眠る白キャラ"
@@ -74,6 +95,7 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "763405371",
       "intent": [
         "greeting",
@@ -92,13 +114,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ゆるキャラ",
         "おつかれさまです",
         "マグカップ",
         "労い",
         "敬語"
-      ]
+      ],
+      "text_ja": "おつかれさまです"
     },
     {
       "description": {
@@ -113,6 +140,9 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "黄色いメモ枠と小花の中で「よろしくお願いします」と礼をする白キャラ"
       },
@@ -126,6 +156,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ゆるキャラ",
         "よろしくお願いします",
@@ -159,6 +192,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ゆるキャラ",
         "ありがとうございました",
@@ -179,6 +215,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "花束を差し出して「ありがとうございます」と笑顔で感謝する白キャラ"
       },
@@ -192,6 +231,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ゆるキャラ",
         "ありがとうございます",
@@ -212,6 +254,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "赤いハート枠の中で「お心づかいありがとうございます」と感謝する白キャラ"
       },
@@ -225,6 +270,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ゆるキャラ",
         "お心づかいありがとうございます",
@@ -241,9 +289,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "763405376",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "「お誘いいただきありがとうございます」と嬉しそうに礼をする白キャラ"
@@ -258,13 +310,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ゆるキャラ",
         "お誘いいただきありがとうございます",
         "感謝",
         "お誘い",
         "敬語"
-      ]
+      ],
+      "text_ja": "お誘いいただきありがとうございます"
     },
     {
       "description": {
@@ -274,9 +331,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "763405377",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "花に囲まれ目を輝かせて「感謝いたします」と伝える白キャラ"
@@ -291,13 +352,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ゆるキャラ",
         "感謝いたします",
         "感謝",
         "花",
         "敬語"
-      ]
+      ],
+      "text_ja": "感謝いたします"
     },
     {
       "description": {
@@ -325,6 +390,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ゆるキャラ",
         "今日はありがとうございました",
@@ -345,6 +413,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "水色の雲の上で手を合わせ「いつもありがとうございます」と感謝する白キャラ"
       },
@@ -358,6 +430,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ゆるキャラ",
         "いつもありがとうございます",
@@ -379,6 +455,9 @@
         "greeting",
         "thanks"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "花のフレームの中で「いつもおせわになってます」と微笑む白キャラ"
       },
@@ -392,6 +471,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ゆるキャラ",
         "いつもおせわになってます",
@@ -407,10 +489,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "763405381",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "小花を添えて「了解いたしました」と応じる白キャラ"
@@ -425,13 +511,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ゆるキャラ",
         "了解いたしました",
         "了解",
         "花",
         "敬語"
-      ]
+      ],
+      "text_ja": "了解"
     },
     {
       "description": {
@@ -440,6 +530,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "763405382",
       "intent": [
         "ok",
@@ -458,13 +549,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ゆるキャラ",
         "承知いたしました",
         "了解",
         "吹き出し",
         "敬語"
-      ]
+      ],
+      "text_ja": "承知"
     },
     {
       "description": {
@@ -474,6 +569,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "763405383",
       "intent": [
         "comfort",
@@ -492,13 +588,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ゆるキャラ",
         "おきになさらず",
         "大丈夫です",
         "フォロー",
         "敬語"
-      ]
+      ],
+      "text_ja": "大丈夫です"
     },
     {
       "description": {
@@ -557,6 +657,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ゆるキャラ",
         "ご確認お願いします",
@@ -572,6 +675,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "763405386",
       "intent": [
         "question"
@@ -589,13 +693,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ゆるキャラ",
         "いかがでしょうか",
         "質問",
         "提案",
         "敬語"
-      ]
+      ],
+      "text_ja": "いかがでしょうか？"
     },
     {
       "description": {
@@ -607,6 +715,9 @@
       "id": "763405387",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "水色の星付き枠から覗き「ご都合いかがですか？？」と伺う白キャラ"
@@ -621,6 +732,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ゆるキャラ",
         "ご都合いかがですか",
@@ -641,6 +755,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "木と家のイラスト付き枠で「おまちしてます」と迎える白キャラ"
       },
@@ -654,6 +771,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ゆるキャラ",
         "おまちしてます",
@@ -688,6 +808,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ゆるキャラ",
         "問題ありません",
@@ -709,6 +832,9 @@
         "comfort",
         "ok"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "緑の雲の後ろから「急がなくて大丈夫です」と微笑む白キャラ"
       },
@@ -722,6 +848,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ゆるキャラ",
         "急がなくて大丈夫です",
@@ -739,6 +868,9 @@
         "excitement"
       ],
       "id": "763405391",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "目を輝かせて手を合わせ「楽しみにしてます」と喜ぶ白キャラ"
       },
@@ -752,6 +884,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ゆるキャラ",
         "楽しみにしてます",
@@ -767,6 +902,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "763405392",
       "intent": [
         "ok",
@@ -785,13 +921,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ゆるキャラ",
         "確認します",
         "少々おまちください",
         "ビジネス",
         "敬語"
-      ]
+      ],
+      "text_ja": "確認します"
     },
     {
       "description": {
@@ -801,6 +941,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "763405393",
       "intent": [
         "greeting",
@@ -819,13 +960,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ゆるキャラ",
         "おひさしぶりです",
         "お元気ですか",
         "挨拶",
         "敬語"
-      ]
+      ],
+      "text_ja": "おひさしぶりです"
     },
     {
       "description": {
@@ -835,9 +980,13 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "763405394",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "笑顔で「どういたしまして」「お役にたててよかったです」と返す白キャラ"
@@ -852,13 +1001,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ゆるキャラ",
         "どういたしまして",
         "お役にたててよかったです",
         "笑顔",
         "敬語"
-      ]
+      ],
+      "text_ja": "どういたしまして"
     },
     {
       "description": {
@@ -868,6 +1021,7 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "763405395",
       "intent": [
         "thanks",
@@ -886,13 +1040,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ゆるキャラ",
         "いえいえ",
         "こちらこそです",
         "謙遜",
         "敬語"
-      ]
+      ],
+      "text_ja": "いえいえ〜"
     },
     {
       "description": {
@@ -905,6 +1063,9 @@
       "id": "763405396",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "桜の花びらが舞う中で「おめでとうございます」と祝う白キャラ"
@@ -919,6 +1080,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ゆるキャラ",
         "おめでとうございます",
@@ -952,6 +1117,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ゆるキャラ",
         "うまくいくよう祈ってます",
@@ -972,6 +1141,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "黄色い花を持って「お大事になさってください」と見舞う白キャラ"
       },
@@ -985,6 +1157,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ゆるキャラ",
         "お大事になさってください",
@@ -1005,6 +1180,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ミモザ風の小花の横で「ゆっくり休んでくださいね」と労わる白キャラ"
       },
@@ -1018,6 +1196,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ゆるキャラ",
         "ゆっくり休んでくださいね",
@@ -1034,7 +1215,11 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "763405400",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "赤いハートの横で「よかったです」「安心しました」とほっとする白キャラ"
       },
@@ -1054,7 +1239,8 @@
         "安心しました",
         "ハート",
         "安堵"
-      ]
+      ],
+      "text_ja": "安心しました"
     },
     {
       "description": {
@@ -1064,6 +1250,7 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "763405401",
       "intent": [
         "apology"
@@ -1087,7 +1274,8 @@
         "謝罪",
         "合掌",
         "汗"
-      ]
+      ],
+      "text_ja": "返信おくれてすみません"
     },
     {
       "description": {
@@ -1099,6 +1287,9 @@
       "id": "763405402",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "青いメモ枠の前で俯き「本当にすみませんでした」と深く詫びる白キャラ"
@@ -1113,6 +1304,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ゆるキャラ",
         "本当にすみませんでした",
@@ -1134,6 +1328,9 @@
         "apology",
         "greeting"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "オレンジの雲から顔を出し「朝早くからすみません」と気遣う白キャラ"
       },
@@ -1147,6 +1344,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ゆるキャラ",
         "朝早くからすみません",
@@ -1168,6 +1368,9 @@
         "apology",
         "greeting"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "夜空と星の背景で「夜分にすみません」「こんばんは」と挨拶する白キャラ"
       },
@@ -1181,6 +1384,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ゆるキャラ",
         "夜分にすみません",
@@ -1216,6 +1422,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ゆるキャラ",
         "よい一日をお過ごしください",
@@ -1232,6 +1441,7 @@
         "sadness",
         "gratitude"
       ],
+      "has_text": true,
       "id": "763405406",
       "intent": [
         "request",
@@ -1250,13 +1460,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ゆるキャラ",
         "お手数おかけします",
         "依頼",
         "ビジネス",
         "敬語"
-      ]
+      ],
+      "text_ja": "お手数おかけします"
     },
     {
       "description": {
@@ -1266,9 +1480,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "763405407",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "黄緑の雲と小花の前で「また連絡します」と微笑む白キャラ"
@@ -1283,13 +1501,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ゆるキャラ",
         "また連絡します",
         "連絡",
         "花",
         "敬語"
-      ]
+      ],
+      "text_ja": "また連絡します"
     },
     {
       "description": {
@@ -1299,6 +1521,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "763405408",
       "intent": [
         "farewell"
@@ -1316,13 +1539,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ゆるキャラ",
         "それでは失礼します",
         "退室",
         "別れ",
         "敬語"
-      ]
+      ],
+      "text_ja": "それでは失礼します"
     }
   ],
   "license": "CC0-1.0",

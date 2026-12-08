@@ -1,4 +1,16 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "partner",
+      "family"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、あいさつ・慰め・気遣い・別れ・おやすみなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -7,6 +19,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "932438745",
       "intent": [
         "greeting"
@@ -30,7 +43,8 @@
         "挨拶",
         "朝",
         "立ち姿"
-      ]
+      ],
+      "text_ja": "おはよう"
     },
     {
       "description": {
@@ -39,9 +53,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "932438746",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "こんにちは"
@@ -62,7 +80,8 @@
         "挨拶",
         "昼",
         "立ち姿"
-      ]
+      ],
+      "text_ja": "こんにちは"
     },
     {
       "description": {
@@ -72,9 +91,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "932438747",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "こんばんは"
@@ -95,7 +118,8 @@
         "三日月",
         "夜",
         "伏せ"
-      ]
+      ],
+      "text_ja": "こんばんは"
     },
     {
       "description": {
@@ -105,6 +129,7 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "932438748",
       "intent": [
         "farewell"
@@ -128,7 +153,8 @@
         "睡眠",
         "丸まる",
         "夜"
-      ]
+      ],
+      "text_ja": "おやすみ"
     },
     {
       "description": {
@@ -138,6 +164,7 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "932438749",
       "intent": [
         "thanks"
@@ -155,13 +182,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ラマ",
         "ありがとう",
         "感謝",
         "笑顔",
         "立ち姿"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -171,6 +202,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "932438750",
       "intent": [
         "answer"
@@ -194,7 +226,8 @@
         "伏せ",
         "笑顔",
         "返事"
-      ]
+      ],
+      "text_ja": "どういたしまして"
     },
     {
       "description": {
@@ -203,6 +236,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "932438751",
       "intent": [
         "greeting",
@@ -227,7 +261,8 @@
         "挨拶",
         "笑顔",
         "立ち姿"
-      ]
+      ],
+      "text_ja": "よろしくね"
     },
     {
       "description": {
@@ -237,6 +272,7 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "932438752",
       "intent": [
         "comfort",
@@ -261,7 +297,8 @@
         "労い",
         "立ち姿",
         "青文字"
-      ]
+      ],
+      "text_ja": "おつかれさま"
     },
     {
       "description": {
@@ -271,6 +308,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "932438753",
       "intent": [
         "encourage"
@@ -294,7 +332,8 @@
         "応援",
         "前足上げ",
         "エール"
-      ]
+      ],
+      "text_ja": "がんばって"
     },
     {
       "description": {
@@ -304,9 +343,13 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "932438754",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "応援してる"
@@ -327,7 +370,8 @@
         "応援",
         "笑顔",
         "立ち姿"
-      ]
+      ],
+      "text_ja": "応援してる"
     },
     {
       "description": {
@@ -337,6 +381,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "932438755",
       "intent": [
         "ok",
@@ -361,7 +406,8 @@
         "了承",
         "笑顔",
         "返事"
-      ]
+      ],
+      "text_ja": "了解です"
     },
     {
       "description": {
@@ -370,6 +416,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "932438756",
       "intent": [
         "ok",
@@ -394,7 +441,8 @@
         "ウインク",
         "了解",
         "返事"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -404,6 +452,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "932438757",
       "intent": [
         "answer",
@@ -422,13 +471,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ラマ",
         "はーい",
         "前足上げ",
         "返事",
         "元気"
-      ]
+      ],
+      "text_ja": "はーい"
     },
     {
       "description": {
@@ -437,6 +490,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "932438758",
       "intent": [
         "agree",
@@ -461,7 +515,8 @@
         "賛成",
         "笑顔",
         "立ち姿"
-      ]
+      ],
+      "text_ja": "いいね"
     },
     {
       "description": {
@@ -471,6 +526,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "932438759",
       "intent": [
         "celebrate"
@@ -494,7 +550,8 @@
         "ジャンプ",
         "喜び",
         "跳ねる"
-      ]
+      ],
+      "text_ja": "やったー"
     },
     {
       "description": {
@@ -504,7 +561,11 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "932438760",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "うれしい"
       },
@@ -524,7 +585,8 @@
         "ハート",
         "伏せ",
         "喜び"
-      ]
+      ],
+      "text_ja": "うれしい"
     },
     {
       "description": {
@@ -534,6 +596,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "932438761",
       "name": {
         "ja": "楽しみ"
@@ -554,7 +617,8 @@
         "笑顔",
         "期待",
         "立ち姿"
-      ]
+      ],
+      "text_ja": "楽しみ"
     },
     {
       "description": {
@@ -564,7 +628,11 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "932438762",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "わくわく"
       },
@@ -578,13 +646,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ラマ",
         "わくわく",
         "キラキラ",
         "期待",
         "笑顔"
-      ]
+      ],
+      "text_ja": "わくわく"
     },
     {
       "description": {
@@ -594,7 +666,11 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "932438763",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "大好き"
       },
@@ -614,7 +690,8 @@
         "ハート",
         "伏せ",
         "愛情"
-      ]
+      ],
+      "text_ja": "大好き"
     },
     {
       "description": {
@@ -624,6 +701,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "932438764",
       "intent": [
         "farewell"
@@ -647,7 +725,8 @@
         "別れ",
         "笑顔",
         "立ち姿"
-      ]
+      ],
+      "text_ja": "またね"
     },
     {
       "description": {
@@ -656,6 +735,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "932438765",
       "intent": [
         "farewell"
@@ -679,7 +759,8 @@
         "外出",
         "歩く",
         "挨拶"
-      ]
+      ],
+      "text_ja": "いってきます"
     },
     {
       "description": {
@@ -689,6 +770,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "932438766",
       "intent": [
         "farewell"
@@ -712,7 +794,8 @@
         "見送り",
         "笑顔",
         "立ち姿"
-      ]
+      ],
+      "text_ja": "いってらっしゃい"
     },
     {
       "description": {
@@ -721,6 +804,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "932438767",
       "intent": [
         "greeting"
@@ -738,13 +822,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ラマ",
         "ただいま",
         "帰宅",
         "歩く",
         "挨拶"
-      ]
+      ],
+      "text_ja": "ただいま"
     },
     {
       "description": {
@@ -754,6 +842,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "932438768",
       "intent": [
         "greeting"
@@ -777,7 +866,8 @@
         "お出迎え",
         "伏せ",
         "笑顔"
-      ]
+      ],
+      "text_ja": "おかえり"
     },
     {
       "description": {
@@ -786,6 +876,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "932438769",
       "intent": [
         "apology"
@@ -809,7 +900,8 @@
         "謝罪",
         "しょんぼり",
         "うつむき"
-      ]
+      ],
+      "text_ja": "ごめんね"
     },
     {
       "description": {
@@ -819,6 +911,7 @@
         "sadness",
         "confusion"
       ],
+      "has_text": true,
       "id": "932438770",
       "intent": [
         "apology"
@@ -836,13 +929,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ラマ",
         "すみません",
         "謝罪",
         "お辞儀",
         "申し訳ない"
-      ]
+      ],
+      "text_ja": "すみません"
     },
     {
       "description": {
@@ -852,6 +949,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "932438771",
       "intent": [
         "comfort",
@@ -876,7 +974,8 @@
         "安心",
         "伏せ",
         "優しい"
-      ]
+      ],
+      "text_ja": "だいじょうぶ"
     },
     {
       "description": {
@@ -886,6 +985,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "932438772",
       "intent": [
         "comfort"
@@ -909,7 +1009,8 @@
         "前足上げ",
         "フォロー",
         "笑顔"
-      ]
+      ],
+      "text_ja": "気にしないで"
     },
     {
       "description": {
@@ -919,6 +1020,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "932438773",
       "intent": [
         "request"
@@ -942,7 +1044,8 @@
         "お願い",
         "立ち姿",
         "縦文字"
-      ]
+      ],
+      "text_ja": "待っててね"
     },
     {
       "description": {
@@ -952,6 +1055,7 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "932438774",
       "intent": [
         "request"
@@ -975,7 +1079,8 @@
         "前足上げ",
         "ストップ",
         "お願い"
-      ]
+      ],
+      "text_ja": "ちょっと待って"
     },
     {
       "description": {
@@ -985,6 +1090,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "932438775",
       "intent": [
         "request"
@@ -1002,13 +1108,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ラマ",
         "お願いします",
         "依頼",
         "立ち姿",
         "笑顔"
-      ]
+      ],
+      "text_ja": "お願いします"
     },
     {
       "description": {
@@ -1018,6 +1128,7 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "932438776",
       "intent": [
         "thanks"
@@ -1041,7 +1152,8 @@
         "感謝",
         "伏せ",
         "青文字"
-      ]
+      ],
+      "text_ja": "助かります"
     },
     {
       "description": {
@@ -1051,9 +1163,13 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "932438777",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "いただきます"
@@ -1074,7 +1190,8 @@
         "食事",
         "草",
         "伏せ"
-      ]
+      ],
+      "text_ja": "いただきます"
     },
     {
       "description": {
@@ -1084,9 +1201,13 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "932438778",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ごちそうさま"
@@ -1107,7 +1228,8 @@
         "食事",
         "葉っぱ",
         "満足"
-      ]
+      ],
+      "text_ja": "ごちそうさま"
     },
     {
       "description": {
@@ -1117,6 +1239,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "932438779",
       "intent": [
         "celebrate"
@@ -1140,7 +1263,8 @@
         "お祝い",
         "笑顔",
         "立ち姿"
-      ]
+      ],
+      "text_ja": "おめでとう"
     },
     {
       "description": {
@@ -1150,9 +1274,13 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "932438780",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "お大事に"
@@ -1173,7 +1301,8 @@
         "気遣い",
         "ハート",
         "伏せ"
-      ]
+      ],
+      "text_ja": "お大事に"
     },
     {
       "description": {
@@ -1183,6 +1312,7 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "932438781",
       "intent": [
         "comfort"
@@ -1206,7 +1336,8 @@
         "気遣い",
         "伏せ",
         "優しい"
-      ]
+      ],
+      "text_ja": "無理しないで"
     },
     {
       "description": {
@@ -1215,6 +1346,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "932438782",
       "intent": [
         "comfort"
@@ -1238,7 +1370,8 @@
         "マイペース",
         "歩く",
         "穏やか"
-      ]
+      ],
+      "text_ja": "ゆっくりね"
     },
     {
       "description": {
@@ -1248,9 +1381,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "932438783",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "また明日"
@@ -1265,13 +1402,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ラマ",
         "また明日",
         "星",
         "別れ",
         "縦文字"
-      ]
+      ],
+      "text_ja": "また明日"
     },
     {
       "description": {
@@ -1281,6 +1422,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "932438784",
       "intent": [
         "greeting",
@@ -1299,13 +1441,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ラマ",
         "よろしくお願いします",
         "丁寧",
         "挨拶",
         "青文字"
-      ]
+      ],
+      "text_ja": "よろしくお願いします"
     }
   ],
   "license": "CC0-1.0",

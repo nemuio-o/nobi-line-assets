@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、返答・同意・お祝いなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -40,6 +51,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "176688591",
       "intent": [
         "greeting"
@@ -63,7 +75,8 @@
         "おはよう",
         "朝",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おはよー"
     },
     {
       "description": {
@@ -107,6 +120,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "176688593",
       "name": {
         "ja": "キラキラ"
@@ -121,13 +135,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ヒョウモントカゲモドキ",
         "ヤモリ",
         "キラキラ",
         "期待",
         "おねだり"
-      ]
+      ],
+      "text_ja": "キラキラ"
     },
     {
       "description": {
@@ -137,6 +155,7 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "176688594",
       "intent": [
         "thanks"
@@ -154,13 +173,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ヒョウモントカゲモドキ",
         "ヤモリ",
         "ありがとう",
         "感謝",
         "お辞儀"
-      ]
+      ],
+      "text_ja": "ありがと"
     },
     {
       "description": {
@@ -169,6 +192,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "176688595",
       "name": {
         "ja": "くすくす"
@@ -189,7 +213,8 @@
         "笑い",
         "くすくす",
         "控えめ"
-      ]
+      ],
+      "text_ja": "くすくす"
     },
     {
       "description": {
@@ -199,6 +224,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "176688596",
       "name": {
         "ja": "キャハハ"
@@ -219,7 +245,8 @@
         "大笑い",
         "爆笑",
         "楽しい"
-      ]
+      ],
+      "text_ja": "キャハハ"
     },
     {
       "description": {
@@ -229,6 +256,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "176688597",
       "intent": [
         "celebrate"
@@ -252,7 +280,8 @@
         "ジャンプ",
         "やったー",
         "歓喜"
-      ]
+      ],
+      "text_ja": "イェィ"
     },
     {
       "description": {
@@ -387,6 +416,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "176688602",
       "intent": [
         "agree",
@@ -411,7 +441,8 @@
         "いいね",
         "グッド",
         "賛成"
-      ]
+      ],
+      "text_ja": "いいね"
     },
     {
       "description": {
@@ -424,6 +455,9 @@
       "id": "176688603",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "おめでとう"
@@ -486,6 +520,7 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "176688605",
       "intent": [
         "refuse",
@@ -510,7 +545,8 @@
         "無理",
         "滑り落ちる",
         "限界"
-      ]
+      ],
+      "text_ja": "ムリ"
     },
     {
       "description": {
@@ -520,6 +556,7 @@
         "joy",
         "confusion"
       ],
+      "has_text": true,
       "id": "176688606",
       "intent": [
         "apology"
@@ -543,7 +580,8 @@
         "てへぺろ",
         "照れ",
         "ごまかし"
-      ]
+      ],
+      "text_ja": "テヘペロ"
     },
     {
       "description": {
@@ -584,6 +622,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "176688608",
       "name": {
         "ja": "ちらっ"
@@ -604,7 +643,8 @@
         "ちら見",
         "覗き見",
         "様子見"
-      ]
+      ],
+      "text_ja": "ちらっ"
     },
     {
       "description": {
@@ -888,6 +928,7 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "176688618",
       "intent": [
         "no",
@@ -912,7 +953,8 @@
         "首振り",
         "否定",
         "違う"
-      ]
+      ],
+      "text_ja": "ちがうちがう"
     },
     {
       "description": {
@@ -921,7 +963,11 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "176688619",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "おなかすいた"
       },
@@ -941,7 +987,8 @@
         "空腹",
         "コオロギ",
         "舌なめずり"
-      ]
+      ],
+      "text_ja": "おなかすいた"
     },
     {
       "description": {
@@ -980,6 +1027,7 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "176688621",
       "intent": [
         "question"
@@ -1003,7 +1051,8 @@
         "疑問",
         "はてな",
         "首かしげ"
-      ]
+      ],
+      "text_ja": "？"
     },
     {
       "description": {
@@ -1107,6 +1156,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "176688625",
       "name": {
         "ja": "モグモグ"
@@ -1127,7 +1177,8 @@
         "食事",
         "もぐもぐ",
         "頬張り"
-      ]
+      ],
+      "text_ja": "モグモグ"
     },
     {
       "description": {
@@ -1137,7 +1188,11 @@
         "joy",
         "calm"
       ],
+      "has_text": false,
       "id": "176688626",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "赤い車でドライブ"
       },
@@ -1167,6 +1222,9 @@
         "calm"
       ],
       "id": "176688627",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "カタカタ作業中"
       },
@@ -1232,6 +1290,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "おやすみ"
       },
@@ -1245,6 +1306,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ヒョウモントカゲモドキ",
         "ヤモリ",

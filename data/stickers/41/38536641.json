@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、返答・同意・謝罪などのやり取りに使えるフォーマルな敬語表現のスタンプセット（全40種）。"
+    },
+    "tone": "formal"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +18,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "945666089",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "丁寧にお辞儀して本日からよろしくお願いしますと言うミーアキャット"
@@ -25,13 +39,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "本日からよろしくお願いします",
         "新入社員",
         "ミーアキャット",
         "挨拶",
         "敬語"
-      ]
+      ],
+      "text_ja": "本日からよろしくお願いします"
     },
     {
       "description": {
@@ -41,6 +59,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "945666090",
       "intent": [
         "greeting"
@@ -58,13 +77,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おはようございます",
         "朝",
         "ミーアキャット",
         "新入社員",
         "敬語"
-      ]
+      ],
+      "text_ja": "おはようございます"
     },
     {
       "description": {
@@ -74,6 +97,7 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "945666091",
       "intent": [
         "greeting",
@@ -92,13 +116,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おつかれさまです",
         "労い",
         "ミーアキャット",
         "敬語",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "おつかれさまです"
     },
     {
       "description": {
@@ -107,6 +135,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "945666092",
       "intent": [
         "answer"
@@ -124,13 +153,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ご報告です",
         "報告",
         "報連相",
         "ミーアキャット",
         "敬語"
-      ]
+      ],
+      "text_ja": "ご報告です"
     },
     {
       "description": {
@@ -140,10 +173,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "945666093",
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "チェック済み書類を持って完了しましたと報告するミーアキャット"
@@ -158,13 +195,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "完了しました",
         "報告",
         "タスク完了",
         "ミーアキャット",
         "敬語"
-      ]
+      ],
+      "text_ja": "完了しました"
     },
     {
       "description": {
@@ -173,6 +214,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "945666094",
       "intent": [
         "answer"
@@ -190,13 +232,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "途中経過のご報告です",
         "進捗",
         "報告",
         "ミーアキャット",
         "敬語"
-      ]
+      ],
+      "text_ja": "途中経過のご報告です"
     },
     {
       "description": {
@@ -206,6 +252,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "945666095",
       "intent": [
         "answer",
@@ -224,13 +271,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "予定どおり進んでいます",
         "順調",
         "進捗",
         "ミーアキャット",
         "敬語"
-      ]
+      ],
+      "text_ja": "予定どおり進んでいます"
     },
     {
       "description": {
@@ -240,10 +291,14 @@
         "fear",
         "sadness"
       ],
+      "has_text": true,
       "id": "945666096",
       "intent": [
         "apology",
         "answer"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "腕時計を見て汗をかく少し遅れていますのミーアキャット"
@@ -258,13 +313,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "少し遅れています",
         "遅刻",
         "進捗",
         "ミーアキャット",
         "敬語"
-      ]
+      ],
+      "text_ja": "少し遅れています"
     },
     {
       "description": {
@@ -274,6 +333,7 @@
         "calm",
         "excitement"
       ],
+      "has_text": true,
       "id": "945666097",
       "intent": [
         "answer"
@@ -291,13 +351,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ご連絡です",
         "連絡",
         "報連相",
         "ミーアキャット",
         "敬語"
-      ]
+      ],
+      "text_ja": "ご連絡です"
     },
     {
       "description": {
@@ -307,9 +371,13 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "945666098",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ビジネスバッグを持って走る今から向かいますのミーアキャット"
@@ -324,13 +392,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "今から向かいます",
         "移動",
         "走る",
         "ミーアキャット",
         "敬語"
-      ]
+      ],
+      "text_ja": "今から向かいます"
     },
     {
       "description": {
@@ -340,6 +412,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "945666099",
       "intent": [
         "answer",
@@ -358,13 +431,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "到着しました",
         "報告",
         "敬礼",
         "ミーアキャット",
         "敬語"
-      ]
+      ],
+      "text_ja": "到着しました"
     },
     {
       "description": {
@@ -374,10 +451,14 @@
         "fear",
         "sadness"
       ],
+      "has_text": true,
       "id": "945666100",
       "intent": [
         "apology",
         "answer"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "汗を飛ばして時計を見る電車遅延のミーアキャット"
@@ -392,13 +473,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "電車遅延のため遅れます",
         "遅刻",
         "連絡",
         "ミーアキャット",
         "敬語"
-      ]
+      ],
+      "text_ja": "電車遅延のため遅れます"
     },
     {
       "description": {
@@ -407,10 +492,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "945666101",
       "intent": [
         "apology",
         "request"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "目を閉じて頭を下げる本日お休みをいただきますのミーアキャット"
@@ -425,13 +514,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "本日お休みをいただきます",
         "休暇",
         "連絡",
         "ミーアキャット",
         "敬語"
-      ]
+      ],
+      "text_ja": "本日お休みをいただきます"
     },
     {
       "description": {
@@ -440,6 +533,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "945666102",
       "intent": [
         "request",
@@ -458,13 +552,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ご相談があります",
         "相談",
         "報連相",
         "ミーアキャット",
         "敬語"
-      ]
+      ],
+      "text_ja": "ご相談があります"
     },
     {
       "description": {
@@ -473,6 +571,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "945666103",
       "intent": [
         "question",
@@ -491,13 +590,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "少しよろしいでしょうか",
         "声かけ",
         "相談",
         "ミーアキャット",
         "敬語"
-      ]
+      ],
+      "text_ja": "少しよろしいでしょうか"
     },
     {
       "description": {
@@ -506,6 +609,7 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "945666104",
       "intent": [
         "question",
@@ -524,13 +628,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "判断に迷っています",
         "相談",
         "迷い",
         "ミーアキャット",
         "敬語"
-      ]
+      ],
+      "text_ja": "？"
     },
     {
       "description": {
@@ -540,6 +648,7 @@
         "calm",
         "excitement"
       ],
+      "has_text": true,
       "id": "945666105",
       "intent": [
         "question"
@@ -557,13 +666,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "質問してもいいですか",
         "質問",
         "挙手",
         "ミーアキャット",
         "敬語"
-      ]
+      ],
+      "text_ja": "質問してもいいですか"
     },
     {
       "description": {
@@ -573,6 +687,7 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "945666106",
       "intent": [
         "question",
@@ -591,13 +706,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "もう一度教えてください",
         "質問",
         "勉強",
         "ミーアキャット",
         "敬語"
-      ]
+      ],
+      "text_ja": "もう一度教えてください"
     },
     {
       "description": {
@@ -606,10 +725,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "945666107",
       "intent": [
         "request",
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "チェックリストを持って確認させてくださいと頼むミーアキャット"
@@ -624,13 +747,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "確認させてください",
         "確認",
         "チェックリスト",
         "ミーアキャット",
         "敬語"
-      ]
+      ],
+      "text_ja": "確認させてください"
     },
     {
       "description": {
@@ -639,6 +766,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "945666108",
       "intent": [
         "agree",
@@ -657,13 +785,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "メモしました",
         "記録",
         "ノート",
         "ミーアキャット",
         "敬語"
-      ]
+      ],
+      "text_ja": "メモしました"
     },
     {
       "description": {
@@ -672,6 +804,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "945666109",
       "intent": [
         "agree",
@@ -690,13 +823,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "承知しました",
         "了解",
         "ビジネス",
         "ミーアキャット",
         "敬語"
-      ]
+      ],
+      "text_ja": "承知しました"
     },
     {
       "description": {
@@ -705,6 +842,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "945666110",
       "intent": [
         "agree",
@@ -723,13 +861,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "かしこまりました",
         "お辞儀",
         "丁寧",
         "ミーアキャット",
         "敬語"
-      ]
+      ],
+      "text_ja": "かしこまりました"
     },
     {
       "description": {
@@ -739,6 +881,7 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "945666111",
       "intent": [
         "answer",
@@ -757,13 +900,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "確認して参ります",
         "確認",
         "走る",
         "ミーアキャット",
         "敬語"
-      ]
+      ],
+      "text_ja": "確認して参ります"
     },
     {
       "description": {
@@ -773,6 +920,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "945666112",
       "intent": [
         "agree",
@@ -791,13 +939,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "やってみます",
         "挑戦",
         "やる気",
         "ミーアキャット",
         "敬語"
-      ]
+      ],
+      "text_ja": "やってみます！"
     },
     {
       "description": {
@@ -807,6 +959,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "945666113",
       "intent": [
         "agree",
@@ -825,13 +978,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "がんばります",
         "ハチマキ",
         "気合",
         "ミーアキャット",
         "敬語"
-      ]
+      ],
+      "text_ja": "がんばります！"
     },
     {
       "description": {
@@ -841,6 +998,7 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "945666114",
       "intent": [
         "thanks",
@@ -859,13 +1017,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "勉強になります",
         "メモ",
         "学び",
         "ミーアキャット",
         "敬語"
-      ]
+      ],
+      "text_ja": "勉強になります"
     },
     {
       "description": {
@@ -875,6 +1037,7 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "945666115",
       "intent": [
         "thanks"
@@ -892,13 +1055,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "教えていただきありがとうございます",
         "感謝",
         "お辞儀",
         "ミーアキャット",
         "敬語"
-      ]
+      ],
+      "text_ja": "教えていただきありがとうございます"
     },
     {
       "description": {
@@ -908,6 +1075,7 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "945666116",
       "intent": [
         "thanks"
@@ -925,13 +1093,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ありがとうございます",
         "感謝",
         "お辞儀",
         "ミーアキャット",
         "敬語"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -941,6 +1113,7 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "945666117",
       "intent": [
         "thanks"
@@ -958,13 +1131,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "助かりました",
         "安心",
         "感謝",
         "ミーアキャット",
         "敬語"
-      ]
+      ],
+      "text_ja": "助かりました"
     },
     {
       "description": {
@@ -974,6 +1151,7 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "945666118",
       "intent": [
         "thanks"
@@ -991,13 +1169,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "フォローありがとうございます",
         "握手",
         "感謝",
         "ミーアキャット",
         "敬語"
-      ]
+      ],
+      "text_ja": "フォローありがとうございます"
     },
     {
       "description": {
@@ -1007,6 +1189,7 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "945666119",
       "intent": [
         "apology"
@@ -1024,13 +1207,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "申し訳ありません",
         "謝罪",
         "お辞儀",
         "ミーアキャット",
         "敬語"
-      ]
+      ],
+      "text_ja": "申し訳ありません"
     },
     {
       "description": {
@@ -1040,6 +1227,7 @@
         "sadness",
         "confusion"
       ],
+      "has_text": true,
       "id": "945666120",
       "intent": [
         "apology"
@@ -1057,13 +1245,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "確認不足でした",
         "謝罪",
         "反省",
         "ミーアキャット",
         "敬語"
-      ]
+      ],
+      "text_ja": "確認不足でした"
     },
     {
       "description": {
@@ -1073,6 +1265,7 @@
         "calm",
         "sadness"
       ],
+      "has_text": true,
       "id": "945666121",
       "intent": [
         "apology",
@@ -1091,13 +1284,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "次から気をつけます",
         "反省",
         "決意",
         "ミーアキャット",
         "敬語"
-      ]
+      ],
+      "text_ja": "次から気をつけます"
     },
     {
       "description": {
@@ -1107,6 +1304,7 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "945666122",
       "intent": [
         "agree",
@@ -1125,13 +1323,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "すぐに対応します",
         "迅速",
         "走る",
         "ミーアキャット",
         "敬語"
-      ]
+      ],
+      "text_ja": "すぐに対応します"
     },
     {
       "description": {
@@ -1141,10 +1343,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "945666123",
       "intent": [
         "greeting",
         "answer"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "デスクに戻って手を挙げる戻りましたのミーアキャット"
@@ -1159,13 +1365,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "戻りました",
         "離席戻り",
         "デスク",
         "ミーアキャット",
         "敬語"
-      ]
+      ],
+      "text_ja": "戻りました"
     },
     {
       "description": {
@@ -1175,9 +1385,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "945666124",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "お弁当箱を持って微笑むお昼いただきますのミーアキャット"
@@ -1192,13 +1406,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お昼いただきます",
         "昼休み",
         "弁当",
         "ミーアキャット",
         "敬語"
-      ]
+      ],
+      "text_ja": "お昼いただきます"
     },
     {
       "description": {
@@ -1207,9 +1425,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "945666125",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "カバンを持って頭を下げるお先に失礼しますのミーアキャット"
@@ -1224,13 +1446,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お先に失礼します",
         "退社",
         "お辞儀",
         "ミーアキャット",
         "敬語"
-      ]
+      ],
+      "text_ja": "お先に失礼します"
     },
     {
       "description": {
@@ -1240,10 +1466,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "945666126",
       "intent": [
         "thanks",
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "感謝を込めて深くお辞儀する本日もありがとうございましたのミーアキャット"
@@ -1258,13 +1488,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "本日もありがとうございました",
         "退社",
         "感謝",
         "ミーアキャット",
         "敬語"
-      ]
+      ],
+      "text_ja": "本日もありがとうございました"
     },
     {
       "description": {
@@ -1274,6 +1508,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "945666127",
       "intent": [
         "farewell",
@@ -1292,13 +1527,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "明日もよろしくお願いします",
         "退社",
         "挨拶",
         "ミーアキャット",
         "敬語"
-      ]
+      ],
+      "text_ja": "明日もよろしくお願いします"
     },
     {
       "description": {
@@ -1311,6 +1550,10 @@
       "id": "945666128",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "岩の上に立って遠くを見つめる一人前を目指しますのミーアキャット"
@@ -1325,6 +1568,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "一人前を目指します",
         "目標",

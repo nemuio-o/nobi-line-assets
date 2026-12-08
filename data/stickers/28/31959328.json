@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・慰め・気遣い・別れ・おやすみなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +21,9 @@
       "id": "796853945",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "こんにちは"
@@ -25,6 +38,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "こんにちは",
         "挨拶",
@@ -44,6 +60,10 @@
       "id": "796853946",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "こんばんは"
@@ -78,6 +98,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "寒くなってきましたね！"
       },
@@ -91,6 +115,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "寒い",
         "冬",
@@ -111,6 +138,9 @@
       "intent": [
         "farewell",
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "温かくしてお休み下さい"
@@ -144,6 +174,11 @@
       "id": "796853949",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "紅葉と子猫"
@@ -179,6 +214,10 @@
         "agree",
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハートを飛ばす柴犬"
       },
@@ -192,6 +231,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "柴犬",
         "犬",
@@ -212,6 +254,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "おはよ〜ございます"
       },
@@ -225,6 +271,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おはよう",
         "挨拶",
@@ -244,6 +293,9 @@
       "id": "796853952",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "おやすみなさい"
@@ -278,6 +330,11 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "Thank youクリスマスリース"
       },
@@ -307,9 +364,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "796853954",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "感謝でいっぱい"
@@ -330,7 +391,8 @@
         "ありがとう",
         "ハリネズミ",
         "お礼"
-      ]
+      ],
+      "text_ja": "感謝でいっぱい"
     },
     {
       "description": {
@@ -343,6 +405,11 @@
       "id": "796853955",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "ありがとう！"
@@ -357,6 +424,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ありがとう",
         "ウサギ",
@@ -377,6 +447,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ありがとうございます"
       },
@@ -390,6 +464,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ありがとうございます",
         "チワワ",
@@ -409,6 +487,10 @@
       "id": "796853957",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "お互い頑張りましょう"
@@ -442,6 +524,9 @@
       "id": "796853958",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "がんばろー！"
@@ -511,6 +596,9 @@
         "comfort",
         "ok"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "大丈夫ですよー"
       },
@@ -545,6 +633,10 @@
         "celebrate",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "Happy Holidays（プードル）"
       },
@@ -574,9 +666,14 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "796853962",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "ほんとに心から"
@@ -597,7 +694,8 @@
         "感謝",
         "冬",
         "メッセージ"
-      ]
+      ],
+      "text_ja": "ほんとに心から"
     },
     {
       "description": {
@@ -625,6 +723,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "よかった",
         "安心",
@@ -645,6 +746,9 @@
       "intent": [
         "thanks",
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "うれしいです"
@@ -680,6 +784,9 @@
         "comfort",
         "encourage"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "呑みすぎ気をつけてねっ"
       },
@@ -713,6 +820,9 @@
       "intent": [
         "comfort",
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "お体大切にお過ごし下さい"
@@ -748,6 +858,9 @@
         "farewell",
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "気をつけて下さいね"
       },
@@ -782,6 +895,11 @@
         "greeting",
         "encourage"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "赤いコートの黒プードル"
       },
@@ -795,6 +913,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "プードル",
         "犬",
@@ -811,10 +932,16 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "796853969",
       "intent": [
         "celebrate",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "Merry Xmas"
@@ -835,7 +962,8 @@
         "ツリー",
         "小鳥",
         "冬"
-      ]
+      ],
+      "text_ja": "Merry Xmas"
     },
     {
       "description": {
@@ -848,6 +976,10 @@
       "id": "796853970",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "楽しみにしています"
@@ -878,10 +1010,16 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "796853971",
       "intent": [
         "celebrate",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "Happy Holidays（ツリー）"
@@ -902,7 +1040,8 @@
         "冬",
         "お祝い",
         "きれい"
-      ]
+      ],
+      "text_ja": "Happy Holidays"
     },
     {
       "description": {
@@ -916,6 +1055,9 @@
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "年内にまた会えるといいね"
@@ -946,9 +1088,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "796853973",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "それではまたねー"
@@ -963,13 +1109,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "またね",
         "さようなら",
         "ハリネズミ",
         "サンタ帽",
         "挨拶"
-      ]
+      ],
+      "text_ja": "それではまたねー"
     },
     {
       "description": {
@@ -984,6 +1134,9 @@
         "comfort",
         "thanks"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "お疲れさま〜"
       },
@@ -997,6 +1150,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お疲れ様",
         "お茶",
@@ -1015,6 +1171,10 @@
       "id": "796853975",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "今年もあと少しですね"
@@ -1048,6 +1208,9 @@
       "id": "796853976",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "また来年にね♡"
@@ -1083,6 +1246,9 @@
         "comfort",
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "心配（I'm worried）"
       },
@@ -1115,6 +1281,10 @@
       "id": "796853978",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "寒くなるから気をつけてね"
@@ -1150,6 +1320,11 @@
         "request",
         "encourage"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "星空に祈るチワワ"
       },
@@ -1183,6 +1358,10 @@
       "intent": [
         "encourage",
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "楽しんで来てね"
@@ -1218,6 +1397,9 @@
         "thanks",
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "今年もありがとうございました"
       },
@@ -1231,6 +1413,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "年末",
         "ありがとう",
@@ -1247,10 +1432,16 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "796853982",
       "intent": [
         "farewell",
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "よいお年をお迎え下さい"
@@ -1271,7 +1462,8 @@
         "クマ",
         "ウサギ",
         "挨拶"
-      ]
+      ],
+      "text_ja": "よいお年をお迎え下さい"
     },
     {
       "description": {
@@ -1281,10 +1473,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "796853983",
       "intent": [
         "comfort",
         "encourage"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "元気にすごせます様に"
@@ -1299,13 +1495,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "元気",
         "ポインセチア",
         "ハリネズミ",
         "願い",
         "冬"
-      ]
+      ],
+      "text_ja": "元気にすごせます様に"
     },
     {
       "description": {
@@ -1319,6 +1519,9 @@
       "intent": [
         "answer",
         "greeting"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "今から帰るよ"

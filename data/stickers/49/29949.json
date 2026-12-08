@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "family",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、別れ・おやすみ・お願い・同意などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,10 +19,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "634107702",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "了解と答える男の子"
@@ -31,7 +46,8 @@
         "男の子",
         "返事",
         "承諾"
-      ]
+      ],
+      "text_ja": "了解"
     },
     {
       "description": {
@@ -42,6 +58,9 @@
         "excitement"
       ],
       "id": "634107703",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "嬉しいと喜ぶ男の子"
       },
@@ -55,6 +74,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "嬉しい",
         "男の子",
@@ -73,6 +95,10 @@
       "id": "634107704",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "やったねと喜ぶ男の子"
@@ -106,6 +132,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ありがとうと伝える男の子"
       },
@@ -119,6 +148,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ありがとう",
         "感謝",
@@ -136,6 +168,9 @@
       "id": "634107706",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "おねがいと頼む赤ちゃん"
@@ -164,9 +199,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "634107707",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "100点と称える家族"
@@ -186,7 +227,8 @@
         "家族",
         "褒める",
         "満点"
-      ]
+      ],
+      "text_ja": "100点"
     },
     {
       "description": {
@@ -196,9 +238,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "634107708",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "たすかりますと感謝する女性"
@@ -218,7 +265,8 @@
         "感謝",
         "女性",
         "ハート"
-      ]
+      ],
+      "text_ja": "たすかります"
     },
     {
       "description": {
@@ -261,10 +309,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "634107710",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "OKと立つ男の子"
@@ -284,7 +337,8 @@
         "男の子",
         "承諾",
         "星"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -294,10 +348,14 @@
         "sadness",
         "disgust"
       ],
+      "has_text": true,
       "id": "634107711",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "NGとうなだれる女性"
@@ -312,12 +370,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "NG",
         "女性",
         "断る",
         "バツ"
-      ]
+      ],
+      "text_ja": "NG"
     },
     {
       "description": {
@@ -328,6 +390,9 @@
         "joy"
       ],
       "id": "634107712",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "キラキラを見つめる赤ちゃん"
       },
@@ -341,6 +406,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "キラキラ",
         "赤ちゃん",
@@ -359,6 +427,9 @@
       "id": "634107713",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "今日もがんばろうと応援する男の子"
@@ -388,6 +459,10 @@
         "excitement"
       ],
       "id": "634107714",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "おわったと踊る白い子犬"
       },
@@ -417,6 +492,10 @@
         "sadness"
       ],
       "id": "634107715",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "つかれたと倒れる男の子"
       },
@@ -449,6 +528,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ゆっくり休んでねと労う男の子"
       },
@@ -462,6 +544,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ゆっくり休んでね",
         "労い",
@@ -482,6 +567,9 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "おつかれさまと労う男の子"
       },
@@ -495,6 +583,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "おつかれさま",
         "労い",
@@ -510,6 +601,11 @@
         "excitement"
       ],
       "id": "634107718",
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "これから帰ると走る男の子"
       },
@@ -543,6 +639,9 @@
         "farewell",
         "comfort"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "気をつけて帰るよう促す男の子"
       },
@@ -575,6 +674,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "おむかえおねがいと頼む男の子"
       },
@@ -604,6 +706,10 @@
         "joy"
       ],
       "id": "634107721",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "今から行くと運転する男の子"
       },
@@ -636,6 +742,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "いつ頃帰ってくるか尋ねる女性"
       },
@@ -649,6 +758,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "いつ頃",
         "帰宅確認",
@@ -665,6 +777,9 @@
         "joy"
       ],
       "id": "634107723",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "もうすぐ着きますと連絡する男性"
       },
@@ -678,6 +793,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "もうすぐ着きます",
         "到着",
@@ -696,6 +814,9 @@
       "id": "634107724",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "今日は遅くなりますと謝る男性"
@@ -729,6 +850,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "はやく帰ってきてと走る白い子犬"
       },
@@ -761,6 +885,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "ごはんはと尋ねる男の子"
       },
@@ -790,6 +918,10 @@
         "confusion"
       ],
       "id": "634107727",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "ごはん外で食べますと連絡する男性"
       },
@@ -819,6 +951,10 @@
         "calm"
       ],
       "id": "634107728",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "ごはん家で食べますと伝える男性"
       },
@@ -848,6 +984,10 @@
         "sadness"
       ],
       "id": "634107729",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "おなかすいたよと伏せる白い子犬"
       },
@@ -878,6 +1018,9 @@
       "id": "634107730",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "連絡ちょうだいと呼びかける男の子"
@@ -911,6 +1054,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "また連絡すると伝える男の子"
       },
@@ -941,6 +1087,10 @@
       "id": "634107732",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "先に寝るねと眠る白い子犬"
@@ -975,6 +1125,11 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "おやすみと眠る赤ちゃん"
       },
@@ -1003,6 +1158,9 @@
         "sadness"
       ],
       "id": "634107734",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "しょぼんと落ち込む赤ちゃん"
       },
@@ -1031,6 +1189,9 @@
         "fear"
       ],
       "id": "634107735",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "落ち込む白い子犬"
       },
@@ -1060,6 +1221,9 @@
         "tired"
       ],
       "id": "634107736",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "めまいがする男の子"
       },
@@ -1091,6 +1255,9 @@
       "id": "634107737",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ごめんと謝る赤ちゃん"
@@ -1125,6 +1292,10 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "行ってきますと自転車をこぐ女性"
       },
@@ -1156,6 +1327,9 @@
       "id": "634107739",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "大至急と呼びかける男の子"
@@ -1189,6 +1363,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "まーだーと待つ着ぐるみの男の子"
       },
@@ -1218,6 +1396,10 @@
         "confusion"
       ],
       "id": "634107741",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "予定変更と伝える赤ちゃんと子犬"
       },

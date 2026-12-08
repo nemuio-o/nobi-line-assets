@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "食べ物・グルメモチーフを中心に、同意・あいさつ・応援などのやり取りに使えるユーモア・ノリの良い表現のスタンプセット（全40種）。"
+    },
+    "tone": "playful"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +19,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "189223358",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「おっす あんぱんだよ」と挨拶する実写あんぱん"
@@ -25,13 +40,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "パン",
         "あんぱん",
         "実写",
         "おっす",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おっす あんぱんだよ"
     },
     {
       "description": {
@@ -40,9 +59,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "189223359",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「おはよう食パン！」と挨拶するバタートーストの実写"
@@ -57,6 +80,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "パン",
         "食パン",
@@ -64,7 +90,8 @@
         "おはよう",
         "朝",
         "実写"
-      ]
+      ],
+      "text_ja": "おはよう食パン！"
     },
     {
       "description": {
@@ -74,7 +101,11 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "189223360",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「うぇ〜い！」と盛り上げるコーンピザトーストの実写"
       },
@@ -88,13 +119,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "パン",
         "ピザトースト",
         "コーン",
         "うぇーい",
         "実写"
-      ]
+      ],
+      "text_ja": "うぇ〜い！"
     },
     {
       "description": {
@@ -104,7 +139,11 @@
         "anger",
         "surprise"
       ],
+      "has_text": true,
       "id": "189223361",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「おい！」と呼びかけるチョコクロワッサンの実写"
       },
@@ -118,6 +157,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "realistic"
+      ],
       "tags": [
         "パン",
         "クロワッサン",
@@ -125,7 +168,8 @@
         "おい",
         "ツッコミ",
         "実写"
-      ]
+      ],
+      "text_ja": "おい！"
     },
     {
       "description": {
@@ -135,10 +179,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "189223362",
       "intent": [
         "greeting",
         "thanks"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「おつカレーパン！」とダジャレで労うカレーパンの実写"
@@ -153,13 +201,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "パン",
         "カレーパン",
         "ダジャレ",
         "お疲れ様",
         "実写"
-      ]
+      ],
+      "text_ja": "おつカレーパン！"
     },
     {
       "description": {
@@ -172,6 +225,9 @@
       "id": "189223363",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「ありがとさ〜ん くろわっさ〜ん」と感謝するクロワッサン"
@@ -186,6 +242,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "パン",
         "クロワッサン",
@@ -202,10 +261,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "189223364",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "「了解あんぱ〜ん！」と答える丸いあんぱんの実写"
@@ -220,13 +284,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "パン",
         "あんぱん",
         "了解",
         "ダジャレ",
         "実写"
-      ]
+      ],
+      "text_ja": "了解あんぱ〜ん！"
     },
     {
       "description": {
@@ -239,6 +307,9 @@
       "id": "189223365",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「イイねえええ!!」と絶賛するソーセージパンの実写"
@@ -253,6 +324,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "パン",
         "ソーセージパン",
@@ -268,9 +342,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "189223366",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "「それな！」と共感する卵サンドイッチの実写"
@@ -285,13 +364,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "パン",
         "サンドイッチ",
         "それな",
         "共感",
         "実写"
-      ]
+      ],
+      "text_ja": "それな！"
     },
     {
       "description": {
@@ -304,6 +387,9 @@
       "intent": [
         "agree",
         "answer"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「なるほど サンドイッチ」と納得する三角サンドの実写"
@@ -318,6 +404,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "realistic"
+      ],
       "tags": [
         "パン",
         "サンドイッチ",
@@ -333,9 +423,13 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "189223368",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「マジカレーパン!?」と驚く丸いカレーパンの実写"
@@ -350,6 +444,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "パン",
         "カレーパン",
@@ -357,7 +454,8 @@
         "驚き",
         "ダジャレ",
         "実写"
-      ]
+      ],
+      "text_ja": "マジカレーパン!?"
     },
     {
       "description": {
@@ -367,7 +465,11 @@
         "disgust",
         "tired"
       ],
+      "has_text": true,
       "id": "189223369",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「やれやれ またそういう話か…」と呆れるマヨネーズパンの実写"
       },
@@ -381,13 +483,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "パン",
         "マヨネーズパン",
         "やれやれ",
         "呆れ",
         "実写"
-      ]
+      ],
+      "text_ja": "やれやれ またそういう話か…"
     },
     {
       "description": {
@@ -398,6 +504,9 @@
         "disgust"
       ],
       "id": "189223370",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「何言ってんだお前…」と呆れる目玉焼きパンの実写"
       },
@@ -411,6 +520,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "realistic"
+      ],
       "tags": [
         "パン",
         "惣菜パン",
@@ -426,7 +539,11 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "189223371",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "口のように割れて「何だとコラ」と怒る蒸しパンの実写"
       },
@@ -440,13 +557,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "realistic"
+      ],
       "tags": [
         "パン",
         "蒸しパン",
         "怒り",
         "何だとコラ",
         "実写"
-      ]
+      ],
+      "text_ja": "何だとコラ"
     },
     {
       "description": {
@@ -457,6 +579,9 @@
         "sadness"
       ],
       "id": "189223372",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "パックリ割れて「はぁ〜」とため息をつくあんぱんの実写"
       },
@@ -470,6 +595,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "パン",
         "あんぱん",
@@ -485,7 +613,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "189223373",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「アハハ」と笑う半分に切ったコーントーストの実写"
       },
@@ -499,6 +631,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "パン",
         "トースト",
@@ -506,7 +641,8 @@
         "アハハ",
         "笑い",
         "実写"
-      ]
+      ],
+      "text_ja": "アハハ"
     },
     {
       "description": {
@@ -515,7 +651,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "189223374",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「あっはははははは！」と大笑いする厚切りサンドイッチの実写"
       },
@@ -529,13 +669,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "パン",
         "サンドイッチ",
         "爆笑",
         "笑い",
         "実写"
-      ]
+      ],
+      "text_ja": "あっはははははは！"
     },
     {
       "description": {
@@ -545,6 +689,9 @@
         "joy"
       ],
       "id": "189223375",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「ぐへへへへへぇ…」と怪しく笑うホットドッグの実写"
       },
@@ -558,6 +705,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "パン",
         "ホットドッグ",
@@ -573,7 +723,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "189223376",
+      "motif": [
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "「にっこり♪」と微笑む2本のソーセージパンの実写"
       },
@@ -587,13 +742,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "パン",
         "ソーセージパン",
         "にっこり",
         "音符",
         "実写"
-      ]
+      ],
+      "text_ja": "にっこり♪"
     },
     {
       "description": {
@@ -604,6 +763,9 @@
         "surprise"
       ],
       "id": "189223377",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "包丁を入れられて「うぎゃああああ！」と絶叫するあんぱんの実写"
       },
@@ -617,6 +779,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "realistic"
+      ],
       "tags": [
         "パン",
         "あんぱん",
@@ -633,7 +799,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "189223378",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「…と、パンは思った。」と語る半分に割ったパンの実写"
       },
@@ -647,13 +817,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "realistic"
+      ],
       "tags": [
         "パン",
         "シュール",
         "ナレーション",
         "つぶやき",
         "実写"
-      ]
+      ],
+      "text_ja": "…と、パンは思った。"
     },
     {
       "description": {
@@ -666,6 +841,9 @@
       "id": "189223379",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「パン食いてぇ！」と訴える3種のパン盛り合わせ実写"
@@ -680,6 +858,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "パン",
         "パン食いてぇ",
@@ -701,6 +882,9 @@
         "celebrate",
         "encourage"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "手のひらに乗せて「ほら！ご褒美のクロワッサンだ！」と差し出す写真"
       },
@@ -714,6 +898,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "パン",
         "クロワッサン",
@@ -731,6 +918,9 @@
         "joy"
       ],
       "id": "189223381",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "手のひらで「蒸しパン あげる」と差し出す写真スタンプ"
       },
@@ -744,6 +934,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "パン",
         "蒸しパン",
@@ -761,6 +954,9 @@
         "joy"
       ],
       "id": "189223382",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "手のひらで「あんパン あげる」と差し出す写真スタンプ"
       },
@@ -774,6 +970,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "パン",
         "あんパン",
@@ -791,6 +990,9 @@
         "joy"
       ],
       "id": "189223383",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「特に理由はないけどマヨネーズパンあげる」と差し出す写真"
       },
@@ -804,6 +1006,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "realistic"
+      ],
       "tags": [
         "パン",
         "マヨネーズパン",
@@ -821,6 +1027,9 @@
         "joy"
       ],
       "id": "189223384",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「メロンパンぶつけるぞ！」と構える実写メロンパン"
       },
@@ -834,6 +1043,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "realistic"
+      ],
       "tags": [
         "パン",
         "メロンパン",
@@ -851,6 +1064,9 @@
         "joy"
       ],
       "id": "189223385",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「カレーパン食え！」と差し出す実写カレーパン"
       },
@@ -864,6 +1080,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "パン",
         "カレーパン",
@@ -881,6 +1100,9 @@
         "love"
       ],
       "id": "189223386",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「カレーパン半分あげる」と差し出す断面カレーパンの実写"
       },
@@ -894,6 +1116,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "パン",
         "カレーパン",
@@ -911,6 +1136,10 @@
         "joy"
       ],
       "id": "189223387",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "「お前ってクロワッサンみたいに中身がスカスカだよな」と煽る実写"
       },
@@ -924,6 +1153,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "realistic"
+      ],
       "tags": [
         "パン",
         "クロワッサン",
@@ -940,7 +1173,12 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "189223388",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "「甘い人生を過ごしたい…」と呟くチョコパンケーキの実写"
       },
@@ -954,13 +1192,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "パン",
         "チョコ",
         "甘い人生",
         "願望",
         "実写"
-      ]
+      ],
+      "text_ja": "甘い人生を過ごしたい…"
     },
     {
       "description": {
@@ -970,7 +1212,11 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "189223389",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「チョコっとね〜」とダジャレで返すチョコパンの実写"
       },
@@ -984,13 +1230,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "パン",
         "チョコ",
         "チョコっとね",
         "ダジャレ",
         "実写"
-      ]
+      ],
+      "text_ja": "チョコっとね〜"
     },
     {
       "description": {
@@ -1000,9 +1250,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "189223390",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "「カツサンドで人生に勝つ！」と励ますカツサンドの実写"
@@ -1017,13 +1272,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "パン",
         "カツサンド",
         "応援",
         "ダジャレ",
         "実写"
-      ]
+      ],
+      "text_ja": "カツサンドで人生に勝つ！"
     },
     {
       "description": {
@@ -1034,6 +1293,9 @@
         "joy"
       ],
       "id": "189223391",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「お前もカツと一緒にサンドして食ってやる」と凄むカツサンド実写"
       },
@@ -1047,6 +1309,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "realistic"
+      ],
       "tags": [
         "パン",
         "カツサンド",
@@ -1063,7 +1329,11 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "189223392",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「メロメロンパン」と愛を込めるメロンパンの実写"
       },
@@ -1077,13 +1347,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "パン",
         "メロンパン",
         "メロメロ",
         "ダジャレ",
         "実写"
-      ]
+      ],
+      "text_ja": "メロメロンパン"
     },
     {
       "description": {
@@ -1093,9 +1367,13 @@
         "surprise",
         "anger"
       ],
+      "has_text": true,
       "id": "189223393",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「既読無視パン！？」と問い詰める蒸しパンの実写"
@@ -1110,13 +1388,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "realistic"
+      ],
       "tags": [
         "パン",
         "蒸しパン",
         "既読無視",
         "ダジャレ",
         "実写"
-      ]
+      ],
+      "text_ja": "既読無視パン！？"
     },
     {
       "description": {
@@ -1126,7 +1409,11 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "189223394",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「唐突なサンドイッチ」と割り込むサンドイッチの実写"
       },
@@ -1140,13 +1427,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "realistic"
+      ],
       "tags": [
         "パン",
         "サンドイッチ",
         "唐突",
         "シュール",
         "実写"
-      ]
+      ],
+      "text_ja": "唐突なサンドイッチ"
     },
     {
       "description": {
@@ -1155,7 +1447,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": false,
       "id": "189223395",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "あんこがぎっしり詰まった半分あんぱんの文字なし実写"
       },
@@ -1169,6 +1465,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "realistic"
+      ],
       "tags": [
         "パン",
         "あんぱん",
@@ -1184,7 +1484,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": false,
       "id": "189223396",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "下から真っすぐ突き出すフランスパンの文字なし実写"
       },
@@ -1198,6 +1502,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal",
+        "realistic"
+      ],
       "tags": [
         "パン",
         "フランスパン",
@@ -1214,9 +1522,13 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "189223397",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「おやすみ！」と挨拶する渦巻きチョコパンの実写"
@@ -1231,13 +1543,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "パン",
         "チョコパン",
         "おやすみ",
         "夜",
         "実写"
-      ]
+      ],
+      "text_ja": "おやすみ！"
     }
   ],
   "license": "CC0-1.0",

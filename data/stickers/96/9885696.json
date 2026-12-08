@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、同意・了解・OK・返答などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,10 +18,16 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "258709038",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "マグカップを持つクリーム色猫のおつかれさまです"
@@ -26,13 +42,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "猫",
         "お疲れ様です",
         "熊本弁",
         "敬語",
         "コーヒー"
-      ]
+      ],
+      "text_ja": "おつかれさまです"
     },
     {
       "description": {
@@ -43,6 +63,9 @@
         "gratitude"
       ],
       "id": "258709039",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "両手を合わせて喜ぶクリーム色猫"
       },
@@ -56,6 +79,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "嬉しい",
@@ -72,9 +98,14 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "258709040",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "直立して尋ねるクリーム色猫のどぎゃんします?"
@@ -89,13 +120,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "猫",
         "熊本弁",
         "方言",
         "質問",
         "相談"
-      ]
+      ],
+      "text_ja": "どぎゃんします?"
     },
     {
       "description": {
@@ -104,10 +139,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "258709041",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "横になってくつろぐ猫のじゃっとです。"
@@ -122,13 +162,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "猫",
         "熊本弁",
         "方言",
         "同意",
         "リラックス"
-      ]
+      ],
+      "text_ja": "じゃっとです。"
     },
     {
       "description": {
@@ -139,6 +183,10 @@
         "love"
       ],
       "id": "258709042",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "双葉の生えた白猫を頭に乗せる猫"
       },
@@ -168,10 +216,15 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "258709043",
       "intent": [
         "request",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "首を振って期待する猫の行きたかです!"
@@ -186,13 +239,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "猫",
         "熊本弁",
         "方言",
         "行きたい",
         "誘い"
-      ]
+      ],
+      "text_ja": "行きたかです!"
     },
     {
       "description": {
@@ -202,9 +259,14 @@
         "joy",
         "surprise"
       ],
+      "has_text": true,
       "id": "258709044",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "尻尾を振って尋ねる猫のよかとですか!?"
@@ -219,13 +281,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "猫",
         "熊本弁",
         "方言",
         "確認",
         "質問"
-      ]
+      ],
+      "text_ja": "よかとですか!?"
     },
     {
       "description": {
@@ -235,10 +301,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "258709045",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "敬礼のように手を挙げる猫の了解したとです"
@@ -253,13 +324,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "猫",
         "熊本弁",
         "方言",
         "了解",
         "返事"
-      ]
+      ],
+      "text_ja": "了解したとです"
     },
     {
       "description": {
@@ -268,10 +343,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "258709046",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "オレンジ背景で寄り添う2匹の猫の御意"
@@ -292,7 +371,8 @@
         "了解",
         "2匹",
         "返事"
-      ]
+      ],
+      "text_ja": "御意"
     },
     {
       "description": {
@@ -302,9 +382,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "258709047",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "手を合わせてお礼する猫のありがたかですー!"
@@ -319,13 +404,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "dialect"
+      ],
       "tags": [
         "猫",
         "熊本弁",
         "方言",
         "ありがとう",
         "感謝"
-      ]
+      ],
+      "text_ja": "ありがたかですー!"
     },
     {
       "description": {
@@ -335,9 +425,14 @@
         "fear",
         "excitement"
       ],
+      "has_text": true,
       "id": "258709048",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "手を振って慌てる猫のもーちょっと待っとってください!!"
@@ -352,13 +447,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "猫",
         "熊本弁",
         "方言",
         "待って",
         "焦り"
-      ]
+      ],
+      "text_ja": "もーちょっと待っとってください!!"
     },
     {
       "description": {
@@ -368,7 +467,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "258709049",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "手を合わせて期待する猫の楽しみにしときます!"
       },
@@ -382,13 +486,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "猫",
         "熊本弁",
         "楽しみ",
         "ワクワク",
         "敬語"
-      ]
+      ],
+      "text_ja": "楽しみにしときます!"
     },
     {
       "description": {
@@ -398,7 +507,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "258709050",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "壁から覗いて照れる猫のもぞかです…"
       },
@@ -412,13 +526,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "dialect"
+      ],
       "tags": [
         "猫",
         "熊本弁",
         "方言",
         "かわいい",
         "ハート"
-      ]
+      ],
+      "text_ja": "もぞかです…"
     },
     {
       "description": {
@@ -428,7 +547,12 @@
         "fear",
         "surprise"
       ],
+      "has_text": true,
       "id": "258709051",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "頬に手を当てて青ざめる猫のおおごとになってしもたです…"
       },
@@ -442,13 +566,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "猫",
         "熊本弁",
         "方言",
         "大変",
         "ショック"
-      ]
+      ],
+      "text_ja": "おおごとになってしもたです…"
     },
     {
       "description": {
@@ -458,10 +586,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "258709052",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "首を振って喜ぶ猫のたいぎゃでよかですよー"
@@ -476,13 +609,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "dialect"
+      ],
       "tags": [
         "猫",
         "熊本弁",
         "方言",
         "いいよ",
         "敬語"
-      ]
+      ],
+      "text_ja": "たいぎゃでよかですよー"
     },
     {
       "description": {
@@ -493,6 +631,10 @@
         "love"
       ],
       "id": "258709053",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "バンザイしてハートを飛ばす猫"
       },
@@ -522,7 +664,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "258709054",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "キラキラ輝く2匹の猫のたいぎゃ嬉しかです"
       },
@@ -536,13 +683,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "pop"
+      ],
       "tags": [
         "猫",
         "熊本弁",
         "方言",
         "嬉しい",
         "2匹"
-      ]
+      ],
+      "text_ja": "たいぎゃ嬉しかです"
     },
     {
       "description": {
@@ -552,9 +704,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "258709055",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "涙ぐんで達成感に浸る猫の終わったとです!"
@@ -569,13 +726,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "猫",
         "熊本弁",
         "終わった",
         "達成感",
         "嬉し泣き"
-      ]
+      ],
+      "text_ja": "終わったとです!"
     },
     {
       "description": {
@@ -585,9 +746,14 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "258709056",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "白い子猫を抱きしめる猫のぎゅっ"
@@ -602,13 +768,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "ハグ",
         "ぎゅっ",
         "仲良し",
         "ハート"
-      ]
+      ],
+      "text_ja": "ぎゅっ"
     },
     {
       "description": {
@@ -618,9 +788,14 @@
         "tired",
         "love"
       ],
+      "has_text": true,
       "id": "258709057",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "倒れ込んで労る猫の無理せんごととしてくださいね…"
@@ -635,13 +810,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "dialect"
+      ],
       "tags": [
         "猫",
         "熊本弁",
         "方言",
         "無理しないで",
         "労い"
-      ]
+      ],
+      "text_ja": "無理せんごととしてくださいね…"
     },
     {
       "description": {
@@ -651,6 +831,9 @@
         "surprise"
       ],
       "id": "258709058",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ビクッと振り返って気づく猫"
       },
@@ -680,9 +863,14 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "258709059",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "汗を流して謝る猫の申し訳なかです"
@@ -697,13 +885,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "dialect"
+      ],
       "tags": [
         "猫",
         "熊本弁",
         "方言",
         "申し訳ない",
         "謝罪"
-      ]
+      ],
+      "text_ja": "申し訳なかです"
     },
     {
       "description": {
@@ -712,7 +905,12 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "258709060",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハンカチを噛んで悲しむ猫のやおいんです…"
       },
@@ -726,13 +924,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "猫",
         "熊本弁",
         "方言",
         "悲しい",
         "涙"
-      ]
+      ],
+      "text_ja": "やおいんです…"
     },
     {
       "description": {
@@ -742,7 +944,12 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "258709061",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ブルブル震える猫の寒かです…"
       },
@@ -756,13 +963,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "猫",
         "熊本弁",
         "方言",
         "寒い",
         "震える"
-      ]
+      ],
+      "text_ja": "寒かです…"
     },
     {
       "description": {
@@ -772,7 +983,12 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "258709062",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "落ち込んで俯く猫のぬさんです"
       },
@@ -786,13 +1002,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "猫",
         "熊本弁",
         "方言",
         "落ち込む",
         "しょんぼり"
-      ]
+      ],
+      "text_ja": "ぬさんです"
     },
     {
       "description": {
@@ -802,7 +1022,12 @@
         "surprise",
         "disgust"
       ],
+      "has_text": true,
       "id": "258709063",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "横線を入れて呆れる猫のマジでありえんとです"
       },
@@ -816,13 +1041,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "dialect"
+      ],
       "tags": [
         "猫",
         "熊本弁",
         "方言",
         "ありえない",
         "呆れ"
-      ]
+      ],
+      "text_ja": "マジでありえんとです"
     },
     {
       "description": {
@@ -832,6 +1062,9 @@
         "surprise"
       ],
       "id": "258709064",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "目を見開いてハッとする猫"
       },
@@ -845,6 +1078,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "猫",
         "驚き",
@@ -861,9 +1097,14 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "258709065",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ショックで固まる猫の知らんかったです!"
@@ -878,13 +1119,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "猫",
         "熊本弁",
         "知らなかった",
         "驚き",
         "敬語"
-      ]
+      ],
+      "text_ja": "知らんかったです!"
     },
     {
       "description": {
@@ -894,7 +1139,12 @@
         "fear",
         "sadness"
       ],
+      "has_text": true,
       "id": "258709066",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "青ざめて冷や汗をかく猫のちょっとやばかです"
       },
@@ -908,13 +1158,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "猫",
         "熊本弁",
         "方言",
         "やばい",
         "焦り"
-      ]
+      ],
+      "text_ja": "ちょっとやばかです"
     },
     {
       "description": {
@@ -924,9 +1178,14 @@
         "disgust",
         "fear"
       ],
+      "has_text": true,
       "id": "258709067",
       "intent": [
         "no"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "震えて引きつる猫のそれはいかんですね"
@@ -941,13 +1200,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "polite"
+      ],
       "tags": [
         "猫",
         "熊本弁",
         "敬語",
         "ダメ",
         "震える"
-      ]
+      ],
+      "text_ja": "それはいかんですね"
     },
     {
       "description": {
@@ -957,10 +1221,15 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "258709068",
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "布団で眠る猫のおやすみなさい"
@@ -981,7 +1250,8 @@
         "睡眠",
         "布団",
         "夜"
-      ]
+      ],
+      "text_ja": "おやすみなさい"
     },
     {
       "description": {
@@ -991,7 +1261,12 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "258709069",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "プリンを見つめる猫の糖分補給"
       },
@@ -1005,13 +1280,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "プリン",
         "糖分補給",
         "おやつ",
         "スイーツ"
-      ]
+      ],
+      "text_ja": "糖分補給"
     },
     {
       "description": {
@@ -1020,10 +1299,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "258709070",
       "intent": [
         "farewell",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "お辞儀して伝える猫のまた連絡します"
@@ -1038,13 +1321,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "猫",
         "また連絡します",
         "敬語",
         "お辞儀",
         "挨拶"
-      ]
+      ],
+      "text_ja": "また連絡します"
     },
     {
       "description": {
@@ -1054,9 +1341,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "258709071",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "大きなパンをかじる猫の今からご飯ですー"
@@ -1071,13 +1363,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "猫",
         "ご飯",
         "パン",
         "食事",
         "敬語"
-      ]
+      ],
+      "text_ja": "今からご飯ですー"
     },
     {
       "description": {
@@ -1087,6 +1384,10 @@
         "calm"
       ],
       "id": "258709072",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "四角くデフォルメされたクリーム色猫の顔"
       },
@@ -1100,6 +1401,11 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal",
+        "minimal"
+      ],
       "tags": [
         "猫",
         "四角",
@@ -1116,6 +1422,9 @@
         "calm"
       ],
       "id": "258709073",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "四角くデフォルメされた白猫の顔"
       },
@@ -1129,6 +1438,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "猫",
         "白猫",
@@ -1145,9 +1458,15 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "258709074",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "ほおづえをついて喜ぶ猫のよかですねー"
@@ -1162,13 +1481,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "猫",
         "熊本弁",
         "方言",
         "いいね",
         "花"
-      ]
+      ],
+      "text_ja": "よかですねー"
     },
     {
       "description": {
@@ -1178,7 +1501,12 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "258709075",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "伏せてため息をつく猫の明日は仕事とです"
       },
@@ -1192,13 +1520,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "猫",
         "熊本弁",
         "仕事",
         "脱力",
         "敬語"
-      ]
+      ],
+      "text_ja": "明日は仕事とです"
     },
     {
       "description": {
@@ -1208,7 +1540,12 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "258709076",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "伏せてくつろぐ白猫の明日は休みとです"
       },
@@ -1222,13 +1559,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "猫",
         "熊本弁",
         "休み",
         "休日",
         "敬語"
-      ]
+      ],
+      "text_ja": "明日は休みとです"
     },
     {
       "description": {
@@ -1239,6 +1580,9 @@
         "calm"
       ],
       "id": "258709077",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "両手を広げて集中線を放つ猫"
       },
@@ -1252,6 +1596,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "集中線",

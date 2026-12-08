@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、お祝い・質問・同意などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +21,9 @@
       "id": "250770206",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "同感 合掌するスピカ"
@@ -30,6 +44,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "同感",
         "共感",
@@ -48,6 +65,9 @@
       "id": "250770207",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "？ん？ ぐるぐる渦巻きのスピカ"
@@ -68,6 +88,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ん？",
         "疑問",
@@ -84,6 +107,9 @@
         "surprise"
       ],
       "id": "250770208",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "・・＊ 目を見開いて固まるスピカ"
       },
@@ -119,6 +145,9 @@
         "joy"
       ],
       "id": "250770209",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "アハハハッ！！ 大爆笑するスピカ"
       },
@@ -154,6 +183,10 @@
         "joy"
       ],
       "id": "250770210",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "虹だよー 空を飛ぶスピカ"
       },
@@ -188,9 +221,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "250770211",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "ごはんは？ 「Spica」茶碗"
@@ -217,7 +255,8 @@
         "食事",
         "犬",
         "スピカ"
-      ]
+      ],
+      "text_ja": "Spica"
     },
     {
       "description": {
@@ -227,6 +266,10 @@
         "joy"
       ],
       "id": "250770212",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "外食します ラーメンを食べるスピカ"
       },
@@ -262,6 +305,10 @@
         "joy"
       ],
       "id": "250770213",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "おうちで食べます 茶碗を持つスピカ"
       },
@@ -297,6 +344,10 @@
         "excitement"
       ],
       "id": "250770214",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "おいしそー♪ 目を輝かせるスピカ"
       },
@@ -316,6 +367,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "おいしそー",
         "キラキラ目",
@@ -331,7 +385,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "250770215",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "食事中 モグモグに囲まれるスピカ"
       },
@@ -357,7 +416,8 @@
         "ごはん",
         "犬",
         "スピカ"
-      ]
+      ],
+      "text_ja": "モグモグ"
     },
     {
       "description": {
@@ -367,6 +427,9 @@
         "tired"
       ],
       "id": "250770216",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ただ今デロ〜ン中 寝そべるスピカ"
       },
@@ -404,6 +467,10 @@
       "id": "250770217",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "なるほど 頭上に星を閃かせるスピカ"
@@ -443,6 +510,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "まいりました 土下座するスピカ"
       },
@@ -477,7 +547,11 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "250770219",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "なんやてー！！ 大口を開けるスピカ"
       },
@@ -497,13 +571,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "なんやて",
         "驚き",
         "関西弁",
         "犬",
         "スピカ"
-      ]
+      ],
+      "text_ja": "なんやてー！！"
     },
     {
       "description": {
@@ -515,6 +593,9 @@
       "id": "250770220",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "それなっ！ 指を差すスピカ"
@@ -550,7 +631,11 @@
       "emotion": [
         "anger"
       ],
+      "has_text": false,
       "id": "250770221",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "怒りマークで吼えるスピカ"
       },
@@ -586,6 +671,9 @@
         "anger"
       ],
       "id": "250770222",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ガゥゥゥ… 牙をむいて威嚇するスピカ"
       },
@@ -624,6 +712,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "返事は？ 腕を組んで待つスピカ"
       },
@@ -659,6 +750,10 @@
         "calm"
       ],
       "id": "250770224",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "雨ふってきた 傘を差すスピカ"
       },
@@ -697,6 +792,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "おやすみなさい ドクロ柄布団のスピカ"
       },
@@ -731,7 +829,11 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "250770226",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "Let's GO! 元気に歩き出すスピカ"
       },
@@ -757,7 +859,8 @@
         "元気",
         "犬",
         "スピカ"
-      ]
+      ],
+      "text_ja": "Let's GO!"
     },
     {
       "description": {
@@ -767,6 +870,9 @@
         "tired"
       ],
       "id": "250770227",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぷら〜んぶら〜ん 宙に吊られるスピカ"
       },
@@ -912,7 +1018,12 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": false,
       "id": "250770231",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "音符に囲まれてマイクで歌うスピカ"
       },
@@ -932,6 +1043,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "歌う",
         "ボーカル",
@@ -947,6 +1061,7 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": false,
       "id": "250770232",
       "name": {
         "ja": "ピンクのエレキギターをかき鳴らすスピカ"
@@ -967,6 +1082,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "エレキギター",
         "ギター",
@@ -982,7 +1100,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": false,
       "id": "250770233",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "青いエレキベースを弾くスピカ"
       },
@@ -1017,7 +1139,11 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "250770234",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "「Spica」ロゴ入り赤ドラムを叩くスピカ"
       },
@@ -1037,13 +1163,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ドラム",
         "バンド",
         "キラキラ",
         "Spica",
         "文字なし"
-      ]
+      ],
+      "text_ja": "Spica"
     },
     {
       "description": {
@@ -1091,6 +1221,9 @@
         "sadness"
       ],
       "id": "250770236",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ずーーーん… スピーカー前で落ち込むスピカ"
       },
@@ -1126,6 +1259,10 @@
         "excitement"
       ],
       "id": "250770237",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "Spica 青いギターピックとスピカ"
       },
@@ -1196,6 +1333,10 @@
         "sadness"
       ],
       "id": "250770239",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "おこづかいがたりない！！ ガマ口を噛むスピカ"
       },
@@ -1230,9 +1371,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "250770240",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "わーい♪ ジャンプして喜ぶスピカ"
@@ -1253,13 +1398,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わーい",
         "喜び",
         "ジャンプ",
         "犬",
         "スピカ"
-      ]
+      ],
+      "text_ja": "わーい♪"
     },
     {
       "description": {
@@ -1268,9 +1417,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "250770241",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "Happy フランケンとドラキュラのスピカ"
@@ -1297,7 +1450,8 @@
         "ハロウィン",
         "犬",
         "スピカ"
-      ]
+      ],
+      "text_ja": "Happy"
     },
     {
       "description": {
@@ -1306,6 +1460,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "250770242",
       "intent": [
         "celebrate"
@@ -1335,7 +1490,8 @@
         "仮装",
         "カボチャ",
         "スピカ"
-      ]
+      ],
+      "text_ja": "Halloween"
     },
     {
       "description": {
@@ -1344,9 +1500,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "250770243",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "もぉーいいかい？ 振り返るスピカ"
@@ -1373,7 +1533,8 @@
         "質問",
         "犬",
         "スピカ"
-      ]
+      ],
+      "text_ja": "もぉー"
     },
     {
       "description": {
@@ -1385,6 +1546,9 @@
       "id": "250770244",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "まぁ〜だだよ！ カボチャから覗くスピカ"

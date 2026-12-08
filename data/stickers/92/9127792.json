@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "食べ物・グルメモチーフを中心に、同意・別れ・おやすみ・了解・OKなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -9,6 +20,11 @@
         "calm"
       ],
       "id": "234262678",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "ミント色の風船で浮かぶ茶色いうさぎ"
       },
@@ -22,6 +38,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "チョコミント",
@@ -40,6 +59,11 @@
         "joy"
       ],
       "id": "234262679",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "チョコミントアイスになったうさぎ"
       },
@@ -53,6 +77,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "チョコミント",
@@ -71,6 +98,10 @@
         "confusion"
       ],
       "id": "234262680",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "驚いて記号を浮かべるアイスうさぎ"
       },
@@ -100,10 +131,16 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "234262681",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "両手を上げるミントうさぎのOK〜！"
@@ -125,7 +162,8 @@
         "了解",
         "返事",
         "星"
-      ]
+      ],
+      "text_ja": "OK〜!"
     },
     {
       "description": {
@@ -135,9 +173,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "234262682",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "片手を挙げるミントうさぎのこんばんは"
@@ -159,7 +203,8 @@
         "挨拶",
         "夜",
         "星"
-      ]
+      ],
+      "text_ja": "こんばんは"
     },
     {
       "description": {
@@ -172,6 +217,11 @@
       "id": "234262683",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "目を細めて労う茶色うさぎのおつかれさま"
@@ -203,9 +253,15 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "234262684",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "星の杖を振るミントうさぎのふぁいと"
@@ -227,7 +283,8 @@
         "応援",
         "励まし",
         "星"
-      ]
+      ],
+      "text_ja": "ふぁいと"
     },
     {
       "description": {
@@ -239,6 +296,11 @@
       "id": "234262685",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "元気に出かける茶色うさぎのいってきます"
@@ -270,7 +332,12 @@
         "calm",
         "joy"
       ],
+      "has_text": false,
       "id": "234262686",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "チョコミントアイスを差し出す茶色うさぎ"
       },
@@ -305,6 +372,11 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "アイスを手渡す茶色うさぎのはい"
       },
@@ -336,6 +408,10 @@
         "surprise"
       ],
       "id": "234262688",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "アイスを落として固まるミントうさぎ"
       },
@@ -366,7 +442,12 @@
         "sadness",
         "surprise"
       ],
+      "has_text": true,
       "id": "234262689",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "白目になって驚くミントうさぎのがーん"
       },
@@ -387,7 +468,8 @@
         "ショック",
         "落ち込む",
         "驚き"
-      ]
+      ],
+      "text_ja": "がーん"
     },
     {
       "description": {
@@ -397,6 +479,10 @@
         "sadness"
       ],
       "id": "234262690",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "涙を流してしょんぼりする茶色うさぎ"
       },
@@ -427,7 +513,12 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "234262691",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "無言の吹き出しを浮かべて首を傾げる茶色うさぎ"
       },
@@ -448,7 +539,8 @@
         "吹き出し",
         "首を傾げる",
         "考え中"
-      ]
+      ],
+      "text_ja": "…"
     },
     {
       "description": {
@@ -459,6 +551,11 @@
         "joy"
       ],
       "id": "234262692",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "目をハートにしてときめくミントうさぎ"
       },
@@ -472,6 +569,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "チョコミント",
@@ -489,9 +589,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "234262693",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "手を振るミントうさぎのまたね"
@@ -513,7 +618,8 @@
         "別れ",
         "挨拶",
         "バイバイ"
-      ]
+      ],
+      "text_ja": "またね"
     },
     {
       "description": {
@@ -522,7 +628,12 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "234262694",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "口をとがらせてすねる茶色うさぎのぷ"
       },
@@ -543,7 +654,8 @@
         "ぷんぷん",
         "吹き出し",
         "不満"
-      ]
+      ],
+      "text_ja": "ぷ"
     },
     {
       "description": {
@@ -554,6 +666,11 @@
         "joy"
       ],
       "id": "234262695",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "チョコミントアイスを思い浮かべるうさぎ"
       },
@@ -584,9 +701,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "234262696",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "チョコミントがたべたいと訴えるうさぎ"
@@ -608,7 +730,8 @@
         "スイーツ",
         "おねだり",
         "アイス"
-      ]
+      ],
+      "text_ja": "チョコミントが たべたい"
     },
     {
       "description": {
@@ -619,6 +742,11 @@
         "calm"
       ],
       "id": "234262697",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "音符に合わせて踊るご機嫌なミントうさぎ"
       },
@@ -650,6 +778,11 @@
         "excitement"
       ],
       "id": "234262698",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "星に囲まれて喜ぶ茶色うさぎのわーい"
       },
@@ -680,6 +813,9 @@
         "calm"
       ],
       "id": "234262699",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "雫が垂れるチョコミントアイス"
       },
@@ -693,6 +829,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "minimal"
+      ],
       "tags": [
         "チョコミント",
         "アイス",
@@ -710,10 +850,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "234262700",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "目を閉じて頷くミントうさぎのうんうん"
@@ -735,7 +880,8 @@
         "相槌",
         "頷く",
         "共感"
-      ]
+      ],
+      "text_ja": "うんうん"
     },
     {
       "description": {
@@ -744,7 +890,12 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "234262701",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "口元に手を当てて考える茶色うさぎのうーん"
       },
@@ -765,7 +916,8 @@
         "考える",
         "悩む",
         "迷う"
-      ]
+      ],
+      "text_ja": "うーん"
     },
     {
       "description": {
@@ -775,7 +927,12 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "234262702",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "顎に手を当てて納得するミントうさぎのふむ"
       },
@@ -796,7 +953,8 @@
         "納得",
         "考える",
         "相槌"
-      ]
+      ],
+      "text_ja": "ふむ"
     },
     {
       "description": {
@@ -806,7 +964,12 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "234262703",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "じっと見つめるミントうさぎのじー"
       },
@@ -820,6 +983,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "うさぎ",
         "チョコミント",
@@ -827,7 +993,8 @@
         "凝視",
         "様子見",
         "ジト目"
-      ]
+      ],
+      "text_ja": "じー…"
     },
     {
       "description": {
@@ -837,6 +1004,10 @@
         "tired"
       ],
       "id": "234262704",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ぐったり脱力するミントうさぎのつかれた"
       },
@@ -867,6 +1038,10 @@
         "calm"
       ],
       "id": "234262705",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "花柄のミント色マグカップ"
       },
@@ -880,6 +1055,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "マグカップ",
         "チョコミント",
@@ -898,6 +1076,10 @@
         "calm"
       ],
       "id": "234262706",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "頬杖をついてため息をつく茶色うさぎ"
       },
@@ -929,6 +1111,10 @@
         "calm"
       ],
       "id": "234262707",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "とろけて平たくなるミントうさぎ"
       },
@@ -959,7 +1145,12 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "234262708",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "目を閉じて溶けるミントうさぎのとける…"
       },
@@ -980,7 +1171,8 @@
         "暑い",
         "脱力",
         "疲労"
-      ]
+      ],
+      "text_ja": "とける…"
     },
     {
       "description": {
@@ -991,6 +1183,11 @@
         "love"
       ],
       "id": "234262709",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "ミント色の花を持つ茶色うさぎ"
       },
@@ -1004,6 +1201,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "チョコミント",
@@ -1024,6 +1224,10 @@
       "id": "234262710",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "手を挙げてねだるミントうさぎのほしい！"
@@ -1059,6 +1263,11 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "親指を立ててグッドサインする茶色うさぎ"
       },
@@ -1090,6 +1299,10 @@
         "joy"
       ],
       "id": "234262712",
+      "motif": [
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "並んだ茶色とミント色のリボン"
       },
@@ -1103,6 +1316,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "リボン",
         "チョコミント",
@@ -1123,6 +1339,11 @@
       "id": "234262713",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "星柄ナイトキャップで眠る茶色うさぎ"
@@ -1153,7 +1374,12 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "234262714",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "目を閉じてすねるミントうさぎのぷい"
       },
@@ -1174,7 +1400,8 @@
         "すねる",
         "不機嫌",
         "怒る"
-      ]
+      ],
+      "text_ja": "ぷい"
     },
     {
       "description": {
@@ -1185,6 +1412,11 @@
         "excitement"
       ],
       "id": "234262715",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "星とくるくるに囲まれて笑うミントうさぎ"
       },
@@ -1216,6 +1448,10 @@
         "sadness"
       ],
       "id": "234262716",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "困り眉で戸惑うミントうさぎ"
       },
@@ -1247,6 +1483,10 @@
         "joy"
       ],
       "id": "234262717",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "勢いよく飛び立つミントうさぎ"
       },

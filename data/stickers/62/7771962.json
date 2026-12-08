@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、了解・OK・同意・返答などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -25,6 +35,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "コンビニ",
         "店員",
@@ -59,6 +72,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "コンビニ",
         "店員",
@@ -78,6 +94,9 @@
       "id": "190316824",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "レジでお弁当を持ちあたためますかと聞く店員"
@@ -111,6 +130,9 @@
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "おしぼりを添えてあたためますねと応じる店員"
@@ -158,6 +180,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "コンビニ",
         "店員",
@@ -191,6 +216,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "コンビニ",
         "店員",
@@ -239,6 +267,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "190316829",
       "intent": [
         "request"
@@ -262,7 +291,8 @@
         "レジ",
         "看板",
         "接客"
-      ]
+      ],
+      "text_ja": "少々おまちください"
     },
     {
       "description": {
@@ -275,6 +305,9 @@
       "id": "190316830",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "汗をかきながらお釣りを数え急ぎますと焦る店員"
@@ -308,6 +341,9 @@
       "id": "190316831",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "地面にうずくまって土下座・ぐったりする店員"
@@ -371,6 +407,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "190316833",
       "intent": [
         "greeting"
@@ -394,7 +431,8 @@
         "おはようございます",
         "朝",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おはようございます"
     },
     {
       "description": {
@@ -404,9 +442,13 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "190316834",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ナイトキャップをかぶり布団に入るおやすみなさいの店員"
@@ -427,7 +469,8 @@
         "おやすみなさい",
         "睡眠",
         "布団"
-      ]
+      ],
+      "text_ja": "おやすみなさい"
     },
     {
       "description": {
@@ -440,6 +483,9 @@
       "id": "190316835",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "三角帽とクラッカーでおめでとうございますと祝う店員"
@@ -519,6 +565,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "コンビニ",
         "店員",
@@ -539,6 +588,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "花を浮かべてがんばろうねと寄り添う店員"
       },
@@ -552,6 +604,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "コンビニ",
         "店員",
@@ -567,6 +622,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "190316839",
       "intent": [
         "ok",
@@ -591,7 +647,8 @@
         "グッド",
         "サムズアップ",
         "いいね"
-      ]
+      ],
+      "text_ja": "グッ"
     },
     {
       "description": {
@@ -601,6 +658,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "190316840",
       "intent": [
         "celebrate",
@@ -625,7 +683,8 @@
         "すばらしい",
         "拍手",
         "称賛"
-      ]
+      ],
+      "text_ja": "すばらしい"
     },
     {
       "description": {
@@ -635,6 +694,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "190316841",
       "intent": [
         "ok",
@@ -659,7 +719,8 @@
         "任せてね",
         "自信",
         "頼もしい"
-      ]
+      ],
+      "text_ja": "任せてね"
     },
     {
       "description": {
@@ -668,6 +729,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "190316842",
       "intent": [
         "answer",
@@ -692,7 +754,8 @@
         "大丈夫",
         "返答",
         "気さく"
-      ]
+      ],
+      "text_ja": "大丈夫"
     },
     {
       "description": {
@@ -764,6 +827,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "190316845",
       "intent": [
         "apology"
@@ -781,13 +845,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "コンビニ",
         "店員",
         "ごめん",
         "シュール",
         "謝罪"
-      ]
+      ],
+      "text_ja": "ピンッ"
     },
     {
       "description": {
@@ -811,6 +879,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "コンビニ",
         "店員",
@@ -827,6 +898,7 @@
         "surprise",
         "joy"
       ],
+      "has_text": true,
       "id": "190316847",
       "name": {
         "ja": "口を大きく開けてわおと感心する店員"
@@ -847,7 +919,8 @@
         "わお",
         "驚き",
         "感心"
-      ]
+      ],
+      "text_ja": "わお"
     },
     {
       "description": {
@@ -953,6 +1026,9 @@
         "joy"
       ],
       "id": "190316851",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "両目を真っ赤なハートにして恋する店員"
       },
@@ -983,7 +1059,11 @@
         "sadness",
         "surprise"
       ],
+      "has_text": true,
       "id": "190316852",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "あああああの文字背景で頭を抱えて叫ぶ店員"
       },
@@ -1003,7 +1083,8 @@
         "ああああ",
         "絶叫",
         "パニック"
-      ]
+      ],
+      "text_ja": "あああああ"
     },
     {
       "description": {
@@ -1013,6 +1094,7 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "190316853",
       "name": {
         "ja": "頬を赤らめてかわいーと呟くコンビニ店員"
@@ -1027,13 +1109,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "コンビニ",
         "店員",
         "かわいい",
         "褒める",
         "照れる"
-      ]
+      ],
+      "text_ja": "かわいー"
     },
     {
       "description": {
@@ -1107,6 +1193,10 @@
         "confusion"
       ],
       "id": "190316856",
+      "motif": [
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "布団で食パンをかじりどうしようかなーと悩む店員"
       },
@@ -1150,6 +1240,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "コンビニ",
         "店員",
@@ -1167,6 +1261,10 @@
         "joy"
       ],
       "id": "190316858",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ピンクのうさぎぬいぐるみを抱きしめて微笑む店員"
       },
@@ -1180,6 +1278,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "コンビニ",
         "店員",
@@ -1233,6 +1334,9 @@
         "comfort",
         "encourage"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "湯呑みを持ってなるようになると微笑む店員"
       },
@@ -1262,6 +1366,7 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "190316861",
       "intent": [
         "request"
@@ -1279,13 +1384,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "コンビニ",
         "店員",
         "結婚しよ",
         "プロポーズ",
         "ネタ"
-      ]
+      ],
+      "text_ja": "結婚しよ"
     }
   ],
   "license": "CC0-1.0",

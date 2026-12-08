@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "大きな文字表現を中心に、お祝い・質問・同意などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -137,6 +148,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "「なにを言っておるのじゃお主？」と呆れる戦国武将"
       },
@@ -254,6 +268,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "188151670",
       "name": {
         "ja": "顔を真っ赤にして「ぷぷっ」と笑いをこらえる武将"
@@ -273,7 +288,8 @@
         "笑いこらえる",
         "爆笑",
         "戦国武将"
-      ]
+      ],
+      "text_ja": "ぷぷっ"
     },
     {
       "description": {
@@ -300,6 +316,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "御意",
         "了解",
@@ -332,6 +351,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "承知",
         "了解",
@@ -441,6 +463,9 @@
         "excitement"
       ],
       "id": "188151676",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "鉢巻を巻いた足軽が「こう見えてもお役に立ちますぜ」と名乗り出る"
       },
@@ -559,6 +584,9 @@
         "calm"
       ],
       "id": "188151680",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "兜をかぶり「本質を見誤るな」と諭す戦国武将"
       },
@@ -646,6 +674,10 @@
         "fear"
       ],
       "id": "188151683",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "木の陰に隠れて「はやく終わってくんねえかなぁ」と願う足軽"
       },
@@ -732,6 +764,7 @@
         "sadness",
         "tired"
       ],
+      "has_text": false,
       "id": "188151686",
       "name": {
         "ja": "地面に四つん這いで突っ伏して泣き崩れる足軽"
@@ -796,6 +829,9 @@
       "id": "188151688",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "刀を肩に担いで「助っ人参上」と現れる浪人"
@@ -893,6 +929,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "赤い大盃を掲げて「今宵は美酒に酔いしれようぞ」と誘う武将"
       },
@@ -921,6 +960,7 @@
         "love",
         "gratitude"
       ],
+      "has_text": true,
       "id": "188151692",
       "name": {
         "ja": "「絆」と書かれた赤い盃のイラスト"
@@ -940,7 +980,8 @@
         "盃",
         "和風",
         "戦国"
-      ]
+      ],
+      "text_ja": "絆"
     },
     {
       "description": {
@@ -964,6 +1005,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "扇子",
         "日の丸",
@@ -979,6 +1023,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "188151694",
       "intent": [
         "celebrate"
@@ -996,12 +1041,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "あっぱれ",
         "扇子",
         "褒める",
         "お祝い"
-      ]
+      ],
+      "text_ja": "あっぱれ！"
     },
     {
       "description": {
@@ -1011,6 +1060,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "188151695",
       "name": {
         "ja": "「祭」と書かれた白い扇子のイラスト"
@@ -1030,7 +1080,8 @@
         "扇子",
         "お祝い",
         "イベント"
-      ]
+      ],
+      "text_ja": "祭"
     },
     {
       "description": {
@@ -1040,9 +1091,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "188151696",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "「祝」と書かれた白い扇子のイラスト"
@@ -1057,12 +1112,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "祝",
         "お祝い",
         "扇子",
         "おめでとう"
-      ]
+      ],
+      "text_ja": "祝"
     },
     {
       "description": {
@@ -1072,7 +1131,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "188151697",
+      "motif": [
+        "text_only",
+        "object"
+      ],
       "name": {
         "ja": "「愛」と書かれた白い扇子のイラスト"
       },
@@ -1086,12 +1150,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "retro"
+      ],
       "tags": [
         "愛",
         "扇子",
         "和風",
         "ハート"
-      ]
+      ],
+      "text_ja": "愛"
     },
     {
       "description": {
@@ -1101,9 +1170,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "188151698",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "「可」と書かれた白い扇子のイラスト"
@@ -1118,12 +1191,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "可",
         "OK",
         "許可",
         "扇子"
-      ]
+      ],
+      "text_ja": "可"
     },
     {
       "description": {
@@ -1133,9 +1210,13 @@
         "anger",
         "calm"
       ],
+      "has_text": true,
       "id": "188151699",
       "intent": [
         "no"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "「否」と書かれた白い扇子のイラスト"
@@ -1150,12 +1231,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "否",
         "NO",
         "却下",
         "扇子"
-      ]
+      ],
+      "text_ja": "否"
     },
     {
       "description": {
@@ -1165,6 +1250,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "188151700",
       "intent": [
         "celebrate"
@@ -1187,7 +1273,8 @@
         "勝利",
         "軍配",
         "戦国"
-      ]
+      ],
+      "text_ja": "勝"
     },
     {
       "description": {
@@ -1197,6 +1284,7 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "188151701",
       "name": {
         "ja": "「敗」と書かれた黒い軍配のイラスト"
@@ -1216,7 +1304,8 @@
         "敗北",
         "軍配",
         "戦国"
-      ]
+      ],
+      "text_ja": "敗"
     }
   ],
   "license": "CC0-1.0",

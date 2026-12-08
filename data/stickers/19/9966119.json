@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、慰め・気遣い・了解・OK・質問などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -246,6 +257,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "デビル",
         "3兄弟",
@@ -322,6 +336,7 @@
         "sadness",
         "love"
       ],
+      "has_text": true,
       "id": "261206808",
       "intent": [
         "request"
@@ -343,7 +358,8 @@
         "デビル",
         "3兄弟",
         "段ボール"
-      ]
+      ],
+      "text_ja": "ひろってください"
     },
     {
       "description": {
@@ -353,6 +369,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "261206809",
       "intent": [
         "ok",
@@ -375,7 +392,8 @@
         "デビル",
         "3兄弟",
         "了解"
-      ]
+      ],
+      "text_ja": "了解ぴょ♪"
     },
     {
       "description": {
@@ -389,6 +407,10 @@
       "intent": [
         "comfort",
         "request"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "「雨降るぴょ♪」と大きな紫の傘を持つ3兄弟"
@@ -452,6 +474,9 @@
       "intent": [
         "thanks",
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "「べっ別にわざわざ用意したワケじゃないぴょっ」と花束を持つ3兄弟"
@@ -652,6 +677,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "デビル",
         "哺乳瓶",
@@ -683,6 +711,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "デビル",
         "秘密",
@@ -700,6 +731,9 @@
       "id": "261206820",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "木桶のお風呂にアヒルと入る3兄弟"
@@ -731,6 +765,9 @@
       "id": "261206821",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "「したっ」と華麗に着地する3兄弟"
@@ -1136,6 +1173,9 @@
       "id": "261206834",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "「ポチッ」と空中でボタンを押す小悪魔"

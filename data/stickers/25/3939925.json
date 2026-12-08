@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、同意・返答・あいさつなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,10 @@
       "id": "58481398",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "おはようございまぁす"
@@ -25,6 +40,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "お団子頭",
         "おはよう",
@@ -43,6 +61,9 @@
       "id": "58481399",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "え？はい起きてます。起きてます。"
@@ -76,6 +97,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "起きて。。。。"
       },
@@ -106,6 +131,10 @@
         "tired"
       ],
       "id": "58481401",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ぐうぐう"
       },
@@ -138,6 +167,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ゆきこどこにいると思う？"
       },
@@ -168,6 +200,9 @@
         "calm"
       ],
       "id": "58481403",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ゆきこはたぶん今いません"
       },
@@ -199,6 +234,9 @@
       "id": "58481404",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "もしもし〜"
@@ -262,6 +300,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ありがたや〜"
       },
@@ -292,6 +333,9 @@
         "tired"
       ],
       "id": "58481407",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "こうみえて仕事中"
       },
@@ -321,6 +365,9 @@
         "excitement"
       ],
       "id": "58481408",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ビコォォォズ"
       },
@@ -351,6 +398,10 @@
         "joy"
       ],
       "id": "58481409",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "大人だから！"
       },
@@ -410,6 +461,9 @@
         "tired"
       ],
       "id": "58481411",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "無"
       },
@@ -440,6 +494,9 @@
         "tired"
       ],
       "id": "58481412",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "待ってます"
       },
@@ -501,6 +558,9 @@
       "id": "58481414",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "んっ？"
@@ -564,6 +624,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "だよねぇ〜"
       },
@@ -622,7 +685,11 @@
         "calm",
         "excitement"
       ],
+      "has_text": true,
       "id": "58481418",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "本番中"
       },
@@ -642,7 +709,8 @@
         "本番中",
         "真剣",
         "仕事"
-      ]
+      ],
+      "text_ja": "本番中"
     },
     {
       "description": {
@@ -653,6 +721,10 @@
         "joy"
       ],
       "id": "58481419",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "ゆきこひとやすみ"
       },
@@ -681,6 +753,7 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "58481420",
       "intent": [
         "answer"
@@ -704,7 +777,8 @@
         "今でます",
         "外出",
         "急ぐ"
-      ]
+      ],
+      "text_ja": "今でます"
     },
     {
       "description": {
@@ -827,6 +901,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お団子頭",
         "よろしく",
@@ -847,6 +924,9 @@
       "intent": [
         "thanks",
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "おつかれさまでした！"
@@ -913,6 +993,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ちょっと今いそがしいです"
       },
@@ -926,6 +1009,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "お団子頭",
         "忙しい",
@@ -943,6 +1029,9 @@
         "joy"
       ],
       "id": "58481428",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "ゆきこごはん中"
       },
@@ -972,6 +1061,9 @@
         "calm"
       ],
       "id": "58481429",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "はいチー…"
       },
@@ -1002,6 +1094,9 @@
         "tired"
       ],
       "id": "58481430",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "明日起きれるかなぁ…"
       },
@@ -1031,9 +1126,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "58481431",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "しゅうりょう！"
@@ -1054,7 +1153,8 @@
         "ジャンプ",
         "バンザイ",
         "仕事終わり"
-      ]
+      ],
+      "text_ja": "しゅうりょう！"
     },
     {
       "description": {
@@ -1094,6 +1194,9 @@
         "calm"
       ],
       "id": "58481433",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "おくつろぎ"
       },
@@ -1107,6 +1210,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "お団子頭",
         "くつろぎ",
@@ -1123,6 +1229,7 @@
         "tired",
         "confusion"
       ],
+      "has_text": true,
       "id": "58481434",
       "name": {
         "ja": "どぉしよぉうかなぁ〜"
@@ -1143,7 +1250,8 @@
         "寝転び",
         "悩み",
         "だらだら"
-      ]
+      ],
+      "text_ja": "ぐだぐだぐだぐだ…"
     },
     {
       "description": {
@@ -1155,6 +1263,10 @@
       "id": "58481435",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "まあまあ"
@@ -1189,6 +1301,10 @@
       "intent": [
         "answer",
         "agree"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "はーい"

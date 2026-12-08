@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、お祝い・同意・あいさつなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,10 @@
       "id": "11829070",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "プレゼントを差し出す三角帽子の女の子"
@@ -44,6 +59,11 @@
       "id": "11829071",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "food",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "ろうそくが灯る二段のバースデーケーキ"
@@ -79,6 +99,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "紙吹雪の中で喜ぶ三角帽子の男の子"
       },
@@ -112,6 +136,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "赤い誕生日ボードを掲げる男の子"
       },
@@ -142,9 +170,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "11829074",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "黄色い箱から顔を覗かせる2匹のネコ"
@@ -166,7 +199,8 @@
         "肉球",
         "お祝い",
         "サプライズ"
-      ]
+      ],
+      "text_ja": "HAPPY BIRTHDAY"
     },
     {
       "description": {
@@ -175,9 +209,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "11829075",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "青いプレゼント箱の後ろで祝う男の子"
@@ -199,7 +238,8 @@
         "吹き出し",
         "お祝い",
         "青"
-      ]
+      ],
+      "text_ja": "HAPPY BIRTHDAY!"
     },
     {
       "description": {
@@ -208,9 +248,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "11829076",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "黄色いTシャツを見せる男の子"
@@ -232,7 +276,8 @@
         "黄色",
         "お祝い",
         "笑顔"
-      ]
+      ],
+      "text_ja": "HAPPY BIRTHDAY!"
     },
     {
       "description": {
@@ -242,9 +287,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "11829077",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "お尻を振って祝うコミカルな子ども"
@@ -266,7 +315,8 @@
         "コミカル",
         "お祝い",
         "ユニーク"
-      ]
+      ],
+      "text_ja": "HAPPY BIRTHDAY!"
     },
     {
       "description": {
@@ -276,9 +326,14 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "11829078",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "大きな赤いハートを支える男女"
@@ -300,7 +355,8 @@
         "仲良し",
         "お祝い",
         "赤"
-      ]
+      ],
+      "text_ja": "Happy Birthday!"
     },
     {
       "description": {
@@ -310,9 +366,14 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "11829079",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "赤いハートを抱きしめる女の子"
@@ -334,7 +395,8 @@
         "愛情",
         "お祝い",
         "笑顔"
-      ]
+      ],
+      "text_ja": "Happy Birthday!"
     },
     {
       "description": {
@@ -347,6 +409,11 @@
       "id": "11829080",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "プレゼントを囲んで祝う男女"
@@ -378,9 +445,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "11829081",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "並んでお祝いする犬とネコたち"
@@ -395,6 +467,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "誕生日",
         "犬",
@@ -402,7 +477,8 @@
         "動物",
         "紙吹雪",
         "お祝い"
-      ]
+      ],
+      "text_ja": "HAPPY BIRTHDAY!!"
     },
     {
       "description": {
@@ -412,9 +488,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "11829082",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "三角帽子をかぶってお座りする茶色い犬"
@@ -436,7 +516,8 @@
         "肉球",
         "お祝い",
         "ペット"
-      ]
+      ],
+      "text_ja": "Happy Birthday to You"
     },
     {
       "description": {
@@ -449,6 +530,10 @@
       "id": "11829083",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "プレゼント箱から飛び出す子犬"
@@ -482,6 +567,11 @@
       "id": "11829084",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "縦長のプレゼントを抱える三毛猫"
@@ -517,6 +607,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "赤い横断幕を広げるおさげの女の子"
       },
@@ -546,9 +640,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "11829086",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "カラフルな文字のボードを持つ男の子"
@@ -563,6 +662,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "誕生日",
         "男の子",
@@ -570,7 +672,8 @@
         "紙吹雪",
         "お祝い",
         "カラフル"
-      ]
+      ],
+      "text_ja": "HAPPY BIRTHDAY"
     },
     {
       "description": {
@@ -579,9 +682,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "11829087",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "拍手して祝うツインテールの女の子"
@@ -603,7 +711,8 @@
         "紙吹雪",
         "お祝い",
         "笑顔"
-      ]
+      ],
+      "text_ja": "HAPPY BIRTHDAY"
     },
     {
       "description": {
@@ -613,9 +722,15 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "11829088",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "赤い一輪の花を持つ男の子"
@@ -637,7 +752,8 @@
         "吹き出し",
         "お祝い",
         "プレゼント"
-      ]
+      ],
+      "text_ja": "HAPPY BIRTHDAY"
     },
     {
       "description": {
@@ -649,6 +765,10 @@
       "id": "11829089",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "food",
+        "object"
       ],
       "name": {
         "ja": "プレート付きのホールケーキ"
@@ -684,6 +804,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "シャンパングラスの乾杯と誕生日ロゴ"
       },
@@ -717,6 +841,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "太字ロゴとろうそくケーキのイラスト"
       },
@@ -730,6 +858,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "pop"
+      ],
       "tags": [
         "誕生日",
         "ロゴ",
@@ -746,9 +878,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "11829092",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "ろうそくとキラキラの筆記体メッセージ"
@@ -763,6 +900,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "pop"
+      ],
       "tags": [
         "誕生日",
         "文字",
@@ -770,7 +911,8 @@
         "キラキラ",
         "お祝い",
         "手書き"
-      ]
+      ],
+      "text_ja": "Happy Birthday!"
     },
     {
       "description": {
@@ -779,6 +921,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "11829093",
       "intent": [
         "celebrate"
@@ -796,6 +939,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "誕生日",
         "風船",
@@ -803,7 +949,8 @@
         "お祝い",
         "パーティー",
         "ポップ"
-      ]
+      ],
+      "text_ja": "HAPPY BIRTHDAY to YOU!!"
     },
     {
       "description": {
@@ -812,9 +959,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "11829094",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "黄色い星が弾む誕生日メッセージ"
@@ -829,6 +980,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal",
+        "pop"
+      ],
       "tags": [
         "誕生日",
         "星",
@@ -836,7 +991,8 @@
         "お祝い",
         "シンプル",
         "ポップ"
-      ]
+      ],
+      "text_ja": "HAPPY BIRTHDAY"
     },
     {
       "description": {
@@ -845,9 +1001,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "11829095",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "カラフルなタイルと花の誕生日ロゴ"
@@ -862,6 +1022,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "誕生日",
         "カラフル",
@@ -869,7 +1033,8 @@
         "文字",
         "お祝い",
         "かわいい"
-      ]
+      ],
+      "text_ja": "HAPPY BIRTHDAY"
     },
     {
       "description": {
@@ -882,6 +1047,10 @@
       "id": "11829096",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "コルクが飛び出すシャンパンボトル"
@@ -917,6 +1086,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "青いリボンの豪華な赤いバラの花束"
       },
@@ -947,9 +1120,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "11829098",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "笑顔で誕生日を祝う赤い服の人物"
@@ -971,7 +1149,8 @@
         "ハート",
         "お祝い",
         "笑顔"
-      ]
+      ],
+      "text_ja": "Happy Birthday"
     },
     {
       "description": {
@@ -983,6 +1162,10 @@
       "id": "11829099",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "二段ケーキを両手で運ぶ女性"
@@ -1018,6 +1201,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "箱から紙吹雪を飛ばすベスト姿の人物"
       },
@@ -1031,6 +1218,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "紙吹雪",
         "サプライズ",
@@ -1051,6 +1241,10 @@
       "id": "11829101",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "クラッカーを鳴らす三角帽子の男の子"
@@ -1083,6 +1277,9 @@
         "excitement"
       ],
       "id": "11829102",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "両手を上げて満面の笑みの男の子"
       },
@@ -1114,6 +1311,10 @@
         "excitement"
       ],
       "id": "11829103",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "星に囲まれて喜ぶ赤髪の人物"
       },
@@ -1145,6 +1346,9 @@
         "excitement"
       ],
       "id": "11829104",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "胸の前で手を握って喜ぶ女の子"
       },
@@ -1158,6 +1362,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "嬉しい",
@@ -1176,6 +1383,9 @@
         "excitement"
       ],
       "id": "11829105",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "大きく笑って手を広げる男の子"
       },
@@ -1210,6 +1420,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "星と紙吹雪の中でジャンプする男の子"
       },
@@ -1243,6 +1457,10 @@
       "id": "11829107",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "宙に飛び上がってはしゃぐ男の子"
@@ -1279,6 +1497,9 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "両手でグッドサインをする男の子"
       },
@@ -1313,6 +1534,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "両手をパーにして微笑む女の子"
       },
@@ -1326,6 +1550,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "笑顔",

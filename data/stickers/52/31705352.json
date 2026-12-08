@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・返答・質問などのやり取りに使えるユーモア・ノリの良い表現のスタンプセット（全40種）。"
+    },
+    "tone": "playful"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +19,10 @@
         "calm"
       ],
       "id": "792376609",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "正面を見つめる小さなひよこ"
       },
@@ -21,6 +36,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "ひよこ",
         "鳥",
@@ -39,6 +58,9 @@
         "calm"
       ],
       "id": "792376610",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "口を少し開けたひよこ"
       },
@@ -52,6 +74,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ひよこ",
         "鳥",
@@ -69,6 +94,9 @@
         "anger"
       ],
       "id": "792376611",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "眉をつり上げて怒るひよこ"
       },
@@ -100,6 +128,9 @@
         "tired"
       ],
       "id": "792376612",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "半目のジト目で見つめるひよこ"
       },
@@ -130,6 +161,9 @@
         "sadness"
       ],
       "id": "792376613",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "涙を流して悲しむひよこ"
       },
@@ -161,6 +195,9 @@
         "calm"
       ],
       "id": "792376614",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "両翼を広げるひよこ"
       },
@@ -196,6 +233,9 @@
         "greeting",
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "右翼を高く挙げるひよこ"
       },
@@ -229,6 +269,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "左翼を軽く挙げるひよこ"
       },
@@ -259,6 +302,9 @@
         "calm"
       ],
       "id": "792376617",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "右を向く横顔のひよこ"
       },
@@ -289,6 +335,9 @@
         "calm"
       ],
       "id": "792376618",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "左を向く横顔のひよこ"
       },
@@ -319,6 +368,9 @@
         "calm"
       ],
       "id": "792376619",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ちょこんと直立する全身のひよこ"
       },
@@ -350,6 +402,9 @@
         "calm"
       ],
       "id": "792376620",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "全身で両翼を上げるひよこ"
       },
@@ -384,6 +439,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "全身で片翼を挙げるひよこ"
       },
@@ -414,6 +472,9 @@
         "calm"
       ],
       "id": "792376622",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "右を向いて立つ全身のひよこ"
       },
@@ -444,6 +505,9 @@
         "calm"
       ],
       "id": "792376623",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "左を向いて立つ全身のひよこ"
       },
@@ -473,9 +537,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "792376624",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "無表情で挨拶するひよこのおはよ"
@@ -490,6 +558,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ひよこ",
         "おはよ",
@@ -497,7 +568,8 @@
         "朝",
         "塩対応",
         "ゆるい"
-      ]
+      ],
+      "text_ja": "おはよ"
     },
     {
       "description": {
@@ -507,9 +579,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "792376625",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "片翼を挙げるひよこのおっす"
@@ -531,7 +607,8 @@
         "カジュアル",
         "ゆるい",
         "ぬいぐるみ"
-      ]
+      ],
+      "text_ja": "おっす"
     },
     {
       "description": {
@@ -540,10 +617,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "792376626",
       "intent": [
         "comfort",
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "右翼を挙げて労うひよこのおつー"
@@ -565,7 +646,8 @@
         "労い",
         "塩対応",
         "ゆるい"
-      ]
+      ],
+      "text_ja": "おつー"
     },
     {
       "description": {
@@ -574,9 +656,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "792376627",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "呼び止めるひよこのちょい"
@@ -598,7 +684,8 @@
         "待って",
         "ゆるい",
         "ぬいぐるみ"
-      ]
+      ],
+      "text_ja": "ちょい"
     },
     {
       "description": {
@@ -608,7 +695,11 @@
         "disgust",
         "confusion"
       ],
+      "has_text": true,
       "id": "792376628",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "気が乗らないひよこのえー"
       },
@@ -629,7 +720,8 @@
         "気乗りしない",
         "塩対応",
         "ゆるい"
-      ]
+      ],
+      "text_ja": "えー"
     },
     {
       "description": {
@@ -639,7 +731,12 @@
         "confusion",
         "surprise"
       ],
+      "has_text": true,
       "id": "792376629",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "言葉を失うひよこのえ…"
       },
@@ -653,6 +750,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ひよこ",
         "え…",
@@ -660,7 +760,8 @@
         "戸惑い",
         "塩対応",
         "無表情"
-      ]
+      ],
+      "text_ja": "え…"
     },
     {
       "description": {
@@ -670,7 +771,11 @@
         "surprise",
         "calm"
       ],
+      "has_text": true,
       "id": "792376630",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "棒読み風のひよこのやばー"
       },
@@ -691,7 +796,8 @@
         "塩対応",
         "リアクション",
         "ゆるい"
-      ]
+      ],
+      "text_ja": "やばー"
     },
     {
       "description": {
@@ -702,6 +808,9 @@
         "confusion"
       ],
       "id": "792376631",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "真顔で驚くひよこのまじか"
       },
@@ -715,6 +824,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ひよこ",
         "まじか",
@@ -732,9 +844,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "792376632",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "両翼を上げて褒めるひよこのすごい"
@@ -756,7 +872,8 @@
         "棒読み",
         "塩対応",
         "ゆるい"
-      ]
+      ],
+      "text_ja": "すごい"
     },
     {
       "description": {
@@ -765,10 +882,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "792376633",
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "片翼を挙げて答えるひよこのはーい"
@@ -790,7 +911,8 @@
         "了解",
         "塩対応",
         "ゆるい"
-      ]
+      ],
+      "text_ja": "はーい"
     },
     {
       "description": {
@@ -800,9 +922,13 @@
         "anger",
         "confusion"
       ],
+      "has_text": true,
       "id": "792376634",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "聞き返すひよこのはぁ？"
@@ -817,6 +943,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ひよこ",
         "はぁ",
@@ -824,7 +953,8 @@
         "ツッコミ",
         "塩対応",
         "不満"
-      ]
+      ],
+      "text_ja": "はぁ？"
     },
     {
       "description": {
@@ -835,6 +965,9 @@
         "calm"
       ],
       "id": "792376635",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "無言で見つめるひよこの三点リーダー"
       },
@@ -848,6 +981,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ひよこ",
         "無言",
@@ -865,7 +1001,11 @@
         "confusion",
         "disgust"
       ],
+      "has_text": true,
       "id": "792376636",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "真顔で突き放すひよこの意味不明"
       },
@@ -879,6 +1019,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ひよこ",
         "意味不明",
@@ -886,7 +1029,8 @@
         "塩対応",
         "真顔",
         "呆れ"
-      ]
+      ],
+      "text_ja": "意味不明"
     },
     {
       "description": {
@@ -897,6 +1041,9 @@
         "tired"
       ],
       "id": "792376637",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ジト目で冷めきるひよこのちーん"
       },
@@ -927,9 +1074,14 @@
         "disgust",
         "calm"
       ],
+      "has_text": true,
       "id": "792376638",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "横を向いて突き放すひよこのしらん"
@@ -951,7 +1103,8 @@
         "そっぽ",
         "塩対応",
         "冷たい"
-      ]
+      ],
+      "text_ja": "しらん"
     },
     {
       "description": {
@@ -961,7 +1114,11 @@
         "tired",
         "disgust"
       ],
+      "has_text": true,
       "id": "792376639",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "気だるげなジト目のひよこのだる"
       },
@@ -982,7 +1139,8 @@
         "疲れ",
         "ジト目",
         "塩対応"
-      ]
+      ],
+      "text_ja": "だる"
     },
     {
       "description": {
@@ -996,6 +1154,9 @@
       "intent": [
         "refuse",
         "no"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "お手上げポーズのひよこのムリー"
@@ -1027,6 +1188,9 @@
         "anger"
       ],
       "id": "792376641",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "太眉で睨むひよこのおこ"
       },
@@ -1058,6 +1222,9 @@
         "disgust"
       ],
       "id": "792376642",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "斜めを向いてすねるひよこのぷいっ"
       },
@@ -1088,7 +1255,11 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "792376643",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "横目で凝視するひよこのじっ…"
       },
@@ -1109,7 +1280,8 @@
         "様子見",
         "無言",
         "塩対応"
-      ]
+      ],
+      "text_ja": "じっ…"
     },
     {
       "description": {
@@ -1122,6 +1294,9 @@
       "id": "792376644",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "首を傾げて尋ねるひよこの何か？"
@@ -1136,6 +1311,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ひよこ",
         "何か",
@@ -1154,6 +1332,9 @@
         "calm"
       ],
       "id": "792376645",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "口を開けて鳴くひよこのぴよぴよ"
       },
@@ -1167,6 +1348,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ひよこ",
         "ぴよぴよ",
@@ -1184,6 +1368,9 @@
         "calm"
       ],
       "id": "792376646",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "右へトコトコ歩くひよこ"
       },
@@ -1214,6 +1401,9 @@
         "calm"
       ],
       "id": "792376647",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "左へトコトコ歩くひよこ"
       },
@@ -1244,6 +1434,9 @@
         "calm"
       ],
       "id": "792376648",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "3羽並んで右を向くミニひよこ"
       },
@@ -1257,6 +1450,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ひよこ",
         "3羽",

@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、お願い・同意・質問などのやり取りに使えるユーモア・ノリの良い表現のスタンプセット（全40種）。"
+    },
+    "tone": "playful"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,10 @@
       "id": "152981134",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "肉と聞いて大興奮する2匹の白猫"
@@ -25,6 +40,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "猫",
         "肉",
@@ -42,6 +60,10 @@
         "joy"
       ],
       "id": "152981135",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "大きな生肉を頭上に掲げる白猫"
       },
@@ -71,7 +93,13 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "152981136",
+      "motif": [
+        "animal",
+        "food",
+        "text_only"
+      ],
       "name": {
         "ja": "筆を持って肉への思いを綴る白猫"
       },
@@ -85,13 +113,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "猫",
         "肉",
         "筆文字",
         "焼肉",
         "食べたい"
-      ]
+      ],
+      "text_ja": "うまい肉食いてえ"
     },
     {
       "description": {
@@ -102,6 +134,9 @@
         "excitement"
       ],
       "id": "152981137",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "赤い蝶ネクタイで肉食系を名乗る白猫"
       },
@@ -115,6 +150,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "猫",
         "肉食系",
@@ -132,6 +170,9 @@
         "joy"
       ],
       "id": "152981138",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "分厚いステーキ肉の上で踊る2匹の白猫"
       },
@@ -165,6 +206,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "キス顔を向けてお肉のご褒美をねだる白猫"
       },
@@ -194,9 +239,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "152981140",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "29日の肉の日カレンダーにテンション最大の白猫"
@@ -217,7 +266,8 @@
         "29日",
         "カレンダー",
         "テンションMAX"
-      ]
+      ],
+      "text_ja": "29"
     },
     {
       "description": {
@@ -228,6 +278,10 @@
         "joy"
       ],
       "id": "152981141",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "骨付き肉にかぶりつく白猫"
       },
@@ -241,6 +295,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "骨付き肉",
@@ -258,6 +315,10 @@
         "joy"
       ],
       "id": "152981142",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ガッツポーズで肉の到来を喜ぶ白猫"
       },
@@ -288,6 +349,10 @@
         "love"
       ],
       "id": "152981143",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "よだれを垂らして肉の匂いに誘われる白猫"
       },
@@ -321,6 +386,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "焼き立てステーキを差し出して労う白猫"
       },
@@ -334,6 +402,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "猫",
         "ステーキ",
@@ -351,6 +422,10 @@
         "joy"
       ],
       "id": "152981145",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "鉄板ステーキを前にナイフとフォークを構える白猫"
       },
@@ -381,6 +456,9 @@
         "love"
       ],
       "id": "152981146",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "大きな肉を頬張って至福の顔をする白猫"
       },
@@ -414,6 +492,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "汗をかいて肉のありかを尋ねる白猫"
       },
@@ -427,6 +508,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "肉",
@@ -443,6 +527,9 @@
         "anger"
       ],
       "id": "152981148",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "怒りマークを浮かべて爪を立てる白猫"
       },
@@ -476,6 +563,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "鋭い牙を見せて肉を要求する白猫"
       },
@@ -506,6 +596,10 @@
         "love"
       ],
       "id": "152981150",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ステーキに寄りかかってご満悦の白猫"
       },
@@ -536,6 +630,9 @@
         "joy"
       ],
       "id": "152981151",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "2枚のローストビーフに抱きつく2匹の白猫"
       },
@@ -566,6 +663,9 @@
         "love"
       ],
       "id": "152981152",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "骨付き肉を両手で握りしめる白猫"
       },
@@ -595,6 +695,10 @@
         "joy"
       ],
       "id": "152981153",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ドヤ顔で肉への投資を宣言する白猫"
       },
@@ -629,6 +733,10 @@
         "question",
         "request"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "肩を組んで肉を食べに誘う2匹の白猫"
       },
@@ -662,6 +770,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "お肉を運んで元気よく登場する白猫"
       },
@@ -675,6 +787,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "猫",
         "肉",
@@ -692,6 +807,10 @@
         "joy"
       ],
       "id": "152981156",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "目をハートにして肉汁にうっとりする白猫"
       },
@@ -705,6 +824,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "肉汁",
@@ -725,6 +847,10 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハイタッチして肉友と盛り上がる2匹の白猫"
       },
@@ -738,6 +864,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "肉友",
@@ -756,6 +885,9 @@
       "id": "152981158",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "霜降りブロック肉に寄りかかって待機する白猫"
@@ -787,6 +919,10 @@
         "joy"
       ],
       "id": "152981159",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "霜降り肉をぎゅっと抱きしめる白猫"
       },
@@ -817,6 +953,9 @@
         "joy"
       ],
       "id": "152981160",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "肉ブロックの上でブリッジして盛り上がる白猫"
       },
@@ -830,6 +969,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "肉",
@@ -849,6 +991,9 @@
       "id": "152981161",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "旗の立った肉ブロックで誕生日を祝う白猫"
@@ -883,6 +1028,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "七輪で焼肉を焼いて盛り上がる白猫"
       },
@@ -915,6 +1064,9 @@
       "id": "152981163",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "鍋に肉をくぐらせてしゃぶしゃぶに誘う白猫"
@@ -949,6 +1101,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "串焼きを持ってバーベキューを楽しむ2匹の白猫"
       },
@@ -978,9 +1133,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "152981165",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ハチマキ姿で肉うちわを振る白猫"
@@ -1001,7 +1160,8 @@
         "うちわ",
         "ハチマキ",
         "応援"
-      ]
+      ],
+      "text_ja": "肉"
     },
     {
       "description": {
@@ -1015,6 +1175,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ハンバーグの上で親指を立てる白猫"
@@ -1046,6 +1209,9 @@
         "excitement"
       ],
       "id": "152981167",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "生肉のスカートを履いて踊る白猫"
       },
@@ -1059,6 +1225,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "肉",
@@ -1080,6 +1249,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "OKサインでジャストミートと決める白猫"
       },
@@ -1093,6 +1266,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "猫",
         "ジャストミート",
@@ -1110,6 +1286,9 @@
         "sadness"
       ],
       "id": "152981169",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "目をバツにして肉不足に苦しむ白猫"
       },
@@ -1144,6 +1323,10 @@
         "encourage",
         "request"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "拳を突き上げてA5ランクを目指す白猫"
       },
@@ -1176,6 +1359,10 @@
       "id": "152981171",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "手を合わせて共感する2匹の白猫"
@@ -1210,6 +1397,11 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "霜降り肉の布団から目覚める朝の白猫"
       },
@@ -1243,6 +1435,9 @@
       "id": "152981173",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "霜降り肉に挟まれて眠る2匹の白猫"

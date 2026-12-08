@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、お願い・お祝い・質問などのやり取りに使えるユーモア・ノリの良い表現のスタンプセット（全40種）。"
+    },
+    "tone": "playful"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,10 @@
       "id": "802657249",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "三角帽で踊るプレゼント"
@@ -42,6 +57,9 @@
         "calm"
       ],
       "id": "802657250",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "天使の羽でぱたぱた飛ぶハムスター"
       },
@@ -55,6 +73,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハムスター",
         "天使",
@@ -71,9 +92,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "802657251",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "三角帽でプレゼントちょーだいでちゅ"
@@ -94,7 +120,8 @@
         "おねだり",
         "クリスマス",
         "三角帽"
-      ]
+      ],
+      "text_ja": "プレゼント"
     },
     {
       "description": {
@@ -104,10 +131,14 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "802657252",
       "intent": [
         "request",
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "大泣きしていい子にするからぁ〜〜〜"
@@ -128,7 +159,8 @@
         "おねだり",
         "いい子",
         "クリスマス"
-      ]
+      ],
+      "text_ja": "いい子にするからぁ〜〜〜"
     },
     {
       "description": {
@@ -138,9 +170,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "802657253",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "サンタ衣装でメリーーークリスマ――チュ!!"
@@ -161,7 +197,8 @@
         "クリスマス",
         "サンタ",
         "お祝い"
-      ]
+      ],
+      "text_ja": "メリーーークリスマ――チュ!!"
     },
     {
       "description": {
@@ -172,6 +209,10 @@
         "excitement"
       ],
       "id": "802657254",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "大きな骨付き肉を掲げるサンタハムスター"
       },
@@ -185,6 +226,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ハムスター",
         "チキン",
@@ -202,6 +246,9 @@
         "love"
       ],
       "id": "802657255",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "サンタ服でちょこんと座る小ハムスター"
       },
@@ -215,6 +262,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "ハムスター",
         "サンタ",
@@ -230,10 +281,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "802657256",
       "intent": [
         "celebrate",
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "サンタ姿でメリクリ"
@@ -254,7 +309,8 @@
         "クリスマス",
         "サンタ",
         "挨拶"
-      ]
+      ],
+      "text_ja": "メリクリ"
     },
     {
       "description": {
@@ -265,6 +321,9 @@
         "excitement"
       ],
       "id": "802657257",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "わさわさ揺れる顔付きクリスマスツリー"
       },
@@ -278,6 +337,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "クリスマスツリー",
         "クリスマス",
@@ -295,6 +357,10 @@
         "joy"
       ],
       "id": "802657258",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "勢いよく駆けるトナカイ"
       },
@@ -324,7 +390,11 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "802657259",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "頬を寄せてだいしゅき"
       },
@@ -344,7 +414,8 @@
         "大好き",
         "仲良し",
         "クリスマス"
-      ]
+      ],
+      "text_ja": "だいしゅき"
     },
     {
       "description": {
@@ -353,7 +424,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "802657260",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "プレゼント袋を差し出すほい"
       },
@@ -373,7 +449,8 @@
         "プレゼント",
         "クリスマス",
         "贈り物"
-      ]
+      ],
+      "text_ja": "ほい"
     },
     {
       "description": {
@@ -384,6 +461,10 @@
         "excitement"
       ],
       "id": "802657261",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "大きな白い袋を担ぐサンタハムスター"
       },
@@ -413,6 +494,10 @@
         "joy"
       ],
       "id": "802657262",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "プレゼント箱とトナカイを抱えるサンタハムスター"
       },
@@ -443,6 +528,10 @@
         "excitement"
       ],
       "id": "802657263",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "仲間たちと大きな袋を運ぶサンタハムスター"
       },
@@ -473,6 +562,9 @@
         "excitement"
       ],
       "id": "802657264",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "トナカイのソリに乗るサンタハムスター"
       },
@@ -503,6 +595,10 @@
         "surprise"
       ],
       "id": "802657265",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "プレゼント箱からひょっこり覗くハムスター"
       },
@@ -532,6 +628,9 @@
         "excitement"
       ],
       "id": "802657266",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ザッと駆け抜ける力強いトナカイとサンタ"
       },
@@ -545,6 +644,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "トナカイ",
         "ハムスター",
@@ -560,9 +662,14 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "802657267",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "呆然と尋ねるもう12月?"
@@ -583,7 +690,8 @@
         "年末",
         "驚き",
         "早い"
-      ]
+      ],
+      "text_ja": "もう12月?"
     },
     {
       "description": {
@@ -593,7 +701,11 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "802657268",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "サンタを縄で縛ってつかまえたでちゅ!"
       },
@@ -607,13 +719,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ハムスター",
         "サンタクロース",
         "捕獲",
         "クリスマス",
         "シュール"
-      ]
+      ],
+      "text_ja": "つかまえたでちゅ!"
     },
     {
       "description": {
@@ -623,7 +739,11 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "802657269",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "赤い靴下に入ってサンタさんまってる"
       },
@@ -643,7 +763,8 @@
         "サンタ待ち",
         "クリスマス",
         "3匹"
-      ]
+      ],
+      "text_ja": "サンタさんまってる"
     },
     {
       "description": {
@@ -653,9 +774,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "802657270",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "キラキラ期待するサンタさんですか?"
@@ -670,13 +796,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ハムスター",
         "サンタさん",
         "質問",
         "期待",
         "クリスマス"
-      ]
+      ],
+      "text_ja": "サンタさんですか?"
     },
     {
       "description": {
@@ -687,6 +817,10 @@
         "calm"
       ],
       "id": "802657271",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "頭に大きな星を乗せて輝くハムスター"
       },
@@ -700,6 +834,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "pop"
+      ],
       "tags": [
         "ハムスター",
         "星",
@@ -717,6 +855,9 @@
         "joy"
       ],
       "id": "802657272",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "赤い靴下からひょっこり顔を出すハムスター"
       },
@@ -730,6 +871,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハムスター",
         "靴下",
@@ -746,6 +890,9 @@
         "calm"
       ],
       "id": "802657273",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ちょこんと立つ小さなハムスター"
       },
@@ -759,6 +906,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "ハムスター",
         "ちいさい",
@@ -776,6 +927,9 @@
         "joy"
       ],
       "id": "802657274",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "サンタ帽をかぶった小さなハムスター"
       },
@@ -789,6 +943,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハムスター",
         "サンタ帽",
@@ -805,6 +962,10 @@
         "calm"
       ],
       "id": "802657275",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "やたら長いサンタ帽をかぶるハムスター"
       },
@@ -818,6 +979,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ハムスター",
         "サンタ帽",
@@ -834,6 +998,9 @@
         "calm"
       ],
       "id": "802657276",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "頭の上にツリーを乗せるハムスター"
       },
@@ -847,6 +1014,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ハムスター",
         "クリスマスツリー",
@@ -863,7 +1033,11 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "802657277",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "矢印付きのクリスマスたのしみ"
       },
@@ -877,13 +1051,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "クリスマス",
         "たのしみ",
         "矢印",
         "文字スタンプ",
         "手書き"
-      ]
+      ],
+      "text_ja": "クリスマスたのしみ"
     },
     {
       "description": {
@@ -892,9 +1071,13 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "802657278",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "矢印付きのプレゼントほしい"
@@ -909,13 +1092,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "プレゼント",
         "ほしい",
         "矢印",
         "おねだり",
         "文字スタンプ"
-      ]
+      ],
+      "text_ja": "プレゼントほしい"
     },
     {
       "description": {
@@ -926,6 +1113,9 @@
         "excitement"
       ],
       "id": "802657279",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "飛び跳ねるサンタ姿のリス風キャラ"
       },
@@ -956,6 +1146,10 @@
         "joy"
       ],
       "id": "802657280",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "走るジンジャーブレッドクッキー"
       },
@@ -986,6 +1180,9 @@
         "joy"
       ],
       "id": "802657281",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "首を傾げてニヤリと笑うハムスター"
       },
@@ -999,6 +1196,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ハムスター",
         "首を傾げる",
@@ -1015,6 +1215,9 @@
         "calm"
       ],
       "id": "802657282",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "斜めを向く小さなハムスター"
       },
@@ -1028,6 +1231,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハムスター",
         "ちいさい",
@@ -1044,9 +1250,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "802657283",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "手をブンブン振る今年もおわりでーちゅ"
@@ -1067,7 +1277,8 @@
         "今年もおわり",
         "挨拶",
         "元気"
-      ]
+      ],
+      "text_ja": "今年もおわりでーちゅ"
     },
     {
       "description": {
@@ -1078,6 +1289,9 @@
         "excitement"
       ],
       "id": "802657284",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "飛び上がるツリーとジンジャーマン"
       },
@@ -1091,6 +1305,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "クリスマスツリー",
         "クッキー",
@@ -1107,7 +1324,11 @@
         "confusion",
         "joy"
       ],
+      "has_text": true,
       "id": "802657285",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "紙袋を抱える買いすぎた"
       },
@@ -1127,7 +1348,8 @@
         "買い物",
         "ショッピング",
         "クリスマス"
-      ]
+      ],
+      "text_ja": "買いすぎた"
     },
     {
       "description": {
@@ -1138,6 +1360,9 @@
         "calm"
       ],
       "id": "802657286",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "サンタ帽を引きずる2匹のハムスター"
       },
@@ -1167,9 +1392,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "802657287",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "マラカスを振るむずかしいことは考えずたのしもう"
@@ -1190,7 +1419,8 @@
         "マラカス",
         "パーティー",
         "陽気"
-      ]
+      ],
+      "text_ja": "むずかしいことは考えずたのしもう"
     },
     {
       "description": {
@@ -1199,9 +1429,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "802657288",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "金色ロゴのMerry Christmas"
@@ -1222,7 +1457,8 @@
         "クリスマス",
         "お祝い",
         "ロゴ"
-      ]
+      ],
+      "text_ja": "Merry Christmas"
     }
   ],
   "license": "CC0-1.0",

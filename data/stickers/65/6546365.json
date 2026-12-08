@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、お願い・あいさつ・返答などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -13,6 +23,10 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "空飛ぶ生き物に乗って「よろしくお願いします」と挨拶する人"
       },
@@ -26,6 +40,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "minimal"
+      ],
       "tags": [
         "ゆるかわ",
         "よろしくお願いします",
@@ -42,6 +60,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "150357975",
       "intent": [
         "ok",
@@ -60,13 +79,19 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "ゆるかわ",
         "OK",
         "線画",
         "生き物",
         "了解"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -94,6 +119,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "minimal"
+      ],
       "tags": [
         "ゆるかわ",
         "NG",
@@ -109,7 +138,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "150357977",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "体育座りで「さみしい…」とつぶやくカエル風の生き物"
       },
@@ -123,13 +156,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "minimal"
+      ],
       "tags": [
         "ゆるかわ",
         "さみしい",
         "カエル",
         "体育座り",
         "線画"
-      ]
+      ],
+      "text_ja": "さみしい…"
     },
     {
       "description": {
@@ -153,6 +191,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "minimal"
+      ],
       "tags": [
         "ゆるかわ",
         "ラジオ",
@@ -170,6 +212,9 @@
         "joy"
       ],
       "id": "150357979",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ヘッドホンをつけて「ラジオきいてるよ」とくつろぐ猫風の生き物"
       },
@@ -183,6 +228,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "minimal"
+      ],
       "tags": [
         "ゆるかわ",
         "ラジオ",
@@ -200,6 +249,9 @@
         "joy"
       ],
       "id": "150357980",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "寝転んで音符を浮かべながら音楽を聴く帽子キャラ"
       },
@@ -213,6 +265,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "minimal"
+      ],
       "tags": [
         "ゆるかわ",
         "音楽",
@@ -229,6 +285,11 @@
         "calm"
       ],
       "id": "150357981",
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "ポンチョ型のレインコートを着て「あめだよ」と知らせる人"
       },
@@ -242,6 +303,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ゆるかわ",
         "あめだよ",
@@ -259,6 +323,10 @@
         "calm"
       ],
       "id": "150357982",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "レインコート姿のまま「ぴゅ〜」と風に飛ばされる人"
       },
@@ -272,6 +340,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ゆるかわ",
         "ぴゅー",
@@ -287,9 +358,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "150357983",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "重なった魚たちが「お魚たべたい」とつぶやく線画"
@@ -304,13 +379,19 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal",
+        "minimal"
+      ],
       "tags": [
         "ゆるかわ",
         "お魚たべたい",
         "魚",
         "食事",
         "線画"
-      ]
+      ],
+      "text_ja": "お魚たべたい"
     },
     {
       "description": {
@@ -319,6 +400,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "150357984",
       "intent": [
         "apology"
@@ -336,13 +418,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "minimal"
+      ],
       "tags": [
         "ゆるかわ",
         "すみません",
         "謝罪",
         "正座",
         "線画"
-      ]
+      ],
+      "text_ja": "すみません"
     },
     {
       "description": {
@@ -354,6 +441,10 @@
       "id": "150357985",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "帽子と杖の老魚が「気をつけるのじゃぞ」と助言する線画"
@@ -368,6 +459,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "minimal"
+      ],
       "tags": [
         "ゆるかわ",
         "気をつけるのじゃぞ",
@@ -384,6 +479,9 @@
         "anger"
       ],
       "id": "150357986",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "四つん這いで湯気を出し「ぷんすか」と怒るカエル風の生き物"
       },
@@ -397,6 +495,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "minimal"
+      ],
       "tags": [
         "ゆるかわ",
         "ぷんすか",
@@ -413,6 +515,7 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "150357987",
       "intent": [
         "question"
@@ -430,13 +533,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "minimal"
+      ],
       "tags": [
         "ゆるかわ",
         "そーなの",
         "質問",
         "驚き",
         "線画"
-      ]
+      ],
+      "text_ja": "そーなの？"
     },
     {
       "description": {
@@ -448,6 +556,10 @@
       "id": "150357988",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "黄色い光の中で「おはよう」と並ぶカエルと帽子の人"
@@ -462,6 +574,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "ゆるかわ",
         "おはよう",
@@ -482,6 +598,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "寄り添ってハグする2人組に「Thank you」を添えたイラスト"
       },
@@ -495,6 +614,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "ゆるかわ",
         "ありがとう",
@@ -528,6 +651,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ゆるかわ",
         "GO",
@@ -543,6 +669,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "150357991",
       "intent": [
         "greeting"
@@ -560,13 +687,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ゆるかわ",
         "やほー",
         "バイオリン",
         "逆立ち",
         "挨拶"
-      ]
+      ],
+      "text_ja": "やほ〜"
     },
     {
       "description": {
@@ -577,6 +708,9 @@
         "tired"
       ],
       "id": "150357992",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "寝転んでお菓子を抱え「ひまだよん」とくつろぐバイオリンキャラ"
       },
@@ -590,6 +724,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ゆるかわ",
         "ひまだよん",
@@ -607,6 +744,9 @@
         "sadness"
       ],
       "id": "150357993",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ぐったり座り込んで「おなかすいた…」とつぶやく緑頭のキャラ"
       },
@@ -620,6 +760,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ゆるかわ",
         "おなかすいた",
@@ -639,6 +782,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "両手を上げて「のむ〜」と喜ぶドリンク風のキャラ"
       },
@@ -652,6 +798,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ゆるかわ",
         "のむ",
@@ -672,6 +821,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "映画館の赤い席でポップコーンを持ち「えいが見よ」と誘う2人"
       },
@@ -685,6 +838,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "ゆるかわ",
         "映画",
@@ -701,9 +858,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "150357996",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "窓辺のカフェテーブルで「お茶しよっか」と誘う帽子の人"
@@ -718,13 +880,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ゆるかわ",
         "お茶しよっか",
         "カフェ",
         "ティータイム",
         "誘い"
-      ]
+      ],
+      "text_ja": "お茶しよっか"
     },
     {
       "description": {
@@ -737,6 +903,11 @@
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
       ],
       "name": {
         "ja": "黄色いオープンカーで「むかってます」と走る2人組"
@@ -751,6 +922,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ゆるかわ",
         "むかってます",
@@ -767,6 +941,11 @@
         "confusion"
       ],
       "id": "150357998",
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "小舟の上で「まよってます…」と途方に暮れるバイオリンキャラと人"
       },
@@ -780,6 +959,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ゆるかわ",
         "まよってます",
@@ -796,9 +978,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "150357999",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "並んで立って「到着」と知らせる帽子の人とカエル"
@@ -813,13 +1000,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "minimal"
+      ],
       "tags": [
         "ゆるかわ",
         "到着",
         "待ち合わせ",
         "連絡",
         "カエル"
-      ]
+      ],
+      "text_ja": "到着"
     },
     {
       "description": {
@@ -831,6 +1023,9 @@
       "id": "150358000",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "水辺で魚を釣りながら「まっています」と待つ細長い生き物"
@@ -845,6 +1040,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "ゆるかわ",
         "まっています",
@@ -865,6 +1064,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "大きな青いナメクジ風の生き物に乗って「帰ります」と帰路につく2人"
       },
@@ -878,6 +1081,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ゆるかわ",
         "帰ります",
@@ -895,6 +1101,9 @@
         "calm"
       ],
       "id": "150358002",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "背中に家と木を乗せてブリッジし「考えてます」と思案する生き物"
       },
@@ -908,6 +1117,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ゆるかわ",
         "考えてます",
@@ -927,6 +1139,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "はてなマークを浮かべて見上げるクリーム色のカエル"
       },
@@ -940,6 +1155,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "ゆるかわ",
         "はてな",
@@ -956,6 +1175,10 @@
         "surprise"
       ],
       "id": "150358004",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "「!!」と気づいてハッとするクリーム色のカエル"
       },
@@ -969,6 +1192,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ゆるかわ",
         "びっくり",
@@ -999,6 +1225,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ゆるかわ",
         "うへー",
@@ -1028,6 +1257,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ゆるかわ",
         "えへへ",
@@ -1044,7 +1276,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "150358007",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "手足の生えたカレーライスが「わーい」と喜ぶイラスト"
       },
@@ -1058,13 +1294,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ゆるかわ",
         "わーい",
         "カレーライス",
         "喜び",
         "食べ物"
-      ]
+      ],
+      "text_ja": "わーい"
     },
     {
       "description": {
@@ -1087,6 +1327,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ゆるかわ",
         "しくしく",
@@ -1117,6 +1360,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ゆるかわ",
         "いいなぁ",
@@ -1150,6 +1396,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ゆるかわ",
         "しまった",
@@ -1169,6 +1418,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "小さな惑星の上から「宇宙に比べたらちっぽけ」と慰めるイラスト"
       },
@@ -1182,6 +1434,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ゆるかわ",
         "宇宙",
@@ -1202,6 +1457,11 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "カレーのルーを布団にして仲良く眠るカエルと人"
       },
@@ -1215,6 +1475,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ゆるかわ",
         "カレーライス",
@@ -1236,6 +1499,9 @@
         "greeting",
         "thanks"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "赤水玉の生き物にバイオリンキャラが乗り「おつかれさま」と労うイラスト"
       },
@@ -1249,6 +1515,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ゆるかわ",
         "おつかれさま",

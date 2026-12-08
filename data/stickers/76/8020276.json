@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、あいさつ・同意・お祝いなどのやり取りに使えるユーモア・ノリの良い表現のスタンプセット（全40種）。"
+    },
+    "tone": "playful"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +19,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "198151094",
       "intent": [
         "ok",
@@ -26,13 +38,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "ユニコーン",
         "OK",
         "了解",
         "シュール",
         "王子"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -43,6 +60,9 @@
         "excitement"
       ],
       "id": "198151095",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "音符を浮かべて踊り跳ねるユニコーン"
       },
@@ -56,6 +76,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ユニコーン",
         "ダンス",
@@ -77,6 +100,9 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "コーヒーを淹れるエプロン姿のユニコーンのおつかれさまです"
       },
@@ -90,6 +116,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ユニコーン",
         "お疲れ様です",
@@ -107,6 +136,9 @@
         "excitement"
       ],
       "id": "198151097",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "目を輝かせて仰ぎ見るユニコーンのぱあああっ"
       },
@@ -120,6 +152,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ユニコーン",
         "キラキラ",
@@ -139,6 +174,9 @@
       "id": "198151098",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "頬を染めて感謝するユニコーンのありがとう"
@@ -186,6 +224,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ユニコーン",
         "よろしくお願いします",
@@ -202,6 +243,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "198151100",
       "intent": [
         "celebrate"
@@ -225,7 +267,8 @@
         "バンザイ",
         "喜び",
         "成功"
-      ]
+      ],
+      "text_ja": "やったー"
     },
     {
       "description": {
@@ -234,10 +277,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "198151101",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ウインクして拳を握るユニコーンのぐっ"
@@ -258,7 +305,8 @@
         "ウインク",
         "了解",
         "王子"
-      ]
+      ],
+      "text_ja": "ぐっ"
     },
     {
       "description": {
@@ -268,9 +316,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "198151102",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "窓辺でコーヒーを持つユニコーンのおはよう!"
@@ -291,7 +343,8 @@
         "朝",
         "コーヒー",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おはよう!"
     },
     {
       "description": {
@@ -301,6 +354,7 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "198151103",
       "intent": [
         "farewell",
@@ -325,7 +379,8 @@
         "睡眠",
         "Zzz",
         "夜"
-      ]
+      ],
+      "text_ja": "おやすみなさい"
     },
     {
       "description": {
@@ -336,6 +391,9 @@
         "excitement"
       ],
       "id": "198151104",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "胸に手を当ててときめくユニコーンのドキドキ"
       },
@@ -349,6 +407,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ユニコーン",
         "ドキドキ",
@@ -365,9 +426,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "198151105",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "紙吹雪の中で祝うユニコーンのおめでとうー!!"
@@ -382,13 +447,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ユニコーン",
         "おめでとう",
         "お祝い",
         "紙吹雪",
         "パーティー"
-      ]
+      ],
+      "text_ja": "おめでとうー!!"
     },
     {
       "description": {
@@ -462,6 +531,9 @@
         "calm"
       ],
       "id": "198151108",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "パフェをストローで飲むユニコーンのちゅー"
       },
@@ -475,6 +547,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ユニコーン",
         "スイーツ",
@@ -505,6 +580,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ユニコーン",
         "ドヤ顔",
@@ -551,7 +629,11 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "198151111",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "遠くに小さく立つユニコーンのぽつん"
       },
@@ -565,13 +647,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ユニコーン",
         "ぽつん",
         "寂しい",
         "ぼっち",
         "シュール"
-      ]
+      ],
+      "text_ja": "ぽつん"
     },
     {
       "description": {
@@ -581,6 +667,7 @@
         "anger",
         "disgust"
       ],
+      "has_text": true,
       "id": "198151112",
       "intent": [
         "refuse",
@@ -605,7 +692,8 @@
         "駄々",
         "拒否",
         "じたばた"
-      ]
+      ],
+      "text_ja": "やだ〜"
     },
     {
       "description": {
@@ -615,6 +703,7 @@
         "surprise",
         "sadness"
       ],
+      "has_text": true,
       "id": "198151113",
       "name": {
         "ja": "天を仰いで叫ぶユニコーンのあうッ"
@@ -629,13 +718,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ユニコーン",
         "絶叫",
         "ショック",
         "叫ぶ",
         "シュール"
-      ]
+      ],
+      "text_ja": "あうッ"
     },
     {
       "description": {
@@ -691,6 +784,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ユニコーン",
         "あっかんべー",
@@ -707,6 +803,7 @@
         "calm",
         "excitement"
       ],
+      "has_text": true,
       "id": "198151116",
       "name": {
         "ja": "後ろ姿で立つユニコーンの俺は、振り返らない。"
@@ -721,13 +818,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ユニコーン",
         "後ろ姿",
         "クール",
         "シュール",
         "かっこいい"
-      ]
+      ],
+      "text_ja": "俺は、"
     },
     {
       "description": {
@@ -737,6 +838,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "198151117",
       "name": {
         "ja": "しれっと振り返る後ろ姿のユニコーン"
@@ -751,13 +853,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ユニコーン",
         "振り返る",
         "しれっと",
         "シュール",
         "後ろ姿"
-      ]
+      ],
+      "text_ja": "しれっ"
     },
     {
       "description": {
@@ -768,6 +874,9 @@
         "excitement"
       ],
       "id": "198151118",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "宙に飛び跳ねるユニコーンのぴょんっ"
       },
@@ -781,6 +890,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ユニコーン",
         "ジャンプ",
@@ -797,6 +909,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "198151119",
       "name": {
         "ja": "仰向けに転がるユニコーンのごろんごろん"
@@ -817,7 +930,8 @@
         "暇",
         "くつろぎ",
         "寝転がる"
-      ]
+      ],
+      "text_ja": "ごろん"
     },
     {
       "description": {
@@ -827,6 +941,7 @@
         "surprise",
         "sadness"
       ],
+      "has_text": true,
       "id": "198151120",
       "name": {
         "ja": "角が抜け落ちてショックを受けるユニコーンのポロッ"
@@ -841,13 +956,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ユニコーン",
         "角",
         "ショック",
         "青ざめる",
         "シュール"
-      ]
+      ],
+      "text_ja": "ポロッ"
     },
     {
       "description": {
@@ -871,6 +990,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ユニコーン",
         "気絶",
@@ -977,6 +1099,7 @@
         "anger",
         "fear"
       ],
+      "has_text": true,
       "id": "198151125",
       "name": {
         "ja": "真っ赤に染まって威圧するユニコーンのゴゴゴゴ"
@@ -997,7 +1120,8 @@
         "威圧",
         "ゴゴゴ",
         "ホラー"
-      ]
+      ],
+      "text_ja": "ゴゴゴゴゴゴ…"
     },
     {
       "description": {
@@ -1023,6 +1147,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ユニコーン",
         "なぬ",
@@ -1039,7 +1166,11 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "198151127",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ピンクの花を食べるユニコーンのもしゃもしゃ"
       },
@@ -1053,13 +1184,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ユニコーン",
         "食べる",
         "花",
         "食事",
         "もしゃもしゃ"
-      ]
+      ],
+      "text_ja": "もしゃもしゃ"
     },
     {
       "description": {
@@ -1174,6 +1309,11 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "retro",
+        "realistic"
+      ],
       "tags": [
         "ユニコーン",
         "イケメン",
@@ -1233,6 +1373,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ユニコーン",
         "いななく",

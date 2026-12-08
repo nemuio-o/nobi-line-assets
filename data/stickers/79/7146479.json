@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、お祝い・慰め・気遣い・お願いなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,9 @@
       "id": "170110094",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "春だよっ!!と桜の花びらと跳ねるミツバチ"
@@ -25,6 +39,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ミツバチ",
         "虫",
@@ -43,6 +60,9 @@
       "id": "170110095",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "わーいわーいと2匹で踊るミツバチ"
@@ -76,6 +96,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ちょっといそがしいと花の上で働くミツバチ"
       },
@@ -89,6 +112,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ミツバチ",
         "虫",
@@ -107,6 +133,9 @@
       "id": "170110097",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ちょーいそがしいと両手に荷物を持つミツバチ"
@@ -137,6 +166,9 @@
         "confusion"
       ],
       "id": "170110098",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "つーっと鼻水を垂らしてボーッとするミツバチ"
       },
@@ -150,6 +182,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ミツバチ",
         "虫",
@@ -166,6 +201,9 @@
         "tired"
       ],
       "id": "170110099",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "へくしっ！とくしゃみをするミツバチ"
       },
@@ -194,7 +232,11 @@
         "sadness",
         "anger"
       ],
+      "has_text": false,
       "id": "170110100",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "涙を流して赤くイライラするミツバチ"
       },
@@ -224,6 +266,9 @@
         "tired"
       ],
       "id": "170110101",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "かゆかゆと目をこするミツバチ"
       },
@@ -313,9 +358,13 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "170110104",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "おくすりどうぞと花粉症の薬を差し出すてんとう虫"
@@ -335,7 +384,8 @@
         "虫",
         "薬",
         "花粉症"
-      ]
+      ],
+      "text_ja": "かふんしょう くすり"
     },
     {
       "description": {
@@ -348,6 +398,9 @@
       "id": "170110105",
       "intent": [
         "no"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "みとめたくないっと泣きじゃくるミツバチ"
@@ -377,6 +430,7 @@
         "joy",
         "calm"
       ],
+      "has_text": false,
       "id": "170110106",
       "name": {
         "ja": "クローバーの草原で寝転ぶミツバチとてんとう虫"
@@ -407,6 +461,9 @@
         "calm"
       ],
       "id": "170110107",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "うとうと…と食事中に眠くなるミツバチ"
       },
@@ -435,6 +492,9 @@
         "tired"
       ],
       "id": "170110108",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "カクッと食卓で寝落ちするミツバチ"
       },
@@ -467,6 +527,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "そっと寝たミツバチに布団をかけるてんとう虫"
       },
@@ -480,6 +543,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ミツバチ",
         "てんとう虫",
@@ -592,6 +658,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "やったあ!!と桜の中で跳ねて喜ぶミツバチ"
       },
@@ -605,6 +674,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ミツバチ",
         "虫",
@@ -623,6 +695,9 @@
       "id": "170110114",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "おめでとうと「祝」の茶色い何かを持つミツバチ"
@@ -655,6 +730,9 @@
       "id": "170110115",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ありがとーうとハートに囲まれて喜ぶミツバチ"
@@ -702,6 +780,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "てんとう虫",
         "虫",
@@ -721,6 +802,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ほめてほめてとキラキラの中でアピールするミツバチ"
       },
@@ -734,6 +818,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ミツバチ",
         "虫",
@@ -783,6 +870,11 @@
         "joy"
       ],
       "id": "170110119",
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "やるきだけは一人前と本の山から覗くミツバチ"
       },
@@ -841,6 +933,9 @@
         "sadness"
       ],
       "id": "170110121",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "おなかすいた…とお腹を押さえて鳴らすミツバチ"
       },
@@ -886,6 +981,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ミツバチ",
         "虫",
@@ -992,6 +1090,9 @@
         "love"
       ],
       "id": "170110126",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "ふりふりとイチゴの中に入って踊るミツバチ"
       },
@@ -1021,7 +1122,12 @@
         "joy",
         "calm"
       ],
+      "has_text": false,
       "id": "170110127",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "桜餅に包まれてハートを浮かべるミツバチ"
       },
@@ -1035,6 +1141,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ミツバチ",
         "虫",
@@ -1050,7 +1159,12 @@
         "joy",
         "love"
       ],
+      "has_text": false,
       "id": "170110128",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "三色団子を持ってハートを浮かべるミツバチ"
       },
@@ -1064,6 +1178,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ミツバチ",
         "虫",
@@ -1079,6 +1196,7 @@
         "joy",
         "calm"
       ],
+      "has_text": false,
       "id": "170110129",
       "name": {
         "ja": "パステル色の服を着てキラキラ微笑むミツバチ"
@@ -1093,6 +1211,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "ミツバチ",
         "虫",
@@ -1108,6 +1230,7 @@
         "calm",
         "surprise"
       ],
+      "has_text": false,
       "id": "170110130",
       "name": {
         "ja": "お雛様の着物を着て少し慌てるミツバチ"
@@ -1141,6 +1264,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "ひなあられたべよーと山盛りのお菓子に乗るミツバチ"
       },
@@ -1154,6 +1281,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ミツバチ",
         "虫",
@@ -1169,6 +1299,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": false,
       "id": "170110132",
       "name": {
         "ja": "大きな青い鯉のぼりに抱きつくミツバチ"
@@ -1198,7 +1329,11 @@
         "joy",
         "love"
       ],
+      "has_text": false,
       "id": "170110133",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "柏餅の中に仲良く入るミツバチとてんとう虫"
       },

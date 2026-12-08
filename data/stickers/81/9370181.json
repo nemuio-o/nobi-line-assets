@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、返答・お願い・同意などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +21,11 @@
       "id": "241712302",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "木に登るパンダ「お知らせだよ」"
@@ -46,6 +61,10 @@
         "comfort",
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "のんびりするパンダ「お疲れ様ー」"
       },
@@ -59,6 +78,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "パンダ",
         "お疲れ様",
@@ -77,6 +99,10 @@
       "id": "241712304",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "洗面台のパンダ「おはよう」"
@@ -112,6 +138,10 @@
         "encourage",
         "request"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "親子パンダ「寝ぼけてないで、起きなさい！」"
       },
@@ -145,6 +175,10 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "体温を測るパンダ「お休みします。」"
       },
@@ -173,9 +207,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "241712307",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "伏せるパンダ「お願いします。」"
@@ -195,7 +234,8 @@
         "お願いします",
         "依頼",
         "お願い"
-      ]
+      ],
+      "text_ja": "パンダ？"
     },
     {
       "description": {
@@ -208,6 +248,10 @@
       "id": "241712308",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "頭を下げるパンダ「謝々 ありがとう！」"
@@ -237,9 +281,14 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "241712309",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "うずくまるパンダ「ごめ〜ん」"
@@ -259,7 +308,8 @@
         "ごめーん",
         "謝罪",
         "ごめん"
-      ]
+      ],
+      "text_ja": "ごめ〜ん"
     },
     {
       "description": {
@@ -272,6 +322,10 @@
       "intent": [
         "request",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "手招きするパンダ「おーい」"
@@ -305,6 +359,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "連絡を待つパンダ「うーん…」"
       },
@@ -334,6 +392,10 @@
         "calm"
       ],
       "id": "241712312",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "匂いを嗅ぐパンダ「探してる」"
       },
@@ -363,6 +425,10 @@
         "fear"
       ],
       "id": "241712313",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "腰を抜かすパンダ「!? ビビった」"
       },
@@ -395,6 +461,10 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "片手を挙げるパンダ「了解」"
@@ -430,6 +500,10 @@
         "ok",
         "answer"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "敬礼するパンダ「ハイ!!」"
       },
@@ -463,6 +537,10 @@
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "寝そべるパンダ「はーい」"
@@ -498,6 +576,11 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "タイヤの上のパンダ「ok」"
       },
@@ -530,6 +613,10 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "メモを取るパンダ「分かった」"
@@ -565,6 +652,10 @@
         "agree",
         "answer"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "すねるパンダ「そうですね」"
       },
@@ -595,6 +686,10 @@
         "calm"
       ],
       "id": "241712320",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "頭に手を当てるパンダ「考えてる」"
       },
@@ -629,6 +724,10 @@
         "answer",
         "refuse"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "柵を登るパンダ「分かりません」"
       },
@@ -661,6 +760,10 @@
       "id": "241712322",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "手を挙げるパンダ「賛成」"
@@ -696,6 +799,10 @@
         "refuse",
         "no"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "後ろ姿のパンダ「反対」"
       },
@@ -726,6 +833,10 @@
         "joy"
       ],
       "id": "241712324",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "カンフーパンダ「絶好調」"
       },
@@ -756,6 +867,10 @@
         "excitement"
       ],
       "id": "241712325",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "笑い転げるパンダ「爆笑」"
       },
@@ -787,6 +902,10 @@
       "id": "241712326",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "マイクを持つパンダ「今の心境は？」"
@@ -822,6 +941,10 @@
         "question",
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "お猪口を持つパンダ「どうしたの？」"
       },
@@ -854,6 +977,10 @@
       "id": "241712328",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "ルービックキューブのパンダ「ちょっと待って」"
@@ -889,6 +1016,10 @@
         "thanks",
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "お辞儀するパンダ「お世話になりました」"
       },
@@ -902,6 +1033,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "パンダ",
         "お世話になりました",
@@ -918,9 +1052,14 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "241712330",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "寝転がり振り向くパンダ「何だ？」"
@@ -940,7 +1079,8 @@
         "何だ？",
         "疑問",
         "のんびり"
-      ]
+      ],
+      "text_ja": "何だ？"
     },
     {
       "description": {
@@ -950,6 +1090,10 @@
         "calm"
       ],
       "id": "241712331",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ガン見するパンダ「じーっ」"
       },
@@ -963,6 +1107,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "パンダ",
         "じーっ",
@@ -979,6 +1126,10 @@
         "fear"
       ],
       "id": "241712332",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "踏ん張るパンダ「うーん ビッグベン！」"
       },
@@ -1010,6 +1161,10 @@
       "id": "241712333",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "両手を上げるパンダ「降参」"
@@ -1043,6 +1198,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "仰向けのパンダ「かまってほしい」"
       },
@@ -1071,6 +1230,10 @@
         "sadness"
       ],
       "id": "241712335",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "背を向けるパンダ「しょぼーん」"
       },
@@ -1102,6 +1265,10 @@
       "id": "241712336",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "駆け出すパンダ「向かってるよ」"
@@ -1136,6 +1303,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ヘッドスライディングのパンダ「滑り込みセーフ！」"
       },
@@ -1166,6 +1337,11 @@
         "tired"
       ],
       "id": "241712338",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "絶望するパンダ「冷蔵庫空っぽ…」"
       },
@@ -1179,6 +1355,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "パンダ",
         "冷蔵庫空っぽ",
@@ -1196,6 +1375,10 @@
         "tired"
       ],
       "id": "241712339",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "震えるパンダ「焦れったい」"
       },
@@ -1227,6 +1410,10 @@
       "id": "241712340",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "とぼけるパンダ「このくらいかなぁ…」"
@@ -1260,6 +1447,10 @@
       "id": "241712341",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "手を振るパンダ「またね バイバイ」"

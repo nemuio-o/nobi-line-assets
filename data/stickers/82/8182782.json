@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、了解・OK・同意・お祝いなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,10 +19,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "203446214",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "看護師は了解したぞと言う白い猫"
@@ -26,13 +42,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "看護師",
         "猫",
         "了解",
         "白猫",
         "かわいい"
-      ]
+      ],
+      "text_ja": "看護師は"
     },
     {
       "description": {
@@ -41,10 +61,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "203446215",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "ウインクと両手OKサインで看護師はOKだよと言う猫"
@@ -65,7 +90,8 @@
         "OK",
         "ウインク",
         "了解"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -76,6 +102,11 @@
         "joy"
       ],
       "id": "203446216",
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ピンクのハートを差し出す看護師の愛をあげる猫"
       },
@@ -89,6 +120,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "看護師",
         "猫",
@@ -105,9 +139,15 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "203446217",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "food"
       ],
       "name": {
         "ja": "ビールジョッキを掲げておつかれーと言う看護師猫"
@@ -128,7 +168,8 @@
         "おつかれー",
         "ビール",
         "労い"
-      ]
+      ],
+      "text_ja": "おつかれー"
     },
     {
       "description": {
@@ -141,6 +182,11 @@
       "id": "203446218",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
       ],
       "name": {
         "ja": "目を輝かせて感謝しかないと言う看護師猫"
@@ -175,6 +221,10 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "黄色いポンポンを振って看護師が応援してるよと言う猫"
       },
@@ -207,6 +257,10 @@
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "机から手を挙げてはーいと返事する看護師猫"
@@ -242,6 +296,10 @@
         "greeting",
         "apology"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "お辞儀してペコリと挨拶する看護師猫"
       },
@@ -255,6 +313,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "看護師",
         "猫",
@@ -274,6 +335,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "壁から顔を出してやほ♪看護師だよと言う猫"
       },
@@ -287,6 +352,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "看護師",
         "猫",
@@ -303,6 +371,10 @@
         "joy"
       ],
       "id": "203446223",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "ダブルピースでさすがの看護師でしょと言う猫"
       },
@@ -316,6 +388,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "看護師",
         "猫",
@@ -336,6 +411,11 @@
       "intent": [
         "question",
         "request"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "food"
       ],
       "name": {
         "ja": "カップを持って看護師とお茶しない？と誘う猫"
@@ -366,6 +446,11 @@
         "joy"
       ],
       "id": "203446225",
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "親指を立ててそこが看護師のいいところ！と言う猫"
       },
@@ -399,6 +484,11 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "木の棒でつんつんとつつく看護師猫"
       },
@@ -429,6 +519,11 @@
         "excitement"
       ],
       "id": "203446227",
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "両手を挙げてうれぴー♪と大喜びする看護師猫"
       },
@@ -458,9 +553,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "203446228",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "food"
       ],
       "name": {
         "ja": "おにぎりを頬張りおはよう看護師だよと言う猫"
@@ -481,7 +582,8 @@
         "おはよう",
         "おにぎり",
         "朝の挨拶"
-      ]
+      ],
+      "text_ja": "おはよう"
     },
     {
       "description": {
@@ -491,9 +593,15 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "203446229",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "三日月の上で看護師寝ますと眠る猫"
@@ -514,7 +622,8 @@
         "寝ます",
         "三日月",
         "おやすみ"
-      ]
+      ],
+      "text_ja": "ZZZ"
     },
     {
       "description": {
@@ -523,7 +632,12 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "203446230",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "電柱の陰から看護師ジロリンチョと覗く猫"
       },
@@ -543,7 +657,8 @@
         "電柱",
         "覗き見",
         "様子見"
-      ]
+      ],
+      "text_ja": "看護師ジロリンチョ"
     },
     {
       "description": {
@@ -554,6 +669,11 @@
         "calm"
       ],
       "id": "203446231",
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "地面に落書きしながら来週から本気出すと言う看護師猫"
       },
@@ -567,6 +687,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "看護師",
         "猫",
@@ -584,6 +707,10 @@
         "calm"
       ],
       "id": "203446232",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "緑の受話器を構え看護師通報しますよと言う猫"
       },
@@ -597,6 +724,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "看護師",
         "猫",
@@ -615,6 +745,10 @@
       "id": "203446233",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "涙を浮かべてさーせんですと謝る看護師猫"
@@ -648,6 +782,10 @@
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "丸札を上げて看護師はありよりのありと言う猫"
@@ -683,6 +821,10 @@
         "no",
         "refuse"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "バツ札を上げて看護師はなしよりのなしと言う猫"
       },
@@ -712,7 +854,12 @@
         "surprise",
         "fear"
       ],
+      "has_text": true,
       "id": "203446236",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "顔面蒼白でびっくりです！と驚く看護師猫"
       },
@@ -732,7 +879,8 @@
         "びっくりです",
         "驚き",
         "ショック"
-      ]
+      ],
+      "text_ja": "看護師"
     },
     {
       "description": {
@@ -742,9 +890,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "203446237",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "扇子を両手に紙吹雪で踊る看護師の舞"
@@ -765,7 +919,8 @@
         "舞",
         "扇子",
         "お祝い"
-      ]
+      ],
+      "text_ja": "看護師の舞"
     },
     {
       "description": {
@@ -775,9 +930,15 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "203446238",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "花束を抱えて看護師はおめでとうと言う猫"
@@ -792,13 +953,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "看護師",
         "猫",
         "おめでとう",
         "花束",
         "お祝い"
-      ]
+      ],
+      "text_ja": "看護師は"
     },
     {
       "description": {
@@ -808,9 +973,15 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "203446239",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "food"
       ],
       "name": {
         "ja": "ケーキを添えてお誕生日おめでとうと祝う看護師猫"
@@ -831,7 +1002,8 @@
         "お誕生日おめでとう",
         "ケーキ",
         "誕生日"
-      ]
+      ],
+      "text_ja": "HAPPY BIRTHDAY"
     },
     {
       "description": {
@@ -845,6 +1017,11 @@
       "intent": [
         "celebrate",
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "星を散らしてまさか天才？と褒める看護師猫"
@@ -877,6 +1054,10 @@
       "id": "203446241",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "壁から覗いて看護師ですけど何か？と尋ねる猫"
@@ -911,6 +1092,11 @@
         "comfort",
         "encourage"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "拳を上げてどんまい！と励ます看護師猫"
       },
@@ -940,6 +1126,10 @@
         "anger"
       ],
       "id": "203446243",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "地団駄を踏んで看護師はぷんすかと怒る猫"
       },
@@ -968,7 +1158,12 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "203446244",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "汗を飛ばして看護師猛ダッシュで走る猫"
       },
@@ -988,7 +1183,8 @@
         "猛ダッシュ",
         "走る",
         "急ぐ"
-      ]
+      ],
+      "text_ja": "看護師"
     },
     {
       "description": {
@@ -998,6 +1194,10 @@
         "joy"
       ],
       "id": "203446245",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "両手を合わせてムフッと企み笑いする看護師猫"
       },
@@ -1027,7 +1227,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "203446246",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "床をバンバン叩いて看護師爆笑！する猫"
       },
@@ -1047,7 +1252,8 @@
         "爆笑",
         "草",
         "笑い"
-      ]
+      ],
+      "text_ja": "wwwww"
     },
     {
       "description": {
@@ -1060,6 +1266,10 @@
       "id": "203446247",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "耳栓をして看護師には聞こえていないと言う猫"
@@ -1074,6 +1284,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "看護師",
         "猫",
@@ -1094,6 +1307,11 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "サムズアップで看護師にぜーんぶまかせとけ！と言う猫"
@@ -1124,7 +1342,12 @@
         "tired",
         "surprise"
       ],
+      "has_text": true,
       "id": "203446249",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "白目をむいて固まる看護師猫"
       },
@@ -1144,7 +1367,8 @@
         "白目",
         "呆然",
         "限界"
-      ]
+      ],
+      "text_ja": "看護師"
     },
     {
       "description": {
@@ -1155,6 +1379,10 @@
         "fear"
       ],
       "id": "203446250",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "床に倒れて看護師はプレッシャーに弱いと言う猫"
       },
@@ -1184,7 +1412,12 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "203446251",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "頬をかいてポリポリと照れる看護師猫"
       },
@@ -1204,7 +1437,8 @@
         "ポリポリ",
         "照れ",
         "気まずい"
-      ]
+      ],
+      "text_ja": "ポリポリ"
     },
     {
       "description": {
@@ -1215,6 +1449,10 @@
         "calm"
       ],
       "id": "203446252",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "机に頬杖をついて看護師は暇だよ〜と言う猫"
       },
@@ -1248,6 +1486,11 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ハートを頭上に浮かべてではではと去る看護師猫"
       },
@@ -1261,6 +1504,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "看護師",
         "猫",

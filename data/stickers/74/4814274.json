@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、質問・了解・OK・同意などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,9 @@
       "id": "88838526",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "片手を挙げておはよーございますと挨拶するセミ"
@@ -25,6 +39,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "昆虫",
         "セミ",
@@ -41,9 +58,14 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "88838527",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "葉っぱの布団でおやすみなさいと眠る芋虫"
@@ -64,7 +86,8 @@
         "おやすみなさい",
         "葉っぱ",
         "睡眠"
-      ]
+      ],
+      "text_ja": "zzz"
     },
     {
       "description": {
@@ -77,6 +100,9 @@
       "id": "88838528",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "花を抱えてありがとうと微笑むテントウムシ"
@@ -107,9 +133,13 @@
         "sadness",
         "confusion"
       ],
+      "has_text": true,
       "id": "88838529",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "汗をかいてごめんっと謝る緑の虫"
@@ -124,13 +154,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "昆虫",
         "ごめん",
         "謝罪",
         "汗",
         "手描き"
-      ]
+      ],
+      "text_ja": "ごめんっ"
     },
     {
       "description": {
@@ -143,6 +177,10 @@
       "id": "88838530",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "イチゴケーキを囲んでおめでとうと祝うアリたち"
@@ -177,6 +215,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "葉っぱをOKの形に食い抜いた虫たち"
       },
@@ -190,6 +231,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "昆虫",
         "OK",
@@ -209,6 +253,9 @@
       "id": "88838532",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "草の葉からやぁと手を挙げるショウリョウバッタ"
@@ -243,6 +290,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "土下座のようにお願いしますと頭を下げるトンボ"
       },
@@ -256,6 +306,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "昆虫",
         "トンボ",
@@ -272,7 +325,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "88838534",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "淡い緑の羽を広げてわ〜い！と喜ぶオオミズアオ"
       },
@@ -292,7 +349,8 @@
         "蛾",
         "わーい",
         "喜び"
-      ]
+      ],
+      "text_ja": "わ〜い！"
     },
     {
       "description": {
@@ -305,6 +363,9 @@
       "id": "88838535",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "目をまん丸にしてすごい！と感心する丸い虫"
@@ -319,6 +380,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "昆虫",
         "すごい",
@@ -349,6 +413,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "昆虫",
         "蛾",
@@ -366,6 +433,9 @@
         "joy"
       ],
       "id": "88838537",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "目をハートにしてときめく黄色いチョウ"
       },
@@ -519,6 +589,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "顔面蒼白でまじ!?と頭を抱える緑の虫"
       },
@@ -578,6 +651,7 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "88838544",
       "name": {
         "ja": "黄色い玉を持ってえっと立ち止まるカブトムシ"
@@ -592,13 +666,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "昆虫",
         "カブトムシ",
         "えっ",
         "驚き",
         "手描き"
-      ]
+      ],
+      "text_ja": "えっ"
     },
     {
       "description": {
@@ -608,6 +686,7 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "88838545",
       "name": {
         "ja": "ぺたんと伸びてふうと一息つくナメクジ"
@@ -628,7 +707,8 @@
         "ふう",
         "ため息",
         "脱力"
-      ]
+      ],
+      "text_ja": "ふう"
     },
     {
       "description": {
@@ -638,9 +718,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "88838546",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "白い鉢巻を締めてファイト！と跳ぶバッタ"
@@ -661,7 +745,8 @@
         "ファイト",
         "鉢巻",
         "応援"
-      ]
+      ],
+      "text_ja": "ファイト！"
     },
     {
       "description": {
@@ -674,6 +759,9 @@
       "id": "88838547",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "大きな葉っぱを持ち上げてできた！と喜ぶアリ"
@@ -704,9 +792,13 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "88838548",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "羽ばたきながら今どこー？と探す蚊"
@@ -727,7 +819,8 @@
         "今どこ",
         "待ち合わせ",
         "探す"
-      ]
+      ],
+      "text_ja": "今どこー？"
     },
     {
       "description": {
@@ -737,6 +830,9 @@
         "excitement"
       ],
       "id": "88838549",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "勢いよく飛んでいそいで行くと急ぐハエ"
       },
@@ -765,7 +861,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "88838550",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "大きな玉を転がしてあげる!!と差し出すフンコロガシ"
       },
@@ -779,13 +879,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "昆虫",
         "フンコロガシ",
         "あげる",
         "プレゼント",
         "シュール"
-      ]
+      ],
+      "text_ja": "あげる!!"
     },
     {
       "description": {
@@ -828,6 +932,7 @@
         "confusion",
         "excitement"
       ],
+      "has_text": true,
       "id": "88838552",
       "intent": [
         "request"
@@ -851,7 +956,8 @@
         "ちょっと待ってね",
         "枝",
         "汗"
-      ]
+      ],
+      "text_ja": "ちょっと待ってね"
     },
     {
       "description": {
@@ -861,7 +967,11 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "88838553",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "枝の上で腕を組みうーん…と考え込むバッタ"
       },
@@ -881,7 +991,8 @@
         "うーん",
         "思案",
         "腕組み"
-      ]
+      ],
+      "text_ja": "うーん…"
     },
     {
       "description": {
@@ -890,6 +1001,7 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "88838554",
       "intent": [
         "question"
@@ -907,13 +1019,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "昆虫",
         "ど忘れ",
         "何だっけ",
         "汗",
         "手描き"
-      ]
+      ],
+      "text_ja": "あれ、何だっけ？"
     },
     {
       "description": {
@@ -940,6 +1056,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "昆虫",
         "タマムシ",
@@ -956,7 +1075,11 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "88838556",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "キザに腰に手を当て惚れるなよとウインクするゾウムシ"
       },
@@ -976,7 +1099,8 @@
         "惚れるなよ",
         "キザ",
         "星"
-      ]
+      ],
+      "text_ja": "惚れるなよ"
     },
     {
       "description": {
@@ -1003,6 +1127,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "昆虫",
         "クワガタ",
@@ -1022,6 +1149,9 @@
       "id": "88838558",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "青い羽を広げて虫とりいこう！と誘うアゲハチョウ"
@@ -1086,6 +1216,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "88838560",
       "name": {
         "ja": "捕虫網でチョウを捕まえてGET！と喜ぶ虫"
@@ -1106,7 +1237,8 @@
         "GET",
         "捕虫網",
         "アウトドア"
-      ]
+      ],
+      "text_ja": "GET！(ゲット)"
     },
     {
       "description": {
@@ -1116,6 +1248,7 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "88838561",
       "intent": [
         "question"
@@ -1133,13 +1266,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "昆虫",
         "アリ",
         "観察",
         "なんだろう",
         "疑問"
-      ]
+      ],
+      "text_ja": "この虫"
     },
     {
       "description": {
@@ -1178,9 +1315,13 @@
         "surprise",
         "excitement"
       ],
+      "has_text": true,
       "id": "88838563",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "葉っぱの上のカラフルな虫に新種!?と驚くスタンプ"
@@ -1195,13 +1336,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "昆虫",
         "新種",
         "葉っぱ",
         "発見",
         "驚き"
-      ]
+      ],
+      "text_ja": "新種!?"
     },
     {
       "description": {

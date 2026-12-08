@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・同意・応援などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,7 +19,13 @@
         "tired",
         "excitement"
       ],
+      "has_text": true,
       "id": "253668598",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "プリンを見つめてお腹が空いた猫"
       },
@@ -27,7 +44,8 @@
         "プリン",
         "お腹空いた",
         "スイーツ"
-      ]
+      ],
+      "text_ja": "I'm hungry"
     },
     {
       "description": {
@@ -37,9 +55,15 @@
         "love",
         "gratitude"
       ],
+      "has_text": true,
       "id": "253668599",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "チューリップの花束を差し出す猫の手"
@@ -54,12 +78,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "チューリップ",
         "花束",
         "プレゼント"
-      ]
+      ],
+      "text_ja": "For you"
     },
     {
       "description": {
@@ -69,9 +97,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "253668600",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "さくらんぼケーキを頭に乗せて感謝する猫"
@@ -91,7 +124,8 @@
         "ケーキ",
         "ありがとう",
         "感謝"
-      ]
+      ],
+      "text_ja": "Thank you"
     },
     {
       "description": {
@@ -101,9 +135,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "253668601",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "桃とボトルで応援する猫"
@@ -123,7 +161,8 @@
         "桃",
         "応援",
         "ファイト"
-      ]
+      ],
+      "text_ja": "Go! Go!"
     },
     {
       "description": {
@@ -133,7 +172,13 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "253668602",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "ラテアートを味わう猫"
       },
@@ -147,12 +192,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "ラテアート",
         "カフェ",
         "おいしい"
-      ]
+      ],
+      "text_ja": "Yummy"
     },
     {
       "description": {
@@ -162,9 +211,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "253668603",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "ショートケーキの後ろから挨拶する猫"
@@ -184,7 +238,8 @@
         "ケーキ",
         "こんにちは",
         "挨拶"
-      ]
+      ],
+      "text_ja": "Hello"
     },
     {
       "description": {
@@ -194,9 +249,13 @@
         "sadness",
         "confusion"
       ],
+      "has_text": true,
       "id": "253668604",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ジャムをこぼして涙目で謝る猫"
@@ -216,7 +275,8 @@
         "ジャム",
         "ごめんなさい",
         "謝罪"
-      ]
+      ],
+      "text_ja": "Sorry..."
     },
     {
       "description": {
@@ -226,10 +286,15 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "253668605",
       "intent": [
         "comfort",
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "パフェから顔を出して励ます猫"
@@ -249,7 +314,8 @@
         "パフェ",
         "大丈夫",
         "励まし"
-      ]
+      ],
+      "text_ja": "Don't worry"
     },
     {
       "description": {
@@ -259,10 +325,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "253668606",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ウインクしてOKする猫"
@@ -277,12 +347,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "ok",
         "ウインク",
         "了解"
-      ]
+      ],
+      "text_ja": "OK!"
     },
     {
       "description": {
@@ -292,11 +366,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "253668607",
       "intent": [
         "agree",
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "にっこりYesと答えるクリーム猫"
@@ -316,7 +394,8 @@
         "yes",
         "賛成",
         "返事"
-      ]
+      ],
+      "text_ja": "Yes!"
     },
     {
       "description": {
@@ -326,10 +405,14 @@
         "confusion",
         "disgust"
       ],
+      "has_text": true,
       "id": "253668608",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "焦ってNOと断る猫"
@@ -349,7 +432,8 @@
         "no",
         "断り",
         "拒否"
-      ]
+      ],
+      "text_ja": "NO..."
     },
     {
       "description": {
@@ -359,7 +443,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "253668609",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "目をハートにしてLOVEを伝える猫"
       },
@@ -378,7 +467,8 @@
         "love",
         "ハート",
         "大好き"
-      ]
+      ],
+      "text_ja": "LOVE"
     },
     {
       "description": {
@@ -388,9 +478,14 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "253668610",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ナイトキャップでおやすみする猫"
@@ -410,7 +505,8 @@
         "おやすみ",
         "ナイトキャップ",
         "夜"
-      ]
+      ],
+      "text_ja": "Good night"
     },
     {
       "description": {
@@ -420,7 +516,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "253668611",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "目を細めて喜ぶHappyな猫"
       },
@@ -439,7 +540,8 @@
         "happy",
         "笑顔",
         "喜び"
-      ]
+      ],
+      "text_ja": "Happy!"
     },
     {
       "description": {
@@ -448,7 +550,13 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "253668612",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "トロピカルドリンクに驚く猫"
       },
@@ -467,7 +575,8 @@
         "ドリンク",
         "驚き",
         "カフェ"
-      ]
+      ],
+      "text_ja": "Oh!"
     },
     {
       "description": {
@@ -477,9 +586,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "253668613",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "キラキラの中でグッドサインをする猫"
@@ -494,12 +608,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "猫",
         "応援",
         "グッドラック",
         "頑張れ"
-      ]
+      ],
+      "text_ja": "Good luck"
     },
     {
       "description": {
@@ -509,9 +627,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "253668614",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "お皿の猫トーストでHiと挨拶"
@@ -531,7 +654,8 @@
         "トースト",
         "挨拶",
         "カフェ"
-      ]
+      ],
+      "text_ja": "Hi"
     },
     {
       "description": {
@@ -541,7 +665,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "253668615",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "クレープに包まれた2匹の猫のHug"
       },
@@ -560,7 +689,8 @@
         "クレープ",
         "ハグ",
         "スイーツ"
-      ]
+      ],
+      "text_ja": "Hug"
     },
     {
       "description": {
@@ -570,10 +700,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "253668616",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "猫の絵が描かれたオムライスでGood"
@@ -593,7 +728,8 @@
         "オムライス",
         "グッド",
         "料理"
-      ]
+      ],
+      "text_ja": "Good"
     },
     {
       "description": {
@@ -604,6 +740,11 @@
         "joy"
       ],
       "id": "253668617",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "チョコドーナツを抱きしめる猫"
       },
@@ -632,9 +773,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "253668618",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "ろうそく付きケーキで誕生日祝いをする猫"
@@ -654,7 +801,8 @@
         "誕生日",
         "ケーキ",
         "お祝い"
-      ]
+      ],
+      "text_ja": "Happy Birthday!"
     },
     {
       "description": {
@@ -664,9 +812,14 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "253668619",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "バラの花に囲まれて感謝する猫"
@@ -681,12 +834,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "バラ",
         "ありがとう",
         "感謝"
-      ]
+      ],
+      "text_ja": "Thank you!"
     },
     {
       "description": {
@@ -697,6 +854,10 @@
         "calm"
       ],
       "id": "253668620",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "パンケーキの皿に残る猫の足跡"
       },
@@ -725,9 +886,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "253668621",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "アイスを手に手招きする猫の手"
@@ -747,7 +913,8 @@
         "アイスクリーム",
         "手招き",
         "お誘い"
-      ]
+      ],
+      "text_ja": "Come here"
     },
     {
       "description": {
@@ -757,9 +924,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "253668622",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "目玉焼きと朝の挨拶をする猫"
@@ -779,7 +950,8 @@
         "目玉焼き",
         "おはよう",
         "朝"
-      ]
+      ],
+      "text_ja": "Good morning"
     },
     {
       "description": {
@@ -790,6 +962,10 @@
         "joy"
       ],
       "id": "253668623",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "雲から顔を出す太陽になった猫"
       },
@@ -803,6 +979,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "太陽",
@@ -818,6 +997,10 @@
         "calm"
       ],
       "id": "253668624",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "星と浮かぶ三日月になった猫"
       },
@@ -846,7 +1029,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "253668625",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "リンゴに埋もれて笑う猫"
       },
@@ -865,7 +1052,8 @@
         "リンゴ",
         "笑い",
         "楽しい"
-      ]
+      ],
+      "text_ja": "Ha ha ha"
     },
     {
       "description": {
@@ -875,7 +1063,12 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "253668626",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "猫のティーポットでティータイム"
       },
@@ -889,12 +1082,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "紅茶",
         "ティータイム",
         "カフェ"
-      ]
+      ],
+      "text_ja": "Tea time"
     },
     {
       "description": {
@@ -904,9 +1101,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "253668627",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "カフェのOPEN看板と猫"
@@ -926,7 +1128,8 @@
         "カフェ",
         "看板",
         "オープン"
-      ]
+      ],
+      "text_ja": "Coffee"
     },
     {
       "description": {
@@ -937,6 +1140,10 @@
         "calm"
       ],
       "id": "253668628",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "スパゲッティをすするピンクの猫"
       },
@@ -950,6 +1157,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "パスタ",
@@ -966,6 +1176,10 @@
         "love"
       ],
       "id": "253668629",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "イチゴのカップケーキになった猫"
       },
@@ -994,7 +1208,12 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "253668630",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "マカロンをこっそりつまみ食いする猫の手"
       },
@@ -1008,12 +1227,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "マカロン",
         "内緒",
         "スイーツ"
-      ]
+      ],
+      "text_ja": "Shhh..."
     },
     {
       "description": {
@@ -1024,6 +1247,10 @@
         "tired"
       ],
       "id": "253668631",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "溶けかけたアイスになって困る猫"
       },
@@ -1053,6 +1280,9 @@
         "excitement"
       ],
       "id": "253668632",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "目からビームを出して見つめる猫"
       },
@@ -1082,6 +1312,10 @@
         "love"
       ],
       "id": "253668633",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "猫ラベルの花瓶に生けたバラ"
       },
@@ -1095,6 +1329,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "花瓶",
@@ -1110,6 +1347,10 @@
         "calm"
       ],
       "id": "253668634",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "本を広げて読書する猫"
       },
@@ -1123,6 +1364,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "読書",
@@ -1138,7 +1382,12 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "253668635",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "クリームソーダで休憩する猫"
       },
@@ -1157,7 +1406,8 @@
         "クリームソーダ",
         "休憩",
         "カフェ"
-      ]
+      ],
+      "text_ja": "Break time"
     },
     {
       "description": {
@@ -1167,7 +1417,11 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "253668636",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "イチゴとクリームのスイーツ皿"
       },
@@ -1181,12 +1435,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "スイーツ",
         "イチゴ",
         "ケーキ",
         "カフェ"
-      ]
+      ],
+      "text_ja": "Sweets"
     },
     {
       "description": {
@@ -1197,6 +1455,11 @@
         "excitement"
       ],
       "id": "253668637",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "ハート型ストローのドリンクを覗く猫"
       },

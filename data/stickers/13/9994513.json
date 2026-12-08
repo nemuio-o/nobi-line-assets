@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、了解・OK・同意・返答などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +21,10 @@
       "id": "262067502",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "food",
+        "text_only"
       ],
       "name": {
         "ja": "おつかれさまです。（コーヒーを乗せたサボテン）"
@@ -25,6 +39,11 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "handdrawn",
+        "retro"
+      ],
       "tags": [
         "サボテン",
         "多肉植物",
@@ -46,6 +65,10 @@
         "comfort",
         "farewell"
       ],
+      "motif": [
+        "text_only",
+        "object"
+      ],
       "name": {
         "ja": "お疲れ様でした☆（多肉植物の肩車）"
       },
@@ -59,6 +82,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro"
+      ],
       "tags": [
         "多肉植物",
         "サボテン",
@@ -74,9 +101,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "262067504",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "おはようございます！（ニワトリと多肉植物）"
@@ -97,7 +129,8 @@
         "おはよう",
         "朝",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おはようございます！"
     },
     {
       "description": {
@@ -107,6 +140,7 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "262067505",
       "intent": [
         "farewell"
@@ -129,7 +163,8 @@
         "おやすみ",
         "睡眠",
         "鼻提灯"
-      ]
+      ],
+      "text_ja": "オヤスミナサイ"
     },
     {
       "description": {
@@ -139,6 +174,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "262067506",
       "intent": [
         "greeting",
@@ -162,7 +198,8 @@
         "よろしく",
         "ハイタッチ",
         "挨拶"
-      ]
+      ],
+      "text_ja": "ヨロシク！"
     },
     {
       "description": {
@@ -172,10 +209,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "262067507",
       "intent": [
         "request",
         "greeting"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "よろしくお願いします（お辞儀する多肉植物）"
@@ -190,12 +231,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "多肉植物",
         "よろしく",
         "お辞儀",
         "敬語"
-      ]
+      ],
+      "text_ja": "よろしくお願いします"
     },
     {
       "description": {
@@ -208,6 +253,9 @@
       "id": "262067508",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "おねがいしますっ!!（駆け出すサボテン）"
@@ -222,6 +270,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "サボテン",
         "お願い",
@@ -237,9 +288,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "262067509",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "頼みマス☆（手を合わせる多肉植物）"
@@ -259,7 +314,8 @@
         "お願い",
         "星",
         "頼み"
-      ]
+      ],
+      "text_ja": "頼みマス☆"
     },
     {
       "description": {
@@ -269,6 +325,7 @@
         "gratitude",
         "excitement"
       ],
+      "has_text": true,
       "id": "262067510",
       "intent": [
         "thanks"
@@ -291,7 +348,8 @@
         "ありがとう",
         "感謝",
         "叫び"
-      ]
+      ],
+      "text_ja": "ありがとうー!!!"
     },
     {
       "description": {
@@ -317,6 +375,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "多肉植物",
         "ありがとう",
@@ -333,9 +394,13 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "262067512",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "thank you!（ハートと多肉植物）"
@@ -350,12 +415,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "多肉植物",
         "ありがとう",
         "ハート",
         "感謝"
-      ]
+      ],
+      "text_ja": "thank you!"
     },
     {
       "description": {
@@ -365,10 +434,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "262067513",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "バッチリです!!（プラカードを掲げる3体）"
@@ -388,7 +461,8 @@
         "バッチリ",
         "花丸",
         "プラカード"
-      ]
+      ],
+      "text_ja": "バッチリです!!"
     },
     {
       "description": {
@@ -430,10 +504,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "262067515",
       "intent": [
         "farewell",
         "answer"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "出発します（スキップする多肉植物）"
@@ -453,7 +531,8 @@
         "出発",
         "音符",
         "移動"
-      ]
+      ],
+      "text_ja": "出発します"
     },
     {
       "description": {
@@ -463,6 +542,7 @@
         "excitement",
         "fear"
       ],
+      "has_text": true,
       "id": "262067516",
       "intent": [
         "answer"
@@ -486,7 +566,8 @@
         "急ぐ",
         "汗",
         "移動"
-      ]
+      ],
+      "text_ja": "向かっています"
     },
     {
       "description": {
@@ -495,6 +576,7 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "262067517",
       "intent": [
         "answer"
@@ -517,7 +599,8 @@
         "急ぐ",
         "ダッシュ",
         "移動"
-      ]
+      ],
+      "text_ja": "急いで行きます"
     },
     {
       "description": {
@@ -526,6 +609,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "262067518",
       "intent": [
         "ok",
@@ -549,7 +633,8 @@
         "OK",
         "マル",
         "了解"
-      ]
+      ],
+      "text_ja": "OK!"
     },
     {
       "description": {
@@ -609,6 +694,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "サボテン",
         "承知",
@@ -662,6 +750,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "かしこまりました！（星マークの多肉植物）"
       },
@@ -675,6 +766,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "多肉植物",
         "かしこまりました",
@@ -690,10 +784,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "262067523",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "りょうかいです〜（星と多肉植物）"
@@ -708,11 +806,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "多肉植物",
         "了解",
         "星"
-      ]
+      ],
+      "text_ja": "りょうかいです〜"
     },
     {
       "description": {
@@ -786,6 +888,7 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "262067526",
       "intent": [
         "apology"
@@ -803,12 +906,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "多肉植物",
         "謝罪",
         "汗",
         "敬語"
-      ]
+      ],
+      "text_ja": "申し訳ありません"
     },
     {
       "description": {
@@ -920,6 +1027,9 @@
         "celebrate",
         "encourage"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "Good Job!（飛び跳ねる多肉植物）"
       },
@@ -953,6 +1063,9 @@
         "celebrate",
         "encourage"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "すばらしい!!（頭から花が咲く多肉植物）"
       },
@@ -981,6 +1094,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "262067532",
       "intent": [
         "celebrate"
@@ -1003,7 +1117,8 @@
         "バレエ",
         "やったね",
         "ダンス"
-      ]
+      ],
+      "text_ja": "やったね♪"
     },
     {
       "description": {
@@ -1074,6 +1189,7 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "262067535",
       "intent": [
         "question"
@@ -1096,7 +1212,8 @@
         "驚き",
         "ずっこける",
         "マジ"
-      ]
+      ],
+      "text_ja": "マジですか"
     },
     {
       "description": {
@@ -1105,7 +1222,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "262067536",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "（笑泣）と笑い泣きする多肉植物"
       },
@@ -1119,12 +1240,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "多肉植物",
         "笑い泣き",
         "爆笑",
         "涙"
-      ]
+      ],
+      "text_ja": "(笑泣)"
     },
     {
       "description": {
@@ -1162,6 +1287,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "262067538",
       "name": {
         "ja": "（笑）とくすくす笑う2体"
@@ -1181,7 +1307,8 @@
         "多肉植物",
         "笑い",
         "くすくす"
-      ]
+      ],
+      "text_ja": "(笑)"
     },
     {
       "description": {
@@ -1191,7 +1318,11 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "262067539",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "スキ（ピンクのハートとサボテン）"
       },
@@ -1205,12 +1336,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "サボテン",
         "ハート",
         "好き",
         "愛情"
-      ]
+      ],
+      "text_ja": "ス"
     },
     {
       "description": {
@@ -1220,6 +1355,7 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "262067540",
       "intent": [
         "greeting",
@@ -1238,12 +1374,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "多肉植物",
         "待機",
         "お辞儀",
         "敬語"
-      ]
+      ],
+      "text_ja": "お待ちしております"
     },
     {
       "description": {
@@ -1256,6 +1396,9 @@
       "intent": [
         "greeting",
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "星を散らして手を振る多肉植物"
@@ -1270,6 +1413,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "多肉植物",
         "手を振る",

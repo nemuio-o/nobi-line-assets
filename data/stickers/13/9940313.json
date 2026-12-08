@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "family",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・別れ・おやすみ・了解・OKなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,11 @@
       "id": "260371590",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "Good morning（ベッドで目覚める羊）"
@@ -41,9 +57,14 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "260371591",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "Good Night（ランプと羊）"
@@ -64,7 +85,8 @@
         "ランプ",
         "夜",
         "月"
-      ]
+      ],
+      "text_ja": "Good Night"
     },
     {
       "description": {
@@ -75,6 +97,10 @@
         "joy"
       ],
       "id": "260371592",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "雪の結晶と毛糸玉の羊"
       },
@@ -88,6 +114,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "羊",
         "冬",
@@ -104,6 +133,9 @@
         "calm"
       ],
       "id": "260371593",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "レトロ電話で話す羊"
       },
@@ -117,6 +149,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "羊",
         "電話",
@@ -136,6 +171,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "おつかれさま（マグカップを差し出す羊）"
       },
@@ -149,6 +188,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "羊",
         "マグカップ",
@@ -165,9 +207,14 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "260371595",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "Thank you（赤いバラを持つ羊）"
@@ -187,7 +234,8 @@
         "バラ",
         "ありがとう",
         "感謝"
-      ]
+      ],
+      "text_ja": "Thank you"
     },
     {
       "description": {
@@ -197,9 +245,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "260371596",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "いってきます（車を運転する羊）"
@@ -220,7 +273,8 @@
         "ドライブ",
         "いってきます",
         "出発"
-      ]
+      ],
+      "text_ja": "いってきます"
     },
     {
       "description": {
@@ -230,9 +284,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "260371597",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "いってらっしゃい（エプロン姿の羊）"
@@ -247,12 +305,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "羊",
         "エプロン",
         "いってらっしゃい",
         "見送り"
-      ]
+      ],
+      "text_ja": "いってらっしゃい"
     },
     {
       "description": {
@@ -265,6 +327,9 @@
       "id": "260371598",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ただいま（買い物の紙袋を抱える羊）"
@@ -295,9 +360,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "260371599",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "おかえりなさい（鍋料理を持つ羊）"
@@ -312,13 +382,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "羊",
         "料理",
         "鍋",
         "おかえり",
         "出迎え"
-      ]
+      ],
+      "text_ja": "おかえりなさい"
     },
     {
       "description": {
@@ -329,6 +403,10 @@
         "calm"
       ],
       "id": "260371600",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "バイオリンを弾く羊"
       },
@@ -357,9 +435,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "260371601",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "あそぼ！（くまのぬいぐるみを持つ羊）"
@@ -379,7 +461,8 @@
         "ぬいぐるみ",
         "あそぼ",
         "誘い"
-      ]
+      ],
+      "text_ja": "あそぼ！"
     },
     {
       "description": {
@@ -390,6 +473,9 @@
         "fear"
       ],
       "id": "260371602",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "涙を流して震える羊"
       },
@@ -423,6 +509,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "そっ…（ハンカチを差し出す羊）"
       },
@@ -451,10 +540,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "260371604",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "よろしくおねがいします（握手する2匹の羊）"
@@ -469,12 +562,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "羊",
         "握手",
         "よろしく",
         "挨拶"
-      ]
+      ],
+      "text_ja": "よろしくおねがいします"
     },
     {
       "description": {
@@ -484,6 +581,9 @@
         "calm"
       ],
       "id": "260371605",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "地球儀を眺める羊"
       },
@@ -512,6 +612,9 @@
         "surprise"
       ],
       "id": "260371606",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "えっ！（びっくりする羊）"
       },
@@ -540,9 +643,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "260371607",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "がんばれっ（赤いポンポンで応援する羊）"
@@ -562,7 +669,8 @@
         "ポンポン",
         "応援",
         "頑張れ"
-      ]
+      ],
+      "text_ja": "がんばれっ"
     },
     {
       "description": {
@@ -572,7 +680,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "260371608",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "Parent and child（ベビーカーを押す羊親子）"
       },
@@ -586,12 +699,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "羊",
         "親子",
         "ベビーカー",
         "ハート"
-      ]
+      ],
+      "text_ja": "Parent and child"
     },
     {
       "description": {
@@ -602,6 +719,10 @@
         "joy"
       ],
       "id": "260371609",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "ベビーカーに乗る子羊"
       },
@@ -615,6 +736,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "羊",
         "子羊",
@@ -630,10 +754,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "260371610",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "うん！（バラを持つ羊）"
@@ -648,13 +777,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "羊",
         "バラ",
         "同意",
         "うん",
         "キラキラ"
-      ]
+      ],
+      "text_ja": "うん！"
     },
     {
       "description": {
@@ -664,10 +797,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "260371611",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "りょーかい（電話の横で答える羊）"
@@ -682,12 +819,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "羊",
         "電話",
         "了解",
         "返事"
-      ]
+      ],
+      "text_ja": "りょーかい"
     },
     {
       "description": {
@@ -697,6 +838,9 @@
         "anger"
       ],
       "id": "260371612",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぷんぷん（湯気を立てて怒る羊）"
       },
@@ -724,7 +868,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "260371613",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ちらっ…（カーテンの陰から覗く羊）"
       },
@@ -743,7 +891,8 @@
         "カーテン",
         "覗く",
         "ちらっ"
-      ]
+      ],
+      "text_ja": "ちらっ。。。"
     },
     {
       "description": {
@@ -756,6 +905,10 @@
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "はーい！（手を挙げる子羊と親羊）"
@@ -786,7 +939,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "260371615",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ぱぁああ（ハートに囲まれる羊）"
       },
@@ -805,7 +963,8 @@
         "ハート",
         "嬉しい",
         "ときめき"
-      ]
+      ],
+      "text_ja": "ぱぁああ"
     },
     {
       "description": {
@@ -816,6 +975,9 @@
         "joy"
       ],
       "id": "260371616",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "泡風呂に浸かる羊"
       },
@@ -848,6 +1010,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おめでとう！（クラッカーを鳴らすシルクハットの羊）"
       },
@@ -877,9 +1042,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "260371618",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "Happy Birthday（ショートケーキと羊）"
@@ -899,7 +1069,8 @@
         "誕生日",
         "ケーキ",
         "お祝い"
-      ]
+      ],
+      "text_ja": "Happy Birthday"
     },
     {
       "description": {
@@ -909,7 +1080,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "260371619",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "わーい（ご機嫌に跳ねる羊）"
       },
@@ -923,13 +1099,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "羊",
         "わーい",
         "喜び",
         "バラ",
         "キラキラ"
-      ]
+      ],
+      "text_ja": "るんらん"
     },
     {
       "description": {
@@ -939,6 +1119,9 @@
         "tired"
       ],
       "id": "260371620",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ウトウト（船をこぐ羊）"
       },
@@ -967,6 +1150,9 @@
         "sadness"
       ],
       "id": "260371621",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "涙目で石ころを蹴る羊"
       },
@@ -995,6 +1181,10 @@
         "joy"
       ],
       "id": "260371622",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "目を閉じて楽しそうに笑う羊"
       },
@@ -1023,6 +1213,10 @@
         "calm"
       ],
       "id": "260371623",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ふむふむ（赤い洋書を読む羊）"
       },
@@ -1054,6 +1248,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "はてなを浮かべて首を傾げる羊"
       },
@@ -1082,6 +1279,9 @@
         "surprise"
       ],
       "id": "260371625",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "!!と目を丸くする羊"
       },
@@ -1111,6 +1311,9 @@
         "tired"
       ],
       "id": "260371626",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぼーっ（草原でごろごろする羊）"
       },
@@ -1140,7 +1343,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "260371627",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ギュッ（子羊を抱きしめる親羊）"
       },
@@ -1154,13 +1362,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "羊",
         "親子",
         "ハグ",
         "ハート",
         "ギュッ"
-      ]
+      ],
+      "text_ja": "ギュッ"
     },
     {
       "description": {
@@ -1170,7 +1382,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "260371628",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "仲良く寄り添う親羊と子羊"
       },
@@ -1189,7 +1406,8 @@
         "親子",
         "ハート",
         "仲良し"
-      ]
+      ],
+      "text_ja": "るんるん"
     },
     {
       "description": {
@@ -1199,7 +1417,12 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "260371629",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "雪の結晶と並ぶ親羊と子羊"
       },
@@ -1213,12 +1436,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "羊",
         "親子",
         "雪の結晶",
         "もふもふ"
-      ]
+      ],
+      "text_ja": "Mofumofu Sheep"
     }
   ],
   "license": "CC0-1.0",

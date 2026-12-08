@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、同意・返答・了解・OKなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -13,6 +23,9 @@
         "answer",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "はいのボードを掲げるビーグル"
       },
@@ -26,6 +39,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "犬",
         "ビーグル",
@@ -42,11 +58,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "221807175",
       "intent": [
         "no",
         "refuse",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "いいえのボードを掲げるビーグル"
@@ -61,6 +81,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "ビーグル",
@@ -68,7 +91,8 @@
         "否定",
         "断る",
         "ボード"
-      ]
+      ],
+      "text_ja": "いいえ"
     },
     {
       "description": {
@@ -81,6 +105,10 @@
       "id": "221807176",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "太陽マーク付きでおはようを伝えるビーグル"
@@ -115,6 +143,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ばいばいのボードを出すビーグル"
       },
@@ -147,6 +178,9 @@
       "id": "221807178",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "おつかれのボードで労うビーグル"
@@ -182,6 +216,9 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "よろしくお願いしますと掲げるビーグル"
       },
@@ -195,6 +232,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "ビーグル",
@@ -211,10 +251,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "221807180",
       "intent": [
         "greeting",
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "頭を軽く下げてぺこりとするビーグル"
@@ -229,13 +273,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "ビーグル",
         "ぺこり",
         "お辞儀",
         "挨拶"
-      ]
+      ],
+      "text_ja": "ぺこり"
     },
     {
       "description": {
@@ -250,6 +298,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "OKのボードで承諾するビーグル"
       },
@@ -263,6 +314,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "犬",
         "ビーグル",
@@ -282,6 +336,9 @@
       "id": "221807182",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "両耳をぴょんと上げて感謝するビーグル"
@@ -311,9 +368,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "221807183",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "目をぎゅっと閉じて謝るビーグル"
@@ -334,7 +395,8 @@
         "ごめん",
         "謝罪",
         "反省"
-      ]
+      ],
+      "text_ja": "ごめん"
     },
     {
       "description": {
@@ -346,6 +408,9 @@
       "id": "221807184",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "今から向かうことを知らせるビーグル"
@@ -376,6 +441,9 @@
         "tired"
       ],
       "id": "221807185",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ZZZを浮かべて眠がるビーグル"
       },
@@ -408,6 +476,9 @@
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "耳を跳ねて高評価するビーグル"
@@ -443,6 +514,9 @@
         "celebrate",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "10点満点のボードを掲げるビーグル"
       },
@@ -456,6 +530,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "犬",
         "ビーグル",
@@ -474,6 +551,10 @@
         "sadness"
       ],
       "id": "221807188",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "空腹を訴えるビーグル"
       },
@@ -504,6 +585,9 @@
         "joy"
       ],
       "id": "221807189",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "満腹を知らせるビーグル"
       },
@@ -536,6 +620,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "鳴き声だけを書いたボードのビーグル"
       },
@@ -549,6 +636,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "犬",
         "ビーグル",
@@ -566,6 +656,9 @@
         "excitement"
       ],
       "id": "221807191",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "たまらんのボードを掲げるビーグル"
       },
@@ -596,6 +689,9 @@
         "calm"
       ],
       "id": "221807192",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ゆかいのボードを掲げるビーグル"
       },
@@ -609,6 +705,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "犬",
         "ビーグル",
@@ -624,7 +723,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "221807193",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "涙を一粒こぼして悲しむビーグル"
       },
@@ -644,7 +747,8 @@
         "かなしみ",
         "悲しい",
         "涙"
-      ]
+      ],
+      "text_ja": "かなしみ"
     },
     {
       "description": {
@@ -657,6 +761,9 @@
       "intent": [
         "agree",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "なるほどと納得するビーグル"
@@ -687,7 +794,12 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "221807195",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "無言のボードを掲げるビーグル"
       },
@@ -701,13 +813,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "犬",
         "ビーグル",
         "無言",
         "シュール",
         "沈黙"
-      ]
+      ],
+      "text_ja": "(無言)"
     },
     {
       "description": {
@@ -718,6 +834,9 @@
         "tired"
       ],
       "id": "221807196",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "涙を流してつらみを訴えるビーグル"
       },
@@ -747,6 +866,9 @@
         "anger"
       ],
       "id": "221807197",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "額に怒りマークを浮かべるビーグル"
       },
@@ -780,6 +902,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "コレみてと注目を促すビーグル"
       },
@@ -810,6 +935,9 @@
         "joy"
       ],
       "id": "221807199",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "わくわくと期待するビーグル"
       },
@@ -840,6 +968,10 @@
         "joy"
       ],
       "id": "221807200",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "両耳を上げて愛情を伝えるビーグル"
       },
@@ -874,6 +1006,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ファイトと応援するビーグル"
       },
@@ -904,6 +1039,9 @@
         "fear"
       ],
       "id": "221807202",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "やべえと焦りを伝えるビーグル"
       },
@@ -938,6 +1076,9 @@
         "answer",
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "眠そうな目で寝ていたと白状するビーグル"
       },
@@ -967,9 +1108,14 @@
         "joy",
         "confusion"
       ],
+      "has_text": true,
       "id": "221807204",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "星マーク付きで照れ隠しするビーグル"
@@ -990,7 +1136,8 @@
         "てへ",
         "照れ",
         "星"
-      ]
+      ],
+      "text_ja": "てへ☆"
     },
     {
       "description": {
@@ -1001,6 +1148,9 @@
         "tired"
       ],
       "id": "221807205",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "額に縦線を入れて呆然とするビーグル"
       },
@@ -1030,6 +1180,9 @@
         "sadness"
       ],
       "id": "221807206",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "しゅんと落ち込むビーグル"
       },
@@ -1059,6 +1212,9 @@
         "sadness"
       ],
       "id": "221807207",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "両目から涙を流して泣くビーグル"
       },
@@ -1093,6 +1249,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "まかせてと引き受けるビーグル"
       },
@@ -1123,6 +1282,10 @@
         "excitement"
       ],
       "id": "221807209",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "両耳を跳ねてご機嫌なビーグル"
       },
@@ -1154,6 +1317,9 @@
         "joy"
       ],
       "id": "221807210",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "保存のボードを掲げるビーグル"
       },
@@ -1167,6 +1333,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "犬",
         "ビーグル",
@@ -1186,6 +1355,9 @@
       "id": "221807211",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "わかると共感するビーグル"
@@ -1220,6 +1392,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "それなと強く賛同するビーグル"
       },
@@ -1250,6 +1425,9 @@
         "joy"
       ],
       "id": "221807213",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "頬を染めて尊いと感極まるビーグル"
       },
@@ -1263,6 +1441,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "ビーグル",

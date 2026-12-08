@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "関西弁",
+    "summary": {
+      "ja": "食べ物・グルメモチーフを中心に、同意・応援・了解・OKなどのやり取りに使えるくだけたネット・若者風表現（関西弁）のスタンプセット（全40種）。"
+    },
+    "tone": "slang"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +19,15 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "231791078",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "ウニ軍艦の奢られ願望スタンプ"
@@ -25,13 +42,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "寿司",
         "ウニ",
         "軍艦",
         "おごり",
         "ネタ"
-      ]
+      ],
+      "text_ja": "人の金で"
     },
     {
       "description": {
@@ -44,6 +65,9 @@
       "id": "231791079",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "トロや穴子など高級ネタで奢りを頼む寿司"
@@ -58,6 +82,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "handdrawn"
+      ],
       "tags": [
         "寿司",
         "穴子",
@@ -74,7 +102,12 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "231791080",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "玉子握りのシュールなセリフ"
       },
@@ -88,12 +121,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "寿司",
         "玉子",
         "シュール",
         "ネタ"
-      ]
+      ],
+      "text_ja": "僕の顔をお食べよ。"
     },
     {
       "description": {
@@ -106,6 +143,9 @@
       "id": "231791081",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "イクラとサーモンの朝の挨拶"
@@ -120,6 +160,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "寿司",
         "イクラ",
@@ -137,9 +180,13 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "231791082",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "サーモンとイクラの夜の挨拶"
@@ -154,6 +201,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "寿司",
         "サーモン",
@@ -161,7 +211,8 @@
         "おやすみ",
         "夜",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おやすみ"
     },
     {
       "description": {
@@ -171,10 +222,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "231791083",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "マグロ赤身握りのOKスタンプ"
@@ -189,13 +244,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "寿司",
         "マグロ",
         "OK",
         "了解",
         "承諾"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -205,10 +264,14 @@
         "disgust",
         "calm"
       ],
+      "has_text": true,
       "id": "231791084",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "青く色反転したマグロ握りのNGスタンプ"
@@ -223,13 +286,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "寿司",
         "NG",
         "断る",
         "不可",
         "シュール"
-      ]
+      ],
+      "text_ja": "NG"
     },
     {
       "description": {
@@ -238,7 +305,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "231791085",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "寿司のバランで表現した草生える"
       },
@@ -252,13 +324,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "寿司",
         "バラン",
         "草生える",
         "笑い",
         "シュール"
-      ]
+      ],
+      "text_ja": "草生える"
     },
     {
       "description": {
@@ -271,6 +347,9 @@
       "id": "231791086",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "太巻きが勢いよく登場するスタンプ"
@@ -300,10 +379,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "231791087",
       "intent": [
         "ok",
         "comfort"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ネギトロ軍艦の関西弁フォロー"
@@ -318,13 +401,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "寿司",
         "ネギトロ",
         "ええんやで",
         "関西弁",
         "許す"
-      ]
+      ],
+      "text_ja": "ええんやで。"
     },
     {
       "description": {
@@ -334,9 +421,13 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "231791088",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ネギトロ軍艦の関西弁謝罪"
@@ -351,13 +442,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "寿司",
         "ネギトロ",
         "ごめんやで",
         "関西弁",
         "謝罪"
-      ]
+      ],
+      "text_ja": "ごめんやで。"
     },
     {
       "description": {
@@ -368,6 +463,9 @@
         "confusion"
       ],
       "id": "231791089",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "壁から半分だけ覗く玉子握り"
       },
@@ -381,6 +479,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "寿司",
         "玉子",
@@ -397,9 +498,13 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "231791090",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "上がりのお茶とウニ・エビの労い"
@@ -414,6 +519,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "寿司",
         "お茶",
@@ -421,7 +529,8 @@
         "エビ",
         "お疲れ様です",
         "労い"
-      ]
+      ],
+      "text_ja": "寿司"
     },
     {
       "description": {
@@ -432,6 +541,10 @@
         "calm"
       ],
       "id": "231791091",
+      "motif": [
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "醤油とわさびの小皿のひらめき"
       },
@@ -462,6 +575,10 @@
         "confusion"
       ],
       "id": "231791092",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "醤油皿に落ちた白身寿司のダジャレ"
       },
@@ -492,6 +609,10 @@
         "calm"
       ],
       "id": "231791093",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "バランの茂みに隠れる無言の寿司"
       },
@@ -505,6 +626,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "寿司",
         "バラン",
@@ -521,9 +645,15 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "231791094",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "イカとタコ握りで焼肉をねだる寿司"
@@ -545,7 +675,8 @@
         "焼肉",
         "おごり",
         "ネタ"
-      ]
+      ],
+      "text_ja": "人の金で"
     },
     {
       "description": {
@@ -556,6 +687,9 @@
         "joy"
       ],
       "id": "231791095",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "黄色い集中線の中で輝くイクラ軍艦"
       },
@@ -569,6 +703,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "寿司",
         "イクラ",
@@ -587,6 +724,9 @@
       "id": "231791096",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "鉄火巻きと3つのハテナマーク"
@@ -617,9 +757,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "231791097",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "かっぱ巻きで共感を示すスタンプ"
@@ -640,7 +784,8 @@
         "それな",
         "共感",
         "同意"
-      ]
+      ],
+      "text_ja": "それな"
     },
     {
       "description": {
@@ -650,7 +795,12 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "231791098",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "太巻きで空腹を訴えるスタンプ"
       },
@@ -670,7 +820,8 @@
         "お腹すいた",
         "ハングリー",
         "空腹"
-      ]
+      ],
+      "text_ja": "アイム"
     },
     {
       "description": {
@@ -681,6 +832,10 @@
         "joy"
       ],
       "id": "231791099",
+      "motif": [
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "イクラの粒で描いた大きなハート"
       },
@@ -710,9 +865,13 @@
         "confusion",
         "disgust"
       ],
+      "has_text": true,
       "id": "231791100",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "鉄火巻きで呆れて聞き返すスタンプ"
@@ -727,13 +886,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "寿司",
         "鉄火巻き",
         "ツッコミ",
         "困惑",
         "ネタ"
-      ]
+      ],
+      "text_ja": "ちょっと何言ってるかわからない"
     },
     {
       "description": {
@@ -742,7 +905,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "231791101",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "黒いモヤの中で落ち込むネギトロ軍艦"
       },
@@ -762,7 +929,8 @@
         "しゅん",
         "落ち込み",
         "暗い"
-      ]
+      ],
+      "text_ja": "しゅん…"
     },
     {
       "description": {
@@ -775,6 +943,10 @@
       "id": "231791102",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "穴子とウニに花丸スタンプ"
@@ -810,6 +982,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "かっぱ巻きに励ましの判子"
       },
@@ -840,6 +1015,9 @@
         "confusion"
       ],
       "id": "231791104",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "一粒のイクラに集中線が伸びる謎演出"
       },
@@ -853,6 +1031,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "寿司",
         "イクラ",
@@ -872,6 +1053,9 @@
       "id": "231791105",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "赤い集中線の中で迫るウニ軍艦"
@@ -902,9 +1086,14 @@
         "anger",
         "disgust"
       ],
+      "has_text": true,
       "id": "231791106",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "大量のバランで煽るスタンプ"
@@ -919,13 +1108,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "寿司",
         "バラン",
         "草",
         "ツッコミ",
         "ネタ"
-      ]
+      ],
+      "text_ja": "草でも食ってろ"
     },
     {
       "description": {
@@ -934,11 +1127,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "231791107",
       "intent": [
         "ok",
         "agree",
         "answer"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "イカとタコの握りでどちらでも良いと答える"
@@ -959,7 +1156,8 @@
         "タコ",
         "どっちでもいいよ",
         "返事"
-      ]
+      ],
+      "text_ja": "どっちでもいいよ。"
     },
     {
       "description": {
@@ -969,6 +1167,9 @@
         "excitement"
       ],
       "id": "231791108",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "高速で残像を残すマグロ握り"
       },
@@ -982,6 +1183,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "寿司",
         "マグロ",
@@ -998,7 +1202,11 @@
         "disgust",
         "confusion"
       ],
+      "has_text": true,
       "id": "231791109",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "醤油皿に落ちた玉子への冷めたツッコミ"
       },
@@ -1012,13 +1220,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "寿司",
         "玉子",
         "ツッコミ",
         "呆れ",
         "醤油"
-      ]
+      ],
+      "text_ja": "何言ってんだこいつ"
     },
     {
       "description": {
@@ -1028,9 +1240,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "231791110",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "サーモンとイクラで温かく出迎える寿司"
@@ -1051,7 +1267,8 @@
         "イクラ",
         "おかえりなさい",
         "出迎え"
-      ]
+      ],
+      "text_ja": "おかえりなさい"
     },
     {
       "description": {
@@ -1062,6 +1279,9 @@
         "fear"
       ],
       "id": "231791111",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "汗を浮かべて戸惑うエビ握り"
       },
@@ -1091,10 +1311,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "231791112",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "玉子・エビ・ウニで形作ったYES"
@@ -1116,7 +1340,8 @@
         "エビ",
         "ウニ",
         "承諾"
-      ]
+      ],
+      "text_ja": "YES"
     },
     {
       "description": {
@@ -1126,10 +1351,14 @@
         "calm",
         "disgust"
       ],
+      "has_text": true,
       "id": "231791113",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "穴子と太巻きで形作ったNO"
@@ -1150,7 +1379,8 @@
         "穴子",
         "太巻き",
         "断る"
-      ]
+      ],
+      "text_ja": "NO"
     },
     {
       "description": {
@@ -1160,9 +1390,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "231791114",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "特上寿司盛り合わせの感謝スタンプ"
@@ -1183,7 +1417,8 @@
         "ありがとう",
         "感謝",
         "豪華"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -1193,10 +1428,15 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "231791115",
       "intent": [
         "comfort",
         "encourage"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "キラキラ光る玉子握りの労い"
@@ -1211,13 +1451,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "寿司",
         "玉子",
         "がんばったね",
         "労い",
         "お疲れ様"
-      ]
+      ],
+      "text_ja": "今日も一日"
     },
     {
       "description": {
@@ -1227,10 +1472,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "231791116",
       "intent": [
         "celebrate",
         "encourage"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "集中線の中のイクラ軍艦で褒め称える"
@@ -1251,7 +1501,8 @@
         "えらい",
         "すごい",
         "褒める"
-      ]
+      ],
+      "text_ja": "えらい！"
     },
     {
       "description": {
@@ -1261,9 +1512,14 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "231791117",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "food",
+        "object"
       ],
       "name": {
         "ja": "4貫の握りと先延ばし宣言"
@@ -1283,7 +1539,8 @@
         "明日から本気出す",
         "先延ばし",
         "ネタ"
-      ]
+      ],
+      "text_ja": "明日から本気出す。"
     }
   ],
   "license": "CC0-1.0",

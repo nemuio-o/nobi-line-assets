@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、同意・別れ・おやすみ・あいさつなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -9,6 +20,9 @@
         "excitement"
       ],
       "id": "8231",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "きらめいて立つ"
       },
@@ -37,6 +51,9 @@
         "calm"
       ],
       "id": "8232",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "花飾りで祈る"
       },
@@ -92,6 +109,9 @@
         "calm"
       ],
       "id": "8234",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "黒い猫が立つ"
       },
@@ -148,6 +168,9 @@
         "joy"
       ],
       "id": "8236",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートに囲まれる"
       },
@@ -161,6 +184,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハート",
         "目を閉じる",
@@ -230,6 +256,10 @@
         "sadness"
       ],
       "id": "8239",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "青い雨の中で泣く"
       },
@@ -370,6 +400,9 @@
         "calm"
       ],
       "id": "8244",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "横になって眠る"
       },
@@ -383,6 +416,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "睡眠",
         "横になる",
@@ -398,6 +434,9 @@
         "excitement"
       ],
       "id": "8245",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "スプーンで食べる"
       },
@@ -454,6 +493,9 @@
         "tired"
       ],
       "id": "8247",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "青い背景で顔を伏せる"
       },
@@ -481,9 +523,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "8248",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "きらめいて感謝する"
@@ -502,7 +548,8 @@
         "Thank you",
         "星",
         "感謝"
-      ]
+      ],
+      "text_ja": "Thank you"
     },
     {
       "description": {
@@ -512,6 +559,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "8249",
       "intent": [
         "ok"
@@ -533,7 +581,8 @@
         "OK",
         "親指",
         "返事"
-      ]
+      ],
+      "text_ja": "OK!"
     },
     {
       "description": {
@@ -544,6 +593,11 @@
         "joy"
       ],
       "id": "8250",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "猫を抱いて喜ぶ"
       },
@@ -557,6 +611,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "黒猫",
         "抱きしめる",
@@ -683,6 +740,10 @@
         "excitement"
       ],
       "id": "8255",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "鍋を持つ料理人"
       },
@@ -711,6 +772,10 @@
         "joy"
       ],
       "id": "8256",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "湯につかる"
       },
@@ -767,6 +832,9 @@
         "excitement"
       ],
       "id": "8258",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "鍋をかき混ぜる"
       },
@@ -780,6 +848,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "料理",
         "鍋",
@@ -795,6 +866,10 @@
         "calm"
       ],
       "id": "8259",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "敷物でくつろぐ二人"
       },
@@ -822,6 +897,9 @@
         "calm"
       ],
       "id": "8260",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "黒猫が正面を向く"
       },
@@ -850,6 +928,9 @@
         "calm"
       ],
       "id": "8261",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ヘッドホンで聴く"
       },
@@ -891,6 +972,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "枕",
         "睡眠",
@@ -905,9 +989,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "8263",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "YESを掲げる"
@@ -922,11 +1010,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "YES",
         "旗",
         "花"
-      ]
+      ],
+      "text_ja": "YES"
     },
     {
       "description": {
@@ -936,6 +1028,7 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "8264",
       "intent": [
         "no"
@@ -957,7 +1050,8 @@
         "NO",
         "旗",
         "縦線"
-      ]
+      ],
+      "text_ja": "NO"
     },
     {
       "description": {
@@ -967,7 +1061,11 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "8265",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "メールを送る"
       },
@@ -985,7 +1083,8 @@
         "メール",
         "封筒",
         "ハート"
-      ]
+      ],
+      "text_ja": "Mail"
     },
     {
       "description": {
@@ -996,6 +1095,9 @@
         "excitement"
       ],
       "id": "8266",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "電話をかける"
       },
@@ -1024,6 +1126,9 @@
         "surprise"
       ],
       "id": "8267",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "太陽の形になる"
       },
@@ -1052,6 +1157,10 @@
         "joy"
       ],
       "id": "8268",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "葉の傘に入る"
       },
@@ -1079,9 +1188,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "8269",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "HELLOと手を振る"
@@ -1100,7 +1213,8 @@
         "HELLO",
         "手を振る",
         "ハート"
-      ]
+      ],
+      "text_ja": "HELLO"
     },
     {
       "description": {
@@ -1110,9 +1224,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "8270",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "BYEと手を振る"
@@ -1131,7 +1249,8 @@
         "BYE",
         "手を振る",
         "ハート"
-      ]
+      ],
+      "text_ja": "BYE"
     }
   ],
   "license": "CC0-1.0",

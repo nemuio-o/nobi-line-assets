@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、お祝い・同意・別れ・おやすみなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -12,6 +22,9 @@
       "intent": [
         "celebrate",
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "親指を立ててナイスラン！と褒めるランナー"
@@ -44,6 +57,9 @@
       "id": "898363914",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "全力疾走して今向かってます！と伝えるランナー"
@@ -91,6 +107,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ランニング",
         "OK",
@@ -207,6 +226,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "両手を上げてマジで？と驚くランナー"
       },
@@ -272,6 +294,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "朝日を浴びて伸びをしおはようと挨拶するランナー"
       },
@@ -305,6 +330,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "サングラスのまま布団でおやすみと眠るランナー"
       },
@@ -334,6 +362,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "898363923",
       "intent": [
         "ok",
@@ -352,13 +381,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ランニング",
         "了解",
         "敬礼",
         "承知",
         "返事"
-      ]
+      ],
+      "text_ja": "了解！"
     },
     {
       "description": {
@@ -368,6 +401,7 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "898363924",
       "intent": [
         "greeting",
@@ -386,13 +420,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ランニング",
         "よろしく",
         "お辞儀",
         "挨拶",
         "礼儀"
-      ]
+      ],
+      "text_ja": "よろしく！"
     },
     {
       "description": {
@@ -404,6 +442,9 @@
       "id": "898363925",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "音符を浮かべてグッジョグ！と走るランナー"
@@ -435,6 +476,10 @@
         "excitement"
       ],
       "id": "898363926",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "スマホを掲げてエントリー完了！とガッツポーズするランナー"
       },
@@ -468,6 +513,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "スマホを見ながら当選！と大喜びするランナー"
       },
@@ -481,6 +529,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ランニング",
         "マラソン",
@@ -497,6 +548,9 @@
         "sadness"
       ],
       "id": "898363928",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "落選画面の前で落ちました…と泣き崩れるランナー"
       },
@@ -526,6 +580,9 @@
         "tired"
       ],
       "id": "898363929",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "炎天下でバテて暑すぎる…と倒れるランナー"
       },
@@ -556,6 +613,9 @@
         "tired"
       ],
       "id": "898363930",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "寒さに歯を鳴らしてガクブル震えるランナー"
       },
@@ -585,6 +645,9 @@
         "sadness"
       ],
       "id": "898363931",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "どしゃ降りの中で雨かぁ…と空を見上げるランナー"
       },
@@ -647,6 +710,9 @@
         "joy"
       ],
       "id": "898363933",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "エイドでバナナを食べて休憩中なランナー"
       },
@@ -707,6 +773,9 @@
         "calm"
       ],
       "id": "898363935",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "ビールジョッキを傾け給水中とぷはーするランナー"
       },
@@ -739,6 +808,9 @@
       "id": "898363936",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "紙吹雪の中で両手を上げおめでとう！と祝うランナー"
@@ -819,6 +891,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ランニング",
         "マラソン",
@@ -899,9 +974,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "898363941",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ゴールテープを切って完走!!と喜ぶランナー"
@@ -922,7 +1001,8 @@
         "完走",
         "ゴール",
         "紙吹雪"
-      ]
+      ],
+      "text_ja": "FINISH"
     },
     {
       "description": {
@@ -935,6 +1015,9 @@
       "id": "898363942",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ランニングウォッチを掲げてPB更新!!と感涙するランナー"
@@ -996,6 +1079,9 @@
         "tired"
       ],
       "id": "898363944",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "布団から出られずDNS…と欠場するランナー"
       },
@@ -1028,6 +1114,9 @@
       "id": "898363945",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "時計をピッと押して走ってきます！と出発するランナー"
@@ -1139,6 +1228,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ランニング",
         "お疲れ様",
@@ -1215,6 +1307,9 @@
         "tired"
       ],
       "id": "898363951",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "涙の海に突っ伏して撃沈！と泣くランナー"
       },

@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、同意・あいさつ・了解・OKなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -7,6 +17,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "232688790",
       "name": {
         "ja": "黒丸に赤文字のゆきPTAロゴ"
@@ -21,13 +32,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "PTA",
         "ゆき",
         "ロゴ",
         "委員",
         "黒丸"
-      ]
+      ],
+      "text_ja": "ゆき"
     },
     {
       "description": {
@@ -37,9 +52,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "232688791",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "パンを持ってうんうんわかる×2と共感するPTAシルエット"
@@ -60,7 +80,8 @@
         "わかる",
         "共感",
         "シルエット"
-      ]
+      ],
+      "text_ja": "PTA"
     },
     {
       "description": {
@@ -74,6 +95,10 @@
       "intent": [
         "answer",
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "手を振ってそんなことないですよと謙遜するPTAシルエット"
@@ -107,6 +132,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "団子を食べながら少々お待ち下さいませと言うPTAシルエット"
       },
@@ -120,6 +148,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "PTA",
         "ゆき",
@@ -136,7 +167,11 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "232688794",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "顎に手を当てゆき的には〜と思案するPTAシルエット"
       },
@@ -156,7 +191,8 @@
         "ゆき的には",
         "意見",
         "会議"
-      ]
+      ],
+      "text_ja": "ゆき的には〜"
     },
     {
       "description": {
@@ -203,6 +239,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "座って腕を掲げThank youと感謝するPTAシルエット"
       },
@@ -232,9 +271,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "232688797",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "座って伸びをしながらおはようございますのPTAシルエット"
@@ -249,13 +292,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "PTA",
         "ゆき",
         "おはようございます",
         "朝の挨拶",
         "シルエット"
-      ]
+      ],
+      "text_ja": "おはようございます"
     },
     {
       "description": {
@@ -264,9 +311,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "232688798",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "手を挙げてこんにちわと挨拶するPTAシルエット"
@@ -287,7 +338,8 @@
         "こんにちわ",
         "挨拶",
         "シルエット"
-      ]
+      ],
+      "text_ja": "こんにちわ"
     },
     {
       "description": {
@@ -297,9 +349,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "232688799",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "手を挙げてこんばんわと挨拶するPTAシルエット"
@@ -320,7 +376,8 @@
         "こんばんわ",
         "夜の挨拶",
         "シルエット"
-      ]
+      ],
+      "text_ja": "こんばんわ"
     },
     {
       "description": {
@@ -330,10 +387,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "232688800",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "片足立ちポーズでよろしくお願い致しますのPTAシルエット"
@@ -348,13 +409,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "PTA",
         "ゆき",
         "よろしくお願い致します",
         "ポーズ",
         "敬語"
-      ]
+      ],
+      "text_ja": "よろしくお願い致します"
     },
     {
       "description": {
@@ -364,9 +429,13 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "232688801",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "軽やかにポーズを決めるおつかれさまですのPTAシルエット"
@@ -387,7 +456,8 @@
         "おつかれさまです",
         "労い",
         "ポーズ"
-      ]
+      ],
+      "text_ja": "おつかれさまです"
     },
     {
       "description": {
@@ -397,9 +467,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "232688802",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "軽快に舞いながらありがとうございますのPTAシルエット"
@@ -414,13 +488,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "PTA",
         "ゆき",
         "ありがとうございます",
         "感謝",
         "ポーズ"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -429,10 +507,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "232688803",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "全身ポーズでOKと表すPTAシルエット"
@@ -453,7 +535,8 @@
         "OK",
         "了解",
         "シルエット"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -466,6 +549,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "軽快ポーズでりょと返すPTAシルエット"
@@ -496,9 +582,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "232688805",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "開脚ジャンプしてふぁいとと応援するPTAシルエット"
@@ -519,7 +610,8 @@
         "ふぁいと",
         "応援",
         "ジャンプ"
-      ]
+      ],
+      "text_ja": "ふぁいと"
     },
     {
       "description": {
@@ -529,10 +621,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "232688806",
       "intent": [
         "celebrate",
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "開脚ジャンプしてGood jobと称えるPTAシルエット"
@@ -553,7 +649,8 @@
         "Good job",
         "称賛",
         "ジャンプ"
-      ]
+      ],
+      "text_ja": "Good job"
     },
     {
       "description": {
@@ -566,6 +663,9 @@
       "id": "232688807",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "目を光らせてオヤスミナサイと告げるPTAシルエット"
@@ -580,6 +680,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "PTA",
         "ゆき",
@@ -599,6 +702,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "目を光らせて了解ですと請け負うPTAシルエット"
@@ -658,6 +764,7 @@
         "joy",
         "confusion"
       ],
+      "has_text": true,
       "id": "232688810",
       "name": {
         "ja": "頭をかいていや〜エヘヘヘ〜と照れるPTAシルエット"
@@ -678,7 +785,8 @@
         "エヘヘヘ",
         "照れ笑い",
         "シルエット"
-      ]
+      ],
+      "text_ja": "いや〜"
     },
     {
       "description": {
@@ -688,10 +796,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "232688811",
       "intent": [
         "greeting",
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "頭を下げてペコとお辞儀するPTAシルエット"
@@ -706,13 +818,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "PTA",
         "ゆき",
         "ペコ",
         "お辞儀",
         "挨拶"
-      ]
+      ],
+      "text_ja": "ペコ"
     },
     {
       "description": {
@@ -755,6 +871,7 @@
         "anger",
         "disgust"
       ],
+      "has_text": true,
       "id": "232688813",
       "name": {
         "ja": "小さく息を吐いてチッと舌打ちするPTAシルエット"
@@ -775,7 +892,8 @@
         "チッ",
         "舌打ち",
         "不機嫌"
-      ]
+      ],
+      "text_ja": "チッ"
     },
     {
       "description": {
@@ -820,6 +938,9 @@
       "id": "232688815",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "左右にハテナを浮かべて首をかしげるPTAシルエット"
@@ -881,9 +1002,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "232688817",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "フムフムと納得しながら聞くPTAシルエット"
@@ -904,7 +1029,8 @@
         "フムフム",
         "相槌",
         "傾聴"
-      ]
+      ],
+      "text_ja": "フム"
     },
     {
       "description": {
@@ -918,6 +1044,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "敬礼して了かいと力強く答えるPTAシルエット"
@@ -952,6 +1081,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "顔を上げて？エッと驚くPTAシルエット"
       },
@@ -982,6 +1114,9 @@
         "calm"
       ],
       "id": "232688820",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ふ〜と一息ついてため息を漏らすPTAシルエット"
       },
@@ -1015,6 +1150,9 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "直立してよろしくお願いしますと挨拶するPTAシルエット"
       },
@@ -1028,6 +1166,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "PTA",
         "ゆき",
@@ -1048,6 +1189,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "直立してありがとうございましたと感謝するPTAシルエット"
       },
@@ -1061,6 +1205,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "PTA",
         "ゆき",
@@ -1077,9 +1224,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "232688823",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ふぁいとの黄色い旗を掲げるPTAシルエット"
@@ -1100,7 +1251,8 @@
         "ふぁいと",
         "旗",
         "応援"
-      ]
+      ],
+      "text_ja": "ふぁいと"
     },
     {
       "description": {
@@ -1110,6 +1262,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "232688824",
       "intent": [
         "encourage"
@@ -1133,7 +1286,8 @@
         "ガンバ",
         "旗",
         "応援"
-      ]
+      ],
+      "text_ja": "ガンバ"
     },
     {
       "description": {
@@ -1143,6 +1297,7 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "232688825",
       "intent": [
         "comfort"
@@ -1160,13 +1315,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "PTA",
         "ゆき",
         "オツ",
         "お疲れ様",
         "旗"
-      ]
+      ],
+      "text_ja": "オツ"
     },
     {
       "description": {
@@ -1176,9 +1335,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "232688826",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "チッスの黄色い旗を掲げるPTAシルエット"
@@ -1199,7 +1362,8 @@
         "チッス",
         "挨拶",
         "旗"
-      ]
+      ],
+      "text_ja": "チッス"
     },
     {
       "description": {
@@ -1208,6 +1372,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "232688827",
       "intent": [
         "ok",
@@ -1232,7 +1397,8 @@
         "了かい",
         "了解",
         "旗"
-      ]
+      ],
+      "text_ja": "了かい"
     },
     {
       "description": {
@@ -1242,10 +1408,14 @@
         "calm",
         "anger"
       ],
+      "has_text": true,
       "id": "232688828",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "NOの黄色い旗を掲げるPTAシルエット"
@@ -1266,7 +1436,8 @@
         "NO",
         "拒否",
         "旗"
-      ]
+      ],
+      "text_ja": "NO"
     },
     {
       "description": {
@@ -1276,6 +1447,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "232688829",
       "intent": [
         "ok",
@@ -1300,7 +1472,8 @@
         "OK",
         "了解",
         "旗"
-      ]
+      ],
+      "text_ja": "OK"
     }
   ],
   "license": "CC0-1.0",

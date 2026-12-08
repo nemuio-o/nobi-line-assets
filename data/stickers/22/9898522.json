@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "partner"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、お祝い・慰め・気遣い・了解・OKなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -7,10 +18,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "259081422",
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "はーい！と元気よく答えるボブヘアの女の子"
@@ -31,7 +46,8 @@
         "はーい",
         "返事",
         "笑顔"
-      ]
+      ],
+      "text_ja": "みちる"
     },
     {
       "description": {
@@ -44,6 +60,9 @@
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "両手を広げてもちろん！と請け合う女の子"
@@ -73,9 +92,13 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "259081424",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "頬に手を当ててやっぱり！？と聞く女の子"
@@ -96,7 +119,8 @@
         "やっぱり",
         "驚き",
         "確認"
-      ]
+      ],
+      "text_ja": "やっぱり！？"
     },
     {
       "description": {
@@ -106,9 +130,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "259081425",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "満面の笑みでやったぁ♪と喜ぶ女の子"
@@ -129,7 +158,8 @@
         "やったぁ",
         "喜び",
         "音符"
-      ]
+      ],
+      "text_ja": "やったぁ♪"
     },
     {
       "description": {
@@ -140,6 +170,9 @@
         "excitement"
       ],
       "id": "259081426",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "飛び跳ねてわーい♪と喜ぶ女の子"
       },
@@ -169,6 +202,9 @@
         "joy"
       ],
       "id": "259081427",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "腰に手を当ててえっへん！と得意げな女の子"
       },
@@ -203,6 +239,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "敬礼してラジャ！！と答える女の子"
       },
@@ -235,6 +274,10 @@
       "id": "259081429",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "両手を挙げてがんばる！！と張り切る女の子"
@@ -269,6 +312,9 @@
         "answer",
         "ok"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "急いで駆け出しいそぎます！！と言う女の子"
       },
@@ -298,10 +344,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "259081431",
       "intent": [
         "greeting",
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "頭を下げてぺこりとお辞儀する女の子"
@@ -316,13 +366,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "みちる",
         "ボブヘア",
         "ぺこり",
         "お辞儀",
         "挨拶"
-      ]
+      ],
+      "text_ja": "ぺこり"
     },
     {
       "description": {
@@ -335,6 +389,9 @@
       "id": "259081432",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "手を振ってまたねと別れを告げる女の子"
@@ -370,6 +427,9 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "お辞儀してお疲れ様と労う女の子"
       },
@@ -383,6 +443,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "みちる",
         "ボブヘア",
@@ -399,9 +462,13 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "259081434",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "頬に手を当て検討します！と考える女の子"
@@ -416,13 +483,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "みちる",
         "ボブヘア",
         "検討します",
         "考え中",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "検討します！"
     },
     {
       "description": {
@@ -437,6 +508,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "笑顔でかしこまりましたと受ける女の子"
       },
@@ -450,6 +524,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "みちる",
         "ボブヘア",
@@ -471,6 +548,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "敬礼して承知しましたと答える女の子"
       },
@@ -484,6 +564,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "みちる",
         "ボブヘア",
@@ -505,6 +588,9 @@
         "greeting",
         "comfort"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "手を揃えてお疲れ様ですと挨拶する女の子"
       },
@@ -518,6 +604,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "みちる",
         "ボブヘア",
@@ -537,6 +626,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "片手を上げて報告ですと伝える女の子"
       },
@@ -550,6 +642,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "みちる",
         "ボブヘア",
@@ -569,6 +664,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "両手を上げて返事くださいと求める女の子"
       },
@@ -582,6 +680,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "みちる",
         "ボブヘア",
@@ -598,9 +699,13 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "259081440",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "夜分に申し訳ございませんとお詫びする女の子"
@@ -615,13 +720,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "みちる",
         "ボブヘア",
         "夜分に申し訳ございません",
         "謝罪",
         "お辞儀"
-      ]
+      ],
+      "text_ja": "夜分に申し訳ございません"
     },
     {
       "description": {
@@ -631,6 +740,9 @@
         "tired"
       ],
       "id": "259081441",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "汗をかいて早く帰りたーい！とぐったりする女の子"
       },
@@ -661,6 +773,9 @@
         "calm"
       ],
       "id": "259081442",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "汗を拭いてやっとおわった…と安堵する女の子"
       },
@@ -690,6 +805,9 @@
         "tired"
       ],
       "id": "259081443",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "床に倒れ込んで疲れた…と言う女の子"
       },
@@ -719,6 +837,9 @@
         "anger"
       ],
       "id": "259081444",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "腕組みして怒りマークを出す女の子"
       },
@@ -749,6 +870,10 @@
         "surprise"
       ],
       "id": "259081445",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "顔に縦線を引いてショックを受ける女の子"
       },
@@ -782,6 +907,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "えっ！？と困惑して驚く女の子"
       },
@@ -814,6 +942,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "腕組みしてん？？と首を傾げる女の子"
       },
@@ -842,7 +973,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "259081448",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "涙を流して残念と落ち込む女の子"
       },
@@ -862,7 +997,8 @@
         "残念",
         "涙",
         "しょんぼり"
-      ]
+      ],
+      "text_ja": "残念"
     },
     {
       "description": {
@@ -876,6 +1012,9 @@
       "intent": [
         "question",
         "comfort"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "不安そうな顔で大丈夫？と気遣う女の子"
@@ -910,6 +1049,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "両手を頬に当てて心配だよと案じる女の子"
       },
@@ -939,9 +1081,14 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "259081451",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "ハートを抱えてお大事にねと気遣う女の子"
@@ -956,13 +1103,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "みちる",
         "ボブヘア",
         "お大事にね",
         "ハート",
         "お見舞い"
-      ]
+      ],
+      "text_ja": "お大事にね"
     },
     {
       "description": {
@@ -975,6 +1126,10 @@
       "intent": [
         "encourage",
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "星を散らして元気だしてねと励ます女の子"
@@ -1005,7 +1160,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "259081453",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "投げキッスでチュッとハートを飛ばす女の子"
       },
@@ -1025,7 +1185,8 @@
         "チュッ",
         "投げキッス",
         "ハート"
-      ]
+      ],
+      "text_ja": "チュッ"
     },
     {
       "description": {
@@ -1036,6 +1197,11 @@
         "joy"
       ],
       "id": "259081454",
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "ピンクのハートを掲げて愛してると伝える女の子"
       },
@@ -1049,6 +1215,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "みちる",
         "ボブヘア",
@@ -1065,7 +1234,11 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "259081455",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ピンクの壁からチラッと覗く女の子"
       },
@@ -1079,13 +1252,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "みちる",
         "ボブヘア",
         "チラッ",
         "覗き見",
         "様子見"
-      ]
+      ],
+      "text_ja": "みちる"
     },
     {
       "description": {
@@ -1098,6 +1275,9 @@
       "intent": [
         "celebrate",
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "笑顔でパチパチと拍手する女の子"
@@ -1132,6 +1312,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "星に囲まれておめでとうと祝う女の子"
       },
@@ -1165,6 +1349,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "クラッカーでお誕生日おめでとうと祝う女の子"
       },
@@ -1194,9 +1382,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "259081459",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "ろうそく付きケーキとHAPPY BIRTHDAYの女の子"
@@ -1217,7 +1411,8 @@
         "HAPPY BIRTHDAY",
         "ケーキ",
         "誕生日"
-      ]
+      ],
+      "text_ja": "HAPPY BIRTHDAY"
     },
     {
       "description": {
@@ -1230,6 +1425,10 @@
       "intent": [
         "greeting",
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "羽子板の墨をつけてあけましておめでとうと言う女の子"
@@ -1259,7 +1458,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "259081461",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "涙の水たまりができるほど泣く女の子"
       },
@@ -1279,7 +1482,8 @@
         "涙",
         "号泣",
         "悲しい"
-      ]
+      ],
+      "text_ja": "涙"
     }
   ],
   "license": "CC0-1.0",

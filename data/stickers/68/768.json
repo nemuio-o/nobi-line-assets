@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、否定・NG・断り・お礼などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -37,6 +48,9 @@
         "excitement"
       ],
       "id": "9744",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "旗を掲げて喜ぶ"
       },
@@ -147,9 +161,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "9748",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ありがとうを伝える"
@@ -168,7 +186,8 @@
         "Thank you!",
         "贈り物",
         "リボン"
-      ]
+      ],
+      "text_ja": "Thank you!"
     },
     {
       "description": {
@@ -317,6 +336,9 @@
         "joy"
       ],
       "id": "9754",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ひらめく"
       },
@@ -483,6 +505,10 @@
         "excitement"
       ],
       "id": "9760",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "花を持って踊る"
       },
@@ -539,6 +565,9 @@
         "joy"
       ],
       "id": "9762",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートを添えて寄り添う"
       },
@@ -635,6 +664,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "旗",
         "歩く",
@@ -649,6 +681,9 @@
         "joy"
       ],
       "id": "9766",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "食べ物を抱える"
       },
@@ -677,6 +712,9 @@
         "joy"
       ],
       "id": "9767",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートを抱えて喜ぶ"
       },
@@ -788,6 +826,9 @@
         "joy"
       ],
       "id": "9771",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "車で走る"
       },
@@ -843,6 +884,9 @@
         "calm"
       ],
       "id": "9773",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "食べ物の下で休む"
       },
@@ -897,6 +941,7 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "9775",
       "intent": [
         "no",
@@ -919,7 +964,8 @@
         "NO--!",
         "腕を交差",
         "拒否"
-      ]
+      ],
+      "text_ja": "NO--!"
     },
     {
       "description": {
@@ -929,6 +975,9 @@
         "joy"
       ],
       "id": "9776",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "太陽になって笑う"
       },
@@ -957,6 +1006,10 @@
         "calm"
       ],
       "id": "9777",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "傘で雨をしのぐ"
       },
@@ -1069,6 +1122,10 @@
         "tired"
       ],
       "id": "9781",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "うずくまる"
       },

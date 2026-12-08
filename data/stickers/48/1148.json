@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、応援・お願い・同意などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +21,9 @@
       "id": "19551",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "様子をたずねる列車"
@@ -39,6 +53,9 @@
         "confusion"
       ],
       "id": "19552",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "困り顔で揺れる列車"
       },
@@ -70,6 +87,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "目を回して混乱する"
       },
@@ -98,6 +118,10 @@
         "fear"
       ],
       "id": "19554",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "突然の異変に驚く"
       },
@@ -126,6 +150,9 @@
         "fear"
       ],
       "id": "19555",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "横倒しで慌てる"
       },
@@ -154,6 +181,10 @@
         "calm"
       ],
       "id": "19556",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "星空で眠る列車"
       },
@@ -182,6 +213,9 @@
         "tired"
       ],
       "id": "19557",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "しょんぼりうつむく"
       },
@@ -212,6 +246,9 @@
       "id": "19558",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ひらめきを得る"
@@ -244,6 +281,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "元気に声を上げる"
       },
@@ -257,6 +297,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "列車",
         "笑顔",
@@ -274,6 +317,9 @@
       "id": "19560",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "汗をかいて問いかける"
@@ -306,6 +352,9 @@
       "intent": [
         "no"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "困ったように首を振る"
       },
@@ -334,6 +383,9 @@
         "excitement"
       ],
       "id": "19562",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "強がって身構える"
       },
@@ -362,6 +414,9 @@
         "excitement"
       ],
       "id": "19563",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "声を張り上げる"
       },
@@ -390,6 +445,9 @@
         "surprise"
       ],
       "id": "19564",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "鼻を赤くして痛がる"
       },
@@ -419,6 +477,10 @@
       "id": "19565",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "雨の中で謝る"
@@ -451,6 +513,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "勢いよく出発する"
       },
@@ -481,6 +546,10 @@
       "id": "19567",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "仲良く並ぶ列車"
@@ -523,6 +592,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "丸顔",
         "無表情",
@@ -538,6 +610,9 @@
         "joy"
       ],
       "id": "19569",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "頬を染めて寄り添う"
       },
@@ -551,6 +626,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハート",
         "照れ",
@@ -568,6 +646,9 @@
       "id": "19570",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "負けずに踏ん張る"
@@ -598,6 +679,10 @@
       "id": "19571",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "text_only",
+        "object"
       ],
       "name": {
         "ja": "怒って道をあけさせる"
@@ -655,6 +740,9 @@
         "sadness"
       ],
       "id": "19573",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "並んでため息をつく"
       },
@@ -772,6 +860,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "賛成旗を掲げて走る"
       },
@@ -802,6 +893,9 @@
       "intent": [
         "refuse",
         "no"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "反対旗を掲げる"
@@ -834,6 +928,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "背を向けて立ち去る"
       },
@@ -864,6 +961,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "二人で方向を示す"
       },
@@ -892,6 +992,10 @@
         "excitement"
       ],
       "id": "19581",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "料理の腕をふるう"
       },
@@ -922,6 +1026,9 @@
       "id": "19582",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "両手を広げて急かす"
@@ -955,6 +1062,9 @@
         "agree",
         "encourage"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "親指を立てて認める"
       },
@@ -986,6 +1096,9 @@
         "agree",
         "answer"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "任せてと胸を張る列車"
       },
@@ -999,6 +1112,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "列車",
         "任せる",
@@ -1015,6 +1131,9 @@
       "id": "19585",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "指名して仕事を頼む"
@@ -1044,6 +1163,9 @@
         "calm"
       ],
       "id": "19586",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "背中を向けて黙る"
       },
@@ -1075,6 +1197,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "帽子を掲げてほめる"
       },
@@ -1103,6 +1228,9 @@
         "excitement"
       ],
       "id": "19588",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "怒りを燃え上がらせる"
       },
@@ -1134,6 +1262,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "お茶でひと息つく"
       },
@@ -1164,6 +1296,10 @@
       "intent": [
         "comfort",
         "encourage"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "ゆっくり休むよう勧める"

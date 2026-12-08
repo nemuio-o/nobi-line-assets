@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、同意・返答・お祝いなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +21,10 @@
       "id": "245903214",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "こんにちは"
@@ -25,6 +39,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "文鳥",
         "こんにちは",
@@ -45,6 +62,9 @@
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "おつかれさまです"
@@ -77,6 +97,9 @@
       "id": "245903216",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "いいね！"
@@ -112,6 +135,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "OKです"
       },
@@ -144,6 +170,10 @@
       "id": "245903218",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "スバラシイ！"
@@ -178,6 +208,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ありがとうございます"
       },
@@ -191,6 +225,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "文鳥",
         "ありがとうございます",
@@ -207,9 +245,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "245903220",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "感謝"
@@ -224,13 +266,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "文鳥",
         "感謝",
         "ピンク枠",
         "白文鳥",
         "お礼"
-      ]
+      ],
+      "text_ja": "感謝"
     },
     {
       "description": {
@@ -240,7 +286,12 @@
         "love",
         "joy"
       ],
+      "has_text": false,
       "id": "245903221",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハートいっぱい"
       },
@@ -254,6 +305,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "文鳥",
         "ハート",
@@ -270,7 +324,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": false,
       "id": "245903222",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "キラキラ"
       },
@@ -284,6 +342,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "文鳥",
         "キラキラ",
@@ -301,6 +362,10 @@
         "joy"
       ],
       "id": "245903223",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "わくわく"
       },
@@ -329,7 +394,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": false,
       "id": "245903224",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ご機嫌さえずり"
       },
@@ -364,6 +434,9 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "よろしくです"
       },
@@ -397,6 +470,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おねがいします"
       },
@@ -410,6 +486,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "文鳥",
         "おねがいします",
@@ -431,6 +510,9 @@
         "thanks",
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "こちらこそ"
       },
@@ -444,6 +526,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "文鳥",
         "こちらこそ",
@@ -464,6 +549,9 @@
       "intent": [
         "answer",
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "がんばります"
@@ -499,6 +587,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "了解しました"
       },
@@ -512,6 +603,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "文鳥",
         "了解しました",
@@ -533,6 +627,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "了解です"
       },
@@ -546,6 +644,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "文鳥",
         "了解です",
@@ -565,6 +666,9 @@
       "id": "245903231",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "おだいじに…"
@@ -595,6 +699,9 @@
         "sadness"
       ],
       "id": "245903232",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "残念…"
       },
@@ -624,7 +731,11 @@
         "sadness",
         "tired"
       ],
+      "has_text": false,
       "id": "245903233",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "どんよりオーラ"
       },
@@ -653,7 +764,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": false,
       "id": "245903234",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "背中向けて落ち込み"
       },
@@ -683,7 +798,11 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "245903235",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "……。"
       },
@@ -703,7 +822,8 @@
         "吹き出し",
         "ぽつん",
         "白文鳥"
-      ]
+      ],
+      "text_ja": "……。"
     },
     {
       "description": {
@@ -714,6 +834,9 @@
         "calm"
       ],
       "id": "245903236",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "考えている"
       },
@@ -746,6 +869,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "？"
       },
@@ -775,6 +901,9 @@
         "surprise"
       ],
       "id": "245903238",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "！"
       },
@@ -804,7 +933,11 @@
         "excitement",
         "surprise"
       ],
+      "has_text": false,
       "id": "245903239",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ピッ"
       },
@@ -835,6 +968,9 @@
         "confusion"
       ],
       "id": "245903240",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "マジか…"
       },
@@ -848,6 +984,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "文鳥",
         "マジか",
@@ -868,6 +1007,9 @@
       "intent": [
         "encourage",
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "何とかなる"
@@ -899,6 +1041,9 @@
         "calm"
       ],
       "id": "245903242",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ちらっ"
       },
@@ -932,6 +1077,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "今行きます"
       },
@@ -960,7 +1109,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": false,
       "id": "245903244",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "羽づくろい"
       },
@@ -991,6 +1144,9 @@
         "joy"
       ],
       "id": "245903245",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "スサー"
       },
@@ -1020,9 +1176,13 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "245903246",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "おもち寝"
@@ -1037,13 +1197,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "文鳥",
         "睡眠",
         "Zzz",
         "もふもふ",
         "文字なし"
-      ]
+      ],
+      "text_ja": "Zzz"
     },
     {
       "description": {
@@ -1052,7 +1216,11 @@
       "emotion": [
         "anger"
       ],
+      "has_text": false,
       "id": "245903247",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "キャルル怒り"
       },
@@ -1082,7 +1250,11 @@
         "anger",
         "surprise"
       ],
+      "has_text": false,
       "id": "245903248",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "激おこさえずり"
       },
@@ -1112,6 +1284,9 @@
         "surprise"
       ],
       "id": "245903249",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "目からウロコ"
       },
@@ -1144,6 +1319,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "石の上にも三年"
       },
@@ -1173,9 +1351,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "245903251",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "Happy birthday"
@@ -1190,13 +1373,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "文鳥",
         "誕生日",
         "蝶ネクタイ",
         "ハート",
         "お祝い"
-      ]
+      ],
+      "text_ja": "Happy birthday"
     },
     {
       "description": {
@@ -1209,6 +1396,10 @@
       "id": "245903252",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "Congratulations!"
@@ -1223,6 +1414,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "文鳥",
         "おめでとう",
@@ -1239,7 +1433,12 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "245903253",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "いちご大福"
       },
@@ -1259,7 +1458,8 @@
         "スイーツ",
         "おやつ",
         "文鳥風"
-      ]
+      ],
+      "text_ja": "いちご大福"
     }
   ],
   "license": "CC0-1.0",

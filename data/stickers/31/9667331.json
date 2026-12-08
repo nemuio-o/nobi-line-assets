@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、お願い・質問・同意などのやり取りに使えるユーモア・ノリの良い表現のスタンプセット（全40種）。"
+    },
+    "tone": "playful"
+  },
   "items": [
     {
       "description": {
@@ -25,6 +36,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "図形キャラ",
         "会議",
@@ -59,6 +73,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "図形キャラ",
         "会議",
@@ -75,9 +92,13 @@
         "confusion",
         "disgust"
       ],
+      "has_text": true,
       "id": "251885104",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "スマホを見る図形キャラ「それはいかがなものかと」"
@@ -92,13 +113,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "図形キャラ",
         "会議",
         "異議",
         "スマホ",
         "ツッコミ"
-      ]
+      ],
+      "text_ja": "それはいかがなものかと"
     },
     {
       "description": {
@@ -108,6 +133,7 @@
         "tired",
         "disgust"
       ],
+      "has_text": true,
       "id": "251885105",
       "intent": [
         "answer"
@@ -131,7 +157,8 @@
         "聞き流し",
         "はいはい",
         "皮肉"
-      ]
+      ],
+      "text_ja": "はいはい はいはい。"
     },
     {
       "description": {
@@ -141,6 +168,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "251885106",
       "intent": [
         "agree"
@@ -164,7 +192,8 @@
         "称賛",
         "笑顔",
         "共感"
-      ]
+      ],
+      "text_ja": "今いいこと言った！"
     },
     {
       "description": {
@@ -174,6 +203,7 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "251885107",
       "intent": [
         "question"
@@ -191,13 +221,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "図形キャラ",
         "会議",
         "結論",
         "質問",
         "ツッコミ"
-      ]
+      ],
+      "text_ja": "え？結論は？"
     },
     {
       "description": {
@@ -207,6 +241,7 @@
         "surprise",
         "fear"
       ],
+      "has_text": true,
       "id": "251885108",
       "name": {
         "ja": "顔をしかめる図形キャラ「あー言っちゃった」"
@@ -227,7 +262,8 @@
         "失言",
         "ヒヤリ",
         "困り顔"
-      ]
+      ],
+      "text_ja": "あー言っちゃった"
     },
     {
       "description": {
@@ -237,6 +273,7 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "251885109",
       "name": {
         "ja": "うつむいて呆れる図形キャラ「まじかー・・・・」"
@@ -257,7 +294,8 @@
         "呆れ",
         "まじか",
         "ため息"
-      ]
+      ],
+      "text_ja": "まじかー・・・・"
     },
     {
       "description": {
@@ -267,6 +305,7 @@
         "excitement",
         "surprise"
       ],
+      "has_text": true,
       "id": "251885110",
       "name": {
         "ja": "ニヤニヤする図形キャラ「はい、炎上発言！」"
@@ -281,13 +320,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "図形キャラ",
         "会議",
         "炎上",
         "ツッコミ",
         "ニヤリ"
-      ]
+      ],
+      "text_ja": "はい、炎上発言！"
     },
     {
       "description": {
@@ -297,6 +340,7 @@
         "tired",
         "confusion"
       ],
+      "has_text": true,
       "id": "251885111",
       "intent": [
         "question"
@@ -320,7 +364,8 @@
         "からの",
         "続き",
         "退屈"
-      ]
+      ],
+      "text_ja": "からの〜？"
     },
     {
       "description": {
@@ -330,6 +375,7 @@
         "tired",
         "disgust"
       ],
+      "has_text": true,
       "id": "251885112",
       "name": {
         "ja": "ジト目で指摘する図形キャラ「それ5分前にも言った」"
@@ -344,13 +390,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "図形キャラ",
         "会議",
         "繰り返し",
         "ツッコミ",
         "ジト目"
-      ]
+      ],
+      "text_ja": "それ5分前にも言った"
     },
     {
       "description": {
@@ -360,6 +410,7 @@
         "calm",
         "disgust"
       ],
+      "has_text": true,
       "id": "251885113",
       "name": {
         "ja": "真顔でツッコむ図形キャラ「言い方代えただけっすね」"
@@ -374,13 +425,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "図形キャラ",
         "会議",
         "言い換え",
         "真顔",
         "ツッコミ"
-      ]
+      ],
+      "text_ja": "言い方代えただけっすね"
     },
     {
       "description": {
@@ -390,6 +445,7 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "251885114",
       "name": {
         "ja": "苦笑いする図形キャラ「あ〜振り出しに戻った〜」"
@@ -410,7 +466,8 @@
         "振り出し",
         "苦笑い",
         "長引く"
-      ]
+      ],
+      "text_ja": "あ〜振り出しに戻った〜"
     },
     {
       "description": {
@@ -419,6 +476,7 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "251885115",
       "name": {
         "ja": "呆れ顔の図形キャラ「出ました、いつもの前振り」"
@@ -433,13 +491,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "図形キャラ",
         "会議",
         "前振り",
         "あるある",
         "ツッコミ"
-      ]
+      ],
+      "text_ja": "出ました、いつもの前振り"
     },
     {
       "description": {
@@ -449,7 +511,11 @@
         "calm",
         "disgust"
       ],
+      "has_text": true,
       "id": "251885116",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "笑顔で指摘する図形キャラ「前の人と同じ意見ですね」"
       },
@@ -469,7 +535,8 @@
         "同じ意見",
         "皮肉",
         "笑顔"
-      ]
+      ],
+      "text_ja": "前の人と同じ意見ですね"
     },
     {
       "description": {
@@ -493,6 +560,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "図形キャラ",
         "会議",
@@ -509,6 +579,7 @@
         "disgust",
         "calm"
       ],
+      "has_text": true,
       "id": "251885118",
       "intent": [
         "request"
@@ -532,7 +603,8 @@
         "反対意見",
         "役割分担",
         "ユーモア"
-      ]
+      ],
+      "text_ja": "お前、反対意見担当"
     },
     {
       "description": {
@@ -542,6 +614,7 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "251885119",
       "intent": [
         "request"
@@ -559,13 +632,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "図形キャラ",
         "会議",
         "脱出",
         "仮病",
         "冗談"
-      ]
+      ],
+      "text_ja": "具合悪くなったふりして"
     },
     {
       "description": {
@@ -578,6 +655,9 @@
       "id": "251885120",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "スマホ片手に頼む図形キャラ「昼おごるから反対意見言って」"
@@ -608,6 +688,7 @@
         "tired",
         "fear"
       ],
+      "has_text": true,
       "id": "251885121",
       "intent": [
         "request"
@@ -631,7 +712,8 @@
         "進行",
         "先輩",
         "お願い"
-      ]
+      ],
+      "text_ja": "次行きましょう、って先輩言ってください"
     },
     {
       "description": {
@@ -641,6 +723,7 @@
         "tired",
         "excitement"
       ],
+      "has_text": true,
       "id": "251885122",
       "intent": [
         "request"
@@ -664,7 +747,8 @@
         "無茶振り",
         "冗談",
         "退屈"
-      ]
+      ],
+      "text_ja": "トイレ行くフリして火災報知器鳴らしてきて"
     },
     {
       "description": {
@@ -674,9 +758,13 @@
         "calm",
         "excitement"
       ],
+      "has_text": true,
       "id": "251885123",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "スマホを握る図形キャラ「ここで『意義あり』ってやってみ」"
@@ -697,7 +785,8 @@
         "異議あり",
         "いたずら",
         "スマホ"
-      ]
+      ],
+      "text_ja": "意義あり"
     },
     {
       "description": {
@@ -706,6 +795,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "251885124",
       "intent": [
         "request"
@@ -729,7 +819,8 @@
         "議事録",
         "依頼",
         "仕事"
-      ]
+      ],
+      "text_ja": "議事録よろしく"
     },
     {
       "description": {
@@ -739,6 +830,7 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "251885125",
       "name": {
         "ja": "悲しそうな図形キャラ「あー、昼飯の時間がー」"
@@ -759,7 +851,8 @@
         "昼休み",
         "延長",
         "ランチ"
-      ]
+      ],
+      "text_ja": "あー、昼飯の時間がー"
     },
     {
       "description": {
@@ -769,6 +862,7 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "251885126",
       "intent": [
         "question"
@@ -792,7 +886,8 @@
         "ホワイトボード",
         "片付け",
         "質問"
-      ]
+      ],
+      "text_ja": "ホワイトボード消すの誰？"
     },
     {
       "description": {
@@ -802,6 +897,7 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "251885127",
       "intent": [
         "request",
@@ -826,7 +922,8 @@
         "一服",
         "休憩",
         "誘い"
-      ]
+      ],
+      "text_ja": "このあと一服行きますか"
     },
     {
       "description": {
@@ -836,6 +933,7 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "251885128",
       "name": {
         "ja": "呆然とする図形キャラ「はい、これで残業決定」"
@@ -856,7 +954,8 @@
         "残業",
         "絶望",
         "仕事"
-      ]
+      ],
+      "text_ja": "はい、これで残業決定"
     },
     {
       "description": {
@@ -866,10 +965,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "251885129",
       "intent": [
         "question",
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ジョッキを掲げる図形キャラ「今日これから飲みに行く人」"
@@ -890,7 +993,8 @@
         "飲み会",
         "誘い",
         "アフターファイブ"
-      ]
+      ],
+      "text_ja": "今日これから飲みに行く人"
     },
     {
       "description": {
@@ -900,6 +1004,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "251885130",
       "intent": [
         "request"
@@ -923,7 +1028,8 @@
         "多数決",
         "決着",
         "提案"
-      ]
+      ],
+      "text_ja": "多数決！多数決！"
     },
     {
       "description": {
@@ -933,6 +1039,7 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "251885131",
       "intent": [
         "agree"
@@ -950,13 +1057,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "図形キャラ",
         "会議",
         "エクセル",
         "データ",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "エクセルが＋って言ってますからそれで。"
     },
     {
       "description": {
@@ -966,6 +1077,7 @@
         "tired",
         "disgust"
       ],
+      "has_text": true,
       "id": "251885132",
       "name": {
         "ja": "ニヤッと笑う図形キャラ「今の発言、一分でできますよね」"
@@ -986,7 +1098,8 @@
         "長話",
         "皮肉",
         "時間短縮"
-      ]
+      ],
+      "text_ja": "今の発言、一分でできますよね"
     },
     {
       "description": {
@@ -996,6 +1109,7 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "251885133",
       "intent": [
         "request"
@@ -1019,7 +1133,8 @@
         "あみだくじ",
         "決定",
         "冗談"
-      ]
+      ],
+      "text_ja": "あみだくじで決めれば？"
     },
     {
       "description": {
@@ -1029,9 +1144,13 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "251885134",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "スマホを構える図形キャラ「トイレ休憩動議を発動します」"
@@ -1052,7 +1171,8 @@
         "トイレ休憩",
         "休憩",
         "動議"
-      ]
+      ],
+      "text_ja": "トイレ休憩動議を発動します"
     },
     {
       "description": {
@@ -1091,7 +1211,11 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "251885136",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "にこやかに見守る図形キャラ「今一番給料高い人が発言中…」"
       },
@@ -1111,7 +1235,8 @@
         "上司",
         "給料",
         "実況"
-      ]
+      ],
+      "text_ja": "今一番給料高い人が発言中…"
     },
     {
       "description": {
@@ -1121,6 +1246,7 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "251885137",
       "name": {
         "ja": "横を向いて耐える図形キャラ「今一分息止めてた」"
@@ -1135,13 +1261,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "図形キャラ",
         "会議",
         "暇つぶし",
         "退屈",
         "ユーモア"
-      ]
+      ],
+      "text_ja": "今一分息止めてた"
     },
     {
       "description": {
@@ -1151,9 +1281,13 @@
         "joy",
         "tired"
       ],
+      "has_text": true,
       "id": "251885138",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "スマホで遊ぶ図形キャラ「『か？』で終わったから、そこからしりとり」"
@@ -1174,7 +1308,8 @@
         "しりとり",
         "暇つぶし",
         "スマホ"
-      ]
+      ],
+      "text_ja": "か？"
     },
     {
       "description": {
@@ -1197,6 +1332,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "図形キャラ",
         "会議",
@@ -1213,6 +1351,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "251885140",
       "name": {
         "ja": "吹き出しを飛ばす図形キャラ「アジェンダ、出ました！」"
@@ -1227,13 +1366,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "図形キャラ",
         "会議",
         "アジェンダ",
         "ビジネス用語",
         "実況"
-      ]
+      ],
+      "text_ja": "アジェンダ、出ました！"
     },
     {
       "description": {
@@ -1243,9 +1386,13 @@
         "tired",
         "joy"
       ],
+      "has_text": true,
       "id": "251885141",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "スマホで数える図形キャラ「えーと、って何回言ったでしょう？」"
@@ -1266,7 +1413,8 @@
         "口癖",
         "クイズ",
         "暇つぶし"
-      ]
+      ],
+      "text_ja": "えーと、って何回言ったでしょう？"
     }
   ],
   "license": "CC0-1.0",

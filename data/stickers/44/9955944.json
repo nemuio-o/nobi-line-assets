@@ -1,4 +1,17 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "partner",
+      "family",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、慰め・気遣い・別れ・おやすみ・あいさつなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +24,11 @@
       "id": "260896702",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
       ],
       "name": {
         "ja": "頬にキスしておはようと挨拶するヒヨコカップル"
@@ -46,6 +64,11 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ベッドで寄り添っておやすみと眠る二羽のヒヨコ"
       },
@@ -78,6 +101,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "キラキラの中でいってらっしゃいと手を振るヒヨコ"
       },
@@ -91,6 +117,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ヒヨコ",
         "いってらっしゃい",
@@ -110,6 +139,9 @@
       "id": "260896705",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "元気に駆け出して行ってきますと手を振るヒヨコ"
@@ -144,6 +176,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "集中線の中で勢いよくただいまと帰るヒヨコ"
       },
@@ -176,6 +211,11 @@
       "id": "260896707",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "椅子で本を読みながらおかえりと迎えるヒヨコ"
@@ -210,6 +250,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "二つのマグカップを持ってお疲れさまと労うヒヨコ"
       },
@@ -240,6 +284,9 @@
         "sadness"
       ],
       "id": "260896709",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "青いソファに突っ伏してつかれたーとぐったりするヒヨコ"
       },
@@ -268,11 +315,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "260896710",
       "intent": [
         "agree",
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "首を傾げてYESと明るく答えるヒヨコ"
@@ -293,7 +344,8 @@
         "賛成",
         "笑顔",
         "返事"
-      ]
+      ],
+      "text_ja": "YES"
     },
     {
       "description": {
@@ -307,6 +359,9 @@
         "refuse",
         "no",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ギザギザ背景でNOとはっきり断るヒヨコ"
@@ -337,10 +392,16 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "260896712",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "木のOK文字に寄り添う二羽のヒヨコ"
@@ -361,7 +422,8 @@
         "木",
         "カップル",
         "承諾"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -374,6 +436,9 @@
       "id": "260896713",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ピンクの光の中でありがとうと喜ぶヒヨコ"
@@ -388,6 +453,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ヒヨコ",
         "ありがとう",
@@ -409,6 +477,9 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "目を輝かせてよろしくと挨拶するヒヨコ"
       },
@@ -422,6 +493,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "ヒヨコ",
         "よろしく",
@@ -441,6 +516,9 @@
       "id": "260896715",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ギターをかき鳴らしていえーいと盛り上がるヒヨコ"
@@ -475,6 +553,9 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ウインクしていいねと称賛するヒヨコ"
       },
@@ -508,6 +589,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "星とともにさいこうと飛び上がるヒヨコ"
       },
@@ -521,6 +606,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ヒヨコ",
         "さいこう",
@@ -539,6 +627,9 @@
         "sadness"
       ],
       "id": "260896718",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "頭を抱えてぬうごおおおと絶叫するヒヨコ"
       },
@@ -572,6 +663,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "額に手を当てまたやってしまったと落ち込むヒヨコ"
       },
@@ -604,6 +698,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "壁に寄りかかってごめんと謝るヒヨコ"
       },
@@ -617,6 +714,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ヒヨコ",
         "ごめん",
@@ -636,6 +736,9 @@
       "id": "260896721",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "額を床にグリグリ擦りつけて許してくださいと土下座するヒヨコ"
@@ -670,6 +773,11 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "落ち込むヒヨコを隣で気遣うリボンのヒヨコ"
       },
@@ -702,6 +810,11 @@
       "id": "260896723",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
       ],
       "name": {
         "ja": "頭を撫でてよしよしと慰めるヒヨコ"
@@ -737,6 +850,11 @@
         "comfort",
         "question"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "抱きしめて大丈夫かと気遣うヒヨコカップル"
       },
@@ -770,6 +888,9 @@
       "intent": [
         "encourage",
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "集中線の中で大丈夫と元気に励ますヒヨコ"
@@ -805,6 +926,9 @@
         "comfort",
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "胸をバシッと叩いて心配するなと頼もしいヒヨコ"
       },
@@ -835,6 +959,9 @@
         "joy"
       ],
       "id": "260896727",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "頬を赤らめてもおと照れながら呆れるヒヨコ"
       },
@@ -848,6 +975,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ヒヨコ",
         "もお",
@@ -867,6 +997,9 @@
       "id": "260896728",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "メガホンでおーいと呼びかけるヒヨコ"
@@ -901,6 +1034,11 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "左右からツンツンしてねーと呼びかけるヒヨコ"
       },
@@ -931,6 +1069,10 @@
         "love"
       ],
       "id": "260896730",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "残りわずかなハート瓶を抱え愛不足中と嘆くヒヨコ"
       },
@@ -944,6 +1086,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ヒヨコ",
         "愛不足中",
@@ -961,6 +1106,10 @@
         "sadness"
       ],
       "id": "260896731",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "デスクで書類に囲まれ残業するぐったりヒヨコ"
       },
@@ -991,6 +1140,11 @@
         "sadness"
       ],
       "id": "260896732",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "夜のオフィスで早く帰りたーいと嘆くヒヨコ"
       },
@@ -1023,6 +1177,9 @@
       "id": "260896733",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "目を輝かせていまから帰るとダッシュするヒヨコ"
@@ -1057,6 +1214,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "スーパーの前でなにか買うものあると尋ねるヒヨコ"
       },
@@ -1087,6 +1247,10 @@
         "excitement"
       ],
       "id": "260896735",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "歩道をスキップしてもう着くよと知らせるヒヨコ"
       },
@@ -1119,6 +1283,9 @@
       "id": "260896736",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "玄関ドアを開けて出かけてくるねと言うヒヨコ"
@@ -1153,6 +1320,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "スマホを耳に当てて今どこと尋ねるヒヨコ"
       },
@@ -1184,6 +1355,10 @@
       "id": "260896738",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "腕時計を見て何時につくと尋ねるヒヨコ"
@@ -1218,6 +1393,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "お菓子を食べながら気をつけてーと手を振るヒヨコ"
       },
@@ -1248,6 +1427,9 @@
         "love"
       ],
       "id": "260896740",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "笑顔で手を振って待ってると伝えるヒヨコ"
       },
@@ -1280,6 +1462,9 @@
       "id": "260896741",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ナプキンとナイフフォークで何食べると聞くヒヨコ"

@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "食べ物・グルメモチーフを中心に、返答・あいさつ・お祝いなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +18,9 @@
         "calm"
       ],
       "id": "224047974",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "ハンドドリップでコーヒーを淹れる青いフクロウ"
       },
@@ -43,6 +56,10 @@
         "calm"
       ],
       "id": "224047975",
+      "motif": [
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "湯気の立つカップを持つ丸眼鏡のグレーフクロウ"
       },
@@ -77,6 +94,7 @@
       "emotion": [
         "gratitude"
       ],
+      "has_text": true,
       "id": "224047976",
       "intent": [
         "thanks"
@@ -100,13 +118,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "毎度ありがとうございます",
         "フクロウ",
         "喫茶店",
         "お辞儀",
         "感謝"
-      ]
+      ],
+      "text_ja": "毎度ありがとうございます"
     },
     {
       "description": {
@@ -176,6 +198,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "おきまりですか",
         "フクロウ",
@@ -194,6 +219,9 @@
       "id": "224047979",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "少々おまちください トレイを運ぶ茶色いフクロウ"
@@ -233,6 +261,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ご注文は？ メモとペンを持つ青いフクロウ"
       },
@@ -271,6 +302,9 @@
       "intent": [
         "ok"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "かしこまりました 片手を上げる青いフクロウ"
       },
@@ -290,6 +324,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "かしこまりました",
         "フクロウ",
@@ -308,6 +345,9 @@
       "id": "224047982",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "おまたせしました コーヒーを提供する茶色いフクロウ"
@@ -347,6 +387,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ありがとうございました 正面を向く青いフクロウ"
       },
@@ -366,6 +409,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ありがとうございました",
         "フクロウ",
@@ -442,6 +488,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "申し訳ありません",
         "フクロウ",
@@ -495,6 +544,7 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "224047987",
       "intent": [
         "greeting"
@@ -524,7 +574,8 @@
         "フクロウ",
         "喫茶店",
         "呼びかけ"
-      ]
+      ],
+      "text_ja": "MENU"
     },
     {
       "description": {
@@ -553,6 +604,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "スプーン",
         "フクロウ",
@@ -571,6 +625,9 @@
       "id": "224047989",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ごめん コーヒーをこぼして焦る青いフクロウ"
@@ -609,6 +666,9 @@
       "id": "224047990",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "おなじもので 3羽並んでカップを持つフクロウ"
@@ -680,6 +740,10 @@
         "joy"
       ],
       "id": "224047992",
+      "motif": [
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "おとく！ アイスコーヒーと丸眼鏡のフクロウ"
       },
@@ -715,6 +779,10 @@
         "love"
       ],
       "id": "224047993",
+      "motif": [
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "ハートに包まれてコーヒーを飲むグレーフクロウ"
       },
@@ -734,6 +802,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハート",
         "幸せ",
@@ -752,6 +823,9 @@
       "id": "224047994",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "アイスコーヒーで乾杯する2羽の青いフクロウ"
@@ -787,7 +861,12 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "224047995",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "休の看板を裏返す青いフクロウ"
       },
@@ -813,7 +892,8 @@
         "休業",
         "フクロウ",
         "喫茶店"
-      ]
+      ],
+      "text_ja": "休"
     },
     {
       "description": {
@@ -861,6 +941,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "？？ 疑問を浮かべる青いフクロウ"
       },
@@ -896,6 +979,9 @@
         "joy"
       ],
       "id": "224047999",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "キラキラと微笑みながら見つめる青いフクロウ"
       },
@@ -915,6 +1001,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "キラキラ",
         "可愛い",
@@ -1036,6 +1126,9 @@
         "anger"
       ],
       "id": "224048003",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "怒りマークでぷんぷんする丸眼鏡フクロウ"
       },
@@ -1141,6 +1234,10 @@
         "calm"
       ],
       "id": "224048007",
+      "motif": [
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "ほーっ コーヒーを飲んで一息つくフクロウ"
       },
@@ -1176,6 +1273,9 @@
         "joy"
       ],
       "id": "224048009",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "てへ☆ ウィンクして頭をかく青いフクロウ"
       },
@@ -1210,6 +1310,7 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "224048011",
       "intent": [
         "celebrate"
@@ -1233,13 +1334,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "WOW",
         "すごい",
         "歓喜",
         "フクロウ",
         "驚き"
-      ]
+      ],
+      "text_ja": "WOW"
     },
     {
       "description": {
@@ -1248,6 +1353,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "224048013",
       "intent": [
         "greeting"
@@ -1277,7 +1383,8 @@
         "挨拶",
         "フクロウ",
         "元気"
-      ]
+      ],
+      "text_ja": "HELLO!"
     },
     {
       "description": {
@@ -1328,6 +1435,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "クラッカーを鳴らして祝う青いフクロウ"
       },
@@ -1365,6 +1475,9 @@
       "id": "224048019",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "返信不要 封筒から顔を出す青いフクロウ"
@@ -1423,6 +1536,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "黒電話",
         "電話",
@@ -1461,6 +1577,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "とんでもない",
         "謙遜",

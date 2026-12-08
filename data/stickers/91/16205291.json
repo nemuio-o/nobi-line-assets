@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "family"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・同意・お礼などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,10 +19,15 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "421360118",
       "intent": [
         "greeting",
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "お茶を飲んでほっとする白うさぎ"
@@ -26,13 +42,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おつかれさま",
         "敬語",
         "うさぎ",
         "お茶",
         "労い"
-      ]
+      ],
+      "text_ja": "ほっ"
     },
     {
       "description": {
@@ -42,9 +62,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "421360119",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "大きな笑顔で感謝する白うさぎ"
@@ -59,13 +83,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ありがとう",
         "敬語",
         "うさぎ",
         "感謝",
         "笑顔"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -75,9 +103,13 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "421360120",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ペコリとお辞儀して感謝する白うさぎ"
@@ -92,13 +124,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "感謝",
         "お辞儀",
         "敬語",
         "うさぎ",
         "丁寧"
-      ]
+      ],
+      "text_ja": "ペコリ"
     },
     {
       "description": {
@@ -107,10 +143,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "421360121",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "きりっとした表情で了解する白うさぎ"
@@ -125,13 +165,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "了解",
         "敬語",
         "うさぎ",
         "承知",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "了解です"
     },
     {
       "description": {
@@ -141,10 +185,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "421360122",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "片手を挙げてOKを伝える白うさぎ"
@@ -159,13 +207,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "OK",
         "敬語",
         "うさぎ",
         "了解",
         "返事"
-      ]
+      ],
+      "text_ja": "OKです！"
     },
     {
       "description": {
@@ -175,9 +227,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "421360123",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "首を傾げてにっこり微笑む白うさぎ"
@@ -198,7 +254,8 @@
         "うさぎ",
         "優しい",
         "挨拶"
-      ]
+      ],
+      "text_ja": "にっこり"
     },
     {
       "description": {
@@ -208,9 +265,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "421360124",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "赤い布団から起きて挨拶する白うさぎ"
@@ -225,13 +287,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おはよう",
         "朝",
         "布団",
         "うさぎ",
         "敬語"
-      ]
+      ],
+      "text_ja": "おはようございます"
     },
     {
       "description": {
@@ -241,10 +307,15 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "421360125",
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "赤い布団で目を閉じて眠る白うさぎ"
@@ -259,13 +330,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おやすみ",
         "夜",
         "布団",
         "うさぎ",
         "敬語"
-      ]
+      ],
+      "text_ja": "おやすみなさい"
     },
     {
       "description": {
@@ -274,9 +349,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "421360126",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "手を挙げてこんにちはと挨拶する白うさぎ"
@@ -296,7 +375,8 @@
         "挨拶",
         "うさぎ",
         "笑顔"
-      ]
+      ],
+      "text_ja": "こんにちは"
     },
     {
       "description": {
@@ -305,9 +385,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "421360127",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "口をすぼめてこんばんはと挨拶する白うさぎ"
@@ -327,7 +411,8 @@
         "夜",
         "挨拶",
         "うさぎ"
-      ]
+      ],
+      "text_ja": "こんばんは"
     },
     {
       "description": {
@@ -337,10 +422,15 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "421360128",
       "intent": [
         "comfort",
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "コーヒーカップを持って労う白うさぎ"
@@ -355,13 +445,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ごくろうさま",
         "コーヒー",
         "労い",
         "うさぎ",
         "敬語"
-      ]
+      ],
+      "text_ja": "ごくろうさまでした"
     },
     {
       "description": {
@@ -370,10 +464,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "421360129",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "親指を立てていいねと賛成する白うさぎ"
@@ -388,13 +486,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "いいですね",
         "グッド",
         "賛成",
         "うさぎ",
         "敬語"
-      ]
+      ],
+      "text_ja": "いいですね！"
     },
     {
       "description": {
@@ -404,10 +506,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "421360130",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "目を閉じて丁寧にお辞儀する白うさぎ"
@@ -422,13 +528,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "よろしくお願いします",
         "お辞儀",
         "丁寧",
         "うさぎ",
         "敬語"
-      ]
+      ],
+      "text_ja": "よろしくお願いします"
     },
     {
       "description": {
@@ -437,9 +547,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "421360131",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "両手を合わせてお願いする白うさぎ"
@@ -454,13 +568,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お願いします",
         "依頼",
         "お願い",
         "うさぎ",
         "敬語"
-      ]
+      ],
+      "text_ja": "お願いします"
     },
     {
       "description": {
@@ -470,9 +588,14 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "421360132",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "指を立ててどうでしょうと尋ねる白うさぎ"
@@ -487,13 +610,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "どうでしょう",
         "質問",
         "提案",
         "うさぎ",
         "敬語"
-      ]
+      ],
+      "text_ja": "どうでしょう？"
     },
     {
       "description": {
@@ -503,9 +630,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "421360133",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "飛び跳ねて助かりますと喜ぶ白うさぎ"
@@ -520,13 +651,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "助かります",
         "感謝",
         "ジャンプ",
         "うさぎ",
         "敬語"
-      ]
+      ],
+      "text_ja": "助かります"
     },
     {
       "description": {
@@ -536,9 +671,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "421360134",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "黄色いポンポンで応援する白うさぎ"
@@ -553,13 +692,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "がんばってください",
         "応援",
         "ポンポン",
         "うさぎ",
         "敬語"
-      ]
+      ],
+      "text_ja": "がんばってください"
     },
     {
       "description": {
@@ -568,10 +711,14 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "421360135",
       "intent": [
         "agree",
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "両こぶしを握って気合を入れる白うさぎ"
@@ -586,13 +733,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "がんばります",
         "気合",
         "意気込み",
         "うさぎ",
         "敬語"
-      ]
+      ],
+      "text_ja": "がんばります！"
     },
     {
       "description": {
@@ -601,10 +752,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "421360136",
       "intent": [
         "greeting",
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ウインクしてお元気ですかと尋ねる白うさぎ"
@@ -619,13 +774,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お元気ですか",
         "挨拶",
         "ウインク",
         "うさぎ",
         "敬語"
-      ]
+      ],
+      "text_ja": "お元気ですか？"
     },
     {
       "description": {
@@ -635,9 +794,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "421360137",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "うおおーと叫んで元気をアピールする白うさぎ"
@@ -652,13 +815,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "元気です",
         "返事",
         "叫ぶ",
         "うさぎ",
         "敬語"
-      ]
+      ],
+      "text_ja": "うおおー！！"
     },
     {
       "description": {
@@ -668,9 +835,14 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "421360138",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "赤いハートを抱える白うさぎ"
@@ -685,13 +857,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "LOVE",
         "ハート",
         "好き",
         "うさぎ",
         "敬語"
-      ]
+      ],
+      "text_ja": "LOVEです"
     },
     {
       "description": {
@@ -701,9 +878,13 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "421360139",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "明るくお世話になりますと挨拶する白うさぎ"
@@ -718,13 +899,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お世話になります",
         "挨拶",
         "ビジネス",
         "うさぎ",
         "敬語"
-      ]
+      ],
+      "text_ja": "お世話になります"
     },
     {
       "description": {
@@ -734,10 +919,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "421360140",
       "intent": [
         "request",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "歯を見せておまかせしますと任せる白うさぎ"
@@ -752,13 +941,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おまかせします",
         "依頼",
         "笑顔",
         "うさぎ",
         "敬語"
-      ]
+      ],
+      "text_ja": "おまかせします"
     },
     {
       "description": {
@@ -768,10 +961,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "421360141",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "自信満々におまかせくださいと言う白うさぎ"
@@ -786,13 +983,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おまかせください",
         "自信",
         "引き受け",
         "うさぎ",
         "敬語"
-      ]
+      ],
+      "text_ja": "おまかせください"
     },
     {
       "description": {
@@ -802,9 +1003,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "421360142",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "音符を飛ばしてうれしいと踊る白うさぎ"
@@ -819,13 +1025,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "うれしいです",
         "喜び",
         "音符",
         "うさぎ",
         "敬語"
-      ]
+      ],
+      "text_ja": "うれしいです"
     },
     {
       "description": {
@@ -835,9 +1046,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "421360143",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "涙を流して感激する白うさぎ"
@@ -852,13 +1067,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "感激してます",
         "感動",
         "涙",
         "うさぎ",
         "敬語"
-      ]
+      ],
+      "text_ja": "感激してます"
     },
     {
       "description": {
@@ -868,9 +1087,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "421360144",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "お尻をふりふりして楽しみに待つ白うさぎ"
@@ -885,12 +1108,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "楽しみです",
         "わくわく",
         "うさぎ",
         "敬語"
-      ]
+      ],
+      "text_ja": "ふりふり"
     },
     {
       "description": {
@@ -899,9 +1126,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "421360145",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "涙を流して残念がる白うさぎ"
@@ -916,13 +1147,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "残念です",
         "悲しい",
         "涙",
         "うさぎ",
         "敬語"
-      ]
+      ],
+      "text_ja": "残念です"
     },
     {
       "description": {
@@ -931,10 +1166,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "421360146",
       "intent": [
         "apology",
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "控えめに夜分遅くの連絡を詫びる白うさぎ"
@@ -949,13 +1188,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "夜分遅くに失礼します",
         "夜",
         "謝罪",
         "うさぎ",
         "敬語"
-      ]
+      ],
+      "text_ja": "夜分遅くに失礼します"
     },
     {
       "description": {
@@ -965,9 +1208,13 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "421360147",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ひょっこり顔を出して都合を尋ねる白うさぎ"
@@ -982,13 +1229,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "今大丈夫ですか",
         "確認",
         "質問",
         "うさぎ",
         "敬語"
-      ]
+      ],
+      "text_ja": "今、大丈夫ですか？"
     },
     {
       "description": {
@@ -998,10 +1249,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "421360148",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ピースサインで大丈夫と答える白うさぎ"
@@ -1016,13 +1271,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "大丈夫です",
         "ピース",
         "安心",
         "うさぎ",
         "敬語"
-      ]
+      ],
+      "text_ja": "大丈夫です"
     },
     {
       "description": {
@@ -1032,10 +1291,14 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "421360149",
       "intent": [
         "question",
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "首を傾げてどうしましたと気遣う白うさぎ"
@@ -1050,13 +1313,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "どうしました",
         "気遣い",
         "質問",
         "うさぎ",
         "敬語"
-      ]
+      ],
+      "text_ja": "？"
     },
     {
       "description": {
@@ -1066,9 +1333,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "421360150",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "元気よく走っていってきますと出かける白うさぎ"
@@ -1083,13 +1354,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "いってきます",
         "出発",
         "走る",
         "うさぎ",
         "敬語"
-      ]
+      ],
+      "text_ja": "いってきます"
     },
     {
       "description": {
@@ -1099,10 +1374,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "421360151",
       "intent": [
         "farewell",
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "手を口元に当てていってらっしゃいと見送る白うさぎ"
@@ -1122,7 +1401,8 @@
         "見送り",
         "挨拶",
         "うさぎ"
-      ]
+      ],
+      "text_ja": "いってらっしゃい"
     },
     {
       "description": {
@@ -1132,9 +1412,13 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "421360152",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "笑顔でおかえりなさいと迎える白うさぎ"
@@ -1154,7 +1438,8 @@
         "出迎え",
         "挨拶",
         "うさぎ"
-      ]
+      ],
+      "text_ja": "おかえりなさい"
     },
     {
       "description": {
@@ -1164,9 +1449,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "421360153",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "きりっとただいまですと帰宅を報告する白うさぎ"
@@ -1181,13 +1470,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ただいまです",
         "帰宅",
         "報告",
         "うさぎ",
         "敬語"
-      ]
+      ],
+      "text_ja": "ただいまです"
     },
     {
       "description": {
@@ -1197,10 +1490,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "421360154",
       "intent": [
         "farewell",
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "目を閉じてお気をつけてと祈る白うさぎ"
@@ -1215,13 +1512,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お気をつけて",
         "気遣い",
         "見送り",
         "うさぎ",
         "敬語"
-      ]
+      ],
+      "text_ja": "お気をつけて"
     },
     {
       "description": {
@@ -1230,10 +1531,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "421360155",
       "intent": [
         "request",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "黄色いテーブルに手を置いて待つ白うさぎ"
@@ -1248,13 +1553,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お待ちしてます",
         "待機",
         "丁寧",
         "うさぎ",
         "敬語"
-      ]
+      ],
+      "text_ja": "お待ちしてます"
     },
     {
       "description": {
@@ -1264,9 +1573,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "421360156",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "スマホを持ってまた連絡しますと伝える白うさぎ"
@@ -1281,13 +1595,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "また連絡します",
         "スマホ",
         "連絡",
         "うさぎ",
         "敬語"
-      ]
+      ],
+      "text_ja": "また連絡します"
     },
     {
       "description": {
@@ -1297,9 +1615,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "421360157",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "手を振ってそれでは失礼しますと去る白うさぎ"
@@ -1314,13 +1636,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "それでは失礼します",
         "挨拶",
         "退室",
         "うさぎ",
         "敬語"
-      ]
+      ],
+      "text_ja": "それでは失礼します"
     }
   ],
   "license": "CC0-1.0",

@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・お願い・同意などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +21,9 @@
       "id": "1948",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ひょいと手を上げる"
@@ -42,6 +56,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "涙目でお願い"
       },
@@ -70,6 +87,10 @@
         "excitement"
       ],
       "id": "1950",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "星がきらきら"
       },
@@ -98,6 +119,9 @@
         "excitement"
       ],
       "id": "1951",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "くるくる踊る"
       },
@@ -126,6 +150,10 @@
         "joy"
       ],
       "id": "1952",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "腕を広げる"
       },
@@ -154,6 +182,9 @@
         "calm"
       ],
       "id": "1953",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "丸まっておやすみ"
       },
@@ -181,6 +212,9 @@
         "tired"
       ],
       "id": "1954",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "眠気のあくび"
       },
@@ -209,6 +243,10 @@
         "love"
       ],
       "id": "1955",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "目を輝かせて"
       },
@@ -235,9 +273,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "1956",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "helloの手振り"
@@ -256,7 +298,8 @@
         "猫",
         "手を振る",
         "hello"
-      ]
+      ],
+      "text_ja": "hello"
     },
     {
       "description": {
@@ -265,9 +308,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "1957",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "byeの手振り"
@@ -282,11 +329,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "手を振る",
         "bye"
-      ]
+      ],
+      "text_ja": "bye"
     },
     {
       "description": {
@@ -296,9 +347,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "1958",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "Yesのガッツポーズ"
@@ -317,7 +372,8 @@
         "猫",
         "喜び",
         "yes"
-      ]
+      ],
+      "text_ja": "yes!!"
     },
     {
       "description": {
@@ -327,9 +383,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "1959",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "Goodのひらめき"
@@ -348,7 +408,8 @@
         "猫",
         "合図",
         "good"
-      ]
+      ],
+      "text_ja": "good!"
     },
     {
       "description": {
@@ -361,6 +422,9 @@
       "id": "1960",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "笑ってYeh"
@@ -389,9 +453,13 @@
         "sadness",
         "confusion"
       ],
+      "has_text": true,
       "id": "1961",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "照れながらSorry"
@@ -406,11 +474,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "照れ",
         "sorry"
-      ]
+      ],
+      "text_ja": "sorry"
     },
     {
       "description": {
@@ -420,9 +492,13 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "1962",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "箱からHelp me"
@@ -441,7 +517,8 @@
         "猫",
         "箱",
         "助けを求める"
-      ]
+      ],
+      "text_ja": "Help ME"
     },
     {
       "description": {
@@ -453,6 +530,9 @@
       "id": "1963",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "首をかしげる疑問"
@@ -482,6 +562,9 @@
         "excitement"
       ],
       "id": "1964",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "声を上げて笑う"
       },
@@ -510,6 +593,9 @@
         "tired"
       ],
       "id": "1965",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "机でひと息"
       },
@@ -538,6 +624,9 @@
         "surprise"
       ],
       "id": "1966",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "逆さまの寝姿"
       },
@@ -565,6 +654,9 @@
         "sadness"
       ],
       "id": "1967",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "涙をぬぐう"
       },
@@ -593,6 +685,9 @@
         "excitement"
       ],
       "id": "1968",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "勢いよく退場"
       },
@@ -621,6 +716,10 @@
         "excitement"
       ],
       "id": "1969",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "きらめく駆け足"
       },
@@ -648,6 +747,9 @@
         "anger"
       ],
       "id": "1970",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "怒りの拳"
       },
@@ -676,6 +778,9 @@
         "disgust"
       ],
       "id": "1971",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "むっとした顔"
       },
@@ -704,6 +809,9 @@
         "fear"
       ],
       "id": "1972",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "衝撃のびっくり"
       },
@@ -732,6 +840,9 @@
         "fear"
       ],
       "id": "1973",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "涙があふれる"
       },
@@ -760,6 +871,9 @@
         "tired"
       ],
       "id": "1974",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "倒れて泣く"
       },
@@ -787,6 +901,9 @@
         "sadness"
       ],
       "id": "1975",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぽろぽろ涙"
       },
@@ -817,6 +934,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "にっこり手振り"
       },
@@ -845,6 +965,9 @@
         "confusion"
       ],
       "id": "1977",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "背中で無言"
       },
@@ -873,6 +996,9 @@
         "calm"
       ],
       "id": "1978",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "床でぐっすり"
       },
@@ -901,6 +1027,10 @@
         "calm"
       ],
       "id": "1979",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "音符と混ぜる"
       },
@@ -928,9 +1058,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "1980",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "コーヒーをどうぞ"
@@ -949,7 +1084,8 @@
         "猫",
         "カップ",
         "コーヒー"
-      ]
+      ],
+      "text_ja": "coffee ok?"
     },
     {
       "description": {
@@ -959,9 +1095,14 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "1981",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ハートでLOVE YOU"
@@ -980,7 +1121,8 @@
         "猫",
         "ハート",
         "LOVE YOU"
-      ]
+      ],
+      "text_ja": "LOVE YOU"
     },
     {
       "description": {
@@ -991,6 +1133,10 @@
         "tired"
       ],
       "id": "1982",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "眼鏡で書きもの"
       },
@@ -1019,6 +1165,9 @@
         "tired"
       ],
       "id": "1983",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "包帯でくらくら"
       },
@@ -1047,6 +1196,9 @@
         "excitement"
       ],
       "id": "1984",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "燃える怒り"
       },
@@ -1075,6 +1227,9 @@
         "tired"
       ],
       "id": "1985",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "新聞と湯気"
       },
@@ -1103,6 +1258,9 @@
         "disgust"
       ],
       "id": "1986",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "腰に手でしかめ顔"
       },
@@ -1131,6 +1289,9 @@
         "tired"
       ],
       "id": "1987",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "青いマットで休む"
       },

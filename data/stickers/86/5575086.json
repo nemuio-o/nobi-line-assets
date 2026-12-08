@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、質問・返答・了解・OKなどのやり取りに使えるユーモア・ノリの良い表現のスタンプセット（全40種）。"
+    },
+    "tone": "playful"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,9 @@
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "肉球を見せて挙手する白い子犬の同意"
@@ -25,6 +39,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "子犬",
         "同意",
@@ -41,10 +59,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "115599294",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "舌を出して興奮する白い子犬の完全同意"
@@ -59,13 +81,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "子犬",
         "完全同意",
         "賛成",
         "興奮",
         "かわいい"
-      ]
+      ],
+      "text_ja": "完全同意"
     },
     {
       "description": {
@@ -76,6 +102,9 @@
         "love"
       ],
       "id": "115599296",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "遠くから見つめ合う子猫と子犬のえへへ"
       },
@@ -89,6 +118,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "子犬",
         "子猫",
@@ -105,7 +137,11 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "115599298",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "大きな子犬に後ろから抱かれる白い子猫のえへ"
       },
@@ -119,13 +155,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "子犬",
         "子猫",
         "もふもふ",
         "寄り添う",
         "仲良し"
-      ]
+      ],
+      "text_ja": "えへ"
     },
     {
       "description": {
@@ -135,10 +175,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "115599300",
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "スマホで通話する白い子犬の予約しておきますね"
@@ -159,7 +204,8 @@
         "電話",
         "スマホ",
         "連絡"
-      ]
+      ],
+      "text_ja": "予約しておきますね"
     },
     {
       "description": {
@@ -169,9 +215,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "115599302",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "スマホを見せる白い子犬のご予約とれました"
@@ -192,7 +243,8 @@
         "スマホ",
         "成功",
         "連絡"
-      ]
+      ],
+      "text_ja": "ご予約とれました♥"
     },
     {
       "description": {
@@ -202,10 +254,15 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "115599304",
       "intent": [
         "apology",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "満席画面を見て涙ぐむ子犬のご予約とれませんでした"
@@ -226,7 +283,8 @@
         "予約不可",
         "謝罪",
         "連絡"
-      ]
+      ],
+      "text_ja": "ご予約とれませんでした ごめんなさい"
     },
     {
       "description": {
@@ -236,7 +294,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "115599306",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "赤いリードに絡まる白い子犬のてけてけてけ"
       },
@@ -250,13 +312,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "子犬",
         "散歩",
         "リード",
         "走る",
         "かわいい"
-      ]
+      ],
+      "text_ja": "てけてけてけ"
     },
     {
       "description": {
@@ -266,9 +332,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "115599308",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "リードを付けて走る白い子犬のお散歩しましょう!"
@@ -289,7 +359,8 @@
         "誘い",
         "首輪",
         "元気"
-      ]
+      ],
+      "text_ja": "お散歩しましょう!"
     },
     {
       "description": {
@@ -299,7 +370,11 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "115599310",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ブラシで毛並みを整えられた子犬のサラツヤ"
       },
@@ -313,13 +388,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "子犬",
         "子猫",
         "ブラッシング",
         "サラツヤ",
         "キラキラ"
-      ]
+      ],
+      "text_ja": "サラツヤ"
     },
     {
       "description": {
@@ -329,9 +408,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "115599312",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "おやつを待って尻尾を振る子犬の餌付けですか?"
@@ -346,13 +429,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "子犬",
         "おやつ",
         "餌付け",
         "質問",
         "かわいい"
-      ]
+      ],
+      "text_ja": "餌付けですか?"
     },
     {
       "description": {
@@ -362,9 +449,14 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "115599314",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "眠る子猫を見守る白い子犬の寝落ちですか"
@@ -379,13 +471,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "子犬",
         "子猫",
         "寝落ち",
         "睡眠",
         "かわいい"
-      ]
+      ],
+      "text_ja": "寝落ちですか"
     },
     {
       "description": {
@@ -395,7 +491,11 @@
         "disgust",
         "tired"
       ],
+      "has_text": true,
       "id": "115599316",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ため息をつく白い子犬のはぁ…また君ですか"
       },
@@ -415,7 +515,8 @@
         "ため息",
         "すん",
         "ツンデレ"
-      ]
+      ],
+      "text_ja": "はぁ…また君ですか"
     },
     {
       "description": {
@@ -425,7 +526,11 @@
         "calm",
         "sadness"
       ],
+      "has_text": true,
       "id": "115599318",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "伏せて目を逸らす白い子犬のすん"
       },
@@ -439,13 +544,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "子犬",
         "すん",
         "無表情",
         "伏せ",
         "シュール"
-      ]
+      ],
+      "text_ja": "すん"
     },
     {
       "description": {
@@ -455,9 +564,13 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "115599320",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "そっぽを向く白い子犬の君の為じゃありません。"
@@ -472,13 +585,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "子犬",
         "ツンデレ",
         "照れ隠し",
         "否定",
         "かわいい"
-      ]
+      ],
+      "text_ja": "君の為じゃありません。"
     },
     {
       "description": {
@@ -488,7 +605,11 @@
         "calm",
         "disgust"
       ],
+      "has_text": true,
       "id": "115599322",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "下から見上げる白い子犬の君はドSではなく我が低なだけ。"
       },
@@ -502,13 +623,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "子犬",
         "ドM",
         "ドS",
         "ツッコミ",
         "シュール"
-      ]
+      ],
+      "text_ja": "君はドSではなく我が低なだけ。"
     },
     {
       "description": {
@@ -518,7 +643,11 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "115599324",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "無言で見つめ合う子猫と子犬のじ…"
       },
@@ -532,13 +661,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "子犬",
         "子猫",
         "じー",
         "見つめ合う",
         "無言"
-      ]
+      ],
+      "text_ja": "じ…"
     },
     {
       "description": {
@@ -548,7 +682,11 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "115599326",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "子猫を吸い込む白い子犬のスううううう"
       },
@@ -562,13 +700,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "子犬",
         "子猫",
         "猫吸い",
         "大好き",
         "もふもふ"
-      ]
+      ],
+      "text_ja": "スううううう"
     },
     {
       "description": {
@@ -578,7 +720,12 @@
         "love",
         "excitement"
       ],
+      "has_text": true,
       "id": "115599328",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "子猫を舐め回す白い子犬のれえろれえろ"
       },
@@ -598,7 +745,8 @@
         "愛情",
         "ハート",
         "ペロペロ"
-      ]
+      ],
+      "text_ja": "れえろ"
     },
     {
       "description": {
@@ -608,6 +756,9 @@
         "love"
       ],
       "id": "115599329",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "子猫を頬張るように抱きしめる白い子犬のじゅッ"
       },
@@ -621,6 +772,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "子犬",
         "子猫",
@@ -637,7 +791,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "115599330",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハートを大量に浮かべて喜ぶ白い子犬のわあ"
       },
@@ -651,13 +810,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "子犬",
         "わあ",
         "ハート",
         "感激",
         "かわいい"
-      ]
+      ],
+      "text_ja": "わあ♥"
     },
     {
       "description": {
@@ -668,6 +831,11 @@
         "joy"
       ],
       "id": "115599331",
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "両手で頬をむぎゅっとされる子犬の抗えましぇん"
       },
@@ -681,6 +849,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "子犬",
         "むぎゅ",
@@ -698,6 +869,10 @@
         "calm"
       ],
       "id": "115599332",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "並んでひそひそ話すペアの内緒なのです"
       },
@@ -727,7 +902,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "115599333",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "子犬の背中に乗る子猫のすーぱーどS"
       },
@@ -747,7 +926,8 @@
         "ドS",
         "ドM",
         "仲良し"
-      ]
+      ],
+      "text_ja": "すーぱー"
     },
     {
       "description": {
@@ -757,9 +937,13 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "115599334",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "子猫の後ろから甘える子犬の遊びたいなぁ"
@@ -780,7 +964,8 @@
         "遊びたい",
         "おねだり",
         "誘い"
-      ]
+      ],
+      "text_ja": "遊びたいなぁ"
     },
     {
       "description": {
@@ -790,9 +975,13 @@
         "sadness",
         "love"
       ],
+      "has_text": true,
       "id": "115599335",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ハァハァして見送る白い子犬の置いて行く気ですね"
@@ -807,13 +996,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "子犬",
         "寂しい",
         "お留守番",
         "ドM",
         "かわいい"
-      ]
+      ],
+      "text_ja": "置いて行く気ですね"
     },
     {
       "description": {
@@ -823,9 +1016,13 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "115599336",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "棒で突っつく白い子犬のかまってちょ…"
@@ -846,7 +1043,8 @@
         "かまって",
         "つんつん",
         "お願い"
-      ]
+      ],
+      "text_ja": "かまって"
     },
     {
       "description": {
@@ -856,7 +1054,11 @@
         "joy",
         "disgust"
       ],
+      "has_text": true,
       "id": "115599337",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "子猫を無視して笑う子犬の超無視してるw"
       },
@@ -876,7 +1078,8 @@
         "無視",
         "からかい",
         "笑い"
-      ]
+      ],
+      "text_ja": "超無視してるw"
     },
     {
       "description": {
@@ -887,6 +1090,10 @@
         "love"
       ],
       "id": "115599338",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "子猫をくわえて歩く子犬のるんるん"
       },
@@ -916,7 +1123,12 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "115599339",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "葉っぱと花を着けた白い子犬のにこにこ"
       },
@@ -930,13 +1142,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "子犬",
         "にこにこ",
         "花",
         "笑顔",
         "散歩"
-      ]
+      ],
+      "text_ja": "にこ"
     },
     {
       "description": {
@@ -946,9 +1162,14 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "115599340",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "子猫に叩かれて喜ぶ子犬の怒ってますか?"
@@ -969,7 +1190,8 @@
         "怒ってる",
         "ドM",
         "ハート"
-      ]
+      ],
+      "text_ja": "怒ってますか?"
     },
     {
       "description": {
@@ -979,7 +1201,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "115599341",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "子猫に乗られて幸せそうな子犬のうふふしあわしぇ"
       },
@@ -999,7 +1226,8 @@
         "幸せ",
         "ハート",
         "仲良し"
-      ]
+      ],
+      "text_ja": "うふふしあわしぇ"
     },
     {
       "description": {
@@ -1009,7 +1237,11 @@
         "calm",
         "surprise"
       ],
+      "has_text": true,
       "id": "115599342",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "子猫を捕まえる白い子犬のめずらしいですね"
       },
@@ -1023,13 +1255,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "子犬",
         "子猫",
         "珍しい",
         "ツッコミ",
         "会話"
-      ]
+      ],
+      "text_ja": "めずらしいですね"
     },
     {
       "description": {
@@ -1039,9 +1275,13 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "115599343",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "仰向けで寝そべる白い子犬のへ?"
@@ -1062,7 +1302,8 @@
         "とぼける",
         "仰向け",
         "質問"
-      ]
+      ],
+      "text_ja": "へ?"
     },
     {
       "description": {
@@ -1072,9 +1313,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "115599344",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "フライ返しとスプーンを持つ子犬の何食べたいですか?"
@@ -1095,7 +1341,8 @@
         "献立",
         "エプロン",
         "質問"
-      ]
+      ],
+      "text_ja": "何食べたいですか?"
     },
     {
       "description": {
@@ -1105,7 +1352,12 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "115599345",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "指でくすぐられて笑う白い子犬のでへへ"
       },
@@ -1119,13 +1371,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "子犬",
         "でへへ",
         "くすぐる",
         "照れる",
         "かわいい"
-      ]
+      ],
+      "text_ja": "でへへ"
     },
     {
       "description": {
@@ -1135,9 +1391,13 @@
         "fear",
         "tired"
       ],
+      "has_text": true,
       "id": "115599346",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ドーナツを前に我慢する白い子犬のダイエット中なので"
@@ -1158,7 +1418,8 @@
         "ダイエット",
         "ドーナツ",
         "我慢"
-      ]
+      ],
+      "text_ja": "ダイエット中なので"
     },
     {
       "description": {
@@ -1168,9 +1429,13 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "115599347",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ネズミにチーズをあげる子犬のごめんねあのこの為なんだ…"
@@ -1185,13 +1450,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "子犬",
         "ごめんね",
         "ネズミ",
         "シュール",
         "謝罪"
-      ]
+      ],
+      "text_ja": "ごめんね あのこの為なんだ…"
     },
     {
       "description": {
@@ -1201,9 +1470,14 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "115599348",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "大きなプレゼント箱を抱える白い子犬のはい"
@@ -1224,7 +1498,8 @@
         "はい",
         "ハート",
         "贈り物"
-      ]
+      ],
+      "text_ja": "はい"
     },
     {
       "description": {
@@ -1237,6 +1512,10 @@
       "id": "115599349",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "サンタとトナカイになりきる子猫と子犬"

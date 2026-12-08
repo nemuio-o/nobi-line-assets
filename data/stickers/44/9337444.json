@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、お祝い・あいさつ・断りなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -7,10 +18,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "240702734",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "○の札を掲げて「いいよ〜」と微笑む白猫"
@@ -31,7 +46,8 @@
         "いいよ",
         "マル",
         "承諾"
-      ]
+      ],
+      "text_ja": "○"
     },
     {
       "description": {
@@ -41,10 +57,14 @@
         "sadness",
         "confusion"
       ],
+      "has_text": true,
       "id": "240702735",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "×の札を掲げて「ダメ〜」と困り顔になる白猫"
@@ -65,7 +85,8 @@
         "ダメ",
         "バツ",
         "拒否"
-      ]
+      ],
+      "text_ja": "×"
     },
     {
       "description": {
@@ -78,6 +99,10 @@
       "id": "240702736",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "黄色い車に乗って「帰宅中です」と走る2匹の猫"
@@ -109,6 +134,9 @@
         "sadness"
       ],
       "id": "240702737",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ソファで寝転び「猫の手も借りたい」とぐったりする白猫"
       },
@@ -139,6 +167,10 @@
         "excitement"
       ],
       "id": "240702738",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "にゃんこNEWSのキャスターになりきって「速報」を伝える白猫"
       },
@@ -171,6 +203,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "にゃんこNEWSの画面で「朗報」を笑顔で伝える白猫"
       },
@@ -200,6 +236,10 @@
         "sadness"
       ],
       "id": "240702740",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "にゃんこNEWSの画面で「悲報」に号泣する白猫"
       },
@@ -233,6 +273,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "赤いメガネで「SOS 緊急事態発生！！」と焦る白猫"
       },
@@ -263,6 +307,10 @@
         "surprise"
       ],
       "id": "240702742",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "天気図を前に「台風直撃！！！」と焦る白猫キャスター"
       },
@@ -293,6 +341,10 @@
         "tired"
       ],
       "id": "240702743",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "雨雲の下で「どしゃ降りです」とずぶ濡れになる白猫"
       },
@@ -323,6 +375,10 @@
         "surprise"
       ],
       "id": "240702744",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "黒い雷雲におびえて「雷スゴイ」と隠れる三毛猫"
       },
@@ -351,7 +407,11 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "240702745",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「ニャンと！！」と驚いて飛び上がる白猫"
       },
@@ -371,7 +431,8 @@
         "ニャンと",
         "驚き",
         "リアクション"
-      ]
+      ],
+      "text_ja": "ニャンと！！"
     },
     {
       "description": {
@@ -381,7 +442,12 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "240702746",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "自分の体を抱えて「寒い」とぶるぶる震える白猫"
       },
@@ -401,7 +467,8 @@
         "寒い",
         "震える",
         "冬"
-      ]
+      ],
+      "text_ja": "寒い"
     },
     {
       "description": {
@@ -411,6 +478,10 @@
         "tired"
       ],
       "id": "240702747",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "うちわで仰ぎながら「暑い」とバテる白猫"
       },
@@ -439,7 +510,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "240702748",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "口元に手を当てて「WWW」と忍び笑いするグレー猫"
       },
@@ -459,7 +534,8 @@
         "WWW",
         "笑い",
         "クスクス"
-      ]
+      ],
+      "text_ja": "WWW"
     },
     {
       "description": {
@@ -469,7 +545,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "240702749",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "赤いハートを抱えて「スキ」と頬を染める白猫"
       },
@@ -489,7 +570,8 @@
         "スキ",
         "ハート",
         "好き"
-      ]
+      ],
+      "text_ja": "スキ"
     },
     {
       "description": {
@@ -500,6 +582,9 @@
         "excitement"
       ],
       "id": "240702750",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "赤いオーラをまとって「ゴゴゴゴゴ」と迫るグレー猫"
       },
@@ -529,6 +614,9 @@
         "anger"
       ],
       "id": "240702751",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「シャー！」と鋭い爪で威嚇するグレー猫"
       },
@@ -562,6 +650,9 @@
       "intent": [
         "comfort",
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "親指を立てて「ドンマイ」と優しく励ます三毛猫"
@@ -598,6 +689,9 @@
         "comfort",
         "celebrate"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "キラキラ涙目で「頑張ったね」と両手で称える白猫"
       },
@@ -611,6 +705,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "猫",
         "白猫",
@@ -630,6 +727,9 @@
       "id": "240702754",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "腕を組んで目を光らせ「ニャるほど」と納得するグレー猫"
@@ -664,6 +764,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "壁からひょっこり「一緒にどう？」と誘うグレー猫"
       },
@@ -694,6 +797,9 @@
         "joy"
       ],
       "id": "240702756",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "胸をなでおろして「ホッとした」と安堵する三毛猫"
       },
@@ -724,6 +830,9 @@
         "excitement"
       ],
       "id": "240702757",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「うれしい！」と宙に飛び跳ねて喜ぶ白猫"
       },
@@ -754,6 +863,10 @@
         "joy"
       ],
       "id": "240702758",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "黄色い車に乗って正面を向く白猫とグレー猫"
       },
@@ -784,6 +897,10 @@
         "joy"
       ],
       "id": "240702759",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "赤い電車に乗って移動中の3匹の猫たち"
       },
@@ -797,6 +914,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "猫",
         "電車",
@@ -814,6 +934,10 @@
         "joy"
       ],
       "id": "240702760",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "飛行機の上にしがみついて飛ぶグレー猫"
       },
@@ -847,6 +971,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "うつ伏せに倒れて「もういい」とふてくされる白猫"
       },
@@ -879,6 +1006,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "腕を組んで「うるさい」と睨みつけるグレー猫"
       },
@@ -908,6 +1038,9 @@
         "tired"
       ],
       "id": "240702763",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ナイトキャップ姿で「眠い」とあくびするグレー猫"
       },
@@ -941,6 +1074,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "6時の時計の横で「早起きしました」と座るグレー猫"
       },
@@ -973,6 +1110,9 @@
       "id": "240702765",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "冷や汗をかいて「勘違いしてた」と焦る白猫"
@@ -1008,6 +1148,9 @@
         "answer",
         "ok"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "キリッと指さして「すぐ行きます！」と意気込む白猫"
       },
@@ -1040,6 +1183,9 @@
       "id": "240702767",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ウインクして「やったね」と飛び上がる白猫"
@@ -1074,6 +1220,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "フォークとナイフを持って「ゴハン行こう」と誘う白猫"
       },
@@ -1103,6 +1252,9 @@
         "joy"
       ],
       "id": "240702769",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "肉球マークの買い物袋を持って「買ったよ〜」と報告するグレー猫"
       },
@@ -1136,6 +1288,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "クラッカーを鳴らして「おめでとう！」と祝うグレー猫"
       },
@@ -1149,6 +1305,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "猫",
         "グレー猫",
@@ -1168,6 +1327,10 @@
       "id": "240702771",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "魔法のホウキに3匹で乗り「HAPPY HALLOWEEN」と祝う猫たち"
@@ -1203,6 +1366,10 @@
         "celebrate",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "サンタ帽をかぶり袋を担いで「MERRY CHRISTMAS」と祝うグレー猫"
       },
@@ -1236,6 +1403,10 @@
       "intent": [
         "greeting",
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "頭にみかんを乗せて「謹賀新年」と挨拶する着物姿の白猫"

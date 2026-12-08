@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、了解・OK・同意・別れ・おやすみなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,10 @@
       "id": "261998494",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "登山道で山へ行こうよと誘う白犬"
@@ -45,6 +60,11 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "日本地図の前で次はどこに登る？と尋ねる白犬"
       },
@@ -76,6 +96,10 @@
       "id": "261998496",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "赤いリュックで一緒に登るよと応じる白犬"
@@ -111,6 +135,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ハット姿でもちろんと快諾する白犬"
       },
@@ -139,7 +167,12 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "261998498",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "階段を這い上がり体力つけなきゃと息を切らす白犬"
       },
@@ -159,7 +192,8 @@
         "階段",
         "体力",
         "疲労"
-      ]
+      ],
+      "text_ja": "大類"
     },
     {
       "description": {
@@ -172,6 +206,10 @@
       "id": "261998499",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "切り株に腰掛けてお疲れーと労う白犬"
@@ -206,6 +244,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "頭を下げてお世話になりましたと感謝する白犬"
       },
@@ -219,6 +261,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白犬",
         "登山",
@@ -235,6 +280,10 @@
         "tired"
       ],
       "id": "261998501",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "足を投げ出して汗だくでへたり込む白犬"
       },
@@ -267,6 +316,10 @@
       "id": "261998502",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "帽子を掲げてありがとうと感謝する白犬"
@@ -302,6 +355,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "片手を挙げて了解ですと答える白犬"
       },
@@ -335,6 +392,11 @@
       "intent": [
         "ok"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "SUV車の横で車出しますと申し出る白犬"
       },
@@ -348,6 +410,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "白犬",
         "登山",
@@ -364,6 +429,10 @@
         "calm"
       ],
       "id": "261998505",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "てるてる坊主に手を合わせて晴れを祈る白犬"
       },
@@ -394,6 +463,10 @@
         "joy"
       ],
       "id": "261998506",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "登山口の標識の前で意気込む白犬"
       },
@@ -424,6 +497,10 @@
         "joy"
       ],
       "id": "261998507",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "木造の山小屋の前に到着した白犬"
       },
@@ -454,6 +531,10 @@
         "joy"
       ],
       "id": "261998508",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "黄色いテントの前でくつろぐ白犬"
       },
@@ -484,6 +565,10 @@
         "tired"
       ],
       "id": "261998509",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "岩の上に腰掛けて休憩中の白犬"
       },
@@ -513,9 +598,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "261998510",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "山の頂上に立って登頂！と喜ぶ白犬"
@@ -536,7 +626,8 @@
         "登頂",
         "山頂",
         "苗字入り"
-      ]
+      ],
+      "text_ja": "大類"
     },
     {
       "description": {
@@ -547,6 +638,10 @@
         "excitement"
       ],
       "id": "261998511",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "スキップするように楽しみ！とワクワクする白犬"
       },
@@ -577,6 +672,10 @@
         "calm"
       ],
       "id": "261998512",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "抜けるような青空と太陽の下に立つ白犬"
       },
@@ -607,6 +706,10 @@
         "tired"
       ],
       "id": "261998513",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "黄緑のレインウェアを着て雨に打たれる白犬"
       },
@@ -637,6 +740,11 @@
         "surprise"
       ],
       "id": "261998514",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "頭上で雷が鳴ってびっくりする白犬"
       },
@@ -667,6 +775,10 @@
         "calm"
       ],
       "id": "261998515",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "真っ白な濃霧に包まれて佇む白犬"
       },
@@ -696,7 +808,12 @@
         "fear",
         "confusion"
       ],
+      "has_text": true,
       "id": "261998516",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "曇り空を見上げて天気が心配と気にする白犬"
       },
@@ -716,7 +833,8 @@
         "天気が心配",
         "曇り空",
         "苗字入り"
-      ]
+      ],
+      "text_ja": "大類"
     },
     {
       "description": {
@@ -726,9 +844,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "261998517",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "笑顔で気をつけてと見送る白犬"
@@ -749,7 +872,8 @@
         "気をつけて",
         "見送り",
         "苗字入り"
-      ]
+      ],
+      "text_ja": "大類"
     },
     {
       "description": {
@@ -762,6 +886,10 @@
       "intent": [
         "farewell",
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "赤いキャップで手を振りまた行こうねと言う白犬"
@@ -792,6 +920,10 @@
         "calm"
       ],
       "id": "261998519",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "岩場で景色を眺めながら待ってますと待つ白犬"
       },
@@ -805,6 +937,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "白犬",
         "登山",
@@ -822,6 +957,10 @@
         "sadness"
       ],
       "id": "261998520",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ストックをついて下山する勇気ある撤退の白犬"
       },
@@ -851,9 +990,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "261998521",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "リュックと帽子を揃えて準備完了と喜ぶ白犬"
@@ -874,7 +1018,8 @@
         "準備完了",
         "リュック",
         "苗字入り"
-      ]
+      ],
+      "text_ja": "大類"
     },
     {
       "description": {
@@ -884,6 +1029,10 @@
         "calm"
       ],
       "id": "261998522",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "林の中で先に行っててと声をかける白犬"
       },
@@ -913,9 +1062,14 @@
         "tired",
         "excitement"
       ],
+      "has_text": true,
       "id": "261998523",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "後ろ姿で坂道を追いかけ待っててくださいと呼ぶ白犬"
@@ -936,7 +1090,8 @@
         "待っててください",
         "坂道",
         "苗字入り"
-      ]
+      ],
+      "text_ja": "大類"
     },
     {
       "description": {
@@ -946,7 +1101,12 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "261998524",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "岩場をぐんぐん登りもうすぐ追いつきますと伝える白犬"
       },
@@ -966,7 +1126,8 @@
         "追いつきます",
         "岩場",
         "苗字入り"
-      ]
+      ],
+      "text_ja": "大類"
     },
     {
       "description": {
@@ -976,9 +1137,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "261998525",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "緑の山を背に出発と意気込む白犬"
@@ -999,7 +1165,8 @@
         "出発",
         "山",
         "苗字入り"
-      ]
+      ],
+      "text_ja": "大類"
     },
     {
       "description": {
@@ -1010,6 +1177,10 @@
         "sadness"
       ],
       "id": "261998526",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "足をさすって筋肉痛にうなだれる白犬"
       },
@@ -1040,6 +1211,11 @@
         "excitement"
       ],
       "id": "261998527",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "大きなザックを背負ってのぼりを進む白犬"
       },
@@ -1069,7 +1245,12 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "261998528",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "軽快な足取りでくだりを下山する白犬"
       },
@@ -1089,7 +1270,8 @@
         "くだり",
         "下山",
         "苗字入り"
-      ]
+      ],
+      "text_ja": "大類"
     },
     {
       "description": {
@@ -1099,9 +1281,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "261998529",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "両手を上げてやっほーと叫ぶ白犬"
@@ -1122,7 +1309,8 @@
         "やっほー",
         "山頂",
         "苗字入り"
-      ]
+      ],
+      "text_ja": "大類"
     },
     {
       "description": {
@@ -1133,6 +1321,11 @@
         "joy"
       ],
       "id": "261998530",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "正座しておにぎりを食べる食事中の白犬"
       },
@@ -1161,7 +1354,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "261998531",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "満足げに楽しかった！と振り返る白犬"
       },
@@ -1181,7 +1379,8 @@
         "楽しかった",
         "満足",
         "苗字入り"
-      ]
+      ],
+      "text_ja": "大類"
     },
     {
       "description": {
@@ -1194,6 +1393,10 @@
       "id": "261998532",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "お家の前で帰宅しましたと報告する白犬"
@@ -1224,7 +1427,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "261998533",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "オレンジ帽で今日も行くよと張り切る白犬"
       },
@@ -1244,7 +1452,8 @@
         "今日も行くよ",
         "キャップ",
         "苗字入り"
-      ]
+      ],
+      "text_ja": "大類"
     }
   ],
   "license": "CC0-1.0",

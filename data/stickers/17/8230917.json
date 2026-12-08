@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "family"
+    ],
+    "dialect": "関西弁",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、別れ・おやすみ・あいさつ・お願いなどのやり取りに使える丁寧な表現（関西弁）のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -30,6 +41,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "りょー",
         "魔法少女",
@@ -48,6 +62,9 @@
       "id": "205040919",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "やほー！ ハート杖のピンク魔法少女"
@@ -68,6 +85,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "やほー",
         "魔法少女",
@@ -106,6 +126,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "疑問",
         "はてな",
@@ -141,6 +164,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "神",
         "感動",
@@ -176,6 +203,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "驚き",
         "びっくり",
@@ -194,6 +224,9 @@
       "id": "205040923",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "遅れます リボンに乗って飛ぶピンク魔法少女"
@@ -214,6 +247,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "遅れます",
         "遅刻",
@@ -249,6 +285,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "ニヤリ",
         "企み",
@@ -267,6 +307,10 @@
       "id": "205040925",
       "intent": [
         "no"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ちゃう そうじゃない。 ピンクうさぎ"
@@ -287,6 +331,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ちゃう",
         "否定",
@@ -305,6 +352,9 @@
       "id": "205040926",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "大丈夫？ 心配する紫眼鏡魔法少女"
@@ -344,6 +394,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "行ってらっしゃい 本を持つ紫眼鏡魔法少女"
       },
@@ -379,6 +432,9 @@
         "calm"
       ],
       "id": "205040928",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "急いで向かってます 三日月に乗る紫魔法少女"
       },
@@ -493,6 +549,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "おめでとう！ クラッカーを鳴らす紫魔法少女"
       },
@@ -530,6 +589,9 @@
       "id": "205040932",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ばいばい 三日月から手を振る紫魔法少女"
@@ -696,6 +758,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "dialect"
+      ],
       "tags": [
         "なんでやねん",
         "ツッコミ",
@@ -714,6 +780,9 @@
       "id": "205040937",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ありがとう…！ 号泣する赤髪魔法少女"
@@ -784,7 +853,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": false,
       "id": "205040939",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "あっかんべーをする赤髪魔法少女"
       },
@@ -839,6 +913,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "お待ちしています",
         "待機",
@@ -889,6 +967,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "205040942",
       "intent": [
         "request"
@@ -918,7 +997,8 @@
         "王冠",
         "魔法少女",
         "水色"
-      ]
+      ],
+      "text_ja": "お題募集"
     },
     {
       "description": {
@@ -982,6 +1062,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "もふもふ",
         "癒し不足",
@@ -1020,6 +1103,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "申し訳ない",
         "謝罪",
@@ -1035,9 +1121,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "205040946",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "＊少しお待ちください 宇宙シルエット"
@@ -1058,13 +1148,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "少しお待ちください",
         "待機",
         "宇宙",
         "魔法少女",
         "敬語"
-      ]
+      ],
+      "text_ja": "＊少しお待ちください"
     },
     {
       "description": {
@@ -1076,6 +1170,9 @@
       "id": "205040947",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "おかえりー 赤い本を持つ水色角少女"
@@ -1115,6 +1212,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "行ってきます 振り返る緑髪魔法少女"
       },
@@ -1152,6 +1252,9 @@
       "id": "205040949",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "よろしくお願いします 鈴紐の緑髪魔法少女"
@@ -1191,6 +1294,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "もしもし病院ですか？ スマホ緑髪魔法少女"
       },
@@ -1210,6 +1316,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "もしもし病院ですか",
         "スマホ",
@@ -1225,6 +1334,7 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": false,
       "id": "205040951",
       "name": {
         "ja": "黄色いオーラの中でぽかんとする緑髪魔法少女"
@@ -1245,6 +1355,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "ぽかん",
         "脱力",
@@ -1261,6 +1374,9 @@
         "tired"
       ],
       "id": "205040952",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "充電中… 宙に浮く緑髪魔法少女"
       },
@@ -1368,7 +1484,13 @@
       "emotion": [
         "love"
       ],
+      "has_text": true,
       "id": "205040955",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "パンダに抱えられる緑髪魔法少女"
       },
@@ -1394,7 +1516,8 @@
         "マスコット",
         "魔法少女",
         "緑"
-      ]
+      ],
+      "text_ja": "りーちゃん"
     },
     {
       "description": {
@@ -1403,9 +1526,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "205040956",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "おやすみ！ 布団で眠る黄色い丸キャラ"
@@ -1432,7 +1559,8 @@
         "布団",
         "マスコット",
         "魔法少女"
-      ]
+      ],
+      "text_ja": "おやすみ！"
     },
     {
       "description": {
@@ -1444,6 +1572,9 @@
       "id": "205040957",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "てき が なかま に なりたそうに こちら を みている！"

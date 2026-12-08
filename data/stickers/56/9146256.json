@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、あいさつ・質問・お願いなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -7,6 +17,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "234848478",
       "intent": [
         "ok",
@@ -25,13 +36,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "河童",
         "妖怪",
         "了解",
         "サムズアップ",
         "手描き"
-      ]
+      ],
+      "text_ja": "りょーかい!"
     },
     {
       "description": {
@@ -40,6 +55,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "234848479",
       "name": {
         "ja": "滝涙で泣く河童のうわーん"
@@ -60,7 +76,8 @@
         "大泣き",
         "涙",
         "悲しい"
-      ]
+      ],
+      "text_ja": "うわーん"
     },
     {
       "description": {
@@ -71,6 +88,9 @@
         "love"
       ],
       "id": "234848480",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "きゅうりを持って目をハートにする河童のうまい!!"
       },
@@ -99,6 +119,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "234848481",
       "intent": [
         "comfort",
@@ -123,7 +144,8 @@
         "落ち着いて",
         "誘い",
         "ユーモア"
-      ]
+      ],
+      "text_ja": "とりあえずおちついて"
     },
     {
       "description": {
@@ -133,7 +155,11 @@
         "anger",
         "excitement"
       ],
+      "has_text": true,
       "id": "234848482",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "パンチを繰り出す河童のくらえー!"
       },
@@ -147,13 +173,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "河童",
         "パンチ",
         "ツッコミ",
         "攻撃",
         "ギャグ"
-      ]
+      ],
+      "text_ja": "くらえー!"
     },
     {
       "description": {
@@ -163,6 +193,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "234848483",
       "name": {
         "ja": "キラキラ輝く河童のパァァァア"
@@ -177,13 +208,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "河童",
         "キラキラ",
         "感激",
         "嬉しい",
         "笑顔"
-      ]
+      ],
+      "text_ja": "パァァァア"
     },
     {
       "description": {
@@ -224,6 +259,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "234848485",
       "intent": [
         "apology"
@@ -241,13 +277,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "河童",
         "ごめん",
         "謝罪",
         "ゆるい",
         "手描き"
-      ]
+      ],
+      "text_ja": "ごめんしゃい"
     },
     {
       "description": {
@@ -256,6 +296,7 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "234848486",
       "name": {
         "ja": "青筋を立てて睨む河童の尻子玉抜くぞ!!"
@@ -276,7 +317,8 @@
         "尻子玉",
         "睨む",
         "妖怪"
-      ]
+      ],
+      "text_ja": "尻子玉抜くぞ!!"
     },
     {
       "description": {
@@ -304,6 +346,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "河童",
         "お疲れ様",
@@ -320,6 +365,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "234848488",
       "name": {
         "ja": "頭にきゅうりを掲げる河童のきゅうり!!"
@@ -340,7 +386,8 @@
         "好物",
         "嬉しい",
         "妖怪"
-      ]
+      ],
+      "text_ja": "きゅうり!!"
     },
     {
       "description": {
@@ -350,6 +397,7 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "234848489",
       "intent": [
         "thanks"
@@ -373,7 +421,8 @@
         "感謝",
         "ひょっこり",
         "笑顔"
-      ]
+      ],
+      "text_ja": "ありがとう!"
     },
     {
       "description": {
@@ -383,6 +432,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "234848490",
       "intent": [
         "farewell",
@@ -407,7 +457,8 @@
         "出発",
         "お出かけ",
         "挨拶"
-      ]
+      ],
+      "text_ja": "いってきます"
     },
     {
       "description": {
@@ -416,6 +467,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "234848491",
       "intent": [
         "greeting"
@@ -439,7 +491,8 @@
         "呼びかけ",
         "逆さま",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おーい"
     },
     {
       "description": {
@@ -481,6 +534,7 @@
         "confusion",
         "sadness"
       ],
+      "has_text": true,
       "id": "234848493",
       "intent": [
         "question"
@@ -504,7 +558,8 @@
         "疑問",
         "困惑",
         "横向き"
-      ]
+      ],
+      "text_ja": "…"
     },
     {
       "description": {
@@ -513,6 +568,7 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "234848494",
       "name": {
         "ja": "地団駄を踏む河童のキーッ"
@@ -533,7 +589,8 @@
         "地団駄",
         "キーッ",
         "イライラ"
-      ]
+      ],
+      "text_ja": "キーッ"
     },
     {
       "description": {
@@ -575,6 +632,7 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "234848496",
       "intent": [
         "question"
@@ -598,7 +656,8 @@
         "きゅうり",
         "吹き出す",
         "衝撃"
-      ]
+      ],
+      "text_ja": "なんだって!?"
     },
     {
       "description": {
@@ -608,6 +667,7 @@
         "anger",
         "disgust"
       ],
+      "has_text": true,
       "id": "234848497",
       "intent": [
         "refuse",
@@ -632,7 +692,8 @@
         "駄々",
         "拒否",
         "バタバタ"
-      ]
+      ],
+      "text_ja": "やだ"
     },
     {
       "description": {
@@ -641,6 +702,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "234848498",
       "intent": [
         "farewell"
@@ -664,7 +726,8 @@
         "さよなら",
         "手を振る",
         "別れ"
-      ]
+      ],
+      "text_ja": "ばい"
     },
     {
       "description": {
@@ -674,6 +737,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "234848499",
       "name": {
         "ja": "床を叩いて爆笑する河童のあーっはっはっはっ"
@@ -694,7 +758,8 @@
         "大笑い",
         "面白い",
         "笑顔"
-      ]
+      ],
+      "text_ja": "あーっはっはっはっ"
     },
     {
       "description": {
@@ -753,6 +818,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "河童",
         "すみません",
@@ -768,6 +836,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "234848502",
       "intent": [
         "ok",
@@ -792,7 +861,8 @@
         "返事",
         "バンザイ",
         "了解"
-      ]
+      ],
+      "text_ja": "はぁ〜い"
     },
     {
       "description": {
@@ -801,6 +871,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "234848503",
       "intent": [
         "question",
@@ -819,13 +890,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "河童",
         "質問",
         "声かけ",
         "丁寧",
         "相談"
-      ]
+      ],
+      "text_ja": "ちょっとよろしい"
     },
     {
       "description": {
@@ -835,6 +910,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "234848504",
       "intent": [
         "answer",
@@ -859,7 +935,8 @@
         "返事",
         "元気",
         "挙手"
-      ]
+      ],
+      "text_ja": "はぁ〜い"
     },
     {
       "description": {
@@ -872,6 +949,9 @@
       "id": "234848505",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "肩掛けバッグで誘う河童のたべにいこー"
@@ -902,6 +982,7 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "234848506",
       "intent": [
         "request"
@@ -925,7 +1006,8 @@
         "蝶",
         "おねだり",
         "ゆるい"
-      ]
+      ],
+      "text_ja": "ほちい。"
     },
     {
       "description": {
@@ -935,6 +1017,7 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "234848507",
       "intent": [
         "farewell",
@@ -959,7 +1042,8 @@
         "睡眠",
         "夜",
         "リラックス"
-      ]
+      ],
+      "text_ja": "おやすみ"
     },
     {
       "description": {
@@ -1003,7 +1087,11 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "234848509",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "しりこだまを差し出す河童のあげる!"
       },
@@ -1017,13 +1105,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "河童",
         "あげる",
         "尻子玉",
         "プレゼント",
         "妖怪"
-      ]
+      ],
+      "text_ja": "あげる!"
     },
     {
       "description": {
@@ -1033,6 +1125,7 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "234848510",
       "intent": [
         "thanks"
@@ -1056,7 +1149,8 @@
         "満腹",
         "食事",
         "感謝"
-      ]
+      ],
+      "text_ja": "ごちそう"
     },
     {
       "description": {
@@ -1066,6 +1160,7 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "234848511",
       "intent": [
         "greeting",
@@ -1084,13 +1179,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "河童",
         "お辞儀",
         "ペコっ",
         "挨拶",
         "礼儀"
-      ]
+      ],
+      "text_ja": "ペコっ"
     },
     {
       "description": {
@@ -1100,6 +1199,7 @@
         "anger",
         "sadness"
       ],
+      "has_text": true,
       "id": "234848512",
       "name": {
         "ja": "ふてくされる河童のべつにいい"
@@ -1120,7 +1220,8 @@
         "不機嫌",
         "べつにいい",
         "すねる"
-      ]
+      ],
+      "text_ja": "べつにいい"
     },
     {
       "description": {
@@ -1130,7 +1231,11 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "234848513",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "よだれを垂らす河童のおなかすいた"
       },
@@ -1150,7 +1255,8 @@
         "空腹",
         "よだれ",
         "食事"
-      ]
+      ],
+      "text_ja": "おなかすいた"
     },
     {
       "description": {
@@ -1159,6 +1265,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "234848514",
       "intent": [
         "refuse",
@@ -1183,7 +1290,8 @@
         "きゅうり",
         "作業中",
         "断る"
-      ]
+      ],
+      "text_ja": "いまいそがしい。"
     },
     {
       "description": {
@@ -1193,6 +1301,7 @@
         "disgust",
         "calm"
       ],
+      "has_text": true,
       "id": "234848515",
       "intent": [
         "question"
@@ -1210,13 +1319,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "河童",
         "ふうん",
         "無関心",
         "塩対応",
         "ツッコミ"
-      ]
+      ],
+      "text_ja": "ふうん"
     },
     {
       "description": {
@@ -1259,6 +1372,9 @@
       "id": "234848517",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "耳を塞ぐ河童のきこえないよーだ"

@@ -1,4 +1,16 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "family",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "大きな文字表現を中心に、別れ・おやすみ・質問・返答などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -7,9 +19,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "176541462",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "黄色い小鳥のおはよう"
@@ -30,7 +47,8 @@
         "おはよう",
         "挨拶",
         "見やすい"
-      ]
+      ],
+      "text_ja": "おはよう"
     },
     {
       "description": {
@@ -40,9 +58,14 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "176541463",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "目を閉じる白い小鳥のおやすみ"
@@ -63,7 +86,8 @@
         "おやすみ",
         "睡眠",
         "夜"
-      ]
+      ],
+      "text_ja": "おやすみ"
     },
     {
       "description": {
@@ -73,9 +97,14 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "176541464",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "青い小鳥のもう寝ます"
@@ -96,7 +125,8 @@
         "もう寝ます",
         "就寝",
         "連絡"
-      ]
+      ],
+      "text_ja": "もう寝ます"
     },
     {
       "description": {
@@ -106,9 +136,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "176541465",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "翼を広げるインコの今起きた"
@@ -129,7 +164,8 @@
         "今起きた",
         "朝",
         "連絡"
-      ]
+      ],
+      "text_ja": "今起きた"
     },
     {
       "description": {
@@ -139,9 +175,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "176541466",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "オレンジ色の小鳥の薬飲んだよ"
@@ -163,7 +204,8 @@
         "見守り",
         "シニア",
         "連絡"
-      ]
+      ],
+      "text_ja": "薬飲んだよ"
     },
     {
       "description": {
@@ -172,9 +214,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "176541467",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "首を傾げる白文鳥のいつ帰る?"
@@ -195,7 +242,8 @@
         "いつ帰る",
         "家族",
         "連絡"
-      ]
+      ],
+      "text_ja": "いつ帰る?"
     },
     {
       "description": {
@@ -205,9 +253,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "176541468",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "笑顔の緑の小鳥のありがとう"
@@ -228,7 +281,8 @@
         "ありがとう",
         "感謝",
         "お礼"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -238,10 +292,15 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "176541469",
       "intent": [
         "thanks",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "黒い文鳥のこちらこそ"
@@ -262,7 +321,8 @@
         "こちらこそ",
         "感謝",
         "挨拶"
-      ]
+      ],
+      "text_ja": "こちらこそ"
     },
     {
       "description": {
@@ -271,9 +331,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "176541470",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "オカメインコの元気です"
@@ -294,7 +359,8 @@
         "元気です",
         "見守り",
         "安否確認"
-      ]
+      ],
+      "text_ja": "元気です"
     },
     {
       "description": {
@@ -304,7 +370,11 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "176541471",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "困り顔のスズメの調子悪い"
       },
@@ -324,7 +394,8 @@
         "調子悪い",
         "体調不良",
         "見守り"
-      ]
+      ],
+      "text_ja": "調子悪い"
     },
     {
       "description": {
@@ -334,9 +405,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "176541472",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "白い小鳥の出かけます"
@@ -357,7 +433,8 @@
         "出かけます",
         "外出",
         "連絡"
-      ]
+      ],
+      "text_ja": "出かけます"
     },
     {
       "description": {
@@ -367,7 +444,12 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "176541473",
+      "motif": [
+        "animal",
+        "text_only"
+      ],
       "name": {
         "ja": "青い小鳥の寄り合いです"
       },
@@ -387,7 +469,8 @@
         "寄り合い",
         "シニア",
         "連絡"
-      ]
+      ],
+      "text_ja": "寄り合いです"
     },
     {
       "description": {
@@ -397,7 +480,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "176541474",
+      "motif": [
+        "animal",
+        "text_only"
+      ],
       "name": {
         "ja": "笑顔の黄色い小鳥の旅行です"
       },
@@ -417,7 +505,8 @@
         "旅行です",
         "旅行",
         "連絡"
-      ]
+      ],
+      "text_ja": "旅行です"
     },
     {
       "description": {
@@ -427,9 +516,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "176541475",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "オレンジ色の小鳥の帰ります"
@@ -450,7 +544,8 @@
         "帰ります",
         "帰宅",
         "連絡"
-      ]
+      ],
+      "text_ja": "帰ります"
     },
     {
       "description": {
@@ -459,9 +554,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "176541476",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "黒い小鳥のただいま"
@@ -482,7 +582,8 @@
         "ただいま",
         "帰宅",
         "挨拶"
-      ]
+      ],
+      "text_ja": "ただいま"
     },
     {
       "description": {
@@ -492,7 +593,12 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "176541477",
+      "motif": [
+        "animal",
+        "text_only"
+      ],
       "name": {
         "ja": "しょんぼりしたインコの風邪ひいた"
       },
@@ -512,7 +618,8 @@
         "風邪ひいた",
         "体調不良",
         "連絡"
-      ]
+      ],
+      "text_ja": "風邪ひいた"
     },
     {
       "description": {
@@ -522,9 +629,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "176541478",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "緑の小鳥の散歩に行きます"
@@ -545,7 +657,8 @@
         "散歩",
         "外出",
         "連絡"
-      ]
+      ],
+      "text_ja": "散歩に行きます"
     },
     {
       "description": {
@@ -554,7 +667,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "176541479",
+      "motif": [
+        "animal",
+        "text_only"
+      ],
       "name": {
         "ja": "喜ぶオカメインコのうれしい"
       },
@@ -574,7 +692,8 @@
         "うれしい",
         "喜び",
         "笑顔"
-      ]
+      ],
+      "text_ja": "うれしい"
     },
     {
       "description": {
@@ -583,9 +702,14 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "176541480",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "目を閉じて謝る白い小鳥のごめんネ"
@@ -600,13 +724,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "小鳥",
         "デカ文字",
         "ごめんネ",
         "謝罪",
         "反省"
-      ]
+      ],
+      "text_ja": "ごめんネ"
     },
     {
       "description": {
@@ -616,6 +744,10 @@
         "sadness"
       ],
       "id": "176541481",
+      "motif": [
+        "animal",
+        "text_only"
+      ],
       "name": {
         "ja": "うるうるした小鳥の悲しい"
       },
@@ -644,7 +776,12 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "176541482",
+      "motif": [
+        "animal",
+        "text_only"
+      ],
       "name": {
         "ja": "眉を吊り上げる白い小鳥の腹が立つ"
       },
@@ -664,7 +801,8 @@
         "腹が立つ",
         "怒り",
         "不満"
-      ]
+      ],
+      "text_ja": "腹が立つ"
     },
     {
       "description": {
@@ -674,10 +812,15 @@
         "anger",
         "disgust"
       ],
+      "has_text": true,
       "id": "176541483",
       "intent": [
         "refuse",
         "no"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "拒否する青い小鳥のいやです"
@@ -698,7 +841,8 @@
         "いやです",
         "拒否",
         "断る"
-      ]
+      ],
+      "text_ja": "いやです"
     },
     {
       "description": {
@@ -707,10 +851,14 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "176541484",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "厳しい顔のスズメのダメです"
@@ -731,7 +879,8 @@
         "ダメです",
         "禁止",
         "拒否"
-      ]
+      ],
+      "text_ja": "ダメです"
     },
     {
       "description": {
@@ -741,10 +890,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "176541485",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "笑顔の黄色い小鳥の問題ないよ"
@@ -765,7 +919,8 @@
         "問題ないよ",
         "大丈夫",
         "安心"
-      ]
+      ],
+      "text_ja": "問題ないよ"
     },
     {
       "description": {
@@ -774,9 +929,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "176541486",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "緑の小鳥の今、仕事中?"
@@ -797,7 +957,8 @@
         "仕事中",
         "確認",
         "連絡"
-      ]
+      ],
+      "text_ja": "今、仕事中?"
     },
     {
       "description": {
@@ -806,9 +967,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "176541487",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "黒い小鳥の今忙しい?"
@@ -829,7 +995,8 @@
         "忙しい",
         "確認",
         "連絡"
-      ]
+      ],
+      "text_ja": "今忙しい?"
     },
     {
       "description": {
@@ -839,9 +1006,14 @@
         "fear",
         "surprise"
       ],
+      "has_text": true,
       "id": "176541489",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "真剣な顔のオレンジの小鳥の緊急!"
@@ -862,7 +1034,8 @@
         "緊急",
         "急用",
         "見守り"
-      ]
+      ],
+      "text_ja": "緊急!"
     },
     {
       "description": {
@@ -872,9 +1045,14 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "176541491",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "恐縮するインコのこんな時間にごめんね"
@@ -889,13 +1067,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "インコ",
         "デカ文字",
         "こんな時間にごめんね",
         "謝罪",
         "連絡"
-      ]
+      ],
+      "text_ja": "こんな時間にごめんね"
     },
     {
       "description": {
@@ -904,9 +1086,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "176541493",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "白い小鳥のちょっと確認だけど…"
@@ -927,7 +1114,8 @@
         "確認",
         "相談",
         "連絡"
-      ]
+      ],
+      "text_ja": "ちょっと確認だけど…"
     },
     {
       "description": {
@@ -936,9 +1124,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "176541495",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "青い小鳥のさっき電話くれた?"
@@ -959,7 +1152,8 @@
         "電話",
         "着信",
         "確認"
-      ]
+      ],
+      "text_ja": "さっき電話くれた?"
     },
     {
       "description": {
@@ -969,9 +1163,14 @@
         "calm",
         "fear"
       ],
+      "has_text": true,
       "id": "176541499",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "白い小鳥のすぐにラインで返事ください"
@@ -992,7 +1191,8 @@
         "返事ください",
         "連絡",
         "見守り"
-      ]
+      ],
+      "text_ja": "すぐにラインで返事ください"
     },
     {
       "description": {
@@ -1002,7 +1202,11 @@
         "fear",
         "surprise"
       ],
+      "has_text": true,
       "id": "176541501",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "驚くスズメの不審電話あったよ"
       },
@@ -1023,7 +1227,8 @@
         "防犯",
         "見守り",
         "シニア"
-      ]
+      ],
+      "text_ja": "不審電話あったよ"
     },
     {
       "description": {
@@ -1032,9 +1237,14 @@
       "emotion": [
         "fear"
       ],
+      "has_text": true,
       "id": "176541503",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "困り顔のオカメインコのすぐ来て!"
@@ -1055,7 +1265,8 @@
         "すぐ来て",
         "緊急",
         "見守り"
-      ]
+      ],
+      "text_ja": "すぐ来て!"
     },
     {
       "description": {
@@ -1065,10 +1276,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "176541506",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "緑の小鳥の分かったっ"
@@ -1083,13 +1299,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "小鳥",
         "デカ文字",
         "分かった",
         "了解",
         "返事"
-      ]
+      ],
+      "text_ja": "分かったっ"
     },
     {
       "description": {
@@ -1099,10 +1319,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "176541508",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "ウィンクする白い小鳥の了解です"
@@ -1117,13 +1342,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "小鳥",
         "デカ文字",
         "了解です",
         "了解",
         "敬語"
-      ]
+      ],
+      "text_ja": "了解です"
     },
     {
       "description": {
@@ -1132,10 +1361,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "176541510",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "黒い小鳥のOK"
@@ -1156,7 +1390,8 @@
         "OK",
         "了解",
         "見やすい"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -1166,9 +1401,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "176541515",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "喜ぶインコのおめでとう"
@@ -1189,7 +1429,8 @@
         "おめでとう",
         "お祝い",
         "祝福"
-      ]
+      ],
+      "text_ja": "おめでとう"
     },
     {
       "description": {
@@ -1199,9 +1440,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "176541517",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "笑顔の黄色い小鳥のがんばって"
@@ -1222,7 +1468,8 @@
         "がんばって",
         "応援",
         "エール"
-      ]
+      ],
+      "text_ja": "がんばって"
     },
     {
       "description": {
@@ -1232,9 +1479,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "176541523",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "オレンジ色の小鳥のまたね"
@@ -1255,7 +1507,8 @@
         "またね",
         "別れ",
         "挨拶"
-      ]
+      ],
+      "text_ja": "またね"
     },
     {
       "description": {
@@ -1265,9 +1518,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "176541525",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "青い小鳥のじゃあね"
@@ -1288,7 +1546,8 @@
         "じゃあね",
         "またね",
         "別れ"
-      ]
+      ],
+      "text_ja": "じゃあね"
     }
   ],
   "license": "CC0-1.0",

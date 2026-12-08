@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、返答・あいさつ・同意などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,10 +18,15 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "262014230",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "おつかれと花束を添えた水彩メッセージ"
@@ -26,13 +41,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "水彩",
         "ねぎらい",
         "花束",
         "お疲れさま"
-      ]
+      ],
+      "text_ja": "おつかれ"
     },
     {
       "description": {
@@ -47,6 +67,10 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "おつかれさまでしたとチューリップのメッセージ"
       },
@@ -60,6 +84,11 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite",
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "水彩",
@@ -76,10 +105,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "262014232",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "よろですと笑顔のリボンキャラ"
@@ -94,13 +127,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "よろしく",
         "リボン",
         "ハート",
         "笑顔"
-      ]
+      ],
+      "text_ja": "よろです"
     },
     {
       "description": {
@@ -110,10 +148,14 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "262014233",
       "intent": [
         "request",
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "よろしくお願いします!!と四つ葉のクローバー"
@@ -128,13 +170,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "よろしく",
         "クローバー",
         "敬語",
         "水彩"
-      ]
+      ],
+      "text_ja": "よろしくお願いします!!"
     },
     {
       "description": {
@@ -144,9 +191,13 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "262014234",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "いそいで行きますと走る青い車"
@@ -161,13 +212,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "車",
         "急ぎ",
         "移動",
         "敬語"
-      ]
+      ],
+      "text_ja": "いそいで行きます"
     },
     {
       "description": {
@@ -177,10 +233,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "262014235",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "food",
+        "object"
       ],
       "name": {
         "ja": "OKとキャンディ・イチゴの水彩メッセージ"
@@ -195,13 +256,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "オーケー",
         "イチゴ",
         "キャンディ",
         "水彩"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -211,11 +277,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "262014236",
       "intent": [
         "ok",
         "agree",
         "answer"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "はーい！了解ですと花飾りのメッセージ"
@@ -230,13 +300,19 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite",
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "了解",
         "返事",
         "花",
         "敬語"
-      ]
+      ],
+      "text_ja": "はーい！了解です"
     },
     {
       "description": {
@@ -246,10 +322,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "262014237",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "了解と虹色のOKサイン"
@@ -264,13 +344,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "pop"
+      ],
       "tags": [
         "手描き",
         "了解",
         "虹",
         "オーケー",
         "カラフル"
-      ]
+      ],
+      "text_ja": "了解"
     },
     {
       "description": {
@@ -280,10 +365,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "262014238",
       "intent": [
         "answer",
         "agree"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "は〜い!!と音符が舞う水色の返事"
@@ -298,13 +387,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "返事",
         "音符",
         "水彩",
         "リボン"
-      ]
+      ],
+      "text_ja": "は〜い!!"
     },
     {
       "description": {
@@ -314,10 +407,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "262014239",
       "intent": [
         "answer",
         "request"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "まってまーす!!と紫のマグカップ"
@@ -332,13 +430,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "待機",
         "マグカップ",
         "音符",
         "水彩"
-      ]
+      ],
+      "text_ja": "まってまーす!!"
     },
     {
       "description": {
@@ -348,10 +450,14 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "262014240",
       "intent": [
         "comfort",
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "気をつけて!!!!!とハートと電球の気遣い"
@@ -366,13 +472,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "気遣い",
         "ハート",
         "電球",
         "水彩"
-      ]
+      ],
+      "text_ja": "気をつけて!!!!!"
     },
     {
       "description": {
@@ -382,7 +493,12 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "262014241",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "たのしみにしています！とバッグと星"
       },
@@ -396,13 +512,19 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite",
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "楽しみ",
         "わくわく",
         "バッグ",
         "敬語"
-      ]
+      ],
+      "text_ja": "たのしみにしています！"
     },
     {
       "description": {
@@ -413,6 +535,9 @@
         "fear"
       ],
       "id": "262014242",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "衝撃で固まるリボンキャラ"
       },
@@ -426,6 +551,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "ショック",
@@ -442,9 +571,13 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "262014243",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "え？と驚くリボンキャラ"
@@ -459,13 +592,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "驚き",
         "疑問",
         "汗",
         "リボン"
-      ]
+      ],
+      "text_ja": "え？"
     },
     {
       "description": {
@@ -476,6 +614,9 @@
         "tired"
       ],
       "id": "262014244",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "落ち込んで俯くリボンキャラ"
       },
@@ -489,6 +630,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "落ち込み",
@@ -505,7 +649,11 @@
         "anger",
         "excitement"
       ],
+      "has_text": true,
       "id": "262014245",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "メラメラと炎に包まれる怒りのリボンキャラ"
       },
@@ -519,13 +667,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "怒り",
         "炎",
         "メラメラ",
         "リボン"
-      ]
+      ],
+      "text_ja": "メラメラ"
     },
     {
       "description": {
@@ -535,7 +687,12 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "262014246",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "キャー!!とはしゃぐリボンキャラ"
       },
@@ -549,13 +706,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "歓喜",
         "はしゃぐ",
         "キャンディ",
         "リボン"
-      ]
+      ],
+      "text_ja": "キャー!!"
     },
     {
       "description": {
@@ -565,10 +727,14 @@
         "confusion",
         "sadness"
       ],
+      "has_text": true,
       "id": "262014247",
       "intent": [
         "request",
         "apology"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "すみませんお願いします!!とマスク姿のキャラ"
@@ -583,13 +749,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "お願い",
         "謝罪",
         "マスク",
         "敬語"
-      ]
+      ],
+      "text_ja": "すみません お願いします!!"
     },
     {
       "description": {
@@ -599,7 +770,11 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "262014248",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "かわいいと微笑むピンクのハート"
       },
@@ -613,13 +788,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "かわいい",
         "ハート",
         "愛情",
         "水彩"
-      ]
+      ],
+      "text_ja": "かわいい"
     },
     {
       "description": {
@@ -629,9 +809,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "262014249",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "Good Morning おはようございますと太陽と花"
@@ -646,13 +830,19 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite",
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "朝",
         "挨拶",
         "太陽",
         "敬語"
-      ]
+      ],
+      "text_ja": "Good Morning おはようございます"
     },
     {
       "description": {
@@ -667,6 +857,9 @@
         "farewell",
         "comfort"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "Good night!と三日月のメッセージ"
       },
@@ -680,6 +873,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "おやすみ",
@@ -696,9 +892,13 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "262014251",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "いつもいつも本当にありがとうございますとハート"
@@ -713,13 +913,19 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite",
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "感謝",
         "ハート",
         "敬語",
         "水彩"
-      ]
+      ],
+      "text_ja": "いつもいつも本当にありがとうございます"
     },
     {
       "description": {
@@ -729,9 +935,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "262014252",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "ありがとー!!とピンクのハート枠"
@@ -746,13 +957,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "感謝",
         "ハート",
         "花",
         "水彩"
-      ]
+      ],
+      "text_ja": "ありがとー!!"
     },
     {
       "description": {
@@ -762,9 +978,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "262014253",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "ありがとうございましたと花束・音符"
@@ -779,13 +1000,19 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite",
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "感謝",
         "花束",
         "音符",
         "敬語"
-      ]
+      ],
+      "text_ja": "ありがとうございました"
     },
     {
       "description": {
@@ -795,9 +1022,14 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "262014254",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "Thank you いつもありがとうと花束"
@@ -812,13 +1044,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "感謝",
         "英語",
         "花束",
         "ハート"
-      ]
+      ],
+      "text_ja": "Thank you"
     },
     {
       "description": {
@@ -828,10 +1065,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "262014255",
       "intent": [
         "agree",
         "request"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ぜひぜひとはずむハートと音符"
@@ -846,13 +1087,19 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn",
+        "pop"
+      ],
       "tags": [
         "手描き",
         "賛成",
         "ぜひ",
         "音符",
         "ハート"
-      ]
+      ],
+      "text_ja": "ぜひぜひ"
     },
     {
       "description": {
@@ -862,7 +1109,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "262014256",
+      "motif": [
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "すごーくうれしいですとイチゴの輪"
       },
@@ -876,13 +1128,19 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite",
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "嬉しい",
         "イチゴ",
         "ハート",
         "敬語"
-      ]
+      ],
+      "text_ja": "すごーくうれしいです"
     },
     {
       "description": {
@@ -892,9 +1150,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "262014257",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "food",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "HAPPY BIRTHDAYとイチゴの誕生日ケーキ"
@@ -909,13 +1173,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "誕生日",
         "ケーキ",
         "お祝い",
         "英語"
-      ]
+      ],
+      "text_ja": "HAPPY BIRTHDAY"
     },
     {
       "description": {
@@ -925,9 +1194,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "262014258",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "おめでとうございますとプレゼント箱"
@@ -942,13 +1216,19 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "handdrawn",
+        "pop"
+      ],
       "tags": [
         "手描き",
         "お祝い",
         "祝福",
         "プレゼント",
         "敬語"
-      ]
+      ],
+      "text_ja": "おめでとうございます"
     },
     {
       "description": {
@@ -958,7 +1238,12 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "262014259",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "わくわくドキドキとプレゼント・音符"
       },
@@ -972,13 +1257,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "わくわく",
         "どきどき",
         "プレゼント",
         "音符"
-      ]
+      ],
+      "text_ja": "わくわく ドキドキ"
     },
     {
       "description": {
@@ -987,9 +1277,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "262014260",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ごめんなさいと涙を流すリボンキャラ"
@@ -1004,13 +1298,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "謝罪",
         "涙",
         "泣く",
         "リボン"
-      ]
+      ],
+      "text_ja": "ごめんなさい"
     },
     {
       "description": {
@@ -1020,9 +1318,13 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "262014261",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "お大事にして下さいと笑顔のハート"
@@ -1037,13 +1339,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "気遣い",
         "お見舞い",
         "ハート",
         "敬語"
-      ]
+      ],
+      "text_ja": "お大事にして下さい"
     },
     {
       "description": {
@@ -1058,6 +1365,10 @@
         "comfort",
         "answer"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "ご心配なくと親指を立てるリボンキャラ"
       },
@@ -1071,6 +1382,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "安心",
@@ -1087,10 +1402,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "262014263",
       "intent": [
         "farewell",
         "answer"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "何かあったらまたれんらくします!!と笑顔のキャラ"
@@ -1105,13 +1425,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "連絡",
         "敬語",
         "リボン",
         "水彩"
-      ]
+      ],
+      "text_ja": "何かあったらまたれんらくします!!"
     },
     {
       "description": {
@@ -1121,10 +1446,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "262014264",
       "intent": [
         "apology",
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "お忙しい所すみませんと花飾りの気遣い"
@@ -1139,13 +1468,19 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite",
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "謝罪",
         "気遣い",
         "花",
         "敬語"
-      ]
+      ],
+      "text_ja": "お忙しい所すみません"
     },
     {
       "description": {
@@ -1155,10 +1490,15 @@
         "surprise",
         "calm"
       ],
+      "has_text": true,
       "id": "262014265",
       "intent": [
         "agree",
         "answer"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "なるほど!!とひらめく電球"
@@ -1173,13 +1513,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "納得",
         "電球",
         "ひらめき",
         "水彩"
-      ]
+      ],
+      "text_ja": "なるほど!!"
     },
     {
       "description": {
@@ -1189,9 +1534,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "262014266",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "やったぁ!!と飛び跳ねるように喜ぶキャラ"
@@ -1206,13 +1555,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "喜び",
         "やったー",
         "ハート",
         "リボン"
-      ]
+      ],
+      "text_ja": "やったぁ!!"
     },
     {
       "description": {
@@ -1222,10 +1575,14 @@
         "calm",
         "sadness"
       ],
+      "has_text": true,
       "id": "262014267",
       "intent": [
         "apology",
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "夜分おそくにすみませんと夜空の三日月"
@@ -1240,13 +1597,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "夜",
         "謝罪",
         "三日月",
         "敬語"
-      ]
+      ],
+      "text_ja": "夜分おそくにすみません"
     },
     {
       "description": {
@@ -1256,9 +1618,13 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "262014268",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ではではおやすみなさいと星と三日月"
@@ -1273,13 +1639,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "おやすみ",
         "夜",
         "星",
         "三日月"
-      ]
+      ],
+      "text_ja": "ではでは おやすみなさい"
     },
     {
       "description": {
@@ -1289,9 +1660,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "262014269",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "またねと手を振る花とハートのメッセージ"
@@ -1306,13 +1682,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "手描き",
         "またね",
         "別れ",
         "花",
         "ハート"
-      ]
+      ],
+      "text_ja": "またね"
     }
   ],
   "license": "CC0-1.0",

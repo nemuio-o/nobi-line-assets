@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "partner"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "食べ物・グルメモチーフを中心に、同意・慰め・気遣い・了解・OKなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +19,13 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "243745798",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "カツカレーさまですお疲れさまですの写真"
@@ -25,13 +40,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "カツカレー",
         "お疲れさま",
         "カレー",
         "写真",
         "労い"
-      ]
+      ],
+      "text_ja": "カツカレーさまです"
     },
     {
       "description": {
@@ -41,9 +60,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "243745799",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "福神漬け付きカツカレーとおつカレーの写真"
@@ -58,13 +81,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "カツカレー",
         "おつカレー",
         "お疲れ様",
         "ダジャレ",
         "写真"
-      ]
+      ],
+      "text_ja": "おつカレー"
     },
     {
       "description": {
@@ -79,6 +107,10 @@
         "comfort",
         "farewell"
       ],
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "お疲れさまでしたの文字入りカツカレー写真"
       },
@@ -92,6 +124,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "カツカレー",
         "お疲れさまでした",
@@ -108,9 +144,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "243745801",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "乙カツカレーの文字入りカツカレー写真"
@@ -125,13 +165,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "カツカレー",
         "乙",
         "お疲れ",
         "カレー",
         "写真"
-      ]
+      ],
+      "text_ja": "乙"
     },
     {
       "description": {
@@ -141,10 +185,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "243745802",
       "intent": [
         "comfort",
         "farewell"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "今日も一日お疲れ様でしたのカツカレー写真"
@@ -159,13 +207,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "カツカレー",
         "お疲れ様でした",
         "仕事終わり",
         "カレー",
         "写真"
-      ]
+      ],
+      "text_ja": "今日も一日お疲れ様でした"
     },
     {
       "description": {
@@ -176,6 +229,9 @@
         "excitement"
       ],
       "id": "243745803",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "カツカレーは飲み物ですの文字入り写真"
       },
@@ -189,6 +245,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "カツカレー",
         "飲み物",
@@ -205,9 +264,14 @@
         "excitement",
         "sadness"
       ],
+      "has_text": true,
       "id": "243745804",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "カツカレー食べたいの文字入りカツカレー写真"
@@ -222,13 +286,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "カツカレー",
         "食べたい",
         "飯テロ",
         "空腹",
         "写真"
-      ]
+      ],
+      "text_ja": "カツカレー食べたい"
     },
     {
       "description": {
@@ -239,6 +307,9 @@
         "calm"
       ],
       "id": "243745805",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "スプーンを構えてさあはじめようかの写真"
       },
@@ -252,6 +323,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "カツカレー",
         "スプーン",
@@ -268,10 +342,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "243745806",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "カツカレー押忍！の文字入りカツカレー写真"
@@ -286,13 +364,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "カツカレー",
         "押忍",
         "了解",
         "気合",
         "写真"
-      ]
+      ],
+      "text_ja": "カツカレー"
     },
     {
       "description": {
@@ -301,10 +383,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "243745807",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "おけまるカツカレーの文字入り写真"
@@ -319,13 +405,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "カツカレー",
         "おけまる",
         "OK",
         "了解",
         "写真"
-      ]
+      ],
+      "text_ja": "おけまる"
     },
     {
       "description": {
@@ -335,7 +425,11 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "243745808",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "カツカレー王に俺はなるっ！の写真"
       },
@@ -349,13 +443,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "カツカレー",
         "宣言",
         "ネタ",
         "カレー",
         "写真"
-      ]
+      ],
+      "text_ja": "カツカレー王に俺はなるっ！"
     },
     {
       "description": {
@@ -365,9 +463,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "243745809",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "全部茶色の世界へようこそのカツカレー写真"
@@ -382,13 +484,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "カツカレー",
         "茶色",
         "飯テロ",
         "ようこそ",
         "写真"
-      ]
+      ],
+      "text_ja": "全部茶色の世界へようこそ"
     },
     {
       "description": {
@@ -399,6 +505,9 @@
         "joy"
       ],
       "id": "243745810",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "まんじ！カツカレーの文字入り写真"
       },
@@ -412,6 +521,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "カツカレー",
         "まんじ",
@@ -428,10 +540,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "243745811",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "Yes!カツカレーの文字入り写真"
@@ -446,13 +562,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "カツカレー",
         "Yes",
         "肯定",
         "了解",
         "写真"
-      ]
+      ],
+      "text_ja": "Yes!"
     },
     {
       "description": {
@@ -462,9 +582,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "243745812",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "そうだ！カツカレー食べようの写真"
@@ -479,13 +603,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "カツカレー",
         "食べよう",
         "お誘い",
         "ランチ",
         "写真"
-      ]
+      ],
+      "text_ja": "そうだ！カツカレー食べよう"
     },
     {
       "description": {
@@ -495,7 +623,12 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "243745813",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "お腹がすいたらカツカレーの写真"
       },
@@ -509,13 +642,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "カツカレー",
         "お腹すいた",
         "空腹",
         "飯テロ",
         "写真"
-      ]
+      ],
+      "text_ja": "お腹がすいたらカツカレー"
     },
     {
       "description": {
@@ -525,7 +662,11 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "243745814",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "カツののっていないカレーはただのカレーだ"
       },
@@ -539,13 +680,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "とんかつ",
         "カツカレー",
         "名言",
         "こだわり",
         "写真"
-      ]
+      ],
+      "text_ja": "カツののっていないカレーはただのカレーだ"
     },
     {
       "description": {
@@ -555,9 +700,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "243745815",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "人生に勝ちたければカツカレーの写真"
@@ -572,13 +722,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "カツカレー",
         "応援",
         "勝負飯",
         "勝つ",
         "写真"
-      ]
+      ],
+      "text_ja": "勝つ"
     },
     {
       "description": {
@@ -588,7 +742,11 @@
         "excitement",
         "surprise"
       ],
+      "has_text": true,
       "id": "243745816",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "カツカレーハンパないっての写真"
       },
@@ -602,13 +760,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "カツカレー",
         "ハンパないって",
         "絶賛",
         "飯テロ",
         "写真"
-      ]
+      ],
+      "text_ja": "カツカレーハンパないって"
     },
     {
       "description": {
@@ -618,9 +780,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "243745817",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "カツカレー食べてから帰りますの写真"
@@ -635,13 +801,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "カツカレー",
         "帰ります",
         "帰宅連絡",
         "夕食",
         "写真"
-      ]
+      ],
+      "text_ja": "カツカレー食べてから帰ります"
     },
     {
       "description": {
@@ -651,10 +821,14 @@
         "calm",
         "excitement"
       ],
+      "has_text": true,
       "id": "243745818",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "カツカレー御意！の文字入り写真"
@@ -669,13 +843,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "カツカレー",
         "御意",
         "了解",
         "承知",
         "写真"
-      ]
+      ],
+      "text_ja": "カツカレー"
     },
     {
       "description": {
@@ -685,9 +864,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "243745819",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "カツカレー食べようぜの文字入り写真"
@@ -702,13 +885,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "カツカレー",
         "食べようぜ",
         "お誘い",
         "食事",
         "写真"
-      ]
+      ],
+      "text_ja": "カツカレー食べようぜ"
     },
     {
       "description": {
@@ -718,7 +905,11 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "243745820",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "カツカレー大好きの文字入り写真"
       },
@@ -732,13 +923,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "カツカレー",
         "大好き",
         "愛",
         "グルメ",
         "写真"
-      ]
+      ],
+      "text_ja": "カツカレー大好き"
     },
     {
       "description": {
@@ -747,7 +942,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "243745821",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "カレー専用福神漬けのアップ写真"
       },
@@ -761,13 +960,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "福神漬け",
         "カレー",
         "付け合わせ",
         "薬味",
         "写真"
-      ]
+      ],
+      "text_ja": "カレー専用福神漬け"
     },
     {
       "description": {
@@ -777,10 +980,14 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "243745822",
       "intent": [
         "encourage",
         "comfort"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "一生懸命働くあなたにカツカレーの写真"
@@ -795,13 +1002,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "カツカレー",
         "応援",
         "労い",
         "仕事",
         "写真"
-      ]
+      ],
+      "text_ja": "一生懸命働くあなたにカツカレー"
     },
     {
       "description": {
@@ -811,7 +1022,11 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "243745823",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "がっつり食べたいならカツカレーの写真"
       },
@@ -825,13 +1040,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "カツカレー",
         "がっつり",
         "飯テロ",
         "大盛り",
         "写真"
-      ]
+      ],
+      "text_ja": "がっつり食べたいならカツカレー"
     },
     {
       "description": {
@@ -841,7 +1060,12 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "243745824",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "今日はカツカレーの文字入り写真"
       },
@@ -855,13 +1079,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "カツカレー",
         "今日のごはん",
         "献立",
         "ランチ",
         "写真"
-      ]
+      ],
+      "text_ja": "今日はカツカレー"
     },
     {
       "description": {
@@ -871,10 +1099,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "243745825",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "OKカツカレーの文字入り写真"
@@ -889,13 +1121,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "カツカレー",
         "OK",
         "了解",
         "承諾",
         "写真"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -905,7 +1141,11 @@
         "excitement",
         "love"
       ],
+      "has_text": true,
       "id": "243745826",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "カツカレーが私を呼んでいるの写真"
       },
@@ -919,13 +1159,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "カツカレー",
         "飯テロ",
         "誘惑",
         "食べたい",
         "写真"
-      ]
+      ],
+      "text_ja": "カツカレーが私を呼んでいる"
     },
     {
       "description": {
@@ -935,7 +1179,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "243745827",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "揚げたてサクサクジューシーの写真"
       },
@@ -949,13 +1197,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "カツカレー",
         "揚げたて",
         "サクサク",
         "飯テロ",
         "写真"
-      ]
+      ],
+      "text_ja": "揚げたてサクサクジューシー"
     },
     {
       "description": {
@@ -965,7 +1217,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "243745828",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "カツカレー最高！の文字入り写真"
       },
@@ -979,13 +1235,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "カツカレー",
         "最高",
         "美味しい",
         "絶賛",
         "写真"
-      ]
+      ],
+      "text_ja": "カツカレー最高！"
     },
     {
       "description": {
@@ -994,9 +1254,14 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "243745829",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "この戦いが終わったらカツカレー食べるんだ"
@@ -1011,13 +1276,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "カツカレー",
         "フラグ",
         "決意",
         "ご褒美",
         "写真"
-      ]
+      ],
+      "text_ja": "この戦いが終わったらカツカレー食べるんだ"
     },
     {
       "description": {
@@ -1028,6 +1297,9 @@
         "joy"
       ],
       "id": "243745830",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "文字なしのどっしりしたカツカレー正面写真"
       },
@@ -1041,6 +1313,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "カツカレー",
         "文字なし",
@@ -1058,6 +1333,9 @@
         "joy"
       ],
       "id": "243745831",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "文字なしの白い皿に盛られたカツカレー写真"
       },
@@ -1071,6 +1349,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal",
+        "realistic"
+      ],
       "tags": [
         "カツカレー",
         "文字なし",
@@ -1088,6 +1370,9 @@
         "joy"
       ],
       "id": "243745832",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "文字なしの斜めから撮ったカツカレー接写"
       },
@@ -1101,6 +1386,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "カツカレー",
         "文字なし",
@@ -1118,6 +1406,9 @@
         "joy"
       ],
       "id": "243745833",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "文字なしのルーたっぷりカツカレー写真"
       },
@@ -1131,6 +1422,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "カツカレー",
         "文字なし",
@@ -1146,10 +1440,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "243745834",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "カツカレーいいね！の文字入り写真"
@@ -1164,13 +1462,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "カツカレー",
         "いいね",
         "賛成",
         "共感",
         "写真"
-      ]
+      ],
+      "text_ja": "カツカレーいいね！"
     },
     {
       "description": {
@@ -1180,9 +1482,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "243745835",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "やっぱりカツカレーですね！の写真"
@@ -1197,13 +1503,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "カツカレー",
         "やっぱり",
         "同意",
         "定番",
         "写真"
-      ]
+      ],
+      "text_ja": "やっぱりカツカレーですね！"
     },
     {
       "description": {
@@ -1213,10 +1523,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "243745836",
       "intent": [
         "encourage",
         "question"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "カツカレーいつ食べるの？今でしょ！の写真"
@@ -1231,13 +1545,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "カツカレー",
         "今でしょ",
         "ネタ",
         "お誘い",
         "写真"
-      ]
+      ],
+      "text_ja": "カツカレーいつ食べるの？今でしょ！"
     },
     {
       "description": {
@@ -1247,7 +1565,11 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "243745837",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "〆はカツカレーの文字入り写真"
       },
@@ -1261,13 +1583,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "カツカレー",
         "締め",
         "〆",
         "食事",
         "写真"
-      ]
+      ],
+      "text_ja": "〆はカツカレー"
     }
   ],
   "license": "CC0-1.0",

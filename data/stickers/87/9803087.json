@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "family",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・慰め・気遣い・お祝いなどのやり取りに使えるくだけたネット・若者風表現のスタンプセット（全40種）。"
+    },
+    "tone": "slang"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +19,10 @@
         "calm"
       ],
       "id": "256047278",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "並んで歩く2匹のホットドッグ風ダックスフンド"
       },
@@ -42,9 +57,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "256047279",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "Hello! お座りして挨拶するホットドッグ風ダックス"
@@ -71,7 +90,8 @@
         "ホットドッグ",
         "ダックスフンド",
         "お座り"
-      ]
+      ],
+      "text_ja": "Hello!"
     },
     {
       "description": {
@@ -83,6 +103,9 @@
       "id": "256047280",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "Bye〜☆ 振り返りながら去るホットドッグ風ダックス"
@@ -122,6 +145,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "Thank You! 笑顔で立つホットドッグ風ダックス"
       },
@@ -157,6 +184,9 @@
         "joy"
       ],
       "id": "256047282",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "3匹重なって並ぶホットドッグ風ダックスフンド"
       },
@@ -195,6 +225,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "Good Night クマのぬいぐるみを抱いて寝るダックス"
       },
@@ -230,6 +263,10 @@
         "love"
       ],
       "id": "256047284",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハートを飛ばして鼻を寄せ合う2匹のダックス"
       },
@@ -268,6 +305,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "おつかれさま 後ろ足で立って寄り添う2匹のダックス"
       },
@@ -287,6 +328,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "おつかれさま",
         "労い",
@@ -303,6 +347,10 @@
         "tired"
       ],
       "id": "256047286",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "やばい レタスとパンに挟まって伸びるダックス"
       },
@@ -338,6 +386,10 @@
         "tired"
       ],
       "id": "256047287",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "まじやばい マスタードたっぷりのパンに挟まる黒ダックス"
       },
@@ -376,6 +428,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "いいね！ ピンクのハート吹き出しと黒ダックス"
       },
@@ -395,6 +451,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "いいね",
         "称賛",
@@ -411,6 +470,11 @@
         "confusion"
       ],
       "id": "256047289",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "本物のホットドッグを見つめるクリームダックス"
       },
@@ -445,9 +509,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "256047290",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "YES 笑顔で舌を出す茶色ダックス"
@@ -474,7 +542,8 @@
         "承諾",
         "ダックスフンド",
         "笑顔"
-      ]
+      ],
+      "text_ja": "YES"
     },
     {
       "description": {
@@ -483,9 +552,13 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "256047291",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "NO 真顔で断る黒茶ダックス"
@@ -506,13 +579,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "NO",
         "拒否",
         "断る",
         "ダックスフンド",
         "真顔"
-      ]
+      ],
+      "text_ja": "NO"
     },
     {
       "description": {
@@ -521,9 +598,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "256047292",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "OK 肉球を見せて丸を作る前足"
@@ -544,13 +626,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "OK",
         "肉球",
         "承諾",
         "ダックスフンド",
         "かわいい"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -562,6 +648,11 @@
       "id": "256047293",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "よろしくです バラを咥える茶色ダックス"
@@ -601,6 +692,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "？？？ 疑問を浮かべて見つめる2匹のダックス"
       },
@@ -636,6 +730,10 @@
         "calm"
       ],
       "id": "256047295",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "ホットドッグの着ぐるみを着た飼い主とダックス"
       },
@@ -674,6 +772,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "おだいじに 体温計を咥えて布団で寝るダックス"
       },
@@ -709,6 +811,10 @@
         "excitement"
       ],
       "id": "256047297",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "I'm on way! 食パンを咥えて走るダックス"
       },
@@ -747,6 +853,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "連絡するね スマホを操作する黒茶ダックス"
       },
@@ -782,6 +892,9 @@
         "excitement"
       ],
       "id": "256047299",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "スケートボードに乗って走るホットドッグ風ダックス"
       },
@@ -817,6 +930,11 @@
         "tired"
       ],
       "id": "256047300",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "あつーい 扇風機の前でパンを脱ぐダックス"
       },
@@ -852,6 +970,10 @@
         "sadness"
       ],
       "id": "256047301",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "さむいー 赤いニット帽とマフラーのダックス"
       },
@@ -887,6 +1009,11 @@
         "calm"
       ],
       "id": "256047302",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "ホットドッグのパンの上でぐっすり眠る茶色ダックス"
       },
@@ -925,6 +1052,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ペコッ 頭を下げてお辞儀するホットドッグ風ダックス"
       },
@@ -944,6 +1074,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ペコッ",
         "お辞儀",
@@ -962,6 +1095,10 @@
       "id": "256047304",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "誕生日ケーキを前に三角帽子をかぶるダックス"
@@ -982,6 +1119,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "誕生日",
         "ケーキ",
@@ -1000,6 +1140,9 @@
       "id": "256047305",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ごめーん 2匹並んで手を合わせて謝るダックス"
@@ -1039,6 +1182,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "いってきまーす 旅行スタイルで出かける2匹のダックス"
       },
@@ -1076,6 +1222,9 @@
       "id": "256047307",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "いってらっしゃい 壁から覗いて見送るダックス"
@@ -1115,6 +1264,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ただいま バッグを持って犬小屋に帰るダックス"
       },
@@ -1153,6 +1306,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おかえり！ 犬小屋の屋根の上で出迎えるダックス"
       },
@@ -1188,6 +1344,9 @@
         "sadness"
       ],
       "id": "256047310",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "冷や汗を流して落ち込むホットドッグ風ダックス"
       },
@@ -1225,6 +1384,10 @@
       "id": "256047311",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "のもー ビールジョッキを掲げて頬を染めるダックス"
@@ -1264,6 +1427,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "すっ 温かいコーヒーを差し出すダックス"
       },
@@ -1298,7 +1465,11 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "256047313",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "… 無言で伏せて様子をうかがうダックス"
       },
@@ -1324,7 +1495,8 @@
         "伏せ",
         "ホットドッグ",
         "ダックスフンド"
-      ]
+      ],
+      "text_ja": "…"
     },
     {
       "description": {
@@ -1334,6 +1506,10 @@
         "joy"
       ],
       "id": "256047314",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "嬉しそうに飛び跳ねてじゃれるダックス"
       },
@@ -1372,6 +1548,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "Don't eat 禁止マークに入ったホットドッグ風ダックス"
       },
@@ -1407,6 +1586,10 @@
         "joy"
       ],
       "id": "256047316",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "サングラスと浮き輪で夏仕様の2匹のダックス"
       },
@@ -1442,6 +1625,10 @@
         "fear"
       ],
       "id": "256047317",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "ホットドッグを食べる男性を想像して怯えるダックス"
       },
@@ -1461,6 +1648,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "恐怖",
         "想像",

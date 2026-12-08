@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、あいさつ・返答・お礼などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -7,9 +17,14 @@
       "emotion": [
         "gratitude"
       ],
+      "has_text": true,
       "id": "209759038",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "ありがとうございます 花束のスタンプ"
@@ -30,13 +45,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro"
+      ],
       "tags": [
         "ありがとうございます",
         "花束",
         "敬語",
         "レトロ",
         "感謝"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -45,6 +65,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "209759039",
       "intent": [
         "apology"
@@ -68,13 +89,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro"
+      ],
       "tags": [
         "すみません",
         "ロボット",
         "ブリキ",
         "謝罪",
         "敬語"
-      ]
+      ],
+      "text_ja": "すみません"
     },
     {
       "description": {
@@ -86,6 +112,9 @@
       "id": "209759040",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "了解です。 レトロな真空管ラジオ"
@@ -106,6 +135,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "了解です",
         "ラジオ",
@@ -121,6 +153,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "209759041",
       "intent": [
         "ok"
@@ -144,13 +177,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "OKです",
         "レコード",
         "レトロ",
         "承諾",
         "音楽"
-      ]
+      ],
+      "text_ja": "OKです"
     },
     {
       "description": {
@@ -182,6 +219,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "おはようございます",
         "炊飯器",
@@ -197,6 +237,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "209759043",
       "intent": [
         "answer"
@@ -220,13 +261,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro"
+      ],
       "tags": [
         "はい",
         "万年筆",
         "インク",
         "返事",
         "レトロ"
-      ]
+      ],
+      "text_ja": "はい"
     },
     {
       "description": {
@@ -238,6 +284,9 @@
       "id": "209759044",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "おやすみなさい 傘付きの電球"
@@ -258,6 +307,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "おやすみなさい",
         "電球",
@@ -276,6 +328,9 @@
       "id": "209759045",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "お疲れさまです。 急須と湯呑み"
@@ -334,6 +389,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "よろしくお願いします",
         "ロボット",
@@ -372,6 +430,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "ごきげんよう",
         "テレビ",
@@ -387,9 +448,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "209759048",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "おめでとうございます。 花輪"
@@ -410,13 +475,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro"
+      ],
       "tags": [
         "おめでとうございます",
         "花輪",
         "お祝い",
         "昭和",
         "敬語"
-      ]
+      ],
+      "text_ja": "おめでとうございます。"
     },
     {
       "description": {
@@ -425,9 +495,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "209759049",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "いいですね！ レトロなマイク"
@@ -448,13 +522,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "いいですね",
         "マイク",
         "称賛",
         "レトロ",
         "音楽"
-      ]
+      ],
+      "text_ja": "いいですね！"
     },
     {
       "description": {
@@ -466,6 +544,9 @@
       "id": "209759050",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "お茶しましょう プリンアラモード"
@@ -486,6 +567,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "お茶しましょう",
         "プリンアラモード",
@@ -501,9 +585,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "209759051",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "お久しぶりです こけし"
@@ -524,13 +612,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "お久しぶりです",
         "こけし",
         "民芸品",
         "昭和",
         "挨拶"
-      ]
+      ],
+      "text_ja": "お久しぶりです"
     },
     {
       "description": {
@@ -562,6 +654,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro",
+        "pop"
+      ],
       "tags": [
         "さすがです",
         "新幹線",
@@ -577,9 +673,13 @@
       "emotion": [
         "gratitude"
       ],
+      "has_text": true,
       "id": "209759053",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "こちらこそ 花柄の魔法瓶ポット"
@@ -600,13 +700,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "こちらこそ",
         "魔法瓶",
         "昭和",
         "花柄",
         "返事"
-      ]
+      ],
+      "text_ja": "こちらこそ"
     },
     {
       "description": {
@@ -635,6 +739,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "なんですと",
         "やかん",
@@ -670,6 +777,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro"
+      ],
       "tags": [
         "残念です",
         "がっかり",
@@ -708,6 +819,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "ご勘弁を",
         "風呂敷",
@@ -723,6 +837,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "209759057",
       "intent": [
         "encourage"
@@ -746,13 +861,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "助太刀いたす",
         "ベーゴマ",
         "昭和",
         "遊び",
         "協力"
-      ]
+      ],
+      "text_ja": "助太刀いたす"
     },
     {
       "description": {
@@ -784,6 +903,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "助かります",
         "買い物かご",
@@ -799,7 +921,11 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "209759059",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "やられました だるま落とし"
       },
@@ -819,13 +945,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "やられました",
         "だるま落とし",
         "昭和",
         "玩具",
         "負け"
-      ]
+      ],
+      "text_ja": "やられました"
     },
     {
       "description": {
@@ -854,6 +984,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "参りました",
         "ボウリング",
@@ -892,6 +1025,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro",
+        "pop"
+      ],
       "tags": [
         "ご恩",
         "どんぶり",
@@ -930,6 +1067,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "お任せ下さい",
         "洗濯機",
@@ -965,6 +1105,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "retro"
+      ],
       "tags": [
         "楽しみです",
         "フラフープ",
@@ -1003,6 +1147,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "ぜひ",
         "ビー玉",
@@ -1021,6 +1168,9 @@
       "id": "209759065",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "すみません少し遅れます。 緑のオート三輪"
@@ -1041,6 +1191,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "遅れます",
         "トラック",
@@ -1056,9 +1209,13 @@
       "emotion": [
         "love"
       ],
+      "has_text": true,
       "id": "209759066",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "お気をつけて 赤い三輪車"
@@ -1079,13 +1236,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "お気をつけて",
         "三輪車",
         "昭和",
         "気遣い",
         "挨拶"
-      ]
+      ],
+      "text_ja": "お気をつけて"
     },
     {
       "description": {
@@ -1094,6 +1255,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "209759067",
       "intent": [
         "encourage"
@@ -1117,13 +1279,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "応援してます",
         "メガホン",
         "エール",
         "レトロ",
         "励まし"
-      ]
+      ],
+      "text_ja": "応援してます！"
     },
     {
       "description": {
@@ -1132,6 +1298,7 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "209759068",
       "name": {
         "ja": "頑張ります！ 鉄アレイ"
@@ -1152,13 +1319,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "頑張ります",
         "鉄アレイ",
         "筋トレ",
         "努力",
         "レトロ"
-      ]
+      ],
+      "text_ja": "kg"
     },
     {
       "description": {
@@ -1167,9 +1338,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "209759069",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "大丈夫です ポップアップトースター"
@@ -1190,13 +1365,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro",
+        "pop"
+      ],
       "tags": [
         "大丈夫です",
         "トースター",
         "食パン",
         "昭和",
         "安心"
-      ]
+      ],
+      "text_ja": "大丈夫です"
     },
     {
       "description": {
@@ -1205,9 +1385,13 @@
       "emotion": [
         "gratitude"
       ],
+      "has_text": true,
       "id": "209759070",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "光栄です シルクハット"
@@ -1228,13 +1412,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro"
+      ],
       "tags": [
         "光栄です",
         "シルクハット",
         "敬語",
         "謙遜",
         "レトロ"
-      ]
+      ],
+      "text_ja": "光栄です"
     },
     {
       "description": {
@@ -1266,6 +1455,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "元気です",
         "ラムネ",
@@ -1281,6 +1473,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "209759072",
       "intent": [
         "answer"
@@ -1304,13 +1497,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "ご連絡します",
         "赤電話",
         "ダイヤル電話",
         "昭和",
         "連絡"
-      ]
+      ],
+      "text_ja": "後ほどご連絡します"
     },
     {
       "description": {
@@ -1319,9 +1516,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "209759073",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "お待ちしてます ラーメン屋台"
@@ -1342,13 +1543,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "お待ちしてます",
         "ラーメン",
         "屋台",
         "昭和",
         "誘い"
-      ]
+      ],
+      "text_ja": "お待ちしてます"
     },
     {
       "description": {
@@ -1380,6 +1585,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お世話になりました",
         "菓子折り",
@@ -1395,6 +1603,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "209759075",
       "intent": [
         "farewell"
@@ -1418,13 +1627,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "お先に失礼します",
         "バス",
         "昭和",
         "退勤",
         "挨拶"
-      ]
+      ],
+      "text_ja": "お先に失礼します"
     },
     {
       "description": {
@@ -1436,6 +1649,9 @@
       "id": "209759076",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "お大事にして下さい 吊り下げ氷嚢と洗面器"
@@ -1456,6 +1672,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro"
+      ],
       "tags": [
         "お大事にして下さい",
         "気遣い",
@@ -1494,6 +1714,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "誕生日",
         "提灯",

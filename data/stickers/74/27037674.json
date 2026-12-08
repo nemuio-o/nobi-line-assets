@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、慰め・気遣い・了解・OK・質問などのやり取りに使えるくだけたネット・若者風表現のスタンプセット（全40種）。"
+    },
+    "tone": "slang"
+  },
   "items": [
     {
       "description": {
@@ -13,6 +24,9 @@
         "ok",
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "片翼を上げては〜いと返事するカカポ"
       },
@@ -26,6 +40,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "カカポ",
         "鳥",
@@ -46,6 +63,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "翼でOKサインを作りいいよ〜と応じるカカポ"
@@ -80,6 +100,9 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "キウイと並んで親指を立てるカカポ"
       },
@@ -93,6 +116,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "カカポ",
         "キウイ",
@@ -109,9 +135,13 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "693466804",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "キウイを後ろから抱いてありがとうと伝えるカカポ"
@@ -132,7 +162,8 @@
         "鳥",
         "ありがとう",
         "感謝"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -142,10 +173,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "693466805",
       "intent": [
         "greeting",
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "片翼を頭に乗せてどうも〜と挨拶するカカポ"
@@ -160,13 +195,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "カカポ",
         "鳥",
         "どうも",
         "挨拶",
         "ゆるかわ"
-      ]
+      ],
+      "text_ja": "どうも〜"
     },
     {
       "description": {
@@ -179,6 +218,10 @@
       "id": "693466806",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "メロンソーダを添えておつかれさまと労うカカポ"
@@ -214,6 +257,9 @@
         "question",
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "首を傾げて大丈夫そ？と尋ねるカカポ"
       },
@@ -243,10 +289,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "693466808",
       "intent": [
         "comfort",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "大丈夫の風船を足に結んで仰向けに浮くカカポ"
@@ -261,13 +311,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "カカポ",
         "鳥",
         "大丈夫",
         "風船",
         "シュール"
-      ]
+      ],
+      "text_ja": "大"
     },
     {
       "description": {
@@ -280,6 +334,9 @@
       "intent": [
         "answer",
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "後ろ姿で振り返りはい〜？と答えるカカポ"
@@ -309,9 +366,14 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "693466810",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "キウイを前に出してすみません…と謝るカカポ"
@@ -332,7 +394,8 @@
         "鳥",
         "すみません",
         "謝罪"
-      ]
+      ],
+      "text_ja": "すみません…"
     },
     {
       "description": {
@@ -345,6 +408,9 @@
       "id": "693466811",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "額に翼をかざしてどこ？と探すカカポ"
@@ -379,6 +445,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "キウイを頭にのせてねえねえと呼びかけるカカポ"
       },
@@ -408,7 +477,12 @@
         "surprise",
         "fear"
       ],
+      "has_text": true,
       "id": "693466813",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "口元に翼を当ててやばと焦るカカポ"
       },
@@ -428,7 +502,8 @@
         "やば",
         "焦り",
         "うっかり"
-      ]
+      ],
+      "text_ja": "やば"
     },
     {
       "description": {
@@ -439,6 +514,10 @@
         "joy"
       ],
       "id": "693466814",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "指ハートを作って推せると絶賛するカカポ"
       },
@@ -452,6 +531,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "カカポ",
         "鳥",
@@ -469,6 +551,9 @@
         "confusion"
       ],
       "id": "693466815",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "頭にリンゴをのせてふむと考え込むカカポ"
       },
@@ -502,6 +587,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "麦わら帽子をかぶりおひさしぶりですと挨拶するカカポ"
       },
@@ -515,6 +604,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "カカポ",
         "鳥",
@@ -532,6 +624,10 @@
         "sadness"
       ],
       "id": "693466817",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "スマホの陰から覗いて既読…と気にするカカポ"
       },
@@ -565,6 +661,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "金髪ヅラをつけてLINEしてと甘えるカカポ"
       },
@@ -578,6 +678,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "カカポ",
         "鳥",
@@ -593,7 +696,11 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "693466819",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "びっくりマークを出して飛び上がるカカポ"
       },
@@ -613,7 +720,8 @@
         "びっくり",
         "驚き",
         "ジャンプ"
-      ]
+      ],
+      "text_ja": "!!"
     },
     {
       "description": {
@@ -625,6 +733,10 @@
         "fear"
       ],
       "id": "693466820",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "胸がドッドッドッドッと激しく高鳴るカカポ"
       },
@@ -655,6 +767,9 @@
         "confusion"
       ],
       "id": "693466821",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "体重計に乗って無言になるカカポ"
       },
@@ -685,6 +800,9 @@
         "joy"
       ],
       "id": "693466822",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "丸々したお腹で座るぽっちゃりカカポ"
       },
@@ -698,6 +816,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "カカポ",
         "鳥",
@@ -717,6 +838,9 @@
       "id": "693466823",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "もちっと溶けてでも好きなんでしょと見つめるカカポ"
@@ -747,6 +871,9 @@
         "calm"
       ],
       "id": "693466824",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "カカポになればいいと思うと勧めるカカポ"
       },
@@ -760,6 +887,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "カカポ",
         "鳥",
@@ -777,6 +908,9 @@
         "sadness"
       ],
       "id": "693466825",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "両翼で頭を抱えカカポになりたいと切望するカカポ"
       },
@@ -790,6 +924,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "カカポ",
         "鳥",
@@ -808,6 +946,9 @@
       "id": "693466826",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ごろんと寝そべりカカポ見て落ちつこと癒すカカポ"
@@ -838,7 +979,11 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "693466827",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "顎に翼を当てさてはおぬしカカポ上級者…と見抜くカカポ"
       },
@@ -852,13 +997,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "カカポ",
         "鳥",
         "上級者",
         "シュール",
         "ニヤリ"
-      ]
+      ],
+      "text_ja": "さてはおぬしカカポ上級者…"
     },
     {
       "description": {
@@ -869,6 +1018,9 @@
         "calm"
       ],
       "id": "693466828",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "後光を放ちカカポで世界が平和にと翼を広げるカカポ"
       },
@@ -882,6 +1034,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "カカポ",
         "鳥",
@@ -912,6 +1067,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "カカポ",
         "キウイ",
@@ -959,6 +1117,9 @@
         "calm"
       ],
       "id": "693466831",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "まん丸になってころころ転がるカカポ"
       },
@@ -972,6 +1133,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "カカポ",
         "鳥",
@@ -989,6 +1153,9 @@
         "calm"
       ],
       "id": "693466832",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "二羽で並んでお尻を揺らすカカポ"
       },
@@ -1002,6 +1169,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "カカポ",
         "鳥",
@@ -1019,6 +1189,9 @@
         "tired"
       ],
       "id": "693466833",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "地面に頭をつけてがっくり震えるカカポ"
       },
@@ -1048,7 +1221,11 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "693466834",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "翼をパタパタさせて飛べないと座り込むカカポ"
       },
@@ -1062,13 +1239,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "カカポ",
         "鳥",
         "飛べない",
         "パタパタ",
         "ゆるかわ"
-      ]
+      ],
+      "text_ja": "飛べない"
     },
     {
       "description": {
@@ -1078,7 +1259,12 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "693466835",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "木の実をくわえて危機感ゼロでのんびりするカカポ"
       },
@@ -1098,7 +1284,8 @@
         "危機感ゼロ",
         "のんびり",
         "木の実"
-      ]
+      ],
+      "text_ja": "危機感ゼロ"
     },
     {
       "description": {
@@ -1109,6 +1296,10 @@
         "joy"
       ],
       "id": "693466836",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "頭に花を咲かせて平和ボケするカカポ"
       },
@@ -1122,6 +1313,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "カカポ",
         "鳥",
@@ -1139,6 +1333,10 @@
         "calm"
       ],
       "id": "693466837",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "花を散らしていい匂いを漂わせるカカポ"
       },
@@ -1168,7 +1366,12 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "693466838",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "忍者頭巾で駆ける夜行性カカポ"
       },
@@ -1188,7 +1391,8 @@
         "夜行性",
         "忍者",
         "夜更かし"
-      ]
+      ],
+      "text_ja": "夜行性"
     },
     {
       "description": {
@@ -1198,7 +1402,12 @@
         "joy",
         "surprise"
       ],
+      "has_text": true,
       "id": "693466839",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "虹色にゲーミング発光するたまに光るカカポ"
       },
@@ -1212,13 +1421,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "カカポ",
         "鳥",
         "虹色",
         "光る",
         "シュール"
-      ]
+      ],
+      "text_ja": "たまに光る"
     },
     {
       "description": {
@@ -1229,6 +1442,11 @@
         "joy"
       ],
       "id": "693466840",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "キラキラのハート背景で頭を撫でられるカカポ"
       },
@@ -1242,6 +1460,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "カカポ",
         "鳥",

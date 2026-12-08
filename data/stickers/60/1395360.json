@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "食べ物・グルメモチーフを中心に、応援・質問・別れ・おやすみなどのやり取りに使えるユーモア・ノリの良い表現のスタンプセット（全40種）。"
+    },
+    "tone": "playful"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +19,7 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "15355538",
       "intent": [
         "question"
@@ -30,7 +42,8 @@
         "確認",
         "問いかけ",
         "大学"
-      ]
+      ],
+      "text_ja": "卒論"
     },
     {
       "description": {
@@ -179,6 +192,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "寝たら",
         "誘惑",
@@ -198,6 +214,10 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "パンチを繰り出して「はい！そこの学生 卒論ストップ」と止める卒論くん"
       },
@@ -211,6 +231,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "卒論",
         "ストップ",
@@ -272,6 +295,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おはよう",
         "卒論",
@@ -561,6 +587,9 @@
         "calm"
       ],
       "id": "15355556",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "肩を鳴らして「そろそろ本気出す コキコキ」と構える卒論くん"
       },
@@ -621,6 +650,9 @@
       "id": "15355558",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "手を叩いて「ハイハイ がんばって パンパン」と応援する卒論くん"
@@ -786,6 +818,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "諦めろ",
         "卒論",
@@ -894,6 +929,7 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "15355567",
       "intent": [
         "encourage"
@@ -916,7 +952,8 @@
         "応援",
         "差し入れ",
         "卒論"
-      ]
+      ],
+      "text_ja": "元気"
     },
     {
       "description": {
@@ -940,6 +977,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ツッコミ",
         "やらないんかい",
@@ -1046,6 +1086,9 @@
         "surprise"
       ],
       "id": "15355572",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "お茶碗を2つ掲げて「ごはん食べてる場合かっ！！」と叫ぶ卒論くん"
       },
@@ -1059,6 +1102,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ご飯",
         "卒論",
@@ -1133,6 +1179,9 @@
         "confusion"
       ],
       "id": "15355575",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "服を脱ぎかけて「卒論してる場合かっ！！」と叫ぶ卒論くん"
       },
@@ -1146,6 +1195,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "卒論",
         "ツッコミ",
@@ -1190,6 +1242,7 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "15355577",
       "name": {
         "ja": "「卒業」の石が落ちてきて「燃えつき…」と倒れる卒論くん"
@@ -1209,7 +1262,8 @@
         "燃え尽き",
         "卒論",
         "疲労"
-      ]
+      ],
+      "text_ja": "卒業"
     }
   ],
   "license": "CC0-1.0",

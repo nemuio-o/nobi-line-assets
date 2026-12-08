@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "family"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、同意・あいさつ・了解・OKなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,10 +19,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "195549790",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "赤髪の小人が親指を立てて了解"
@@ -32,7 +48,8 @@
         "グッド",
         "承諾",
         "吹き出し"
-      ]
+      ],
+      "text_ja": "了解"
     },
     {
       "description": {
@@ -47,6 +64,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "金髪とピンク覆面の2人で了解です"
       },
@@ -60,6 +80,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "キモカワ",
         "了解です",
@@ -79,6 +103,9 @@
       "id": "195549792",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "赤いハートを抱えてありがとう"
@@ -113,6 +140,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "青い覆面キャラがありがとうございます"
       },
@@ -126,6 +156,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "キモカワ",
         "ありがとうございます",
@@ -146,6 +180,9 @@
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "音符を飛ばしてよろしく"
@@ -180,6 +217,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ニワトリ姿でおはよう"
       },
@@ -213,6 +253,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "白いウサギが手を上げてこんにちは"
       },
@@ -242,9 +286,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "195549797",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ブランコに乗りながらこんばんは"
@@ -265,7 +313,8 @@
         "ブランコ",
         "三日月",
         "夜"
-      ]
+      ],
+      "text_ja": "こんばんは"
     },
     {
       "description": {
@@ -275,10 +324,14 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "195549798",
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "三日月を抱えておやすみ"
@@ -299,7 +352,8 @@
         "三日月",
         "夜",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おやすみ"
     },
     {
       "description": {
@@ -312,6 +366,9 @@
       "id": "195549799",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ピンク覆面がビールでおつかれさま"
@@ -326,6 +383,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "キモカワ",
         "お疲れさま",
@@ -342,10 +402,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "195549800",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "おじいさんが湯呑みでおつかれさまです"
@@ -360,13 +424,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "キモカワ",
         "お茶",
         "おじいさん",
         "お疲れさま",
         "敬語"
-      ]
+      ],
+      "text_ja": "CHA"
     },
     {
       "description": {
@@ -412,6 +480,10 @@
       "id": "195549802",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "レモンとイチゴが飛び跳ねわーい"
@@ -459,6 +531,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "キモカワ",
         "やったー",
@@ -475,10 +550,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "195549804",
       "intent": [
         "celebrate",
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ピンク覆面が両手グッドでナイス"
@@ -493,13 +572,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "キモカワ",
         "ナイス",
         "覆面",
         "グッド",
         "称賛"
-      ]
+      ],
+      "text_ja": "ナイス☆"
     },
     {
       "description": {
@@ -509,10 +592,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "195549805",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "赤髪と青覆面が揃ってYES"
@@ -533,7 +620,8 @@
         "賛成",
         "覆面",
         "ハート"
-      ]
+      ],
+      "text_ja": "YES！"
     },
     {
       "description": {
@@ -547,6 +635,9 @@
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ミツバチ姿でいってきまーす"
@@ -581,6 +672,11 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "パンダが両手を振っていってらっしゃい"
       },
@@ -613,6 +709,10 @@
       "id": "195549808",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "緑のカエルがハート付きでおかえり"
@@ -647,6 +747,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "サングラスの警官風キャラがただいま"
       },
@@ -680,6 +783,11 @@
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "レモンとパンダが仲良くはーい"
@@ -747,6 +855,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "緑髪の眼鏡キャラがなんで？"
       },
@@ -793,6 +904,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "キモカワ",
         "なに",
@@ -809,10 +923,16 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "195549814",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "ピンク覆面とパンダでOK"
@@ -827,13 +947,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "キモカワ",
         "OK",
         "パンダ",
         "覆面",
         "承諾"
-      ]
+      ],
+      "text_ja": "O"
     },
     {
       "description": {
@@ -848,6 +972,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "眼鏡を光らせて承知しました"
       },
@@ -861,6 +988,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "キモカワ",
         "承知しました",
@@ -877,6 +1007,7 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "195549816",
       "intent": [
         "ok",
@@ -895,13 +1026,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "キモカワ",
         "かしこまりました",
         "敬礼",
         "覆面",
         "敬語"
-      ]
+      ],
+      "text_ja": "かしこまりました！！"
     },
     {
       "description": {
@@ -914,6 +1049,9 @@
       "id": "195549817",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "サングラスキャラがハート付きでお願いします"
@@ -947,6 +1085,9 @@
       "id": "195549818",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "2人並んでうんうんとうなずく"
@@ -1073,6 +1214,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "水色の忍者が煙に巻かれドロンします"
       },
@@ -1133,6 +1277,10 @@
         "calm"
       ],
       "id": "195549824",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ひげのおじさんが考え込むうーん"
       },
@@ -1161,6 +1309,7 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "195549825",
       "name": {
         "ja": "レモンキャラが口から火を吹きガォォォ"
@@ -1181,7 +1330,8 @@
         "怒り",
         "火を吹く",
         "激怒"
-      ]
+      ],
+      "text_ja": "ガォォォ"
     },
     {
       "description": {
@@ -1204,6 +1354,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "キモカワ",
         "コラー",
@@ -1220,6 +1373,10 @@
         "surprise"
       ],
       "id": "195549827",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "パンダが頭に乗ってびっくり"
       },
@@ -1292,6 +1449,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "キモカワ",
         "無言",

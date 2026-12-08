@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、お礼・同意・応援などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -7,9 +17,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "233484750",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "レンガ塀からハローと挨拶する白猫"
@@ -30,7 +45,8 @@
         "挨拶",
         "レンガ塀",
         "リボン"
-      ]
+      ],
+      "text_ja": "YOU"
     },
     {
       "description": {
@@ -40,7 +56,11 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "233484751",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "段ボール箱から顔を出しててっかとつぶやく白猫"
       },
@@ -59,7 +79,8 @@
         "段ボール",
         "テニスボール",
         "てっか"
-      ]
+      ],
+      "text_ja": "YOU"
     },
     {
       "description": {
@@ -68,9 +89,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "233484752",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "カラフルな文字でおはようと挨拶する白猫"
@@ -85,12 +111,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "白猫",
         "おはよう",
         "挨拶",
         "テニスボール"
-      ]
+      ],
+      "text_ja": "おはよう"
     },
     {
       "description": {
@@ -103,6 +134,10 @@
       "id": "233484753",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "目を閉じてこんにちはと微笑む白猫"
@@ -117,6 +152,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "白猫",
         "こんにちは",
@@ -136,6 +174,9 @@
       "id": "233484754",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "サーブを打ちながらこんばんはと挨拶する白猫"
@@ -170,6 +211,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ラケットを抱えてありがとうと感謝する白猫"
       },
@@ -183,6 +227,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "白猫",
         "ありがとう",
@@ -203,6 +250,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "手を揃えて丁寧にありがとうと伝える白猫"
       },
@@ -216,6 +266,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "白猫",
         "ありがとう",
@@ -234,6 +288,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ラケットを構えてりょとウインクする白猫"
@@ -269,6 +326,10 @@
         "apology",
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "頭を下げてペコとお辞儀する白猫"
       },
@@ -282,6 +343,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白猫",
         "ペコ",
@@ -298,6 +362,9 @@
         "joy"
       ],
       "id": "233484759",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "両手を合わせて良かったと安堵する白猫"
       },
@@ -329,6 +396,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ウインクしてOKサインを出す白猫"
@@ -362,6 +432,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "頭上で大きな丸を作ってOKと合図する白猫"
       },
@@ -394,6 +467,9 @@
         "answer",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ラケット片手にハーイと返事する白猫"
       },
@@ -425,6 +501,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "舌を出しててへと照れ笑いする白猫"
       },
@@ -454,6 +533,9 @@
         "excitement"
       ],
       "id": "233484764",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "サンバイザー姿でニャと不敵に笑う白猫"
       },
@@ -483,6 +565,9 @@
         "joy"
       ],
       "id": "233484765",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "口元を押さえてくすくす笑う白猫"
       },
@@ -512,6 +597,9 @@
         "excitement"
       ],
       "id": "233484766",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "鼻に手を当ててフンフンと得意げな白猫"
       },
@@ -540,6 +628,9 @@
         "sadness"
       ],
       "id": "233484767",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ラケットを落として大粒の涙を流す白猫"
       },
@@ -569,6 +660,9 @@
         "sadness"
       ],
       "id": "233484768",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "大口を開けて大泣きする白猫"
       },
@@ -597,6 +691,9 @@
         "sadness"
       ],
       "id": "233484769",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ラケットを抱えてグスッと泣く白猫"
       },
@@ -627,6 +724,9 @@
         "calm"
       ],
       "id": "233484770",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "タオルを肩にかけてZzzと居眠りする白猫"
       },
@@ -661,6 +761,9 @@
         "thanks",
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "お風呂に浸かっておつかれさまですと労う白猫"
       },
@@ -694,6 +797,10 @@
         "thanks",
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "温かいお茶を飲んでおつかれさまですと微笑む白猫"
       },
@@ -707,6 +814,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "白猫",
         "お茶",
@@ -725,6 +835,10 @@
       "id": "233484773",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "生ビールジョッキを掲げて喜ぶ白猫"
@@ -755,6 +869,9 @@
         "confusion"
       ],
       "id": "233484774",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ラケットを下げてムムと考え込む白猫"
       },
@@ -786,6 +903,9 @@
       "id": "233484775",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "手を挙げてまたねと元気に見送る白猫"
@@ -820,6 +940,9 @@
         "encourage",
         "celebrate"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ボールとラケットを持ってナイスと褒める白猫"
       },
@@ -853,6 +976,9 @@
         "encourage",
         "celebrate"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "飛びついてナイスキャッチと叫ぶ白猫"
       },
@@ -883,6 +1009,9 @@
       "id": "233484778",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "気合を入れてファイトと応援する白猫"
@@ -916,6 +1045,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "マントを羽織ってふぁいとと励ます白猫"
       },
@@ -947,6 +1079,9 @@
       "id": "233484780",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "顔を赤らめてえと戸惑う白猫"
@@ -980,6 +1115,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "汗をかいて今から行きますと急ぐ白猫"
       },
@@ -1009,6 +1147,10 @@
         "sadness"
       ],
       "id": "233484782",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "指を合わせてイジイジとモジモジする白猫"
       },
@@ -1040,6 +1182,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ボールを持って首をかしげる白猫"
       },
@@ -1070,6 +1215,10 @@
         "confusion"
       ],
       "id": "233484784",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ラケットを空振りしてアレと驚く白猫"
       },
@@ -1099,6 +1248,10 @@
         "excitement"
       ],
       "id": "233484785",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "真っ黒なシルエットで目をギラリと光らせる白猫"
       },
@@ -1112,6 +1265,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "白猫",
         "シルエット",
@@ -1128,6 +1284,9 @@
         "calm"
       ],
       "id": "233484786",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "水色のマスクをつけて目を閉じる白猫"
       },
@@ -1156,9 +1315,13 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "233484787",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "おだいじにボードを掲げる白猫"
@@ -1178,7 +1341,8 @@
         "おだいじに",
         "気遣い",
         "ボード"
-      ]
+      ],
+      "text_ja": "おだいじに"
     },
     {
       "description": {
@@ -1189,6 +1353,9 @@
         "tired"
       ],
       "id": "233484788",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "白い息を吐いてふぅと一息つく白猫"
       },
@@ -1217,9 +1384,13 @@
         "anger",
         "disgust"
       ],
+      "has_text": true,
       "id": "233484789",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "腕を組んでブーメと不機嫌に膨れる白猫"
@@ -1239,7 +1410,8 @@
         "不機嫌",
         "ぷんぷん",
         "ブーイング"
-      ]
+      ],
+      "text_ja": "ブーメ"
     }
   ],
   "license": "CC0-1.0",

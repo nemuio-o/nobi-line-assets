@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、同意・返答・あいさつなどのやり取りに使えるフォーマルな敬語表現のスタンプセット（全40種）。"
+    },
+    "tone": "formal"
+  },
   "items": [
     {
       "description": {
@@ -8,10 +18,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "255817350",
       "intent": [
         "greeting",
         "comfort"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "手を挙げてお疲れ様ですと挨拶するスーツ男性"
@@ -26,6 +40,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お疲れ様です",
         "ビジネス",
@@ -33,7 +50,8 @@
         "スーツ",
         "男性",
         "沢井"
-      ]
+      ],
+      "text_ja": "お疲れ様です"
     },
     {
       "description": {
@@ -43,10 +61,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "255817351",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "黄色い集中線の中でOKサインを出すスーツ男性"
@@ -61,6 +83,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "OKです",
         "了解",
@@ -68,7 +93,8 @@
         "敬語",
         "スーツ",
         "沢井"
-      ]
+      ],
+      "text_ja": "OKです！"
     },
     {
       "description": {
@@ -78,10 +104,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "255817352",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "目を閉じてお辞儀するよろしくお願いしますのスーツ男性"
@@ -96,6 +126,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "よろしくお願いします",
         "お辞儀",
@@ -103,7 +136,8 @@
         "敬語",
         "スーツ",
         "沢井"
-      ]
+      ],
+      "text_ja": "よろしくお願いします"
     },
     {
       "description": {
@@ -113,9 +147,13 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "255817353",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "緑の背景で両手を合わせて感謝するスーツ男性"
@@ -130,6 +168,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ありがとうございます",
         "感謝",
@@ -137,7 +178,8 @@
         "敬語",
         "スーツ",
         "沢井"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -147,9 +189,13 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "255817354",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "名札の後ろから笑顔でお世話になっておりますと挨拶する男性"
@@ -164,6 +210,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お世話になっております",
         "挨拶",
@@ -171,7 +220,8 @@
         "敬語",
         "スーツ",
         "沢井"
-      ]
+      ],
+      "text_ja": "沢井"
     },
     {
       "description": {
@@ -181,9 +231,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "255817355",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "太陽の横でおはようございますと挨拶するスーツ男性"
@@ -198,6 +253,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おはようございます",
         "朝",
@@ -205,7 +263,8 @@
         "ビジネス",
         "敬語",
         "沢井"
-      ]
+      ],
+      "text_ja": "おはようございます"
     },
     {
       "description": {
@@ -214,10 +273,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "255817356",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "黄緑の円背景でOKサインを出して承知するスーツ男性"
@@ -232,6 +295,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "承知しました",
         "了解",
@@ -239,7 +305,8 @@
         "敬語",
         "スーツ",
         "沢井"
-      ]
+      ],
+      "text_ja": "承知しました"
     },
     {
       "description": {
@@ -248,10 +315,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "255817357",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "キラキラと一緒にかしこまりましたと応じるスーツ男性"
@@ -266,6 +337,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "かしこまりました",
         "承知",
@@ -273,7 +348,8 @@
         "敬語",
         "スーツ",
         "沢井"
-      ]
+      ],
+      "text_ja": "かしこまりました"
     },
     {
       "description": {
@@ -283,10 +359,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "255817358",
       "intent": [
         "answer",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "手を挙げてすぐ行きますと駆け出すスーツ男性"
@@ -301,6 +381,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "すぐ行きます",
         "移動",
@@ -308,7 +391,8 @@
         "ビジネス",
         "敬語",
         "沢井"
-      ]
+      ],
+      "text_ja": "すぐ行きます！"
     },
     {
       "description": {
@@ -318,9 +402,13 @@
         "fear",
         "calm"
       ],
+      "has_text": true,
       "id": "255817359",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "汗をかいて両手を合わせてお願いするスーツ男性"
@@ -335,6 +423,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お願いします",
         "依頼",
@@ -342,7 +433,8 @@
         "ビジネス",
         "敬語",
         "沢井"
-      ]
+      ],
+      "text_ja": "お願いします"
     },
     {
       "description": {
@@ -352,9 +444,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "255817360",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "両手を広げて感謝いたしますと喜ぶスーツ男性"
@@ -369,6 +465,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "感謝いたします",
         "ありがとう",
@@ -376,7 +476,8 @@
         "敬語",
         "スーツ",
         "沢井"
-      ]
+      ],
+      "text_ja": "感謝いたします！"
     },
     {
       "description": {
@@ -385,9 +486,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "255817361",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "シートベルトをしてハンドルを握る運転中の男性"
@@ -402,6 +508,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "運転中です",
         "車",
@@ -409,7 +518,8 @@
         "ビジネス",
         "敬語",
         "沢井"
-      ]
+      ],
+      "text_ja": "運転中です"
     },
     {
       "description": {
@@ -418,9 +528,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "255817362",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "車の座席で移動中であることを伝える男性"
@@ -435,6 +550,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "移動中です",
         "車",
@@ -442,7 +560,8 @@
         "ビジネス",
         "敬語",
         "沢井"
-      ]
+      ],
+      "text_ja": "移動中です"
     },
     {
       "description": {
@@ -451,10 +570,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "255817363",
       "intent": [
         "request",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ビジネスバッグを持って待つお待ちしておりますの男性"
@@ -469,6 +592,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お待ちしております",
         "待機",
@@ -476,7 +602,8 @@
         "敬語",
         "スーツ",
         "沢井"
-      ]
+      ],
+      "text_ja": "お待ちしております"
     },
     {
       "description": {
@@ -485,10 +612,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "255817364",
       "intent": [
         "farewell",
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "緑の丸背景で手を上げて後ほど連絡しますと伝える男性"
@@ -503,6 +634,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "後ほど連絡します",
         "連絡",
@@ -510,7 +644,8 @@
         "敬語",
         "スーツ",
         "沢井"
-      ]
+      ],
+      "text_ja": "後ほど連絡します"
     },
     {
       "description": {
@@ -520,9 +655,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "255817365",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "灰色の壁からひょっこり顔を出す沢井ですの男性"
@@ -537,13 +676,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "自己紹介",
         "挨拶",
         "ビジネス",
         "スーツ",
         "沢井"
-      ]
+      ],
+      "text_ja": "沢井です！"
     },
     {
       "description": {
@@ -553,10 +696,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "255817366",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "親指を立てて確認しましたと報告するスーツ男性"
@@ -571,6 +718,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "確認しました",
         "グッド",
@@ -578,7 +728,8 @@
         "ビジネス",
         "敬語",
         "沢井"
-      ]
+      ],
+      "text_ja": "確認しました"
     },
     {
       "description": {
@@ -587,9 +738,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "255817367",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "緑背景で手を合わせてご確認お願いしますと頼む男性"
@@ -604,6 +759,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ご確認お願いします",
         "確認依頼",
@@ -611,7 +769,8 @@
         "敬語",
         "スーツ",
         "沢井"
-      ]
+      ],
+      "text_ja": "ご確認お願いします"
     },
     {
       "description": {
@@ -621,10 +780,14 @@
         "fear",
         "sadness"
       ],
+      "has_text": true,
       "id": "255817368",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "青いギザギザ背景で頭を抱えるNGですのスーツ男性"
@@ -639,6 +802,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "NGです",
         "不可",
@@ -646,7 +812,8 @@
         "ビジネス",
         "敬語",
         "沢井"
-      ]
+      ],
+      "text_ja": "NGです！"
     },
     {
       "description": {
@@ -656,9 +823,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "255817369",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "バッグを持って元気に行ってきますと出かける男性"
@@ -673,6 +844,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "行ってきます",
         "外出",
@@ -680,7 +854,8 @@
         "ビジネス",
         "敬語",
         "沢井"
-      ]
+      ],
+      "text_ja": "行ってきます！"
     },
     {
       "description": {
@@ -690,9 +865,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "255817370",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "手を挙げてお先に失礼しますと退社するスーツ男性"
@@ -707,6 +886,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お先に失礼します",
         "退社",
@@ -714,7 +896,8 @@
         "ビジネス",
         "敬語",
         "沢井"
-      ]
+      ],
+      "text_ja": "お先に失礼します"
     },
     {
       "description": {
@@ -723,10 +906,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "255817371",
       "intent": [
         "farewell",
         "comfort"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "オレンジ丸背景で手を挙げるお返事不要ですの男性"
@@ -741,6 +928,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お返事不要です",
         "気遣い",
@@ -748,7 +938,8 @@
         "敬語",
         "スーツ",
         "沢井"
-      ]
+      ],
+      "text_ja": "お返事不要です"
     },
     {
       "description": {
@@ -758,9 +949,14 @@
         "calm",
         "sadness"
       ],
+      "has_text": true,
       "id": "255817372",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "星空の背景で目を閉じて遅くにすみませんと詫びる男性"
@@ -775,6 +971,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "遅くにすみません",
         "夜",
@@ -782,7 +981,8 @@
         "ビジネス",
         "敬語",
         "沢井"
-      ]
+      ],
+      "text_ja": "遅くにすみません"
     },
     {
       "description": {
@@ -792,9 +992,13 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "255817373",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "オレンジ背景で汗をかいて申し訳ありませんと謝る男性"
@@ -809,6 +1013,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "申し訳ありません",
         "謝罪",
@@ -816,7 +1023,8 @@
         "敬語",
         "スーツ",
         "沢井"
-      ]
+      ],
+      "text_ja": "申し訳ありません"
     },
     {
       "description": {
@@ -827,7 +1035,13 @@
         "excitement",
         "love"
       ],
+      "has_text": true,
       "id": "255817374",
+      "motif": [
+        "human",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "目をハートにして丼を前にいただきますと喜ぶ男性"
       },
@@ -841,6 +1055,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "いただきます",
         "食事",
@@ -848,7 +1065,8 @@
         "ビジネス",
         "スーツ",
         "沢井"
-      ]
+      ],
+      "text_ja": "いただきます！"
     },
     {
       "description": {
@@ -858,7 +1076,11 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "255817375",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "冷や汗を浮かべて肩を落とすがっかりですの男性"
       },
@@ -872,6 +1094,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "がっかりです",
         "落ち込む",
@@ -879,7 +1104,8 @@
         "ビジネス",
         "スーツ",
         "沢井"
-      ]
+      ],
+      "text_ja": "がっかりです"
     },
     {
       "description": {
@@ -890,6 +1116,9 @@
         "joy"
       ],
       "id": "255817376",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "目を閉じて両手を広げ達成感に浸るスーツ男性"
       },
@@ -903,6 +1132,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "安心",
         "やりきった",
@@ -925,6 +1157,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "四つ葉のクローバーと親指を立てるグッドのスーツ男性"
       },
@@ -938,6 +1174,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "グッド",
         "いいね",
@@ -955,9 +1194,13 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "255817378",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "オレンジ丸背景で合掌してごちそうさまでしたと言う男性"
@@ -972,6 +1215,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ごちそうさまでした",
         "食事",
@@ -979,7 +1225,8 @@
         "ビジネス",
         "敬語",
         "沢井"
-      ]
+      ],
+      "text_ja": "ごちそうさまでした"
     },
     {
       "description": {
@@ -989,9 +1236,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "255817379",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "音符を飛ばしてバンザイするうれしいですのスーツ男性"
@@ -1006,6 +1258,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "うれしいです",
         "喜び",
@@ -1013,7 +1269,8 @@
         "ビジネス",
         "敬語",
         "沢井"
-      ]
+      ],
+      "text_ja": "うれしいです！！"
     },
     {
       "description": {
@@ -1024,6 +1281,9 @@
         "calm"
       ],
       "id": "255817380",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "頬を染めて目を細めて照れ笑いするスーツ男性"
       },
@@ -1037,6 +1297,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "笑顔",
         "照れる",
@@ -1058,6 +1322,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "燃える炎を背に腕組みして気合を入れるスーツ男性"
       },
@@ -1071,6 +1338,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "気合",
         "燃える",
@@ -1092,6 +1362,11 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "プレゼント箱から飛び出して誕生日を祝うスーツ男性"
       },
@@ -1105,6 +1380,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お誕生日おめでとうございます",
         "誕生日",
@@ -1126,6 +1404,9 @@
         "greeting",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "手のひらを前に向けて挨拶・応答するスーツ男性"
       },
@@ -1139,6 +1420,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "挨拶",
         "応答",
@@ -1156,6 +1440,10 @@
         "sadness"
       ],
       "id": "255817384",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "夕日の窓辺の机で頬杖をついて退屈そうな男性"
       },
@@ -1169,6 +1457,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "暇",
         "退屈",
@@ -1188,6 +1479,9 @@
         "surprise"
       ],
       "id": "255817385",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "両手で頭を抱えてうわーと困るスーツ男性"
       },
@@ -1201,6 +1495,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "困る",
         "焦り",
@@ -1218,10 +1515,15 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "255817386",
       "intent": [
         "comfort",
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "湯気の立つマグカップを持つお疲れ様でしたの男性"
@@ -1236,6 +1538,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お疲れ様でした",
         "コーヒー",
@@ -1243,7 +1548,8 @@
         "ビジネス",
         "敬語",
         "沢井"
-      ]
+      ],
+      "text_ja": "お疲れ様でした"
     },
     {
       "description": {
@@ -1252,9 +1558,15 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "255817387",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "夜遅くにパソコンと書類の山で残業するスーツ男性"
@@ -1269,6 +1581,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "残業です",
         "仕事",
@@ -1276,7 +1591,8 @@
         "ビジネス",
         "敬語",
         "沢井"
-      ]
+      ],
+      "text_ja": "残業です！"
     },
     {
       "description": {
@@ -1286,10 +1602,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "255817388",
       "intent": [
         "request",
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "ビールジョッキを掲げて一杯行きましょうと誘う男性"
@@ -1304,6 +1625,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "一杯行きましょう",
         "ビール",
@@ -1311,7 +1635,8 @@
         "ビジネス",
         "敬語",
         "沢井"
-      ]
+      ],
+      "text_ja": "一杯行きましょう"
     },
     {
       "description": {
@@ -1321,10 +1646,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "255817389",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "胸に手を当ててお任せくださいと頼もしく微笑む男性"
@@ -1339,6 +1668,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "お任せください",
         "引き受け",
@@ -1346,7 +1679,8 @@
         "ビジネス",
         "敬語",
         "沢井"
-      ]
+      ],
+      "text_ja": "お任せください！"
     }
   ],
   "license": "CC0-1.0",

@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、同意・了解・OK・質問などのやり取りに使えるユーモア・ノリの良い表現のスタンプセット（全40種）。"
+    },
+    "tone": "playful"
+  },
   "items": [
     {
       "description": {
@@ -7,9 +18,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "260461518",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "頭から赤い花が咲くおはようの丸顔キャラ"
@@ -24,13 +39,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "pop"
+      ],
       "tags": [
         "おはよう",
         "花",
         "シュール",
         "朝の挨拶",
         "丸顔"
-      ]
+      ],
+      "text_ja": "おはよう"
     },
     {
       "description": {
@@ -41,6 +61,9 @@
         "excitement"
       ],
       "id": "260461519",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "頭から黄色い花が咲くラッキーの丸顔キャラ"
       },
@@ -54,6 +77,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ラッキー",
         "花",
@@ -71,6 +97,9 @@
         "disgust"
       ],
       "id": "260461520",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "指差してあれ？頭にお花が咲いてるよ♪と言うキャラ"
       },
@@ -84,6 +113,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ツッコミ",
         "お花畑",
@@ -99,6 +131,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "260461521",
       "intent": [
         "agree"
@@ -116,13 +149,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "pop"
+      ],
       "tags": [
         "それな",
         "SoReNa",
         "共感",
         "シュール",
         "指差し"
-      ]
+      ],
+      "text_ja": "So Re Na"
     },
     {
       "description": {
@@ -131,6 +169,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "260461522",
       "intent": [
         "encourage"
@@ -148,13 +187,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "やるね",
         "YaRuNe",
         "称賛",
         "シュール",
         "ニヤリ"
-      ]
+      ],
+      "text_ja": "Ya Ru Ne"
     },
     {
       "description": {
@@ -163,6 +207,7 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "260461523",
       "intent": [
         "question"
@@ -180,13 +225,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ん？",
         "疑問",
         "横目",
         "シュール",
         "丸顔"
-      ]
+      ],
+      "text_ja": "ん？"
     },
     {
       "description": {
@@ -196,6 +245,7 @@
         "confusion",
         "disgust"
       ],
+      "has_text": true,
       "id": "260461524",
       "name": {
         "ja": "意味不明と書いていみふと呆れる丸顔キャラ"
@@ -210,13 +260,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "いみふ",
         "意味不明",
         "ハテナ",
         "シュール",
         "ツッコミ"
-      ]
+      ],
+      "text_ja": "？"
     },
     {
       "description": {
@@ -227,6 +281,9 @@
         "joy"
       ],
       "id": "260461525",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "もしかして！？ダンシングタイム！！？と踊るキャラ"
       },
@@ -240,6 +297,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ダンス",
         "ダンシングタイム",
@@ -260,6 +320,9 @@
       "intent": [
         "thanks",
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ハートを散らしてGOOD JOB! Thank You So Much!!!の顔"
@@ -289,6 +352,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "260461527",
       "intent": [
         "ok",
@@ -313,7 +377,8 @@
         "サムズアップ",
         "了解",
         "丸顔"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -341,6 +406,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "りょーかい",
         "敬礼",
@@ -375,6 +443,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "誠心誠意",
         "やらせていただきます",
@@ -408,6 +479,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "がんばりまーす",
         "挙手",
@@ -438,6 +512,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "爆笑",
         "ははは",
@@ -455,6 +532,9 @@
         "tired"
       ],
       "id": "260461532",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "お腹を出してうーおなかいっぱいです…と転がるキャラ"
       },
@@ -468,6 +548,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "満腹",
         "おなかいっぱい",
@@ -501,6 +584,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "感謝",
         "ありがとうございます",
@@ -516,6 +602,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "260461534",
       "name": {
         "ja": "ペンでめもめもと書き留める手元イラスト"
@@ -536,7 +623,8 @@
         "ペン",
         "記録",
         "勉強"
-      ]
+      ],
+      "text_ja": "めもめも"
     },
     {
       "description": {
@@ -549,6 +637,9 @@
       "id": "260461535",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "頭上に電球が灯りなるほど！！！と納得する丸顔キャラ"
@@ -578,6 +669,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "260461536",
       "intent": [
         "agree"
@@ -595,13 +687,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "なるほど",
         "鼻ほじり",
         "シュール",
         "適当",
         "丸顔"
-      ]
+      ],
+      "text_ja": "なるほどぉー"
     },
     {
       "description": {
@@ -627,6 +723,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "すっごい",
         "さいこー",
@@ -660,6 +759,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ごめんなさーい",
         "鼻ほじり",
@@ -709,6 +811,7 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "260461540",
       "intent": [
         "farewell"
@@ -732,7 +835,8 @@
         "睡眠",
         "就寝",
         "丸顔"
-      ]
+      ],
+      "text_ja": "おやすみなさい"
     },
     {
       "description": {
@@ -742,6 +846,7 @@
         "confusion",
         "sadness"
       ],
+      "has_text": true,
       "id": "260461541",
       "name": {
         "ja": "冷や汗をかいてアチャ〜と失敗する丸顔キャラ"
@@ -762,7 +867,8 @@
         "汗",
         "困り顔",
         "丸顔"
-      ]
+      ],
+      "text_ja": "アチャ〜"
     },
     {
       "description": {
@@ -786,6 +892,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "まじかー",
         "驚き",
@@ -815,6 +924,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "かなしいです",
         "目薬",
@@ -879,6 +991,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "は？",
         "怒り",
@@ -925,6 +1040,9 @@
         "sadness"
       ],
       "id": "260461547",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "キラキラの潤んだ瞳で困り顔を見せる丸顔キャラ"
       },
@@ -938,6 +1056,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "うるうる",
         "ぴえん",
@@ -955,6 +1076,10 @@
         "fear"
       ],
       "id": "260461548",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "暗闇の布団の中でねむれない…と目を見開くキャラ"
       },
@@ -968,6 +1093,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "ねむれない",
         "不眠",
@@ -984,6 +1113,9 @@
         "tired"
       ],
       "id": "260461549",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "目を虚ろにしてぜんぜんねむれませんと項垂れるキャラ"
       },
@@ -997,6 +1129,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ねむれません",
         "寝不足",
@@ -1029,6 +1164,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "起きてる",
         "眠い",
@@ -1045,6 +1183,9 @@
         "tired"
       ],
       "id": "260461551",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "充血した目で大口を開けもうげんかいですと叫ぶ丸顔キャラ"
       },
@@ -1074,6 +1215,9 @@
         "calm"
       ],
       "id": "260461552",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "真剣な顔でほんとのことをいうとね…と切り出す丸顔キャラ"
       },
@@ -1103,6 +1247,7 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "260461553",
       "intent": [
         "question"
@@ -1120,13 +1265,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "だれ？",
         "驚き",
         "疑問",
         "ツッコミ",
         "シュール"
-      ]
+      ],
+      "text_ja": "だれ？"
     },
     {
       "description": {
@@ -1150,6 +1299,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "いたすぎ",
         "包帯",
@@ -1166,6 +1318,9 @@
         "joy"
       ],
       "id": "260461555",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "真っ赤な顔でよってないよーと言う酔っ払い丸顔キャラ"
       },
@@ -1195,7 +1350,11 @@
         "surprise",
         "fear"
       ],
+      "has_text": true,
       "id": "260461556",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "パトカーが急行するおまわりさーん！！のイラスト"
       },
@@ -1209,13 +1368,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "パトカー",
         "おまわりさん",
         "警察",
         "ツッコミ",
         "ネタ"
-      ]
+      ],
+      "text_ja": "けいさつ"
     },
     {
       "description": {
@@ -1225,7 +1388,11 @@
         "surprise",
         "fear"
       ],
+      "has_text": true,
       "id": "260461557",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "救急車が走るびょういんいってー！！！のイラスト"
       },
@@ -1239,13 +1406,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "救急車",
         "病院",
         "ツッコミ",
         "ネタ",
         "緊急"
-      ]
+      ],
+      "text_ja": "びょういんいってー！！！"
     }
   ],
   "license": "CC0-1.0",

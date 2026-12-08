@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、お願い・別れ・おやすみ・同意などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,9 @@
       "id": "237185870",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ありがとうございます"
@@ -25,6 +39,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "ありがとうございます",
         "白猫",
@@ -41,6 +59,9 @@
         "joy"
       ],
       "id": "237185871",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "にゃんでやねん"
       },
@@ -54,6 +75,11 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "dialect",
+        "realistic"
+      ],
       "tags": [
         "なんでやねん",
         "ツッコミ",
@@ -72,6 +98,9 @@
       "id": "237185872",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "おはよー"
@@ -105,6 +134,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "さすがー"
       },
@@ -137,6 +169,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "りょうかい!"
       },
@@ -150,6 +186,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "りょうかい",
         "了解",
@@ -168,6 +207,10 @@
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "おつかれさま"
@@ -201,6 +244,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "本当に?"
       },
@@ -214,6 +261,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "本当に",
         "黒猫",
@@ -232,6 +282,9 @@
       "intent": [
         "comfort",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "大丈夫"
@@ -265,6 +318,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "うんうん"
       },
@@ -294,6 +350,9 @@
       "id": "237185879",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ですよね"
@@ -328,6 +387,9 @@
         "refuse",
         "no"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ムリ"
       },
@@ -360,6 +422,10 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "にゃんばれー"
       },
@@ -373,6 +439,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "がんばれ",
         "応援",
@@ -390,6 +459,9 @@
       "id": "237185882",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "サヨナラ…"
@@ -423,6 +495,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "お願いします"
       },
@@ -436,6 +511,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "お願いします",
         "白猫",
@@ -454,6 +532,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "OK"
@@ -487,6 +568,9 @@
         "no",
         "refuse"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "NO"
       },
@@ -500,6 +584,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "NO",
         "拒否",
@@ -519,6 +606,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "助けて〜!"
       },
@@ -532,6 +622,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "助けて",
         "ヘルプ",
@@ -551,6 +644,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "HELP"
       },
@@ -564,6 +661,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "HELP",
         "助けて",
@@ -582,6 +682,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "絶好調"
       },
@@ -595,6 +698,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "絶好調",
         "元気",
@@ -614,6 +720,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "絶不調"
       },
@@ -627,6 +736,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "絶不調",
         "落ち込み",
@@ -646,6 +758,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おやすみ"
       },
@@ -659,6 +774,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "おやすみ",
         "睡眠",
@@ -678,6 +796,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "にゃんちゃって"
       },
@@ -691,6 +812,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "なんちゃって",
         "冗談",
@@ -710,6 +834,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ごちそうさま"
       },
@@ -723,6 +850,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "ごちそうさま",
         "満足",
@@ -741,6 +871,11 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "はらへった"
       },
@@ -754,6 +889,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "腹減った",
         "ご飯",
@@ -773,6 +911,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "出発"
       },
@@ -786,6 +927,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "出発",
         "お出かけ",
@@ -803,6 +947,9 @@
       "id": "237185895",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "着いた!"
@@ -835,6 +982,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "準備できた?"
       },
@@ -863,6 +1013,9 @@
         "excitement"
       ],
       "id": "237185897",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "楽しみ"
       },
@@ -895,6 +1048,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "次!"
       },
@@ -908,6 +1064,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "次",
         "白猫",
@@ -925,6 +1084,10 @@
       "id": "237185899",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "メシ!"
@@ -958,6 +1121,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "喝!"
       },
@@ -971,6 +1137,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "喝",
         "気合",
@@ -986,6 +1155,9 @@
         "love"
       ],
       "id": "237185901",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "美"
       },
@@ -999,6 +1171,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "美",
         "アンモニャイト",
@@ -1014,6 +1189,9 @@
         "anger"
       ],
       "id": "237185902",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "怒"
       },
@@ -1027,6 +1205,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "怒",
         "おこ",
@@ -1043,6 +1224,9 @@
         "fear"
       ],
       "id": "237185903",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "熱っ!"
       },
@@ -1056,6 +1240,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "熱っ",
         "びっくり",
@@ -1072,6 +1259,9 @@
         "surprise"
       ],
       "id": "237185904",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "こわっ"
       },
@@ -1085,6 +1275,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "こわっ",
         "ビビり",
@@ -1104,6 +1297,9 @@
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ダメ!"
@@ -1137,6 +1333,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "バ〜イ!"
       },
@@ -1150,6 +1349,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "バイバイ",
         "肉球",
@@ -1168,6 +1370,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ねる!"
       },
@@ -1181,6 +1387,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ねる",
         "睡眠",
@@ -1200,6 +1409,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ラッキー"
       },
@@ -1213,6 +1425,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "ラッキー",
         "幸運",
@@ -1228,6 +1443,9 @@
         "calm"
       ],
       "id": "237185909",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "しあわせ"
       },
@@ -1241,6 +1459,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "しあわせ",
         "癒やし",

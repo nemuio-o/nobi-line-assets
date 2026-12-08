@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "family",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "食べ物・グルメモチーフを中心に、お祝い・質問・お願いなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +19,7 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "255872718",
       "intent": [
         "greeting"
@@ -30,7 +42,8 @@
         "お母さん",
         "家族",
         "挨拶"
-      ]
+      ],
+      "text_ja": "母より。"
     },
     {
       "description": {
@@ -214,6 +227,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ごめん",
         "謝罪",
@@ -260,7 +276,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "255872726",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "「おしらせ」の看板と「母からのお知らせです。」のスタンプ"
       },
@@ -279,7 +299,8 @@
         "母",
         "連絡",
         "家族"
-      ]
+      ],
+      "text_ja": "おしらせ"
     },
     {
       "description": {
@@ -417,7 +438,11 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "255872731",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "ショートケーキのイラストと「ご褒美！」のスタンプ"
       },
@@ -436,7 +461,8 @@
         "ケーキ",
         "お祝い",
         "スイーツ"
-      ]
+      ],
+      "text_ja": "ご褒美！"
     },
     {
       "description": {
@@ -449,6 +475,9 @@
       "id": "255872732",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "人差し指を立てて「えらい！」と褒める母"
@@ -600,6 +629,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "255872737",
       "intent": [
         "answer"
@@ -622,7 +652,8 @@
         "ピンポン",
         "クイズ",
         "母"
-      ]
+      ],
+      "text_ja": "ピンコン"
     },
     {
       "description": {
@@ -761,6 +792,9 @@
         "calm"
       ],
       "id": "255872742",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "夕焼けの空と「早く帰っておいでーー」のスタンプ"
       },
@@ -790,6 +824,9 @@
         "joy"
       ],
       "id": "255872743",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "お茶碗とお箸と「ごはんの時間です。」のスタンプ"
       },
@@ -882,9 +919,13 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "255872746",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "赤いはなまるのイラストと「よくできました」のスタンプ"
@@ -899,12 +940,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "よくできました",
         "はなまる",
         "褒める",
         "お祝い"
-      ]
+      ],
+      "text_ja": "よくできました"
     },
     {
       "description": {
@@ -992,6 +1037,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おやすみ",
         "夜",
@@ -1010,6 +1058,9 @@
       "id": "255872750",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "笑顔で「おめでとう！」と祝福する母"
@@ -1107,6 +1158,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「うーん…夕飯何がいい？」と相談する母"
       },
@@ -1136,6 +1190,9 @@
         "calm"
       ],
       "id": "255872754",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "3皿のカレーと「毎日カレーよ。」のスタンプ"
       },
@@ -1181,6 +1238,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お願いします",
         "丁寧",
@@ -1226,6 +1286,9 @@
         "joy"
       ],
       "id": "255872757",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "口に指を当てて「ヒミツ」とウィンクする母"
       },

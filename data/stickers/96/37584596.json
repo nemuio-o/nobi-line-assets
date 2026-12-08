@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、返答・お願い・あいさつなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +20,10 @@
       "id": "921910961",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "焼き上がりましたのパン屋ハムスター"
@@ -42,6 +56,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ただいま発酵中のパン屋ハムスター"
       },
@@ -69,9 +87,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "921910963",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "生地を仕込むパン屋ハムスター"
@@ -91,7 +114,8 @@
         "パン屋",
         "仕込み",
         "パン"
-      ]
+      ],
+      "text_ja": "生地を仕込んでいます"
     },
     {
       "description": {
@@ -100,9 +124,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "921910964",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "成形に入るパン屋ハムスター"
@@ -122,7 +151,8 @@
         "パン屋",
         "成形",
         "パン"
-      ]
+      ],
+      "text_ja": "成形に入ります"
     },
     {
       "description": {
@@ -131,9 +161,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "921910965",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "オーブン予熱中のパン屋ハムスター"
@@ -153,7 +188,8 @@
         "パン屋",
         "オーブン",
         "予熱"
-      ]
+      ],
+      "text_ja": "オーブン予熱中"
     },
     {
       "description": {
@@ -162,9 +198,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "921910966",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "次のパンを焼くパン屋ハムスター"
@@ -184,7 +225,8 @@
         "パン屋",
         "パン",
         "連絡"
-      ]
+      ],
+      "text_ja": "次のパンを焼きます"
     },
     {
       "description": {
@@ -193,9 +235,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "921910967",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "粗熱を取るパン屋ハムスター"
@@ -215,7 +262,8 @@
         "パン屋",
         "粗熱",
         "パン"
-      ]
+      ],
+      "text_ja": "粗熱を取っています"
     },
     {
       "description": {
@@ -224,9 +272,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "921910968",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "食パン焼けましたのハムスター"
@@ -246,7 +300,8 @@
         "パン屋",
         "食パン",
         "焼きたて"
-      ]
+      ],
+      "text_ja": "食パン焼けました"
     },
     {
       "description": {
@@ -255,9 +310,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "921910969",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "クロワッサン焼けましたのハムスター"
@@ -277,7 +337,8 @@
         "パン屋",
         "クロワッサン",
         "焼きたて"
-      ]
+      ],
+      "text_ja": "クロワッサン焼けました"
     },
     {
       "description": {
@@ -286,9 +347,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "921910970",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "サンドイッチできましたのハムスター"
@@ -308,7 +374,8 @@
         "パン屋",
         "サンドイッチ",
         "完成"
-      ]
+      ],
+      "text_ja": "サンドイッチできました"
     },
     {
       "description": {
@@ -317,10 +384,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "921910971",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "追加で焼きますのハムスター"
@@ -340,7 +412,8 @@
         "パン屋",
         "追加",
         "パン"
-      ]
+      ],
+      "text_ja": "追加で焼きます"
     },
     {
       "description": {
@@ -350,10 +423,16 @@
         "sadness",
         "gratitude"
       ],
+      "has_text": true,
       "id": "921910972",
       "intent": [
         "apology",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "本日分は完売ですのハムスター"
@@ -373,7 +452,8 @@
         "パン屋",
         "完売",
         "お詫び"
-      ]
+      ],
+      "text_ja": "本日分は完売です"
     },
     {
       "description": {
@@ -383,9 +463,15 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "921910973",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "焼き上がり時間を確認するハムスター"
@@ -405,7 +491,8 @@
         "パン屋",
         "時間",
         "確認"
-      ]
+      ],
+      "text_ja": "焼き上がり時間を確認します"
     },
     {
       "description": {
@@ -414,9 +501,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "921910974",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "スライスお願いしますのハムスター"
@@ -436,7 +528,8 @@
         "パン屋",
         "スライス",
         "お願い"
-      ]
+      ],
+      "text_ja": "スライスお願いします"
     },
     {
       "description": {
@@ -445,9 +538,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "921910975",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "袋詰めできましたのハムスター"
@@ -467,7 +565,8 @@
         "パン屋",
         "袋詰め",
         "完了"
-      ]
+      ],
+      "text_ja": "袋詰めできました"
     },
     {
       "description": {
@@ -476,9 +575,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "921910976",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "売り場に並べましたのハムスター"
@@ -498,7 +602,8 @@
         "パン屋",
         "売り場",
         "陳列"
-      ]
+      ],
+      "text_ja": "売り場に並べました"
     },
     {
       "description": {
@@ -508,9 +613,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "921910977",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "焼きたて出しますのハムスター"
@@ -530,7 +640,8 @@
         "パン屋",
         "焼きたて",
         "パン"
-      ]
+      ],
+      "text_ja": "焼きたて出します"
     },
     {
       "description": {
@@ -539,9 +650,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "921910978",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "トレー補充しましたのハムスター"
@@ -561,7 +677,8 @@
         "パン屋",
         "トレー",
         "補充"
-      ]
+      ],
+      "text_ja": "トレー補充しました"
     },
     {
       "description": {
@@ -570,9 +687,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "921910979",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "トング交換しましたのハムスター"
@@ -592,7 +714,8 @@
         "パン屋",
         "トング",
         "交換"
-      ]
+      ],
+      "text_ja": "トング交換しました"
     },
     {
       "description": {
@@ -601,9 +724,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "921910980",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "予約分を確保しましたのハムスター"
@@ -623,7 +752,8 @@
         "パン屋",
         "予約",
         "確保"
-      ]
+      ],
+      "text_ja": "予約分を確保しました"
     },
     {
       "description": {
@@ -632,9 +762,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "921910981",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "受け取り時間を確認するハムスター"
@@ -654,7 +790,8 @@
         "パン屋",
         "受け取り",
         "時間"
-      ]
+      ],
+      "text_ja": "受け取り時間を確認します"
     },
     {
       "description": {
@@ -663,9 +800,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "921910982",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "材料の在庫を確認するハムスター"
@@ -685,7 +827,8 @@
         "パン屋",
         "在庫",
         "確認"
-      ]
+      ],
+      "text_ja": "材料の在庫を確認します"
     },
     {
       "description": {
@@ -695,9 +838,15 @@
         "confusion",
         "sadness"
       ],
+      "has_text": true,
       "id": "921910983",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "粉が足りませんのハムスター"
@@ -717,7 +866,8 @@
         "パン屋",
         "粉",
         "不足"
-      ]
+      ],
+      "text_ja": "粉が足りません"
     },
     {
       "description": {
@@ -726,9 +876,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "921910984",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "バター補充お願いしますのハムスター"
@@ -748,7 +903,8 @@
         "パン屋",
         "バター",
         "お願い"
-      ]
+      ],
+      "text_ja": "バター補充お願いします"
     },
     {
       "description": {
@@ -757,10 +913,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "921910985",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "アレルギー表示確認済みのハムスター"
@@ -780,7 +941,8 @@
         "パン屋",
         "アレルギー",
         "確認済み"
-      ]
+      ],
+      "text_ja": "アレルギー表示確認済み"
     },
     {
       "description": {
@@ -789,9 +951,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "921910986",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "値札を差し替えましたのハムスター"
@@ -811,7 +978,8 @@
         "パン屋",
         "値札",
         "作業"
-      ]
+      ],
+      "text_ja": "値札を差し替えました"
     },
     {
       "description": {
@@ -821,9 +989,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "921910987",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "明日の仕込みできましたのハムスター"
@@ -843,7 +1016,8 @@
         "パン屋",
         "仕込み",
         "完了"
-      ]
+      ],
+      "text_ja": "明日の仕込みできました"
     },
     {
       "description": {
@@ -852,9 +1026,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "921910988",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "オーブン清掃済みのハムスター"
@@ -869,12 +1048,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ハムスター",
         "パン屋",
         "清掃",
         "オーブン"
-      ]
+      ],
+      "text_ja": "オーブン清掃済み"
     },
     {
       "description": {
@@ -884,10 +1067,16 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "921910989",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "朝早くからお疲れさまのハムスター"
@@ -907,7 +1096,8 @@
         "パン屋",
         "お疲れさま",
         "朝"
-      ]
+      ],
+      "text_ja": "朝早くからお疲れさま"
     },
     {
       "description": {
@@ -917,10 +1107,15 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "921910990",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "今日もよろしくお願いしますのハムスター"
@@ -935,12 +1130,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ハムスター",
         "パン屋",
         "よろしく",
         "敬語"
-      ]
+      ],
+      "text_ja": "今日もよろしくお願いします"
     },
     {
       "description": {
@@ -949,9 +1148,15 @@
       "emotion": [
         "gratitude"
       ],
+      "has_text": true,
       "id": "921910991",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "ご連絡ありがとうございますのハムスター"
@@ -966,12 +1171,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ハムスター",
         "パン屋",
         "ありがとう",
         "連絡"
-      ]
+      ],
+      "text_ja": "ご連絡ありがとうございます"
     },
     {
       "description": {
@@ -980,10 +1190,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "921910992",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "かしこまりましたのハムスター"
@@ -998,12 +1213,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ハムスター",
         "パン屋",
         "かしこまりました",
         "敬語"
-      ]
+      ],
+      "text_ja": "かしこまりました"
     },
     {
       "description": {
@@ -1012,9 +1231,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "921910993",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "確認してお返事しますのハムスター"
@@ -1034,7 +1258,8 @@
         "パン屋",
         "確認",
         "返信"
-      ]
+      ],
+      "text_ja": "確認してお返事します"
     },
     {
       "description": {
@@ -1044,10 +1269,15 @@
         "fear",
         "confusion"
       ],
+      "has_text": true,
       "id": "921910994",
       "intent": [
         "request",
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "少しお時間くださいのハムスター"
@@ -1067,7 +1297,8 @@
         "パン屋",
         "お時間",
         "お願い"
-      ]
+      ],
+      "text_ja": "少しお時間ください"
     },
     {
       "description": {
@@ -1076,9 +1307,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "921910995",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "袋詰め手伝いますのハムスター"
@@ -1098,7 +1334,8 @@
         "パン屋",
         "手伝い",
         "袋詰め"
-      ]
+      ],
+      "text_ja": "袋詰め手伝います"
     },
     {
       "description": {
@@ -1108,9 +1345,14 @@
         "excitement",
         "confusion"
       ],
+      "has_text": true,
       "id": "921910996",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "レジ応援お願いしますのハムスター"
@@ -1130,7 +1372,8 @@
         "パン屋",
         "レジ",
         "応援"
-      ]
+      ],
+      "text_ja": "レジ応援お願いします"
     },
     {
       "description": {
@@ -1140,9 +1383,14 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "921910997",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "休憩に入りますのハムスター"
@@ -1162,7 +1410,8 @@
         "パン屋",
         "休憩",
         "連絡"
-      ]
+      ],
+      "text_ja": "休憩に入ります"
     },
     {
       "description": {
@@ -1171,10 +1420,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "921910998",
       "intent": [
         "greeting",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "戻りましたのハムスター"
@@ -1194,7 +1448,8 @@
         "パン屋",
         "戻りました",
         "連絡"
-      ]
+      ],
+      "text_ja": "戻りました"
     },
     {
       "description": {
@@ -1204,9 +1459,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "921910999",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "お気をつけてのハムスター"
@@ -1226,7 +1486,8 @@
         "パン屋",
         "お気をつけて",
         "見送り"
-      ]
+      ],
+      "text_ja": "お気をつけて"
     },
     {
       "description": {
@@ -1236,10 +1497,15 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "921911000",
       "intent": [
         "farewell",
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "明日もお願いしますのハムスター"
@@ -1254,12 +1520,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ハムスター",
         "パン屋",
         "明日も",
         "敬語"
-      ]
+      ],
+      "text_ja": "明日もお願いします"
     }
   ],
   "license": "CC0-1.0",

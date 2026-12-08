@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "partner",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、お祝い・謝罪・質問などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +19,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "939313865",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "少女「記念日だね」"
@@ -30,7 +46,8 @@
         "プレゼント",
         "少女",
         "カップル"
-      ]
+      ],
+      "text_ja": "記念日だね"
     },
     {
       "description": {
@@ -40,9 +57,13 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "939313866",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "少女「記念日忘れてない」"
@@ -62,7 +83,8 @@
         "メモ",
         "少女",
         "カップル"
-      ]
+      ],
+      "text_ja": "記念日忘れてない"
     },
     {
       "description": {
@@ -72,9 +94,13 @@
         "surprise",
         "sadness"
       ],
+      "has_text": true,
       "id": "939313867",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "焦る少女「忘れてた」"
@@ -94,7 +120,8 @@
         "ケーキ",
         "焦り",
         "記念日"
-      ]
+      ],
+      "text_ja": "忘れてた"
     },
     {
       "description": {
@@ -107,6 +134,9 @@
       "id": "939313868",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "困る少女「日にちを間違えた」"
@@ -121,6 +151,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "間違い",
         "リボン",
@@ -195,6 +228,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "939313871",
       "intent": [
         "apology"
@@ -217,7 +251,8 @@
         "遅れた",
         "土下座",
         "謝罪"
-      ]
+      ],
+      "text_ja": "ごめん遅れた"
     },
     {
       "description": {
@@ -230,6 +265,9 @@
       "id": "939313872",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "少女「プレゼント選んだ」"
@@ -244,6 +282,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "プレゼント",
         "記念日",
@@ -260,6 +301,9 @@
       "id": "939313873",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "悩む少女「プレゼント迷ってる」"
@@ -288,9 +332,13 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "939313874",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "少女「何がほしい？」"
@@ -309,7 +357,8 @@
         "プレゼント",
         "質問",
         "ハート"
-      ]
+      ],
+      "text_ja": "何がほしい？"
     },
     {
       "description": {
@@ -318,9 +367,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "939313875",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "少女「サプライズしたい」"
@@ -339,7 +392,8 @@
         "サプライズ",
         "リボン",
         "記念日"
-      ]
+      ],
+      "text_ja": "サプライズしたい"
     },
     {
       "description": {
@@ -349,7 +403,11 @@
         "sadness",
         "surprise"
       ],
+      "has_text": true,
       "id": "939313876",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "ショックを受ける少女「サプライズ失敗」"
       },
@@ -367,7 +425,8 @@
         "サプライズ",
         "失敗",
         "ケーキ"
-      ]
+      ],
+      "text_ja": "サプライズ失敗"
     },
     {
       "description": {
@@ -378,6 +437,9 @@
         "love"
       ],
       "id": "939313877",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "照れる少女「ばれてた」"
       },
@@ -391,6 +453,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ばれてた",
         "サプライズ",
@@ -407,6 +472,9 @@
       "id": "939313878",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "落ち込む少女「渡すの忘れた」"
@@ -439,6 +507,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "困惑する少女「家に置いてきた」"
       },
@@ -466,6 +537,9 @@
         "calm"
       ],
       "id": "939313880",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "包む少女「包装が雑」"
       },
@@ -493,9 +567,13 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "939313881",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "少女「手作りした」"
@@ -510,11 +588,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "手作り",
         "プレゼント",
         "記念日"
-      ]
+      ],
+      "text_ja": "手作りした"
     },
     {
       "description": {
@@ -524,6 +606,9 @@
         "sadness"
       ],
       "id": "939313882",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "少女「不格好」"
       },
@@ -551,7 +636,11 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "939313883",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "少女「気持ちだけ」"
       },
@@ -569,7 +658,8 @@
         "手紙",
         "気持ち",
         "ハート"
-      ]
+      ],
+      "text_ja": "気持ちだけ"
     },
     {
       "description": {
@@ -580,6 +670,9 @@
         "joy"
       ],
       "id": "939313884",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "少女「気持ちを込めた」"
       },
@@ -593,6 +686,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "リボン",
         "手作り",
@@ -610,6 +706,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "少女「開けてみて」"
       },
@@ -623,6 +722,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "プレゼント",
         "開けてみて",
@@ -636,6 +738,7 @@
       "emotion": [
         "love"
       ],
+      "has_text": true,
       "id": "939313886",
       "intent": [
         "question"
@@ -657,7 +760,8 @@
         "どう",
         "上目遣い",
         "質問"
-      ]
+      ],
+      "text_ja": "どう？"
     },
     {
       "description": {
@@ -669,6 +773,9 @@
       "id": "939313887",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "少女「気に入った？」"
@@ -683,6 +790,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "気に入った",
         "ハート",
@@ -697,6 +807,9 @@
         "sadness"
       ],
       "id": "939313888",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "不安な少女「気に入らなくてもいい」"
       },
@@ -727,6 +840,9 @@
       "id": "939313889",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "少女「うれしいって言って」"
@@ -759,6 +875,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "少女「ありがとうって言って」"
       },
@@ -785,9 +904,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "939313891",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "少女「ケーキ買った」"
@@ -806,7 +929,8 @@
         "ケーキ",
         "お祝い",
         "記念日"
-      ]
+      ],
+      "text_ja": "ケーキ買った"
     },
     {
       "description": {
@@ -817,6 +941,9 @@
         "surprise"
       ],
       "id": "939313892",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "呆然とする少女「ケーキが崩れた」"
       },
@@ -846,6 +973,9 @@
       "id": "939313893",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "少女「ろうそく立てよう」"
@@ -877,6 +1007,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "喜ぶ少女「お祝いしよう」"
       },
@@ -890,6 +1023,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "お祝い",
         "紙吹雪",
@@ -903,6 +1039,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "939313895",
       "intent": [
         "celebrate"
@@ -924,7 +1061,8 @@
         "乾杯",
         "グラス",
         "お祝い"
-      ]
+      ],
+      "text_ja": "乾杯"
     },
     {
       "description": {
@@ -934,9 +1072,13 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "939313896",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "少女「おめでとう」"
@@ -951,11 +1093,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おめでとう",
         "ハート",
         "お祝い"
-      ]
+      ],
+      "text_ja": "おめでとう"
     },
     {
       "description": {
@@ -968,6 +1114,10 @@
       "id": "939313897",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "少女「一緒にいてくれてありがとう」"
@@ -996,9 +1146,13 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "939313898",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "少女「これからもよろしく」"
@@ -1017,7 +1171,8 @@
         "よろしく",
         "記念日",
         "カップル"
-      ]
+      ],
+      "text_ja": "これからもよろしく"
     },
     {
       "description": {
@@ -1027,7 +1182,11 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "939313899",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "少女「来年も一緒に」"
       },
@@ -1045,7 +1204,8 @@
         "来年も",
         "記念日",
         "ケーキ"
-      ]
+      ],
+      "text_ja": "来年も一緒に"
     },
     {
       "description": {
@@ -1054,7 +1214,11 @@
       "emotion": [
         "love"
       ],
+      "has_text": true,
       "id": "939313900",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "少女「好き」"
       },
@@ -1072,7 +1236,8 @@
         "好き",
         "ハート",
         "愛情"
-      ]
+      ],
+      "text_ja": "好き"
     },
     {
       "description": {
@@ -1082,6 +1247,7 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "939313901",
       "name": {
         "ja": "少女「大好き」"
@@ -1100,7 +1266,8 @@
         "大好き",
         "笑顔",
         "愛情"
-      ]
+      ],
+      "text_ja": "大好き"
     },
     {
       "description": {
@@ -1110,6 +1277,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "939313902",
       "name": {
         "ja": "少女「幸せ」"
@@ -1124,11 +1292,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "幸せ",
         "ほっこり",
         "笑顔"
-      ]
+      ],
+      "text_ja": "幸せ"
     },
     {
       "description": {
@@ -1137,9 +1309,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "939313903",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "少女「最高の日」"
@@ -1158,7 +1334,8 @@
         "最高の日",
         "記念日",
         "お祝い"
-      ]
+      ],
+      "text_ja": "最高の日"
     },
     {
       "description": {
@@ -1167,6 +1344,7 @@
       "emotion": [
         "gratitude"
       ],
+      "has_text": true,
       "id": "939313904",
       "intent": [
         "thanks"
@@ -1184,11 +1362,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ありがとう",
         "感謝",
         "お辞儀"
-      ]
+      ],
+      "text_ja": "ありがとう"
     }
   ],
   "license": "CC0-1.0",

@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "食べ物・グルメモチーフを中心に、返答・了解・OK・同意などのやり取りに使えるくだけたネット・若者風表現のスタンプセット（全40種）。"
+    },
+    "tone": "slang"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,9 @@
       "id": "156182990",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "リングに並ぶ3匹のシュナウザーボクサー"
@@ -43,6 +57,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「ボクシング」とサンドバッグを打つシュナウザー"
       },
@@ -73,6 +90,9 @@
       "id": "156182992",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「行ってきます」とバッグを持って手を上げるシュナウザー"
@@ -199,6 +219,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「Fight ばしっ」とミット打ちするシュナウザー"
       },
@@ -231,6 +254,9 @@
         "encourage",
         "ok"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「頑張る」とパンチングボールを打つシュナウザー"
       },
@@ -262,6 +288,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "「おはよう」と太陽の下で伸びをするシュナウザー"
       },
@@ -292,6 +321,10 @@
       "id": "156182999",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "「おやすみ」と布団で眠るシュナウザー"
@@ -430,6 +463,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ボクシング",
         "いいね",
@@ -510,6 +546,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "「ありがとう」とハートを浮かべて跳ねるシュナウザー"
       },
@@ -540,6 +579,9 @@
       "id": "156183007",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "「あざーす」とハートを浮かべて笑うシュナウザー"
@@ -635,6 +677,9 @@
         "thanks",
         "comfort"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「お疲れ様」とお茶を差し出すシュナウザー"
       },
@@ -648,6 +693,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ボクシング",
         "お疲れ様",
@@ -680,6 +728,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ボクシング",
         "大丈夫",
@@ -730,6 +781,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "「なるほど」と電球を光らせて閃くシュナウザー"
       },
@@ -774,6 +828,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "ボクシング",
         "お願い",
@@ -823,6 +881,9 @@
       "id": "156183016",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "炎を背負って闘志を燃やすシュナウザー"
@@ -911,6 +972,7 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "156183019",
       "intent": [
         "answer"
@@ -932,7 +994,8 @@
         "ボクシング",
         "TKO",
         "ダウン"
-      ]
+      ],
+      "text_ja": "TKO"
     },
     {
       "description": {
@@ -1070,6 +1133,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "「連絡ください」とスマホを耳に当てるシュナウザー"
       },
@@ -1114,6 +1180,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "ボクシング",
         "燃え尽き",
@@ -1131,6 +1200,9 @@
       "id": "156183026",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "「出発」とオープンカーに乗る3匹のシュナウザー"
@@ -1162,6 +1234,9 @@
       "id": "156183027",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「ドッグラン」と芝生を駆け回る3匹のシュナウザー"
@@ -1224,6 +1299,9 @@
       "id": "156183029",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「HAPPY BIRTHDAY」のケーキと3匹のシュナウザー"

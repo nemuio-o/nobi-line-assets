@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、了解・OK・お祝い・お礼などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -7,9 +17,13 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "262206446",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "どうしましょ？ 諸見POP"
@@ -30,13 +44,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "どうしましょ",
         "諸見",
         "デカ文字",
         "黄色",
         "相談"
-      ]
+      ],
+      "text_ja": "どうしましょ？"
     },
     {
       "description": {
@@ -45,9 +63,13 @@
       "emotion": [
         "gratitude"
       ],
+      "has_text": true,
       "id": "262206447",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "Thanks ハート付き諸見POP"
@@ -68,13 +90,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "Thanks",
         "諸見",
         "感謝",
         "ハート",
         "黄色"
-      ]
+      ],
+      "text_ja": "Thanks"
     },
     {
       "description": {
@@ -86,6 +112,10 @@
       "id": "262206448",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "text_only",
+        "object"
       ],
       "name": {
         "ja": "マジですごい…。 諸見POP"
@@ -121,9 +151,13 @@
       "emotion": [
         "gratitude"
       ],
+      "has_text": true,
       "id": "262206449",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "よろしくお願いします！！ 白クマ付き諸見POP"
@@ -144,13 +178,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "よろしくお願いします",
         "諸見",
         "挨拶",
         "クマ",
         "黄色"
-      ]
+      ],
+      "text_ja": "よろしくお願いします！！"
     },
     {
       "description": {
@@ -159,7 +197,11 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "262206450",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "ありえないです！！ ショックです…。 諸見POP"
       },
@@ -185,7 +227,8 @@
         "諸見",
         "驚き",
         "デカ文字"
-      ]
+      ],
+      "text_ja": "ありえないです！！"
     },
     {
       "description": {
@@ -194,6 +237,7 @@
       "emotion": [
         "gratitude"
       ],
+      "has_text": true,
       "id": "262206451",
       "intent": [
         "comfort"
@@ -217,13 +261,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おつかれさまでした",
         "諸見",
         "労い",
         "敬語",
         "黄色"
-      ]
+      ],
+      "text_ja": "おつかれさまでした！！"
     },
     {
       "description": {
@@ -232,9 +280,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "262206452",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "おつでーす！！ 諸見POP"
@@ -261,7 +313,8 @@
         "労い",
         "デカ文字",
         "黄色"
-      ]
+      ],
+      "text_ja": "おつでーす！！"
     },
     {
       "description": {
@@ -293,6 +346,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "すみません",
         "諸見",
@@ -308,6 +364,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "262206454",
       "intent": [
         "celebrate"
@@ -331,13 +388,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おめでとうございます",
         "諸見",
         "お祝い",
         "敬語",
         "黄色"
-      ]
+      ],
+      "text_ja": "おめでとうございます！！"
     },
     {
       "description": {
@@ -346,6 +407,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "262206455",
       "intent": [
         "comfort"
@@ -375,7 +437,8 @@
         "安心",
         "ユニーク",
         "黄色"
-      ]
+      ],
+      "text_ja": "ぜ〜んぜん大丈夫です…。"
     },
     {
       "description": {
@@ -387,6 +450,9 @@
       "id": "262206456",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "さすがです！！ 諸見POP"
@@ -426,6 +492,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "また後で連絡します 諸見POP"
       },
@@ -460,9 +529,13 @@
       "emotion": [
         "gratitude"
       ],
+      "has_text": true,
       "id": "262206458",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ありがとうございます 本当に感謝しています！！ 諸見POP"
@@ -483,13 +556,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ありがとうございます",
         "諸見",
         "感謝",
         "敬語",
         "黄色"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -537,6 +614,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "キャー！！！本当ですか？ 諸見POP"
       },
@@ -571,7 +651,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "262206461",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "世界1、いや、宇宙1！！うれしい♥ 諸見POP"
       },
@@ -597,7 +681,8 @@
         "諸見",
         "喜び",
         "ハート"
-      ]
+      ],
+      "text_ja": "世界1、いや、宇宙1！！うれしい♥"
     },
     {
       "description": {
@@ -606,6 +691,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "262206462",
       "intent": [
         "ok"
@@ -635,7 +721,8 @@
         "諸見",
         "了解",
         "黄色"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -647,6 +734,9 @@
       "id": "262206463",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "了解です！！ 諸見POP"
@@ -720,6 +810,7 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "262206465",
       "intent": [
         "no"
@@ -749,7 +840,8 @@
         "疑問",
         "お手上げ",
         "黄色"
-      ]
+      ],
+      "text_ja": "わかりませ〜ん"
     },
     {
       "description": {
@@ -831,9 +923,13 @@
       "emotion": [
         "love"
       ],
+      "has_text": true,
       "id": "262206468",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "Happy Birthday 諸見POP"
@@ -854,13 +950,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "HappyBirthday",
         "諸見",
         "誕生日",
         "お祝い",
         "大好き"
-      ]
+      ],
+      "text_ja": "Happy Birthday"
     },
     {
       "description": {
@@ -869,6 +969,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "262206469",
       "intent": [
         "greeting"
@@ -898,7 +999,8 @@
         "新年",
         "挨拶",
         "鏡餅"
-      ]
+      ],
+      "text_ja": "元旦"
     },
     {
       "description": {
@@ -907,9 +1009,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "262206470",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "おはようございます 太陽・諸見POP"
@@ -936,7 +1042,8 @@
         "朝",
         "太陽",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おはようございます"
     },
     {
       "description": {
@@ -948,6 +1055,10 @@
       "id": "262206471",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "おやすみなさ〜い 羊・諸見POP"
@@ -983,6 +1094,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "262206472",
       "intent": [
         "ok"
@@ -1006,13 +1118,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "はーい",
         "了解しました",
         "諸見",
         "返信",
         "敬語"
-      ]
+      ],
+      "text_ja": "は〜い！"
     },
     {
       "description": {
@@ -1021,6 +1137,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "262206473",
       "intent": [
         "ok"
@@ -1050,7 +1167,8 @@
         "諸見",
         "返信",
         "安心"
-      ]
+      ],
+      "text_ja": "はーい！！"
     },
     {
       "description": {
@@ -1059,6 +1177,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "262206474",
       "intent": [
         "request"
@@ -1088,7 +1207,8 @@
         "諸見",
         "依頼",
         "謝罪"
-      ]
+      ],
+      "text_ja": "すみません"
     },
     {
       "description": {
@@ -1206,6 +1326,9 @@
         "joy"
       ],
       "id": "262206478",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "おもしろすぎます（笑） 諸見POP"
       },
@@ -1241,6 +1364,9 @@
         "fear"
       ],
       "id": "262206479",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "青い顔で「…。」と固まる諸見POP"
       },
@@ -1260,6 +1386,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "青ざめる",
         "無言",
@@ -1275,9 +1404,13 @@
       "emotion": [
         "love"
       ],
+      "has_text": true,
       "id": "262206480",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "いいね 赤いハートと諸見POP"
@@ -1304,7 +1437,8 @@
         "ハート",
         "称賛",
         "黄色"
-      ]
+      ],
+      "text_ja": "いいね"
     },
     {
       "description": {
@@ -1314,6 +1448,9 @@
         "love"
       ],
       "id": "262206481",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "かわいい 赤いハートと諸見POP"
       },
@@ -1333,6 +1470,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "かわいい",
         "諸見",
@@ -1371,6 +1511,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "承知しました",
         "諸見",
@@ -1406,6 +1549,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "楽しみにしています",
         "諸見",
@@ -1424,6 +1570,9 @@
       "id": "262206484",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ありがとうございました！！ 諸見POP"
@@ -1444,6 +1593,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ありがとうございました",
         "諸見",
@@ -1462,6 +1614,9 @@
       "id": "262206485",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "はーい！！お願いしまーす 諸見POP"

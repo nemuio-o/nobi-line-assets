@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、応援・あいさつ・別れ・おやすみなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,9 @@
       "id": "905712089",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "音符と元気な手振り"
@@ -42,6 +56,9 @@
       "id": "905712090",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ひょこっと挨拶"
@@ -105,6 +122,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "花を抱えて"
       },
@@ -133,6 +154,10 @@
         "calm"
       ],
       "id": "905712093",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "眠気の森"
       },
@@ -163,6 +188,9 @@
       "id": "905712094",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "手を振る帰り道"
@@ -208,6 +236,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "風船",
         "見送り",
@@ -285,6 +316,9 @@
         "excitement"
       ],
       "id": "905712098",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "音符で浮かれる"
       },
@@ -341,6 +375,9 @@
         "excitement"
       ],
       "id": "905712100",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "胸を張る赤い魚"
       },
@@ -456,6 +493,9 @@
         "excitement"
       ],
       "id": "905712104",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "どきどき見守り"
       },
@@ -484,6 +524,9 @@
         "love"
       ],
       "id": "905712105",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "きらめく喜び"
       },
@@ -512,6 +555,11 @@
         "excitement"
       ],
       "id": "905712106",
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "にぎやかな山車"
       },
@@ -540,6 +588,9 @@
         "excitement"
       ],
       "id": "905712107",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "帽子を掲げる"
       },
@@ -568,6 +619,9 @@
         "love"
       ],
       "id": "905712108",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "花に囲まれた笑顔"
       },
@@ -686,6 +740,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "首をかしげる"
       },
@@ -714,6 +771,9 @@
         "tired"
       ],
       "id": "905712113",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "うつむく気分"
       },
@@ -744,6 +804,9 @@
       "id": "905712114",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "一緒に出発"
@@ -776,6 +839,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "拳を上げて応援"
       },
@@ -804,6 +870,9 @@
         "excitement"
       ],
       "id": "905712116",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ぶつかり合う二人"
       },
@@ -916,6 +985,9 @@
         "joy"
       ],
       "id": "905712120",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートの仲間"
       },
@@ -944,6 +1016,9 @@
         "sadness"
       ],
       "id": "905712121",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "静かな応援席"
       },
@@ -1002,6 +1077,9 @@
       "id": "905712123",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "握りこぶしの対決"
@@ -1093,6 +1171,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "筋肉で気合い"
       },
@@ -1151,6 +1232,9 @@
       "id": "905712128",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "星の決めポーズ"

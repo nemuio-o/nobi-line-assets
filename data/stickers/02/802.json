@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、同意・あいさつ・了解・OKなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +21,9 @@
       "id": "11247",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "笑顔で手を振る"
@@ -38,6 +52,9 @@
         "anger"
       ],
       "id": "11248",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "怒って拳を振り上げる"
       },
@@ -66,6 +83,9 @@
         "fear"
       ],
       "id": "11249",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "汗をかいて驚く"
       },
@@ -93,6 +113,9 @@
         "anger"
       ],
       "id": "11250",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "険しい顔で物を掲げる"
       },
@@ -121,6 +144,9 @@
         "tired"
       ],
       "id": "11251",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "布にくるまって震える"
       },
@@ -149,6 +175,9 @@
         "sadness"
       ],
       "id": "11252",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "座り込んで疲れる"
       },
@@ -176,6 +205,9 @@
         "joy"
       ],
       "id": "11253",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "飲み物を味わう"
       },
@@ -204,6 +236,9 @@
         "joy"
       ],
       "id": "11254",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "勢いよく走る"
       },
@@ -232,6 +267,9 @@
         "calm"
       ],
       "id": "11255",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "枕に顔をうずめて眠る"
       },
@@ -260,6 +298,9 @@
         "tired"
       ],
       "id": "11256",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "湯船でくつろぐ"
       },
@@ -288,6 +329,10 @@
         "joy"
       ],
       "id": "11257",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ハートに囲まれて喜ぶ"
       },
@@ -301,6 +346,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハート",
         "笑顔",
@@ -316,6 +364,10 @@
         "joy"
       ],
       "id": "11258",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "踊って盛り上がる"
       },
@@ -344,6 +396,9 @@
         "joy"
       ],
       "id": "11259",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "走りながら声を張る"
       },
@@ -372,6 +427,9 @@
         "excitement"
       ],
       "id": "11260",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "大声で笑う"
       },
@@ -400,6 +458,10 @@
         "confusion"
       ],
       "id": "11261",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ひらめいて考える"
       },
@@ -428,6 +490,9 @@
         "confusion"
       ],
       "id": "11262",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "汗をかいて戸惑う"
       },
@@ -456,6 +521,9 @@
         "calm"
       ],
       "id": "11263",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "二人で食事を楽しむ"
       },
@@ -484,6 +552,9 @@
         "excitement"
       ],
       "id": "11264",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "きらめく笑顔で喜ぶ"
       },
@@ -497,6 +568,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "笑顔",
         "きらめき",
@@ -511,6 +585,9 @@
         "anger"
       ],
       "id": "11265",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "相手に怒鳴る"
       },
@@ -538,6 +615,9 @@
         "calm"
       ],
       "id": "11266",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "机で作業する"
       },
@@ -564,9 +644,14 @@
       "emotion": [
         "gratitude"
       ],
+      "has_text": true,
       "id": "11267",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "THANK YOUと伝える"
@@ -585,7 +670,8 @@
         "THANK YOU",
         "感謝",
         "ハート"
-      ]
+      ],
+      "text_ja": "THANK YOU"
     },
     {
       "description": {
@@ -594,10 +680,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "11268",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "OKと返事する"
@@ -616,7 +706,8 @@
         "OK",
         "返事",
         "指サイン"
-      ]
+      ],
+      "text_ja": "OK!"
     },
     {
       "description": {
@@ -625,10 +716,14 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "11269",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "Noと拒否する"
@@ -647,7 +742,8 @@
         "No",
         "拒否",
         "腕組み"
-      ]
+      ],
+      "text_ja": "No!!"
     },
     {
       "description": {
@@ -660,6 +756,9 @@
       "id": "11270",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "元気に応援する"
@@ -689,6 +788,9 @@
         "joy"
       ],
       "id": "11271",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "恥ずかしそうに笑う"
       },
@@ -717,6 +819,9 @@
         "tired"
       ],
       "id": "11272",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "汗をかいて走る"
       },
@@ -745,6 +850,9 @@
         "sadness"
       ],
       "id": "11273",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "紙を前に困る"
       },
@@ -773,6 +881,10 @@
         "excitement"
       ],
       "id": "11274",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "料理を楽しむ"
       },
@@ -801,6 +913,9 @@
         "tired"
       ],
       "id": "11275",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "涙をこらえる"
       },
@@ -831,6 +946,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "Sorryと謝る"
       },
@@ -859,6 +977,9 @@
         "fear"
       ],
       "id": "11277",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "大声で驚く"
       },
@@ -887,6 +1008,9 @@
         "calm"
       ],
       "id": "11278",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "シャワーを浴びる"
       },
@@ -915,6 +1039,9 @@
         "calm"
       ],
       "id": "11279",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "肩を寄せて立つ"
       },
@@ -947,6 +1074,9 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "親指を立てて喜ぶ"
       },
@@ -975,6 +1105,9 @@
         "confusion"
       ],
       "id": "11281",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "黙って座る"
       },
@@ -1006,6 +1139,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "疑問を浮かべる"
       },
@@ -1034,6 +1170,10 @@
         "excitement"
       ],
       "id": "11283",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "音楽を楽しむ"
       },
@@ -1062,6 +1202,10 @@
         "joy"
       ],
       "id": "11284",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "二人で笑い合う"
       },
@@ -1075,6 +1219,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "二人",
         "笑顔",
@@ -1091,6 +1238,9 @@
       "id": "11285",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "HELLOとあいさつする"
@@ -1119,6 +1269,9 @@
         "sadness"
       ],
       "id": "11286",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "涙を拭う"
       },
@@ -1132,6 +1285,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "涙",
         "ハンカチ",

@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、お祝い・あいさつ・慰め・気遣いなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +21,10 @@
       "id": "735341401",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "赤い実の枝の上でおはようございますと挨拶するシマエナガ"
@@ -25,6 +39,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シマエナガ",
         "ヒヨコ",
@@ -40,9 +57,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "735341402",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "緑のニット帽でドアからHelloと覗くシマエナガとヒヨコ"
@@ -63,7 +84,8 @@
         "Hello",
         "ニット帽",
         "挨拶"
-      ]
+      ],
+      "text_ja": "Hello"
     },
     {
       "description": {
@@ -77,6 +99,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "切り株の上でニット帽をかぶり了解ですと翼を上げるシマエナガ"
@@ -111,6 +136,11 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "ハートラテを差し出し寒い中おつかれさまと労うシマエナガ"
       },
@@ -139,10 +169,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "735341405",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "OKのクリスマス靴下に入ったシマエナガとヒヨコ"
@@ -163,7 +197,8 @@
         "OK",
         "クリスマス靴下",
         "承諾"
-      ]
+      ],
+      "text_ja": "O"
     },
     {
       "description": {
@@ -177,6 +212,10 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "オーナメントの枝の上でらじゃと応じるシマエナガとヒヨコ"
@@ -211,6 +250,9 @@
         "ok",
         "answer"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "雪の結晶の中ではーいと両翼を上げるシマエナガ"
       },
@@ -224,6 +266,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シマエナガ",
         "はーい",
@@ -243,6 +288,9 @@
       "id": "735341408",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "スノードームを囲んでありがとうと伝えるシマエナガとヒヨコ"
@@ -277,6 +325,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "クリスマスリースの中で素敵なXmasをと祝うシマエナガとヒヨコ"
       },
@@ -305,9 +357,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "735341410",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "Merry Christmasのリボンを掲げるシマエナガとヒヨコ"
@@ -328,7 +386,8 @@
         "Merry Christmas",
         "リボン",
         "お祝い"
-      ]
+      ],
+      "text_ja": "Merry Christmas"
     },
     {
       "description": {
@@ -341,6 +400,11 @@
       "id": "735341411",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "クリスマスツリーの後ろから顔を出すMerry Christmasの二羽"
@@ -372,6 +436,10 @@
         "excitement"
       ],
       "id": "735341412",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ブッシュドノエルを前にケーキケーキと喜ぶシマエナガとヒヨコ"
       },
@@ -402,6 +470,9 @@
         "excitement"
       ],
       "id": "735341413",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ジンジャーマンクッキーを抱えてたのしみとウインクするシマエナガ"
       },
@@ -435,6 +506,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "暖炉の前でプレゼントまってま〜すとウインクするシマエナガ"
       },
@@ -465,6 +540,9 @@
         "sadness"
       ],
       "id": "735341415",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "雪の窓辺でココアを持ちあいたいな〜と想うシマエナガ"
       },
@@ -497,6 +575,9 @@
       "id": "735341416",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "星空の窓からサンタとおやすみと覗くシマエナガ"
@@ -531,6 +612,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "サンタ姿で煙突から現れおまたせ!!と言うシマエナガ"
       },
@@ -560,7 +644,11 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "735341418",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "丸窓から顔を出して会える日を楽しみにしていますと伝えるシマエナガ"
       },
@@ -574,13 +662,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シマエナガ",
         "会える日を楽しみにしています",
         "丸窓",
         "和風",
         "挨拶"
-      ]
+      ],
+      "text_ja": "会える日を楽しみにしています"
     },
     {
       "description": {
@@ -594,6 +686,10 @@
       "intent": [
         "greeting",
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "天ぷらそばを囲んでよいお年を〜と挨拶するシマエナガとヒヨコ"
@@ -625,6 +721,10 @@
         "fear"
       ],
       "id": "735341420",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "赤いマフラーを巻いてさむいさむいと震えるシマエナガとヒヨコ"
       },
@@ -657,6 +757,10 @@
       "intent": [
         "greeting",
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "しめ縄飾りの中であけおめことよろと祝うシマエナガとヒヨコ"
@@ -691,6 +795,10 @@
         "greeting",
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "あけましておめでとう今年もよろしくねと微笑むシマエナガとヒヨコ"
       },
@@ -704,6 +812,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シマエナガ",
         "ヒヨコ",
@@ -723,6 +834,10 @@
       "intent": [
         "greeting",
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "一富士二鷹三茄子で謹賀新年を祝うシマエナガとヒヨコ"
@@ -758,6 +873,10 @@
         "greeting",
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "赤い丸飾りからHAPPY NEW YEARを祝うシマエナガとヒヨコ"
       },
@@ -791,6 +910,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "だるま落としで今年もいっぱい遊ぼうねと誘うシマエナガ"
       },
@@ -804,6 +927,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "シマエナガ",
         "ヒヨコ",
@@ -825,6 +951,9 @@
         "thanks",
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "扇子を持って今年も大変お世話になりましたと挨拶する二羽"
       },
@@ -838,6 +967,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シマエナガ",
         "ヒヨコ",
@@ -854,7 +986,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "735341427",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "お年玉袋の横で頭にヒヨコをのせて待つシマエナガ"
       },
@@ -868,13 +1006,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シマエナガ",
         "ヒヨコ",
         "お年玉",
         "正月",
         "ハート"
-      ]
+      ],
+      "text_ja": "お年玉"
     },
     {
       "description": {
@@ -889,6 +1031,9 @@
         "greeting",
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "みかんをのせた鏡餅姿で謹賀新年と挨拶するシマエナガ"
       },
@@ -902,6 +1047,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シマエナガ",
         "謹賀新年",
@@ -918,6 +1066,7 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "735341429",
       "intent": [
         "comfort",
@@ -942,7 +1091,8 @@
         "差し入れ",
         "はいっ",
         "気遣い"
-      ]
+      ],
+      "text_ja": "栄養"
     },
     {
       "description": {
@@ -952,7 +1102,11 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "735341430",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "クッションの上でぐっすり寝正月するシマエナガ"
       },
@@ -972,7 +1126,8 @@
         "睡眠",
         "正月",
         "のんびり"
-      ]
+      ],
+      "text_ja": "寝正月"
     },
     {
       "description": {
@@ -983,6 +1138,10 @@
         "tired"
       ],
       "id": "735341431",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "座布団の上で重なってだら〜んとくつろぐシマエナガとヒヨコ"
       },
@@ -1012,7 +1171,11 @@
         "tired",
         "excitement"
       ],
+      "has_text": true,
       "id": "735341432",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "モップとバケツで大掃除し忙しい〜と汗をかくシマエナガ"
       },
@@ -1032,7 +1195,8 @@
         "忙しい",
         "大掃除",
         "モップ"
-      ]
+      ],
+      "text_ja": "忙しい〜"
     },
     {
       "description": {
@@ -1045,6 +1209,10 @@
       "id": "735341433",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "ロッキングチェアでお茶を飲みゆっくり休んでねと労うシマエナガ"
@@ -1079,6 +1247,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "雪だるまと並んでご自愛くださいねと気遣うシマエナガ"
       },
@@ -1108,9 +1279,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "735341435",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "カゴいっぱいのみかんでビタミンとってねと気遣うシマエナガ"
@@ -1131,7 +1307,8 @@
         "みかん",
         "健康第一",
         "冬"
-      ]
+      ],
+      "text_ja": "健康第一"
     },
     {
       "description": {
@@ -1142,6 +1319,9 @@
         "joy"
       ],
       "id": "735341436",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "梅の花の中で春が待ち遠しいねと微笑むシマエナガ"
       },
@@ -1155,6 +1335,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シマエナガ",
         "春が待ち遠しいね",
@@ -1173,6 +1356,9 @@
       "id": "735341437",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "鬼のツノと恵方巻きで節分を楽しむシマエナガとヒヨコ"
@@ -1203,7 +1389,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "735341438",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "LOVEの赤いハートを抱いてウインクするシマエナガとヒヨコ"
       },
@@ -1223,7 +1414,8 @@
         "LOVE",
         "ハート",
         "バレンタイン"
-      ]
+      ],
+      "text_ja": "LOVE"
     },
     {
       "description": {
@@ -1233,9 +1425,14 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "735341439",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "food",
+        "object"
       ],
       "name": {
         "ja": "大きなハートチョコを抱えるHappy Valentine's Dayシマエナガ"
@@ -1250,13 +1447,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シマエナガ",
         "バレンタイン",
         "チョコレート",
         "ハート",
         "リボン"
-      ]
+      ],
+      "text_ja": "Happy Valentine's Day"
     },
     {
       "description": {
@@ -1268,6 +1469,9 @@
       "id": "735341440",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "お内裏様とお雛様になりきったひなまつりシマエナガ"

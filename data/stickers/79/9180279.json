@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、質問・返答・謝罪などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +19,7 @@
         "confusion",
         "surprise"
       ],
+      "has_text": true,
       "id": "235871926",
       "intent": [
         "question"
@@ -30,7 +42,8 @@
         "箸",
         "迷子",
         "ゆるキャラ"
-      ]
+      ],
+      "text_ja": "迷子のお知らせです"
     },
     {
       "description": {
@@ -41,6 +54,9 @@
         "calm"
       ],
       "id": "235871927",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "暇と花と虫を見つめる白キャラ"
       },
@@ -103,6 +119,9 @@
         "joy"
       ],
       "id": "235871929",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ほっこりと桶のお湯に浸かる白キャラ"
       },
@@ -116,6 +135,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おでん",
         "ほっこり",
@@ -166,6 +188,9 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "おやすみと三日月に乗って眠る白キャラ"
       },
@@ -198,6 +223,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "おはようと布団から起きる白キャラ"
       },
@@ -211,6 +240,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おでん",
         "おはよう",
@@ -227,6 +259,9 @@
         "calm"
       ],
       "id": "235871933",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "二度寝と布団に潜り込む白キャラ"
       },
@@ -240,6 +275,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おでん",
         "二度寝",
@@ -286,6 +324,7 @@
         "surprise",
         "sadness"
       ],
+      "has_text": true,
       "id": "235871935",
       "intent": [
         "apology"
@@ -308,7 +347,8 @@
         "寝坊",
         "ごめん",
         "謝罪"
-      ]
+      ],
+      "text_ja": "ごめん"
     },
     {
       "description": {
@@ -334,6 +374,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おでん",
         "謝罪",
@@ -410,9 +453,13 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "235871939",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "これあげるのパワーハート白キャラ"
@@ -432,7 +479,8 @@
         "パワー",
         "ハート",
         "応援"
-      ]
+      ],
+      "text_ja": "パワー"
     },
     {
       "description": {
@@ -441,6 +489,7 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "235871940",
       "intent": [
         "answer"
@@ -462,7 +511,8 @@
         "おでん",
         "うろ覚え",
         "疑問"
-      ]
+      ],
+      "text_ja": "謎"
     },
     {
       "description": {
@@ -560,6 +610,9 @@
         "calm"
       ],
       "id": "235871944",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ぐぅ…とよだれを垂らす白キャラ"
       },
@@ -643,6 +696,9 @@
         "tired"
       ],
       "id": "235871947",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "さっむとニット帽とマフラーで震える白キャラ"
       },
@@ -702,6 +758,7 @@
         "calm",
         "anger"
       ],
+      "has_text": true,
       "id": "235871949",
       "name": {
         "ja": "だんまりと真顔で黙り込む白キャラ"
@@ -716,11 +773,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "おでん",
         "無言",
         "だんまり"
-      ]
+      ],
+      "text_ja": "だんまり"
     },
     {
       "description": {
@@ -733,6 +794,9 @@
       "id": "235871950",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "さっきの電話なに？とスマホを見る白キャラ"
@@ -792,6 +856,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "235871952",
       "intent": [
         "answer"
@@ -809,11 +874,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "おでん",
         "普通",
         "シュール"
-      ]
+      ],
+      "text_ja": "普通"
     },
     {
       "description": {
@@ -954,6 +1023,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "おでん",
         "驚き",
@@ -970,6 +1042,10 @@
       "id": "235871958",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "食べちゃったと舌をぺろっと出す白キャラ"
@@ -1025,6 +1101,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "235871960",
       "intent": [
         "answer"
@@ -1042,11 +1119,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "トイレ",
         "離席",
         "WC"
-      ]
+      ],
+      "text_ja": "WC"
     },
     {
       "description": {
@@ -1144,6 +1225,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "235871964",
       "name": {
         "ja": "いないいないのアメリカンドッグ"
@@ -1162,7 +1244,8 @@
         "コンビニ",
         "アメリカンドッグ",
         "いないいないばあ"
-      ]
+      ],
+      "text_ja": "いない いない"
     },
     {
       "description": {

@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、同意・返答・別れ・おやすみなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,9 @@
       "id": "602133358",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "愛ってなんだろうニャ？"
@@ -25,6 +39,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pixel"
+      ],
       "tags": [
         "ドット絵",
         "猫",
@@ -42,6 +59,10 @@
         "joy"
       ],
       "id": "602133359",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ムネきゅんなのニャ"
       },
@@ -55,6 +76,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pixel"
+      ],
       "tags": [
         "ドット絵",
         "猫",
@@ -75,6 +99,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "あのね！あのね！"
       },
@@ -88,6 +115,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pixel"
+      ],
       "tags": [
         "ドット絵",
         "猫",
@@ -104,7 +134,11 @@
         "fear",
         "confusion"
       ],
+      "has_text": true,
       "id": "602133361",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "あわわ〜"
       },
@@ -118,13 +152,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pixel"
+      ],
       "tags": [
         "ドット絵",
         "猫",
         "焦り",
         "汗",
         "ピクセル"
-      ]
+      ],
+      "text_ja": "あわわ〜"
     },
     {
       "description": {
@@ -134,7 +172,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "602133362",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "えっへん！"
       },
@@ -148,13 +190,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pixel",
+        "pop"
+      ],
       "tags": [
         "ドット絵",
         "猫",
         "ドヤ顔",
         "キラキラ",
         "ピクセル"
-      ]
+      ],
+      "text_ja": "えっへん！"
     },
     {
       "description": {
@@ -163,7 +210,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "602133363",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "うわ〜ん"
       },
@@ -177,13 +228,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pixel"
+      ],
       "tags": [
         "ドット絵",
         "猫",
         "泣く",
         "涙",
         "ピクセル"
-      ]
+      ],
+      "text_ja": "うわ〜ん"
     },
     {
       "description": {
@@ -192,10 +247,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "602133364",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "OK！と微笑むドット絵の白猫"
@@ -210,13 +269,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pixel"
+      ],
       "tags": [
         "ドット絵",
         "猫",
         "OK",
         "了解",
         "ピクセル"
-      ]
+      ],
+      "text_ja": "OK！"
     },
     {
       "description": {
@@ -226,7 +289,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "602133365",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "わーい"
       },
@@ -240,13 +308,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pixel",
+        "pop"
+      ],
       "tags": [
         "ドット絵",
         "猫",
         "喜び",
         "キラキラ",
         "ピクセル"
-      ]
+      ],
+      "text_ja": "わーい"
     },
     {
       "description": {
@@ -255,9 +328,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "602133366",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "おいといて"
@@ -272,13 +349,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pixel"
+      ],
       "tags": [
         "ドット絵",
         "猫",
         "お願い",
         "保留",
         "ピクセル"
-      ]
+      ],
+      "text_ja": "おいといて"
     },
     {
       "description": {
@@ -287,10 +368,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "602133367",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "いいね！"
@@ -305,13 +390,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pixel"
+      ],
       "tags": [
         "ドット絵",
         "猫",
         "いいね",
         "称賛",
         "ピクセル"
-      ]
+      ],
+      "text_ja": "いいね！"
     },
     {
       "description": {
@@ -321,6 +410,10 @@
         "joy"
       ],
       "id": "602133368",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "音符と踊るドット絵の白猫"
       },
@@ -334,6 +427,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pixel",
+        "pop"
+      ],
       "tags": [
         "ドット絵",
         "猫",
@@ -351,6 +448,9 @@
         "calm"
       ],
       "id": "602133369",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "両手を広げて立つドット絵の白猫"
       },
@@ -364,6 +464,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pixel",
+        "minimal"
+      ],
       "tags": [
         "ドット絵",
         "猫",
@@ -380,9 +484,13 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "602133370",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "おやすみと眠る黒猫"
@@ -397,13 +505,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pixel"
+      ],
       "tags": [
         "ドット絵",
         "黒猫",
         "おやすみ",
         "睡眠",
         "ピクセル"
-      ]
+      ],
+      "text_ja": "ZZ"
     },
     {
       "description": {
@@ -414,6 +526,9 @@
         "confusion"
       ],
       "id": "602133371",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "無言で立ち尽くす黒猫"
       },
@@ -427,6 +542,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pixel"
+      ],
       "tags": [
         "ドット絵",
         "黒猫",
@@ -448,6 +566,10 @@
         "agree",
         "answer"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "なるほど〜と本を読む青猫"
       },
@@ -461,6 +583,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pixel"
+      ],
       "tags": [
         "ドット絵",
         "猫",
@@ -482,6 +607,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ありがとうと喜ぶ青猫"
       },
@@ -495,6 +624,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pixel",
+        "pop"
+      ],
       "tags": [
         "ドット絵",
         "猫",
@@ -513,6 +646,9 @@
         "sadness"
       ],
       "id": "602133374",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "世知辛い世の中ウサ"
       },
@@ -526,6 +662,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pixel"
+      ],
       "tags": [
         "ドット絵",
         "うさぎ",
@@ -543,6 +683,9 @@
         "excitement"
       ],
       "id": "602133375",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ひらめくドット絵のうさぎ"
       },
@@ -556,6 +699,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pixel"
+      ],
       "tags": [
         "ドット絵",
         "うさぎ",
@@ -571,7 +718,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "602133376",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "くすくすっ"
       },
@@ -585,13 +736,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pixel"
+      ],
       "tags": [
         "ドット絵",
         "うさぎ",
         "笑い",
         "くすくす",
         "ピクセル"
-      ]
+      ],
+      "text_ja": "くすくすっ"
     },
     {
       "description": {
@@ -602,6 +758,9 @@
         "calm"
       ],
       "id": "602133377",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "両手を広げて立つうさぎ"
       },
@@ -615,6 +774,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pixel"
+      ],
       "tags": [
         "ドット絵",
         "うさぎ",
@@ -634,6 +797,11 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "どんなピンチも気合いッス"
       },
@@ -647,6 +815,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pixel"
+      ],
       "tags": [
         "ドット絵",
         "カエル",
@@ -667,6 +838,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "やるぞー!!"
       },
@@ -680,6 +854,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pixel"
+      ],
       "tags": [
         "ドット絵",
         "カエル",
@@ -696,7 +873,11 @@
         "sadness",
         "surprise"
       ],
+      "has_text": true,
       "id": "602133380",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ガーン！と固まるカエル"
       },
@@ -710,13 +891,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pixel"
+      ],
       "tags": [
         "ドット絵",
         "カエル",
         "ガーン",
         "ショック",
         "ピクセル"
-      ]
+      ],
+      "text_ja": "ガーン！"
     },
     {
       "description": {
@@ -727,6 +912,9 @@
         "calm"
       ],
       "id": "602133381",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "両手を広げて立つカエル"
       },
@@ -740,6 +928,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pixel"
+      ],
       "tags": [
         "ドット絵",
         "カエル",
@@ -756,6 +947,10 @@
         "excitement"
       ],
       "id": "602133382",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "あ〜なんかドッキドキ"
       },
@@ -769,6 +964,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pixel"
+      ],
       "tags": [
         "ドット絵",
         "犬",
@@ -784,10 +982,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "602133383",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "よろしく♪と手を挙げる犬"
@@ -802,13 +1004,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pixel"
+      ],
       "tags": [
         "ドット絵",
         "犬",
         "よろしく",
         "挨拶",
         "ピクセル"
-      ]
+      ],
+      "text_ja": "よろしく♪"
     },
     {
       "description": {
@@ -817,7 +1023,11 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "602133384",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぷんぷん"
       },
@@ -831,13 +1041,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pixel"
+      ],
       "tags": [
         "ドット絵",
         "犬",
         "怒り",
         "ぷんぷん",
         "ピクセル"
-      ]
+      ],
+      "text_ja": "ぷんぷん"
     },
     {
       "description": {
@@ -848,6 +1062,9 @@
         "calm"
       ],
       "id": "602133385",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "両手を広げて立つ垂れ耳犬"
       },
@@ -861,6 +1078,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pixel"
+      ],
       "tags": [
         "ドット絵",
         "犬",
@@ -894,6 +1114,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pixel"
+      ],
       "tags": [
         "ドット絵",
         "ロボット",
@@ -910,6 +1133,7 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "602133387",
       "intent": [
         "request"
@@ -927,13 +1151,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pixel"
+      ],
       "tags": [
         "ドット絵",
         "ロボット",
         "待って",
         "待機",
         "ピクセル"
-      ]
+      ],
+      "text_ja": "しばらくお待ち下さい"
     },
     {
       "description": {
@@ -959,6 +1187,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "pixel"
+      ],
       "tags": [
         "ドット絵",
         "ロボット",
@@ -989,6 +1221,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pixel"
+      ],
       "tags": [
         "ドット絵",
         "ロボット",
@@ -1004,9 +1239,13 @@
         "calm",
         "sadness"
       ],
+      "has_text": true,
       "id": "602133390",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "夕焼けの海とまたね"
@@ -1021,6 +1260,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pixel"
+      ],
       "tags": [
         "ドット絵",
         "夕焼け",
@@ -1028,7 +1270,8 @@
         "別れ",
         "風景",
         "ピクセル"
-      ]
+      ],
+      "text_ja": "またね"
     },
     {
       "description": {
@@ -1039,6 +1282,10 @@
         "tired"
       ],
       "id": "602133391",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "木陰で昼寝する白猫"
       },
@@ -1052,6 +1299,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pixel"
+      ],
       "tags": [
         "ドット絵",
         "猫",
@@ -1070,6 +1320,11 @@
         "excitement"
       ],
       "id": "602133392",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "玉乗りをするドット絵の白猫"
       },
@@ -1083,6 +1338,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pixel",
+        "pop"
+      ],
       "tags": [
         "ドット絵",
         "猫",
@@ -1099,7 +1358,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "602133393",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "しゅん…とため息をつく白猫"
       },
@@ -1113,13 +1376,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pixel"
+      ],
       "tags": [
         "ドット絵",
         "猫",
         "落ち込み",
         "ため息",
         "ピクセル"
-      ]
+      ],
+      "text_ja": "しゅん…"
     },
     {
       "description": {
@@ -1132,6 +1399,9 @@
       "id": "602133394",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ゲームをCLEARするうさぎ"
@@ -1146,6 +1416,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pixel",
+        "retro"
+      ],
       "tags": [
         "ドット絵",
         "ゲーム",
@@ -1162,10 +1436,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "602133395",
       "intent": [
         "answer",
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "向かうダスと歩くカエル"
@@ -1180,13 +1459,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pixel"
+      ],
       "tags": [
         "ドット絵",
         "カエル",
         "移動",
         "向かう",
         "ピクセル"
-      ]
+      ],
+      "text_ja": "向かうダス"
     },
     {
       "description": {
@@ -1196,9 +1479,13 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "602133396",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "おつかれさま〜と入浴する犬"
@@ -1213,6 +1500,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pixel"
+      ],
       "tags": [
         "ドット絵",
         "犬",
@@ -1220,7 +1511,8 @@
         "お疲れ様",
         "リラックス",
         "ピクセル"
-      ]
+      ],
+      "text_ja": "おつかれさま〜"
     },
     {
       "description": {
@@ -1230,6 +1522,9 @@
         "tired"
       ],
       "id": "602133397",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "つかれた……と倒れるロボット"
       },
@@ -1243,6 +1538,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pixel"
+      ],
       "tags": [
         "ドット絵",
         "ロボット",

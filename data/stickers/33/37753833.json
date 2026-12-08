@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "食べ物・グルメモチーフを中心に、お願い・同意・別れ・おやすみなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +21,9 @@
       "id": "926028049",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "とりあえず焼酎"
@@ -24,6 +38,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "焼酎",
         "お酒",
@@ -42,6 +59,9 @@
       "id": "926028050",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "おはよう（朝ではない）"
@@ -74,6 +94,9 @@
       "id": "926028051",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "おやすみ"
@@ -120,6 +143,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ありがとう",
         "感謝",
@@ -137,6 +163,9 @@
       "id": "926028053",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ごめん（こぼした）"
@@ -431,6 +460,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "おつかれさま",
         "乾杯",
@@ -449,6 +481,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "乾杯（顔は無）"
       },
@@ -462,6 +497,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "pop"
+      ],
       "tags": [
         "乾杯",
         "無表情",
@@ -570,6 +609,10 @@
         "love"
       ],
       "id": "926028067",
+      "motif": [
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "ボトルが本体（太短い瓶）"
       },
@@ -671,6 +714,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "すごい",
         "香り",
@@ -702,6 +748,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "おめでとう",
         "祝福",
@@ -793,6 +842,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "よろしく",
         "挨拶",
@@ -843,6 +895,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "来た（居酒屋カウンター）"
       },
@@ -871,6 +926,9 @@
         "calm"
       ],
       "id": "926028077",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "座る（端の席）"
       },
@@ -932,6 +990,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "また明日"
       },
@@ -961,6 +1022,9 @@
         "joy"
       ],
       "id": "926028080",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "キープボトル（自分の）"
       },
@@ -1001,6 +1065,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "グラス",
         "両手持ち",
@@ -1049,6 +1116,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "そば湯割り（玄人風）"
       },
@@ -1080,6 +1151,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "お会計お願いします"
       },
@@ -1107,6 +1182,10 @@
         "calm"
       ],
       "id": "926028085",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "明日も飲む（たぶん）"
       },
@@ -1138,6 +1217,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "飲み終わり（通常運転）"
       },
@@ -1165,6 +1247,9 @@
         "calm"
       ],
       "id": "926028087",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "静かです"
       },
@@ -1207,6 +1292,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "六四",
         "割合",

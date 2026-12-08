@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、お祝い・あいさつ・同意などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -206,6 +217,9 @@
         "surprise"
       ],
       "id": "11510",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "丘の上から顔を出す"
       },
@@ -260,7 +274,11 @@
         "excitement",
         "surprise"
       ],
+      "has_text": true,
       "id": "11512",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "空飛ぶ乗り物に乗る"
       },
@@ -278,7 +296,8 @@
         "空飛ぶ乗り物",
         "雲",
         "バイバイキーン"
-      ]
+      ],
+      "text_ja": "バイバイキーン!"
     },
     {
       "description": {
@@ -342,6 +361,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "11515",
       "intent": [
         "agree",
@@ -364,7 +384,8 @@
         "OK",
         "札",
         "笑顔"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -374,6 +395,7 @@
         "anger",
         "disgust"
       ],
+      "has_text": true,
       "id": "11516",
       "intent": [
         "refuse",
@@ -396,7 +418,8 @@
         "NG",
         "札",
         "拒否"
-      ]
+      ],
+      "text_ja": "NG"
     },
     {
       "description": {
@@ -434,6 +457,10 @@
         "joy"
       ],
       "id": "11518",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "二人で駆ける"
       },
@@ -545,6 +572,9 @@
         "sadness"
       ],
       "id": "11522",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "暗がりでうずくまる"
       },
@@ -601,6 +631,9 @@
         "joy"
       ],
       "id": "11524",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートに囲まれて喜ぶ"
       },
@@ -614,6 +647,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハート",
         "笑顔",
@@ -685,6 +721,9 @@
         "excitement"
       ],
       "id": "11527",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "指を立てて知らせる"
       },
@@ -771,6 +810,9 @@
         "love"
       ],
       "id": "11530",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "顔を寄せて笑う"
       },
@@ -802,6 +844,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "仲間と祝う"
       },
@@ -829,9 +874,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "11532",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ケーキを囲んで祝う"
@@ -850,7 +899,8 @@
         "ケーキ",
         "誕生日",
         "Happy Birthday"
-      ]
+      ],
+      "text_ja": "Happy Birthday"
     },
     {
       "description": {
@@ -861,6 +911,9 @@
         "love"
       ],
       "id": "11533",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "二人で肩を組む"
       },
@@ -902,6 +955,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ポンポン",
         "踊る",
@@ -973,6 +1029,9 @@
         "calm"
       ],
       "id": "11537",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "花に囲まれて立つ"
       },
@@ -1001,6 +1060,9 @@
         "excitement"
       ],
       "id": "11538",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "音楽を楽しむ"
       },
@@ -1029,6 +1091,9 @@
         "excitement"
       ],
       "id": "11539",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "二人で仮装する"
       },
@@ -1042,6 +1107,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "二人",
         "帽子",
@@ -1057,6 +1125,9 @@
         "tired"
       ],
       "id": "11540",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "手を合わせて座る"
       },

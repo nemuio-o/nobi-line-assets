@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "family",
+      "friends"
+    ],
+    "dialect": "関西弁",
+    "summary": {
+      "ja": "動物キャラクターを中心に、同意・了解・OK・別れ・おやすみなどのやり取りに使えるユーモア・ノリの良い表現（関西弁）のスタンプセット（全40種）。"
+    },
+    "tone": "playful"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "たこ焼きを持って親指を立てる白い鳥"
@@ -25,6 +39,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "白い鳥",
         "たこ焼き",
@@ -46,6 +63,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "敬礼して了解やでと答える白い鳥"
       },
@@ -59,6 +79,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "白い鳥",
         "了解やで",
@@ -75,10 +98,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "738947115",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "たこ焼きを前にOKサインを出すOKやで白い鳥"
@@ -93,13 +120,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "白い鳥",
         "OKやで",
         "たこ焼き",
         "関西弁",
         "承諾"
-      ]
+      ],
+      "text_ja": "OKやで"
     },
     {
       "description": {
@@ -112,6 +143,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "両手で親指を立ててええでと快諾する白い鳥"
@@ -126,6 +160,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "pop"
+      ],
       "tags": [
         "白い鳥",
         "ええで",
@@ -142,9 +180,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "738947117",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "親指を立ててええやんと褒める白い鳥"
@@ -159,13 +201,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "白い鳥",
         "ええやん",
         "グッド",
         "関西弁",
         "褒める"
-      ]
+      ],
+      "text_ja": "ええやん"
     },
     {
       "description": {
@@ -180,6 +226,10 @@
         "agree",
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "目を丸くして両手グッドでめっちゃええやんと絶賛する白い鳥"
       },
@@ -193,6 +243,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "白い鳥",
         "めっちゃええやん",
@@ -208,9 +261,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "738947119",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "腕を組んでせやなと同意する白い鳥"
@@ -225,13 +282,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "dialect"
+      ],
       "tags": [
         "白い鳥",
         "せやな",
         "腕組み",
         "関西弁",
         "相槌"
-      ]
+      ],
+      "text_ja": "せやな"
     },
     {
       "description": {
@@ -241,9 +303,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "738947120",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "腕を組んで何度も頷くせやせやの白い鳥"
@@ -258,13 +325,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "白い鳥",
         "せやせや",
         "頷く",
         "関西弁",
         "同意"
-      ]
+      ],
+      "text_ja": "せや せや"
     },
     {
       "description": {
@@ -277,6 +348,10 @@
       "id": "738947121",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "たこ焼きを差し出しておつかれさまやでと労う白い鳥"
@@ -291,6 +366,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "白い鳥",
         "おつかれさまやで",
@@ -307,9 +385,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "738947122",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "感極まって号泣しありがとうやでと感謝する白い鳥"
@@ -324,13 +406,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "pop"
+      ],
       "tags": [
         "白い鳥",
         "ありがとうやで",
         "号泣",
         "関西弁",
         "感謝"
-      ]
+      ],
+      "text_ja": "ありがとうやで"
     },
     {
       "description": {
@@ -340,9 +427,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "738947123",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "両拳を握ってがんばりやと応援する白い鳥"
@@ -357,13 +448,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "白い鳥",
         "がんばりや",
         "応援",
         "関西弁",
         "ガッツポーズ"
-      ]
+      ],
+      "text_ja": "がんばりや！"
     },
     {
       "description": {
@@ -372,9 +467,13 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "738947124",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "キリッとした眉で拳を上げがんばるやでと意気込む白い鳥"
@@ -389,13 +488,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "白い鳥",
         "がんばるやで",
         "やる気",
         "関西弁",
         "気合"
-      ]
+      ],
+      "text_ja": "がんばるやで"
     },
     {
       "description": {
@@ -408,6 +511,9 @@
       "id": "738947125",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "汗をかいて手を合わせたのむやでとお願いする白い鳥"
@@ -422,6 +528,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "白い鳥",
         "たのむやで",
@@ -438,10 +547,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "738947126",
       "intent": [
         "ok",
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "胸をドンと叩いてまかしときと引き受ける白い鳥"
@@ -456,13 +569,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "白い鳥",
         "まかしとき",
         "頼もしい",
         "関西弁",
         "胸を叩く"
-      ]
+      ],
+      "text_ja": "ドン"
     },
     {
       "description": {
@@ -474,6 +591,10 @@
       "id": "738947127",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "トラ柄の布団から起きておはよやでと挨拶する白い鳥"
@@ -488,6 +609,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "白い鳥",
         "おはよやで",
@@ -504,9 +628,15 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "738947128",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "トラ柄布団で眠そうにおやすみやでと言う白い鳥"
@@ -521,13 +651,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "白い鳥",
         "おやすみやで",
         "トラ柄",
         "夜",
         "関西弁"
-      ]
+      ],
+      "text_ja": "おやすみやで"
     },
     {
       "description": {
@@ -538,6 +672,10 @@
         "joy"
       ],
       "id": "738947129",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "トラ柄座布団の上でたこ焼きをもぐもぐ食べる白い鳥"
       },
@@ -566,7 +704,12 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "738947130",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "座布団の上でくつろぎながら知らんけどと付け足す白い鳥"
       },
@@ -580,13 +723,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "dialect"
+      ],
       "tags": [
         "白い鳥",
         "知らんけど",
         "座布団",
         "関西弁",
         "ゆるい"
-      ]
+      ],
+      "text_ja": "知らんけど"
     },
     {
       "description": {
@@ -598,6 +746,9 @@
       "id": "738947131",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "たこ焼きでツンツンしながらなぁなぁと話しかける白い鳥"
@@ -612,6 +763,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "白い鳥",
         "なぁなぁ",
@@ -632,6 +786,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "地面をバンバン叩いてはよはよと急かす白い鳥"
       },
@@ -645,6 +802,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "白い鳥",
         "はよはよ",
@@ -662,6 +822,9 @@
         "fear"
       ],
       "id": "738947133",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "顔色を真っ暗にしてうそやろ…と絶句する白い鳥"
       },
@@ -675,6 +838,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "白い鳥",
         "うそやろ",
@@ -691,9 +857,13 @@
         "joy",
         "surprise"
       ],
+      "has_text": true,
       "id": "738947134",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "目を輝かせてすごいやんと感心する白い鳥"
@@ -708,13 +878,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "白い鳥",
         "すごいやん",
         "感心",
         "褒める",
         "関西弁"
-      ]
+      ],
+      "text_ja": "すごいやん！"
     },
     {
       "description": {
@@ -723,9 +897,13 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "738947135",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "目と口を大きく開けてほんまに!?と驚く白い鳥"
@@ -740,13 +918,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "白い鳥",
         "ほんまに",
         "驚き",
         "関西弁",
         "びっくり"
-      ]
+      ],
+      "text_ja": "ほんまに!?"
     },
     {
       "description": {
@@ -756,7 +938,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "738947136",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "涙を浮かべてお腹を抱えおもろと爆笑する白い鳥"
       },
@@ -770,13 +956,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "白い鳥",
         "おもろ",
         "爆笑",
         "笑い泣き",
         "関西弁"
-      ]
+      ],
+      "text_ja": "おもろ"
     },
     {
       "description": {
@@ -789,6 +979,9 @@
       "id": "738947137",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "頬を赤らめ汗をかいてやっても〜たと照れ焦る白い鳥"
@@ -803,6 +996,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "白い鳥",
         "やってもーた",
@@ -818,9 +1014,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "738947138",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "手を合わせてごめんやでと謝る白い鳥"
@@ -835,13 +1035,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "白い鳥",
         "ごめんやで",
         "謝罪",
         "合掌",
         "関西弁"
-      ]
+      ],
+      "text_ja": "ごめんやで"
     },
     {
       "description": {
@@ -854,6 +1058,10 @@
       "id": "738947139",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ピンクの包み紙の飴ちゃんあげる白い鳥"
@@ -868,6 +1076,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "dialect"
+      ],
       "tags": [
         "白い鳥",
         "飴ちゃん",
@@ -883,7 +1095,11 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "738947140",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "怒りマークを出して拳を握りしばくでと威嚇する白い鳥"
       },
@@ -897,13 +1113,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "dialect"
+      ],
       "tags": [
         "白い鳥",
         "しばくで",
         "怒る",
         "ツッコミ",
         "関西弁"
-      ]
+      ],
+      "text_ja": "しばくで"
     },
     {
       "description": {
@@ -914,6 +1135,9 @@
         "anger"
       ],
       "id": "738947141",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ビシッと手を振り上げてなんでやねんと突っ込む白い鳥"
       },
@@ -927,6 +1151,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "dialect"
+      ],
       "tags": [
         "白い鳥",
         "なんでやねん",
@@ -944,6 +1172,9 @@
         "excitement"
       ],
       "id": "738947142",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "笑い泣きしながらなんでやねんwと突っ込む白い鳥"
       },
@@ -957,6 +1188,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "dialect"
+      ],
       "tags": [
         "白い鳥",
         "なんでやねん",
@@ -974,6 +1209,9 @@
         "calm"
       ],
       "id": "738947143",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "灰色になって真顔でなんでやねんと呆れる白い鳥"
       },
@@ -987,6 +1225,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "dialect"
+      ],
       "tags": [
         "白い鳥",
         "なんでやねん",
@@ -1004,6 +1246,9 @@
         "joy"
       ],
       "id": "738947144",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ひっくり返ってズコ――とコケる白い鳥"
       },
@@ -1017,6 +1262,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "pop"
+      ],
       "tags": [
         "白い鳥",
         "ズコー",
@@ -1032,9 +1281,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "738947145",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "トラ柄の服でたこ焼きを持ち行ってくるやでと出かける白い鳥"
@@ -1049,13 +1303,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "白い鳥",
         "行ってくるやで",
         "トラ柄",
         "外出",
         "関西弁"
-      ]
+      ],
+      "text_ja": "行ってくるやで"
     },
     {
       "description": {
@@ -1068,6 +1326,10 @@
       "id": "738947146",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "手を振って行ってらっしゃい気をつけるんやでと見送る白い鳥"
@@ -1082,6 +1344,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "白い鳥",
         "行ってらっしゃい",
@@ -1098,9 +1363,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "738947147",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "トラ柄の服で今から帰るやでと連絡する白い鳥"
@@ -1115,13 +1384,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "白い鳥",
         "今から帰るやで",
         "帰宅",
         "トラ柄",
         "関西弁"
-      ]
+      ],
+      "text_ja": "今から帰るやで"
     },
     {
       "description": {
@@ -1136,6 +1409,9 @@
         "question",
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "白鳥バイクに乗って迎えにいこか？と尋ねる白い鳥"
       },
@@ -1149,6 +1425,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "白い鳥",
         "迎えにいこか",
@@ -1166,6 +1445,9 @@
         "joy"
       ],
       "id": "738947149",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "白鳥バイクでブ――ンと疾走する白い鳥"
       },
@@ -1199,6 +1481,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "玄関ドアを開けて帰ったやでと報告する白い鳥"
       },
@@ -1212,6 +1497,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "白い鳥",
         "帰ったやで",
@@ -1232,6 +1520,11 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "トラ柄座布団でお茶を飲みおかえりやでと迎える白い鳥"
       },
@@ -1245,6 +1538,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "dialect"
+      ],
       "tags": [
         "白い鳥",
         "おかえりやで",
@@ -1261,9 +1558,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "738947152",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ドアの陰からほなまた〜と別れの挨拶をする白い鳥"
@@ -1278,13 +1580,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "白い鳥",
         "ほなまた",
         "ドア",
         "別れ",
         "関西弁"
-      ]
+      ],
+      "text_ja": "ほなまた〜"
     }
   ],
   "license": "CC0-1.0",

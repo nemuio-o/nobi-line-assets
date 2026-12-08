@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "関西弁",
+    "summary": {
+      "ja": "動物キャラクターを中心に、同意・質問・断りなどのやり取りに使えるくだけたネット・若者風表現（関西弁）のスタンプセット（全40種）。"
+    },
+    "tone": "slang"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +21,10 @@
       "id": "262122902",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "おはようさんの柴犬"
@@ -24,6 +39,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "柴犬",
         "関西弁",
@@ -43,6 +61,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "まいど〜と手を振る柴犬"
       },
@@ -56,6 +78,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "dialect"
+      ],
       "tags": [
         "柴犬",
         "関西弁",
@@ -72,9 +98,13 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "262122904",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "なんやて？と聞き返す柴犬"
@@ -89,12 +119,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "pop"
+      ],
       "tags": [
         "柴犬",
         "関西弁",
         "聞き返し",
         "疑問"
-      ]
+      ],
+      "text_ja": "なんやて？"
     },
     {
       "description": {
@@ -109,6 +144,10 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "しゃーなしやでのお尻柴犬"
       },
@@ -122,6 +161,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "柴犬",
         "関西弁",
@@ -138,10 +180,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "262122906",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "まかしとき！OKの柴犬"
@@ -156,13 +203,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "dialect"
+      ],
       "tags": [
         "柴犬",
         "関西弁",
         "OK",
         "任せて",
         "承諾"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -175,6 +227,10 @@
       "id": "262122907",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ええやん・と満足げな柴犬"
@@ -189,6 +245,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "柴犬",
         "関西弁",
@@ -205,10 +264,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "262122908",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ええんちゃう？と微笑む柴犬"
@@ -223,12 +287,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "柴犬",
         "関西弁",
         "肯定",
         "提案"
-      ]
+      ],
+      "text_ja": "ええんちゃう？"
     },
     {
       "description": {
@@ -239,6 +307,10 @@
         "calm"
       ],
       "id": "262122909",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "知らんけど。と寝そべる柴犬"
       },
@@ -252,6 +324,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "pop"
+      ],
       "tags": [
         "柴犬",
         "関西弁",
@@ -272,6 +348,10 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "せやせやと頷く柴犬"
       },
@@ -285,6 +365,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "柴犬",
         "関西弁",
@@ -300,9 +383,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "262122911",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "せやろ？と得意げな柴犬"
@@ -317,13 +404,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "pop"
+      ],
       "tags": [
         "柴犬",
         "関西弁",
         "唐草模様",
         "同意",
         "得意げ"
-      ]
+      ],
+      "text_ja": "せやろ？"
     },
     {
       "description": {
@@ -333,10 +425,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "262122912",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ええでと快諾する柴犬"
@@ -351,12 +447,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "pop"
+      ],
       "tags": [
         "柴犬",
         "関西弁",
         "承諾",
         "快諾"
-      ]
+      ],
+      "text_ja": "ええで"
     },
     {
       "description": {
@@ -365,10 +466,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "262122913",
       "intent": [
         "agree",
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "かまへんよと笑う柴犬"
@@ -383,12 +488,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "pop"
+      ],
       "tags": [
         "柴犬",
         "関西弁",
         "大丈夫",
         "気さく"
-      ]
+      ],
+      "text_ja": "かまへんよ"
     },
     {
       "description": {
@@ -403,6 +513,9 @@
         "no",
         "refuse"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "あかーんと冷や汗の柴犬"
       },
@@ -416,6 +529,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "柴犬",
         "関西弁",
@@ -437,6 +553,10 @@
         "no",
         "refuse"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ちゃうちゃうと否定する柴犬"
       },
@@ -450,6 +570,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "柴犬",
         "関西弁",
@@ -469,6 +592,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ほんまそれと共感する柴犬"
       },
@@ -482,6 +608,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "柴犬",
         "関西弁",
@@ -501,6 +630,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "うそやん！？と驚く柴犬"
       },
@@ -514,6 +646,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "柴犬",
         "関西弁",
@@ -532,6 +667,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "なんやろな…？と首をかしげる柴犬"
       },
@@ -545,6 +683,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "pop"
+      ],
       "tags": [
         "柴犬",
         "関西弁",
@@ -565,6 +707,9 @@
         "refuse",
         "no"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ほんまムリ！と伏せる柴犬"
       },
@@ -578,6 +723,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "柴犬",
         "関西弁",
@@ -598,6 +746,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "おおきにっと駆ける柴犬"
       },
@@ -611,6 +763,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "柴犬",
         "関西弁",
@@ -631,6 +786,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ほんまおおきにと座布団で礼する柴犬"
       },
@@ -644,6 +803,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "dialect"
+      ],
       "tags": [
         "柴犬",
         "関西弁",
@@ -663,6 +826,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "えろうすんまへん…と落ち込む柴犬"
       },
@@ -676,6 +842,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "dialect"
+      ],
       "tags": [
         "柴犬",
         "関西弁",
@@ -694,6 +864,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ええ加減にせぇと怒る柴犬"
       },
@@ -707,6 +880,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "柴犬",
         "関西弁",
@@ -722,10 +898,16 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "262122924",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "おつかれさんとコーヒーを持つ柴犬"
@@ -740,13 +922,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "dialect"
+      ],
       "tags": [
         "柴犬",
         "関西弁",
         "お疲れ様",
         "コーヒー",
         "労い"
-      ]
+      ],
+      "text_ja": "COFFEE"
     },
     {
       "description": {
@@ -756,7 +943,12 @@
         "surprise",
         "joy"
       ],
+      "has_text": true,
       "id": "262122925",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "うそやん…と照れ笑いする柴犬"
       },
@@ -770,13 +962,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "柴犬",
         "関西弁",
         "驚き",
         "笑い",
         "ハート"
-      ]
+      ],
+      "text_ja": "うそやん…"
     },
     {
       "description": {
@@ -786,7 +982,12 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "262122926",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "しょーもなーっと呆れる柴犬"
       },
@@ -800,12 +1001,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "dialect"
+      ],
       "tags": [
         "柴犬",
         "関西弁",
         "ツッコミ",
         "呆れ"
-      ]
+      ],
+      "text_ja": "しょーもなーっ"
     },
     {
       "description": {
@@ -818,6 +1024,9 @@
       "id": "262122927",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "しもた〜っと焦る柴犬"
@@ -832,6 +1041,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "柴犬",
         "関西弁",
@@ -852,6 +1064,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "何してるん？と尋ねる柴犬"
       },
@@ -865,6 +1081,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "柴犬",
         "関西弁",
@@ -882,6 +1101,9 @@
         "excitement"
       ],
       "id": "262122929",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "どやっと胸を張る柴犬"
       },
@@ -895,6 +1117,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "柴犬",
         "関西弁",
@@ -912,6 +1137,10 @@
         "calm"
       ],
       "id": "262122930",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "暇やねんと寝転ぶ柴犬"
       },
@@ -925,6 +1154,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "柴犬",
         "関西弁",
@@ -941,6 +1173,10 @@
         "excitement"
       ],
       "id": "262122931",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "めっちゃおもろいっ笑の柴犬"
       },
@@ -954,6 +1190,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "柴犬",
         "関西弁",
@@ -974,6 +1213,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "どないやねんとツッコむ柴犬"
       },
@@ -987,6 +1229,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "dialect"
+      ],
       "tags": [
         "柴犬",
         "関西弁",
@@ -1001,7 +1247,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "262122933",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "冗談やでと駆ける柴犬"
       },
@@ -1015,13 +1266,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "柴犬",
         "関西弁",
         "冗談",
         "おどけ",
         "ハート"
-      ]
+      ],
+      "text_ja": "冗談やで"
     },
     {
       "description": {
@@ -1036,6 +1291,10 @@
         "request",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "よろしゅ〜とボールをくわえる柴犬"
       },
@@ -1049,6 +1308,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "柴犬",
         "関西弁",
@@ -1069,6 +1331,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "めっちゃうれしい〜とハートを抱く柴犬"
       },
@@ -1082,6 +1348,11 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "dialect",
+        "pop"
+      ],
       "tags": [
         "柴犬",
         "関西弁",
@@ -1102,6 +1373,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "じゃかぁ〜しいっとメガホンを持つ柴犬"
       },
@@ -1115,6 +1389,11 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "dialect",
+        "pop"
+      ],
       "tags": [
         "柴犬",
         "関西弁",
@@ -1131,9 +1410,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "262122937",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "今から行くで。と走る柴犬"
@@ -1148,13 +1432,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "柴犬",
         "関西弁",
         "出発",
         "向かう",
         "走る"
-      ]
+      ],
+      "text_ja": "今から行くで。"
     },
     {
       "description": {
@@ -1166,6 +1454,9 @@
       "id": "262122938",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ごめんな〜と涙ぐむ柴犬"
@@ -1180,6 +1471,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "柴犬",
         "関西弁",
@@ -1200,6 +1494,9 @@
       "intent": [
         "no"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ありえへんっと突っ伏す柴犬"
       },
@@ -1213,6 +1510,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "柴犬",
         "関西弁",
@@ -1230,6 +1530,10 @@
         "joy"
       ],
       "id": "262122940",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "めっちゃ好きと大きなハートを抱える柴犬"
       },
@@ -1243,6 +1547,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "柴犬",
         "関西弁",
@@ -1262,6 +1569,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ほなっと走り去る柴犬"
       },
@@ -1275,6 +1585,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "柴犬",
         "関西弁",

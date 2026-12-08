@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、別れ・おやすみ・返答・同意などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +19,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "941171745",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "ハートを添えてありがとうと微笑む三つ編みの女性"
@@ -30,7 +46,8 @@
         "感謝",
         "女性",
         "テレワーク"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -40,10 +57,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "941171746",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "明るく了解ですと返事する三つ編みの女性"
@@ -58,12 +79,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "了解です",
         "敬語",
         "女性",
         "テレワーク"
-      ]
+      ],
+      "text_ja": "了解です"
     },
     {
       "description": {
@@ -73,10 +98,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "941171747",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "優しく手を差し出しておつかれさまと労う女性"
@@ -96,7 +125,8 @@
         "労い",
         "女性",
         "テレワーク"
-      ]
+      ],
+      "text_ja": "おつかれさま"
     },
     {
       "description": {
@@ -105,9 +135,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "941171748",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "爽やかに笑顔でおはようと挨拶する三つ編みの女性"
@@ -127,7 +161,8 @@
         "朝",
         "挨拶",
         "女性"
-      ]
+      ],
+      "text_ja": "おはよう"
     },
     {
       "description": {
@@ -137,9 +172,13 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "941171749",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "うつぶせでぐっすり眠るおやすみの女性"
@@ -159,7 +198,8 @@
         "睡眠",
         "夜",
         "女性"
-      ]
+      ],
+      "text_ja": "ZZZ"
     },
     {
       "description": {
@@ -169,10 +209,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "941171750",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "四つん這いでストレッチしながらよろしくねと言う女性"
@@ -192,7 +236,8 @@
         "ストレッチ",
         "挨拶",
         "女性"
-      ]
+      ],
+      "text_ja": "よろしくね"
     },
     {
       "description": {
@@ -202,9 +247,13 @@
         "sadness",
         "confusion"
       ],
+      "has_text": true,
       "id": "941171751",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "うつぶせで頬杖をつき汗をかいてごめんねと謝る女性"
@@ -224,7 +273,8 @@
         "謝罪",
         "うつぶせ",
         "女性"
-      ]
+      ],
+      "text_ja": "ごめんね"
     },
     {
       "description": {
@@ -233,10 +283,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "941171752",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "笑顔でガッツポーズをしていいねと褒める女性"
@@ -256,7 +310,8 @@
         "賛成",
         "女性",
         "テレワーク"
-      ]
+      ],
+      "text_ja": "いいね"
     },
     {
       "description": {
@@ -266,9 +321,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "941171753",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "体育座りでほっとするいま休憩中の女性"
@@ -288,7 +347,8 @@
         "休憩",
         "テレワーク",
         "女性"
-      ]
+      ],
+      "text_ja": "いま休憩中"
     },
     {
       "description": {
@@ -297,10 +357,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "941171754",
       "intent": [
         "farewell",
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "席を外すことを伝える少し離れますの女性"
@@ -315,13 +379,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "少し離れます",
         "離席",
         "テレワーク",
         "女性",
         "敬語"
-      ]
+      ],
+      "text_ja": "少し離れます"
     },
     {
       "description": {
@@ -330,7 +398,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "941171755",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ふうと息を吐くひと息いれますの女性"
       },
@@ -350,7 +422,8 @@
         "深呼吸",
         "テレワーク",
         "女性"
-      ]
+      ],
+      "text_ja": "ひと息いれます"
     },
     {
       "description": {
@@ -360,9 +433,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "941171756",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "前向きに自分のペースでと微笑む女性"
@@ -382,7 +459,8 @@
         "マイペース",
         "テレワーク",
         "女性"
-      ]
+      ],
+      "text_ja": "自分のペースで"
     },
     {
       "description": {
@@ -392,10 +470,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "941171757",
       "intent": [
         "agree",
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "両手を握ってゆっくり進めますと笑顔の女性"
@@ -410,13 +492,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ゆっくり進めます",
         "マイペース",
         "テレワーク",
         "女性",
         "敬語"
-      ]
+      ],
+      "text_ja": "ゆっくり進めます"
     },
     {
       "description": {
@@ -425,9 +511,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "941171758",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "切り上げを伝える今日はここまでの女性"
@@ -448,7 +538,8 @@
         "区切り",
         "テレワーク",
         "女性"
-      ]
+      ],
+      "text_ja": "今日はここまで"
     },
     {
       "description": {
@@ -458,9 +549,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "941171759",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "体幹ストレッチしながらまたあとで戻りますと言う女性"
@@ -481,7 +576,8 @@
         "休憩",
         "テレワーク",
         "女性"
-      ]
+      ],
+      "text_ja": "またあとで戻ります"
     },
     {
       "description": {
@@ -490,9 +586,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "941171760",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "片手を挙げて返信はあとでと知らせる女性"
@@ -512,7 +612,8 @@
         "連絡",
         "テレワーク",
         "女性"
-      ]
+      ],
+      "text_ja": "返信はあとで"
     },
     {
       "description": {
@@ -521,9 +622,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "941171761",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "小休憩を伝える画面から離れますの女性"
@@ -544,7 +649,8 @@
         "休憩",
         "テレワーク",
         "女性"
-      ]
+      ],
+      "text_ja": "画面から離れます"
     },
     {
       "description": {
@@ -554,9 +660,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "941171762",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "笑顔で水分とってきますと席を立つ女性"
@@ -577,7 +687,8 @@
         "休憩",
         "テレワーク",
         "女性"
-      ]
+      ],
+      "text_ja": "水分とってきます"
     },
     {
       "description": {
@@ -587,7 +698,11 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "941171763",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "うつぶせで足をばたつかせる肩の力ぬきますの女性"
       },
@@ -607,7 +722,8 @@
         "休憩",
         "テレワーク",
         "女性"
-      ]
+      ],
+      "text_ja": "肩の力ぬきます"
     },
     {
       "description": {
@@ -616,9 +732,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "941171764",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "人差し指を立てて音を切りますと伝える女性"
@@ -639,7 +760,8 @@
         "通知オフ",
         "テレワーク",
         "女性"
-      ]
+      ],
+      "text_ja": "音を切ります"
     },
     {
       "description": {
@@ -648,7 +770,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "941171765",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "穏やかに静かに過ごしますと微笑む女性"
       },
@@ -667,7 +793,8 @@
         "休息",
         "リラックス",
         "女性"
-      ]
+      ],
+      "text_ja": "静かに過ごします"
     },
     {
       "description": {
@@ -676,7 +803,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "941171766",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "無理をしない予定を詰めませんの女性"
       },
@@ -695,7 +826,8 @@
         "マイペース",
         "休息",
         "女性"
-      ]
+      ],
+      "text_ja": "予定を詰めません"
     },
     {
       "description": {
@@ -705,7 +837,11 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "941171767",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "床にぺたんと寝そべる無理なくいきますの女性"
       },
@@ -725,7 +861,8 @@
         "ごろ寝",
         "テレワーク",
         "女性"
-      ]
+      ],
+      "text_ja": "無理なくいきます"
     },
     {
       "description": {
@@ -735,9 +872,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "941171768",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "爽やかにひと区切りですと報告する女性"
@@ -752,6 +893,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ひと区切りです",
         "完了",
@@ -759,7 +903,8 @@
         "テレワーク",
         "女性",
         "敬語"
-      ]
+      ],
+      "text_ja": "ひと区切りです"
     },
     {
       "description": {
@@ -768,9 +913,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "941171769",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "横になって頬杖をつく休んでから戻るねの女性"
@@ -791,7 +940,8 @@
         "休憩",
         "テレワーク",
         "女性"
-      ]
+      ],
+      "text_ja": "休んでから戻るね"
     },
     {
       "description": {
@@ -801,9 +951,13 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "941171770",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "控えめに今はそっとしてねとお願いする女性"
@@ -823,7 +977,8 @@
         "休息",
         "一人時間",
         "女性"
-      ]
+      ],
+      "text_ja": "今はそっとしてね"
     },
     {
       "description": {
@@ -833,9 +988,13 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "941171771",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "胸の前で手を組む少し横になりますの女性"
@@ -856,7 +1015,8 @@
         "仮眠",
         "テレワーク",
         "女性"
-      ]
+      ],
+      "text_ja": "少し横になります"
     },
     {
       "description": {
@@ -866,9 +1026,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "941171772",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "仰向けで足を上げて笑う早めに休みますの女性"
@@ -888,7 +1052,8 @@
         "リラックス",
         "早寝",
         "女性"
-      ]
+      ],
+      "text_ja": "早めに休みます"
     },
     {
       "description": {
@@ -898,9 +1063,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "941171773",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "笑顔で明日にまわしますと切り替える女性"
@@ -921,7 +1090,8 @@
         "切り替え",
         "テレワーク",
         "女性"
-      ]
+      ],
+      "text_ja": "明日にまわします"
     },
     {
       "description": {
@@ -931,7 +1101,11 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "941171774",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "胸に手を当てて自分をいたわるねと微笑む女性"
       },
@@ -950,7 +1124,8 @@
         "セルフケア",
         "休息",
         "女性"
-      ]
+      ],
+      "text_ja": "自分をいたわるね"
     },
     {
       "description": {
@@ -960,7 +1135,11 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "941171775",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "明るく余白をつくりますと微笑む女性"
       },
@@ -980,7 +1159,8 @@
         "リラックス",
         "テレワーク",
         "女性"
-      ]
+      ],
+      "text_ja": "余白をつくります"
     },
     {
       "description": {
@@ -990,10 +1170,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "941171776",
       "intent": [
         "comfort",
         "ok"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "手のひらを差し出してゆっくりで大丈夫と気遣う女性"
@@ -1014,7 +1198,8 @@
         "優しい",
         "テレワーク",
         "女性"
-      ]
+      ],
+      "text_ja": "ゆっくりで大丈夫"
     },
     {
       "description": {
@@ -1024,7 +1209,11 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "941171777",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "うつぶせでくつろぐ今日は軽めにしますの女性"
       },
@@ -1044,7 +1233,8 @@
         "休憩",
         "テレワーク",
         "女性"
-      ]
+      ],
+      "text_ja": "今日は軽めにします"
     },
     {
       "description": {
@@ -1053,7 +1243,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "941171778",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "気負わずぼちぼちいきますと微笑む女性"
       },
@@ -1072,7 +1266,8 @@
         "マイペース",
         "テレワーク",
         "女性"
-      ]
+      ],
+      "text_ja": "ぼちぼちいきます"
     },
     {
       "description": {
@@ -1081,7 +1276,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "941171779",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "うつぶせで目を閉じる休むのも予定ですの女性"
       },
@@ -1101,7 +1300,8 @@
         "セルフケア",
         "テレワーク",
         "女性"
-      ]
+      ],
+      "text_ja": "休むのも予定です"
     },
     {
       "description": {
@@ -1110,10 +1310,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "941171780",
       "intent": [
         "answer",
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "笑顔でいったん停止しますと伝える女性"
@@ -1134,7 +1338,8 @@
         "休憩",
         "テレワーク",
         "女性"
-      ]
+      ],
+      "text_ja": "いったん停止します"
     },
     {
       "description": {
@@ -1144,10 +1349,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "941171781",
       "intent": [
         "answer",
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "手を振って落ち着いたら返すねと伝える女性"
@@ -1168,7 +1377,8 @@
         "連絡",
         "テレワーク",
         "女性"
-      ]
+      ],
+      "text_ja": "落ち着いたら返すね"
     },
     {
       "description": {
@@ -1178,9 +1388,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "941171782",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "すっきりした表情でセロ活してくると出かける女性"
@@ -1201,7 +1415,8 @@
         "散歩",
         "テレワーク",
         "女性"
-      ]
+      ],
+      "text_ja": "セロ活してくる"
     },
     {
       "description": {
@@ -1210,7 +1425,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "941171783",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "両手を握ってここで整えますとリセットする女性"
       },
@@ -1230,7 +1449,8 @@
         "休憩",
         "テレワーク",
         "女性"
-      ]
+      ],
+      "text_ja": "ここで整えます"
     },
     {
       "description": {
@@ -1240,9 +1460,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "941171784",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "軽やかに飛び跳ねるお先に休むねの女性"
@@ -1263,7 +1487,8 @@
         "おやすみ",
         "テレワーク",
         "女性"
-      ]
+      ],
+      "text_ja": "お先に休むね"
     }
   ],
   "license": "CC0-1.0",

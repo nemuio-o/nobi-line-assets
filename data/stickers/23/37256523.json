@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "関西弁",
+    "summary": {
+      "ja": "動物キャラクターを中心に、同意・返答・了解・OKなどのやり取りに使える丁寧な表現（関西弁）のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +20,9 @@
       "id": "914035281",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "灰色の猫にうんうんとうなずく"
@@ -24,6 +37,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "白猫",
         "うんうん",
@@ -44,6 +60,9 @@
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "片手を振ってはいはいと流す"
@@ -78,6 +97,9 @@
         "agree",
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "腕組みしてなるほど"
       },
@@ -106,10 +128,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "914035284",
       "intent": [
         "agree",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "顎に手を当てなるほどねー"
@@ -130,7 +156,8 @@
         "相づち",
         "ジト目",
         "ウザい"
-      ]
+      ],
+      "text_ja": "なるほどね〜"
     },
     {
       "description": {
@@ -142,6 +169,9 @@
       "id": "914035285",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "両手を前に組んでそうなんだ"
@@ -175,6 +205,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "首を傾げてそうなんですね"
       },
@@ -188,6 +221,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白猫",
         "そうなんですね",
@@ -208,6 +244,9 @@
       "intent": [
         "agree",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "目を閉じてそっかそっか"
@@ -242,6 +281,10 @@
         "agree",
         "answer"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "人差し指を立ててそーゆーことね"
       },
@@ -274,6 +317,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "腕を組んでたしかに"
       },
@@ -287,6 +333,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "白猫",
         "たしかに",
@@ -306,6 +355,9 @@
       "id": "914035290",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "三毛猫に向かってわかるーと共感"
@@ -340,6 +392,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "親指を立ててそれな"
       },
@@ -373,6 +428,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "指を差してほんとそれ"
       },
@@ -405,6 +463,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "満面の笑みでですよねー"
       },
@@ -418,6 +479,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白猫",
         "ですよね",
@@ -437,6 +501,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "両手を組んでわかります"
       },
@@ -450,6 +517,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白猫",
         "わかります",
@@ -469,6 +539,9 @@
       "id": "914035295",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "胸を張ってわかりますとも"
@@ -503,6 +576,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "首を傾げてうんそれで"
       },
@@ -531,9 +607,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "914035297",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "口元に手を当てほうほう"
@@ -554,7 +634,8 @@
         "相づち",
         "興味",
         "ジト目"
-      ]
+      ],
+      "text_ja": "ほうほう"
     },
     {
       "description": {
@@ -567,6 +648,9 @@
       "id": "914035298",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "体を斜めにしてへぇー"
@@ -601,6 +685,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "腕組みしてほおー"
       },
@@ -631,6 +718,9 @@
         "joy"
       ],
       "id": "914035300",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "小さな白猫と一緒におおーと驚く"
       },
@@ -661,6 +751,9 @@
         "confusion"
       ],
       "id": "914035301",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "棒立ちでえっ"
       },
@@ -691,6 +784,9 @@
         "fear"
       ],
       "id": "914035302",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "汗をかいてのけぞりええっ"
       },
@@ -724,6 +820,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "灰色の猫に顔を近づけマジで"
       },
@@ -753,9 +852,13 @@
         "confusion",
         "surprise"
       ],
+      "has_text": true,
       "id": "914035304",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "頬に手を当てほんとに"
@@ -776,7 +879,8 @@
         "疑い",
         "質問",
         "ジト目"
-      ]
+      ],
+      "text_ja": "ほんとに？"
     },
     {
       "description": {
@@ -787,6 +891,9 @@
         "disgust"
       ],
       "id": "914035305",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "口元を隠してうそでしょ"
       },
@@ -819,6 +926,9 @@
       "id": "914035306",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "腕組みしてそうきたか"
@@ -853,6 +963,9 @@
         "agree",
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "しゃがみ込んでなるほどなるほど"
       },
@@ -866,6 +979,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "白猫",
         "なるほど",
@@ -886,6 +1002,9 @@
       "intent": [
         "answer",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "両手を広げてまあね"
@@ -918,6 +1037,9 @@
       "id": "914035309",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "親指を立ててたぶんね"
@@ -953,6 +1075,9 @@
         "agree",
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "首をかしげてそうかも"
       },
@@ -986,6 +1111,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "振り返りながら知らんけど"
       },
@@ -999,6 +1127,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "dialect"
+      ],
       "tags": [
         "白猫",
         "知らんけど",
@@ -1017,6 +1149,9 @@
       "id": "914035312",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "両手を前に出してまあまあ"
@@ -1049,6 +1184,9 @@
       "id": "914035313",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "腕組みしてそれはそう"
@@ -1083,6 +1221,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "顎に手を当てわからんでもない"
       },
@@ -1116,6 +1257,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "三毛猫と一緒に一理ある"
       },
@@ -1148,6 +1292,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "湯呑みを持ってそういう日もある"
       },
@@ -1176,9 +1323,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "914035317",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "片手を広げてまぁいっか"
@@ -1199,7 +1350,8 @@
         "気楽",
         "諦め",
         "ジト目"
-      ]
+      ],
+      "text_ja": "まぁいっか"
     },
     {
       "description": {
@@ -1212,6 +1364,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "片手を額に当てとりあえず了解"
@@ -1246,6 +1401,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "灰色の猫に迫り聞いてますよ"
       },
@@ -1259,6 +1417,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白猫",
         "聞いてますよ",
@@ -1279,6 +1440,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "腰に手を当てちゃんと聞いてました"
       },
@@ -1292,6 +1456,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白猫",
         "聞いてました",

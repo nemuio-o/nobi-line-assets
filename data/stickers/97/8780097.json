@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、慰め・気遣い・質問・お願いなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,7 +19,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "223445614",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "晴れて大喜びするハムスター2匹"
       },
@@ -28,7 +43,8 @@
         "天気",
         "喜び",
         "飛び跳ねる"
-      ]
+      ],
+      "text_ja": "はれたー!!"
     },
     {
       "description": {
@@ -38,7 +54,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "223445615",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "お外で楽しく走るハムスター"
       },
@@ -58,7 +78,8 @@
         "散歩",
         "楽しい",
         "笑顔"
-      ]
+      ],
+      "text_ja": "お外たのしい"
     },
     {
       "description": {
@@ -67,9 +88,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "223445616",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "日焼け止めを塗り合うハムスター"
@@ -90,7 +115,8 @@
         "日焼け止め",
         "UV対策",
         "気遣い"
-      ]
+      ],
+      "text_ja": "日差しに気をつけて"
     },
     {
       "description": {
@@ -99,7 +125,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "223445617",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "洗濯物をたたむハムスター"
       },
@@ -119,7 +150,8 @@
         "晴れ",
         "家事",
         "洗濯日和"
-      ]
+      ],
+      "text_ja": "せんたく日和"
     },
     {
       "description": {
@@ -128,9 +160,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "223445618",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "羽織る上着を持つハムスター"
@@ -151,7 +187,8 @@
         "羽織る",
         "寒暖差",
         "準備"
-      ]
+      ],
+      "text_ja": "はおるものもってこう"
     },
     {
       "description": {
@@ -161,6 +198,9 @@
         "tired"
       ],
       "id": "223445619",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "強い日差しで溶けるハムスター"
       },
@@ -189,10 +229,16 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "223445620",
       "intent": [
         "question",
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "傘を持ったか尋ねるハムスター"
@@ -207,13 +253,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハムスター",
         "傘",
         "雨",
         "確認",
         "お出かけ"
-      ]
+      ],
+      "text_ja": "カサもった？"
     },
     {
       "description": {
@@ -223,7 +273,11 @@
         "surprise",
         "fear"
       ],
+      "has_text": true,
       "id": "223445621",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "強風に吹き飛ばされるハムスター"
       },
@@ -243,7 +297,8 @@
         "風",
         "台風",
         "吹き飛ぶ"
-      ]
+      ],
+      "text_ja": "かぜすごい"
     },
     {
       "description": {
@@ -253,6 +308,10 @@
         "joy"
       ],
       "id": "223445622",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "太陽を見上げて喜ぶハムスター"
       },
@@ -282,6 +341,10 @@
         "calm"
       ],
       "id": "223445623",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "雲を見上げるハムスター"
       },
@@ -311,6 +374,11 @@
         "calm"
       ],
       "id": "223445624",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "雨の中で傘を差すハムスター"
       },
@@ -324,6 +392,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハムスター",
         "雨",
@@ -340,6 +411,10 @@
         "calm"
       ],
       "id": "223445625",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "雪の中でマフラーを巻くハムスター"
       },
@@ -353,6 +428,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハムスター",
         "雪",
@@ -368,9 +446,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "223445626",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "窓を開けて外を見るよう促すハムスター"
@@ -391,7 +473,8 @@
         "外を見る",
         "天気",
         "案内"
-      ]
+      ],
+      "text_ja": "まどをあけて外をみてごらん"
     },
     {
       "description": {
@@ -400,7 +483,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "223445627",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "窓辺でいい天気を喜ぶハムスター"
       },
@@ -420,7 +507,8 @@
         "いい天気",
         "晴れ",
         "笑顔"
-      ]
+      ],
+      "text_ja": "いい天気ですよ"
     },
     {
       "description": {
@@ -430,7 +518,12 @@
         "fear",
         "surprise"
       ],
+      "has_text": true,
       "id": "223445628",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "不穏な空を見て怯えるハムスター"
       },
@@ -450,7 +543,8 @@
         "悪天候",
         "空",
         "ヤバい"
-      ]
+      ],
+      "text_ja": "空、ヤバイですよ"
     },
     {
       "description": {
@@ -460,6 +554,11 @@
         "joy"
       ],
       "id": "223445629",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "レインコートで雨を楽しむハムスター"
       },
@@ -489,7 +588,12 @@
         "surprise",
         "sadness"
       ],
+      "has_text": true,
       "id": "223445630",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "雨が降り出して顔をしかめるハムスター"
       },
@@ -509,7 +613,8 @@
         "降り出し",
         "天気",
         "困る"
-      ]
+      ],
+      "text_ja": "あめふってきた"
     },
     {
       "description": {
@@ -519,9 +624,14 @@
         "surprise",
         "fear"
       ],
+      "has_text": true,
       "id": "223445631",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "洗濯物の取り込みを頼むハムスター"
@@ -542,7 +652,8 @@
         "雨",
         "取り込み",
         "お願い"
-      ]
+      ],
+      "text_ja": "せんたくものとりこんで"
     },
     {
       "description": {
@@ -551,9 +662,14 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "223445632",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "雨宿りして迎えを頼むハムスター"
@@ -574,7 +690,8 @@
         "迎え",
         "雨",
         "お願い"
-      ]
+      ],
+      "text_ja": "むかえにきてー"
     },
     {
       "description": {
@@ -584,7 +701,12 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "223445633",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "びしょ濡れで落ち込むハムスター"
       },
@@ -604,7 +726,8 @@
         "雨",
         "水たまり",
         "落ち込む"
-      ]
+      ],
+      "text_ja": "びちゃびちゃ…"
     },
     {
       "description": {
@@ -615,6 +738,9 @@
         "surprise"
       ],
       "id": "223445634",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "雷の光に驚くハムスター"
       },
@@ -645,6 +771,9 @@
         "fear"
       ],
       "id": "223445635",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "落雷の衝撃を受けるハムスター"
       },
@@ -673,7 +802,12 @@
       "emotion": [
         "fear"
       ],
+      "has_text": true,
       "id": "223445636",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "布団をかぶって怖がるハムスター"
       },
@@ -693,7 +827,8 @@
         "布団",
         "震える",
         "雷"
-      ]
+      ],
+      "text_ja": "こわいこわい"
     },
     {
       "description": {
@@ -702,7 +837,11 @@
       "emotion": [
         "fear"
       ],
+      "has_text": true,
       "id": "223445637",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "机の下に隠れて悲鳴を上げるハムスター"
       },
@@ -722,7 +861,8 @@
         "机の下",
         "隠れる",
         "怖い"
-      ]
+      ],
+      "text_ja": "ヒイイイ"
     },
     {
       "description": {
@@ -732,9 +872,13 @@
         "surprise",
         "fear"
       ],
+      "has_text": true,
       "id": "223445638",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "揺れを感じて確認するハムスター"
@@ -755,7 +899,8 @@
         "揺れ",
         "驚き",
         "確認"
-      ]
+      ],
+      "text_ja": "今ゆれた!?"
     },
     {
       "description": {
@@ -764,10 +909,14 @@
       "emotion": [
         "fear"
       ],
+      "has_text": true,
       "id": "223445639",
       "intent": [
         "question",
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "防災頭巾で無事を気遣うハムスター"
@@ -788,7 +937,8 @@
         "無事",
         "防災",
         "心配"
-      ]
+      ],
+      "text_ja": "そっちは無事？"
     },
     {
       "description": {
@@ -797,10 +947,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "223445640",
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "鍋をかぶって無事を報告するハムスター"
@@ -821,7 +975,8 @@
         "安否報告",
         "防災",
         "安心"
-      ]
+      ],
+      "text_ja": "無事です"
     },
     {
       "description": {
@@ -831,7 +986,11 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "223445641",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "左右にぶるぶる揺れるハムスター"
       },
@@ -851,7 +1010,8 @@
         "地震",
         "ぶれる",
         "驚き"
-      ]
+      ],
+      "text_ja": "ゆれ"
     },
     {
       "description": {
@@ -860,10 +1020,16 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "223445642",
       "intent": [
         "comfort",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "替えの傘を持って駆けつけるハムスター"
@@ -878,13 +1044,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハムスター",
         "傘",
         "迎え",
         "雨",
         "待つ"
-      ]
+      ],
+      "text_ja": "ソコでまってて"
     },
     {
       "description": {
@@ -893,10 +1063,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "223445643",
       "intent": [
         "ok",
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "車で迎えに行くハムスター"
@@ -917,7 +1092,8 @@
         "迎え",
         "お迎え",
         "移動"
-      ]
+      ],
+      "text_ja": "むかえにいくね"
     },
     {
       "description": {
@@ -927,7 +1103,11 @@
         "fear",
         "surprise"
       ],
+      "has_text": true,
       "id": "223445644",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "嵐の予感に身構えるハムスター"
       },
@@ -947,7 +1127,8 @@
         "台風",
         "予感",
         "緊迫"
-      ]
+      ],
+      "text_ja": "あらしの予感"
     },
     {
       "description": {
@@ -956,9 +1137,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "223445645",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "雨の日に家でくつろぐハムスター"
@@ -979,7 +1166,8 @@
         "雨",
         "読書",
         "おうち時間"
-      ]
+      ],
+      "text_ja": "家から出ません"
     },
     {
       "description": {
@@ -989,7 +1177,11 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "223445646",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "てるてる坊主を作って祈るハムスター"
       },
@@ -1009,7 +1201,8 @@
         "晴れ祈願",
         "天気",
         "明日"
-      ]
+      ],
+      "text_ja": "明日天気になぁれ"
     },
     {
       "description": {
@@ -1018,9 +1211,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "223445647",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "靴飛ばしで天気占いをするハムスター"
@@ -1041,7 +1239,8 @@
         "明日",
         "天気",
         "楽しい"
-      ]
+      ],
+      "text_ja": "明日の天気はどうだろうなー"
     },
     {
       "description": {
@@ -1050,9 +1249,14 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "223445648",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "雨乞いの儀式をするハムスター"
@@ -1073,7 +1277,8 @@
         "雨",
         "お願い",
         "儀式"
-      ]
+      ],
+      "text_ja": "あめよふれ"
     },
     {
       "description": {
@@ -1083,7 +1288,12 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "223445649",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "恵みの雨に感謝するハムスター"
       },
@@ -1103,7 +1313,8 @@
         "恵みの雨",
         "感謝",
         "光"
-      ]
+      ],
+      "text_ja": "めぐみのあめ"
     },
     {
       "description": {
@@ -1113,7 +1324,12 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "223445650",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "湿気で毛が膨らむハムスター"
       },
@@ -1133,7 +1349,8 @@
         "梅雨",
         "くせ毛",
         "膨らむ"
-      ]
+      ],
+      "text_ja": "ぼわっ"
     },
     {
       "description": {
@@ -1143,7 +1360,12 @@
         "surprise",
         "joy"
       ],
+      "has_text": true,
       "id": "223445651",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "傘で宙に浮かぶハムスター"
       },
@@ -1157,13 +1379,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハムスター",
         "傘",
         "風",
         "ふわふわ",
         "浮く"
-      ]
+      ],
+      "text_ja": "ふわふわ"
     },
     {
       "description": {
@@ -1173,7 +1399,11 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "223445652",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "低気圧でだるそうに抱きつくハムスター"
       },
@@ -1193,7 +1423,8 @@
         "気圧",
         "だるい",
         "体調不良"
-      ]
+      ],
+      "text_ja": "ぜんぶ気圧のせい"
     },
     {
       "description": {
@@ -1203,7 +1434,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "223445653",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "相合傘で寄り添う2匹のハムスター"
       },
@@ -1217,13 +1453,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハムスター",
         "相合傘",
         "傘",
         "仲良し",
         "ハート"
-      ]
+      ],
+      "text_ja": "あいあい"
     }
   ],
   "license": "CC0-1.0",

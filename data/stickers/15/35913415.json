@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "partner"
+    ],
+    "dialect": "関西弁",
+    "summary": {
+      "ja": "動物キャラクターを中心に、お祝い・返答・慰め・気遣いなどのやり取りに使える丁寧な表現（関西弁）のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,10 +19,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "884069121",
       "intent": [
         "thanks",
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "おつかれさまです"
@@ -32,7 +47,8 @@
         "おつかれさま",
         "労い",
         "ゆるい"
-      ]
+      ],
+      "text_ja": "おつかれさまです"
     },
     {
       "description": {
@@ -42,9 +58,13 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "884069122",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "おやすみなさい"
@@ -65,7 +85,8 @@
         "おやすみなさい",
         "枕",
         "ナイトキャップ"
-      ]
+      ],
+      "text_ja": "おやすみなさい"
     },
     {
       "description": {
@@ -74,9 +95,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "884069123",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "オハヨー"
@@ -97,7 +123,8 @@
         "おはよう",
         "太陽",
         "朝"
-      ]
+      ],
+      "text_ja": "オハヨー"
     },
     {
       "description": {
@@ -107,9 +134,13 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "884069124",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "いま起きた"
@@ -130,7 +161,8 @@
         "起床",
         "寝起き",
         "茶色"
-      ]
+      ],
+      "text_ja": "いま起きた"
     },
     {
       "description": {
@@ -140,10 +172,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "884069125",
       "intent": [
         "answer",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "はい!!!!"
@@ -164,7 +200,8 @@
         "はい",
         "返事",
         "白い犬"
-      ]
+      ],
+      "text_ja": "はい!!!!"
     },
     {
       "description": {
@@ -174,7 +211,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "884069126",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "LOVE&KISS"
       },
@@ -188,13 +230,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "吹き出し",
         "LOVE",
         "ピンク",
         "キスマーク"
-      ]
+      ],
+      "text_ja": "LOVE&KISS"
     },
     {
       "description": {
@@ -204,9 +250,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "884069127",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "すてきやね"
@@ -221,13 +271,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "犬",
         "吹き出し",
         "すてき",
         "関西弁",
         "称賛"
-      ]
+      ],
+      "text_ja": "すてきやね"
     },
     {
       "description": {
@@ -237,10 +291,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "884069128",
       "intent": [
         "celebrate",
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "えらい!!!!"
@@ -261,7 +319,8 @@
         "えらい",
         "褒める",
         "ギザギザ"
-      ]
+      ],
+      "text_ja": "えらい!!!!"
     },
     {
       "description": {
@@ -270,7 +329,11 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "884069129",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "コラー!!!!"
       },
@@ -290,7 +353,8 @@
         "怒り",
         "コラー",
         "叱る"
-      ]
+      ],
+      "text_ja": "コラー!!!!"
     },
     {
       "description": {
@@ -299,9 +363,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "884069130",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "移動しています"
@@ -322,7 +390,8 @@
         "移動",
         "走る",
         "連絡"
-      ]
+      ],
+      "text_ja": "移動しています"
     },
     {
       "description": {
@@ -332,6 +401,9 @@
         "calm"
       ],
       "id": "884069131",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "待機中ですニョ"
       },
@@ -345,6 +417,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "吹き出し",
@@ -360,9 +435,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "884069132",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ホナ…"
@@ -377,13 +456,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "犬",
         "吹き出し",
         "ほな",
         "またね",
         "関西弁"
-      ]
+      ],
+      "text_ja": "ホナ…"
     },
     {
       "description": {
@@ -392,7 +475,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "884069133",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "犬も泣いてるよ"
       },
@@ -412,7 +499,8 @@
         "泣く",
         "悲しい",
         "グレー"
-      ]
+      ],
+      "text_ja": "犬も泣いてるよ"
     },
     {
       "description": {
@@ -422,6 +510,9 @@
         "joy"
       ],
       "id": "884069134",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "犬も喜んでいます"
       },
@@ -451,7 +542,11 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "884069135",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "キャ(照)"
       },
@@ -465,13 +560,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "吹き出し",
         "照れ",
         "赤面",
         "キャ"
-      ]
+      ],
+      "text_ja": "キャ(照)"
     },
     {
       "description": {
@@ -480,10 +579,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "884069136",
       "intent": [
         "question",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "通話可？"
@@ -504,7 +607,8 @@
         "通話",
         "電話",
         "確認"
-      ]
+      ],
+      "text_ja": "通話可？"
     },
     {
       "description": {
@@ -513,9 +617,13 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "884069137",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "現在我多忙"
@@ -536,7 +644,8 @@
         "多忙",
         "忙しい",
         "顔出し"
-      ]
+      ],
+      "text_ja": "現在我多忙"
     },
     {
       "description": {
@@ -548,6 +657,9 @@
       "id": "884069138",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ありがとうございます"
@@ -562,6 +674,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "吹き出し",
@@ -580,6 +695,9 @@
       "id": "884069139",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ごめんなさい"
@@ -610,10 +728,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "884069140",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "よろしくお願いします"
@@ -628,13 +750,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "吹き出し",
         "よろしく",
         "垂れ耳",
         "挨拶"
-      ]
+      ],
+      "text_ja": "よろしくお願いします"
     },
     {
       "description": {
@@ -643,9 +769,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "884069141",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "気にすな"
@@ -666,7 +796,8 @@
         "気にすな",
         "慰め",
         "フォロー"
-      ]
+      ],
+      "text_ja": "気にすな"
     },
     {
       "description": {
@@ -675,7 +806,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "884069142",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "お金あるよ"
       },
@@ -695,7 +831,8 @@
         "お金",
         "札束",
         "金持ち"
-      ]
+      ],
+      "text_ja": "金"
     },
     {
       "description": {
@@ -705,10 +842,14 @@
         "calm",
         "sadness"
       ],
+      "has_text": true,
       "id": "884069143",
       "intent": [
         "no",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ない"
@@ -723,13 +864,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "犬",
         "吹き出し",
         "ない",
         "黒犬",
         "否定"
-      ]
+      ],
+      "text_ja": "ない"
     },
     {
       "description": {
@@ -738,9 +883,13 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "884069144",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "？？？"
@@ -761,7 +910,8 @@
         "はてな",
         "疑問",
         "不思議"
-      ]
+      ],
+      "text_ja": "？"
     },
     {
       "description": {
@@ -771,7 +921,11 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "884069145",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "元気なし"
       },
@@ -791,7 +945,8 @@
         "元気なし",
         "ぐったり",
         "伏せ"
-      ]
+      ],
+      "text_ja": "元気なし"
     },
     {
       "description": {
@@ -801,9 +956,13 @@
         "sadness",
         "love"
       ],
+      "has_text": true,
       "id": "884069146",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "お大事に"
@@ -824,7 +983,8 @@
         "お大事に",
         "涙",
         "見舞い"
-      ]
+      ],
+      "text_ja": "お大事に"
     },
     {
       "description": {
@@ -833,9 +993,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "884069147",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "帰ります"
@@ -856,7 +1020,8 @@
         "帰ります",
         "柴犬風",
         "帰宅"
-      ]
+      ],
+      "text_ja": "帰ります"
     },
     {
       "description": {
@@ -866,9 +1031,13 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "884069148",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "遅くなります"
@@ -883,13 +1052,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "吹き出し",
         "遅れます",
         "連絡",
         "こげ茶"
-      ]
+      ],
+      "text_ja": "遅くなります"
     },
     {
       "description": {
@@ -899,9 +1072,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "884069149",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ウオオがんばれ!!"
@@ -922,7 +1099,8 @@
         "がんばれ",
         "応援",
         "気合"
-      ]
+      ],
+      "text_ja": "ウオオ がんばれ!!"
     },
     {
       "description": {
@@ -932,9 +1110,14 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "884069150",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "どでかいHUG"
@@ -955,7 +1138,8 @@
         "ハグ",
         "HUG",
         "ハート"
-      ]
+      ],
+      "text_ja": "どでかいHUG"
     },
     {
       "description": {
@@ -964,7 +1148,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "884069151",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "うんちです"
       },
@@ -978,13 +1166,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "犬",
         "吹き出し",
         "うんち",
         "ネタ",
         "シュール"
-      ]
+      ],
+      "text_ja": "うんちです"
     },
     {
       "description": {
@@ -994,7 +1186,11 @@
         "excitement",
         "surprise"
       ],
+      "has_text": true,
       "id": "884069152",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "【速報】"
       },
@@ -1014,7 +1210,8 @@
         "速報",
         "ニュース",
         "報告"
-      ]
+      ],
+      "text_ja": "【速報】"
     },
     {
       "description": {
@@ -1023,7 +1220,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "884069153",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "【悲報】"
       },
@@ -1043,7 +1244,8 @@
         "悲報",
         "ショック",
         "白犬"
-      ]
+      ],
+      "text_ja": "【悲報】"
     },
     {
       "description": {
@@ -1053,7 +1255,11 @@
         "fear",
         "surprise"
       ],
+      "has_text": true,
       "id": "884069154",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "【緊急】"
       },
@@ -1073,7 +1279,8 @@
         "緊急",
         "急ぎ",
         "連絡"
-      ]
+      ],
+      "text_ja": "【緊急】"
     },
     {
       "description": {
@@ -1082,9 +1289,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "884069155",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "かしこオブザイヤー"
@@ -1105,7 +1317,8 @@
         "メガネ",
         "かしこ",
         "称賛"
-      ]
+      ],
+      "text_ja": "かしこオブザイヤー"
     },
     {
       "description": {
@@ -1114,7 +1327,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "884069156",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "アホオブザイヤー"
       },
@@ -1128,13 +1345,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "犬",
         "吹き出し",
         "王冠",
         "マント",
         "ツッコミ"
-      ]
+      ],
+      "text_ja": "アホオブザイヤー"
     },
     {
       "description": {
@@ -1143,7 +1364,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "884069157",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "HAPPY LIFE"
       },
@@ -1163,7 +1390,8 @@
         "レインボー",
         "音符",
         "ハッピー"
-      ]
+      ],
+      "text_ja": "HAPPY LIFE"
     },
     {
       "description": {
@@ -1173,9 +1401,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "884069158",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "HAPPY BIRTHDAY"
@@ -1196,7 +1429,8 @@
         "誕生日",
         "ケーキ",
         "クラッカー"
-      ]
+      ],
+      "text_ja": "HAPPY BIRTHDAY"
     },
     {
       "description": {
@@ -1205,10 +1439,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "884069159",
       "intent": [
         "celebrate",
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "MERRY CHRISTMAS"
@@ -1229,7 +1467,8 @@
         "クリスマス",
         "靴下",
         "ツリー"
-      ]
+      ],
+      "text_ja": "MERRY CHRISTMAS"
     },
     {
       "description": {
@@ -1238,10 +1477,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "884069160",
       "intent": [
         "greeting",
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "あけましておめでとう"
@@ -1262,7 +1506,8 @@
         "あけおめ",
         "正月",
         "鏡餅"
-      ]
+      ],
+      "text_ja": "あけましておめでとう"
     }
   ],
   "license": "CC0-1.0",

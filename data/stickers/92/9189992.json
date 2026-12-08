@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "family",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、返答・質問・別れ・おやすみなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +21,10 @@
       "id": "236164054",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "赤い傘を持って傘持って！と呼びかけるニンニク"
@@ -40,6 +55,10 @@
         "calm"
       ],
       "id": "236164055",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "薄緑の傘を掲げ傘いるよ！と知らせるニンニク"
       },
@@ -73,6 +92,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "茶色の傘を持ち傘あるよと伝えるニンニク"
       },
@@ -105,6 +128,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "黄色い傘を広げて傘いる？と尋ねるニンニク"
       },
@@ -133,9 +160,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "236164058",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "水色の傘を持ち傘持った？と確認するニンニク"
@@ -156,7 +188,8 @@
         "葉っぱ",
         "傘持った",
         "確認"
-      ]
+      ],
+      "text_ja": "傘持った？"
     },
     {
       "description": {
@@ -168,6 +201,10 @@
       "id": "236164059",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "紫と緑の傘で傘持って行くよと伝えるニンニク"
@@ -201,6 +238,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "青と黄色の傘で雨ふってる？と聞くニンニク"
       },
@@ -230,6 +271,10 @@
         "calm"
       ],
       "id": "236164061",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "オレンジ色の傘を持ち雨ふるかもと伝えるニンニク"
       },
@@ -258,9 +303,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "236164062",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "紫とオレンジの傘を持ち傘必要だよと伝えるニンニク"
@@ -281,7 +331,8 @@
         "葉っぱ",
         "傘必要だよ",
         "雨"
-      ]
+      ],
+      "text_ja": "傘必要だよ"
     },
     {
       "description": {
@@ -291,9 +342,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "236164063",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "青い傘をさして傘借りたと報告するニンニク"
@@ -314,7 +370,8 @@
         "葉っぱ",
         "傘借りた",
         "報告"
-      ]
+      ],
+      "text_ja": "傘借りた"
     },
     {
       "description": {
@@ -324,9 +381,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "236164064",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "青い傘を差し出し傘一本あるよと知らせるニンニク"
@@ -347,7 +409,8 @@
         "葉っぱ",
         "傘一本あるよ",
         "親切"
-      ]
+      ],
+      "text_ja": "傘一本あるよ"
     },
     {
       "description": {
@@ -357,9 +420,14 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "236164065",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "赤い傘を掲げてどこ？と居場所を尋ねるニンニク"
@@ -380,7 +448,8 @@
         "葉っぱ",
         "どこ",
         "質問"
-      ]
+      ],
+      "text_ja": "どこ？"
     },
     {
       "description": {
@@ -390,9 +459,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "236164066",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "緑の傘を持ちありがとう！と感謝するニンニク"
@@ -413,7 +487,8 @@
         "葉っぱ",
         "ありがとう",
         "感謝"
-      ]
+      ],
+      "text_ja": "ありがとう！"
     },
     {
       "description": {
@@ -423,7 +498,12 @@
         "surprise",
         "fear"
       ],
+      "has_text": true,
       "id": "236164067",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "激しい横殴りの雨の中で雨強いと踏ん張るニンニク"
       },
@@ -443,7 +523,8 @@
         "葉っぱ",
         "雨強い",
         "大雨"
-      ]
+      ],
+      "text_ja": "雨強い"
     },
     {
       "description": {
@@ -456,6 +537,10 @@
       "id": "236164068",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "青紫の傘を持ってまってるよ！と伝えるニンニク"
@@ -486,7 +571,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "236164069",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "えんじ色の傘を持ちやった〜と喜ぶニンニク"
       },
@@ -506,7 +596,8 @@
         "葉っぱ",
         "やったー",
         "嬉しい"
-      ]
+      ],
+      "text_ja": "やった〜"
     },
     {
       "description": {
@@ -515,9 +606,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "236164070",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "オレンジ色の傘を持ち雨やんだ？と聞くニンニク"
@@ -538,7 +634,8 @@
         "葉っぱ",
         "雨やんだ",
         "質問"
-      ]
+      ],
+      "text_ja": "雨やんだ？"
     },
     {
       "description": {
@@ -551,6 +648,10 @@
       "id": "236164071",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "薄緑の傘を持ち雨やんだよと知らせるニンニク"
@@ -580,7 +681,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "236164072",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "赤い傘を持ち喜の漢字で喜びを表すニンニク"
       },
@@ -600,7 +706,8 @@
         "葉っぱ",
         "喜",
         "嬉しい"
-      ]
+      ],
+      "text_ja": "喜"
     },
     {
       "description": {
@@ -609,7 +716,12 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "236164073",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "ピンクの小さな傘を持ち傘小と添えたニンニク"
       },
@@ -623,13 +735,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ニンニク",
         "傘",
         "葉っぱ",
         "傘小",
         "折りたたみ傘"
-      ]
+      ],
+      "text_ja": "傘小"
     },
     {
       "description": {
@@ -639,9 +755,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "236164074",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "黄色い傘を持って帰るよ！と帰宅を告げるニンニク"
@@ -662,7 +783,8 @@
         "葉っぱ",
         "帰るよ",
         "帰宅"
-      ]
+      ],
+      "text_ja": "帰るよ！"
     },
     {
       "description": {
@@ -672,9 +794,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "236164075",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "肌色の傘を持ちお先に！と挨拶するニンニク"
@@ -695,7 +822,8 @@
         "葉っぱ",
         "お先に",
         "挨拶"
-      ]
+      ],
+      "text_ja": "お先に！"
     },
     {
       "description": {
@@ -708,6 +836,10 @@
       "id": "236164076",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "紫と緑の傘を持ち着いたよと報告するニンニク"
@@ -738,7 +870,11 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "236164077",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "オレンジ色の菅笠をかぶり笠あるよと伝えるニンニク"
       },
@@ -758,7 +894,8 @@
         "葉っぱ",
         "笠あるよ",
         "ユニーク"
-      ]
+      ],
+      "text_ja": "笠あるよ"
     },
     {
       "description": {
@@ -768,9 +905,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "236164078",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "青と黄色の傘を持ち気をつけてと気遣うニンニク"
@@ -791,7 +933,8 @@
         "葉っぱ",
         "気をつけて",
         "気遣い"
-      ]
+      ],
+      "text_ja": "気をつけて"
     },
     {
       "description": {
@@ -801,9 +944,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "236164079",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "オレンジの傘を持って行きます！と向かうニンニク"
@@ -824,7 +972,8 @@
         "葉っぱ",
         "行きます",
         "出発"
-      ]
+      ],
+      "text_ja": "行きます！"
     },
     {
       "description": {
@@ -834,9 +983,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "236164080",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "紫とオレンジの傘で持ってるよと答えるニンニク"
@@ -857,7 +1011,8 @@
         "葉っぱ",
         "持ってるよ",
         "返答"
-      ]
+      ],
+      "text_ja": "持ってるよ"
     },
     {
       "description": {
@@ -867,10 +1022,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "236164081",
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "青い傘を持ちいってきます！と出かけるニンニク"
@@ -891,7 +1051,8 @@
         "葉っぱ",
         "いってきます",
         "外出"
-      ]
+      ],
+      "text_ja": "いってきます！"
     },
     {
       "description": {
@@ -904,6 +1065,10 @@
       "id": "236164082",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "青い傘を掲げておかえり！と迎えるニンニク"
@@ -933,7 +1098,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "236164083",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "真っ赤な傘を持ちうれしいなと喜ぶニンニク"
       },
@@ -953,7 +1123,8 @@
         "葉っぱ",
         "うれしいな",
         "喜び"
-      ]
+      ],
+      "text_ja": "うれしいな"
     },
     {
       "description": {
@@ -962,9 +1133,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "236164084",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "カーキ色の傘を持ちどう？と様子を伺うニンニク"
@@ -985,7 +1161,8 @@
         "葉っぱ",
         "どう",
         "質問"
-      ]
+      ],
+      "text_ja": "どう？"
     },
     {
       "description": {
@@ -995,9 +1172,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "236164085",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "黄色い傘を持ちそうだね！と同意するニンニク"
@@ -1018,7 +1200,8 @@
         "葉っぱ",
         "そうだね",
         "同意"
-      ]
+      ],
+      "text_ja": "そうだね！"
     },
     {
       "description": {
@@ -1027,9 +1210,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "236164086",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "青紫の傘を持ち雨やんでから行くと伝えるニンニク"
@@ -1050,7 +1238,8 @@
         "葉っぱ",
         "雨やんでから行く",
         "連絡"
-      ]
+      ],
+      "text_ja": "雨やんでから行く"
     },
     {
       "description": {
@@ -1060,9 +1249,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "236164087",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "赤茶の傘を持ちおめでとう！と祝うニンニク"
@@ -1083,7 +1277,8 @@
         "葉っぱ",
         "おめでとう",
         "お祝い"
-      ]
+      ],
+      "text_ja": "おめでとう！"
     },
     {
       "description": {
@@ -1092,9 +1287,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "236164088",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "薄緑の傘を持ち雨宿り中と伝えるニンニク"
@@ -1115,7 +1315,8 @@
         "葉っぱ",
         "雨宿り中",
         "連絡"
-      ]
+      ],
+      "text_ja": "雨宿り中"
     },
     {
       "description": {
@@ -1128,6 +1329,10 @@
       "id": "236164089",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "紫とオレンジの傘で小雨になったよと伝えるニンニク"
@@ -1158,10 +1363,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "236164090",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "青と黄色の傘を持ちよろしく！と挨拶するニンニク"
@@ -1182,7 +1392,8 @@
         "葉っぱ",
         "よろしく",
         "挨拶"
-      ]
+      ],
+      "text_ja": "よろしく！"
     },
     {
       "description": {
@@ -1191,9 +1402,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "236164091",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "ピンクの傘を持ち晴れるかな？と空を想うニンニク"
@@ -1208,13 +1424,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ニンニク",
         "傘",
         "葉っぱ",
         "晴れるかな",
         "天気"
-      ]
+      ],
+      "text_ja": "晴れるかな？"
     },
     {
       "description": {
@@ -1224,10 +1444,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "236164092",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "黄色と赤の傘を持ち了解です！と答えるニンニク"
@@ -1248,7 +1473,8 @@
         "葉っぱ",
         "了解です",
         "承諾"
-      ]
+      ],
+      "text_ja": "了解です！"
     },
     {
       "description": {
@@ -1258,9 +1484,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "236164093",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "青い傘を持ちまたね！と見送るニンニク"
@@ -1281,7 +1512,8 @@
         "葉っぱ",
         "またね",
         "別れ"
-      ]
+      ],
+      "text_ja": "またね！"
     }
   ],
   "license": "CC0-1.0",

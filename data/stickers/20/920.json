@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、あいさつ・同意・応援などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +21,9 @@
       "id": "14199",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "元気に手を振る"
@@ -41,6 +55,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "笑顔であいさつ"
       },
@@ -68,6 +85,10 @@
         "excitement"
       ],
       "id": "14201",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "音符と跳び上がる"
       },
@@ -95,6 +116,10 @@
         "joy"
       ],
       "id": "14202",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "目を輝かせて笑う"
       },
@@ -125,6 +150,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "感謝を伝える"
       },
@@ -152,6 +180,9 @@
         "confusion"
       ],
       "id": "14204",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "困って汗をかく"
       },
@@ -179,6 +210,9 @@
         "calm"
       ],
       "id": "14205",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "髪を整える"
       },
@@ -206,6 +240,9 @@
         "calm"
       ],
       "id": "14206",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "きりっと振り向く"
       },
@@ -233,6 +270,9 @@
         "joy"
       ],
       "id": "14207",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "二人で笑う"
       },
@@ -263,6 +303,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "親指を立てる"
       },
@@ -292,6 +335,9 @@
       "id": "14209",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "OKサイン"
@@ -324,6 +370,9 @@
         "no",
         "refuse"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "NOと拒む"
       },
@@ -350,9 +399,13 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "14211",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "朝のあいさつ"
@@ -371,7 +424,8 @@
         "人物",
         "おはよう",
         "朝"
-      ]
+      ],
+      "text_ja": "おはよう"
     },
     {
       "description": {
@@ -381,6 +435,9 @@
         "tired"
       ],
       "id": "14212",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "眠って休む"
       },
@@ -408,6 +465,9 @@
         "calm"
       ],
       "id": "14213",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "静かにたたずむ"
       },
@@ -435,6 +495,10 @@
         "sadness"
       ],
       "id": "14214",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "大泣きする"
       },
@@ -448,6 +512,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "人物",
         "涙",
@@ -462,6 +529,9 @@
         "surprise"
       ],
       "id": "14215",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "驚いて振り返る"
       },
@@ -489,6 +559,9 @@
         "tired"
       ],
       "id": "14216",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "汗をかいて困る"
       },
@@ -516,6 +589,10 @@
         "joy"
       ],
       "id": "14217",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "喜んでガッツポーズ"
       },
@@ -543,6 +620,9 @@
         "surprise"
       ],
       "id": "14218",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "驚いて身を引く"
       },
@@ -570,6 +650,9 @@
         "joy"
       ],
       "id": "14219",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "両手を上げて喜ぶ"
       },
@@ -597,6 +680,10 @@
         "love"
       ],
       "id": "14220",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "小動物を抱く"
       },
@@ -624,6 +711,9 @@
         "joy"
       ],
       "id": "14221",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぬいぐるみが踊る"
       },
@@ -651,6 +741,9 @@
         "calm"
       ],
       "id": "14222",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "敬礼する"
       },
@@ -677,9 +770,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "14223",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "応援する"
@@ -698,7 +795,8 @@
         "人物",
         "応援",
         "頑張れ"
-      ]
+      ],
+      "text_ja": "がんばれ"
     },
     {
       "description": {
@@ -708,6 +806,10 @@
         "joy"
       ],
       "id": "14224",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "食事を味わう"
       },
@@ -735,6 +837,9 @@
         "fear"
       ],
       "id": "14225",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "焦って汗をかく"
       },
@@ -762,6 +867,10 @@
         "love"
       ],
       "id": "14226",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ハートに囲まれて歌う"
       },
@@ -789,6 +898,9 @@
         "excitement"
       ],
       "id": "14227",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "勢いよく走る"
       },
@@ -816,6 +928,9 @@
         "surprise"
       ],
       "id": "14228",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ひっくり返って倒れる"
       },
@@ -843,6 +958,9 @@
         "confusion"
       ],
       "id": "14229",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "あきらめて両手を広げる"
       },
@@ -870,6 +988,9 @@
         "joy"
       ],
       "id": "14230",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "口元を隠して笑う"
       },
@@ -897,6 +1018,9 @@
         "anger"
       ],
       "id": "14231",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "怒って拳を握る"
       },
@@ -924,6 +1048,9 @@
         "confusion"
       ],
       "id": "14232",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "考え込む"
       },
@@ -951,6 +1078,9 @@
         "calm"
       ],
       "id": "14233",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "スマートに決める"
       },
@@ -978,6 +1108,9 @@
         "anger"
       ],
       "id": "14234",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "言い返す"
       },
@@ -1005,6 +1138,9 @@
         "surprise"
       ],
       "id": "14235",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "吹き飛ばされる"
       },
@@ -1032,6 +1168,9 @@
         "surprise"
       ],
       "id": "14236",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "爆発する"
       },
@@ -1059,6 +1198,9 @@
         "joy"
       ],
       "id": "14237",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "華やかに踊る"
       },
@@ -1086,6 +1228,9 @@
         "surprise"
       ],
       "id": "14238",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "二人で驚く"
       },

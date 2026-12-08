@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "family"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、応援・返答・お祝いなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,10 +19,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "933220489",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "バトンを渡しながらよろしくと伝える陸上選手"
@@ -32,7 +48,8 @@
         "バトン",
         "よろしく",
         "挨拶"
-      ]
+      ],
+      "text_ja": "よろしく"
     },
     {
       "description": {
@@ -47,6 +64,9 @@
         "farewell",
         "thanks"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "肩を組んでおつかれと労い合う3人の選手"
       },
@@ -60,6 +80,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "陸上",
         "お疲れ様",
@@ -76,9 +99,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "933220491",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "腕組みをしておはようございますと立つ選手"
@@ -99,7 +126,8 @@
         "挨拶",
         "腕組み",
         "朝"
-      ]
+      ],
+      "text_ja": "おはようございます"
     },
     {
       "description": {
@@ -126,6 +154,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "陸上",
         "表彰台",
@@ -141,6 +172,7 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "933220493",
       "intent": [
         "answer"
@@ -164,7 +196,8 @@
         "今から行く",
         "出発",
         "合流"
-      ]
+      ],
+      "text_ja": "今から行く"
     },
     {
       "description": {
@@ -207,6 +240,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "933220495",
       "intent": [
         "greeting"
@@ -224,13 +258,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "陸上",
         "ただいま",
         "帰宅",
         "ゴール",
         "勢い"
-      ]
+      ],
+      "text_ja": "ただいま"
     },
     {
       "description": {
@@ -239,6 +277,7 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "933220496",
       "intent": [
         "answer"
@@ -262,7 +301,8 @@
         "返信遅れ",
         "走る",
         "連絡"
-      ]
+      ],
+      "text_ja": "自己ベ更新中なのであとで返信します"
     },
     {
       "description": {
@@ -272,9 +312,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "933220497",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "並んで走りながらあそびに行こうよと誘う選手たち"
@@ -295,7 +339,8 @@
         "誘い",
         "仲間",
         "ランニング"
-      ]
+      ],
+      "text_ja": "あそびに行こうよ"
     },
     {
       "description": {
@@ -305,9 +350,13 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "933220498",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "背面跳びでふとんへ行きますと就寝を伝える選手"
@@ -328,7 +377,8 @@
         "背面跳び",
         "布団",
         "就寝"
-      ]
+      ],
+      "text_ja": "ふとんへ行きます"
     },
     {
       "description": {
@@ -338,9 +388,13 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "933220499",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "大きく跳躍しながらま？と聞き返す選手"
@@ -361,7 +415,8 @@
         "まじ",
         "驚き",
         "質問"
-      ]
+      ],
+      "text_ja": "ま？"
     },
     {
       "description": {
@@ -370,6 +425,7 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "933220500",
       "name": {
         "ja": "振り返って！？と驚くゼッケン姿の選手"
@@ -390,7 +446,8 @@
         "振り返る",
         "ゼッケン",
         "衝撃"
-      ]
+      ],
+      "text_ja": "!?"
     },
     {
       "description": {
@@ -404,6 +461,10 @@
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "頬杖をついて寝そべりYESと応える選手"
@@ -471,6 +532,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "メガホンでがんば!!と声援を送る仲間たち"
       },
@@ -504,6 +568,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "手でハートを作りありがとうと感謝する人物"
       },
@@ -517,6 +585,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ありがとう",
         "感謝",
@@ -533,6 +604,7 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "933220505",
       "intent": [
         "farewell"
@@ -556,7 +628,8 @@
         "シューズ",
         "帰宅",
         "部活終わり"
-      ]
+      ],
+      "text_ja": "帰ります"
     },
     {
       "description": {
@@ -566,7 +639,11 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "933220506",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "頬を赤らめて憧れます!!とうっとりする人物"
       },
@@ -580,13 +657,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "憧れ",
         "照れ",
         "キラキラ",
         "尊敬",
         "嬉しい"
-      ]
+      ],
+      "text_ja": "憧れます!!"
     },
     {
       "description": {
@@ -626,7 +708,11 @@
         "excitement",
         "anger"
       ],
+      "has_text": true,
       "id": "933220508",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "砲丸を全力投擲してくらえ！と叫ぶ選手"
       },
@@ -646,7 +732,8 @@
         "投擲",
         "くらえ",
         "全力"
-      ]
+      ],
+      "text_ja": "くらえ！"
     },
     {
       "description": {
@@ -656,7 +743,11 @@
         "fear",
         "tired"
       ],
+      "has_text": true,
       "id": "933220509",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ハードルを跳び越えて現実から逃走中な選手"
       },
@@ -676,7 +767,8 @@
         "現実逃避",
         "逃走中",
         "ネタ"
-      ]
+      ],
+      "text_ja": "現実から逃走中"
     },
     {
       "description": {
@@ -686,9 +778,13 @@
         "calm",
         "sadness"
       ],
+      "has_text": true,
       "id": "933220510",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "円盤を投げながらお大事にと気遣う選手"
@@ -709,7 +805,8 @@
         "お大事に",
         "気遣い",
         "労わり"
-      ]
+      ],
+      "text_ja": "お大事に"
     },
     {
       "description": {
@@ -722,6 +819,10 @@
       "id": "933220511",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "拳を突き上げてよっしゃあ！と喜ぶ2人組"
@@ -785,9 +886,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "933220513",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "深く土下座して申し訳ないと謝る人物"
@@ -802,13 +907,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "申し訳ない",
         "謝罪",
         "土下座",
         "お詫び",
         "反省"
-      ]
+      ],
+      "text_ja": "申し訳ない"
     },
     {
       "description": {
@@ -819,6 +928,9 @@
         "joy"
       ],
       "id": "933220514",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートのハンマーを回し愛をプレゼントする選手"
       },
@@ -847,9 +959,13 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "933220515",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "ポールを抱えて一棒入魂と助走する選手"
@@ -864,13 +980,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "陸上",
         "棒高跳び",
         "一棒入魂",
         "気合",
         "助走"
-      ]
+      ],
+      "text_ja": "一棒入魂"
     },
     {
       "description": {
@@ -880,6 +1000,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "933220516",
       "name": {
         "ja": "しなるポールでぴょ〜んと跳び上がる選手"
@@ -900,7 +1021,8 @@
         "ぴょーん",
         "ジャンプ",
         "身軽"
-      ]
+      ],
+      "text_ja": "ぴょ〜ん"
     },
     {
       "description": {
@@ -914,6 +1036,9 @@
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "振り返ってピースし任せとけってと言う選手"
@@ -944,6 +1069,9 @@
         "joy"
       ],
       "id": "933220518",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "賞状を眺めてうふふふと嬉しそうな選手"
       },
@@ -957,6 +1085,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "陸上",
         "賞状",
@@ -1004,6 +1135,9 @@
         "fear"
       ],
       "id": "933220520",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "両手で顔を覆い自信ないですと落ち込む人物"
       },
@@ -1032,7 +1166,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "933220521",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "腕で目元を拭って泣く人物"
       },
@@ -1052,7 +1190,8 @@
         "悔しい",
         "悲しい",
         "号泣"
-      ]
+      ],
+      "text_ja": "泣"
     },
     {
       "description": {
@@ -1061,10 +1200,14 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "933220522",
       "intent": [
         "request",
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "スクワットしながら筋トレしようぜと誘う選手"
@@ -1085,7 +1228,8 @@
         "スクワット",
         "トレーニング",
         "誘い"
-      ]
+      ],
+      "text_ja": "筋トレしようぜ"
     },
     {
       "description": {
@@ -1157,6 +1301,7 @@
       "emotion": [
         "fear"
       ],
+      "has_text": true,
       "id": "933220525",
       "name": {
         "ja": "体育座りでフライング恐怖症と怯える選手"
@@ -1177,7 +1322,8 @@
         "恐怖症",
         "緊張",
         "スタート"
-      ]
+      ],
+      "text_ja": "フライング恐怖症"
     },
     {
       "description": {
@@ -1190,6 +1336,11 @@
       "id": "933220526",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "季節の飾りを抱えておめでとうと祝う人物"
@@ -1220,7 +1371,11 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "933220527",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "重力で顔が上向きに引きつる人物"
       },
@@ -1234,13 +1389,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ネタ",
         "重力",
         "変顔",
         "面白い",
         "シュール"
-      ]
+      ],
+      "text_ja": "重力でこうなる"
     },
     {
       "description": {
@@ -1251,6 +1410,9 @@
         "sadness"
       ],
       "id": "933220528",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "重力で顔が下に垂れ下がる人物"
       },
@@ -1264,6 +1426,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ネタ",
         "重力",

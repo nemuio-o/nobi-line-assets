@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、お願い・あいさつ・質問などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -7,9 +18,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "26010",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "二人であいさつ"
@@ -28,7 +43,8 @@
         "あいさつ",
         "二人",
         "文字"
-      ]
+      ],
+      "text_ja": "Hello"
     },
     {
       "description": {
@@ -40,6 +56,9 @@
       "id": "26011",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "笑顔でオーケー"
@@ -73,6 +92,9 @@
         "no",
         "refuse"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "小さな仲間がノー"
       },
@@ -100,9 +122,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "26013",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "みんなでありがとう"
@@ -121,7 +147,8 @@
         "感謝",
         "複数人",
         "文字"
-      ]
+      ],
+      "text_ja": "Thank you!"
     },
     {
       "description": {
@@ -132,6 +159,10 @@
         "joy"
       ],
       "id": "26014",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ハートに囲まれて"
       },
@@ -145,6 +176,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハート",
         "笑顔",
@@ -160,6 +194,9 @@
         "joy"
       ],
       "id": "26015",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "腕を振り上げて喜ぶ"
       },
@@ -188,6 +225,9 @@
         "joy"
       ],
       "id": "26016",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "胸を開いて見せる"
       },
@@ -218,6 +258,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "首をかしげて考える"
       },
@@ -246,6 +289,9 @@
         "joy"
       ],
       "id": "26018",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "後ろから抱きしめる"
       },
@@ -276,6 +322,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "手を振って微笑む"
       },
@@ -304,6 +353,9 @@
         "excitement"
       ],
       "id": "26020",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "手を取り合って踊る"
       },
@@ -332,6 +384,10 @@
         "joy"
       ],
       "id": "26021",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "物陰からそっと顔を出す"
       },
@@ -361,6 +417,9 @@
       "id": "26022",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "親指を立てて応援"
@@ -393,6 +452,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "みんなで乾杯"
       },
@@ -420,6 +482,9 @@
         "calm"
       ],
       "id": "26024",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "振り向いて立つ"
       },
@@ -448,6 +513,9 @@
         "confusion"
       ],
       "id": "26025",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "椅子で頭を抱える"
       },
@@ -475,6 +543,9 @@
         "anger"
       ],
       "id": "26026",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "怒りで身を縮める"
       },
@@ -506,6 +577,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "手を伸ばして助けを求める"
       },
@@ -534,6 +608,9 @@
         "tired"
       ],
       "id": "26028",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "床に伏して落ち込む"
       },
@@ -564,6 +641,9 @@
       "id": "26029",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "両手を握って祈る"
@@ -619,6 +699,9 @@
         "surprise"
       ],
       "id": "26031",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "びっくりして振り返る"
       },
@@ -646,6 +729,9 @@
         "anger"
       ],
       "id": "26032",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "口を開けて怒る"
       },
@@ -677,6 +763,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "腕を組んで考える"
       },
@@ -705,6 +795,9 @@
         "joy"
       ],
       "id": "26034",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "両腕で力を見せる"
       },
@@ -760,6 +853,10 @@
         "calm"
       ],
       "id": "26036",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "花を見つめて微笑む"
       },
@@ -788,6 +885,9 @@
         "excitement"
       ],
       "id": "26037",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "食器が大混乱"
       },
@@ -815,6 +915,9 @@
         "anger"
       ],
       "id": "26038",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "腕を組んでにらむ"
       },
@@ -846,6 +949,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "抱きしめて慰める"
       },
@@ -874,6 +980,9 @@
         "joy"
       ],
       "id": "26040",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートを浮かべる器"
       },
@@ -887,6 +996,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハート",
         "器",
@@ -902,6 +1014,9 @@
         "joy"
       ],
       "id": "26041",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "器を一気に飲む"
       },
@@ -929,6 +1044,9 @@
         "excitement"
       ],
       "id": "26042",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "馬で駆け抜ける"
       },
@@ -984,6 +1102,10 @@
         "excitement"
       ],
       "id": "26044",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "食卓で夢中になる"
       },
@@ -1011,6 +1133,9 @@
         "surprise"
       ],
       "id": "26045",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "手を胸に驚く"
       },
@@ -1069,6 +1194,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "手を差し出して招く"
       },
@@ -1097,6 +1225,9 @@
         "excitement"
       ],
       "id": "26048",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ドレスを広げて踊る"
       },
@@ -1124,6 +1255,9 @@
         "love"
       ],
       "id": "26049",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "寄り添って口づけ"
       },

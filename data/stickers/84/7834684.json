@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、断り・返答・別れ・おやすみなどのやり取りに使えるユーモア・ノリの良い表現のスタンプセット（全40種）。"
+    },
+    "tone": "playful"
+  },
   "items": [
     {
       "description": {
@@ -24,6 +35,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "やあ",
         "挨拶",
@@ -40,6 +54,9 @@
         "excitement"
       ],
       "id": "192298391",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "「ぺいっ」と空中で何かを投げ捨てる茶髪キャラ"
       },
@@ -53,6 +70,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ぺいっ",
         "投げる",
@@ -70,6 +90,9 @@
         "disgust"
       ],
       "id": "192298392",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "口から虹を吐き出して「ぐぇっ」となる茶髪キャラ"
       },
@@ -99,6 +122,7 @@
         "anger",
         "surprise"
       ],
+      "has_text": true,
       "id": "192298393",
       "intent": [
         "request"
@@ -116,13 +140,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "待てい",
         "引き止め",
         "シリアス",
         "待機",
         "ツッコミ"
-      ]
+      ],
+      "text_ja": "待てい"
     },
     {
       "description": {
@@ -132,6 +160,7 @@
         "surprise",
         "sadness"
       ],
+      "has_text": true,
       "id": "192298394",
       "name": {
         "ja": "魂が抜けたように「うそん」と固まるキャラ"
@@ -152,7 +181,8 @@
         "ショック",
         "真っ白",
         "嘘"
-      ]
+      ],
+      "text_ja": "うそん"
     },
     {
       "description": {
@@ -162,9 +192,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "192298395",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ベッドで寝たまま「今行く！」と言い切る茶髪キャラ"
@@ -185,7 +219,8 @@
         "寝坊",
         "ネタ",
         "待ち合わせ"
-      ]
+      ],
+      "text_ja": "今行く！"
     },
     {
       "description": {
@@ -228,6 +263,7 @@
         "surprise",
         "anger"
       ],
+      "has_text": true,
       "id": "192298397",
       "intent": [
         "question"
@@ -251,7 +287,8 @@
         "衝撃",
         "目",
         "リアクション"
-      ]
+      ],
+      "text_ja": "なんだと"
     },
     {
       "description": {
@@ -275,6 +312,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "あら",
         "反応",
@@ -292,6 +332,9 @@
         "sadness"
       ],
       "id": "192298399",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "布団を噛みしめて「がまって」と堪える茶髪キャラ"
       },
@@ -430,6 +473,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "お前だよ",
         "怒り",
@@ -464,6 +510,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ないない",
         "それはない",
@@ -527,6 +576,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "筋肉",
         "マッチョ",
@@ -576,6 +628,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "目覚まし時計を弾き飛ばして「おはようっ」と飛び起きるキャラ"
       },
@@ -610,6 +665,9 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "布団を豪快にめくって「おやすみっ」と飛び込むキャラ"
       },
@@ -640,6 +698,10 @@
         "sadness"
       ],
       "id": "192298410",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "ヤシの木の無人島で「迷った」と体育座りするキャラ"
       },
@@ -673,6 +735,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "雷雨の無人島で「むかえに来て」と震える白黒のキャラ"
       },
@@ -686,6 +752,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "迎えに来て",
         "助け",
@@ -716,6 +785,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "無言",
         "シュール",
@@ -745,6 +817,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "驚き",
         "ドンッ",
@@ -765,6 +840,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "頭が爆発して「おめでとう」の文字が飛び出すお祝いスタンプ"
       },
@@ -778,6 +856,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "おめでとう",
         "お祝い",
@@ -795,6 +876,9 @@
         "confusion"
       ],
       "id": "192298415",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "飛んできた頭を「スカコーン」と外して避けるキャラ"
       },
@@ -808,6 +892,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "スカコーン",
         "空振り",
@@ -838,6 +925,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "キノコ",
         "驚き",
@@ -964,6 +1054,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "minimal"
+      ],
       "tags": [
         "へぇ",
         "相槌",
@@ -1014,6 +1108,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "緑の球体にこもって「バリアー」を張る茶髪キャラ"
       },
@@ -1060,6 +1157,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "バリア",
         "煽り",
@@ -1140,6 +1240,9 @@
         "confusion"
       ],
       "id": "192298426",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "頭の上部が「パカッ」と蓋のように開く茶髪キャラ"
       },
@@ -1153,6 +1256,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "パカッ",
         "頭",
@@ -1247,6 +1353,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "帰れ",
         "呆れ",

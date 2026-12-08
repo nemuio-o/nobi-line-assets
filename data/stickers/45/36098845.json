@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、質問・お願い・同意などのやり取りに使えるユーモア・ノリの良い表現のスタンプセット（全40種）。"
+    },
+    "tone": "playful"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +21,11 @@
       "id": "888159905",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "food"
       ],
       "name": {
         "ja": "ちょっと何言ってるかわからない"
@@ -24,6 +40,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "パンダ",
         "サングラス",
@@ -44,6 +63,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "永遠の愛って信じる？"
       },
@@ -57,6 +80,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "牛",
         "サングラス",
@@ -77,6 +103,10 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "オッケコッコー"
@@ -141,6 +171,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "全然いいよ で、どう挽回する？"
       },
@@ -154,6 +188,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "白猫",
         "サングラス",
@@ -204,6 +241,10 @@
         "calm"
       ],
       "id": "888159911",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "これ…晒すよ？"
       },
@@ -217,6 +258,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ペンギン",
         "サングラス",
@@ -233,7 +277,11 @@
         "disgust",
         "anger"
       ],
+      "has_text": true,
       "id": "888159912",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "それ…私のセリフなんだけど"
       },
@@ -247,13 +295,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "クマ",
         "サングラス",
         "セリフ",
         "ツッコミ",
         "真顔"
-      ]
+      ],
+      "text_ja": "それ…"
     },
     {
       "description": {
@@ -266,6 +318,9 @@
       "id": "888159913",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "これ誰かと間違えて送ってない？"
@@ -280,6 +335,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ヤギ",
         "サングラス",
@@ -299,6 +357,9 @@
       "id": "888159914",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "お、優しいな誰かに返信頼んだ？"
@@ -359,7 +420,11 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "888159916",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "惚れてまうやろー"
       },
@@ -379,7 +444,8 @@
         "惚れてまうやろ",
         "モウ",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "惚れてまうやろー"
     },
     {
       "description": {
@@ -392,6 +458,9 @@
       "id": "888159917",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "惚れた？"
@@ -406,6 +475,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ウサギ",
         "サングラス",
@@ -424,6 +496,9 @@
       "id": "888159918",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "もっと褒めてもいいですよ"
@@ -457,6 +532,9 @@
       "id": "888159919",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "もっとリスペクトしていいよ"
@@ -566,6 +644,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ゾウ",
         "サングラス",
@@ -596,6 +677,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "シマウマ",
         "サングラス",
@@ -662,6 +746,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ゴリラ",
         "サングラス",
@@ -695,6 +782,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "カバ",
         "サングラス",
@@ -711,6 +801,9 @@
         "anger"
       ],
       "id": "888159927",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "私を放置するとはいい度胸してるな"
       },
@@ -754,6 +847,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "イノシシ",
         "サングラス",
@@ -773,6 +869,9 @@
       "id": "888159929",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ねぇねぇ私に言うことない？"
@@ -805,6 +904,9 @@
       "id": "888159930",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "私を敵に回す気か？"
@@ -839,6 +941,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "後で話し合いましょう"
       },
@@ -852,6 +957,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "犬",
         "サングラス",
@@ -869,6 +977,9 @@
         "disgust"
       ],
       "id": "888159932",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "あなたのワラ人形完成しました"
       },
@@ -915,6 +1026,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "馬",
         "サングラス",
@@ -931,6 +1045,10 @@
         "calm"
       ],
       "id": "888159934",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "そういえば…寝言で誰かの名前言ってたよ"
       },
@@ -1009,6 +1127,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "フクロウ",
         "サングラス",
@@ -1029,6 +1150,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "で、結局私のことが好きって言いたいの？"
       },
@@ -1042,6 +1166,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ブタ",
         "サングラス",
@@ -1108,6 +1235,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "キリン",
         "サングラス",
@@ -1125,6 +1255,10 @@
         "anger"
       ],
       "id": "888159940",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "私がルールです"
       },
@@ -1158,6 +1292,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "AIとアナタどっちが役立つ？"
       },
@@ -1188,6 +1325,11 @@
         "calm"
       ],
       "id": "888159942",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "私のお金は私のお金アナタのお金は私のお金"
       },
@@ -1201,6 +1343,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "パンダ",
         "サングラス",
@@ -1220,6 +1365,9 @@
       "intent": [
         "comfort",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "いったんプライド捨てよう"
@@ -1254,6 +1402,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "もしかしてあなた下僕から大将軍になろうとしてる？"
       },
@@ -1267,6 +1418,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "ブタ",
         "サングラス",

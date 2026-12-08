@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、返答・別れ・おやすみ・同意などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,9 @@
       "id": "248569286",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "七輪の横で眠る茶トラ猫のおやすみ"
@@ -42,6 +56,9 @@
         "joy"
       ],
       "id": "248569287",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "素早く走り抜ける2匹の白猫"
       },
@@ -71,9 +88,13 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "248569288",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "寄り添ってくつろぐ猫たちの労い"
@@ -94,7 +115,8 @@
         "休憩",
         "労い",
         "リラックス"
-      ]
+      ],
+      "text_ja": "おつかれさまでした"
     },
     {
       "description": {
@@ -107,6 +129,9 @@
       "id": "248569289",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "3匹のハチワレ猫が顔を出して出迎え"
@@ -137,6 +162,9 @@
         "tired"
       ],
       "id": "248569290",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "電池残量わずかでぐったりする黒白猫"
       },
@@ -167,6 +195,10 @@
         "calm"
       ],
       "id": "248569291",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "緑の葉の中で鼻ちょうちんを出して眠る猫"
       },
@@ -200,6 +232,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ノートPCの後ろから営業終了を告げる猫たち"
       },
@@ -213,6 +249,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "猫",
         "パソコン",
@@ -232,6 +271,9 @@
       "id": "248569293",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "大の字で寝そべる黒白猫とシャム猫の休憩"
@@ -266,6 +308,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "3色のハテナを浮かべて聞き返す白猫"
       },
@@ -299,6 +344,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "手ぬぐいを巻いて忘れ物を確認する黒白猫"
       },
@@ -331,6 +379,11 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "ピンクの傘をさして雨を知らせる白猫"
       },
@@ -344,6 +397,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "白猫",
@@ -363,6 +419,9 @@
       "id": "248569297",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "2匹の白猫が朝の挨拶をするイラスト"
@@ -393,9 +452,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "248569298",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "カメラを構えて挨拶するハチワレ猫"
@@ -416,7 +479,8 @@
         "こんにちは",
         "カメラ",
         "挨拶"
-      ]
+      ],
+      "text_ja": "こんにちは"
     },
     {
       "description": {
@@ -426,10 +490,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "248569299",
       "intent": [
         "farewell",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "赤い風呂敷を背負って出かけるシャム猫"
@@ -450,7 +519,8 @@
         "おでかけ",
         "外出",
         "風呂敷"
-      ]
+      ],
+      "text_ja": "おでかけします"
     },
     {
       "description": {
@@ -463,6 +533,11 @@
       "id": "248569300",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "七輪で焼肉を焼きながら先に食べる猫"
@@ -497,6 +572,11 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "お釜とビールを前に白米を語る眼鏡猫"
       },
@@ -510,6 +590,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "白米",
@@ -530,6 +613,11 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "お玉と鍋とビールでカレーを知らせる猫"
       },
@@ -543,6 +631,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "猫",
         "カレー",
@@ -562,6 +653,9 @@
       "id": "248569303",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ハロウィン衣装でカボチャを頼む2匹の猫"
@@ -597,6 +691,11 @@
         "encourage",
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "緑の水玉傘の下で雨宿りする2匹の猫"
       },
@@ -630,6 +729,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ビールジョッキに囲まれて乾杯する猫"
       },
@@ -660,6 +763,11 @@
         "excitement"
       ],
       "id": "248569306",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "七輪で焼きながら空腹を訴える黒白猫"
       },
@@ -694,6 +802,10 @@
         "agree",
         "answer"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ビール片手に電話で納得する猫"
       },
@@ -726,6 +838,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "黒電話の前で折り返しを伝える茶トラ猫"
       },
@@ -755,7 +870,12 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "248569309",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "うつ伏せで週半ばに嘆くハチワレ猫"
       },
@@ -775,7 +895,8 @@
         "水曜日",
         "疲れ",
         "仕事"
-      ]
+      ],
+      "text_ja": "まだ水曜日か・・・"
     },
     {
       "description": {
@@ -785,10 +906,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "248569310",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "緑のアフロ姿でOKボードを掲げる白猫"
@@ -809,7 +934,8 @@
         "OK",
         "アフロ",
         "了解"
-      ]
+      ],
+      "text_ja": "OK!"
     },
     {
       "description": {
@@ -818,10 +944,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "248569311",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "2匹の白猫でGOODを伝えるイラスト"
@@ -842,7 +972,8 @@
         "GOOD",
         "いいね",
         "高評価"
-      ]
+      ],
+      "text_ja": "GOOD!"
     },
     {
       "description": {
@@ -855,6 +986,9 @@
       "id": "248569312",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "枝豆のクッションで眠る茶トラ猫"
@@ -889,6 +1023,11 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "煙に巻かれて去る忍者風の黒白猫"
       },
@@ -918,9 +1057,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "248569314",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "巨大なビールジョッキを抱える茶トラ猫"
@@ -941,7 +1085,8 @@
         "ビール",
         "おつかれさまでした",
         "労い"
-      ]
+      ],
+      "text_ja": "おつかれさまでした"
     },
     {
       "description": {
@@ -954,6 +1099,9 @@
       "id": "248569315",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "カボチャの被り物で驚く猫"
@@ -988,6 +1136,11 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "雷雲の上でビールを持つ2匹の猫"
       },
@@ -1018,6 +1171,9 @@
         "disgust"
       ],
       "id": "248569317",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "道化師の帽子で疑わしげに睨む猫"
       },
@@ -1051,6 +1207,11 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "煙と紅葉に包まれて帰宅を告げる猫"
       },
@@ -1080,9 +1241,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "248569319",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "魚と七輪の前で準備するシャム猫"
@@ -1097,6 +1262,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "猫",
         "シャム猫",
@@ -1104,7 +1272,8 @@
         "七輪",
         "サンマ",
         "敬語"
-      ]
+      ],
+      "text_ja": "少々お待ちください"
     },
     {
       "description": {
@@ -1117,6 +1286,10 @@
       "id": "248569320",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ほうきに跨って飛ぶカボチャ帽の黒猫"
@@ -1153,6 +1326,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "オクラから顔を出して了解する3匹の白猫"
       },
@@ -1166,6 +1343,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "猫",
         "白猫",
@@ -1184,6 +1364,9 @@
       "id": "248569322",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ウクレレを弾きながら首を傾げる2匹のシャム猫"
@@ -1218,6 +1401,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ブランコに座って待ちわびるハチワレ猫"
       },
@@ -1246,9 +1433,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "248569324",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "鳴り響く黒電話の周りで返信不要を伝える"
@@ -1269,7 +1460,8 @@
         "返信不要",
         "気遣い",
         "連絡"
-      ]
+      ],
+      "text_ja": "返信不要"
     },
     {
       "description": {
@@ -1280,6 +1472,10 @@
         "joy"
       ],
       "id": "248569325",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "七輪でサンマを焼きながら欲しがる黒白猫"
       },

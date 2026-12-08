@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、同意・慰め・気遣い・あいさつなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +19,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "249833014",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "3匹の猫が乗った「ありがとう」の吹き出しスタンプ"
@@ -25,13 +41,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "猫",
         "吹き出し",
         "ありがとう",
         "感謝",
         "3匹"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -41,10 +61,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "249833015",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "白猫が顔を覗かせる「了解です」の吹き出しスタンプ"
@@ -59,13 +83,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "猫",
         "白猫",
         "吹き出し",
         "了解です",
         "承諾"
-      ]
+      ],
+      "text_ja": "了解です"
     },
     {
       "description": {
@@ -75,10 +103,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "249833016",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "三毛猫が頭を下げる「よろしくおねがいします」の吹き出しスタンプ"
@@ -93,13 +125,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "猫",
         "三毛猫",
         "吹き出し",
         "よろしくお願いします",
         "挨拶"
-      ]
+      ],
+      "text_ja": "よろしくおねがいします"
     },
     {
       "description": {
@@ -109,10 +145,15 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "249833017",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "黒猫と魚の「おつかれさま」の吹き出しスタンプ"
@@ -133,7 +174,8 @@
         "吹き出し",
         "お疲れさま",
         "労い"
-      ]
+      ],
+      "text_ja": "おつかれさま"
     },
     {
       "description": {
@@ -142,10 +184,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "249833018",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "3匹の猫と星の「いいね」の吹き出しスタンプ"
@@ -166,7 +213,8 @@
         "いいね",
         "称賛",
         "3匹"
-      ]
+      ],
+      "text_ja": "いいね"
     },
     {
       "description": {
@@ -176,10 +224,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "249833019",
       "intent": [
         "answer",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "三毛猫が元気よく顔を出す「はーい」の吹き出しスタンプ"
@@ -200,7 +252,8 @@
         "吹き出し",
         "はーい",
         "返事"
-      ]
+      ],
+      "text_ja": "はーい"
     },
     {
       "description": {
@@ -210,9 +263,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "249833020",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "白猫と朝日の「おはよう」の吹き出しスタンプ"
@@ -233,7 +290,8 @@
         "吹き出し",
         "おはよう",
         "朝"
-      ]
+      ],
+      "text_ja": "おはよう"
     },
     {
       "description": {
@@ -243,10 +301,15 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "249833021",
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "黒猫と三日月の「おやすみ」の吹き出しスタンプ"
@@ -267,7 +330,8 @@
         "吹き出し",
         "おやすみ",
         "夜"
-      ]
+      ],
+      "text_ja": "おやすみ"
     },
     {
       "description": {
@@ -277,9 +341,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "249833022",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "3匹の猫と小花の「おだいじに」の吹き出しスタンプ"
@@ -300,7 +369,8 @@
         "お大事に",
         "気遣い",
         "3匹"
-      ]
+      ],
+      "text_ja": "おだいじに"
     },
     {
       "description": {
@@ -309,10 +379,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "249833023",
       "intent": [
         "question",
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "黒猫がそっと見守る「どうした？」の吹き出しスタンプ"
@@ -333,7 +407,8 @@
         "吹き出し",
         "どうした",
         "質問"
-      ]
+      ],
+      "text_ja": "どうした？"
     },
     {
       "description": {
@@ -343,10 +418,14 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "249833024",
       "intent": [
         "question",
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "汗をかいた三毛猫の「大丈夫？」の吹き出しスタンプ"
@@ -367,7 +446,8 @@
         "吹き出し",
         "大丈夫",
         "心配"
-      ]
+      ],
+      "text_ja": "大丈夫？"
     },
     {
       "description": {
@@ -376,9 +456,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "249833025",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "涙を飛ばす白猫の「すみません」の吹き出しスタンプ"
@@ -399,7 +483,8 @@
         "吹き出し",
         "すみません",
         "謝罪"
-      ]
+      ],
+      "text_ja": "すみません"
     },
     {
       "description": {
@@ -409,7 +494,11 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "249833026",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "3匹の猫が見つめる「じーー」の吹き出しスタンプ"
       },
@@ -423,13 +512,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "吹き出し",
         "じー",
         "見つめる",
         "3匹"
-      ]
+      ],
+      "text_ja": "じーー"
     },
     {
       "description": {
@@ -439,9 +532,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "249833027",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "白猫がクラッカーを鳴らす「おめでとう」の吹き出しスタンプ"
@@ -456,13 +553,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "猫",
         "白猫",
         "吹き出し",
         "おめでとう",
         "お祝い"
-      ]
+      ],
+      "text_ja": "おめでとう"
     },
     {
       "description": {
@@ -472,7 +573,12 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "249833028",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "キラキラ輝く黒猫の「どやぁ…」の吹き出しスタンプ"
       },
@@ -486,13 +592,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "猫",
         "黒猫",
         "吹き出し",
         "どやぁ",
         "ドヤ顔"
-      ]
+      ],
+      "text_ja": "どやぁ…"
     },
     {
       "description": {
@@ -502,7 +612,12 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "249833029",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "音符を浮かべる三毛猫の「たのしみ」の吹き出しスタンプ"
       },
@@ -522,7 +637,8 @@
         "吹き出し",
         "たのしみ",
         "ワクワク"
-      ]
+      ],
+      "text_ja": "たのしみ"
     },
     {
       "description": {
@@ -532,9 +648,14 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "249833030",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "3匹の猫が頼む「これ買ってきて」の吹き出しスタンプ"
@@ -555,7 +676,8 @@
         "買ってきて",
         "おねだり",
         "3匹"
-      ]
+      ],
+      "text_ja": "これ買ってきて"
     },
     {
       "description": {
@@ -565,7 +687,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "249833031",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハートを浮かべて喜ぶ白猫の「わーい」の吹き出しスタンプ"
       },
@@ -579,13 +706,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "白猫",
         "吹き出し",
         "わーい",
         "喜び"
-      ]
+      ],
+      "text_ja": "わーい"
     },
     {
       "description": {
@@ -594,9 +725,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "249833032",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "時計の横で待つ三毛猫の「なんじにかえる？」の吹き出しスタンプ"
@@ -617,7 +753,8 @@
         "吹き出し",
         "何時に帰る",
         "質問"
-      ]
+      ],
+      "text_ja": "なんじにかえる？"
     },
     {
       "description": {
@@ -626,9 +763,13 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "249833033",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "しっぽを振る黒猫の「はよはよ」の吹き出しスタンプ"
@@ -649,7 +790,8 @@
         "吹き出し",
         "はよ",
         "催促"
-      ]
+      ],
+      "text_ja": "はよはよ"
     },
     {
       "description": {
@@ -658,9 +800,13 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "249833034",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "3匹の猫が尋ねる「どこー？」の吹き出しスタンプ"
@@ -681,7 +827,8 @@
         "どこ",
         "居場所",
         "質問"
-      ]
+      ],
+      "text_ja": "どこー？"
     },
     {
       "description": {
@@ -690,9 +837,13 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "249833035",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "黒猫がダッシュする「いまいきます」の吹き出しスタンプ"
@@ -713,7 +864,8 @@
         "吹き出し",
         "今行きます",
         "移動"
-      ]
+      ],
+      "text_ja": "いまいきます"
     },
     {
       "description": {
@@ -723,7 +875,11 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "249833036",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "白猫が顔を覗かせる「もうすぐつきます」の吹き出しスタンプ"
       },
@@ -743,7 +899,8 @@
         "吹き出し",
         "もうすぐ着きます",
         "連絡"
-      ]
+      ],
+      "text_ja": "もうすぐつきます"
     },
     {
       "description": {
@@ -753,6 +910,9 @@
         "joy"
       ],
       "id": "249833037",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "三毛猫が旗を振る「つきました」の吹き出しスタンプ"
       },
@@ -782,7 +942,11 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "249833038",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "3匹の猫が無言で並ぶ「・・・」の吹き出しスタンプ"
       },
@@ -802,7 +966,8 @@
         "無言",
         "沈黙",
         "3匹"
-      ]
+      ],
+      "text_ja": "・・・"
     },
     {
       "description": {
@@ -812,9 +977,13 @@
         "sadness",
         "disgust"
       ],
+      "has_text": true,
       "id": "249833039",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "しょんぼりした白猫の「えー…」の吹き出しスタンプ"
@@ -835,7 +1004,8 @@
         "吹き出し",
         "えー",
         "不満"
-      ]
+      ],
+      "text_ja": "えー…"
     },
     {
       "description": {
@@ -844,7 +1014,11 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "249833040",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "驚いた三毛猫の「！？」の吹き出しスタンプ"
       },
@@ -864,7 +1038,8 @@
         "吹き出し",
         "驚き",
         "びっくり"
-      ]
+      ],
+      "text_ja": "！？"
     },
     {
       "description": {
@@ -874,9 +1049,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "249833041",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "興奮した黒猫の「それな！」の吹き出しスタンプ"
@@ -897,7 +1076,8 @@
         "吹き出し",
         "それな",
         "共感"
-      ]
+      ],
+      "text_ja": "それな！"
     },
     {
       "description": {
@@ -907,7 +1087,12 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "249833042",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ほほえむ白猫型の空の吹き出しスタンプ"
       },
@@ -927,7 +1112,8 @@
         "吹き出し",
         "笑顔",
         "ゆるい"
-      ]
+      ],
+      "text_ja": "ω"
     },
     {
       "description": {
@@ -937,6 +1123,9 @@
         "joy"
       ],
       "id": "249833043",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "楽しそうに口を開ける三毛猫型の吹き出しスタンプ"
       },
@@ -966,6 +1155,9 @@
         "calm"
       ],
       "id": "249833044",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "黄色い目が光る黒猫型の吹き出しスタンプ"
       },
@@ -979,6 +1171,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "黒猫",
@@ -996,6 +1191,10 @@
         "excitement"
       ],
       "id": "249833045",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "星を散らして大笑いする白猫型の吹き出しスタンプ"
       },
@@ -1009,6 +1208,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "猫",
         "白猫",
@@ -1026,6 +1228,10 @@
         "joy"
       ],
       "id": "249833046",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハートを浮かべて微笑む三毛猫型の吹き出しスタンプ"
       },
@@ -1039,6 +1245,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "猫",
         "三毛猫",
@@ -1056,6 +1265,10 @@
         "joy"
       ],
       "id": "249833047",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "キラキラの瞳で見つめる白猫型の吹き出しスタンプ"
       },
@@ -1069,6 +1282,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "猫",
         "白猫",
@@ -1085,6 +1301,9 @@
         "sadness"
       ],
       "id": "249833048",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "一粒の涙をこぼす三毛猫型の吹き出しスタンプ"
       },
@@ -1115,6 +1334,9 @@
         "confusion"
       ],
       "id": "249833049",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "小さな点目の真顔な白猫型吹き出しスタンプ"
       },
@@ -1128,6 +1350,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "白猫",
@@ -1144,7 +1369,11 @@
         "love",
         "sadness"
       ],
+      "has_text": true,
       "id": "249833050",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "目をうるうるさせて口を尖らせる三毛猫型の吹き出しスタンプ"
       },
@@ -1164,7 +1393,8 @@
         "吹き出し",
         "うるうる",
         "お願い"
-      ]
+      ],
+      "text_ja": "ω"
     },
     {
       "description": {
@@ -1175,6 +1405,9 @@
         "calm"
       ],
       "id": "249833051",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "目を閉じてうとうとする白猫型の吹き出しスタンプ"
       },
@@ -1205,6 +1438,9 @@
         "confusion"
       ],
       "id": "249833052",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "片眉を上げて疑うように睨む三毛猫型の吹き出しスタンプ"
       },
@@ -1235,6 +1471,9 @@
         "excitement"
       ],
       "id": "249833053",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "歯を見せてニカッと笑う白猫型の吹き出しスタンプ"
       },

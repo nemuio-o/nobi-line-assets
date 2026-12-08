@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "family",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、質問・返答・お願いなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -7,10 +18,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "663372846",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "Oの文字になった黄色い丸猫のOK"
@@ -31,7 +46,8 @@
         "了解",
         "家族",
         "ゆるい"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -41,10 +57,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "663372847",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "目を大きく開けて了解する黄色い猫"
@@ -65,7 +85,8 @@
         "返事",
         "家族",
         "ゆるい"
-      ]
+      ],
+      "text_ja": "りょーかい"
     },
     {
       "description": {
@@ -75,9 +96,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "663372848",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "目を細めて助かると喜ぶ黄色い猫"
@@ -98,7 +123,8 @@
         "感謝",
         "ありがとう",
         "家族"
-      ]
+      ],
+      "text_ja": "たすかりゅー"
     },
     {
       "description": {
@@ -108,9 +134,14 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "663372849",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ハートを飛ばしてうるうる感謝する猫"
@@ -125,13 +156,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "猫",
         "ありがとう",
         "感謝",
         "ハート",
         "キラキラ"
-      ]
+      ],
+      "text_ja": "あいがと"
     },
     {
       "description": {
@@ -141,9 +176,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "663372850",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "片手を上げてゆるくお願いする猫"
@@ -164,7 +203,8 @@
         "頼む",
         "ゆるい",
         "家族"
-      ]
+      ],
+      "text_ja": "おねが〜い"
     },
     {
       "description": {
@@ -174,9 +214,13 @@
         "fear",
         "excitement"
       ],
+      "has_text": true,
       "id": "663372851",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "2匹重なって土下座で頼み込む猫"
@@ -197,7 +241,8 @@
         "必死",
         "土下座",
         "親子"
-      ]
+      ],
+      "text_ja": "お願いちます!!"
     },
     {
       "description": {
@@ -207,9 +252,13 @@
         "gratitude",
         "sadness"
       ],
+      "has_text": true,
       "id": "663372852",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "涙を浮かべて恩返しを誓う猫"
@@ -230,7 +279,8 @@
         "感謝",
         "涙",
         "感動"
-      ]
+      ],
+      "text_ja": "この恩…必ず返ちます!!"
     },
     {
       "description": {
@@ -239,7 +289,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "663372853",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "真顔で曖昧に約束する黄色い猫"
       },
@@ -253,13 +307,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "いつか",
         "たぶん",
         "とぼける",
         "シュール"
-      ]
+      ],
+      "text_ja": "いつか…たぶん きっと…おそらく"
     },
     {
       "description": {
@@ -269,9 +327,13 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "663372854",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "帰宅時間を尋ねる黄色い猫"
@@ -292,7 +354,8 @@
         "いつ帰る",
         "質問",
         "家族"
-      ]
+      ],
+      "text_ja": "いつ帰ってくりゅ？"
     },
     {
       "description": {
@@ -302,10 +365,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "663372855",
       "intent": [
         "farewell",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "勢いよく走り出して帰宅を伝える猫"
@@ -326,7 +393,8 @@
         "帰宅",
         "連絡",
         "家族"
-      ]
+      ],
+      "text_ja": "今から帰りゅ"
     },
     {
       "description": {
@@ -336,10 +404,14 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "663372856",
       "intent": [
         "apology",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "汗をかいて遅くなる連絡をする猫"
@@ -354,13 +426,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "猫",
         "遅くなる",
         "遅刻",
         "連絡",
         "家族"
-      ]
+      ],
+      "text_ja": "遅くなりゅよ"
     },
     {
       "description": {
@@ -369,10 +445,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "663372857",
       "intent": [
         "comfort",
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "先に寝るよう優しく伝える猫"
@@ -393,7 +473,8 @@
         "気遣い",
         "夜",
         "家族"
-      ]
+      ],
+      "text_ja": "先に寝ててね"
     },
     {
       "description": {
@@ -402,9 +483,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "663372858",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "フライパンとフライ返しで食事を尋ねる猫"
@@ -425,7 +511,8 @@
         "料理",
         "質問",
         "家族"
-      ]
+      ],
+      "text_ja": "ご飯どうすりゅ？"
     },
     {
       "description": {
@@ -434,9 +521,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "663372859",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "茶碗を差し出して先に食べていいか尋ねる猫"
@@ -457,7 +549,8 @@
         "茶碗",
         "食事",
         "質問"
-      ]
+      ],
+      "text_ja": "先に食べてて良い？"
     },
     {
       "description": {
@@ -466,9 +559,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "663372860",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "フライパンを振って食べたい物を聞く猫"
@@ -489,7 +587,8 @@
         "料理",
         "フライパン",
         "家族"
-      ]
+      ],
+      "text_ja": "何食べりゅ？"
     },
     {
       "description": {
@@ -499,9 +598,14 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "663372861",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "布団を引きずって眠そうに尋ねる猫"
@@ -516,13 +620,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "まだ寝ないの",
         "夜更かし",
         "睡眠",
         "毛布"
-      ]
+      ],
+      "text_ja": "まだ寝ないの？"
     },
     {
       "description": {
@@ -532,9 +640,14 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "663372862",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "丸いベッドに収まって先に寝る猫"
@@ -555,7 +668,8 @@
         "おやすみ",
         "睡眠",
         "ベッド"
-      ]
+      ],
+      "text_ja": "先に寝りゅよ"
     },
     {
       "description": {
@@ -565,9 +679,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "663372863",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "上を指さして買い物を頼む黄色い猫"
@@ -588,7 +706,8 @@
         "お使い",
         "お願い",
         "家族"
-      ]
+      ],
+      "text_ja": "こりぇ買って来て〜！"
     },
     {
       "description": {
@@ -598,9 +717,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "663372864",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "両手を広げて待機を頼む黄色い猫"
@@ -621,7 +744,8 @@
         "連絡",
         "移動",
         "家族"
-      ]
+      ],
+      "text_ja": "待っててね"
     },
     {
       "description": {
@@ -630,9 +754,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "663372865",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "緑の買い物かごを持って必要な物を聞く猫"
@@ -653,7 +781,8 @@
         "かご",
         "スーパー",
         "質問"
-      ]
+      ],
+      "text_ja": "何かいりゅ？"
     },
     {
       "description": {
@@ -663,9 +792,13 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "663372866",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "涙目で帰れないことを伝える黄色い猫"
@@ -686,7 +819,8 @@
         "残業",
         "連絡",
         "悲しい"
-      ]
+      ],
+      "text_ja": "まだ帰りぇない"
     },
     {
       "description": {
@@ -695,9 +829,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "663372867",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "嬉しそうに終了間近を伝える猫"
@@ -718,7 +856,8 @@
         "報告",
         "仕事終わり",
         "連絡"
-      ]
+      ],
+      "text_ja": "もうすぐ終わりゅよ"
     },
     {
       "description": {
@@ -728,9 +867,13 @@
         "tired",
         "disgust"
       ],
+      "has_text": true,
       "id": "663372868",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ジト目で意味深に問いかける黄色い猫"
@@ -751,7 +894,8 @@
         "残業",
         "ネタ",
         "ジト目"
-      ]
+      ],
+      "text_ja": "終わると思うじゃん？"
     },
     {
       "description": {
@@ -761,7 +905,11 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "663372869",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "開き直って終わらないと笑う黄色い猫"
       },
@@ -775,13 +923,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "終わらない",
         "残業",
         "開き直り",
         "シュール"
-      ]
+      ],
+      "text_ja": "終わりゃないんだなこりぇが"
     },
     {
       "description": {
@@ -791,10 +943,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "663372870",
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "片手を上げて終了後の連絡を約束する猫"
@@ -815,7 +971,8 @@
         "連絡",
         "約束",
         "家族"
-      ]
+      ],
+      "text_ja": "終わったら言うね"
     },
     {
       "description": {
@@ -824,9 +981,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "663372871",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "黒い受話器を持って連絡を求める猫"
@@ -847,7 +1008,8 @@
         "電話",
         "受話器",
         "お願い"
-      ]
+      ],
+      "text_ja": "連絡ちて"
     },
     {
       "description": {
@@ -857,9 +1019,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "663372872",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "受話器を手にまた連絡すると伝える猫"
@@ -880,7 +1046,8 @@
         "電話",
         "バイバイ",
         "連絡"
-      ]
+      ],
+      "text_ja": "また連絡すりゅね"
     },
     {
       "description": {
@@ -889,9 +1056,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "663372873",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "大きな目でじっと催促する黄色い猫"
@@ -912,7 +1083,8 @@
         "待つ",
         "催促",
         "じーっ"
-      ]
+      ],
+      "text_ja": "まだ？"
     },
     {
       "description": {
@@ -921,9 +1093,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "663372874",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "青い三輪車に乗って出かける黄色い猫"
@@ -944,7 +1121,8 @@
         "三輪車",
         "行ってきます",
         "外出"
-      ]
+      ],
+      "text_ja": "出かけてくりゅ"
     },
     {
       "description": {
@@ -954,9 +1132,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "663372875",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ショッピングカートに乗って走る猫"
@@ -977,7 +1159,8 @@
         "カート",
         "スーパー",
         "連絡"
-      ]
+      ],
+      "text_ja": "お買い物中"
     },
     {
       "description": {
@@ -987,9 +1170,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "663372876",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "両手を振って迎えを頼む黄色い猫"
@@ -1010,7 +1197,8 @@
         "お迎え",
         "お願い",
         "家族"
-      ]
+      ],
+      "text_ja": "迎えに来て〜！"
     },
     {
       "description": {
@@ -1019,10 +1207,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "663372877",
       "intent": [
         "question",
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "赤い車の横で迎えを申し出る猫"
@@ -1043,7 +1236,8 @@
         "車",
         "お迎え",
         "家族"
-      ]
+      ],
+      "text_ja": "迎えに行く？"
     },
     {
       "description": {
@@ -1052,9 +1246,13 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "663372878",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "左右をキョロキョロ見回して探す猫"
@@ -1075,7 +1273,8 @@
         "待ち合わせ",
         "探す",
         "キョロキョロ"
-      ]
+      ],
+      "text_ja": "どこぉ？"
     },
     {
       "description": {
@@ -1085,9 +1284,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "663372879",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "赤いマントで空を飛んで向かう猫"
@@ -1108,7 +1312,8 @@
         "マント",
         "飛ぶ",
         "連絡"
-      ]
+      ],
+      "text_ja": "もうすぐ着くよ"
     },
     {
       "description": {
@@ -1117,9 +1322,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "663372880",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "赤いマントを翻して着地する到着の猫"
@@ -1140,7 +1349,8 @@
         "到着",
         "マント",
         "待ち合わせ"
-      ]
+      ],
+      "text_ja": "着いちゃァよ"
     },
     {
       "description": {
@@ -1150,9 +1360,13 @@
         "anger",
         "disgust"
       ],
+      "has_text": true,
       "id": "663372881",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "眉を吊り上げて呆れる黄色い猫"
@@ -1167,13 +1381,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "また",
         "呆れる",
         "ツッコミ",
         "不機嫌"
-      ]
+      ],
+      "text_ja": "またァ？"
     },
     {
       "description": {
@@ -1182,9 +1400,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "663372882",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "5つの時計に囲まれて予定を尋ねる猫"
@@ -1205,7 +1428,8 @@
         "時計",
         "予定確認",
         "質問"
-      ]
+      ],
+      "text_ja": "明日何時？"
     },
     {
       "description": {
@@ -1215,7 +1439,13 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "663372883",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "お腹を鳴らして空腹を訴える黄色い猫"
       },
@@ -1235,7 +1465,8 @@
         "空腹",
         "ご飯",
         "家族"
-      ]
+      ],
+      "text_ja": "お腹すいちゃ…"
     },
     {
       "description": {
@@ -1245,9 +1476,13 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "663372884",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ピンクの枕を抱えてモーニングコールを頼む猫"
@@ -1262,13 +1497,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "起こして",
         "枕",
         "お願い",
         "睡眠"
-      ]
+      ],
+      "text_ja": "明日起こちて"
     },
     {
       "description": {
@@ -1278,9 +1517,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "663372885",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "段ボール箱の到着を知らせる黄色い猫"
@@ -1301,7 +1544,8 @@
         "宅配",
         "段ボール",
         "報告"
-      ]
+      ],
+      "text_ja": "荷物来ちゃァよ"
     }
   ],
   "license": "CC0-1.0",

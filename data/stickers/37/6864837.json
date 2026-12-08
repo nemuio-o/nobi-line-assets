@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "friends"
+    ],
+    "dialect": "関西弁",
+    "summary": {
+      "ja": "動物キャラクターを中心に、返答・断り・別れ・おやすみなどのやり取りに使える親しみやすい日常表現（関西弁）のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,9 @@
       "id": "161089886",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "モーニン おはと挨拶する白うさぎ"
@@ -25,6 +39,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "うさぎ",
         "おはよう",
@@ -41,10 +58,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "161089887",
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "グッナイ おやっみと手を挙げる白うさぎ"
@@ -59,13 +80,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "うさぎ",
         "おやすみ",
         "夜",
         "挨拶",
         "英語"
-      ]
+      ],
+      "text_ja": "グッナイ"
     },
     {
       "description": {
@@ -78,6 +103,9 @@
       "id": "161089888",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "アロハ yeahとサングラスをかける白うさぎ"
@@ -108,9 +136,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "161089889",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "マハロと笑顔で感謝する白うさぎ"
@@ -131,7 +163,8 @@
         "ありがとう",
         "ハワイ",
         "感謝"
-      ]
+      ],
+      "text_ja": "マハロ"
     },
     {
       "description": {
@@ -144,6 +177,10 @@
       "id": "161089890",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "到着なうと花飾りをつけた白うさぎ"
@@ -158,6 +195,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "到着",
@@ -175,6 +215,9 @@
         "excitement"
       ],
       "id": "161089891",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "うかれてないし うひと照れ笑いする白うさぎ"
       },
@@ -188,6 +231,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "浮かれる",
@@ -205,6 +251,10 @@
         "excitement"
       ],
       "id": "161089892",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "海ドッボーンと海に飛び込む白うさぎ"
       },
@@ -234,9 +284,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "161089893",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "とかしてないしととぼける白うさぎ"
@@ -251,13 +305,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "うさぎ",
         "とぼける",
         "否定",
         "ネタ",
         "ツッコミ"
-      ]
+      ],
+      "text_ja": "とかしてないし"
     },
     {
       "description": {
@@ -270,6 +328,10 @@
       "id": "161089894",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ビーチなう Hahaとサングラス姿の白うさぎ"
@@ -300,7 +362,11 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "161089895",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おひるね スコーとよだれを垂らす白うさぎ"
       },
@@ -320,7 +386,8 @@
         "睡眠",
         "リラックス",
         "だらだら"
-      ]
+      ],
+      "text_ja": "おひるね"
     },
     {
       "description": {
@@ -330,9 +397,14 @@
         "surprise",
         "tired"
       ],
+      "has_text": true,
       "id": "161089896",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "日焼なう あちゃーと真っ赤に焼けたうさぎ"
@@ -353,7 +425,8 @@
         "夏",
         "海",
         "ハワイ"
-      ]
+      ],
+      "text_ja": "日焼なう"
     },
     {
       "description": {
@@ -363,9 +436,13 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "161089897",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "なんてしてないしとしらばっくれる白うさぎ"
@@ -386,7 +463,8 @@
         "とぼける",
         "ネタ",
         "会話"
-      ]
+      ],
+      "text_ja": "なんてしてないし"
     },
     {
       "description": {
@@ -396,7 +474,12 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "161089898",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "スイスイと海を泳ぐ日焼けうさぎ"
       },
@@ -416,7 +499,8 @@
         "泳ぐ",
         "夏",
         "ハワイ"
-      ]
+      ],
+      "text_ja": "スイスイ"
     },
     {
       "description": {
@@ -427,6 +511,10 @@
         "joy"
       ],
       "id": "161089899",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "アクティビティ Go!と浮き輪に乗る白うさぎ"
       },
@@ -457,6 +545,11 @@
         "calm"
       ],
       "id": "161089900",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "しゅこーしゅこーとシュノーケリングする白うさぎ"
       },
@@ -490,6 +583,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "そんなんしてないしと慌てて否定する白うさぎ"
       },
@@ -503,6 +599,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "うさぎ",
         "否定",
@@ -523,6 +622,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "飯なう げふと頬を膨らませる白うさぎ"
       },
@@ -536,6 +639,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "ご飯",
@@ -553,6 +659,9 @@
         "love"
       ],
       "id": "161089903",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "うまぁと美味しさに悶絶する白うさぎ"
       },
@@ -583,6 +692,9 @@
         "disgust"
       ],
       "id": "161089904",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "あきたと無気力な顔の白うさぎ"
       },
@@ -616,6 +728,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "和食が一番やしと主張する白うさぎ"
       },
@@ -629,6 +744,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "うさぎ",
         "和食",
@@ -648,6 +766,9 @@
       "id": "161089906",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "あそんでくると意気込む白うさぎ"
@@ -678,9 +799,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "161089907",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "はしってくるとホノルル鉢巻を巻く白うさぎ"
@@ -701,7 +826,8 @@
         "ホノルル",
         "ハワイ",
         "走る"
-      ]
+      ],
+      "text_ja": "ホノルル"
     },
     {
       "description": {
@@ -714,6 +840,9 @@
       "id": "161089908",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "アウトレットなうとドル記号の白うさぎ"
@@ -748,6 +877,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "なんもかってないし ドキと冷や汗をかく白うさぎ"
       },
@@ -781,6 +913,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "いま昼と時計の横で笑う白うさぎ"
       },
@@ -812,6 +948,10 @@
       "id": "161089911",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "夕方なうと5時の時計を示す白うさぎ"
@@ -846,6 +986,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "深夜でんがなと眠そうな白うさぎ"
       },
@@ -859,6 +1002,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "うさぎ",
         "深夜",
@@ -878,6 +1024,10 @@
       "id": "161089913",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "時差とかあるしと苛立つ白うさぎ"
@@ -912,6 +1062,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "仕事なうと帽子をかぶる白うさぎ"
       },
@@ -945,6 +1098,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "しごとおわた yes!と喜ぶ白うさぎ"
       },
@@ -973,7 +1129,11 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "161089916",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "つかれたと大の字で倒れる白うさぎ"
       },
@@ -993,7 +1153,8 @@
         "疲労",
         "ぐったり",
         "脱力"
-      ]
+      ],
+      "text_ja": "つかれた"
     },
     {
       "description": {
@@ -1004,6 +1165,9 @@
         "sadness"
       ],
       "id": "161089917",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "帰りタイ ぜーはーと息切れする白うさぎ"
       },
@@ -1037,6 +1201,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "もうやだと顔を覆って落ち込む白うさぎ"
       },
@@ -1067,6 +1234,10 @@
         "disgust"
       ],
       "id": "161089919",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "暑いしと大量の汗をかく白うさぎ"
       },
@@ -1100,6 +1271,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ジェットラグですわと目が虚ろな白うさぎ"
       },
@@ -1129,7 +1304,11 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "161089921",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "きっいしと仰向けに倒れる白うさぎ"
       },
@@ -1149,7 +1328,8 @@
         "しんどい",
         "疲れ",
         "限界"
-      ]
+      ],
+      "text_ja": "きっいし"
     },
     {
       "description": {
@@ -1159,6 +1339,9 @@
         "sadness"
       ],
       "id": "161089922",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぐすんと涙を一粒流す白うさぎ"
       },
@@ -1188,7 +1371,11 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "161089923",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "あしたも仕事やしと真顔になる白うさぎ"
       },
@@ -1202,13 +1389,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "うさぎ",
         "仕事",
         "憂鬱",
         "現実逃避",
         "日常"
-      ]
+      ],
+      "text_ja": "あしたも仕事やし"
     },
     {
       "description": {
@@ -1221,6 +1412,9 @@
       "id": "161089924",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ちょっと行ってくると顔を出す白うさぎ"
@@ -1252,6 +1446,10 @@
         "joy"
       ],
       "id": "161089925",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "っしゃーと花飾りをつけて駆け出す白うさぎ"
       },
@@ -1265,6 +1463,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "気合",

@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、お祝い・お願い・応援などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +21,9 @@
       "id": "7263",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "人差し指で指さす"
@@ -42,6 +56,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ハートと腕を広げる"
       },
@@ -69,7 +87,11 @@
         "love",
         "sadness"
       ],
+      "has_text": true,
       "id": "7265",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "恋愛してぇ"
       },
@@ -87,7 +109,8 @@
         "髪",
         "片手",
         "吹き出し"
-      ]
+      ],
+      "text_ja": "あ〜恋愛してぇ"
     },
     {
       "description": {
@@ -97,6 +120,9 @@
         "calm"
       ],
       "id": "7266",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "街灯のそばに立つ"
       },
@@ -124,7 +150,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "7267",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "恋だね"
       },
@@ -142,7 +173,8 @@
         "花",
         "恋",
         "吹き出し"
-      ]
+      ],
+      "text_ja": "恋だね"
     },
     {
       "description": {
@@ -153,6 +185,9 @@
         "sadness"
       ],
       "id": "7268",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "横たわって頭を抱える"
       },
@@ -181,6 +216,9 @@
         "confusion"
       ],
       "id": "7269",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "壁の向こうからのぞく"
       },
@@ -209,6 +247,10 @@
         "confusion"
       ],
       "id": "7270",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "背中にハートを隠す"
       },
@@ -237,6 +279,9 @@
         "tired"
       ],
       "id": "7271",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "うつ伏せで沈む"
       },
@@ -268,6 +313,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "大きなハートを差し出す"
       },
@@ -281,6 +330,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハート",
         "腕を伸ばす",
@@ -298,6 +350,9 @@
       "id": "7273",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "両手でピース"
@@ -327,6 +382,10 @@
         "love"
       ],
       "id": "7274",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "贈り物を背に立つ"
       },
@@ -355,6 +414,10 @@
         "confusion"
       ],
       "id": "7275",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "双眼鏡をのぞく"
       },
@@ -382,6 +445,9 @@
         "calm"
       ],
       "id": "7276",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "無表情で立つ"
       },
@@ -395,6 +461,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "正面",
         "無表情",
@@ -410,6 +479,10 @@
         "excitement"
       ],
       "id": "7277",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "贈り物を開ける"
       },
@@ -437,6 +510,9 @@
         "joy"
       ],
       "id": "7278",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "赤面してカップを持つ"
       },
@@ -465,6 +541,10 @@
         "joy"
       ],
       "id": "7279",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "花束で顔を隠す"
       },
@@ -478,6 +558,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "花束",
         "両手",
@@ -493,6 +576,10 @@
         "joy"
       ],
       "id": "7280",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "花束を掲げる"
       },
@@ -506,6 +593,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "花束",
         "顔",
@@ -520,9 +610,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "7281",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "まだいける"
@@ -541,7 +635,8 @@
         "両腕",
         "踏ん張る",
         "文字"
-      ]
+      ],
+      "text_ja": "まだいける!"
     },
     {
       "description": {
@@ -552,6 +647,9 @@
         "sadness"
       ],
       "id": "7282",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "力なく座る"
       },
@@ -579,7 +677,11 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "7283",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "やっぱ無理だ"
       },
@@ -597,7 +699,8 @@
         "片手",
         "うなだれ",
         "文字"
-      ]
+      ],
+      "text_ja": "やっぱ無理だ！"
     },
     {
       "description": {
@@ -608,6 +711,9 @@
         "joy"
       ],
       "id": "7284",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "後ろから抱きしめる"
       },
@@ -636,6 +742,9 @@
         "calm"
       ],
       "id": "7285",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "肩に手を置く"
       },
@@ -664,6 +773,9 @@
         "calm"
       ],
       "id": "7286",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "手すりで寄り添う"
       },
@@ -690,7 +802,11 @@
       "emotion": [
         "love"
       ],
+      "has_text": true,
       "id": "7287",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "愛してる"
       },
@@ -708,7 +824,8 @@
         "愛情",
         "吹き出し",
         "前かがみ"
-      ]
+      ],
+      "text_ja": "愛してる"
     },
     {
       "description": {
@@ -719,6 +836,9 @@
         "joy"
       ],
       "id": "7288",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "顔を寄せる"
       },
@@ -747,6 +867,9 @@
         "tired"
       ],
       "id": "7289",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ポケットに手を入れる"
       },
@@ -774,9 +897,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "7290",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "こうしー"
@@ -795,7 +922,8 @@
         "親指",
         "吹き出し",
         "片手"
-      ]
+      ],
+      "text_ja": "こうしー"
     },
     {
       "description": {
@@ -806,6 +934,9 @@
         "joy"
       ],
       "id": "7291",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "腕を振って進む"
       },
@@ -833,9 +964,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "7292",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "行くぜ"
@@ -854,7 +989,8 @@
         "片腕",
         "吹き出し",
         "構える"
-      ]
+      ],
+      "text_ja": "行くぜ"
     },
     {
       "description": {
@@ -864,9 +1000,13 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "7293",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "帰ろっか"
@@ -885,7 +1025,8 @@
         "しゃがむ",
         "吹き出し",
         "座る"
-      ]
+      ],
+      "text_ja": "帰ろっか"
     },
     {
       "description": {
@@ -898,6 +1039,9 @@
       "id": "7294",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ハイタッチ"
@@ -930,6 +1074,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "ケーキを持つ"
       },
@@ -958,6 +1106,9 @@
         "excitement"
       ],
       "id": "7296",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "両手を上げて驚く"
       },
@@ -987,6 +1138,9 @@
         "calm"
       ],
       "id": "7297",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "机に伏せる"
       },
@@ -1015,6 +1169,9 @@
         "confusion"
       ],
       "id": "7298",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "口元に指を当てる"
       },
@@ -1046,6 +1203,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "夕景で踊る影"
       },
@@ -1074,6 +1234,9 @@
         "love"
       ],
       "id": "7300",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "二人で肩を組む"
       },
@@ -1105,6 +1268,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "泣きながら抱き合う"
       },
@@ -1132,9 +1298,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "7302",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "布団から誘う"
@@ -1153,7 +1324,8 @@
         "横になる",
         "布団",
         "吹き出し"
-      ]
+      ],
+      "text_ja": "こいよ"
     }
   ],
   "license": "CC0-1.0",

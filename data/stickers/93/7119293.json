@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、お願い・同意・返答などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -12,6 +23,10 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "OKですっ!"
@@ -45,6 +60,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ありがとうございます!"
       },
@@ -58,6 +76,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ありがとうございます",
         "感謝",
@@ -73,6 +94,10 @@
         "joy"
       ],
       "id": "169241440",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "とおーりゃあ っす!!"
       },
@@ -104,6 +129,9 @@
       "id": "169241441",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "帰る〜"
@@ -137,6 +165,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "同意…っ!!"
       },
@@ -166,6 +197,10 @@
         "joy"
       ],
       "id": "169241443",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "楽しみすぎるっ!"
       },
@@ -198,6 +233,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "了解っ!!"
       },
@@ -229,6 +267,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "マージしました!"
       },
@@ -242,6 +284,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "マージ",
         "git",
@@ -261,6 +306,11 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "LGTM です!"
@@ -295,6 +345,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "LGTM（もこもこ文字）"
       },
@@ -308,6 +361,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "LGTM",
         "ピンク",
@@ -325,6 +381,9 @@
       "id": "169241448",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "お久しぶりです!"
@@ -358,6 +417,11 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "お疲れさまです!"
       },
@@ -390,6 +454,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "休憩大事!!"
       },
@@ -419,6 +486,10 @@
         "calm"
       ],
       "id": "169241451",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "考え中〜"
       },
@@ -451,6 +522,10 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "誤字〜〜〜っ!"
       },
@@ -480,6 +555,10 @@
         "sadness"
       ],
       "id": "169241453",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "これは…やばい…"
       },
@@ -509,6 +588,10 @@
         "excitement"
       ],
       "id": "169241454",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ネットの海を泳いでいるんだ!!"
       },
@@ -540,6 +623,10 @@
       "id": "169241455",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "作業中です><"
@@ -573,6 +660,11 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "おめでとうございます!"
       },
@@ -601,6 +693,9 @@
         "anger"
       ],
       "id": "169241457",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぬおおおおおっっ"
       },
@@ -632,6 +727,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "最高だねっ!"
       },
@@ -660,6 +759,10 @@
         "confusion"
       ],
       "id": "169241459",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "バグってるゥー!"
       },
@@ -689,6 +792,9 @@
         "love"
       ],
       "id": "169241460",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "泣ける…っ!"
       },
@@ -722,6 +828,9 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "Joinします!"
       },
@@ -753,6 +862,9 @@
       "id": "169241462",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "New コメントしました★"
@@ -786,6 +898,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "画像送ってください〜!"
       },
@@ -814,6 +929,9 @@
         "fear"
       ],
       "id": "169241464",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "<<<<<<< HEAD >>>>>>> master"
       },
@@ -846,6 +964,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "まだ起きてるの〜?"
       },
@@ -877,6 +998,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "しばしお待ちを…"
       },
@@ -905,6 +1030,9 @@
         "surprise"
       ],
       "id": "169241467",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "まじか〜"
       },
@@ -933,6 +1061,9 @@
         "surprise"
       ],
       "id": "169241468",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ついに…!"
       },
@@ -963,6 +1094,9 @@
       "id": "169241469",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "お願いしますっ!"
@@ -995,6 +1129,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "参加者募集!"
       },
@@ -1025,6 +1162,9 @@
       "id": "169241471",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "今の発言 Ctrl + Z"
@@ -1058,6 +1198,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "今の発言 Command + Z"
       },
@@ -1089,6 +1232,11 @@
       "id": "169241473",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "mtgしましょ!"
@@ -1122,6 +1270,9 @@
         "answer",
         "celebrate"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "デプロイ完了"
       },
@@ -1152,6 +1303,10 @@
       "id": "169241475",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "更新しました!"
@@ -1185,6 +1340,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "レビューお願いします!"
       },
@@ -1198,6 +1357,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "レビューお願い",
         "プログラミング",
@@ -1216,6 +1378,10 @@
       "intent": [
         "request",
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "エラーコード送ってください"

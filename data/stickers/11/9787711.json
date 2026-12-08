@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、あいさつ・別れ・おやすみ・同意などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +20,10 @@
       "id": "255555614",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "太陽「おはようございます」"
@@ -24,6 +38,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "太陽",
         "おはよう",
@@ -42,6 +59,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "虹「こんにちは♪」"
       },
@@ -55,6 +76,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "虹",
         "こんにちは",
@@ -70,9 +95,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "255555616",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "星「こんばんは」"
@@ -87,12 +117,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "星",
         "こんばんは",
         "敬語",
         "挨拶"
-      ]
+      ],
+      "text_ja": "こんばんは"
     },
     {
       "description": {
@@ -107,6 +141,10 @@
         "question",
         "greeting"
       ],
+      "motif": [
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "りんご「お元気ですか？」"
       },
@@ -120,6 +158,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "りんご",
         "挨拶",
@@ -138,6 +180,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "大根「了解です★」"
       },
@@ -151,6 +196,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "大根",
         "了解",
@@ -169,6 +217,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "ミツバチ「OKです」"
       },
@@ -182,6 +234,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ミツバチ",
         "OK",
@@ -199,6 +254,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "花「ありがとうございます」"
       },
@@ -212,6 +271,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "花",
         "ありがとう",
@@ -230,6 +292,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "パイナップル「おつかれさまです」"
       },
@@ -243,6 +308,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "パイナップル",
         "おつかれさま",
@@ -260,6 +328,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "すずらん「よろしくお願いします」"
       },
@@ -273,6 +344,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "すずらん",
         "よろしく",
@@ -287,6 +361,9 @@
         "joy"
       ],
       "id": "255555623",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "さくらんぼ「楽しみです♪」"
       },
@@ -300,6 +377,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "さくらんぼ",
         "楽しみ",
@@ -314,6 +395,9 @@
         "joy"
       ],
       "id": "255555624",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "チューリップ「うれしいです♪」"
       },
@@ -327,6 +411,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "チューリップ",
         "嬉しい",
@@ -342,6 +429,10 @@
         "calm"
       ],
       "id": "255555625",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "ひまわり「良かったです★」"
       },
@@ -355,6 +446,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "花",
         "良かった",
@@ -372,6 +466,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "モグラ（グッドサイン）"
@@ -403,6 +500,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "バナナ「なるほどですね」"
       },
@@ -416,6 +517,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "バナナ",
         "なるほど",
@@ -430,6 +534,10 @@
         "joy"
       ],
       "id": "255555628",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "バラ「ステキです」"
       },
@@ -443,6 +551,11 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite",
+        "pop"
+      ],
       "tags": [
         "バラ",
         "素敵",
@@ -461,6 +574,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "そら豆「助かります！！」"
       },
@@ -474,6 +590,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "豆",
         "助かります",
@@ -488,6 +607,9 @@
         "love"
       ],
       "id": "255555630",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "タコ「チュッ」"
       },
@@ -501,6 +623,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "タコ",
         "キス",
@@ -515,6 +640,10 @@
         "surprise"
       ],
       "id": "255555631",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "栗（驚き）"
       },
@@ -545,6 +674,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "きのこ「？」"
       },
@@ -572,6 +704,10 @@
         "joy"
       ],
       "id": "255555633",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "ひまわり（笑顔）"
       },
@@ -601,6 +737,9 @@
       "id": "255555634",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "カタツムリ「それから それから・・・」"
@@ -633,6 +772,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "マンボウ「おつかれさまでした★」"
       },
@@ -646,6 +788,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "マンボウ",
         "おつかれさま",
@@ -660,6 +805,10 @@
         "sadness"
       ],
       "id": "255555636",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "雲「エーン」"
       },
@@ -687,6 +836,9 @@
         "calm"
       ],
       "id": "255555637",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "レモン（照れ笑い）"
       },
@@ -715,6 +867,10 @@
         "joy"
       ],
       "id": "255555638",
+      "motif": [
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "いちご「てれ てれ」"
       },
@@ -742,6 +898,9 @@
         "calm"
       ],
       "id": "255555639",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "たんぽぽの綿毛「ホワワワン」"
       },
@@ -755,6 +914,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "たんぽぽ",
         "綿毛",
@@ -769,6 +931,9 @@
         "love"
       ],
       "id": "255555640",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ホタテ（ハートいっぱい）"
       },
@@ -782,6 +947,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "貝",
         "ハート",
@@ -796,6 +964,9 @@
         "joy"
       ],
       "id": "255555641",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "蝶「わーい♪」"
       },
@@ -824,6 +995,9 @@
         "fear"
       ],
       "id": "255555642",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "にんじん「ドキ ドキ」"
       },
@@ -851,6 +1025,9 @@
         "joy"
       ],
       "id": "255555643",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "かぼちゃ「ワクワク」"
       },
@@ -880,6 +1057,10 @@
       "id": "255555644",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ひよこ「フレー フレー」"
@@ -911,6 +1092,10 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "山「エイエイオー！」"
       },
@@ -941,6 +1126,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "クラゲ「HAPPY BIRTHDAY」"
       },
@@ -954,6 +1143,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "クラゲ",
         "誕生日",
@@ -970,6 +1162,10 @@
       "id": "255555647",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "小鳥「HAPPYな一日を♪」"
@@ -997,9 +1193,14 @@
       "emotion": [
         "gratitude"
       ],
+      "has_text": true,
       "id": "255555648",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "花束「感謝です」"
@@ -1014,11 +1215,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "花",
         "感謝",
         "敬語"
-      ]
+      ],
+      "text_ja": "感謝です"
     },
     {
       "description": {
@@ -1030,6 +1235,9 @@
       "id": "255555649",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "どんぐり「今から帰ります」"
@@ -1044,6 +1252,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "どんぐり",
         "帰宅",
@@ -1061,6 +1272,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "四つ葉のクローバー「ご無理なさらずに」"
       },
@@ -1074,6 +1289,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "クローバー",
         "気遣い",
@@ -1091,6 +1309,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "フクロウ「それでは失礼します」"
       },
@@ -1104,6 +1325,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "フクロウ",
         "失礼します",
@@ -1117,9 +1341,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "255555652",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "魚「ではでは☆」"
@@ -1134,11 +1363,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "魚",
         "ではでは",
         "挨拶"
-      ]
+      ],
+      "text_ja": "ではでは☆"
     },
     {
       "description": {
@@ -1150,6 +1383,10 @@
       "id": "255555653",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "三日月「おやすみなさい」"

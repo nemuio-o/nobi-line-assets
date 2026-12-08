@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、別れ・おやすみ・同意・お祝いなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -36,6 +47,9 @@
         "joy"
       ],
       "id": "1829",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートを届ける"
       },
@@ -203,6 +217,9 @@
       "id": "1835",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "パーティーで祝う"
@@ -398,6 +415,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートで歓迎"
       },
@@ -424,6 +444,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "1843",
       "intent": [
         "ok",
@@ -446,7 +467,8 @@
         "OK",
         "丸い札",
         "緑"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -455,6 +477,7 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "1844",
       "intent": [
         "no",
@@ -477,7 +500,8 @@
         "NO",
         "拒否",
         "赤い姿"
-      ]
+      ],
+      "text_ja": "NO!"
     },
     {
       "description": {
@@ -488,6 +512,9 @@
         "confusion"
       ],
       "id": "1845",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ふらふら回転"
       },
@@ -627,6 +654,10 @@
         "sadness"
       ],
       "id": "1850",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "雨宿りの傘"
       },
@@ -654,6 +685,9 @@
         "joy"
       ],
       "id": "1851",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "食事と飲み物"
       },
@@ -681,6 +715,9 @@
         "calm"
       ],
       "id": "1852",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "書類を持って出勤"
       },
@@ -873,6 +910,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "1859",
       "name": {
         "ja": "電話してね"
@@ -891,7 +929,8 @@
         "電話",
         "CALL ME",
         "緑"
-      ]
+      ],
+      "text_ja": "CALL ME"
     },
     {
       "description": {
@@ -902,6 +941,9 @@
         "calm"
       ],
       "id": "1860",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "肩を並べて"
       },
@@ -964,6 +1006,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "二人で首をかしげる"
       },
@@ -992,6 +1037,9 @@
         "confusion"
       ],
       "id": "1863",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "背中からのぞく"
       },
@@ -1020,6 +1068,9 @@
         "surprise"
       ],
       "id": "1864",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ぎゅっと抱える"
       },
@@ -1074,6 +1125,9 @@
         "excitement"
       ],
       "id": "1866",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "背中を押す"
       },
@@ -1104,6 +1158,9 @@
       "id": "1867",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "手を振って見送る"

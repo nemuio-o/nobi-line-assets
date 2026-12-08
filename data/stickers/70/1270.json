@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、お祝い・同意・あいさつなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -7,6 +18,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "22410",
       "intent": [
         "agree",
@@ -29,7 +41,8 @@
         "パイナップル",
         "OK",
         "肯定"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -40,6 +53,9 @@
         "joy"
       ],
       "id": "22411",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "花飾りの着物姿"
       },
@@ -66,6 +82,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "22412",
       "intent": [
         "greeting"
@@ -87,7 +104,8 @@
         "Hello",
         "挨拶",
         "仲間"
-      ]
+      ],
+      "text_ja": "Hello!"
     },
     {
       "description": {
@@ -97,9 +115,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "22413",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "青いハートでお礼"
@@ -118,7 +140,8 @@
         "感謝",
         "ハート",
         "ありがとう"
-      ]
+      ],
+      "text_ja": "Thank you!"
     },
     {
       "description": {
@@ -127,6 +150,7 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "22414",
       "intent": [
         "refuse",
@@ -149,7 +173,8 @@
         "NO",
         "拒否",
         "帽子"
-      ]
+      ],
+      "text_ja": "NO"
     },
     {
       "description": {
@@ -162,6 +187,10 @@
       "id": "22415",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "花束を抱えてにっこり"
@@ -176,6 +205,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "花",
         "ハート",
@@ -191,6 +223,9 @@
         "excitement"
       ],
       "id": "22416",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハート眼鏡で決める"
       },
@@ -204,6 +239,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハート",
         "眼鏡",
@@ -220,6 +258,9 @@
       "id": "22417",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "お祝いのクラッカー"
@@ -249,6 +290,9 @@
         "excitement"
       ],
       "id": "22418",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "山の上で羽ばたく"
       },
@@ -278,6 +322,9 @@
       "id": "22419",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "？を浮かべて相談"
@@ -335,6 +382,9 @@
         "excitement"
       ],
       "id": "22421",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ひげ帽子で気取る"
       },
@@ -363,6 +413,10 @@
         "joy"
       ],
       "id": "22422",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "和傘で花びら散歩"
       },
@@ -391,6 +445,9 @@
         "excitement"
       ],
       "id": "22423",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "音符と踊る"
       },
@@ -421,6 +478,9 @@
       "id": "22424",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "花に囲まれて喜ぶ"
@@ -480,6 +540,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "紙吹雪で祝福"
       },
@@ -507,6 +570,7 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "22427",
       "name": {
         "ja": "秘密をそっと隠す"
@@ -525,7 +589,8 @@
         "秘密",
         "内緒",
         "赤い衣装"
-      ]
+      ],
+      "text_ja": "Secret"
     },
     {
       "description": {
@@ -536,6 +601,9 @@
         "love"
       ],
       "id": "22428",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "きらめきの中で微笑む"
       },
@@ -619,6 +687,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "22431",
       "intent": [
         "agree",
@@ -641,7 +710,8 @@
         "YES",
         "ハンバーガー",
         "肯定"
-      ]
+      ],
+      "text_ja": "YES"
     },
     {
       "description": {
@@ -708,6 +778,10 @@
         "excitement"
       ],
       "id": "22434",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "太鼓と音符で演奏"
       },
@@ -736,6 +810,9 @@
         "excitement"
       ],
       "id": "22435",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "大きなアイスを抱える"
       },
@@ -764,6 +841,9 @@
         "excitement"
       ],
       "id": "22436",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "動物姿で跳ねる"
       },
@@ -792,6 +872,9 @@
         "love"
       ],
       "id": "22437",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "マフラーでぬくぬく"
       },
@@ -805,6 +888,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "マフラー",
         "冬",
@@ -931,6 +1017,9 @@
         "joy"
       ],
       "id": "22442",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートを抱きしめる"
       },
@@ -959,6 +1048,10 @@
         "joy"
       ],
       "id": "22443",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "赤い花束から顔を出す"
       },
@@ -1042,6 +1135,7 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "22446",
       "intent": [
         "greeting"
@@ -1063,7 +1157,8 @@
         "Welcome",
         "贈り物",
         "歓迎"
-      ]
+      ],
+      "text_ja": "Welcome!"
     },
     {
       "description": {
@@ -1074,6 +1169,9 @@
         "tired"
       ],
       "id": "22447",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "熱い料理に汗をかく"
       },
@@ -1130,6 +1228,9 @@
         "tired"
       ],
       "id": "22449",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "雲模様に包まれて横になる"
       },

@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、慰め・気遣い・お礼・別れ・おやすみなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +21,10 @@
       "id": "260991046",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "ニット帽で「ありがと〜！！」と喜ぶ2人"
@@ -25,6 +39,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "ありがとう",
         "感謝",
@@ -40,9 +57,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "260991047",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "「OKでーすっ」とOKサインを出す2人"
@@ -57,12 +79,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "minimal"
+      ],
       "tags": [
         "OK",
         "了解",
         "承諾",
         "ハート"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -73,6 +100,9 @@
         "excitement"
       ],
       "id": "260991048",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "パーティー帽で「わーーーい」と跳ねる2人"
       },
@@ -86,6 +116,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal",
+        "pop"
+      ],
       "tags": [
         "わーい",
         "喜び",
@@ -105,6 +139,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ハートに囲まれ「ありがとー！！嬉しいっ」と喜ぶ2人"
       },
@@ -118,6 +156,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "minimal"
+      ],
       "tags": [
         "ありがとう",
         "嬉しい",
@@ -133,9 +175,14 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "260991050",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "カイロを持って「あたたかくしてね」と気遣う2人"
@@ -155,7 +202,8 @@
         "冬",
         "寒い",
         "気遣い"
-      ]
+      ],
+      "text_ja": "カイロ"
     },
     {
       "description": {
@@ -165,9 +213,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "260991051",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "ニット帽をかぶって「了解です！」と答える2人"
@@ -182,12 +235,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "了解",
         "ニット帽",
         "冬",
         "返事"
-      ]
+      ],
+      "text_ja": "了解です！"
     },
     {
       "description": {
@@ -200,6 +257,10 @@
       "id": "260991052",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "ニット帽で走りながら「行ってきまーす！！」と言う2人"
@@ -214,6 +275,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal",
+        "pop"
+      ],
       "tags": [
         "行ってきます",
         "出発",
@@ -233,6 +298,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "マフラーを巻いて「行ってらっしゃーい」と見送る棒人間"
       },
@@ -246,6 +314,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "行ってらっしゃい",
         "見送り",
@@ -265,6 +336,10 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "雪だるまと並んで「頑張りすぎないでね」と励ます棒人間"
       },
@@ -278,6 +353,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "雪だるま",
         "励まし",
@@ -297,6 +375,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "手を合わせて「お願いしますっ」と頼む2人"
       },
@@ -310,6 +392,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "お願いします",
         "お願い",
@@ -329,6 +415,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "封筒から顔を出して「感謝です！」と伝える2人"
       },
@@ -342,6 +432,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "感謝",
         "手紙",
@@ -361,6 +454,10 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ピンクの吹き出しで「は〜〜い」と返事する2人"
       },
@@ -374,6 +471,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "minimal"
+      ],
       "tags": [
         "はい",
         "返事",
@@ -393,6 +494,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "みかんのあるこたつに入って「おつかれさまです」と労う2人"
       },
@@ -406,6 +511,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "こたつ",
         "みかん",
@@ -421,9 +530,15 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "260991059",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "1本のマフラーを一緒に巻いて「おつかれさまです」と言う2人"
@@ -438,12 +553,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "マフラー",
         "お疲れ様",
         "冬",
         "仲良し"
-      ]
+      ],
+      "text_ja": "おつかれさまです"
     },
     {
       "description": {
@@ -456,6 +575,9 @@
       "id": "260991060",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "温かいカップを持って「今日も1日おつかれさまでした。」と労う2人"
@@ -470,6 +592,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "お疲れ様",
         "労い",
@@ -488,6 +614,10 @@
       "id": "260991061",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "ラテアートのコーヒーに浸かって「ゆっくり休んでね」と言う2人"
@@ -518,6 +648,10 @@
         "sadness"
       ],
       "id": "260991062",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "雪の結晶の中で「寒くて動けない〜」と震える棒人間"
       },
@@ -531,6 +665,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "寒い",
         "冬",
@@ -550,6 +687,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "「お互い風邪に気をつけよ〜」と呼びかける2人"
       },
@@ -563,6 +704,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "風邪",
         "気遣い",
@@ -579,6 +723,10 @@
         "sadness"
       ],
       "id": "260991064",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "青ざめて「ブルブル ブルブル」と震える2人"
       },
@@ -592,6 +740,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "寒い",
         "ブルブル",
@@ -608,6 +759,10 @@
         "tired"
       ],
       "id": "260991065",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "布団にくるまって「風邪引いたかも」と寝込む棒人間"
       },
@@ -621,6 +776,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "風邪",
         "体調不良",
@@ -640,6 +798,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「大丈夫っっ？心配です…」と案じる2人"
       },
@@ -653,6 +814,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "大丈夫",
         "心配",
@@ -672,6 +836,10 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "サムズアップして「大丈夫です！！」と答える2人"
       },
@@ -685,6 +853,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "大丈夫",
         "元気",
@@ -703,6 +874,9 @@
       "id": "260991068",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ピースサインで「完全復活！！！ありがとー！」と喜ぶ2人"
@@ -733,6 +907,10 @@
         "calm"
       ],
       "id": "260991069",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ハートに囲まれて「よかった〜っっ」と安堵する2人"
       },
@@ -746,6 +924,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "よかった",
         "安心",
@@ -765,6 +946,11 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "ニット帽と雪だるまがコーヒーを持って「おはよう♡」と挨拶する"
       },
@@ -778,6 +964,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "おはよう",
         "朝",
@@ -796,6 +985,10 @@
       "id": "260991071",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "温かい飲み物を手に「おはようございます」と挨拶する2人"
@@ -829,6 +1022,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "ニット帽をかぶって「こんにちは」と手を振る2人"
       },
@@ -861,6 +1058,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "大きなハートを背景に「ありがとー！助かります」と感謝する3人"
       },
@@ -874,6 +1075,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ありがとう",
         "助かります",
@@ -893,6 +1097,10 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "雪の結晶の中で「ごめんなさいっっ」と焦って謝る2人"
       },
@@ -906,6 +1114,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "ごめんなさい",
         "謝罪",
@@ -925,6 +1136,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "サンタ帽でツリーの横に立ちクリスマスを祝う棒人間"
       },
@@ -938,6 +1153,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "クリスマス",
         "サンタ",
@@ -954,6 +1172,10 @@
         "excitement"
       ],
       "id": "260991076",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "星に囲まれて「また遊ぼうねっっ」と約束する2人"
       },
@@ -967,6 +1189,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "また遊ぼう",
         "約束",
@@ -983,6 +1208,10 @@
         "excitement"
       ],
       "id": "260991077",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "雪の中で「楽しみ〜っっ」とワクワクする2人"
       },
@@ -996,6 +1225,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "楽しみ",
         "ワクワク",
@@ -1014,6 +1246,9 @@
       "id": "260991078",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "「今年もいっぱいありがとう」と年末の感謝を伝える2人"
@@ -1044,6 +1279,11 @@
         "gratitude"
       ],
       "id": "260991079",
+      "motif": [
+        "human",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "お茶を飲みながら「今年もあと少しですね。」と語る2人"
       },
@@ -1073,6 +1313,9 @@
         "tired"
       ],
       "id": "260991080",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ほうきと雑巾を持って「ドタバタですっっ」と掃除する2人"
       },
@@ -1105,6 +1348,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "並んでお辞儀し「今年もお世話になりました。」と挨拶する2人"
       },
@@ -1118,6 +1364,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "お世話になりました",
         "年末",
@@ -1137,6 +1387,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "みかんを持って「良いお年をお迎えください」と挨拶する2人"
       },
@@ -1150,6 +1403,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "良いお年を",
         "年末",
@@ -1168,6 +1424,10 @@
       "id": "260991083",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "ナイトキャップをかぶって「おやすみっ」と挨拶する2人"
@@ -1201,6 +1461,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "スマートフォンを掲げて「またLINEするね」と伝える2人"
       },
@@ -1233,6 +1497,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "サンタ帽をかぶりソリに乗って「またね〜っっ」と手を振る棒人間"
       },
@@ -1246,6 +1514,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "またね",
         "クリスマス",

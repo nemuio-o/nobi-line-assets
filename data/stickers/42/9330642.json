@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、慰め・気遣い・お礼・あいさつなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -7,10 +17,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "240503086",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ライラックの花の下でGOODのボードを掲げるシロクマ"
@@ -31,7 +46,8 @@
         "花",
         "GOOD",
         "賛成"
-      ]
+      ],
+      "text_ja": "GOOD"
     },
     {
       "description": {
@@ -41,10 +57,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "240503087",
       "intent": [
         "greeting",
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "さくらんぼに囲まれペコリとお辞儀するシロクマ"
@@ -59,13 +79,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シロクマ",
         "さくらんぼ",
         "ペコリ",
         "お辞儀",
         "挨拶"
-      ]
+      ],
+      "text_ja": "ペコリ"
     },
     {
       "description": {
@@ -75,9 +99,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "240503088",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "蝶々のそばで目を閉じてうんうんと頷くシロクマ"
@@ -98,7 +126,8 @@
         "頷く",
         "蝶",
         "共感"
-      ]
+      ],
+      "text_ja": "うんうん"
     },
     {
       "description": {
@@ -111,6 +140,10 @@
       "id": "240503089",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "アジサイに囲まれ嬉し涙でありがとおのシロクマ"
@@ -141,10 +174,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "240503090",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ラベンダーと緑の葉で飾られたOKですの文字"
@@ -165,7 +202,8 @@
         "OKです",
         "ボタニカル",
         "承諾"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -175,10 +213,15 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "240503091",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "黄緑の小花の下でよろしくお願いしますとペコするシロクマ"
@@ -193,13 +236,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シロクマ",
         "よろしくお願いします",
         "小花",
         "お辞儀",
         "挨拶"
-      ]
+      ],
+      "text_ja": "よろしくお願いします"
     },
     {
       "description": {
@@ -209,9 +256,14 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "240503092",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "青い花の前で汗をかきすみませんと手を合わせるシロクマ"
@@ -232,7 +284,8 @@
         "謝罪",
         "青い花",
         "冷や汗"
-      ]
+      ],
+      "text_ja": "すみません"
     },
     {
       "description": {
@@ -242,7 +295,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "240503093",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ピンクのハートに囲まれラブユー〜と微笑むシロクマ"
       },
@@ -256,13 +314,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シロクマ",
         "ラブユー",
         "ハート",
         "愛情",
         "ピンク"
-      ]
+      ],
+      "text_ja": "ラブユー〜"
     },
     {
       "description": {
@@ -272,9 +334,15 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "240503094",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "ピンクの花とハートを添えて感謝を伝えるシロクマ"
@@ -289,13 +357,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シロクマ",
         "感謝",
         "花",
         "ハート",
         "ありがとう"
-      ]
+      ],
+      "text_ja": "感謝"
     },
     {
       "description": {
@@ -308,6 +380,10 @@
       "id": "240503095",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "黄色いタンポポと涙を浮かべ助かりますっのシロクマ"
@@ -339,6 +415,9 @@
         "sadness"
       ],
       "id": "240503096",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "白目をむいてガーンとショックを受けるシロクマ"
       },
@@ -368,10 +447,15 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "240503097",
       "intent": [
         "thanks",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "赤いハート付きでこちらこそと優しく微笑むシロクマ"
@@ -392,7 +476,8 @@
         "感謝",
         "ハート",
         "優しい"
-      ]
+      ],
+      "text_ja": "こちらこそ"
     },
     {
       "description": {
@@ -403,6 +488,10 @@
         "love"
       ],
       "id": "240503098",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "黄色い星を散らしてすてきと手を合わせるシロクマ"
       },
@@ -416,6 +505,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "シロクマ",
         "すてき",
@@ -432,10 +524,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "240503099",
       "intent": [
         "question",
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "首を傾げてどした？と優しく尋ねるシロクマ"
@@ -456,7 +552,8 @@
         "心配",
         "気遣い",
         "質問"
-      ]
+      ],
+      "text_ja": "どした？"
     },
     {
       "description": {
@@ -467,6 +564,9 @@
         "calm"
       ],
       "id": "240503100",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "赤いチューリップ畑の前でよかった！と喜ぶシロクマ"
       },
@@ -497,6 +597,10 @@
         "confusion"
       ],
       "id": "240503101",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "目を丸く見開いて・・・と無言で驚くシロクマ"
       },
@@ -526,7 +630,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "240503102",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "2匹のミツバチと微笑みHAPPY!を浮かべるシロクマ"
       },
@@ -546,7 +654,8 @@
         "ミツバチ",
         "笑顔",
         "幸せ"
-      ]
+      ],
+      "text_ja": "HAPPY!"
     },
     {
       "description": {
@@ -560,6 +669,10 @@
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "白いすずらんの葉に包まれ大丈夫デスのシロクマ"
@@ -595,6 +708,11 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "葉っぱの輪の中でカップを持ちおつかれさまですのシロクマ"
       },
@@ -624,6 +742,10 @@
         "joy"
       ],
       "id": "240503105",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "カモミール風の白い花に囲まれウフフッと笑うシロクマ"
       },
@@ -653,9 +775,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "240503106",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "目を輝かせてさすがっと感嘆するシロクマ"
@@ -670,13 +797,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "シロクマ",
         "さすが",
         "キラキラ",
         "称賛",
         "すごい"
-      ]
+      ],
+      "text_ja": "さすがっ"
     },
     {
       "description": {
@@ -686,7 +817,12 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "240503107",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "頬を染めて両腕を抱きうれしハートのシロクマ"
       },
@@ -700,13 +836,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シロクマ",
         "うれしい",
         "ハート",
         "照れる",
         "笑顔"
-      ]
+      ],
+      "text_ja": "うれし"
     },
     {
       "description": {
@@ -717,6 +857,9 @@
         "excitement"
       ],
       "id": "240503108",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ブルーベリーのリースの中で楽しみです〜と笑うシロクマ"
       },
@@ -750,6 +893,10 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "赤い2本の小旗を振ってガンバッと応援するシロクマ"
       },
@@ -780,6 +927,10 @@
         "love"
       ],
       "id": "240503110",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "シロツメクサのそばでへへへ…と照れ笑いするシロクマ"
       },
@@ -808,7 +959,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "240503111",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "大きな肉球の手を突き出して返信不用デスのシロクマ"
       },
@@ -828,7 +983,8 @@
         "肉球",
         "気遣い",
         "遠慮なく"
-      ]
+      ],
+      "text_ja": "返信不用デス"
     },
     {
       "description": {
@@ -841,6 +997,10 @@
       "id": "240503112",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ナスタチウムの赤い花とやった〜！！とバンザイするシロクマ"
@@ -875,6 +1035,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ラベンダーの花束を抱えておだいじになさって下さいね"
       },
@@ -907,6 +1071,10 @@
       "id": "240503114",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "いちごに囲まれゆっくり休んで下さいねのシロクマ"
@@ -941,6 +1109,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "緑の葉と青い花の輪の中でムリしないで下さいねのシロクマ"
       },
@@ -974,6 +1146,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "冷や汗を流して青ざめすみませんと謝るシロクマ"
       },
@@ -1003,9 +1178,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "240503117",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "水色の丸の中で目を閉じてありがとっのシロクマ"
@@ -1020,13 +1199,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シロクマ",
         "ありがとっ",
         "感謝",
         "水色",
         "かわいい"
-      ]
+      ],
+      "text_ja": "ありがとっ"
     },
     {
       "description": {
@@ -1036,10 +1219,14 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "240503118",
       "intent": [
         "question",
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ほんとにだいじょうぶ？と心配そうに覗くシロクマ"
@@ -1060,7 +1247,8 @@
         "心配",
         "気遣い",
         "質問"
-      ]
+      ],
+      "text_ja": "ほんとにだいじょうぶ？"
     },
     {
       "description": {
@@ -1069,7 +1257,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "240503119",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "大きな丸い葉っぱを傘にしてあめですねのシロクマ"
       },
@@ -1089,7 +1283,8 @@
         "葉っぱ",
         "傘",
         "天気"
-      ]
+      ],
+      "text_ja": "あめですね"
     },
     {
       "description": {
@@ -1102,6 +1297,9 @@
       "id": "240503120",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ハンチング帽でカメラを構え写真送りますねのシロクマ"
@@ -1116,6 +1314,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "シロクマ",
         "カメラ",
@@ -1136,6 +1337,10 @@
       "intent": [
         "greeting",
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ラベンダーに囲まれ今日が良い1日でありますように"
@@ -1170,6 +1375,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "両手を上げておはようございますと伸びをするシロクマ"
       },
@@ -1199,9 +1408,15 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "240503123",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "三日月の上の布団で眠るおやすみなさいのシロクマ"
@@ -1216,13 +1431,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シロクマ",
         "おやすみなさい",
         "三日月",
         "夜",
         "睡眠"
-      ]
+      ],
+      "text_ja": "おやすみなさい"
     },
     {
       "description": {
@@ -1233,6 +1452,10 @@
         "calm"
       ],
       "id": "240503124",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "青い花を抱えてThinking of youと想うシロクマ"
       },
@@ -1265,6 +1488,10 @@
       "id": "240503125",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "三角帽でクラッカーを鳴らしおめでとうございます"

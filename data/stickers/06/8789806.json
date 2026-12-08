@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "食べ物・グルメモチーフを中心に、お願い・質問などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +19,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "223750950",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "マグロ握りの回らないお寿司奢って"
@@ -31,7 +46,8 @@
         "おねだり",
         "ご飯",
         "ユーモア"
-      ]
+      ],
+      "text_ja": "回らないお寿司奢って"
     },
     {
       "description": {
@@ -41,9 +57,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "223750951",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "皿に乗ったじゃあ回るお寿司でいいよ"
@@ -64,7 +84,8 @@
         "寿司",
         "おねだり",
         "ユーモア"
-      ]
+      ],
+      "text_ja": "じゃあ回るお寿司でいいよ"
     },
     {
       "description": {
@@ -73,9 +94,13 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "223750952",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "炭火網焼きの焼肉奢って"
@@ -96,7 +121,8 @@
         "肉",
         "おねだり",
         "ご飯"
-      ]
+      ],
+      "text_ja": "焼肉奢って"
     },
     {
       "description": {
@@ -108,6 +134,9 @@
       "id": "223750953",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ミルクティーのタピオカおごって"
@@ -122,6 +151,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おごって",
         "タピオカ",
@@ -138,9 +170,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "223750954",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "赤い丼のラーメンおごって"
@@ -161,7 +197,8 @@
         "ご飯",
         "おねだり",
         "グルメ"
-      ]
+      ],
+      "text_ja": "ラーメンおごって"
     },
     {
       "description": {
@@ -174,6 +211,9 @@
       "id": "223750955",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "いちごたっぷりのパフェおごってお願い"
@@ -203,9 +243,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "223750956",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ケチャップ添えオムライスおごってほしい"
@@ -226,7 +270,8 @@
         "ご飯",
         "洋食",
         "おねだり"
-      ]
+      ],
+      "text_ja": "オムライスおごってほしい"
     },
     {
       "description": {
@@ -236,9 +281,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "223750957",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "ブルーハワイのかき氷おごって"
@@ -259,7 +309,8 @@
         "アイス",
         "夏",
         "おやつ"
-      ]
+      ],
+      "text_ja": "かき氷おごって"
     },
     {
       "description": {
@@ -268,10 +319,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "223750958",
       "intent": [
         "request",
         "question"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "チョコがけドーナツ奢ってほしいなぁ?"
@@ -292,7 +347,8 @@
         "チョコ",
         "おやつ",
         "スイーツ"
-      ]
+      ],
+      "text_ja": "ドーナツ奢ってほしいなぁ?"
     },
     {
       "description": {
@@ -301,9 +357,15 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "223750959",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "ねぎま串の焼き鳥食べたいだから奢って"
@@ -324,7 +386,8 @@
         "居酒屋",
         "おつまみ",
         "おねだり"
-      ]
+      ],
+      "text_ja": "焼き鳥食べたい"
     },
     {
       "description": {
@@ -334,10 +397,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "223750960",
       "intent": [
         "request",
         "question"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ほかほか肉まん奢りたくない?"
@@ -358,7 +425,8 @@
         "冬",
         "おやつ",
         "おねだり"
-      ]
+      ],
+      "text_ja": "肉まん奢りたくない?"
     },
     {
       "description": {
@@ -367,9 +435,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "223750961",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "カラメルとろりのプリンおごって"
@@ -390,7 +462,8 @@
         "スイーツ",
         "おやつ",
         "おねだり"
-      ]
+      ],
+      "text_ja": "プリンおごって"
     },
     {
       "description": {
@@ -399,9 +472,13 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "223750962",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "二色鍋のしゃぶしゃぶしたいから奢って"
@@ -422,7 +499,8 @@
         "鍋",
         "肉",
         "ご飯"
-      ]
+      ],
+      "text_ja": "しゃぶしゃぶしたいから奢って"
     },
     {
       "description": {
@@ -432,9 +510,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "223750963",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "月見うどんのうどん奢って"
@@ -455,7 +538,8 @@
         "麺",
         "ご飯",
         "おねだり"
-      ]
+      ],
+      "text_ja": "うどん奢って"
     },
     {
       "description": {
@@ -464,9 +548,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "223750964",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "フォークで持ち上げるパスタおごって"
@@ -487,7 +575,8 @@
         "イタリアン",
         "ご飯",
         "おねだり"
-      ]
+      ],
+      "text_ja": "パスタおごって"
     },
     {
       "description": {
@@ -497,9 +586,13 @@
         "excitement",
         "anger"
       ],
+      "has_text": true,
       "id": "223750965",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ソースがけトンカツ奢れ!"
@@ -520,7 +613,8 @@
         "揚げ物",
         "ご飯",
         "おねだり"
-      ]
+      ],
+      "text_ja": "トンカツ奢れ!"
     },
     {
       "description": {
@@ -532,6 +626,9 @@
       "id": "223750966",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "フルーツたっぷりのクレープおごって"
@@ -561,9 +658,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "223750967",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "缶コーヒーのとりあえずコーヒー奢って"
@@ -584,7 +685,8 @@
         "缶コーヒー",
         "休憩",
         "おねだり"
-      ]
+      ],
+      "text_ja": "とりあえずコーヒー奢って"
     },
     {
       "description": {
@@ -593,6 +695,7 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "223750968",
       "intent": [
         "request"
@@ -616,7 +719,8 @@
         "うなぎ",
         "ごちそう",
         "おねだり"
-      ]
+      ],
+      "text_ja": "頼む!うな重奢って"
     },
     {
       "description": {
@@ -626,9 +730,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "223750969",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "白い皿のカレーおごって"
@@ -649,7 +757,8 @@
         "ご飯",
         "ランチ",
         "おねだり"
-      ]
+      ],
+      "text_ja": "カレーおごって"
     },
     {
       "description": {
@@ -661,6 +770,10 @@
       "id": "223750970",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "紅生姜添え牛丼おごっておごって"
@@ -691,9 +804,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "223750971",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "イタリアカラーのPizza Ogotte"
@@ -714,7 +831,8 @@
         "Pizza",
         "パーティー",
         "おねだり"
-      ]
+      ],
+      "text_ja": "Pizza Ogotte"
     },
     {
       "description": {
@@ -724,10 +842,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "223750972",
       "intent": [
         "request",
         "question"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "抹茶クリームのなんとかフラペチーノおごって?"
@@ -748,7 +870,8 @@
         "カフェ",
         "スイーツ",
         "おやつ"
-      ]
+      ],
+      "text_ja": "ねぇねぇ?なんとかフラペチーノおごって?"
     },
     {
       "description": {
@@ -758,9 +881,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "223750973",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ふわふわパンケーキ!奢って奢って!"
@@ -775,13 +902,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おごって",
         "パンケーキ",
         "スイーツ",
         "おやつ",
         "おねだり"
-      ]
+      ],
+      "text_ja": "パンケーキ!パンケーキ!奢って奢って!"
     },
     {
       "description": {
@@ -790,9 +921,13 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "223750974",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "鉄鍋のすき焼き奢って"
@@ -813,7 +948,8 @@
         "鍋",
         "ごちそう",
         "肉"
-      ]
+      ],
+      "text_ja": "すき焼き奢って"
     },
     {
       "description": {
@@ -823,9 +959,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "223750975",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ポテト付きのハンバーガー(セット)奢って"
@@ -846,7 +986,8 @@
         "ポテト",
         "ファストフード",
         "ご飯"
-      ]
+      ],
+      "text_ja": "ハンバーガー(セット)奢って"
     },
     {
       "description": {
@@ -889,9 +1030,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "223750977",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "こんがり焼き目の餃子奢って"
@@ -912,7 +1057,8 @@
         "中華",
         "ご飯",
         "おねだり"
-      ]
+      ],
+      "text_ja": "餃子奢って"
     },
     {
       "description": {
@@ -921,10 +1067,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "223750978",
       "intent": [
         "request",
         "question"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "ソーダバーの1回アイス奢ってみ?"
@@ -945,7 +1096,8 @@
         "アイスキャンディー",
         "おやつ",
         "夏"
-      ]
+      ],
+      "text_ja": "1回アイス奢ってみ?"
     },
     {
       "description": {
@@ -955,9 +1107,13 @@
         "love",
         "sadness"
       ],
+      "has_text": true,
       "id": "223750979",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ショートケーキのおねがい…ケーキおごって…"
@@ -978,7 +1134,8 @@
         "ショートケーキ",
         "スイーツ",
         "おやつ"
-      ]
+      ],
+      "text_ja": "おねがい…ケーキおごって…"
     },
     {
       "description": {
@@ -988,6 +1145,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "223750980",
       "intent": [
         "request",
@@ -1012,7 +1170,8 @@
         "肉",
         "ダジャレ",
         "ごちそう"
-      ]
+      ],
+      "text_ja": "ステーキって素敵でしょ?奢りたいでしょ?"
     },
     {
       "description": {
@@ -1022,6 +1181,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "223750981",
       "intent": [
         "request"
@@ -1045,7 +1205,8 @@
         "おやつ",
         "食べ歩き",
         "おねだり"
-      ]
+      ],
+      "text_ja": "チーズハットグおごって"
     },
     {
       "description": {
@@ -1054,9 +1215,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "223750982",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ポテチと板チョコのおかしおごってよ〜"
@@ -1077,7 +1242,8 @@
         "ポテチ",
         "チョコ",
         "おやつ"
-      ]
+      ],
+      "text_ja": "おかしおごってよ〜"
     },
     {
       "description": {
@@ -1087,6 +1253,7 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "223750983",
       "intent": [
         "request"
@@ -1110,7 +1277,8 @@
         "コーラ",
         "飲み物",
         "おねだり"
-      ]
+      ],
+      "text_ja": "せめてジュースだけでも奢って"
     },
     {
       "description": {
@@ -1119,6 +1287,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "223750984",
       "intent": [
         "request",
@@ -1137,13 +1306,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "おごって",
         "たこ焼き",
         "関西弁",
         "おやつ",
         "おねだり"
-      ]
+      ],
+      "text_ja": "たこ焼き奢ってくれてもええんやで?"
     },
     {
       "description": {
@@ -1153,9 +1326,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "223750985",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "乾杯ジョッキのお酒奢って"
@@ -1176,7 +1353,8 @@
         "ビール",
         "飲み会",
         "乾杯"
-      ]
+      ],
+      "text_ja": "お酒奢って"
     },
     {
       "description": {
@@ -1185,6 +1363,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "223750986",
       "intent": [
         "request"
@@ -1202,13 +1381,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "おごって",
         "何か奢って",
         "文字スタンプ",
         "おねだり",
         "シンプル"
-      ]
+      ],
+      "text_ja": "何か奢って"
     },
     {
       "description": {
@@ -1218,6 +1401,7 @@
         "sadness",
         "excitement"
       ],
+      "has_text": true,
       "id": "223750987",
       "intent": [
         "request"
@@ -1241,7 +1425,8 @@
         "文字スタンプ",
         "おねだり",
         "ユーモア"
-      ]
+      ],
+      "text_ja": "誰でもいいから奢って"
     },
     {
       "description": {
@@ -1251,6 +1436,7 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "223750988",
       "intent": [
         "request"
@@ -1274,7 +1460,8 @@
         "文字スタンプ",
         "おねだり",
         "ユーモア"
-      ]
+      ],
+      "text_ja": "何でもいいからおごって。"
     },
     {
       "description": {
@@ -1284,6 +1471,7 @@
         "anger",
         "excitement"
       ],
+      "has_text": true,
       "id": "223750989",
       "intent": [
         "request"
@@ -1307,7 +1495,8 @@
         "集中線",
         "文字スタンプ",
         "ネタ"
-      ]
+      ],
+      "text_ja": "奢れ"
     }
   ],
   "license": "CC0-1.0",

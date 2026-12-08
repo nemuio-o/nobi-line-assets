@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、お祝い・質問・応援などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +21,10 @@
       "id": "32772",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "元気な手振り"
@@ -41,6 +56,9 @@
       "intent": [
         "ok"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "明るい了解"
       },
@@ -68,6 +86,9 @@
         "confusion"
       ],
       "id": "32774",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "戸惑いの視線"
       },
@@ -96,6 +117,10 @@
         "excitement"
       ],
       "id": "32775",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "きらめく喜び"
       },
@@ -126,6 +151,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "丁寧なお礼"
       },
@@ -139,6 +167,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "茶色の髪",
         "両手を合わせる",
@@ -155,6 +186,9 @@
       "id": "32777",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "力強い応援"
@@ -186,6 +220,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "しょんぼり謝罪"
       },
@@ -199,6 +236,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "茶色の髪",
         "手を組む",
@@ -213,6 +253,9 @@
         "joy"
       ],
       "id": "32779",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "笑顔のピース"
       },
@@ -240,6 +283,10 @@
         "love"
       ],
       "id": "32780",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ハートを届ける"
       },
@@ -253,6 +300,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "長い茶髪",
         "笑顔",
@@ -268,6 +318,10 @@
         "joy"
       ],
       "id": "32781",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "恋する笑顔"
       },
@@ -295,6 +349,10 @@
         "calm"
       ],
       "id": "32782",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "静かな内緒話"
       },
@@ -326,6 +384,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "輝くピース"
       },
@@ -353,6 +415,10 @@
         "joy"
       ],
       "id": "32784",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "眼鏡のいたずら笑い"
       },
@@ -380,6 +446,9 @@
         "joy"
       ],
       "id": "32785",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ふわふわご機嫌"
       },
@@ -393,6 +462,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "紫色の髪",
         "両手を広げる",
@@ -407,6 +479,9 @@
         "calm"
       ],
       "id": "32786",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "立ち姿の小動物"
       },
@@ -435,6 +510,9 @@
         "calm"
       ],
       "id": "32787",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ぐっすり休憩"
       },
@@ -462,6 +540,9 @@
         "joy"
       ],
       "id": "32788",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "豪快な笑い"
       },
@@ -492,6 +573,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "首をかしげる疑問"
       },
@@ -519,6 +603,9 @@
         "tired"
       ],
       "id": "32790",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "額に手を当てる"
       },
@@ -546,6 +633,9 @@
         "excitement"
       ],
       "id": "32791",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "元気な呼びかけ"
       },
@@ -577,6 +667,11 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "仲良しのお祝い"
       },
@@ -605,6 +700,10 @@
         "excitement"
       ],
       "id": "32793",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "花束と笑顔"
       },
@@ -632,6 +731,10 @@
         "anger"
       ],
       "id": "32794",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "むっとした横顔"
       },
@@ -663,6 +766,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "月夜のおやすみ"
       },
@@ -690,6 +797,9 @@
         "excitement"
       ],
       "id": "32796",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "勢いあるじゃれ合い"
       },
@@ -721,6 +831,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "喜びのハイタッチ"
       },
@@ -748,6 +861,9 @@
         "confusion"
       ],
       "id": "32798",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "無言の戸惑い"
       },
@@ -761,6 +877,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "青い髪",
         "無表情",
@@ -775,6 +894,9 @@
         "calm"
       ],
       "id": "32799",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "温かいひと休み"
       },
@@ -802,6 +924,9 @@
         "sadness"
       ],
       "id": "32800",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "暗がりの落ち込み"
       },
@@ -829,6 +954,10 @@
         "love"
       ],
       "id": "32801",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "花を添えた照れ顔"
       },
@@ -856,6 +985,10 @@
         "surprise"
       ],
       "id": "32802",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "びっくり振り返り"
       },
@@ -885,6 +1018,10 @@
       "id": "32803",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "両手で太鼓判"
@@ -916,6 +1053,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "考え込む眼鏡"
       },
@@ -943,6 +1084,9 @@
         "joy"
       ],
       "id": "32805",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "いたずらなウインク"
       },
@@ -956,6 +1100,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "茶髪",
         "ウインク",
@@ -973,6 +1120,9 @@
       "id": "32806",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "元気なピース"
@@ -1005,6 +1155,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "両手を広げる喜び"
       },
@@ -1032,6 +1185,9 @@
         "anger"
       ],
       "id": "32808",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "不機嫌な横目"
       },
@@ -1060,6 +1216,10 @@
         "gratitude"
       ],
       "id": "32809",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "寄り添う二人"
       },
@@ -1073,6 +1233,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "二人組",
         "抱き合う",
@@ -1088,6 +1251,10 @@
         "gratitude"
       ],
       "id": "32810",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "胸元のハート"
       },
@@ -1117,6 +1284,9 @@
       "id": "32811",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "耳付き帽子の呼びかけ"

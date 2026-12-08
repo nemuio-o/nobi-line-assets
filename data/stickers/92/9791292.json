@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、お願い・同意・あいさつなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +20,10 @@
       "id": "255676062",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "朝食プレートを運ぶコック姿の白くま"
@@ -43,6 +57,9 @@
       "id": "255676063",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ハンバーグプレートを差し出すコック白くま"
@@ -78,6 +95,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "蝶の羽をつけて飛ぶ白くまのやほー"
       },
@@ -108,10 +129,15 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "255676065",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "着物姿で正座する白くまのよろしくお願いします"
@@ -126,6 +152,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "くま",
         "ぬいぐるみ",
@@ -133,7 +162,8 @@
         "着物",
         "敬語",
         "和風"
-      ]
+      ],
+      "text_ja": "よろしくお願いします。"
     },
     {
       "description": {
@@ -146,6 +176,11 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "パンケーキを前に舌を出す白くまのOK"
@@ -177,10 +212,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "255676067",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ティーカップに入る白くまの了解です"
@@ -195,6 +235,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "くま",
         "ぬいぐるみ",
@@ -202,7 +245,8 @@
         "敬語",
         "ティーカップ",
         "返事"
-      ]
+      ],
+      "text_ja": "了解です"
     },
     {
       "description": {
@@ -215,6 +259,9 @@
       "id": "255676068",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "風船を背負って丸太に座る白くまのThank you"
@@ -229,6 +276,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "くま",
         "ぬいぐるみ",
@@ -246,9 +296,15 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "255676069",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "アイスを抱える白くまのありがとうございます"
@@ -263,6 +319,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "くま",
         "ぬいぐるみ",
@@ -270,7 +330,8 @@
         "敬語",
         "アイス",
         "感謝"
-      ]
+      ],
+      "text_ja": "Thank you"
     },
     {
       "description": {
@@ -285,6 +346,10 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "エプロンとパーマ頭で構える白くまのまかしとき"
       },
@@ -298,6 +363,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "くま",
         "ぬいぐるみ",
@@ -316,6 +384,10 @@
         "calm"
       ],
       "id": "255676071",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "動物たちに頼られる白くま"
       },
@@ -347,6 +419,10 @@
         "excitement"
       ],
       "id": "255676072",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "目を輝かせて感涙する白くまの神…"
       },
@@ -378,6 +454,9 @@
         "joy"
       ],
       "id": "255676073",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "相手を指して感心する白くまの天才。"
       },
@@ -412,6 +491,11 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "コーヒー豆に囲まれる白くまのカフェろぉ"
       },
@@ -425,6 +509,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "くま",
         "ぬいぐるみ",
@@ -442,7 +529,12 @@
         "surprise",
         "joy"
       ],
+      "has_text": true,
       "id": "255676075",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "コーヒーを吹き出す白くまのぶふっ"
       },
@@ -463,7 +555,8 @@
         "爆笑",
         "驚き",
         "コーヒー"
-      ]
+      ],
+      "text_ja": "ぶふっ"
     },
     {
       "description": {
@@ -474,6 +567,9 @@
         "surprise"
       ],
       "id": "255676076",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "縫い目が破れて綿が出る白くまのがーん"
       },
@@ -508,6 +604,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "自分で縫い目を直す白くまの頑張ります"
       },
@@ -521,6 +620,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "くま",
         "ぬいぐるみ",
@@ -537,7 +639,12 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "255676078",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "雨の中で涙をこぼす白くまのホロリ…"
       },
@@ -558,7 +665,8 @@
         "ホロリ",
         "悲しい",
         "感動"
-      ]
+      ],
+      "text_ja": "ホロリ…"
     },
     {
       "description": {
@@ -569,6 +677,9 @@
         "fear"
       ],
       "id": "255676079",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ひよこを見て慌てる白くまのええっ…"
       },
@@ -599,7 +710,12 @@
         "fear",
         "surprise"
       ],
+      "has_text": true,
       "id": "255676080",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "へそくりのお菓子箱を抱えて焦る白くまのぎくっ"
       },
@@ -620,7 +736,8 @@
         "バレた",
         "お菓子",
         "焦る"
-      ]
+      ],
+      "text_ja": "へそくり"
     },
     {
       "description": {
@@ -630,10 +747,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "255676081",
       "intent": [
         "agree",
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "星を背にポーズを決める白くまのナイッスーゥ"
@@ -648,6 +770,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "くま",
         "ぬいぐるみ",
@@ -655,7 +780,8 @@
         "褒める",
         "星",
         "ノリノリ"
-      ]
+      ],
+      "text_ja": "NICE"
     },
     {
       "description": {
@@ -666,6 +792,10 @@
         "excitement"
       ],
       "id": "255676082",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "羽と星の杖で飛ぶ白くまのぱたぱたぱた…"
       },
@@ -700,6 +830,10 @@
         "question",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "天使の羽で現れる白くまの呼んだ？"
       },
@@ -713,6 +847,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "くま",
         "ぬいぐるみ",
@@ -731,6 +868,10 @@
         "surprise"
       ],
       "id": "255676084",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハートに包まれて胸を押さえる白くまのトクン…"
       },
@@ -744,6 +885,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "くま",
         "ぬいぐるみ",
@@ -762,6 +906,9 @@
         "excitement"
       ],
       "id": "255676085",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "鼻血を出して倒れる白くまのか、かわいい…"
       },
@@ -775,6 +922,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "くま",
         "ぬいぐるみ",
@@ -793,6 +943,9 @@
         "joy"
       ],
       "id": "255676086",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "大きな鮭を抱えて喜ぶ白くまのテンションあがるー"
       },
@@ -824,6 +977,10 @@
         "calm"
       ],
       "id": "255676087",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "くまラテアートを抱えて癒やされる白くま"
       },
@@ -837,6 +994,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "くま",
         "ぬいぐるみ",
@@ -859,6 +1019,10 @@
         "comfort",
         "encourage"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ピンクのドーナツから顔を出す白くまの気遣い"
       },
@@ -872,6 +1036,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "くま",
         "ぬいぐるみ",
@@ -890,6 +1057,9 @@
         "sadness"
       ],
       "id": "255676089",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "頬に手を当てて悩む白くまのくまったな…"
       },
@@ -903,6 +1073,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "くま",
         "ぬいぐるみ",
@@ -919,7 +1092,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "255676090",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "3枚の写真を差し出す白くまの写真送ります"
       },
@@ -933,6 +1111,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "くま",
         "ぬいぐるみ",
@@ -940,7 +1121,8 @@
         "送信",
         "連絡",
         "星"
-      ]
+      ],
+      "text_ja": "写真送ります"
     },
     {
       "description": {
@@ -952,6 +1134,10 @@
       "id": "255676091",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "写真に囲まれてねだる白くまの写真送って下さい"
@@ -966,6 +1152,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "くま",
         "ぬいぐるみ",
@@ -987,6 +1177,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "洗濯バサミで干される白くまのしばしお待ちを…"
       },
@@ -1000,6 +1194,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "くま",
         "ぬいぐるみ",
@@ -1020,6 +1217,10 @@
       "id": "255676093",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "チャッカマンでケーキに火を灯す白くまのおめでとう"
@@ -1052,6 +1253,10 @@
         "joy"
       ],
       "id": "255676094",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ひよこを頭に乗せて赤面する白くまの照れ"
       },
@@ -1065,6 +1270,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "くま",
         "ぬいぐるみ",
@@ -1082,9 +1291,13 @@
         "sadness",
         "love"
       ],
+      "has_text": true,
       "id": "255676095",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "うつ伏せで頬杖をつく白くまのかまってほしいなー"
@@ -1106,7 +1319,8 @@
         "甘える",
         "寂しい",
         "ゴロゴロ"
-      ]
+      ],
+      "text_ja": "かまってほしいなー"
     },
     {
       "description": {
@@ -1117,6 +1331,10 @@
         "joy"
       ],
       "id": "255676096",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "リュックを背負って歩き出す白くまのレッツゴー！"
       },
@@ -1146,7 +1364,12 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "255676097",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "黒板を指して説明する先生白くまの重要です"
       },
@@ -1160,6 +1383,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "くま",
         "ぬいぐるみ",
@@ -1167,7 +1393,8 @@
         "先生",
         "黒板",
         "連絡"
-      ]
+      ],
+      "text_ja": "重要です"
     },
     {
       "description": {
@@ -1180,6 +1407,10 @@
       "id": "255676098",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "スマホを握って待つ白くまのお返事待ってるね"
@@ -1194,6 +1425,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "くま",
         "ぬいぐるみ",
@@ -1214,6 +1448,10 @@
       "id": "255676099",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "枕と毛布を引きずる白くまのおやしゅみ…"
@@ -1248,6 +1486,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "笑顔で手を振る白くまのじゃあね"
       },
@@ -1278,9 +1519,13 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "255676101",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "半透明になって消えていく白くまのすぅ…"
@@ -1295,6 +1540,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "くま",
         "ぬいぐるみ",
@@ -1302,7 +1550,8 @@
         "消える",
         "フェードアウト",
         "シュール"
-      ]
+      ],
+      "text_ja": "すぅ…"
     }
   ],
   "license": "CC0-1.0",

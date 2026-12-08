@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "family",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "食べ物・グルメモチーフを中心に、あいさつ・慰め・気遣い・応援などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -7,6 +18,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "288069542",
       "intent": [
         "greeting"
@@ -30,7 +42,8 @@
         "歯磨き",
         "朝",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おはよう"
     },
     {
       "description": {
@@ -40,9 +53,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "288069543",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "チューリップに水やりしながら見送る母"
@@ -63,7 +80,8 @@
         "水やり",
         "見送り",
         "チューリップ"
-      ]
+      ],
+      "text_ja": "良い一日を"
     },
     {
       "description": {
@@ -72,7 +90,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "288069544",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "音符の中で頬に手を当ててニコッとする母"
       },
@@ -92,7 +114,8 @@
         "笑顔",
         "ご機嫌",
         "音符"
-      ]
+      ],
+      "text_ja": "ニコッ"
     },
     {
       "description": {
@@ -101,6 +124,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "288069545",
       "name": {
         "ja": "洗濯機を回しながら照れ笑いする母"
@@ -121,7 +145,8 @@
         "家事",
         "えへっ",
         "照れる"
-      ]
+      ],
+      "text_ja": "えへっ"
     },
     {
       "description": {
@@ -163,10 +188,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "288069547",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "台所で野菜を切りながら労う母"
@@ -181,13 +210,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お母さん",
         "お疲れ様",
         "料理",
         "家事",
         "台所"
-      ]
+      ],
+      "text_ja": "おつかれさま"
     },
     {
       "description": {
@@ -197,6 +230,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "288069548",
       "intent": [
         "encourage"
@@ -220,7 +254,8 @@
         "タオル",
         "エール",
         "元気"
-      ]
+      ],
+      "text_ja": "応援してるよ"
     },
     {
       "description": {
@@ -230,6 +265,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "288069549",
       "intent": [
         "encourage"
@@ -253,7 +289,8 @@
         "腕まくり",
         "気合",
         "家事"
-      ]
+      ],
+      "text_ja": "がんばる!!"
     },
     {
       "description": {
@@ -262,6 +299,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "288069550",
       "name": {
         "ja": "雑巾で窓ガラスをキュッキュッと拭く母"
@@ -276,13 +314,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お母さん",
         "掃除",
         "窓拭き",
         "雑巾",
         "家事"
-      ]
+      ],
+      "text_ja": "キュッキュッ"
     },
     {
       "description": {
@@ -291,6 +333,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "288069551",
       "name": {
         "ja": "口元を押さえてクククッと忍び笑いする母"
@@ -311,7 +354,8 @@
         "笑い",
         "楽しい",
         "リアクション"
-      ]
+      ],
+      "text_ja": "クククッ"
     },
     {
       "description": {
@@ -320,10 +364,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "288069552",
       "intent": [
         "comfort",
         "farewell"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "青い傘を差し出して持ち物を気遣う母"
@@ -344,7 +393,8 @@
         "雨",
         "気遣い",
         "見送り"
-      ]
+      ],
+      "text_ja": "カサ忘れずに"
     },
     {
       "description": {
@@ -353,6 +403,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "288069553",
       "intent": [
         "request",
@@ -377,7 +428,8 @@
         "お願い",
         "挨拶",
         "笑顔"
-      ]
+      ],
+      "text_ja": "よ・ろ・し・く"
     },
     {
       "description": {
@@ -387,7 +439,11 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "288069554",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "茶柱の立った湯呑みに微笑む母"
       },
@@ -407,7 +463,8 @@
         "茶柱",
         "お茶",
         "幸運"
-      ]
+      ],
+      "text_ja": "いい予感…"
     },
     {
       "description": {
@@ -417,6 +474,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "288069555",
       "name": {
         "ja": "胸を撫で下ろしてホッと安心する母"
@@ -437,7 +495,8 @@
         "安心",
         "安堵",
         "ひと安心"
-      ]
+      ],
+      "text_ja": "ホッ"
     },
     {
       "description": {
@@ -447,6 +506,7 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "288069556",
       "intent": [
         "thanks"
@@ -470,7 +530,8 @@
         "協力",
         "感謝",
         "敬礼"
-      ]
+      ],
+      "text_ja": "ご協力ありがとう"
     },
     {
       "description": {
@@ -479,6 +540,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "288069557",
       "name": {
         "ja": "頭をかいて照れ笑いする母"
@@ -499,7 +561,8 @@
         "恥ずかしい",
         "笑顔",
         "嬉しい"
-      ]
+      ],
+      "text_ja": "照れるな〜"
     },
     {
       "description": {
@@ -508,6 +571,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "288069558",
       "name": {
         "ja": "体を揺らして謙遜する母"
@@ -528,7 +592,8 @@
         "謙遜",
         "照れる",
         "笑顔"
-      ]
+      ],
+      "text_ja": "それほどでも〜"
     },
     {
       "description": {
@@ -538,7 +603,11 @@
         "fear",
         "sadness"
       ],
+      "has_text": true,
       "id": "288069559",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "お茶をこぼして嫌な予感に青ざめる母"
       },
@@ -558,7 +627,8 @@
         "不安",
         "ハプニング",
         "お茶"
-      ]
+      ],
+      "text_ja": "イヤな予感…"
     },
     {
       "description": {
@@ -597,7 +667,11 @@
         "calm",
         "excitement"
       ],
+      "has_text": true,
       "id": "288069561",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "壁に貼った節約の標語を指さす母"
       },
@@ -611,13 +685,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "お母さん",
         "節約",
         "貼り紙",
         "家計",
         "標語"
-      ]
+      ],
+      "text_ja": "節約"
     },
     {
       "description": {
@@ -627,6 +705,7 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "288069562",
       "intent": [
         "question"
@@ -650,7 +729,8 @@
         "覗く",
         "ドア",
         "質問"
-      ]
+      ],
+      "text_ja": "もしや？"
     },
     {
       "description": {
@@ -660,9 +740,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "288069563",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ろうそく付きケーキで誕生日を祝う母"
@@ -683,7 +767,8 @@
         "おめでとう",
         "ケーキ",
         "お祝い"
-      ]
+      ],
+      "text_ja": "おたんじょう日おめでとう"
     },
     {
       "description": {
@@ -693,6 +778,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "288069564",
       "name": {
         "ja": "一日一善の看板を持って微笑む母"
@@ -713,7 +799,8 @@
         "看板",
         "親切",
         "笑顔"
-      ]
+      ],
+      "text_ja": "一日一善"
     },
     {
       "description": {
@@ -723,6 +810,7 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "288069565",
       "intent": [
         "celebrate",
@@ -747,7 +835,8 @@
         "拍手",
         "褒める",
         "感動"
-      ]
+      ],
+      "text_ja": "えらいっ!!"
     },
     {
       "description": {
@@ -757,6 +846,7 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "288069566",
       "name": {
         "ja": "黄色いソファで膝を抱えて感動する母"
@@ -777,7 +867,8 @@
         "感動",
         "涙",
         "ソファ"
-      ]
+      ],
+      "text_ja": "じーん"
     },
     {
       "description": {
@@ -787,6 +878,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "288069567",
       "intent": [
         "greeting"
@@ -810,7 +902,8 @@
         "呼びかけ",
         "ドア",
         "家族"
-      ]
+      ],
+      "text_ja": "おーい"
     },
     {
       "description": {
@@ -819,6 +912,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "288069568",
       "intent": [
         "greeting"
@@ -842,7 +936,8 @@
         "帰ったよ",
         "ただいま",
         "連絡"
-      ]
+      ],
+      "text_ja": "帰ったよ〜"
     },
     {
       "description": {
@@ -851,7 +946,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "288069569",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "団子とお茶を前に両手を上げる母"
       },
@@ -871,7 +970,8 @@
         "団子",
         "休憩",
         "お茶"
-      ]
+      ],
+      "text_ja": "おやつタイム"
     },
     {
       "description": {
@@ -881,6 +981,7 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "288069570",
       "name": {
         "ja": "黄色いソファに横になって休憩する母"
@@ -901,7 +1002,8 @@
         "ソファ",
         "ゴロゴロ",
         "リラックス"
-      ]
+      ],
+      "text_ja": "休憩タイム"
     },
     {
       "description": {
@@ -910,7 +1012,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "288069571",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "鍋でカレーを煮込みながら知らせる母"
       },
@@ -930,7 +1036,8 @@
         "晩ごはん",
         "料理",
         "家族"
-      ]
+      ],
+      "text_ja": "今夜はカレーよ"
     },
     {
       "description": {
@@ -940,7 +1047,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "288069572",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "花ときらめきの中で大きく跳ねる母"
       },
@@ -960,7 +1071,8 @@
         "ワクワク",
         "ジャンプ",
         "笑顔"
-      ]
+      ],
+      "text_ja": "た・の・し・み〜"
     },
     {
       "description": {
@@ -969,10 +1081,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "288069573",
       "intent": [
         "question",
         "comfort"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "おやつを食べつつ迎えを申し出る母"
@@ -993,7 +1109,8 @@
         "お迎え",
         "家族",
         "気遣い"
-      ]
+      ],
+      "text_ja": "迎え行こうか"
     },
     {
       "description": {
@@ -1003,6 +1120,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "288069574",
       "intent": [
         "request"
@@ -1026,7 +1144,8 @@
         "連絡",
         "ソファ",
         "家族"
-      ]
+      ],
+      "text_ja": "電話してね"
     },
     {
       "description": {
@@ -1036,6 +1155,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "288069575",
       "intent": [
         "request",
@@ -1060,7 +1180,8 @@
         "指切り",
         "笑顔",
         "家族"
-      ]
+      ],
+      "text_ja": "約束ね"
     },
     {
       "description": {
@@ -1070,6 +1191,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "288069576",
       "name": {
         "ja": "編み物をしながら穏やかに待つ母"
@@ -1084,13 +1206,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "お母さん",
         "待ってます",
         "編み物",
         "毛糸",
         "のんびり"
-      ]
+      ],
+      "text_ja": "待ってまーす"
     },
     {
       "description": {
@@ -1130,6 +1256,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "288069578",
       "name": {
         "ja": "湯船に浸かって極楽顔をする母"
@@ -1150,7 +1277,8 @@
         "入浴",
         "リラックス",
         "極楽"
-      ]
+      ],
+      "text_ja": "はぁ〜"
     },
     {
       "description": {
@@ -1160,6 +1288,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "288069579",
       "intent": [
         "answer"
@@ -1177,13 +1306,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "お母さん",
         "お風呂",
         "風呂上がり",
         "パジャマ",
         "連絡"
-      ]
+      ],
+      "text_ja": "お風呂入ってました"
     },
     {
       "description": {
@@ -1193,6 +1326,7 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "288069580",
       "intent": [
         "comfort"
@@ -1216,7 +1350,8 @@
         "ドライヤー",
         "夜",
         "気遣い"
-      ]
+      ],
+      "text_ja": "ゆっくり休んでね"
     },
     {
       "description": {
@@ -1226,6 +1361,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "288069581",
       "intent": [
         "farewell"
@@ -1249,7 +1385,8 @@
         "パジャマ",
         "就寝",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おやすみ〜!!"
     }
   ],
   "license": "CC0-1.0",

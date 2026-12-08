@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、同意・慰め・気遣い・別れ・おやすみなどのやり取りに使えるくだけたネット・若者風表現のスタンプセット（全40種）。"
+    },
+    "tone": "slang"
+  },
   "items": [
     {
       "description": {
@@ -7,10 +18,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "711523569",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ドーナツ文字を掲げるOK"
@@ -31,7 +46,8 @@
         "OK",
         "ドーナツ",
         "了解"
-      ]
+      ],
+      "text_ja": "O"
     },
     {
       "description": {
@@ -41,10 +57,15 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "711523570",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "サーモン寿司のかしこまりました。"
@@ -59,13 +80,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "インコ",
         "寿司",
         "かしこまりました",
         "敬語",
         "了解"
-      ]
+      ],
+      "text_ja": "かしこまりました。"
     },
     {
       "description": {
@@ -75,9 +100,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "711523571",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "ピザを分けるThank you!"
@@ -98,7 +128,8 @@
         "ありがとう",
         "ピザ",
         "感謝"
-      ]
+      ],
+      "text_ja": "Thank you!"
     },
     {
       "description": {
@@ -111,6 +142,10 @@
       "id": "711523572",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "フラペチーノとありがと!"
@@ -141,10 +176,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "711523573",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "たこ焼きになってかまへんで"
@@ -159,13 +198,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "インコ",
         "たこ焼き",
         "かまへんで",
         "関西弁",
         "OK"
-      ]
+      ],
+      "text_ja": "かまへんで"
     },
     {
       "description": {
@@ -175,9 +218,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "711523574",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "ショートケーキでおつかれさまです"
@@ -198,7 +246,8 @@
         "ケーキ",
         "スイーツ",
         "労い"
-      ]
+      ],
+      "text_ja": "おつかれさまです"
     },
     {
       "description": {
@@ -208,9 +257,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "711523575",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ゆで卵とクロワッサンでおはようございます"
@@ -231,7 +284,8 @@
         "おはようございます",
         "朝食",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おはようございます"
     },
     {
       "description": {
@@ -241,10 +295,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "711523576",
       "intent": [
         "greeting",
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "ラテアートのHave a nice day!"
@@ -265,7 +324,8 @@
         "コーヒー",
         "カフェ",
         "挨拶"
-      ]
+      ],
+      "text_ja": "Have a nice day!"
     },
     {
       "description": {
@@ -275,10 +335,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "711523577",
       "intent": [
         "farewell",
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "小籠包とお気をつけて"
@@ -299,7 +363,8 @@
         "小籠包",
         "見送り",
         "気遣い"
-      ]
+      ],
+      "text_ja": "お気をつけて"
     },
     {
       "description": {
@@ -309,9 +374,14 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "711523578",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "オムライス布団でおやすみなさい…"
@@ -332,7 +402,8 @@
         "オムライス",
         "睡眠",
         "夜"
-      ]
+      ],
+      "text_ja": "おやすみなさい…"
     },
     {
       "description": {
@@ -344,6 +415,10 @@
       "id": "711523579",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "カップ麺を抑えるしばしまて"
@@ -373,9 +448,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "711523580",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "ラーメンの中からへいおまち!"
@@ -396,7 +476,8 @@
         "へいおまち",
         "食べ物",
         "元気"
-      ]
+      ],
+      "text_ja": "へいおまち!"
     },
     {
       "description": {
@@ -406,9 +487,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "711523581",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "回転寿司で今行く〜"
@@ -429,7 +515,8 @@
         "回転寿司",
         "寿司",
         "移動中"
-      ]
+      ],
+      "text_ja": "今行く〜"
     },
     {
       "description": {
@@ -439,9 +526,13 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "711523582",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ティーカップからムリしないでね"
@@ -462,7 +553,8 @@
         "ティーカップ",
         "気遣い",
         "労い"
-      ]
+      ],
+      "text_ja": "ムリしないでね"
     },
     {
       "description": {
@@ -473,6 +565,10 @@
         "joy"
       ],
       "id": "711523583",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "クレープに入って外出中"
       },
@@ -502,9 +598,13 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "711523584",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "生牡蠣の上でどんまい"
@@ -519,13 +619,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "インコ",
         "どんまい",
         "牡蠣",
         "慰め",
         "シュール"
-      ]
+      ],
+      "text_ja": "どんまい"
     },
     {
       "description": {
@@ -535,10 +639,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "711523585",
       "intent": [
         "question",
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "カクテルグラスからハナシきこか?"
@@ -559,7 +667,8 @@
         "カクテル",
         "相談",
         "夜"
-      ]
+      ],
+      "text_ja": "ハナシきこか?"
     },
     {
       "description": {
@@ -572,6 +681,10 @@
       "id": "711523586",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "クリームソーダのそーだそーだ"
@@ -602,7 +715,11 @@
         "excitement",
         "surprise"
       ],
+      "has_text": true,
       "id": "711523587",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おでん鍋に入ってアツい"
       },
@@ -622,7 +739,8 @@
         "おでん",
         "鍋",
         "熱い"
-      ]
+      ],
+      "text_ja": "アツい"
     },
     {
       "description": {
@@ -632,9 +750,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "711523588",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "カツ丼の横で勝つる"
@@ -649,13 +771,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "オカメインコ",
         "カツ丼",
         "勝つる",
         "応援",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "勝つる"
     },
     {
       "description": {
@@ -665,7 +791,12 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "711523589",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "チョココロネに入ってしんどい…"
       },
@@ -685,7 +816,8 @@
         "チョココロネ",
         "パン",
         "疲れ"
-      ]
+      ],
+      "text_ja": "しんどい…"
     },
     {
       "description": {
@@ -695,7 +827,12 @@
         "surprise",
         "anger"
       ],
+      "has_text": true,
       "id": "711523590",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "カレーポットから火を吹く辛。"
       },
@@ -715,7 +852,8 @@
         "カレー",
         "火を吹く",
         "激辛"
-      ]
+      ],
+      "text_ja": "辛。"
     },
     {
       "description": {
@@ -726,6 +864,10 @@
         "surprise"
       ],
       "id": "711523591",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "燃えるフライパンの炎上"
       },
@@ -739,6 +881,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "インコ",
         "炎上",
@@ -755,7 +900,12 @@
         "surprise",
         "sadness"
       ],
+      "has_text": true,
       "id": "711523592",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "4段アイスが崩れるOh…"
       },
@@ -775,7 +925,8 @@
         "ハプニング",
         "ショック",
         "スイーツ"
-      ]
+      ],
+      "text_ja": "Oh…"
     },
     {
       "description": {
@@ -785,9 +936,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "711523593",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "卵かけご飯の上で天才か?"
@@ -802,13 +958,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "鳥",
         "天才か",
         "卵かけご飯",
         "称賛",
         "ご飯"
-      ]
+      ],
+      "text_ja": "天才か?"
     },
     {
       "description": {
@@ -818,7 +978,12 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "711523594",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "エビフライになってアゲッ"
       },
@@ -832,13 +997,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "鳥",
         "エビフライ",
         "アゲ",
         "テンション高い",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "アゲッ"
     },
     {
       "description": {
@@ -848,9 +1017,14 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "711523595",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "チョコケーキにろうそくと尊い"
@@ -871,7 +1045,8 @@
         "ケーキ",
         "誕生日",
         "推し活"
-      ]
+      ],
+      "text_ja": "尊い"
     },
     {
       "description": {
@@ -881,9 +1056,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "711523596",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "目玉焼きハンバーグの最&高"
@@ -898,13 +1077,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "鳥",
         "最&高",
         "最高",
         "ハンバーグ",
         "目玉焼き"
-      ]
+      ],
+      "text_ja": "最&高"
     },
     {
       "description": {
@@ -914,7 +1097,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "711523597",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "豪華な海鮮丼のRich"
       },
@@ -928,13 +1116,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "鳥",
         "海鮮丼",
         "リッチ",
         "豪華",
         "グルメ"
-      ]
+      ],
+      "text_ja": "Rich"
     },
     {
       "description": {
@@ -944,7 +1136,13 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "711523598",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "鮭弁当でやさしさ"
       },
@@ -958,13 +1156,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "文鳥",
         "やさしさ",
         "お弁当",
         "鮭",
         "ほっこり"
-      ]
+      ],
+      "text_ja": "やさしさ"
     },
     {
       "description": {
@@ -974,7 +1176,11 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "711523599",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "食品サンプルパスタの上でフェイク"
       },
@@ -988,13 +1194,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "文鳥",
         "フェイク",
         "パスタ",
         "食品サンプル",
         "シュール"
-      ]
+      ],
+      "text_ja": "フェイク"
     },
     {
       "description": {
@@ -1003,9 +1213,14 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "711523600",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "ドーナツの穴からどうなってるの…"
@@ -1020,13 +1235,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "鳥",
         "どうなってるの",
         "ドーナツ",
         "疑問",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "どうなってるの…"
     },
     {
       "description": {
@@ -1035,7 +1254,12 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "711523601",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "桜餅と柏餅で甘いな…"
       },
@@ -1055,7 +1279,8 @@
         "和菓子",
         "桜餅",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "甘いな…"
     },
     {
       "description": {
@@ -1065,9 +1290,14 @@
         "anger",
         "calm"
       ],
+      "has_text": true,
       "id": "711523602",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "ホットケーキの横でほっとけ"
@@ -1082,13 +1312,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "鳥",
         "ほっとけ",
         "ホットケーキ",
         "パンケーキ",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "ほっとけ"
     },
     {
       "description": {
@@ -1099,6 +1333,10 @@
         "joy"
       ],
       "id": "711523603",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "プリンアラモードの安定感"
       },
@@ -1128,7 +1366,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "711523604",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ハンバーガーとドリンクのジャンキー"
       },
@@ -1148,7 +1391,8 @@
         "ハンバーガー",
         "ジャンクフード",
         "ご飯"
-      ]
+      ],
+      "text_ja": "ジャンキー"
     },
     {
       "description": {
@@ -1158,7 +1402,12 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "711523605",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "2つのおにぎりのぎゅっ…"
       },
@@ -1172,13 +1421,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "鳥",
         "ぎゅっ",
         "おにぎり",
         "かわいい",
         "食べ物"
-      ]
+      ],
+      "text_ja": "ぎゅっ…"
     },
     {
       "description": {
@@ -1188,9 +1441,13 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "711523606",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "BLTサンドの上でBビッグLラブTってこと?"
@@ -1211,7 +1468,8 @@
         "BLT",
         "ビッグLOVE",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "Bビッグ Lラブ Tってこと?"
     },
     {
       "description": {
@@ -1221,9 +1479,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "711523607",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "生ビールジョッキで乾杯するピャー!"
@@ -1244,7 +1507,8 @@
         "乾杯",
         "ピャー",
         "飲み会"
-      ]
+      ],
+      "text_ja": "ピャー!"
     },
     {
       "description": {
@@ -1253,7 +1517,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "711523608",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "パエリア鍋を囲むShare"
       },
@@ -1273,7 +1541,8 @@
         "シェア",
         "パエリア",
         "パーティー"
-      ]
+      ],
+      "text_ja": "Share"
     }
   ],
   "license": "CC0-1.0",

@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "family"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、別れ・おやすみ・あいさつ・お礼などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,11 @@
       "id": "909107121",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "切り株でお茶を飲みおはようございますと挨拶するパンダとリス"
@@ -41,10 +57,16 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "909107122",
       "intent": [
         "greeting",
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "カップの中から今日もよい一日をと顔を出すパンダとリス"
@@ -65,7 +87,8 @@
         "よい一日を",
         "マグカップ",
         "秋"
-      ]
+      ],
+      "text_ja": "今日もよい一日を"
     },
     {
       "description": {
@@ -77,6 +100,11 @@
       "id": "909107123",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "大きな紅葉の葉を持ってこんにちはと挨拶するパンダとリス"
@@ -111,6 +139,10 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ろうそくを灯して遅くにすみませんと謝るパンダとリス"
       },
@@ -124,6 +156,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "パンダ",
         "リス",
@@ -143,6 +178,11 @@
       "id": "909107125",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "三日月に腰掛けてこんばんはと挨拶するパンダとリス"
@@ -177,6 +217,11 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "青い布団に寄り添っておやすみなさいと眠るパンダとリス"
       },
@@ -209,6 +254,10 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ニット帽姿でいいですねと喜ぶパンダとリス"
       },
@@ -238,6 +287,10 @@
         "surprise"
       ],
       "id": "909107128",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "帽子が飛ぶほどえーっっっと驚くパンダとリス"
       },
@@ -270,6 +323,10 @@
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "片手を挙げてはーいっと返事するパンダとリス"
@@ -304,6 +361,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "マフラー姿でOKですと両手を上げるパンダとリス"
       },
@@ -337,6 +398,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "丁寧に立って承知しましたと応じるパンダとリス"
       },
@@ -350,6 +415,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "パンダ",
         "リス",
@@ -370,6 +438,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ニット帽を脱いでわかりましたと応じるパンダとリス"
       },
@@ -383,6 +455,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "パンダ",
         "リス",
@@ -403,6 +478,11 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "どんぐりと木の実の中でありがとうございますと感謝するパンダとリス"
       },
@@ -416,6 +496,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "パンダ",
         "リス",
@@ -435,6 +518,10 @@
       "id": "909107134",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "ハロウィンかぼちゃの中からありがとうと喜ぶパンダとリス"
@@ -469,6 +556,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "寄り添ってありがたいですと感謝するパンダとリス"
       },
@@ -498,6 +589,11 @@
         "joy"
       ],
       "id": "909107136",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "七輪で焼き魚をパタパタ仰ぐパンダとリス"
       },
@@ -532,6 +628,10 @@
         "greeting",
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "緑のニット帽でペコリとお辞儀するパンダとリス"
       },
@@ -545,6 +645,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "パンダ",
         "リス",
@@ -562,6 +665,11 @@
         "excitement"
       ],
       "id": "909107138",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "飛び跳ねてわーい♪と大喜びするパンダとリス"
       },
@@ -592,6 +700,11 @@
         "excitement"
       ],
       "id": "909107139",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "いちょうの葉を散らしてとってもたのしみですと喜ぶパンダとリス"
       },
@@ -622,6 +735,11 @@
         "joy"
       ],
       "id": "909107140",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "たくさんのハートに囲まれて微笑むパンダとリス"
       },
@@ -635,6 +753,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パンダ",
         "リス",
@@ -654,6 +775,10 @@
       "id": "909107141",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "手を振ってちょっと待ってねと引き止めるパンダとリス"
@@ -688,6 +813,10 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "拳を上げてお互いがんばろーと励まし合うパンダとリス"
       },
@@ -721,6 +850,11 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "山積みの段ボールを抱えて届いたよーと報告するパンダとリス"
       },
@@ -752,6 +886,10 @@
       "id": "909107144",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "キックボードに乗りながら気をつけてねと手を振るパンダとリス"
@@ -785,6 +923,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "緑のニット帽でいってきまーすと歩き出すパンダとリス"
       },
@@ -816,6 +958,11 @@
       "id": "909107146",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "大きなキノコの上からいってらっしゃーいと見送るパンダとリス"
@@ -850,6 +997,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "黄色いニット帽で手を挙げかえりますと伝えるパンダとリス"
       },
@@ -881,6 +1032,10 @@
       "id": "909107148",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "ドアを開けてただいまと顔を出すパンダとリス"
@@ -915,6 +1070,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ベンチに並んで座りまだですか？と待つパンダとリス"
       },
@@ -948,6 +1107,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "マフラーをなびかせ急いでますと全力で走るパンダとリス"
       },
@@ -978,6 +1141,11 @@
         "calm"
       ],
       "id": "909107151",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "こたつから転がり出てひきこもり中なパンダとリス"
       },
@@ -1010,6 +1178,11 @@
       "id": "909107152",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "一つのマフラーを分け合いさむくなってきましたねと寄り添うパンダとリス"
@@ -1045,6 +1218,10 @@
         "farewell",
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "こたつに顎を乗せ今日も一日おつかれさまでしたと労うパンダとリス"
       },
@@ -1058,6 +1235,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "パンダ",
         "リス",
@@ -1079,6 +1260,11 @@
         "farewell",
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "焚き火で焼き芋を囲みおつかれさまですと労うパンダとリス"
       },
@@ -1092,6 +1278,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "パンダ",
         "リス",
@@ -1113,6 +1302,11 @@
         "farewell",
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "大きな秋刀魚にまたがりおつかれさんまと労うパンダとリス"
       },
@@ -1126,6 +1320,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "パンダ",
         "リス",
@@ -1144,6 +1341,10 @@
       "id": "909107156",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "カレンダーをめくり今年もあと少しですねと話すパンダとリス"
@@ -1178,6 +1379,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "毛布を羽織り温かい飲み物でおだいじにと気遣うパンダとリス"
       },
@@ -1211,6 +1416,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "もこもこの防寒着でかぜひかないようにねと気遣うパンダとリス"
       },
@@ -1224,6 +1433,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パンダ",
         "リス",
@@ -1243,6 +1455,11 @@
       "id": "909107159",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "湯気の立つ土鍋を囲みお体にきをつけておすごしくださいと伝えるパンダとリス"
@@ -1274,6 +1491,10 @@
         "joy"
       ],
       "id": "909107160",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "頭に手ぬぐいを乗せて五右衛門風呂に浸かるパンダとリス"
       },

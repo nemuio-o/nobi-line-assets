@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "family",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、応援・慰め・気遣い・返答などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -12,6 +23,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "任せちょけ（夜の通りで佇む志士）"
@@ -41,6 +55,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "939560458",
       "intent": [
         "ok",
@@ -59,13 +74,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "幕末",
         "ドラマ風",
         "剣士",
         "承知",
         "刀"
-      ]
+      ],
+      "text_ja": "承知した"
     },
     {
       "description": {
@@ -78,6 +97,10 @@
       "id": "939560459",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "おつかれさま（湯呑みを差し出す剣士）"
@@ -92,6 +115,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "幕末",
         "ドラマ風",
@@ -108,7 +134,11 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "939560460",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "面白くなってきた（地図を前に笑う志士）"
       },
@@ -128,7 +158,8 @@
         "志士",
         "地図",
         "不敵"
-      ]
+      ],
+      "text_ja": "面白くなってきた"
     },
     {
       "description": {
@@ -141,6 +172,10 @@
       "intent": [
         "comfort",
         "encourage"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "心配いらん（石段で手を差し出す大柄な志士）"
@@ -174,6 +209,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ちょいと待ちな（文机で制止する男性）"
       },
@@ -202,9 +240,14 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "939560463",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "今向かう（夜の雨道を走る志士）"
@@ -225,7 +268,8 @@
         "走る",
         "雨",
         "移動"
-      ]
+      ],
+      "text_ja": "今向かう"
     },
     {
       "description": {
@@ -238,6 +282,10 @@
       "id": "939560464",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "一歩踏み出そう（書物を抱え手を伸ばす学者）"
@@ -272,6 +320,9 @@
         "answer",
         "farewell"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "確かめてくる（障子を開けて振り向く男性）"
       },
@@ -304,6 +355,10 @@
       "id": "939560466",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "無事でよかった（安堵する着物女性）"
@@ -338,6 +393,9 @@
       "intent": [
         "comfort",
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "なんとかなる（夜道で微笑む志士）"
@@ -405,6 +463,11 @@
         "comfort",
         "request"
       ],
+      "motif": [
+        "human",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "ちょっと休もう（縁側でお茶を勧める剣士）"
       },
@@ -434,9 +497,13 @@
         "excitement",
         "anger"
       ],
+      "has_text": true,
       "id": "939560470",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "やるしかない（決意を固める志士）"
@@ -457,7 +524,8 @@
         "志士",
         "決意",
         "覚悟"
-      ]
+      ],
+      "text_ja": "やるしかない"
     },
     {
       "description": {
@@ -470,6 +538,10 @@
       "intent": [
         "answer",
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "話を聞こう（落ち着いて向き合う男性）"
@@ -504,6 +576,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "無理せんでよか（気遣う大柄な志士）"
       },
@@ -517,6 +592,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "幕末",
         "ドラマ風",
@@ -532,9 +610,14 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "939560473",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "あと少し！（書状を持って走る志士）"
@@ -555,7 +638,8 @@
         "走る",
         "あと少し",
         "応援"
-      ]
+      ],
+      "text_ja": "あと少し！"
     },
     {
       "description": {
@@ -568,6 +652,11 @@
       "id": "939560474",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "きっとできる（本を手に励ます学者）"
@@ -598,9 +687,14 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "939560475",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "少し時間をくれ（書状を前に考える男性）"
@@ -621,7 +715,8 @@
         "保留",
         "考える",
         "待って"
-      ]
+      ],
+      "text_ja": "少し時間をくれ"
     },
     {
       "description": {
@@ -635,6 +730,9 @@
       "intent": [
         "comfort",
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "待ってるから（夕暮れの町で佇む女性）"
@@ -665,7 +763,12 @@
         "surprise",
         "fear"
       ],
+      "has_text": true,
       "id": "939560477",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "まさか…（手紙を見て驚く志士）"
       },
@@ -685,7 +788,8 @@
         "志士",
         "驚き",
         "手紙"
-      ]
+      ],
+      "text_ja": "まさか…"
     },
     {
       "description": {
@@ -759,10 +863,14 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "939560480",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "それでいこう（地図を指し決断する志士）"
@@ -783,7 +891,8 @@
         "志士",
         "同意",
         "決断"
-      ]
+      ],
+      "text_ja": "それでいこう"
     },
     {
       "description": {
@@ -795,6 +904,10 @@
       "id": "939560481",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "すまんかった（頭を下げる大柄な志士）"
@@ -825,10 +938,14 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "939560482",
       "intent": [
         "celebrate",
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "お見事（感心して微笑む男性）"
@@ -849,7 +966,8 @@
         "称賛",
         "笑顔",
         "和装"
-      ]
+      ],
+      "text_ja": "お見事"
     },
     {
       "description": {
@@ -859,9 +977,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "939560483",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "間に合った！（駆け込んできた志士）"
@@ -882,7 +1004,8 @@
         "到着",
         "安堵",
         "走る"
-      ]
+      ],
+      "text_ja": "間に合った！"
     },
     {
       "description": {
@@ -894,6 +1017,10 @@
       "id": "939560484",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "焦らなくていい（穏やかに語る学者）"
@@ -924,10 +1051,15 @@
         "calm",
         "surprise"
       ],
+      "has_text": true,
       "id": "939560485",
       "intent": [
         "agree",
         "answer"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "なるほど（書状を読み納得する男性）"
@@ -948,7 +1080,8 @@
         "なるほど",
         "納得",
         "書状"
-      ]
+      ],
+      "text_ja": "なるほど"
     },
     {
       "description": {
@@ -961,6 +1094,9 @@
       "id": "939560486",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ありがとう（小箱を抱え微笑む女性）"
@@ -996,6 +1132,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "おかえり（川辺の夕景で迎える女性）"
       },
@@ -1025,10 +1164,14 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "939560488",
       "intent": [
         "ok",
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "俺に任せろ（橋の上で手を伸ばす志士）"
@@ -1049,7 +1192,8 @@
         "志士",
         "頼もしい",
         "橋"
-      ]
+      ],
+      "text_ja": "俺に任せろ"
     },
     {
       "description": {
@@ -1062,6 +1206,11 @@
       "id": "939560489",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "信じて進もう（凛々しく手を差し出す学者）"
@@ -1092,9 +1241,13 @@
         "excitement",
         "anger"
       ],
+      "has_text": true,
       "id": "939560490",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ここで決める（机を叩く志士）"
@@ -1115,7 +1268,8 @@
         "志士",
         "決意",
         "勝負"
-      ]
+      ],
+      "text_ja": "ここで決める"
     },
     {
       "description": {
@@ -1128,6 +1282,10 @@
       "id": "939560491",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "話が見えた（燭台の前で閃く男性）"
@@ -1158,10 +1316,15 @@
         "calm",
         "excitement"
       ],
+      "has_text": true,
       "id": "939560492",
       "intent": [
         "answer",
         "farewell"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "あとで説明する（急いで振り返る男性）"
@@ -1182,7 +1345,8 @@
         "急ぐ",
         "説明",
         "和装"
-      ]
+      ],
+      "text_ja": "あとで説明する"
     },
     {
       "description": {
@@ -1197,6 +1361,9 @@
         "comfort",
         "ok"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "大丈夫じゃ（穏やかに頷く大柄な志士）"
       },
@@ -1210,6 +1377,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "幕末",
         "ドラマ風",
@@ -1229,6 +1399,10 @@
       "id": "939560494",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "もうひと踏ん張り（夜の町で励ます志士）"
@@ -1262,6 +1436,9 @@
       "id": "939560495",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "覚悟はいいか（刀を構える剣士）"

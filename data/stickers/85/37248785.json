@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "family"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、同意・了解・OK・返答などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -40,6 +51,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "913839778",
       "intent": [
         "greeting"
@@ -63,7 +75,8 @@
         "手振り",
         "挨拶",
         "お知らせ"
-      ]
+      ],
+      "text_ja": "杏仁豆腐便り"
     },
     {
       "description": {
@@ -173,6 +186,9 @@
         "calm"
       ],
       "id": "913839782",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ひんやりね"
       },
@@ -287,6 +303,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "杏仁豆腐",
         "よゆう",
@@ -308,6 +327,9 @@
         "ok",
         "answer"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ばっちり"
       },
@@ -321,6 +343,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "杏仁豆腐",
         "ばっちり",
@@ -387,6 +412,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "杏仁豆腐",
         "ありがとう",
@@ -502,6 +530,7 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "913839792",
       "intent": [
         "thanks"
@@ -519,13 +548,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "杏仁豆腐",
         "ありがとう",
         "お辞儀",
         "感謝",
         "青文字"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -584,6 +617,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "杏仁豆腐",
         "ごめんね",
@@ -718,6 +754,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "杏仁豆腐",
         "すごい",
@@ -738,6 +777,9 @@
       "intent": [
         "celebrate",
         "encourage"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "えらい"
@@ -786,6 +828,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "杏仁豆腐",
         "よろしく",
@@ -1058,6 +1103,9 @@
         "love"
       ],
       "id": "913839809",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "えへへ"
       },
@@ -1149,6 +1197,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ありがと助かる"
       },
@@ -1214,6 +1265,9 @@
       "id": "913839814",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "おめでとう"

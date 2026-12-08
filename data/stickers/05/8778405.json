@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "食べ物・グルメモチーフを中心に、同意・お祝い・あいさつなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +21,9 @@
       "id": "223383086",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ありがとうございます！"
@@ -25,6 +38,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "柿",
         "いちご",
@@ -92,6 +108,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "果物",
         "マスカット",
@@ -108,6 +127,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "223383089",
       "intent": [
         "ok",
@@ -132,7 +152,8 @@
         "果物",
         "了解です",
         "承諾"
-      ]
+      ],
+      "text_ja": "了解です！"
     },
     {
       "description": {
@@ -179,6 +200,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "いいと思います！"
       },
@@ -208,9 +232,13 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "223383092",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ステキ"
@@ -225,13 +253,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "柿",
         "果物",
         "ステキ",
         "ハート",
         "称賛"
-      ]
+      ],
+      "text_ja": "ステキ"
     },
     {
       "description": {
@@ -275,6 +307,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "223383094",
       "name": {
         "ja": "たのしみ"
@@ -289,13 +322,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "さくらんぼ",
         "果物",
         "たのしみ",
         "期待",
         "わくわく"
-      ]
+      ],
+      "text_ja": "たのしみ"
     },
     {
       "description": {
@@ -318,6 +355,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "さくらんぼ",
         "果物",
@@ -365,6 +405,9 @@
         "joy"
       ],
       "id": "223383097",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "フルーツ！(楽しみにしています)"
       },
@@ -394,6 +437,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "223383098",
       "intent": [
         "greeting",
@@ -412,13 +456,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "柿",
         "果物",
         "よろしく",
         "丁寧",
         "挨拶"
-      ]
+      ],
+      "text_ja": "どうぞよろしくおねがい致します。"
     },
     {
       "description": {
@@ -479,6 +527,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "柿",
         "果物",
@@ -494,7 +545,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "223383101",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "キラッ"
       },
@@ -508,13 +564,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "いちご",
         "果物",
         "キラキラ",
         "笑顔",
         "可愛い"
-      ]
+      ],
+      "text_ja": "キラ"
     },
     {
       "description": {
@@ -556,6 +617,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "223383103",
       "intent": [
         "answer"
@@ -579,7 +641,8 @@
         "封筒",
         "連絡",
         "あとで"
-      ]
+      ],
+      "text_ja": "またのちほど"
     },
     {
       "description": {
@@ -592,6 +655,10 @@
       "id": "223383104",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "夜分遅くにすみません！"
@@ -670,6 +737,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "柿",
         "果物",
@@ -704,6 +774,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "柿",
         "果物",
@@ -737,6 +810,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "もも",
         "果物",
@@ -756,6 +832,10 @@
       "id": "223383109",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "おやすみなさい"
@@ -804,6 +884,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "キウイ",
         "果物",
@@ -822,6 +905,9 @@
       "id": "223383111",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "いまから帰ります！"
@@ -885,6 +971,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "223383113",
       "intent": [
         "request"
@@ -908,7 +995,8 @@
         "少し",
         "お待ちください",
         "手"
-      ]
+      ],
+      "text_ja": "少し"
     },
     {
       "description": {
@@ -952,6 +1040,9 @@
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "お任せします！"
@@ -1014,9 +1105,13 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "223383117",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ゆっくりどうぞ"
@@ -1037,7 +1132,8 @@
         "お茶",
         "ゆっくりどうぞ",
         "休憩"
-      ]
+      ],
+      "text_ja": "OCHA"
     },
     {
       "description": {
@@ -1061,6 +1157,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "柿",
         "果物",
@@ -1106,6 +1205,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "223383120",
       "name": {
         "ja": "HAPPY"
@@ -1120,13 +1220,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "柿",
         "果物",
         "HAPPY",
         "幸せ",
         "笑顔"
-      ]
+      ],
+      "text_ja": "HAPPY"
     },
     {
       "description": {
@@ -1136,9 +1240,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "223383121",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "Happy Birthday"
@@ -1159,7 +1267,8 @@
         "ケーキ",
         "誕生日",
         "お祝い"
-      ]
+      ],
+      "text_ja": "HappyBirthday"
     },
     {
       "description": {
@@ -1169,9 +1278,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "223383122",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "祝クラッカー"
@@ -1186,13 +1300,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "果物",
         "クラッカー",
         "祝",
         "お祝い",
         "紙吹雪"
-      ]
+      ],
+      "text_ja": "祝"
     },
     {
       "description": {
@@ -1205,6 +1323,10 @@
       "id": "223383123",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "おめでとう！"
@@ -1235,10 +1357,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "223383124",
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "よいお年を！"
@@ -1253,13 +1379,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "いちご",
         "果物",
         "よいお年を",
         "年末",
         "手を振る"
-      ]
+      ],
+      "text_ja": "＼よいお年を！／"
     },
     {
       "description": {
@@ -1268,10 +1398,16 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "223383125",
       "intent": [
         "greeting",
         "celebrate"
+      ],
+      "motif": [
+        "food",
+        "nature",
+        "text_only"
       ],
       "name": {
         "ja": "あけましておめでとうございます"
@@ -1292,7 +1428,8 @@
         "正月",
         "集合",
         "挨拶"
-      ]
+      ],
+      "text_ja": "あけましておめでとうございます"
     }
   ],
   "license": "CC0-1.0",

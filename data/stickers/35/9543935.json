@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、同意・お願い・了解・OKなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +18,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "247905766",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ありがとう"
@@ -25,13 +40,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルシーズー",
         "写真",
         "ありがとう",
         "笑顔",
         "ハート"
-      ]
+      ],
+      "text_ja": "＼ありがとう／"
     },
     {
       "description": {
@@ -41,9 +60,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "247905767",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "やっほー!!"
@@ -58,13 +82,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルシーズー",
         "写真",
         "やっほー",
         "挨拶",
         "星"
-      ]
+      ],
+      "text_ja": "やっほー!!"
     },
     {
       "description": {
@@ -74,10 +102,15 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "247905768",
       "intent": [
         "thanks",
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "お疲れ様です"
@@ -92,13 +125,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "マルシーズー",
         "写真",
         "お疲れ様です",
         "お座り",
         "ハート"
-      ]
+      ],
+      "text_ja": "お疲れ様です"
     },
     {
       "description": {
@@ -108,7 +146,11 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "247905769",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "なんとも言えません…"
       },
@@ -122,13 +164,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルシーズー",
         "写真",
         "なんとも言えない",
         "微妙",
         "半目"
-      ]
+      ],
+      "text_ja": "なんとも言えません…"
     },
     {
       "description": {
@@ -138,10 +184,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "247905770",
       "intent": [
         "comfort",
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "お気をつけて〜！"
@@ -156,13 +206,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルシーズー",
         "写真",
         "ヘルメット",
         "誘導灯",
         "気をつけて"
-      ]
+      ],
+      "text_ja": "お気をつけて〜！"
     },
     {
       "description": {
@@ -171,7 +225,11 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "247905771",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "考え中"
       },
@@ -185,13 +243,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "マルシーズー",
         "写真",
         "考え中",
         "ピンクほっぺ",
         "正面"
-      ]
+      ],
+      "text_ja": "考え中"
     },
     {
       "description": {
@@ -200,10 +263,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "247905772",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "了解です"
@@ -218,13 +286,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop",
+        "realistic"
+      ],
       "tags": [
         "マルシーズー",
         "写真",
         "了解",
         "笑顔",
         "キラキラ"
-      ]
+      ],
+      "text_ja": "＼了解です／"
     },
     {
       "description": {
@@ -234,7 +307,12 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "247905773",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "うふっ"
       },
@@ -248,13 +326,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "マルシーズー",
         "写真",
         "うふっ",
         "二足立ち",
         "可愛い"
-      ]
+      ],
+      "text_ja": "うふっ"
     },
     {
       "description": {
@@ -263,7 +346,11 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "247905774",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "!!!"
       },
@@ -277,13 +364,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルシーズー",
         "写真",
         "びっくり",
         "驚き",
         "伏せ"
-      ]
+      ],
+      "text_ja": "!!!"
     },
     {
       "description": {
@@ -293,7 +384,11 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "247905775",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "!?"
       },
@@ -307,13 +402,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルシーズー",
         "写真",
         "びっくり",
         "振り向き",
         "集中線"
-      ]
+      ],
+      "text_ja": "!?"
     },
     {
       "description": {
@@ -323,9 +422,13 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "247905776",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "マジで!?"
@@ -340,13 +443,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルシーズー",
         "写真",
         "マジで",
         "驚き",
         "首かしげ"
-      ]
+      ],
+      "text_ja": "マジで!?"
     },
     {
       "description": {
@@ -355,7 +462,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "247905777",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "うぅ…"
       },
@@ -369,13 +480,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルシーズー",
         "写真",
         "泣く",
         "涙",
         "うぅ"
-      ]
+      ],
+      "text_ja": "うぅ…"
     },
     {
       "description": {
@@ -384,7 +499,11 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "247905778",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "やってられるかー!!"
       },
@@ -398,13 +517,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルシーズー",
         "写真",
         "怒り",
         "吠える",
         "稲妻"
-      ]
+      ],
+      "text_ja": "やってられるかー!!"
     },
     {
       "description": {
@@ -413,7 +536,11 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "247905779",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "やる気出ません"
       },
@@ -427,13 +554,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルシーズー",
         "写真",
         "やる気出ない",
         "脱力",
         "斜め"
-      ]
+      ],
+      "text_ja": "やる気出ません"
     },
     {
       "description": {
@@ -443,7 +574,12 @@
         "tired",
         "joy"
       ],
+      "has_text": true,
       "id": "247905780",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "お腹すいた〜"
       },
@@ -457,13 +593,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "マルシーズー",
         "写真",
         "お腹すいた",
         "ケーキ",
         "舌出し"
-      ]
+      ],
+      "text_ja": "お腹すいた〜"
     },
     {
       "description": {
@@ -472,7 +613,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "247905781",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "残念…。"
       },
@@ -486,13 +631,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルシーズー",
         "写真",
         "残念",
         "涙",
         "しょんぼり"
-      ]
+      ],
+      "text_ja": "残念…。"
     },
     {
       "description": {
@@ -501,10 +650,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "247905782",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "いいね!!"
@@ -519,13 +672,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "マルシーズー",
         "写真",
         "いいね",
         "お座り",
         "可愛い"
-      ]
+      ],
+      "text_ja": "いいね!!"
     },
     {
       "description": {
@@ -535,9 +693,13 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "247905783",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "神…"
@@ -552,13 +714,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop",
+        "realistic"
+      ],
       "tags": [
         "マルシーズー",
         "写真",
         "神",
         "キラキラ",
         "崇拝"
-      ]
+      ],
+      "text_ja": "神…"
     },
     {
       "description": {
@@ -568,7 +735,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "247905784",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "わーい!!"
       },
@@ -582,13 +754,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "マルシーズー",
         "写真",
         "わーい",
         "笑顔",
         "ハート"
-      ]
+      ],
+      "text_ja": "わーい!!"
     },
     {
       "description": {
@@ -598,7 +775,11 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "247905785",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "がーーん!!"
       },
@@ -612,13 +793,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルシーズー",
         "写真",
         "がーん",
         "ショック",
         "幽霊"
-      ]
+      ],
+      "text_ja": "がーーん!!"
     },
     {
       "description": {
@@ -628,10 +813,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "247905786",
       "intent": [
         "thanks",
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ぺこり"
@@ -646,13 +835,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "マルシーズー",
         "写真",
         "ぺこり",
         "お辞儀",
         "挨拶"
-      ]
+      ],
+      "text_ja": "ぺこり"
     },
     {
       "description": {
@@ -661,10 +855,16 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "247905787",
       "intent": [
         "answer",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
       ],
       "name": {
         "ja": "はーい！"
@@ -679,13 +879,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "マルシーズー",
         "写真",
         "はーい",
         "お手",
         "ハート"
-      ]
+      ],
+      "text_ja": "はーい！"
     },
     {
       "description": {
@@ -695,10 +900,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "247905788",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "よろしくです★"
@@ -713,13 +923,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルシーズー",
         "写真",
         "よろしく",
         "挨拶",
         "星"
-      ]
+      ],
+      "text_ja": "よろしくです★"
     },
     {
       "description": {
@@ -729,9 +943,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "247905789",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "サンキュー!!"
@@ -746,13 +965,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "マルシーズー",
         "写真",
         "サンキュー",
         "ウインク",
         "感謝"
-      ]
+      ],
+      "text_ja": "サンキュー!!"
     },
     {
       "description": {
@@ -762,7 +986,11 @@
         "surprise",
         "fear"
       ],
+      "has_text": true,
       "id": "247905790",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "焦りました…"
       },
@@ -776,13 +1004,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルシーズー",
         "写真",
         "焦り",
         "汗",
         "伏せ"
-      ]
+      ],
+      "text_ja": "焦りました…"
     },
     {
       "description": {
@@ -792,10 +1024,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "247905791",
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "大丈夫です！"
@@ -810,13 +1046,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルシーズー",
         "写真",
         "大丈夫",
         "お座り",
         "安心"
-      ]
+      ],
+      "text_ja": "大丈夫です！"
     },
     {
       "description": {
@@ -826,9 +1066,14 @@
         "tired",
         "excitement"
       ],
+      "has_text": true,
       "id": "247905792",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "なんとか頑張ります"
@@ -843,13 +1088,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルシーズー",
         "写真",
         "頑張ります",
         "お手",
         "ため息"
-      ]
+      ],
+      "text_ja": "なんとか頑張ります"
     },
     {
       "description": {
@@ -859,9 +1108,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "247905793",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ファイトー！"
@@ -876,13 +1130,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルシーズー",
         "写真",
         "学ラン",
         "応援",
         "ファイト"
-      ]
+      ],
+      "text_ja": "ファイトー！"
     },
     {
       "description": {
@@ -892,9 +1150,13 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "247905794",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "無理しないでね"
@@ -909,13 +1171,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルシーズー",
         "写真",
         "無理しないで",
         "気遣い",
         "伏せ"
-      ]
+      ],
+      "text_ja": "無理しないでね"
     },
     {
       "description": {
@@ -925,9 +1191,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "247905795",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ねえねえ"
@@ -942,13 +1213,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルシーズー",
         "写真",
         "ねえねえ",
         "呼びかけ",
         "上目遣い"
-      ]
+      ],
+      "text_ja": "ねえねえ"
     },
     {
       "description": {
@@ -958,10 +1233,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "247905796",
       "intent": [
         "question",
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "予定どう？"
@@ -976,13 +1256,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルシーズー",
         "写真",
         "予定どう",
         "質問",
         "ハート"
-      ]
+      ],
+      "text_ja": "予定どう？"
     },
     {
       "description": {
@@ -991,9 +1275,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "247905797",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "すみません…"
@@ -1008,13 +1296,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルシーズー",
         "写真",
         "すみません",
         "謝罪",
         "汗"
-      ]
+      ],
+      "text_ja": "すみません…"
     },
     {
       "description": {
@@ -1024,9 +1316,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "247905798",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "遊ぼう！"
@@ -1041,13 +1337,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルシーズー",
         "写真",
         "遊ぼう",
         "ボール",
         "おもちゃ"
-      ]
+      ],
+      "text_ja": "遊ぼう！"
     },
     {
       "description": {
@@ -1056,7 +1356,11 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "247905799",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "むむっ"
       },
@@ -1070,13 +1374,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルシーズー",
         "写真",
         "むむっ",
         "首かしげ",
         "疑問"
-      ]
+      ],
+      "text_ja": "むむっ"
     },
     {
       "description": {
@@ -1086,10 +1394,15 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "247905800",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ぜひっ"
@@ -1104,13 +1417,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop",
+        "realistic"
+      ],
       "tags": [
         "マルシーズー",
         "写真",
         "ぜひっ",
         "ハート",
         "キラキラ"
-      ]
+      ],
+      "text_ja": "ぜひっ"
     },
     {
       "description": {
@@ -1120,9 +1438,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "247905801",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "だよね〜"
@@ -1137,13 +1459,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルシーズー",
         "写真",
         "だよね",
         "共感",
         "顔"
-      ]
+      ],
+      "text_ja": "＼だよね〜／"
     },
     {
       "description": {
@@ -1153,7 +1479,11 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "247905802",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おおおお!!!"
       },
@@ -1167,13 +1497,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop",
+        "realistic"
+      ],
       "tags": [
         "マルシーズー",
         "写真",
         "おおお",
         "感動",
         "キラキラ"
-      ]
+      ],
+      "text_ja": "おおおお!!!"
     },
     {
       "description": {
@@ -1182,9 +1517,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "247905803",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "いってきます！"
@@ -1199,13 +1538,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルシーズー",
         "写真",
         "帽子",
         "いってきます",
         "外出"
-      ]
+      ],
+      "text_ja": "いってきます！"
     },
     {
       "description": {
@@ -1214,9 +1557,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "247905804",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "帰ります！"
@@ -1231,13 +1579,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "マルシーズー",
         "写真",
         "ネクタイ",
         "帰ります",
         "退勤"
-      ]
+      ],
+      "text_ja": "帰ります！"
     },
     {
       "description": {
@@ -1247,9 +1599,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "247905805",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "お願いします。"
@@ -1264,13 +1620,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "マルシーズー",
         "写真",
         "お願いします",
         "お座り",
         "丁寧"
-      ]
+      ],
+      "text_ja": "お願いします。"
     }
   ],
   "license": "CC0-1.0",

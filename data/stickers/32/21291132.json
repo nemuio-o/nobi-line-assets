@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・お祝い・別れ・おやすみなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,10 @@
       "id": "543986646",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "「今年も十分がんばりました！」のたすきを掛けて喜ぶ白い猫"
@@ -25,6 +40,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "猫",
         "年末年始",
@@ -45,6 +63,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「OKでーす」と飛び出してサムズアップする白い猫"
       },
@@ -58,6 +79,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "OK",
@@ -75,6 +99,10 @@
         "joy"
       ],
       "id": "543986648",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "「来年からがんばります!!!」とポーズを決める白い猫"
       },
@@ -104,6 +132,10 @@
         "calm"
       ],
       "id": "543986649",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "「しらんけど」と赤い本を読みながら寝そべる白い猫"
       },
@@ -133,9 +165,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "543986650",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "「ありがとうございます!!」とハートの吹き出しで感謝する猫"
@@ -150,13 +187,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "猫",
         "ありがとう",
         "感謝",
         "ハート",
         "お礼"
-      ]
+      ],
+      "text_ja": "ありがとうございます!!"
     },
     {
       "description": {
@@ -166,6 +207,10 @@
         "excitement"
       ],
       "id": "543986651",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "「来年から本気だす」と拳を突き上げる白い猫"
       },
@@ -195,10 +240,14 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "543986652",
       "intent": [
         "refuse",
         "no"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「今年はむり」と両手で顔を覆いながら拒否する白い猫"
@@ -219,7 +268,8 @@
         "今年",
         "脱力",
         "年末"
-      ]
+      ],
+      "text_ja": "今年はむり"
     },
     {
       "description": {
@@ -230,6 +280,10 @@
         "calm"
       ],
       "id": "543986653",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "「来年やる」と本やゴミ袋に囲まれて体育座りする白い猫"
       },
@@ -260,6 +314,9 @@
         "joy"
       ],
       "id": "543986654",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「あくまで予定です あしからず」と大股で歩く白い猫"
       },
@@ -288,10 +345,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "543986655",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "「今が良ければそれでいい ぐっ!!」と親指を立てる白い猫"
@@ -312,7 +374,8 @@
         "ポジティブ",
         "サムズアップ",
         "肯定"
-      ]
+      ],
+      "text_ja": "今が良ければそれでいい"
     },
     {
       "description": {
@@ -323,6 +386,9 @@
         "confusion"
       ],
       "id": "543986656",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「まだあせる時間じゃない」と冷や汗でそわそわする白い猫"
       },
@@ -353,6 +419,9 @@
         "sadness"
       ],
       "id": "543986657",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「今年はもうあきらめよう…」と床に突っ伏す白い猫"
       },
@@ -382,7 +451,11 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "543986658",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「ちーーん」と仰向けに倒れておならをする白い猫"
       },
@@ -396,13 +469,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "ちーん",
         "脱力",
         "仰向け",
         "シュール"
-      ]
+      ],
+      "text_ja": "ブッ"
     },
     {
       "description": {
@@ -413,6 +490,9 @@
         "anger"
       ],
       "id": "543986659",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「来年こそは… くっ…」と拳を握りしめる白い猫"
       },
@@ -442,6 +522,9 @@
         "calm"
       ],
       "id": "543986660",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「先のことは知らん」と開脚ストレッチする白い猫"
       },
@@ -474,6 +557,9 @@
       "id": "543986661",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "クマのぬいぐるみを引きずって「え？」と振り返る白い猫"
@@ -508,6 +594,10 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "「寒いからむり」とピンクのこたつに埋もれる白い猫"
       },
@@ -521,6 +611,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "こたつ",
@@ -541,6 +634,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "「冬眠します」とみかんの乗ったこたつから手を振る猫"
       },
@@ -554,6 +651,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "冬眠",
@@ -571,6 +671,10 @@
         "tired"
       ],
       "id": "543986664",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "「春になったらよんで」とひよことこたつに潜る白い猫"
       },
@@ -601,6 +705,9 @@
         "excitement"
       ],
       "id": "543986665",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「ゴロゴロしまーす ヒャホー」と踊り出す白い猫"
       },
@@ -631,6 +738,10 @@
         "excitement"
       ],
       "id": "543986666",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "「あそぶ元気はある」と雪玉をゴロゴロ転がす白い猫"
       },
@@ -664,6 +775,11 @@
         "request",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "「あーそーぼー」と雪だるまの隣で手を振る白い猫"
       },
@@ -694,6 +810,9 @@
         "joy"
       ],
       "id": "543986668",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「経済まわそうぜ」とお札をばらまく白い猫"
       },
@@ -724,6 +843,9 @@
         "joy"
       ],
       "id": "543986669",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「わくわく」の文字に囲まれて体を揺らす白い猫"
       },
@@ -754,6 +876,10 @@
         "excitement"
       ],
       "id": "543986670",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "「もちでも食っとけ」とお餅を連続で投げつける白い猫"
       },
@@ -767,6 +893,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "餅",
@@ -787,6 +916,9 @@
       "intent": [
         "encourage",
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「毎日がんばってえらい!!」と飛び跳ねて褒める白い猫"
@@ -821,6 +953,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「今年の営業は終了しました。」と伏せて休む白い猫"
       },
@@ -850,10 +985,14 @@
         "anger",
         "sadness"
       ],
+      "has_text": true,
       "id": "543986673",
       "intent": [
         "refuse",
         "no"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「やだやだ」と暴れて駄々をこねる二匹の白い猫"
@@ -874,7 +1013,8 @@
         "駄々",
         "拒否",
         "暴れる"
-      ]
+      ],
+      "text_ja": "やだやだ"
     },
     {
       "description": {
@@ -888,6 +1028,10 @@
       "intent": [
         "celebrate",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "「メリークリスマス」とサンタ帽でトナカイに乗る白い猫"
@@ -922,6 +1066,11 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "「サンタさんへ 今年もいい子でした」と手紙を掲げる白い猫"
       },
@@ -953,6 +1102,9 @@
       "id": "543986676",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「ごほうびください プリーズ」と両手を差し出す白い猫"
@@ -986,6 +1138,9 @@
       "intent": [
         "greeting",
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「おひさしぶりです げんき？」と体を反らして挨拶する猫"
@@ -1021,6 +1176,9 @@
         "greeting",
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「来年もどうぞよろしく!!」と振り向いて挨拶する白い猫"
       },
@@ -1052,6 +1210,10 @@
       "id": "543986679",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "「またねー!!」と防寒帽でひよこと手を振る白い猫"
@@ -1087,6 +1249,10 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "「よいおとしを!!」とこたつに入って手を振る白い猫"
       },
@@ -1119,6 +1285,10 @@
       "id": "543986681",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "「良い年になりますように」と一富士二鷹三茄子と並ぶ猫"
@@ -1154,6 +1324,10 @@
         "greeting",
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "「あけましておめでとうございます」と袴姿でお辞儀する猫"
       },
@@ -1167,6 +1341,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "猫",
         "あけおめ",
@@ -1186,6 +1363,10 @@
       "id": "543986683",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "「今年もよろしくおねがいします」と門松から顔を出す猫"
@@ -1217,6 +1398,10 @@
         "calm"
       ],
       "id": "543986684",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "「寝正月サイコー」とみかんに寄りかかり親指を立てる猫"
       },
@@ -1246,6 +1431,10 @@
         "joy"
       ],
       "id": "543986685",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "「正月太り上等 イエイ!」とふっくらしてポーズをとる猫"
       },

@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、返答・慰め・気遣い・お願いなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,10 +18,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "792227273",
       "intent": [
         "encourage",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "安全第一と敬礼する防災黒猫"
@@ -32,7 +46,8 @@
         "防災",
         "安全第一",
         "敬礼"
-      ]
+      ],
+      "text_ja": "安全第一"
     },
     {
       "description": {
@@ -45,6 +60,9 @@
       "id": "792227274",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "警報がでてますとサイレンを鳴らす白猫"
@@ -78,6 +96,9 @@
       "id": "792227275",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "避難中ですと急いで走る防災黒猫"
@@ -113,6 +134,9 @@
         "comfort",
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "どうぞご安全に…と手を合わせる白猫"
       },
@@ -142,9 +166,13 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "792227277",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "無事ですと看板を持つ防災黒猫"
@@ -165,7 +193,8 @@
         "防災",
         "無事",
         "安否"
-      ]
+      ],
+      "text_ja": "無事です"
     },
     {
       "description": {
@@ -178,6 +207,9 @@
       "id": "792227278",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "みんな無事ですと嬉し涙の防災黒猫"
@@ -212,6 +244,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "安心しました…とほっと息を吐く白猫"
       },
@@ -245,6 +280,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "避難完了とリュックを抱える防災黒猫"
       },
@@ -258,6 +296,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "黒猫",
         "猫",
@@ -278,6 +319,9 @@
       "intent": [
         "question",
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "心配です…と汗を浮かべる白猫"
@@ -312,6 +356,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ありがとうございますと涙ぐむ黒猫"
       },
@@ -325,6 +372,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "黒猫",
         "猫",
@@ -346,6 +396,9 @@
         "thanks",
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "お気遣いありがとうございますと礼する黒猫"
       },
@@ -359,6 +412,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "黒猫",
         "猫",
@@ -378,6 +434,9 @@
       "id": "792227284",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "少しでもはやく色々と落ちつきますように…と祈る白猫"
@@ -411,6 +470,9 @@
       "intent": [
         "question",
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "大丈夫ですか？？と首をかしげる白猫"
@@ -446,6 +508,9 @@
         "answer",
         "ok"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "大丈夫です!!と両手を上げる黒猫"
       },
@@ -477,6 +542,9 @@
       "id": "792227287",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "なんとか大丈夫です…と震える黒猫"
@@ -511,6 +579,9 @@
         "answer",
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "大丈夫…ではない…かもです…と泣く黒猫"
       },
@@ -540,6 +611,9 @@
         "surprise"
       ],
       "id": "792227289",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ひぇ〜〜〜!!と毛を逆立てて驚く黒猫"
       },
@@ -569,6 +643,9 @@
         "sadness"
       ],
       "id": "792227290",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "こわいです…と丸まって震える黒猫"
       },
@@ -597,9 +674,13 @@
         "fear",
         "sadness"
       ],
+      "has_text": true,
       "id": "792227291",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "助けてくださいっSOSと看板を出す黒猫"
@@ -620,7 +701,8 @@
         "SOS",
         "助けて",
         "防災"
-      ]
+      ],
+      "text_ja": "SOS"
     },
     {
       "description": {
@@ -631,6 +713,9 @@
         "tired"
       ],
       "id": "792227292",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "もういやです…と突っ伏して泣く黒猫"
       },
@@ -663,6 +748,9 @@
       "intent": [
         "comfort",
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "お気をつけてと両手を広げる白猫"
@@ -697,6 +785,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "了解です!!とキリッと敬礼する黒猫"
       },
@@ -730,6 +821,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぐっと親指を立てる黒猫"
       },
@@ -759,6 +853,10 @@
         "sadness"
       ],
       "id": "792227296",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "はらペコ…とお腹を鳴らす黒猫"
       },
@@ -791,6 +889,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "電車うごきませんと電車の屋根に乗る黒猫"
       },
@@ -821,6 +923,9 @@
         "surprise"
       ],
       "id": "792227298",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "雷っ！とひよこを抱えて怯える黒猫"
       },
@@ -853,6 +958,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ゆれてますと机の下に隠れる黒猫"
       },
@@ -883,6 +992,9 @@
         "surprise"
       ],
       "id": "792227300",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "台風〜!!と黄色いレインコートで耐える黒猫"
       },
@@ -915,6 +1027,11 @@
       "id": "792227301",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "すごい雨ですと青い傘をさす黒猫"
@@ -949,6 +1066,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "帰宅困難ですとしょんぼりする黒猫"
       },
@@ -980,6 +1100,9 @@
       "id": "792227303",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "どこにいますか？？と赤いマップピンを持つ白猫"
@@ -1015,6 +1138,9 @@
         "comfort",
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "気をつけて帰ってきてねと窓から見守る白猫"
       },
@@ -1046,6 +1172,9 @@
       "id": "792227305",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "家にいますと赤い屋根の家で待機する黒猫"
@@ -1079,6 +1208,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "職場にいますとパソコン前で待機する黒猫"
       },
@@ -1111,6 +1244,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "学校にいますと校舎の前で待機する黒猫"
       },
@@ -1124,6 +1261,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "黒猫",
         "猫",
@@ -1142,6 +1282,10 @@
       "id": "792227308",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "充電が切れそうですと赤ランプのスマホを見る黒猫"
@@ -1176,6 +1320,9 @@
         "answer",
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "バッテリー節電の為連絡を控えますと伝える黒猫"
       },
@@ -1189,6 +1336,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "黒猫",
         "猫",
@@ -1208,6 +1358,10 @@
       "id": "792227310",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "おちついたら連絡くださいとスマホを持つ白猫"
@@ -1242,6 +1396,10 @@
         "farewell",
         "answer"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "また連絡しますとスマホを掲げる黒猫"
       },
@@ -1275,6 +1433,9 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おつかれさまですゆっくり休んでくださいねと寄り添う2匹"
       },
@@ -1288,6 +1449,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "黒猫",
         "白猫",

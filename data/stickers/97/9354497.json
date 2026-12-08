@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、了解・OK・質問・あいさつなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -7,9 +17,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "241246510",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "太陽と朝の挨拶をするおばけ"
@@ -24,13 +38,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おばけ",
         "おはよう",
         "挨拶",
         "太陽",
         "敬語"
-      ]
+      ],
+      "text_ja": "おはようございます"
     },
     {
       "description": {
@@ -39,6 +57,7 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "241246511",
       "intent": [
         "farewell"
@@ -56,13 +75,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おばけ",
         "おやすみ",
         "あくび",
         "睡眠",
         "敬語"
-      ]
+      ],
+      "text_ja": "おやすみなさい"
     },
     {
       "description": {
@@ -71,6 +94,7 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "241246512",
       "intent": [
         "greeting"
@@ -94,7 +118,8 @@
         "寝起き",
         "あくび",
         "ナイトキャップ"
-      ]
+      ],
+      "text_ja": "今、起きました。"
     },
     {
       "description": {
@@ -104,10 +129,15 @@
         "surprise",
         "fear"
       ],
+      "has_text": true,
       "id": "241246513",
       "intent": [
         "apology",
         "answer"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "布団から慌てて飛び起きるおばけ"
@@ -122,13 +152,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おばけ",
         "寝坊",
         "布団",
         "焦る",
         "敬語"
-      ]
+      ],
+      "text_ja": "寝ていました！"
     },
     {
       "description": {
@@ -138,10 +172,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "241246514",
       "intent": [
         "greeting",
         "comfort"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "熱いコーヒーを差し出すおばけ"
@@ -156,13 +194,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おばけ",
         "お疲れ様",
         "コーヒー",
         "労い",
         "敬語"
-      ]
+      ],
+      "text_ja": "お疲れ様です。"
     },
     {
       "description": {
@@ -171,6 +213,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "241246515",
       "intent": [
         "farewell"
@@ -194,7 +237,8 @@
         "見送り",
         "涙",
         "寂しい"
-      ]
+      ],
+      "text_ja": "いってらっしゃい"
     },
     {
       "description": {
@@ -204,6 +248,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "241246516",
       "intent": [
         "farewell"
@@ -221,13 +266,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おばけ",
         "行ってきます",
         "外出",
         "笑顔",
         "敬語"
-      ]
+      ],
+      "text_ja": "行ってきます"
     },
     {
       "description": {
@@ -237,9 +286,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "241246517",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "座布団に正座して出迎えるおばけ"
@@ -254,13 +307,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おばけ",
         "おかえり",
         "出迎え",
         "座布団",
         "敬語"
-      ]
+      ],
+      "text_ja": "お帰りなさい"
     },
     {
       "description": {
@@ -270,9 +327,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "241246518",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "両手におにぎりを持って食べるおばけ"
@@ -293,7 +355,8 @@
         "おにぎり",
         "食事",
         "笑顔"
-      ]
+      ],
+      "text_ja": "いただきまーす♪"
     },
     {
       "description": {
@@ -303,9 +366,13 @@
         "joy",
         "tired"
       ],
+      "has_text": true,
       "id": "241246519",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "山積みの皿の前で満腹のおばけ"
@@ -320,13 +387,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "おばけ",
         "ごちそうさま",
         "満腹",
         "食べ過ぎ",
         "食事"
-      ]
+      ],
+      "text_ja": "ごちそうさまでした"
     },
     {
       "description": {
@@ -336,9 +407,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "241246520",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ハートに囲まれて感謝するおばけ"
@@ -353,13 +428,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "おばけ",
         "ありがとう",
         "感謝",
         "ハート",
         "敬語"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -369,6 +449,7 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "241246521",
       "intent": [
         "answer"
@@ -386,13 +467,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おばけ",
         "どういたしまして",
         "お辞儀",
         "丁寧",
         "敬語"
-      ]
+      ],
+      "text_ja": "どういたしまして"
     },
     {
       "description": {
@@ -402,6 +487,7 @@
         "fear",
         "excitement"
       ],
+      "has_text": true,
       "id": "241246522",
       "intent": [
         "request"
@@ -419,13 +505,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おばけ",
         "お願い",
         "頼む",
         "必死",
         "敬語"
-      ]
+      ],
+      "text_ja": "おねがいします"
     },
     {
       "description": {
@@ -435,6 +525,7 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "241246523",
       "intent": [
         "apology"
@@ -452,13 +543,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おばけ",
         "謝罪",
         "申し訳ない",
         "お辞儀",
         "敬語"
-      ]
+      ],
+      "text_ja": "申し訳ございません"
     },
     {
       "description": {
@@ -467,6 +562,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "241246524",
       "intent": [
         "ok",
@@ -485,13 +581,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おばけ",
         "了解",
         "敬礼",
         "承知",
         "敬語"
-      ]
+      ],
+      "text_ja": "了解しました！"
     },
     {
       "description": {
@@ -500,6 +600,7 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "241246525",
       "intent": [
         "question"
@@ -517,13 +618,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おばけ",
         "質問",
         "どうした",
         "首をかしげる",
         "敬語"
-      ]
+      ],
+      "text_ja": "どうしました？"
     },
     {
       "description": {
@@ -533,6 +638,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "241246526",
       "intent": [
         "celebrate",
@@ -551,13 +657,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おばけ",
         "拍手",
         "褒める",
         "さすが",
         "敬語"
-      ]
+      ],
+      "text_ja": "さすがですね！"
     },
     {
       "description": {
@@ -566,6 +676,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "241246527",
       "intent": [
         "question",
@@ -584,13 +695,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おばけ",
         "相談",
         "声かけ",
         "ひょっこり",
         "敬語"
-      ]
+      ],
+      "text_ja": "ちょっとよろしいですか？"
     },
     {
       "description": {
@@ -600,6 +715,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "241246528",
       "intent": [
         "greeting",
@@ -618,13 +734,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おばけ",
         "失礼します",
         "土管",
         "挨拶",
         "敬語"
-      ]
+      ],
+      "text_ja": "失礼します。"
     },
     {
       "description": {
@@ -634,9 +754,13 @@
         "surprise",
         "calm"
       ],
+      "has_text": true,
       "id": "241246529",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "眼鏡をかけて本を読み納得するおばけ"
@@ -651,13 +775,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おばけ",
         "なるほど",
         "納得",
         "眼鏡",
         "読書"
-      ]
+      ],
+      "text_ja": "なるほどですね！"
     },
     {
       "description": {
@@ -666,6 +794,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "241246530",
       "intent": [
         "agree",
@@ -684,13 +813,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おばけ",
         "いいね",
         "賛成",
         "サムズアップ",
         "敬語"
-      ]
+      ],
+      "text_ja": "いいですね♪"
     },
     {
       "description": {
@@ -699,6 +832,7 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "241246531",
       "intent": [
         "question"
@@ -716,13 +850,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おばけ",
         "考える",
         "腕組み",
         "迷う",
         "敬語"
-      ]
+      ],
+      "text_ja": "どうですかね！？"
     },
     {
       "description": {
@@ -732,7 +870,11 @@
         "surprise",
         "sadness"
       ],
+      "has_text": true,
       "id": "241246532",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "ソフトクリームを落として驚くおばけ"
       },
@@ -752,7 +894,8 @@
         "ソフトクリーム",
         "落とす",
         "驚き"
-      ]
+      ],
+      "text_ja": "OMG!"
     },
     {
       "description": {
@@ -761,6 +904,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "241246533",
       "intent": [
         "ok",
@@ -779,13 +923,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おばけ",
         "御意",
         "承諾",
         "了解",
         "敬語"
-      ]
+      ],
+      "text_ja": "御意!!"
     },
     {
       "description": {
@@ -795,6 +943,7 @@
         "anger",
         "disgust"
       ],
+      "has_text": true,
       "id": "241246534",
       "intent": [
         "refuse",
@@ -813,13 +962,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おばけ",
         "拒否",
         "断る",
         "致しません",
         "敬語"
-      ]
+      ],
+      "text_ja": "致しません！"
     },
     {
       "description": {
@@ -829,6 +982,7 @@
         "anger",
         "disgust"
       ],
+      "has_text": true,
       "id": "241246535",
       "intent": [
         "refuse",
@@ -847,13 +1001,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おばけ",
         "お断り",
         "拒否",
         "ストップ",
         "敬語"
-      ]
+      ],
+      "text_ja": "お断り致します！"
     },
     {
       "description": {
@@ -862,6 +1020,7 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "241246536",
       "intent": [
         "question"
@@ -885,7 +1044,8 @@
         "マジ",
         "仰天",
         "リアクション"
-      ]
+      ],
+      "text_ja": "マジっすか！？"
     },
     {
       "description": {
@@ -895,7 +1055,11 @@
         "surprise",
         "fear"
       ],
+      "has_text": true,
       "id": "241246537",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ネズミに懐かれて仰天するおばけ"
       },
@@ -909,13 +1073,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おばけ",
         "驚き",
         "ネズミ",
         "絶叫",
         "敬語"
-      ]
+      ],
+      "text_ja": "驚きです！"
     },
     {
       "description": {
@@ -925,6 +1093,7 @@
         "excitement",
         "tired"
       ],
+      "has_text": true,
       "id": "241246538",
       "intent": [
         "encourage"
@@ -948,7 +1117,8 @@
         "応援",
         "風呂敷",
         "努力"
-      ]
+      ],
+      "text_ja": "がんばりましょう！"
     },
     {
       "description": {
@@ -957,6 +1127,7 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "241246539",
       "intent": [
         "question"
@@ -974,13 +1145,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おばけ",
         "相談",
         "黒板",
         "選択",
         "敬語"
-      ]
+      ],
+      "text_ja": "いかが致しましょう？"
     },
     {
       "description": {
@@ -990,9 +1165,13 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "241246540",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "100点の答案に感涙するおばけ"
@@ -1007,13 +1186,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おばけ",
         "感激",
         "100点",
         "嬉し泣き",
         "敬語"
-      ]
+      ],
+      "text_ja": "感激です！"
     },
     {
       "description": {
@@ -1022,6 +1205,7 @@
       "emotion": [
         "disgust"
       ],
+      "has_text": true,
       "id": "241246541",
       "name": {
         "ja": "青汁を飲んで苦悶するおばけ"
@@ -1042,7 +1226,8 @@
         "青汁",
         "ピンチ",
         "リアクション"
-      ]
+      ],
+      "text_ja": "まずいっすね！"
     },
     {
       "description": {
@@ -1052,6 +1237,7 @@
         "fear",
         "confusion"
       ],
+      "has_text": true,
       "id": "241246542",
       "intent": [
         "ok",
@@ -1070,13 +1256,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おばけ",
         "問題ない",
         "冷や汗",
         "失敗",
         "敬語"
-      ]
+      ],
+      "text_ja": "問題ないです。"
     },
     {
       "description": {
@@ -1086,6 +1276,7 @@
         "fear",
         "confusion"
       ],
+      "has_text": true,
       "id": "241246543",
       "intent": [
         "question",
@@ -1104,13 +1295,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おばけ",
         "大丈夫",
         "心配",
         "幽霊",
         "敬語"
-      ]
+      ],
+      "text_ja": "大丈夫ですか？"
     },
     {
       "description": {
@@ -1120,6 +1315,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "241246544",
       "intent": [
         "encourage"
@@ -1137,13 +1333,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おばけ",
         "応援",
         "ハチマキ",
         "エール",
         "敬語"
-      ]
+      ],
+      "text_ja": "応援します！"
     },
     {
       "description": {
@@ -1153,7 +1353,11 @@
         "calm",
         "excitement"
       ],
+      "has_text": true,
       "id": "241246545",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "滝に打たれて修行するおばけ"
       },
@@ -1173,7 +1377,8 @@
         "滝行",
         "修行",
         "決意"
-      ]
+      ],
+      "text_ja": "精進します"
     },
     {
       "description": {
@@ -1183,6 +1388,7 @@
         "surprise",
         "excitement"
       ],
+      "has_text": true,
       "id": "241246546",
       "intent": [
         "ok",
@@ -1201,13 +1407,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おばけ",
         "只今",
         "即答",
         "敬礼",
         "敬語"
-      ]
+      ],
+      "text_ja": "はっ、只今!!"
     },
     {
       "description": {
@@ -1216,6 +1426,7 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "241246547",
       "intent": [
         "ok"
@@ -1239,7 +1450,8 @@
         "急ぐ",
         "行動",
         "ダッシュ"
-      ]
+      ],
+      "text_ja": "早速！"
     },
     {
       "description": {
@@ -1249,6 +1461,7 @@
         "surprise",
         "fear"
       ],
+      "has_text": true,
       "id": "241246548",
       "intent": [
         "request"
@@ -1272,7 +1485,8 @@
         "電話",
         "連絡",
         "焦る"
-      ]
+      ],
+      "text_ja": "緊急です！"
     },
     {
       "description": {
@@ -1282,9 +1496,14 @@
         "tired",
         "fear"
       ],
+      "has_text": true,
       "id": "241246549",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "山積みの本と書類を急いで書くおばけ"
@@ -1305,7 +1524,8 @@
         "仕事",
         "書類",
         "急ぎ"
-      ]
+      ],
+      "text_ja": "大至急！"
     }
   ],
   "license": "CC0-1.0",

@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、断り・同意・質問などのやり取りに使えるユーモア・ノリの良い表現のスタンプセット（全40種）。"
+    },
+    "tone": "playful"
+  },
   "items": [
     {
       "description": {
@@ -8,10 +19,15 @@
         "anger",
         "excitement"
       ],
+      "has_text": true,
       "id": "423050406",
       "intent": [
         "refuse",
         "no"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "フリッパーを上げて異議と申し立てるペンギン"
@@ -26,13 +42,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "minimal"
+      ],
       "tags": [
         "ペンギン",
         "法廷",
         "異議",
         "法律",
         "ツッコミ"
-      ]
+      ],
+      "text_ja": "異議"
     },
     {
       "description": {
@@ -45,6 +66,9 @@
       "id": "423050407",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "翼を上げて誤導ですと指摘するペンギン"
@@ -59,6 +83,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "ペンギン",
         "法廷",
@@ -79,6 +106,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "翼を上げて誘導尋問ですと制するペンギン"
       },
@@ -92,6 +122,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "minimal"
+      ],
       "tags": [
         "ペンギン",
         "法廷",
@@ -112,6 +146,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "翼を上げて侮辱的ですと抗議するペンギン"
       },
@@ -125,6 +162,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "ペンギン",
         "法廷",
@@ -145,6 +185,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "翼を上げて威嚇的ですと申し立てるペンギン"
       },
@@ -158,6 +201,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "ペンギン",
         "法廷",
@@ -177,6 +223,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "翼を上げて重複ですと指摘するペンギン"
       },
@@ -190,6 +239,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "minimal"
+      ],
       "tags": [
         "ペンギン",
         "法廷",
@@ -209,6 +262,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "翼を上げて伝聞ですと指摘するペンギン"
       },
@@ -222,6 +278,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "ペンギン",
         "法廷",
@@ -238,6 +297,9 @@
         "calm"
       ],
       "id": "423050413",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "黙秘権を淡々と告知するペンギン"
       },
@@ -251,6 +313,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "ペンギン",
         "法廷",
@@ -267,6 +332,9 @@
         "calm"
       ],
       "id": "423050414",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "供述が証拠になると淡々と告げるペンギン"
       },
@@ -280,6 +348,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "ペンギン",
         "法廷",
@@ -299,6 +370,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "顔を背けて黙秘しますと宣言するペンギン"
       },
@@ -312,6 +386,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "ペンギン",
         "法廷",
@@ -331,6 +408,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "上を向いて不知と答えるペンギン"
       },
@@ -344,6 +425,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "ペンギン",
         "法廷",
@@ -360,10 +444,15 @@
         "anger",
         "calm"
       ],
+      "has_text": true,
       "id": "423050417",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "顔を上げて否認と突っぱねるペンギン"
@@ -378,13 +467,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "ペンギン",
         "法廷",
         "否認",
         "否定",
         "法律"
-      ]
+      ],
+      "text_ja": "否認"
     },
     {
       "description": {
@@ -399,6 +492,9 @@
         "agree",
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "頭を垂れて認めると素直に答えるペンギン"
       },
@@ -412,6 +508,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "ペンギン",
         "法廷",
@@ -433,6 +532,9 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "深くうつむいて認諾と応じるペンギン"
       },
@@ -446,6 +548,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "ペンギン",
         "法廷",
@@ -467,6 +572,9 @@
         "request",
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "頭を下げて和解を希望しますと申し出るペンギン"
       },
@@ -480,6 +588,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "ペンギン",
         "法廷",
@@ -498,6 +609,9 @@
       "id": "423050421",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "翼を前に差し出しご意見は？と尋ねるペンギン"
@@ -532,6 +646,9 @@
         "question",
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "はいかいいえでお答え下さいと迫るペンギン"
       },
@@ -545,6 +662,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "ペンギン",
         "法廷",
@@ -565,6 +685,9 @@
       "intent": [
         "question",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "はいかイエスでお答え下さいと誘導するペンギン"
@@ -599,6 +722,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "もう二度としないと約束できますかと問い詰めるペンギン"
       },
@@ -631,6 +757,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "根拠条文は？と鋭く尋ねるペンギン"
       },
@@ -644,6 +773,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "minimal"
+      ],
       "tags": [
         "ペンギン",
         "法廷",
@@ -664,6 +797,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "聞かれたことに答えてくださいと指摘するペンギン"
       },
@@ -677,6 +813,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ペンギン",
         "法廷",
@@ -696,6 +835,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "次回期日ご希望は？と日程調整するペンギン"
       },
@@ -709,6 +851,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "ペンギン",
         "法廷",
@@ -728,6 +873,9 @@
       "id": "423050428",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "飛び上がって争うと徹底抗戦するペンギン"
@@ -762,6 +910,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "飛び上がって控訴と不服を申し立てるペンギン"
       },
@@ -795,6 +946,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "飛び上がって上告とさらに争うペンギン"
       },
@@ -824,7 +978,11 @@
         "anger",
         "sadness"
       ],
+      "has_text": true,
       "id": "423050431",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "不当判決のびろーん幕を掲げるペンギン"
       },
@@ -844,7 +1002,8 @@
         "不当判決",
         "垂れ幕",
         "不満"
-      ]
+      ],
+      "text_ja": "不当判決"
     },
     {
       "description": {
@@ -857,6 +1016,9 @@
       "id": "423050432",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "完全勝訴のびろーん幕を掲げるペンギン"
@@ -887,6 +1049,9 @@
         "calm"
       ],
       "id": "423050433",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "判決書を持ち判決を言い渡します…と構えるペンギン"
       },
@@ -916,7 +1081,11 @@
         "anger",
         "calm"
       ],
+      "has_text": true,
       "id": "423050434",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "判決書を手に無期懲役と言い渡すペンギン"
       },
@@ -936,7 +1105,8 @@
         "無期懲役",
         "判決",
         "ネタ"
-      ]
+      ],
+      "text_ja": "無期懲役"
     },
     {
       "description": {
@@ -947,6 +1117,9 @@
         "joy"
       ],
       "id": "423050435",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "判決書を手に無罪と言い渡すペンギン"
       },
@@ -960,6 +1133,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "ペンギン",
         "法廷",
@@ -977,6 +1153,9 @@
         "anger"
       ],
       "id": "423050436",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "判決書を手に没収と言い渡すペンギン"
       },
@@ -990,6 +1169,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "ペンギン",
         "法廷",
@@ -1010,6 +1192,9 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "頭を下げて同意しますと承諾するペンギン"
       },
@@ -1023,6 +1208,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "ペンギン",
         "法廷",
@@ -1043,6 +1231,9 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "頭を下げて然るべくと一任するペンギン"
       },
@@ -1056,6 +1247,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "ペンギン",
         "法廷",
@@ -1076,6 +1270,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "頭を下げて異議ありませんと了承するペンギン"
       },
@@ -1089,6 +1286,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "ペンギン",
         "法廷",
@@ -1109,6 +1309,9 @@
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "腕組みして不同意と拒絶するペンギン"
@@ -1143,6 +1346,9 @@
         "refuse",
         "no"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "腕組みして差支えですと断るペンギン"
       },
@@ -1156,6 +1362,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "ペンギン",
         "法廷",
@@ -1175,6 +1384,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "静かに立ち異議には理由がないものと思料しますと述べるペンギン"
       },
@@ -1188,6 +1400,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ペンギン",
         "法廷",
@@ -1208,6 +1423,9 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "異議を認めますと裁定するペンギン"
       },
@@ -1221,6 +1439,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "ペンギン",
         "法廷",
@@ -1241,6 +1462,9 @@
         "refuse",
         "no"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "異議を棄却しますと退けるペンギン"
       },
@@ -1254,6 +1478,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "ペンギン",
         "法廷",
@@ -1270,6 +1497,9 @@
         "calm"
       ],
       "id": "423050445",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "首元に黄色い模様のある正面立ちのペンギン"
       },
@@ -1283,6 +1513,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "ペンギン",
         "法廷",

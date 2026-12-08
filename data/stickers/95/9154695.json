@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "食べ物・グルメモチーフを中心に、お願い・同意・返答などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +19,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "235101190",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "かさねたい"
@@ -25,13 +40,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "アイス",
         "スイーツ",
         "ダブル",
         "手描き",
         "食べ物"
-      ]
+      ],
+      "text_ja": "かさねたい"
     },
     {
       "description": {
@@ -40,9 +60,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "235101191",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "かってきて"
@@ -63,7 +87,8 @@
         "おねだり",
         "買ってきて",
         "食べ物"
-      ]
+      ],
+      "text_ja": "かってきて"
     },
     {
       "description": {
@@ -73,9 +98,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "235101192",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "冷たいやつ"
@@ -96,7 +126,8 @@
         "冷たい",
         "夏",
         "食べ物"
-      ]
+      ],
+      "text_ja": "冷たいやつ"
     },
     {
       "description": {
@@ -105,9 +136,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "235101193",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "まいてこう"
@@ -128,7 +163,8 @@
         "ケーキ",
         "まいてこう",
         "食べ物"
-      ]
+      ],
+      "text_ja": "まいてこう"
     },
     {
       "description": {
@@ -138,7 +174,11 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "235101194",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "ふわふわ"
       },
@@ -152,13 +192,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わたあめ",
         "スイーツ",
         "ふわふわ",
         "水色",
         "食べ物"
-      ]
+      ],
+      "text_ja": "ふわふわ"
     },
     {
       "description": {
@@ -167,7 +211,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "235101195",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "カロリーゼロ"
       },
@@ -181,13 +229,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ドーナツ",
         "スイーツ",
         "カロリーゼロ",
         "ネタ",
         "食べ物"
-      ]
+      ],
+      "text_ja": "カロリーゼロ"
     },
     {
       "description": {
@@ -197,9 +249,13 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "235101196",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "あまいの"
@@ -220,7 +276,8 @@
         "ショートケーキ",
         "甘いもの",
         "食べ物"
-      ]
+      ],
+      "text_ja": "あまいの"
     },
     {
       "description": {
@@ -229,9 +286,13 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "235101197",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "くれっ！！"
@@ -252,7 +313,8 @@
         "くれ",
         "おねだり",
         "食べ物"
-      ]
+      ],
+      "text_ja": "くれっ！！"
     },
     {
       "description": {
@@ -262,6 +324,9 @@
         "joy"
       ],
       "id": "235101198",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "サクサクのやつ"
       },
@@ -291,7 +356,11 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "235101199",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "カヌレの日"
       },
@@ -311,7 +380,8 @@
         "焼き菓子",
         "カフェ",
         "食べ物"
-      ]
+      ],
+      "text_ja": "カヌレの日"
     },
     {
       "description": {
@@ -320,7 +390,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "235101200",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "これもカロリーゼロ"
       },
@@ -340,7 +415,8 @@
         "カロリーゼロ",
         "ネタ",
         "食べ物"
-      ]
+      ],
+      "text_ja": "これもカロリーゼロ"
     },
     {
       "description": {
@@ -349,7 +425,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "235101201",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "おいしいものは茶色"
       },
@@ -369,7 +449,8 @@
         "スイーツ",
         "茶色",
         "食べ物"
-      ]
+      ],
+      "text_ja": "おいしいものは茶色"
     },
     {
       "description": {
@@ -378,7 +459,11 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "235101202",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "エネルギー不足"
       },
@@ -398,7 +483,8 @@
         "エネルギー不足",
         "疲労",
         "食べ物"
-      ]
+      ],
+      "text_ja": "エネルギー不足"
     },
     {
       "description": {
@@ -411,6 +497,9 @@
       "id": "235101203",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "まちがいない"
@@ -440,9 +529,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "235101204",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food",
+        "object"
       ],
       "name": {
         "ja": "1本ください"
@@ -457,13 +551,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "三色団子",
         "和菓子",
         "スイーツ",
         "お願い",
         "食べ物"
-      ]
+      ],
+      "text_ja": "1本ください"
     },
     {
       "description": {
@@ -473,7 +571,11 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "235101205",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "クリームたっぷり"
       },
@@ -493,7 +595,8 @@
         "クリーム",
         "おやつ",
         "食べ物"
-      ]
+      ],
+      "text_ja": "クリームたっぷり"
     },
     {
       "description": {
@@ -503,9 +606,13 @@
         "confusion",
         "sadness"
       ],
+      "has_text": true,
       "id": "235101206",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "これでなんとか…"
@@ -526,7 +633,8 @@
         "スイーツ",
         "お願い",
         "食べ物"
-      ]
+      ],
+      "text_ja": "これでなんとか…"
     },
     {
       "description": {
@@ -535,9 +643,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "235101207",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "しょっぱいやつ"
@@ -558,7 +671,8 @@
         "海苔",
         "しょっぱい",
         "食べ物"
-      ]
+      ],
+      "text_ja": "しょっぱいやつ"
     },
     {
       "description": {
@@ -568,9 +682,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "235101208",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "つめたいの"
@@ -591,7 +709,8 @@
         "カフェ",
         "冷たい",
         "飲み物"
-      ]
+      ],
+      "text_ja": "つめたいの"
     },
     {
       "description": {
@@ -601,9 +720,13 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "235101209",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "きゅうけい中"
@@ -624,7 +747,8 @@
         "休憩",
         "ホット",
         "飲み物"
-      ]
+      ],
+      "text_ja": "きゅうけい中"
     },
     {
       "description": {
@@ -637,6 +761,9 @@
       "intent": [
         "comfort",
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "休もうよ"
@@ -667,9 +794,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "235101211",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "飲むぞー!!"
@@ -690,7 +821,8 @@
         "飲み会",
         "乾杯",
         "飲み物"
-      ]
+      ],
+      "text_ja": "飲むぞー!!"
     },
     {
       "description": {
@@ -701,6 +833,9 @@
         "joy"
       ],
       "id": "235101212",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おふろのあとは"
       },
@@ -729,7 +864,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "235101213",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "またコレ"
       },
@@ -748,7 +887,8 @@
         "ジャンクフード",
         "ランチ",
         "食べ物"
-      ]
+      ],
+      "text_ja": "またコレ"
     },
     {
       "description": {
@@ -757,7 +897,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "235101214",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "いもばっかり"
       },
@@ -776,7 +921,8 @@
         "ポテト",
         "じゃがいも",
         "食べ物"
-      ]
+      ],
+      "text_ja": "いもばっかり"
     },
     {
       "description": {
@@ -786,9 +932,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "235101215",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "米たべたい"
@@ -809,7 +960,8 @@
         "ご飯",
         "食べたい",
         "食べ物"
-      ]
+      ],
+      "text_ja": "米たべたい"
     },
     {
       "description": {
@@ -818,9 +970,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "235101216",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "かるめに"
@@ -841,7 +997,8 @@
         "軽食",
         "ランチ",
         "食べ物"
-      ]
+      ],
+      "text_ja": "かるめに"
     },
     {
       "description": {
@@ -851,6 +1008,10 @@
         "joy"
       ],
       "id": "235101217",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "リッチなパン"
       },
@@ -879,7 +1040,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "235101218",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "お手軽に"
       },
@@ -899,7 +1064,8 @@
         "手軽",
         "食事",
         "食べ物"
-      ]
+      ],
+      "text_ja": "お手軽に"
     },
     {
       "description": {
@@ -908,9 +1074,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "235101219",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "好きでしょう？"
@@ -931,7 +1101,8 @@
         "夕食",
         "質問",
         "食べ物"
-      ]
+      ],
+      "text_ja": "好きでしょう？"
     },
     {
       "description": {
@@ -940,7 +1111,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "235101220",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "とりあえず"
       },
@@ -960,7 +1135,8 @@
         "ケチャップ",
         "食事",
         "食べ物"
-      ]
+      ],
+      "text_ja": "とりあえず"
     },
     {
       "description": {
@@ -969,7 +1145,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "235101221",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "焼くだけ"
       },
@@ -989,7 +1169,8 @@
         "簡単料理",
         "朝食",
         "食べ物"
-      ]
+      ],
+      "text_ja": "焼くだけ"
     },
     {
       "description": {
@@ -998,7 +1179,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "235101222",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "ゆでるだけ"
       },
@@ -1018,7 +1203,8 @@
         "簡単料理",
         "お弁当",
         "食べ物"
-      ]
+      ],
+      "text_ja": "ゆでるだけ"
     },
     {
       "description": {
@@ -1028,9 +1214,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "235101223",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "包もう"
@@ -1051,7 +1241,8 @@
         "料理",
         "お誘い",
         "食べ物"
-      ]
+      ],
+      "text_ja": "包もう"
     },
     {
       "description": {
@@ -1060,7 +1251,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "235101224",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "おいしいよ"
       },
@@ -1080,7 +1276,8 @@
         "冬",
         "おやつ",
         "食べ物"
-      ]
+      ],
+      "text_ja": "おいしいよ"
     },
     {
       "description": {
@@ -1090,7 +1287,11 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "235101225",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "Sushi!!"
       },
@@ -1110,7 +1311,8 @@
         "Sushi",
         "和食",
         "食べ物"
-      ]
+      ],
+      "text_ja": "Sushi!!"
     },
     {
       "description": {
@@ -1119,7 +1321,12 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "235101226",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "おなかへった"
       },
@@ -1139,7 +1346,8 @@
         "空腹",
         "お腹すいた",
         "食べ物"
-      ]
+      ],
+      "text_ja": "おなかへった"
     },
     {
       "description": {
@@ -1148,7 +1356,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "235101227",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "やさい"
       },
@@ -1168,7 +1380,8 @@
         "健康",
         "食事",
         "食べ物"
-      ]
+      ],
+      "text_ja": "やさい"
     },
     {
       "description": {
@@ -1179,6 +1392,9 @@
         "excitement"
       ],
       "id": "235101228",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "チーズは正義"
       },
@@ -1208,7 +1424,11 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "235101229",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "お弁当で役立つ"
       },
@@ -1228,7 +1448,8 @@
         "お弁当",
         "デザート",
         "食べ物"
-      ]
+      ],
+      "text_ja": "お弁当で役立つ"
     }
   ],
   "license": "CC0-1.0",

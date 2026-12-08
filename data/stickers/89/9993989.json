@@ -1,4 +1,16 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "family",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、あいさつ・お祝い・返答などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +23,9 @@
       "id": "262053014",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "「今日も寒いね」と落ち葉の風に吹かれるおはなくん"
@@ -43,6 +58,10 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "「寒くて出られない」と布団に潜るりぼんちゃん"
       },
@@ -56,6 +75,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "冬",
         "布団",
@@ -73,6 +95,11 @@
       "id": "262053016",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "「あたたかくしてね」と1本のマフラーを巻く2人"
@@ -104,6 +131,10 @@
       "id": "262053017",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "「風邪に気を付けてね」とマスクでうがいする2人"
@@ -197,6 +228,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "「ははーん さては」とニヤリと歩くリボンちゃん"
       },
@@ -210,6 +244,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "推理",
         "ニヤリ"
@@ -319,6 +356,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「がんばって！」と手を上げて応援する2人"
       },
@@ -382,6 +422,9 @@
         "thanks",
         "celebrate"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「おつかれー！」とビールジョッキを掲げるおはなくん"
       },
@@ -395,6 +438,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お疲れ様",
         "ビール",
@@ -413,6 +459,10 @@
       "intent": [
         "celebrate",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "「Merry Christmas」とリースから顔を出すりぼんちゃん"
@@ -444,6 +494,10 @@
       "intent": [
         "thanks",
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "「はいっ プレゼント」とリボン箱に扮するりぼんちゃん"
@@ -505,6 +559,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「サンタ苦労す」と汗をかいて袋を担ぐおはなくん"
       },
@@ -535,6 +592,9 @@
       "id": "262053031",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "「何してる〜？？」と雪だるまに寄り添うりぼんちゃん"
@@ -596,6 +656,9 @@
       "id": "262053033",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「クリぼっちにカンパイ」とワイングラスを持つりぼんちゃん"
@@ -734,6 +797,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "羨ましい",
         "キラキラ"
@@ -750,6 +816,9 @@
       "id": "262053038",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "「実家なう」と家族と集合するおはなくん"
@@ -782,6 +851,9 @@
       "intent": [
         "encourage",
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "「楽しんできてね」と笑顔で手を振るりぼんちゃん"
@@ -845,6 +917,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "「感謝」とピンクのハートをバックに並ぶ2人"
       },
@@ -858,6 +934,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "感謝",
         "ありがとう"
@@ -875,6 +954,9 @@
       "intent": [
         "greeting",
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "「謹賀新年」と鏡餅の上に乗るおはなくん"
@@ -908,6 +990,9 @@
         "greeting",
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "「あけまして」と紋付袴で正座するおはなくん"
       },
@@ -940,6 +1025,9 @@
         "greeting",
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "「おめでとうございます」と着物で正座するりぼんちゃん"
       },
@@ -953,6 +1041,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "お正月",
         "おめでとう",
@@ -971,6 +1062,10 @@
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "「今年もよろしくお願いします」と初日の出の前で並ぶ2人"
@@ -1035,6 +1130,9 @@
         "greeting",
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "「あけおめ」と羽子板を持って走るりぼんちゃん"
       },
@@ -1065,6 +1163,9 @@
       "id": "262053048",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "「ことよろ」と顔に墨を塗られて羽子板を持つおはなくん"
@@ -1098,6 +1199,10 @@
         "greeting",
         "comfort"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "「寒中お見舞い申し上げます」と雪の中で重なる2人"
       },
@@ -1128,6 +1233,11 @@
       "id": "262053050",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "「食べすぎた」と鏡餅のように丸くなった2人"
@@ -1161,6 +1271,10 @@
         "celebrate",
         "encourage"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "「素敵な一年になりますように」と水引の中で並ぶ2人"
       },
@@ -1192,6 +1306,10 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "「願いが叶いますように」と絵馬にだるまを描くイラスト"
       },
@@ -1222,6 +1340,11 @@
       "id": "262053053",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "「また会える日を楽しみにしています」とおせちを囲む2人"

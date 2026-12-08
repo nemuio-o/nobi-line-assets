@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "大きな文字表現を中心に、お祝い・あいさつ・了解・OKなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,10 +18,14 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "787131169",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "金色の大文字で迫力満点の了解"
@@ -32,7 +46,8 @@
         "金色",
         "迫力",
         "返事"
-      ]
+      ],
+      "text_ja": "了解！"
     },
     {
       "description": {
@@ -42,9 +57,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "787131170",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "輝く金色フォントのおはよう"
@@ -65,7 +84,8 @@
         "挨拶",
         "金色",
         "朝"
-      ]
+      ],
+      "text_ja": "おはよう"
     },
     {
       "description": {
@@ -75,9 +95,13 @@
         "gratitude",
         "excitement"
       ],
+      "has_text": true,
       "id": "787131171",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "重厚な金文字の感謝"
@@ -98,7 +122,8 @@
         "ありがとう",
         "金色",
         "迫力"
-      ]
+      ],
+      "text_ja": "感謝"
     },
     {
       "description": {
@@ -108,9 +133,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "787131172",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "2段組の豪華なありがとうございます"
@@ -125,13 +154,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "デカ文字",
         "ありがとうございます",
         "感謝",
         "敬語",
         "金色"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -141,10 +174,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "787131173",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "元気よく主張する金文字のよろしく"
@@ -165,7 +202,8 @@
         "挨拶",
         "お願い",
         "金色"
-      ]
+      ],
+      "text_ja": "よろしく"
     },
     {
       "description": {
@@ -175,10 +213,14 @@
         "excitement",
         "gratitude"
       ],
+      "has_text": true,
       "id": "787131174",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "3段組で熱意を込めるよろしくお願いします"
@@ -193,13 +235,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "デカ文字",
         "よろしくお願いします",
         "敬語",
         "挨拶",
         "金色"
-      ]
+      ],
+      "text_ja": "よろしくお願いします！"
     },
     {
       "description": {
@@ -209,10 +255,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "787131175",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "2段で大きく労う金文字のおつかれ"
@@ -233,7 +283,8 @@
         "労い",
         "金色",
         "迫力"
-      ]
+      ],
+      "text_ja": "おつかれ"
     },
     {
       "description": {
@@ -248,6 +299,9 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "感嘆符付きで労うお疲れ様です"
       },
@@ -261,6 +315,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "デカ文字",
         "お疲れ様です",
@@ -276,10 +333,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "787131177",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "大きく賛同を示す金文字のいいね"
@@ -300,7 +361,8 @@
         "賛成",
         "褒める",
         "金色"
-      ]
+      ],
+      "text_ja": "いいね"
     },
     {
       "description": {
@@ -314,6 +376,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "斜体で勢いのある金色のOK"
@@ -343,10 +408,14 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "787131179",
       "intent": [
         "greeting",
         "ok"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "体育会系の気合あふれる押忍"
@@ -367,7 +436,8 @@
         "気合",
         "返事",
         "挨拶"
-      ]
+      ],
+      "text_ja": "押忍！"
     },
     {
       "description": {
@@ -377,10 +447,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "787131180",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "簡潔に褒める金文字のよき"
@@ -401,7 +475,8 @@
         "いいね",
         "賛成",
         "金色"
-      ]
+      ],
+      "text_ja": "よき"
     },
     {
       "description": {
@@ -415,6 +490,9 @@
       "intent": [
         "greeting",
         "question"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "勢いよく安否を尋ねる元気？"
@@ -445,9 +523,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "787131182",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food",
+        "text_only"
       ],
       "name": {
         "ja": "威勢よく飲み会に誘う飲もう"
@@ -468,7 +551,8 @@
         "飲み会",
         "お酒",
         "誘い"
-      ]
+      ],
+      "text_ja": "飲もう"
     },
     {
       "description": {
@@ -478,10 +562,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "787131183",
       "intent": [
         "encourage",
         "ok"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "自信満々に後押しするイケる"
@@ -502,7 +590,8 @@
         "大丈夫",
         "励まし",
         "前向き"
-      ]
+      ],
+      "text_ja": "イケる"
     },
     {
       "description": {
@@ -512,10 +601,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "787131184",
       "intent": [
         "comfort",
         "ok"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "頼もしく安心させる金文字の大丈夫"
@@ -536,7 +629,8 @@
         "安心",
         "頼もしい",
         "金色"
-      ]
+      ],
+      "text_ja": "大丈夫"
     },
     {
       "description": {
@@ -546,10 +640,14 @@
         "excitement",
         "surprise"
       ],
+      "has_text": true,
       "id": "787131185",
       "intent": [
         "question",
         "request"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "強い興味で詳細を促す詳しく"
@@ -570,7 +668,8 @@
         "質問",
         "興味津々",
         "金色"
-      ]
+      ],
+      "text_ja": "詳しく"
     },
     {
       "description": {
@@ -579,7 +678,11 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "787131186",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "大当たりの興奮を表す激アツ"
       },
@@ -599,7 +702,8 @@
         "興奮",
         "ガチャ",
         "盛り上がる"
-      ]
+      ],
+      "text_ja": "激アツ"
     },
     {
       "description": {
@@ -609,7 +713,11 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "787131187",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "テンション急上昇を示す爆上げ"
       },
@@ -629,7 +737,8 @@
         "テンション高い",
         "盛り上がる",
         "金色"
-      ]
+      ],
+      "text_ja": "爆上げ"
     },
     {
       "description": {
@@ -638,7 +747,11 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "787131188",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "可能性を期待する2段組のワンチャン"
       },
@@ -658,7 +771,8 @@
         "期待",
         "可能性",
         "金色"
-      ]
+      ],
+      "text_ja": "ワン"
     },
     {
       "description": {
@@ -668,9 +782,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "787131189",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "最高の栄誉を讃える金文字の優勝"
@@ -691,7 +809,8 @@
         "称賛",
         "最高",
         "お祝い"
-      ]
+      ],
+      "text_ja": "優勝"
     },
     {
       "description": {
@@ -704,6 +823,9 @@
       "id": "787131190",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "名案や実力を激賞する天才"
@@ -734,9 +856,13 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "787131191",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "圧倒的な価値を讃える国宝"
@@ -757,7 +883,8 @@
         "推し",
         "尊い",
         "称賛"
-      ]
+      ],
+      "text_ja": "国宝"
     },
     {
       "description": {
@@ -767,10 +894,14 @@
         "excitement",
         "gratitude"
       ],
+      "has_text": true,
       "id": "787131192",
       "intent": [
         "celebrate",
         "thanks"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "最大級の称賛を送る神！"
@@ -791,7 +922,8 @@
         "最高",
         "推し",
         "称賛"
-      ]
+      ],
+      "text_ja": "神！"
     },
     {
       "description": {
@@ -801,7 +933,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "787131193",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "勢いよく笑い飛ばす金文字の爆笑"
       },
@@ -821,7 +957,8 @@
         "笑い",
         "楽しい",
         "リアクション"
-      ]
+      ],
+      "text_ja": "爆笑"
     },
     {
       "description": {
@@ -831,6 +968,9 @@
         "joy"
       ],
       "id": "787131194",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "ネットスラングで笑うワロタwwww"
       },
@@ -859,7 +999,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "787131195",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "インパクト抜群の金文字の草w"
       },
@@ -879,7 +1023,8 @@
         "笑い",
         "ネットスラング",
         "リアクション"
-      ]
+      ],
+      "text_ja": "草w"
     },
     {
       "description": {
@@ -889,9 +1034,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "787131196",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "感嘆符付きで絶賛する最高！"
@@ -912,7 +1061,8 @@
         "喜び",
         "称賛",
         "金色"
-      ]
+      ],
+      "text_ja": "最高！"
     },
     {
       "description": {
@@ -922,9 +1072,13 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "787131197",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "頼もしさを称える金文字のさすが"
@@ -945,7 +1099,8 @@
         "褒める",
         "称賛",
         "金色"
-      ]
+      ],
+      "text_ja": "さすが"
     },
     {
       "description": {
@@ -955,7 +1110,11 @@
         "surprise",
         "joy"
       ],
+      "has_text": true,
       "id": "787131198",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "驚きと感嘆を伝えるスゴイ"
       },
@@ -975,7 +1134,8 @@
         "驚き",
         "褒める",
         "金色"
-      ]
+      ],
+      "text_ja": "スゴイ"
     },
     {
       "description": {
@@ -984,9 +1144,13 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "787131199",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "熱いエールを送る金文字の頑張れ"
@@ -1007,7 +1171,8 @@
         "応援",
         "エール",
         "金色"
-      ]
+      ],
+      "text_ja": "頑張れ"
     },
     {
       "description": {
@@ -1016,9 +1181,13 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "787131200",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "感嘆符4つで意気込むがんばります!!!!"
@@ -1033,13 +1202,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "デカ文字",
         "がんばります",
         "やる気",
         "敬語",
         "気合"
-      ]
+      ],
+      "text_ja": "がんばります!!!!"
     },
     {
       "description": {
@@ -1052,6 +1225,9 @@
       "id": "787131201",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "大喜びを爆発させるヤッター!!!!"
@@ -1082,9 +1258,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "787131202",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "華やかに祝福する金文字の祝!!"
@@ -1105,7 +1285,8 @@
         "お祝い",
         "おめでとう",
         "金色"
-      ]
+      ],
+      "text_ja": "祝!!"
     },
     {
       "description": {
@@ -1114,9 +1295,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "787131203",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "きっぱり会話を締める解散"
@@ -1137,7 +1322,8 @@
         "終了",
         "別れ",
         "ネタ"
-      ]
+      ],
+      "text_ja": "解散"
     },
     {
       "description": {
@@ -1146,10 +1332,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "787131204",
       "intent": [
         "farewell",
         "answer"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "区切りを宣言する金文字の終了"
@@ -1170,7 +1360,8 @@
         "完了",
         "区切り",
         "金色"
-      ]
+      ],
+      "text_ja": "終了"
     },
     {
       "description": {
@@ -1179,7 +1370,11 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "787131205",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "眠気を豪快に訴えるねむいなぁ〜"
       },
@@ -1199,7 +1394,8 @@
         "睡眠",
         "夜",
         "金色"
-      ]
+      ],
+      "text_ja": "ねむいなぁ〜"
     },
     {
       "description": {
@@ -1209,10 +1405,14 @@
         "calm",
         "anger"
       ],
+      "has_text": true,
       "id": "787131206",
       "intent": [
         "request",
         "farewell"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "力強く就寝を促すもう寝ろ"
@@ -1227,13 +1427,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "デカ文字",
         "もう寝ろ",
         "睡眠",
         "夜更かし",
         "ツッコミ"
-      ]
+      ],
+      "text_ja": "もう寝ろ"
     },
     {
       "description": {
@@ -1243,9 +1447,13 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "787131207",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "堂々と就寝を宣言する寝ます"
@@ -1266,7 +1474,8 @@
         "睡眠",
         "就寝",
         "おやすみ"
-      ]
+      ],
+      "text_ja": "寝ます"
     },
     {
       "description": {
@@ -1276,9 +1485,13 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "787131208",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "存在感抜群の金文字のおやすみ"
@@ -1299,7 +1512,8 @@
         "睡眠",
         "挨拶",
         "金色"
-      ]
+      ],
+      "text_ja": "おやすみ"
     }
   ],
   "license": "CC0-1.0",

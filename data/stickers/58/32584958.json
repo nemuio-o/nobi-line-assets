@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "partner"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・お祝い・別れ・おやすみなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +21,10 @@
       "id": "810073129",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ぐぅーっ"
@@ -42,6 +57,10 @@
       "intent": [
         "ok"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "了解"
       },
@@ -73,6 +92,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "はーい"
       },
@@ -100,9 +123,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "810073132",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "OK"
@@ -122,7 +150,8 @@
         "了解",
         "猫",
         "ハート"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -132,6 +161,10 @@
         "love"
       ],
       "id": "810073133",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ちらっ"
       },
@@ -162,6 +195,10 @@
       "id": "810073134",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "おはよう"
@@ -195,6 +232,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "おきてーっ！"
       },
@@ -224,6 +265,10 @@
         "joy"
       ],
       "id": "810073136",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "両手でピースするクマ"
       },
@@ -255,6 +300,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "がんばって！！"
       },
@@ -268,6 +316,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "がんばって",
         "応援",
@@ -285,6 +336,10 @@
       "id": "810073138",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "おつかれさま"
@@ -313,9 +368,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "810073139",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "おつかれ〜"
@@ -335,7 +395,8 @@
         "労い",
         "クマ",
         "ハート"
-      ]
+      ],
+      "text_ja": "おつかれ〜"
     },
     {
       "description": {
@@ -345,6 +406,10 @@
         "love"
       ],
       "id": "810073140",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "指ハートで愛情アピール"
       },
@@ -373,6 +438,10 @@
         "love"
       ],
       "id": "810073141",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "紫ハートの中でハートを差し出す"
       },
@@ -386,6 +455,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハート",
         "好き",
@@ -403,6 +475,10 @@
       "id": "810073142",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "いつもありがとう"
@@ -435,6 +511,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ありがと"
       },
@@ -466,6 +546,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ぺこーっ"
       },
@@ -479,6 +563,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ぺこーっ",
         "お辞儀",
@@ -494,6 +581,10 @@
         "love"
       ],
       "id": "810073145",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ピンクの輝きとハート"
       },
@@ -507,6 +598,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハート",
         "愛情",
@@ -521,7 +615,12 @@
       "emotion": [
         "love"
       ],
+      "has_text": true,
       "id": "810073146",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "すき"
       },
@@ -541,7 +640,8 @@
         "告白",
         "ハート",
         "うさぎ"
-      ]
+      ],
+      "text_ja": "す"
     },
     {
       "description": {
@@ -551,6 +651,10 @@
         "love"
       ],
       "id": "810073147",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "だいすき！！"
       },
@@ -579,6 +683,10 @@
         "joy"
       ],
       "id": "810073148",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ふふっ"
       },
@@ -607,6 +715,10 @@
         "love"
       ],
       "id": "810073149",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ちゅ〜"
       },
@@ -635,6 +747,10 @@
         "love"
       ],
       "id": "810073150",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "あいたーい"
       },
@@ -666,6 +782,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "いまから行くね"
       },
@@ -679,6 +799,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "今から行くね",
         "車",
@@ -695,6 +818,10 @@
         "love"
       ],
       "id": "810073152",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "待ってま〜す"
       },
@@ -723,6 +850,10 @@
         "joy"
       ],
       "id": "810073153",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "うれしい"
       },
@@ -754,6 +885,10 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "いいね！！"
       },
@@ -782,6 +917,10 @@
         "anger"
       ],
       "id": "810073155",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "おこだぞ"
       },
@@ -812,6 +951,9 @@
       "id": "810073156",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ごめんなさい"
@@ -844,6 +986,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "だいじょうぶだよ！！"
       },
@@ -874,6 +1020,11 @@
       "id": "810073158",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
       ],
       "name": {
         "ja": "これからもよろしくね"
@@ -906,6 +1057,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "よろしくお願いします"
       },
@@ -919,6 +1074,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "よろしくお願いします",
         "お願い",
@@ -936,6 +1095,10 @@
       "id": "810073160",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "またLINEするね"
@@ -964,9 +1127,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "810073161",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "おめでとうございます"
@@ -981,12 +1149,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おめでとうございます",
         "お祝い",
         "敬語",
         "クマ"
-      ]
+      ],
+      "text_ja": "おめでとうございます"
     },
     {
       "description": {
@@ -998,6 +1170,9 @@
       "id": "810073162",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "おめでとう"
@@ -1012,6 +1187,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おめでとう",
         "お祝い",
@@ -1030,6 +1208,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "HAPPY BIRTHDAY"
       },
@@ -1043,6 +1224,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "HAPPY BIRTHDAY",
         "誕生日",
@@ -1060,6 +1244,10 @@
       "id": "810073164",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "ハッピーバレンタイン"
@@ -1092,6 +1280,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "Good night"
       },
@@ -1122,6 +1314,10 @@
       "id": "810073166",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ゆっくり休んでね"
@@ -1154,6 +1350,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "おやすみ"
       },
@@ -1167,6 +1367,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おやすみ",
         "睡眠",
@@ -1184,6 +1387,10 @@
       "id": "810073168",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ハートを浮かべて手を振るクマ"

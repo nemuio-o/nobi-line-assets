@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "関西弁",
+    "summary": {
+      "ja": "動物キャラクターを中心に、質問・謝罪・お願いなどのやり取りに使える親しみやすい日常表現（関西弁）のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,9 @@
       "id": "939576457",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "レストランデビューや!"
@@ -25,6 +39,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "レストラン",
         "デビュー",
@@ -41,6 +58,9 @@
         "fear"
       ],
       "id": "939576458",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "スープ残してたら次が来へん!"
       },
@@ -54,6 +74,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "スープ",
         "テーブルマナー",
@@ -72,6 +95,9 @@
       "id": "939576459",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ステーキの焼き加減は…両面焼いて!!"
@@ -103,6 +129,9 @@
       "id": "939576460",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "レアって生なん!?"
@@ -136,6 +165,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ミディアム・ウェルダン(…とりあえず焼いて)"
       },
@@ -165,6 +197,9 @@
         "confusion"
       ],
       "id": "939576462",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "フォーク多すぎ!"
       },
@@ -194,6 +229,9 @@
         "joy"
       ],
       "id": "939576463",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "外側から使うんか!"
       },
@@ -224,6 +262,9 @@
       "id": "939576464",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ナイフ落とした…!"
@@ -257,6 +298,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "まだ食べてるで下げないで!"
       },
@@ -289,6 +333,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ナプキン首に巻いたらあかんの!?"
       },
@@ -302,6 +349,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "ナプキン",
         "マナー",
@@ -317,6 +367,9 @@
         "surprise"
       ],
       "id": "939576467",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "えっ…膝の上なん!?"
       },
@@ -349,6 +402,10 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "パン丸かじりしてもた…"
       },
@@ -378,6 +435,10 @@
         "confusion"
       ],
       "id": "939576469",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "バター塗りすぎた…"
       },
@@ -410,6 +471,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "スープズズッ…! あかんかった…"
       },
@@ -423,6 +487,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "スープ",
         "音",
@@ -442,6 +509,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ワインの味見っておかわりちゃうん!?"
       },
@@ -455,6 +525,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "ワイン",
         "テイスティング",
@@ -471,6 +544,9 @@
         "fear"
       ],
       "id": "939576472",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "乾杯でグラスをぶつけた!?"
       },
@@ -502,6 +578,9 @@
       "id": "939576473",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "このグラス…水はどれ!?"
@@ -535,6 +614,11 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "あっ…隣のパン食べてもた!?"
       },
@@ -564,6 +648,9 @@
         "fear"
       ],
       "id": "939576475",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "フィンガーボウル…飲みかけた!"
       },
@@ -594,6 +681,9 @@
       "id": "939576476",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "えっ…レモン水!? (飲み物ちゃうん!?)"
@@ -627,6 +717,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "魚のナイフってあるん!"
       },
@@ -658,6 +751,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "魚の骨…どないするん!?"
       },
@@ -671,6 +767,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "魚の骨",
         "関西弁",
@@ -687,6 +786,9 @@
         "confusion"
       ],
       "id": "939576479",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "殻付きエビと格闘中…!"
       },
@@ -719,6 +821,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "アミューズって何? 前菜の前の前菜!?"
       },
@@ -748,6 +854,10 @@
         "surprise"
       ],
       "id": "939576481",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "オードブルでもう満腹…!"
       },
@@ -777,6 +887,10 @@
         "joy"
       ],
       "id": "939576482",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ポワソンって魚やったんや!"
       },
@@ -806,6 +920,9 @@
         "sadness"
       ],
       "id": "939576483",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "グラニテで頭キーン! (口直しやて!)"
       },
@@ -838,6 +955,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "メインまだなん!?"
       },
@@ -867,6 +988,10 @@
         "surprise"
       ],
       "id": "939576485",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "デセールってデザートのことなんや!"
       },
@@ -896,6 +1021,11 @@
         "sadness"
       ],
       "id": "939576486",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "コーヒー先に欲しかった…"
       },
@@ -928,6 +1058,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おしぼりないん!? (洋食は出ないんや…!)"
       },
@@ -957,6 +1090,9 @@
         "fear"
       ],
       "id": "939576488",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "席を立つの…タイミングむずかしい!?"
       },
@@ -988,6 +1124,9 @@
       "id": "939576489",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "お会計どこでするん!? (席で…?)(レジで…?)"
@@ -1021,6 +1160,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ドレスコード忘れた…! (スマートカジュアルやったのに…)"
       },
@@ -1053,6 +1195,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "テーブルに肘ついてた…! (やってもた!)"
       },
@@ -1082,6 +1227,9 @@
         "tired"
       ],
       "id": "939576492",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "緊張して味わからん…!"
       },
@@ -1113,6 +1261,9 @@
       "id": "939576493",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "食事の終わりはナイフとフォークそろえる!"
@@ -1146,6 +1297,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "次こそ完璧なテーブルマナーや!"
       },
@@ -1175,6 +1329,10 @@
         "calm"
       ],
       "id": "939576495",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "…でもやっぱり定食落ち着くわ〜!"
       },
@@ -1204,6 +1362,10 @@
         "excitement"
       ],
       "id": "939576496",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "只今テーブルマナー勉強中!"
       },

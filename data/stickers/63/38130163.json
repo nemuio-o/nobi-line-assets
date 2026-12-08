@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、お願い・同意・謝罪などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -859,6 +870,9 @@
         "surprise"
       ],
       "id": "935276564",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "target = prod // 本番だった"
       },
@@ -977,6 +991,9 @@
       "id": "935276568",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "blame := me // 犯人は俺"
@@ -1160,6 +1177,9 @@
       "id": "935276574",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ok := ask(you) // 本当に?"

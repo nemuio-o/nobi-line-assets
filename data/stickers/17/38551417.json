@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、お願い・了解・OK・お祝いなどのやり取りに使えるくだけたネット・若者風表現のスタンプセット（全40種）。"
+    },
+    "tone": "slang"
+  },
   "items": [
     {
       "description": {
@@ -7,9 +18,14 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "946028785",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "当選した！ ハート・星ピンク文字"
@@ -30,13 +46,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "当選した",
         "チケット",
         "当選",
         "推し活",
         "ライブ"
-      ]
+      ],
+      "text_ja": "当選した！"
     },
     {
       "description": {
@@ -65,6 +85,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "落選した",
         "チケット",
@@ -100,6 +123,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "全落ちした",
         "落選",
@@ -138,6 +164,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "当選祈願",
         "チケット",
@@ -153,9 +182,14 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "946028789",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "復活当選きた！ ハート・星ピンク文字"
@@ -176,13 +210,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "復活当選",
         "当選",
         "チケット",
         "推し活",
         "喜び"
-      ]
+      ],
+      "text_ja": "復活当選"
     },
     {
       "description": {
@@ -211,6 +249,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "二次先行",
         "チケット",
@@ -246,6 +287,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "一般発売",
         "チケット",
@@ -281,6 +325,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "リセール",
         "チケット",
@@ -316,6 +363,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "チケット余ってる",
         "チケット",
@@ -354,6 +404,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "譲ってほしい",
         "譲渡",
@@ -372,6 +425,9 @@
       "id": "946028795",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "同行者探してます ピンク文字"
@@ -392,6 +448,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "同行者",
         "チケット",
@@ -430,6 +489,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "連番しない",
         "連番",
@@ -448,6 +510,9 @@
       "id": "946028797",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "お金払うね ピンク文字"
@@ -468,6 +533,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "お金払うね",
         "支払い",
@@ -506,6 +574,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "チケット代送るね",
         "送金",
@@ -544,6 +615,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "受け取ったよ",
         "受領",
@@ -582,6 +656,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "手数料",
         "気遣い",
@@ -620,6 +697,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "定価",
         "譲渡",
@@ -658,6 +738,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "郵送するね",
         "発送",
@@ -696,6 +779,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "何時に集合",
         "待ち合わせ",
@@ -734,6 +820,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "現地集合で",
         "集合",
@@ -772,6 +861,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "遅れそう",
         "遅刻",
@@ -810,6 +902,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "着いたよ",
         "到着",
@@ -845,6 +940,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "グッズ列",
         "物販",
@@ -883,6 +981,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "先に買っといて",
         "物販",
@@ -921,6 +1022,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "物販代行",
         "代行お願い",
@@ -956,6 +1060,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "開場したよ",
         "開場",
@@ -994,6 +1101,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "席どこだった",
         "座席",
@@ -1032,6 +1142,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "終わったら連絡して",
         "終演後",
@@ -1070,6 +1183,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "無事に帰宅",
         "帰宅",
@@ -1085,7 +1201,12 @@
       "emotion": [
         "love"
       ],
+      "has_text": true,
       "id": "946028814",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "余韻がすごい ハート・星ピンク文字"
       },
@@ -1105,13 +1226,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "余韻がすごい",
         "余韻",
         "終演後",
         "ライブ",
         "推し活"
-      ]
+      ],
+      "text_ja": "余韻が"
     },
     {
       "description": {
@@ -1120,9 +1245,13 @@
       "emotion": [
         "gratitude"
       ],
+      "has_text": true,
       "id": "946028815",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "今日ありがとう 星付きピンク文字"
@@ -1143,13 +1272,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "今日ありがとう",
         "感謝",
         "推し仲間",
         "ライブ",
         "推し活"
-      ]
+      ],
+      "text_ja": "今日"
     },
     {
       "description": {
@@ -1158,9 +1291,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "946028816",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "また連番しようね 星付きピンク文字"
@@ -1181,13 +1318,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "また連番しようね",
         "連番",
         "約束",
         "ライブ",
         "推し活"
-      ]
+      ],
+      "text_ja": "また"
     },
     {
       "description": {
@@ -1196,9 +1337,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "946028817",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "次も一緒に行こう 星付きピンク文字"
@@ -1219,13 +1364,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "次も一緒に行こう",
         "約束",
         "ライブ",
         "推し仲間",
         "推し活"
-      ]
+      ],
+      "text_ja": "次も"
     },
     {
       "description": {
@@ -1234,9 +1383,13 @@
       "emotion": [
         "gratitude"
       ],
+      "has_text": true,
       "id": "946028818",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "おつかれさま 星付きピンク文字"
@@ -1257,13 +1410,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おつかれさま",
         "労い",
         "遠征",
         "ライブ",
         "推し活"
-      ]
+      ],
+      "text_ja": "おつかれさま"
     },
     {
       "description": {
@@ -1272,7 +1429,12 @@
       "emotion": [
         "love"
       ],
+      "has_text": true,
       "id": "946028819",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "尊い ハート・星ピンク文字"
       },
@@ -1292,13 +1454,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "minimal"
+      ],
       "tags": [
         "尊い",
         "ハート",
         "星",
         "推し活",
         "感動"
-      ]
+      ],
+      "text_ja": "尊い"
     },
     {
       "description": {
@@ -1307,7 +1474,12 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "946028820",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "供給過多 ハート・星ピンク文字"
       },
@@ -1327,13 +1499,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "供給過多",
         "推し活",
         "興奮",
         "嬉しい",
         "文字スタンプ"
-      ]
+      ],
+      "text_ja": "供給過多"
     },
     {
       "description": {
@@ -1342,7 +1519,12 @@
       "emotion": [
         "love"
       ],
+      "has_text": true,
       "id": "946028821",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "沼が深い ハート・星ピンク文字"
       },
@@ -1362,13 +1544,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "沼が深い",
         "沼",
         "推し活",
         "ハマる",
         "ハート"
-      ]
+      ],
+      "text_ja": "沼が深い"
     },
     {
       "description": {
@@ -1377,9 +1563,14 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "946028822",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "遠征決まった！ ハート・星ピンク文字"
@@ -1400,13 +1591,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "遠征決まった",
         "遠征",
         "ライブ",
         "決定",
         "推し活"
-      ]
+      ],
+      "text_ja": "遠征"
     },
     {
       "description": {
@@ -1418,6 +1613,9 @@
       "id": "946028823",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "一緒に推さない？ ピンク文字"
@@ -1438,6 +1636,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "一緒に推さない",
         "布教",
@@ -1476,6 +1677,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "布教させて",
         "布教",

@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、同意・返答・応援などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -9,6 +20,9 @@
         "surprise"
       ],
       "id": "159507910",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "丸い猫「パァァァァ」"
       },
@@ -41,6 +55,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "丸い猫「おっけ！」"
       },
@@ -67,10 +84,14 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "159507912",
       "intent": [
         "refuse",
         "no"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "丸い猫「やだ！」"
@@ -89,7 +110,8 @@
         "猫",
         "やだ",
         "拒否"
-      ]
+      ],
+      "text_ja": "やだ！"
     },
     {
       "description": {
@@ -98,9 +120,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "159507913",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "丸い猫「いつ？」"
@@ -120,7 +147,8 @@
         "いつ",
         "時計",
         "質問"
-      ]
+      ],
+      "text_ja": "いつ？"
     },
     {
       "description": {
@@ -129,9 +157,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "159507914",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "丸い猫「どこ？」"
@@ -151,7 +183,8 @@
         "どこ",
         "地図",
         "質問"
-      ]
+      ],
+      "text_ja": "どこ？"
     },
     {
       "description": {
@@ -161,6 +194,9 @@
         "surprise"
       ],
       "id": "159507915",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "丸い猫「おなー」"
       },
@@ -187,7 +223,11 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "159507916",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "丸い猫「なぬ！？」"
       },
@@ -205,7 +245,8 @@
         "猫",
         "なぬ",
         "驚き"
-      ]
+      ],
+      "text_ja": "なぬ！？"
     },
     {
       "description": {
@@ -215,6 +256,9 @@
         "joy"
       ],
       "id": "159507917",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "丸い猫「すごいだろ」"
       },
@@ -246,6 +290,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "丸い猫「ありがとー！」"
       },
@@ -259,6 +307,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "ありがとう",
@@ -272,9 +323,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "159507919",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "丸い猫「礼にはおよばん」"
@@ -293,7 +348,8 @@
         "猫",
         "どういたしまして",
         "照れ"
-      ]
+      ],
+      "text_ja": "礼にはおよばん"
     },
     {
       "description": {
@@ -305,6 +361,9 @@
       "id": "159507920",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "丸い猫「Zzz」"
@@ -319,6 +378,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "睡眠",
@@ -336,6 +398,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "丸い猫「よろしくおねがいします」"
       },
@@ -349,6 +414,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "猫",
         "よろしく",
@@ -363,6 +431,9 @@
         "sadness"
       ],
       "id": "159507922",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "丸い猫（涙目）"
       },
@@ -376,6 +447,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "涙",
@@ -390,6 +464,10 @@
         "love"
       ],
       "id": "159507923",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "丸い猫「すき・・・」"
       },
@@ -403,6 +481,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "好き",
@@ -417,9 +498,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "159507924",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "丸い猫「ごめんね」"
@@ -438,7 +523,8 @@
         "猫",
         "ごめんね",
         "謝罪"
-      ]
+      ],
+      "text_ja": "ごめんね"
     },
     {
       "description": {
@@ -450,6 +536,10 @@
       "id": "159507925",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "丸い猫「おつかれ」"
@@ -482,6 +572,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "丸い猫「おめでとー！」"
       },
@@ -513,6 +607,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "丸い猫「がんばれ！！」"
       },
@@ -541,6 +638,11 @@
         "joy"
       ],
       "id": "159507928",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "丸い猫「ごはん食べます。」"
       },
@@ -568,6 +670,9 @@
         "calm"
       ],
       "id": "159507929",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "丸い猫「おふろ入ります。」"
       },
@@ -598,6 +703,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "丸い猫「ごはん行こ！」"
       },
@@ -625,9 +734,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "159507931",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "丸い猫「バイバイ」"
@@ -646,7 +759,8 @@
         "猫",
         "バイバイ",
         "挨拶"
-      ]
+      ],
+      "text_ja": "バイバイ"
     },
     {
       "description": {
@@ -656,6 +770,9 @@
         "calm"
       ],
       "id": "159507932",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "丸い猫「ひょこっ」"
       },
@@ -683,6 +800,9 @@
         "joy"
       ],
       "id": "159507933",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "丸い猫「ベシベシベシベシ」"
       },
@@ -712,6 +832,9 @@
       "id": "159507934",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "丸い猫「もえてきたー！！」"
@@ -743,6 +866,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "丸い猫「おはよー！」"
       },
@@ -771,6 +898,9 @@
         "surprise"
       ],
       "id": "159507936",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "丸い猫「えー・・・」"
       },
@@ -797,7 +927,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "159507937",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "丸い猫「鮭」"
       },
@@ -815,7 +950,8 @@
         "猫",
         "鮭",
         "食べ物"
-      ]
+      ],
+      "text_ja": "鮭"
     },
     {
       "description": {
@@ -826,6 +962,9 @@
         "surprise"
       ],
       "id": "159507938",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "丸い猫「ガーン」"
       },
@@ -853,6 +992,9 @@
         "calm"
       ],
       "id": "159507939",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "丸い猫（ジト目）"
       },
@@ -866,6 +1008,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "pop"
+      ],
       "tags": [
         "猫",
         "ジト目",
@@ -880,6 +1026,9 @@
         "joy"
       ],
       "id": "159507940",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "丸い猫「（笑）」"
       },
@@ -910,6 +1059,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "丸い猫「それな」"
       },
@@ -937,6 +1089,9 @@
         "calm"
       ],
       "id": "159507942",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "丸い猫（無表情）"
       },
@@ -950,6 +1105,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "無表情",
@@ -963,7 +1121,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "159507943",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "丸い猫「すごい！」"
       },
@@ -981,7 +1143,8 @@
         "猫",
         "すごい",
         "称賛"
-      ]
+      ],
+      "text_ja": "すごい！"
     },
     {
       "description": {
@@ -990,7 +1153,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "159507944",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "丸い猫「ひまー」"
       },
@@ -1008,7 +1175,8 @@
         "猫",
         "暇",
         "退屈"
-      ]
+      ],
+      "text_ja": "ひまー"
     },
     {
       "description": {
@@ -1020,6 +1188,9 @@
       "id": "159507945",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "丸い猫「今むかってます」"
@@ -1051,6 +1222,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "丸い猫「いいね！！」"
       },
@@ -1078,7 +1252,12 @@
         "surprise",
         "sadness"
       ],
+      "has_text": true,
       "id": "159507947",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "丸い猫「迷子！」"
       },
@@ -1096,7 +1275,8 @@
         "猫",
         "迷子",
         "森"
-      ]
+      ],
+      "text_ja": "迷子！"
     },
     {
       "description": {
@@ -1106,7 +1286,11 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "159507948",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "丸い猫「よかったー」"
       },
@@ -1124,7 +1308,8 @@
         "猫",
         "よかった",
         "安心"
-      ]
+      ],
+      "text_ja": "よかったー"
     },
     {
       "description": {
@@ -1133,9 +1318,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "159507949",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "丸い猫「多分」"
@@ -1150,11 +1339,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "多分",
         "返事"
-      ]
+      ],
+      "text_ja": "多分"
     }
   ],
   "license": "CC0-1.0",

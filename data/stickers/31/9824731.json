@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、同意・返答・了解・OKなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,10 +18,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "256752590",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "水泳イヌさん「了解です」"
@@ -26,13 +40,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "minimal"
+      ],
       "tags": [
         "犬",
         "水泳",
         "了解です",
         "承諾",
         "シュール"
-      ]
+      ],
+      "text_ja": "水泳"
     },
     {
       "description": {
@@ -42,11 +61,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "256752591",
       "intent": [
         "ok",
         "agree",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "水泳イヌさん「YES ワン」"
@@ -67,7 +90,8 @@
         "YES",
         "ワン",
         "賛成"
-      ]
+      ],
+      "text_ja": "YES 水泳"
     },
     {
       "description": {
@@ -76,10 +100,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "256752592",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "水泳イヌさん「OK」"
@@ -94,13 +122,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "犬",
         "水泳",
         "OK",
         "了解",
         "シュール"
-      ]
+      ],
+      "text_ja": "水泳"
     },
     {
       "description": {
@@ -110,7 +142,12 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "256752593",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "キザな顔の水泳イヌさん"
       },
@@ -124,13 +161,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "犬",
         "水泳",
         "キラーン",
         "イケメン風",
         "シュール"
-      ]
+      ],
+      "text_ja": "水泳"
     },
     {
       "description": {
@@ -140,9 +181,13 @@
         "joy",
         "surprise"
       ],
+      "has_text": true,
       "id": "256752594",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "黄色い水泳イヌさん「すごい、すごい」"
@@ -157,13 +202,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "犬",
         "水泳",
         "すごい",
         "称賛",
         "シュール"
-      ]
+      ],
+      "text_ja": "水泳"
     },
     {
       "description": {
@@ -172,9 +221,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "256752595",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "水泳イヌさん「いいね！」"
@@ -189,13 +242,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "犬",
         "水泳",
         "いいね",
         "賛成",
         "シュール"
-      ]
+      ],
+      "text_ja": "水泳"
     },
     {
       "description": {
@@ -208,6 +265,9 @@
       "id": "256752596",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "水泳イヌさん「連れてって♥」"
@@ -238,7 +298,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "256752597",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "走って喜ぶ水泳イヌさん"
       },
@@ -252,13 +316,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "犬",
         "水泳",
         "走る",
         "るんるん",
         "シュール"
-      ]
+      ],
+      "text_ja": "水泳"
     },
     {
       "description": {
@@ -268,9 +336,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "256752598",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "水泳イヌさん「ありがとうございます」"
@@ -285,13 +357,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "水泳",
         "ありがとうございます",
         "感謝",
         "敬語"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -301,9 +377,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "256752599",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "水泳イヌさん「アザーすっ♡」"
@@ -324,7 +404,8 @@
         "アザース",
         "感謝",
         "お礼"
-      ]
+      ],
+      "text_ja": "アザーすっ♡"
     },
     {
       "description": {
@@ -334,7 +415,11 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "256752600",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "水泳イヌさん「ワクワクドキドキ♡」"
       },
@@ -354,7 +439,8 @@
         "ワクワク",
         "ドキドキ",
         "期待"
-      ]
+      ],
+      "text_ja": "ワクワクドキドキ♡"
     },
     {
       "description": {
@@ -367,6 +453,10 @@
       "id": "256752601",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "飼い主と水泳イヌさん「ですよね〜♡」"
@@ -397,10 +487,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "256752602",
       "intent": [
         "comfort",
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "マグカップを乗せた水泳イヌさん「お疲れ様です」"
@@ -415,13 +509,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "水泳",
         "お疲れ様です",
         "労い",
         "敬語"
-      ]
+      ],
+      "text_ja": "お疲れ様です"
     },
     {
       "description": {
@@ -431,6 +529,10 @@
         "tired"
       ],
       "id": "256752603",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ぐったりする水泳イヌさん「バテバテ…」"
       },
@@ -461,6 +563,10 @@
         "love"
       ],
       "id": "256752604",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "喜ぶ水泳イヌさん「うれしい〜」"
       },
@@ -489,9 +595,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "256752605",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "スマホを見る水泳イヌさん「後で連絡します」"
@@ -512,7 +623,8 @@
         "後で連絡します",
         "スマホ",
         "連絡"
-      ]
+      ],
+      "text_ja": "後で連絡します（水泳の件）"
     },
     {
       "description": {
@@ -522,10 +634,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "256752606",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "水泳イヌさん「よろしくお願いします。」"
@@ -540,13 +657,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "水泳",
         "よろしくお願いします",
         "挨拶",
         "敬語"
-      ]
+      ],
+      "text_ja": "よろしくお願いします。"
     },
     {
       "description": {
@@ -556,7 +677,11 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "256752607",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "腕組みする水泳イヌさん「どうしよっかな〜？」"
       },
@@ -576,7 +701,8 @@
         "どうしよう",
         "悩み",
         "検討"
-      ]
+      ],
+      "text_ja": "どうしよっかな〜？"
     },
     {
       "description": {
@@ -589,6 +715,9 @@
       "id": "256752608",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ドット絵風イヌ「私は、あなたの犬ではありません」"
@@ -603,6 +732,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "pixel"
+      ],
       "tags": [
         "犬",
         "水泳",
@@ -619,7 +752,12 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "256752609",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "無言の水泳イヌさん「・・・・・・」"
       },
@@ -633,13 +771,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "犬",
         "水泳",
         "無言",
         "沈黙",
         "シュール"
-      ]
+      ],
+      "text_ja": "・・・・・・"
     },
     {
       "description": {
@@ -648,7 +790,11 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "256752610",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "寝そべる水泳イヌさん「ヤル気なし」"
       },
@@ -668,7 +814,8 @@
         "ヤル気なし",
         "脱力",
         "ぐうたら"
-      ]
+      ],
+      "text_ja": "ヤル気なし"
     },
     {
       "description": {
@@ -678,7 +825,12 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "256752611",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "水泳イヌさん「だと思った」"
       },
@@ -698,7 +850,8 @@
         "だと思った",
         "納得",
         "予想通り"
-      ]
+      ],
+      "text_ja": "だと思った"
     },
     {
       "description": {
@@ -707,7 +860,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "256752612",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "水泳イヌさん「見てる。」"
       },
@@ -721,13 +878,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "犬",
         "水泳",
         "見てる",
         "監視",
         "シュール"
-      ]
+      ],
+      "text_ja": "見てる。"
     },
     {
       "description": {
@@ -737,9 +898,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "256752613",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "水泳イヌさん「だよね♡」"
@@ -760,7 +926,8 @@
         "だよね",
         "共感",
         "同意"
-      ]
+      ],
+      "text_ja": "だよね♡"
     },
     {
       "description": {
@@ -769,9 +936,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "256752614",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "水泳イヌさん「なう」"
@@ -792,7 +963,8 @@
         "なう",
         "現在",
         "報告"
-      ]
+      ],
+      "text_ja": "なう"
     },
     {
       "description": {
@@ -806,6 +978,9 @@
       "intent": [
         "farewell",
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "水泳イヌさん「いってらっしゃい」"
@@ -840,6 +1015,10 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "水泳イヌさん「イクぞ〜」"
       },
@@ -869,9 +1048,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "256752617",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "水泳イヌさん「おわりました〜」"
@@ -892,7 +1075,8 @@
         "おわりました",
         "完了",
         "報告"
-      ]
+      ],
+      "text_ja": "おわりました〜"
     },
     {
       "description": {
@@ -901,9 +1085,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "256752618",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "水泳イヌさん「どうですか？」"
@@ -924,7 +1112,8 @@
         "どうですか？",
         "確認",
         "質問"
-      ]
+      ],
+      "text_ja": "どうですか？"
     },
     {
       "description": {
@@ -934,6 +1123,9 @@
         "anger"
       ],
       "id": "256752619",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "水泳イヌさん「なんだバカ野郎〜」"
       },
@@ -947,6 +1139,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "犬",
         "水泳",
@@ -967,6 +1162,9 @@
       "intent": [
         "refuse",
         "no"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "水泳イヌさん「イヤ。」"
@@ -1000,6 +1198,9 @@
       "id": "256752621",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ガッツポーズの水泳イヌさん「ファイト!!」"
@@ -1035,6 +1236,10 @@
         "refuse",
         "apology"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "水泳イヌさん「今日はムリです。」"
       },
@@ -1063,9 +1268,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "256752623",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "サングラスの水泳イヌさん「です。です。」"
@@ -1086,7 +1295,8 @@
         "ですです",
         "同意",
         "サングラス"
-      ]
+      ],
+      "text_ja": "です。です。"
     },
     {
       "description": {
@@ -1095,7 +1305,11 @@
       "emotion": [
         "love"
       ],
+      "has_text": true,
       "id": "256752624",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "水泳イヌさん「LOVE」"
       },
@@ -1109,13 +1323,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "犬",
         "水泳",
         "LOVE",
         "愛情",
         "シュール"
-      ]
+      ],
+      "text_ja": "LOVE"
     },
     {
       "description": {
@@ -1128,6 +1346,9 @@
       "id": "256752625",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "グッドサインの水泳イヌさん「すばらしい。」"
@@ -1158,10 +1379,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "256752626",
       "intent": [
         "request",
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "水泳イヌさん「一緒に帰りましょう」"
@@ -1182,7 +1407,8 @@
         "一緒に帰りましょう",
         "帰宅",
         "お誘い"
-      ]
+      ],
+      "text_ja": "一緒に帰りましょう"
     },
     {
       "description": {
@@ -1192,10 +1418,16 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "256752627",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
       ],
       "name": {
         "ja": "水泳イヌさん「問題ありません。」"
@@ -1210,13 +1442,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "水泳",
         "問題ありません",
         "大丈夫",
         "敬語"
-      ]
+      ],
+      "text_ja": "問題ありません。"
     },
     {
       "description": {
@@ -1227,6 +1463,9 @@
         "tired"
       ],
       "id": "256752628",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "息を切らす水泳イヌさん「ハァハァ♡」"
       },
@@ -1240,6 +1479,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "犬",
         "水泳",
@@ -1257,6 +1499,10 @@
         "joy"
       ],
       "id": "256752629",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "大きなハートと水泳イヌさん"
       },

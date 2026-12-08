@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、あいさつ・了解・OK・返答などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -7,10 +17,16 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "246541662",
       "intent": [
         "greeting",
         "ok"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "南海高野線「極楽橋」NOW！"
@@ -31,7 +47,8 @@
         "極楽橋",
         "駅員",
         "敬礼"
-      ]
+      ],
+      "text_ja": "極楽橋"
     },
     {
       "description": {
@@ -40,9 +57,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "246541663",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "南海高野線「上古沢」NOW！"
@@ -63,7 +86,8 @@
         "上古沢",
         "駅員",
         "指差し確認"
-      ]
+      ],
+      "text_ja": "上古沢"
     },
     {
       "description": {
@@ -73,9 +97,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "246541664",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "南海高野線「下古沢」NOW！"
@@ -96,7 +126,8 @@
         "下古沢",
         "駅員",
         "歓迎"
-      ]
+      ],
+      "text_ja": "下古沢"
     },
     {
       "description": {
@@ -106,9 +137,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "246541665",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "南海高野線「高野下」NOW！"
@@ -129,7 +166,8 @@
         "高野下",
         "駅員",
         "挨拶"
-      ]
+      ],
+      "text_ja": "高野下"
     },
     {
       "description": {
@@ -138,9 +176,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "246541666",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "南海高野線「九度山」NOW！"
@@ -161,7 +205,8 @@
         "九度山",
         "駅員",
         "案内"
-      ]
+      ],
+      "text_ja": "九度山"
     },
     {
       "description": {
@@ -171,10 +216,16 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "246541667",
       "intent": [
         "greeting",
         "farewell"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "南海高野線「学文路」NOW！"
@@ -195,7 +246,8 @@
         "学文路",
         "駅員",
         "手を振る"
-      ]
+      ],
+      "text_ja": "学文路"
     },
     {
       "description": {
@@ -204,10 +256,16 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "246541668",
       "intent": [
         "thanks",
         "apology"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "南海高野線「紀伊清水」NOW！"
@@ -222,13 +280,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "電車",
         "南海高野線",
         "紀伊清水",
         "駅員",
         "お辞儀"
-      ]
+      ],
+      "text_ja": "紀伊清水"
     },
     {
       "description": {
@@ -237,9 +299,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "246541669",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "南海高野線「橋本」NOW！"
@@ -254,13 +322,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "電車",
         "南海高野線",
         "橋本",
         "駅員",
         "丁寧"
-      ]
+      ],
+      "text_ja": "橋本"
     },
     {
       "description": {
@@ -270,10 +342,16 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "246541670",
       "intent": [
         "request",
         "ok"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "南海高野線「御幸辻」NOW！"
@@ -294,7 +372,8 @@
         "御幸辻",
         "駅員",
         "走る"
-      ]
+      ],
+      "text_ja": "御幸辻"
     },
     {
       "description": {
@@ -303,9 +382,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "246541671",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "南海高野線「林間田園都市」NOW！"
@@ -326,7 +411,8 @@
         "林間田園都市",
         "駅員",
         "案内"
-      ]
+      ],
+      "text_ja": "林間田園都市"
     },
     {
       "description": {
@@ -336,9 +422,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "246541672",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "南海高野線「紀見峠」NOW！"
@@ -359,7 +451,8 @@
         "紀見峠",
         "駅員",
         "笑顔"
-      ]
+      ],
+      "text_ja": "紀見峠"
     },
     {
       "description": {
@@ -368,9 +461,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "246541673",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "南海高野線「天見」NOW！"
@@ -391,7 +490,8 @@
         "天見",
         "駅員",
         "方向案内"
-      ]
+      ],
+      "text_ja": "天見"
     },
     {
       "description": {
@@ -400,9 +500,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "246541674",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "南海高野線「千早口」NOW！"
@@ -417,13 +523,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "電車",
         "南海高野線",
         "千早口",
         "女性駅員",
         "丁寧"
-      ]
+      ],
+      "text_ja": "千早口"
     },
     {
       "description": {
@@ -432,9 +542,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "246541675",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "南海高野線「美加の台」NOW！"
@@ -455,7 +571,8 @@
         "美加の台",
         "女性駅員",
         "手旗"
-      ]
+      ],
+      "text_ja": "美加の台"
     },
     {
       "description": {
@@ -465,9 +582,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "246541676",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "南海高野線「三日市町」NOW！"
@@ -488,7 +611,8 @@
         "三日市町",
         "女性駅員",
         "ガッツポーズ"
-      ]
+      ],
+      "text_ja": "三日市町"
     },
     {
       "description": {
@@ -498,9 +622,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "246541677",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "南海高野線「河内長野」NOW！"
@@ -521,7 +651,8 @@
         "河内長野",
         "女性駅員",
         "挨拶"
-      ]
+      ],
+      "text_ja": "河内長野"
     },
     {
       "description": {
@@ -530,10 +661,16 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "246541678",
       "intent": [
         "greeting",
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "南海高野線「千代田」NOW！"
@@ -548,13 +685,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "電車",
         "南海高野線",
         "千代田",
         "駅員",
         "お辞儀"
-      ]
+      ],
+      "text_ja": "千代田"
     },
     {
       "description": {
@@ -563,10 +704,16 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "246541679",
       "intent": [
         "ok",
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "南海高野線「滝谷」NOW！"
@@ -587,7 +734,8 @@
         "滝谷",
         "駅員",
         "敬礼"
-      ]
+      ],
+      "text_ja": "滝谷"
     },
     {
       "description": {
@@ -597,10 +745,16 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "246541680",
       "intent": [
         "celebrate",
         "encourage"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "南海高野線「金剛」NOW！"
@@ -621,7 +775,8 @@
         "金剛",
         "女性駅員",
         "バンザイ"
-      ]
+      ],
+      "text_ja": "金剛"
     },
     {
       "description": {
@@ -631,10 +786,16 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "246541681",
       "intent": [
         "ok",
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "南海高野線「大阪狭山市」NOW！"
@@ -655,7 +816,8 @@
         "大阪狭山市",
         "女性駅員",
         "敬礼"
-      ]
+      ],
+      "text_ja": "大阪狭山市"
     },
     {
       "description": {
@@ -665,9 +827,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "246541682",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "南海高野線「狭山」NOW！"
@@ -688,7 +856,8 @@
         "狭山",
         "駅員",
         "案内"
-      ]
+      ],
+      "text_ja": "狭山"
     },
     {
       "description": {
@@ -698,9 +867,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "246541683",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "南海高野線「北野田」NOW！"
@@ -721,7 +896,8 @@
         "北野田",
         "駅員",
         "微笑み"
-      ]
+      ],
+      "text_ja": "北野田"
     },
     {
       "description": {
@@ -730,9 +906,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "246541684",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "南海高野線「萩原天神」NOW！"
@@ -753,7 +935,8 @@
         "萩原天神",
         "駅員",
         "案内"
-      ]
+      ],
+      "text_ja": "萩原天神"
     },
     {
       "description": {
@@ -762,9 +945,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "246541685",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "南海高野線「初芝」NOW！"
@@ -785,7 +974,8 @@
         "初芝",
         "駅員",
         "直立"
-      ]
+      ],
+      "text_ja": "初芝"
     },
     {
       "description": {
@@ -794,10 +984,16 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "246541686",
       "intent": [
         "thanks",
         "apology"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "南海高野線「白鷺」NOW！"
@@ -812,13 +1008,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "電車",
         "南海高野線",
         "白鷺",
         "女性駅員",
         "お辞儀"
-      ]
+      ],
+      "text_ja": "白鷺"
     },
     {
       "description": {
@@ -828,9 +1028,15 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "246541687",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "南海高野線「中百舌鳥」NOW！"
@@ -851,7 +1057,8 @@
         "中百舌鳥",
         "女性駅員",
         "照れ"
-      ]
+      ],
+      "text_ja": "中百舌鳥"
     },
     {
       "description": {
@@ -860,9 +1067,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "246541688",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "南海高野線「百舌鳥八幡」NOW！"
@@ -877,13 +1090,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "電車",
         "南海高野線",
         "百舌鳥八幡",
         "女性駅員",
         "案内"
-      ]
+      ],
+      "text_ja": "百舌鳥八幡"
     },
     {
       "description": {
@@ -893,9 +1110,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "246541689",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "南海高野線「三国ヶ丘」NOW！"
@@ -916,7 +1139,8 @@
         "三国ヶ丘",
         "女性駅員",
         "笑顔"
-      ]
+      ],
+      "text_ja": "三国ヶ丘"
     },
     {
       "description": {
@@ -926,10 +1150,16 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "246541690",
       "intent": [
         "ok",
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "南海高野線「堺東」NOW！"
@@ -950,7 +1180,8 @@
         "堺東",
         "駅員",
         "敬礼"
-      ]
+      ],
+      "text_ja": "堺東"
     },
     {
       "description": {
@@ -959,10 +1190,16 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "246541691",
       "intent": [
         "greeting",
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "南海高野線「浅香山」NOW！"
@@ -977,13 +1214,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "電車",
         "南海高野線",
         "浅香山",
         "女性駅員",
         "丁寧"
-      ]
+      ],
+      "text_ja": "浅香山"
     },
     {
       "description": {
@@ -992,10 +1233,16 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "246541692",
       "intent": [
         "apology",
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "南海高野線「我孫子前」NOW！"
@@ -1010,13 +1257,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "電車",
         "南海高野線",
         "我孫子前",
         "駅員",
         "お辞儀"
-      ]
+      ],
+      "text_ja": "我孫子前"
     },
     {
       "description": {
@@ -1026,10 +1277,16 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "246541693",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "南海高野線「沢ノ町」NOW！"
@@ -1050,7 +1307,8 @@
         "沢ノ町",
         "女性駅員",
         "頷く"
-      ]
+      ],
+      "text_ja": "沢ノ町"
     },
     {
       "description": {
@@ -1059,9 +1317,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "246541694",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "南海高野線「住吉東」NOW！"
@@ -1082,7 +1346,8 @@
         "住吉東",
         "駅員",
         "指差し"
-      ]
+      ],
+      "text_ja": "住吉東"
     },
     {
       "description": {
@@ -1092,10 +1357,16 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "246541695",
       "intent": [
         "request",
         "ok"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "南海高野線「帝塚山」NOW！"
@@ -1116,7 +1387,8 @@
         "帝塚山",
         "駅員",
         "走る"
-      ]
+      ],
+      "text_ja": "帝塚山"
     },
     {
       "description": {
@@ -1125,10 +1397,16 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "246541696",
       "intent": [
         "ok",
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "南海高野線「岸里玉出」NOW！"
@@ -1149,7 +1427,8 @@
         "岸里玉出",
         "女性駅員",
         "鞄"
-      ]
+      ],
+      "text_ja": "岸里玉出"
     },
     {
       "description": {
@@ -1159,10 +1438,16 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "246541697",
       "intent": [
         "request",
         "ok"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "南海高野線「天下茶屋」NOW！"
@@ -1183,7 +1468,8 @@
         "天下茶屋",
         "女性駅員",
         "走る"
-      ]
+      ],
+      "text_ja": "天下茶屋"
     },
     {
       "description": {
@@ -1193,9 +1479,15 @@
         "confusion",
         "sadness"
       ],
+      "has_text": true,
       "id": "246541698",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "南海高野線「萩ノ茶屋」NOW！"
@@ -1216,7 +1508,8 @@
         "萩ノ茶屋",
         "駅員",
         "困る"
-      ]
+      ],
+      "text_ja": "萩ノ茶屋"
     },
     {
       "description": {
@@ -1226,10 +1519,16 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "246541699",
       "intent": [
         "request",
         "ok"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "南海高野線「新今宮」NOW！"
@@ -1250,7 +1549,8 @@
         "新今宮",
         "駅員",
         "走る"
-      ]
+      ],
+      "text_ja": "新今宮"
     },
     {
       "description": {
@@ -1260,9 +1560,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "246541700",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "南海高野線「今宮戎」NOW！"
@@ -1277,13 +1583,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "電車",
         "南海高野線",
         "今宮戎",
         "駅員",
         "カメラ"
-      ]
+      ],
+      "text_ja": "今宮戎"
     },
     {
       "description": {
@@ -1292,9 +1602,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "246541701",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "南海高野線「なんば」NOW！"
@@ -1315,7 +1631,8 @@
         "なんば",
         "男性",
         "報告"
-      ]
+      ],
+      "text_ja": "なんば"
     }
   ],
   "license": "CC0-1.0",

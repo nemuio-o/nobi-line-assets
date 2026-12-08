@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・慰め・気遣い・了解・OKなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,10 +18,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "252676054",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ギターを弾くくま「OK！」"
@@ -32,7 +47,8 @@
         "OK",
         "ゆるい",
         "音楽"
-      ]
+      ],
+      "text_ja": "OK！"
     },
     {
       "description": {
@@ -42,10 +58,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "252676055",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "片手を上げるくま「YES！」"
@@ -60,13 +80,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "くま",
         "YES",
         "返事",
         "ゆるい",
         "手描き"
-      ]
+      ],
+      "text_ja": "YES！"
     },
     {
       "description": {
@@ -80,6 +104,9 @@
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "大の字にジャンプするくま「はーい」"
@@ -110,9 +137,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "252676057",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "りんごとマグカップを持つくま「いいですね！」"
@@ -127,13 +159,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "くま",
         "いいですね",
         "りんご",
         "マグカップ",
         "称賛"
-      ]
+      ],
+      "text_ja": "いいですね！"
     },
     {
       "description": {
@@ -142,9 +178,13 @@
       "emotion": [
         "gratitude"
       ],
+      "has_text": true,
       "id": "252676058",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "静かに佇むくま「ありがとうございます」"
@@ -159,13 +199,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "handdrawn"
+      ],
       "tags": [
         "くま",
         "ありがとう",
         "感謝",
         "丁寧語",
         "手描き"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -178,6 +223,10 @@
       "id": "252676059",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "黄色い花を持つくま「いつもありがとうございます」"
@@ -192,6 +241,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "くま",
         "花",
@@ -208,9 +260,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "252676060",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "青いコートを着たくま「助かりました」"
@@ -225,13 +281,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "くま",
         "助かりました",
         "感謝",
         "コート",
         "丁寧語"
-      ]
+      ],
+      "text_ja": "助かりました"
     },
     {
       "description": {
@@ -241,10 +301,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "252676061",
       "intent": [
         "request",
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "丁寧に頭を下げるくま「どうぞよろしくお願いいたします」"
@@ -259,13 +323,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "くま",
         "よろしく",
         "お願い",
         "丁寧語",
         "挨拶"
-      ]
+      ],
+      "text_ja": "どうぞよろしくお願いいたします"
     },
     {
       "description": {
@@ -275,9 +343,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "252676062",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ポンポンを持って踊る3匹のくま「おめでとうございます」"
@@ -298,7 +370,8 @@
         "お祝い",
         "チア",
         "ポンポン"
-      ]
+      ],
+      "text_ja": "おめでとうございます"
     },
     {
       "description": {
@@ -311,6 +384,10 @@
       "id": "252676063",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "本を抱えるくま「ごぶさたしておりました」"
@@ -325,6 +402,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "くま",
         "ごぶさた",
@@ -341,10 +421,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "252676064",
       "intent": [
         "greeting",
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "グランドピアノを弾くくまと兎「お元気ですか」"
@@ -359,13 +443,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "くま",
         "うさぎ",
         "ピアノ",
         "お元気ですか",
         "挨拶"
-      ]
+      ],
+      "text_ja": "お元気ですか"
     },
     {
       "description": {
@@ -378,6 +466,10 @@
       "id": "252676065",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ポンポンを掲げて応援するくま"
@@ -392,6 +484,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "くま",
         "応援",
@@ -407,9 +502,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "252676066",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "笑顔で手を挙げるくま「おはようございます」"
@@ -424,13 +523,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "handdrawn"
+      ],
       "tags": [
         "くま",
         "おはよう",
         "朝の挨拶",
         "丁寧語",
         "手描き"
-      ]
+      ],
+      "text_ja": "おはようございます"
     },
     {
       "description": {
@@ -444,6 +548,10 @@
       "intent": [
         "greeting",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "ドーナツとカップを持つくま「起きました」"
@@ -474,9 +582,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "252676068",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ギターを抱えるくま「こんにちは」"
@@ -497,7 +610,8 @@
         "ギター",
         "挨拶",
         "昼"
-      ]
+      ],
+      "text_ja": "こんにちは"
     },
     {
       "description": {
@@ -509,6 +623,11 @@
       "id": "252676069",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "眼鏡で読書するくまと三日月「こんばんは」"
@@ -539,10 +658,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "252676070",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "飲み物を手に労うくま「おつかれさまです」"
@@ -557,13 +680,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "handdrawn"
+      ],
       "tags": [
         "くま",
         "おつかれさま",
         "マグカップ",
         "労い",
         "丁寧語"
-      ]
+      ],
+      "text_ja": "おつかれさまです"
     },
     {
       "description": {
@@ -573,9 +701,13 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "252676071",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "パジャマ姿の眠そうなくま「おやすみなさい また」"
@@ -596,7 +728,8 @@
         "パジャマ",
         "夜",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おやすみなさい"
     },
     {
       "description": {
@@ -605,10 +738,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "252676072",
       "intent": [
         "farewell",
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "穏やかな顔の満月「いい夜を」"
@@ -629,7 +766,8 @@
         "いい夜を",
         "夜",
         "癒し"
-      ]
+      ],
+      "text_ja": "いい夜を"
     },
     {
       "description": {
@@ -644,6 +782,10 @@
         "farewell",
         "encourage"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "赤い花を持つうさぎ「よい一日を」"
       },
@@ -657,6 +799,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "花",
@@ -672,6 +817,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "252676074",
       "intent": [
         "answer"
@@ -695,7 +841,8 @@
         "今出ます",
         "外出",
         "待ち合わせ"
-      ]
+      ],
+      "text_ja": "今、出ます"
     },
     {
       "description": {
@@ -705,9 +852,13 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "252676075",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "きょろきょろするうさぎ「今、どこですか」"
@@ -722,13 +873,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "今どこですか",
         "待ち合わせ",
         "質問",
         "連絡"
-      ]
+      ],
+      "text_ja": "今、どこですか"
     },
     {
       "description": {
@@ -738,9 +893,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "252676076",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "並んで手を挙げるくまと兎「着きました」"
@@ -755,13 +914,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "くま",
         "うさぎ",
         "着きました",
         "到着",
         "連絡"
-      ]
+      ],
+      "text_ja": "着きました"
     },
     {
       "description": {
@@ -774,6 +937,11 @@
       "id": "252676077",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "緑の傘と長靴のくま「お足元に気をつけて」"
@@ -804,9 +972,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "252676078",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "エプロン姿で果物を持つくま「食べたいものありますか」"
@@ -827,7 +1000,8 @@
         "料理",
         "食事",
         "質問"
-      ]
+      ],
+      "text_ja": "食べたいものありますか"
     },
     {
       "description": {
@@ -837,9 +1011,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "252676079",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "りんごを差し出すエプロンのくま「おだいじに」"
@@ -860,7 +1039,8 @@
         "りんご",
         "お見舞い",
         "気遣い"
-      ]
+      ],
+      "text_ja": "おだいじに"
     },
     {
       "description": {
@@ -873,6 +1053,9 @@
       "id": "252676080",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "カップを持つくま「ゆっくりと休んでください」"
@@ -903,9 +1086,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "252676081",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ポンポンでエールを送るくま「がんばってください」"
@@ -926,7 +1113,8 @@
         "がんばってください",
         "ポンポン",
         "エール"
-      ]
+      ],
+      "text_ja": "がんばってください"
     },
     {
       "description": {
@@ -936,9 +1124,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "252676082",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "ろうそく付きケーキを持つくま「おめでとうございます」"
@@ -959,7 +1152,8 @@
         "ケーキ",
         "おめでとう",
         "お祝い"
-      ]
+      ],
+      "text_ja": "おめでとうございます"
     },
     {
       "description": {
@@ -969,6 +1163,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "252676083",
       "intent": [
         "celebrate"
@@ -992,7 +1187,8 @@
         "お祝い",
         "和風",
         "縁起物"
-      ]
+      ],
+      "text_ja": "めでたい"
     },
     {
       "description": {
@@ -1006,6 +1202,10 @@
       "intent": [
         "celebrate",
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "星と木を持つ赤い服のくま「素敵な日になりますように」"
@@ -1036,7 +1236,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "252676085",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "赤いハートを抱きしめるくま「LOVE」"
       },
@@ -1050,13 +1255,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "くま",
         "LOVE",
         "ハート",
         "愛情",
         "好き"
-      ]
+      ],
+      "text_ja": "LOVE"
     },
     {
       "description": {
@@ -1067,6 +1276,10 @@
         "excitement"
       ],
       "id": "252676086",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "花を持ってバンザイするくま「嬉しいです!!」"
       },
@@ -1096,10 +1309,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "252676087",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "リボンを付けて手を挙げるうさぎ「了解しました！」"
@@ -1114,13 +1332,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "うさぎ",
         "了解しました",
         "リボン",
         "承諾",
         "丁寧語"
-      ]
+      ],
+      "text_ja": "了解しました！"
     },
     {
       "description": {
@@ -1131,6 +1354,9 @@
         "fear"
       ],
       "id": "252676088",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "汗を浮かべて困るくま「くまった!!」"
       },
@@ -1164,6 +1390,10 @@
       "intent": [
         "ok"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "エプロン姿で胸を張るくま「おまかせください」"
       },
@@ -1177,6 +1407,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "くま",
         "おまかせください",
@@ -1197,6 +1430,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "花束を抱えるくま「感謝しております」"
       },
@@ -1210,6 +1447,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "くま",
         "花束",
@@ -1230,6 +1470,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハート付きの手紙を掲げるくま「ご自愛くださいませ」"
       },
@@ -1243,6 +1487,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "くま",
         "ご自愛くださいませ",
@@ -1259,10 +1506,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "252676092",
       "intent": [
         "thanks",
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "控えめに頭を下げるくま「おそれいります」"
@@ -1277,13 +1528,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "くま",
         "おそれいります",
         "恐縮",
         "謙譲語",
         "手描き"
-      ]
+      ],
+      "text_ja": "おそれいります"
     },
     {
       "description": {
@@ -1293,9 +1548,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "252676093",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "飛び立つ青い鳥「ではでは」"
@@ -1316,7 +1575,8 @@
         "ではでは",
         "またね",
         "別れ"
-      ]
+      ],
+      "text_ja": "ではでは"
     }
   ],
   "license": "CC0-1.0",

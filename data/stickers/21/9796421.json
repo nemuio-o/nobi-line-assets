@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、返答・お願い・了解・OKなどのやり取りに使えるフォーマルな敬語表現のスタンプセット（全40種）。"
+    },
+    "tone": "formal"
+  },
   "items": [
     {
       "description": {
@@ -92,6 +102,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "西井",
         "作業員",
@@ -126,6 +139,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "西井",
         "作業員",
@@ -176,6 +192,7 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "255843011",
       "intent": [
         "no",
@@ -200,7 +217,8 @@
         "NO",
         "拒否",
         "NG"
-      ]
+      ],
+      "text_ja": "西井"
     },
     {
       "description": {
@@ -213,6 +231,9 @@
       "id": "255843012",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ご機嫌な作業員看板 西井"
@@ -243,6 +264,7 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "255843013",
       "intent": [
         "thanks"
@@ -260,13 +282,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "西井",
         "作業員",
         "ありがとうございます",
         "感謝",
         "敬語"
-      ]
+      ],
+      "text_ja": "西井"
     },
     {
       "description": {
@@ -279,6 +305,9 @@
       "id": "255843014",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "作業員看板 西井「おはようございます」"
@@ -347,6 +376,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "作業員看板 西井「ありがとうございました」"
       },
@@ -360,6 +392,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "西井",
         "作業員",
@@ -489,6 +524,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "西井",
         "作業員",
@@ -521,6 +559,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "西井",
         "作業員",
@@ -540,6 +581,9 @@
       "id": "255843022",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "トラックに乗る作業員看板 西井「移動中です」"
@@ -621,6 +665,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "西井",
         "作業員",
@@ -654,6 +701,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "西井",
         "作業員",
@@ -687,6 +737,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "西井",
         "作業員",
@@ -720,6 +773,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "西井",
         "作業員",
@@ -754,6 +810,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "西井",
         "作業員",
@@ -807,6 +866,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "作業員 西井「おめでとう!!」"
       },
@@ -836,6 +898,7 @@
         "fear",
         "surprise"
       ],
+      "has_text": true,
       "id": "255843031",
       "intent": [
         "request"
@@ -859,7 +922,8 @@
         "SOS",
         "ヘルプ",
         "ピンチ"
-      ]
+      ],
+      "text_ja": "SOS"
     },
     {
       "description": {
@@ -969,6 +1033,9 @@
         "comfort",
         "thanks"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "マグカップを持つ作業員看板 西井「お疲れさまです」"
       },
@@ -1001,6 +1068,9 @@
       "id": "255843036",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ビールを持つ作業員看板 西井「飲もう！」"
@@ -1048,6 +1118,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "西井",
         "作業員",
@@ -1064,6 +1137,7 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "255843038",
       "intent": [
         "question"
@@ -1087,7 +1161,8 @@
         "考え中",
         "疑問",
         "はてな"
-      ]
+      ],
+      "text_ja": "？"
     },
     {
       "description": {
@@ -1143,6 +1218,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "西井",
         "作業員",
@@ -1160,6 +1238,9 @@
         "excitement"
       ],
       "id": "255843041",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "閃いた作業員看板 西井"
       },
@@ -1241,6 +1322,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "西井",
         "作業員",
@@ -1290,6 +1374,9 @@
       "id": "255843045",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "作業員看板 西井「残業です！」"

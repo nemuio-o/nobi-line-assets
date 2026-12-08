@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "family"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・返答・同意などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +21,10 @@
       "id": "261328782",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "おはようございますのやまがたウサギ"
@@ -44,6 +59,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "こんにちはとお辞儀するやまがたウサギ"
       },
@@ -57,6 +76,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ウサギ",
         "やまがた",
@@ -76,6 +98,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ありがとうございますとハートを飛ばすウサギ"
       },
@@ -89,6 +115,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ウサギ",
         "やまがた",
@@ -105,10 +135,15 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "261328785",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "おつかれさまですとコーヒーを持つウサギ"
@@ -123,12 +158,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ウサギ",
         "やまがた",
         "お疲れ様",
         "コーヒー"
-      ]
+      ],
+      "text_ja": "Coffee"
     },
     {
       "description": {
@@ -137,10 +176,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "261328786",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "OKでーすとサインを出すやまがたウサギ"
@@ -155,12 +198,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ウサギ",
         "やまがた",
         "OK",
         "承諾"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -170,10 +217,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "261328787",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "了解ですと敬礼するやまがたウサギ"
@@ -188,12 +239,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ウサギ",
         "やまがた",
         "了解",
         "敬礼"
-      ]
+      ],
+      "text_ja": "了解"
     },
     {
       "description": {
@@ -206,6 +261,9 @@
       "id": "261328788",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "はーーいと高くジャンプするウサギ"
@@ -234,10 +292,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "261328789",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "いいですね！とサムズアップするウサギ"
@@ -252,12 +314,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ウサギ",
         "やまがた",
         "いいね",
         "サムズアップ"
-      ]
+      ],
+      "text_ja": "いいですね！"
     },
     {
       "description": {
@@ -267,10 +333,15 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "261328790",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "おつかれさまーとピンクのカップに入るウサギ"
@@ -285,13 +356,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ウサギ",
         "やまがた",
         "お疲れ様",
         "カップ",
         "ハート"
-      ]
+      ],
+      "text_ja": "やまがた"
     },
     {
       "description": {
@@ -304,6 +380,9 @@
       "intent": [
         "greeting",
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "おつかれさまでした…とぐったりするウサギ"
@@ -333,9 +412,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "261328792",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "おねがいします!!と頭を下げるウサギ"
@@ -350,12 +433,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "ウサギ",
         "やまがた",
         "お願い",
         "お辞儀"
-      ]
+      ],
+      "text_ja": "おねがいします!! by やまがた"
     },
     {
       "description": {
@@ -368,6 +456,9 @@
       "id": "261328793",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ですよねーと何度も頷くやまがたウサギ"
@@ -402,6 +493,9 @@
         "ok",
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "大丈夫ですっ！とピースするウサギ"
       },
@@ -415,6 +509,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ウサギ",
         "やまがた",
@@ -433,6 +530,9 @@
       "intent": [
         "agree",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "なるほどですと顎に手を当てるウサギ"
@@ -466,6 +566,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "間違えましたと冷や汗で謝るウサギ"
       },
@@ -496,6 +599,9 @@
         "confusion"
       ],
       "id": "261328797",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "じーーと下から見つめるやまがたウサギ"
       },
@@ -509,6 +615,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ウサギ",
         "やまがた",
@@ -527,6 +636,9 @@
       "id": "261328798",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "がんばりますっ！と拳を振るウサギ"
@@ -555,9 +667,13 @@
       "emotion": [
         "gratitude"
       ],
+      "has_text": true,
       "id": "261328799",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "感謝しております。と深く礼するウサギ"
@@ -572,12 +688,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "ウサギ",
         "やまがた",
         "感謝",
         "お辞儀"
-      ]
+      ],
+      "text_ja": "やまがたは感謝しております。"
     },
     {
       "description": {
@@ -590,6 +711,9 @@
       "id": "261328800",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "応援してます！とポンポンを振るウサギ"
@@ -620,6 +744,9 @@
         "sadness"
       ],
       "id": "261328801",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "し・知らなかった…と青ざめるウサギ"
       },
@@ -651,6 +778,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "えっ！と飛び上がって驚くウサギ"
       },
@@ -680,6 +810,10 @@
         "joy"
       ],
       "id": "261328803",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "たのしみですと星に囲まれて喜ぶウサギ"
       },
@@ -707,9 +841,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "261328804",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "またねーと赤い旗を振るやまがたウサギ"
@@ -724,12 +862,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "ウサギ",
         "やまがた",
         "またね",
         "旗"
-      ]
+      ],
+      "text_ja": "またねー"
     },
     {
       "description": {
@@ -739,7 +882,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "261328805",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "wwwと大笑いするやまがたウサギ"
       },
@@ -753,12 +900,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ウサギ",
         "やまがた",
         "笑い",
         "草"
-      ]
+      ],
+      "text_ja": "W"
     },
     {
       "description": {
@@ -771,6 +922,9 @@
       "id": "261328806",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ご苦労様でしたとソファで扇子を持つウサギ"
@@ -805,6 +959,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "聞いてないよー!!と机を叩くウサギ"
       },
@@ -836,6 +993,10 @@
       "intent": [
         "question",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ご用件は何でしょうか？とドアから覗くウサギ"
@@ -869,6 +1030,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "はやくっ！と地団駄を踏むウサギ"
       },
@@ -900,6 +1064,9 @@
       "id": "261328810",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "↑コレ買ってきてくださーいと頼むウサギ"
@@ -933,6 +1100,9 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "いってきまーすとポシェットで出かけるウサギ"
       },
@@ -963,6 +1133,9 @@
       "id": "261328812",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "今、どこですか？と疑問符を浮かべるウサギ"
@@ -996,6 +1169,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "もうちょっとで着きま〜すとホッピングで跳ねるウサギ"
       },
@@ -1027,6 +1203,10 @@
       "id": "261328814",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "返信は不要です。とスマホを持つウサギ"
@@ -1060,6 +1240,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おかえりなさいと穴からひょっこり出るウサギ"
       },
@@ -1089,6 +1272,9 @@
         "excitement"
       ],
       "id": "261328816",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "こうやってからの〜…と構えるウサギ"
       },
@@ -1117,9 +1303,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "261328817",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "これっ！と両手で指し示すウサギ"
@@ -1134,12 +1324,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ウサギ",
         "やまがた",
         "これ",
         "強調"
-      ]
+      ],
+      "text_ja": "これっ！ やまがた"
     },
     {
       "description": {
@@ -1152,6 +1346,9 @@
       "id": "261328818",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "重要っ！と前の文章を指差すウサギ"
@@ -1166,6 +1363,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ウサギ",
         "やまがた",
@@ -1182,6 +1382,9 @@
         "gratitude"
       ],
       "id": "261328819",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "感動と両目から滝の涙を流すウサギ"
       },
@@ -1210,7 +1413,11 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "261328820",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "……と柱の陰から覗くやまがたウサギ"
       },
@@ -1229,7 +1436,8 @@
         "やまがた",
         "覗く",
         "無言"
-      ]
+      ],
+      "text_ja": "やまがたです"
     },
     {
       "description": {
@@ -1243,6 +1451,11 @@
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "おやすみなさいと夜空の下で眠るウサギ"

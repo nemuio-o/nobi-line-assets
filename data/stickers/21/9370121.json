@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "partner"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、お祝い・あいさつ・お願いなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -12,6 +23,9 @@
       "intent": [
         "celebrate",
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "婚姻届を掲げる2羽の白い鳥「結婚しました」"
@@ -43,6 +57,9 @@
         "excitement"
       ],
       "id": "241710655",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "手をつないで踊る2羽の白い鳥「ぱやぱや」"
       },
@@ -56,6 +73,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "鳥",
         "ダンス",
@@ -72,9 +92,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "241710656",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "紋付袴と白無垢の白い鳥ペア「しゅくしゅく」"
@@ -95,7 +119,8 @@
         "白無垢",
         "結婚式",
         "紋付袴"
-      ]
+      ],
+      "text_ja": "しゅくしゅく"
     },
     {
       "description": {
@@ -105,9 +130,14 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "241710657",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "手を重ねる2羽の白い鳥「ちかいます」"
@@ -128,7 +158,8 @@
         "結婚式",
         "誓い",
         "カップル"
-      ]
+      ],
+      "text_ja": "ちかいます"
     },
     {
       "description": {
@@ -141,6 +172,9 @@
       "id": "241710658",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "教会の鐘とドレス姿の白い鳥「リンゴーン」"
@@ -172,6 +206,10 @@
         "love"
       ],
       "id": "241710659",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ケーキを食べさせ合う白い鳥ペア「もぐっ」"
       },
@@ -204,6 +242,10 @@
       "id": "241710660",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "シャンパンを開ける白い鳥ペア「ポンポーン!!」"
@@ -238,6 +280,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "グラスを高く掲げる白い鳥「カンパーイ！」"
       },
@@ -251,6 +297,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "鳥",
         "乾杯",
@@ -268,6 +317,9 @@
         "joy"
       ],
       "id": "241710662",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "頭上に相方を持ち上げる白い鳥「てやんでいっ」"
       },
@@ -297,7 +349,11 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "241710663",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "お揃いTシャツで照れる白い鳥ペア「おっと・つま」"
       },
@@ -311,13 +367,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "鳥",
         "夫婦",
         "おっと",
         "つま",
         "照れ"
-      ]
+      ],
+      "text_ja": "おっと"
     },
     {
       "description": {
@@ -328,6 +388,10 @@
         "joy"
       ],
       "id": "241710664",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "カメラで連写する白い鳥「パシャパシャ」"
       },
@@ -341,6 +405,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "鳥",
         "カメラ",
@@ -358,6 +425,10 @@
         "joy"
       ],
       "id": "241710665",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハートを浮かべて照れる白い鳥「えへ…ふふ…」"
       },
@@ -387,9 +458,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "241710666",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "花に囲まれて手を振る白い鳥「お久しぶりです」"
@@ -404,13 +480,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "鳥",
         "お久しぶりです",
         "挨拶",
         "花",
         "丁寧語"
-      ]
+      ],
+      "text_ja": "お久しぶりです"
     },
     {
       "description": {
@@ -425,6 +505,10 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハートを抱えて労う白い鳥「おつかれさま」"
       },
@@ -438,6 +522,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "鳥",
         "おつかれさま",
@@ -453,10 +540,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "241710668",
       "intent": [
         "question",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "正座して尋ねる白い鳥「いかがでしょうか」"
@@ -471,13 +562,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "鳥",
         "いかがでしょうか",
         "相談",
         "確認",
         "敬語"
-      ]
+      ],
+      "text_ja": "いかがでしょうか"
     },
     {
       "description": {
@@ -487,10 +582,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "241710669",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "並んで歓迎する2羽の白い鳥「おまちしてまーす」"
@@ -505,13 +604,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "鳥",
         "お待ちしてます",
         "歓迎",
         "2羽",
         "結婚式"
-      ]
+      ],
+      "text_ja": "おまちしてまーす"
     },
     {
       "description": {
@@ -524,6 +627,9 @@
       "id": "241710670",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "両手を上げて頼む白い鳥「おねがいしまーす」"
@@ -538,6 +644,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "鳥",
         "おねがいします",
@@ -559,6 +668,9 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "揃って深くお辞儀する2羽の鳥「よろしくお願いします」"
       },
@@ -572,6 +684,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "鳥",
         "よろしくお願いします",
@@ -587,10 +702,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "241710672",
       "intent": [
         "farewell",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "手をブンブン振る白い鳥「また連絡するね♪」"
@@ -605,13 +724,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "鳥",
         "また連絡するね",
         "バイバイ",
         "連絡",
         "手振り"
-      ]
+      ],
+      "text_ja": "ぶんぶん"
     },
     {
       "description": {
@@ -621,10 +744,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "241710673",
       "intent": [
         "ok",
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "拳を掲げて意気込む白い鳥「がんばりまーす!!」"
@@ -645,7 +772,8 @@
         "気合",
         "ガッツポーズ",
         "元気"
-      ]
+      ],
+      "text_ja": "がんばりまーす!!"
     },
     {
       "description": {
@@ -658,6 +786,10 @@
       "intent": [
         "farewell",
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ピンクのドレスで踊る白い鳥「たのしんでね」"
@@ -672,6 +804,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "鳥",
         "たのしんでね",
@@ -692,6 +827,9 @@
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "元気よく挙手する2羽の白い鳥「はーい」"
@@ -722,10 +860,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "241710676",
       "intent": [
         "farewell",
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "並んで見送る2羽の白い鳥「気をつけてね」"
@@ -746,7 +888,8 @@
         "見送り",
         "気遣い",
         "2羽"
-      ]
+      ],
+      "text_ja": "気をつけてね"
     },
     {
       "description": {
@@ -759,6 +902,9 @@
       "id": "241710677",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ビシッと姿勢を正す白い鳥「シャキンッ」"
@@ -773,6 +919,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "鳥",
         "シャキン",
@@ -789,9 +938,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "241710678",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "花に囲まれて感謝する2羽の鳥「ありがとう」"
@@ -806,13 +960,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "鳥",
         "ありがとう",
         "感謝",
         "2羽",
         "花"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -825,6 +983,9 @@
       "id": "241710679",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "感涙して伏せる白い鳥「ありがたき幸せ…!!」"
@@ -855,9 +1016,13 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "241710680",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "礼儀正しく座る白い鳥「ありがとうございました」"
@@ -872,13 +1037,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "鳥",
         "ありがとうございました",
         "丁寧語",
         "感謝",
         "正座"
-      ]
+      ],
+      "text_ja": "ありがとうございました"
     },
     {
       "description": {
@@ -891,6 +1061,9 @@
       "id": "241710681",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "両手を広げて感謝する白い鳥「ホントにホントにありがとう」"
@@ -905,6 +1078,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "鳥",
         "ありがとう",
@@ -922,6 +1098,9 @@
         "surprise"
       ],
       "id": "241710682",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "書類を見て呆然とする白い鳥「ポカーン」"
       },
@@ -952,6 +1131,11 @@
         "excitement"
       ],
       "id": "241710683",
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "宇宙に浮かぶ白い鳥「未知の世界」"
       },
@@ -982,6 +1166,9 @@
         "tired"
       ],
       "id": "241710684",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "忙しく頭を悩ませる白い鳥「あれこれあれこれ」"
       },
@@ -1015,6 +1202,9 @@
       "intent": [
         "no"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "呆れて固まる白い鳥「あかーん」"
       },
@@ -1028,6 +1218,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "鳥",
         "あかーん",
@@ -1044,7 +1237,11 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "241710686",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "エステ気分で輝く白い鳥「つやつや」"
       },
@@ -1058,13 +1255,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "鳥",
         "つやつや",
         "美容",
         "キラキラ",
         "うっとり"
-      ]
+      ],
+      "text_ja": "つやつや"
     },
     {
       "description": {
@@ -1074,7 +1275,12 @@
         "fear",
         "excitement"
       ],
+      "has_text": true,
       "id": "241710687",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "緊張して寄り添う2羽の鳥「ドキドキドキ」"
       },
@@ -1094,7 +1300,8 @@
         "緊張",
         "2羽",
         "ハート"
-      ]
+      ],
+      "text_ja": "ドキドキドキ"
     },
     {
       "description": {
@@ -1105,6 +1312,10 @@
         "surprise"
       ],
       "id": "241710688",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハートが飛び出した白い鳥「心臓とび出そう いや、出た。」"
       },
@@ -1134,7 +1345,11 @@
         "fear",
         "surprise"
       ],
+      "has_text": true,
       "id": "241710689",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "焦って駆け出す白い鳥「YABAI!」"
       },
@@ -1154,7 +1369,8 @@
         "やばい",
         "焦り",
         "ダッシュ"
-      ]
+      ],
+      "text_ja": "わーわー"
     },
     {
       "description": {
@@ -1165,6 +1381,9 @@
         "joy"
       ],
       "id": "241710690",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "たくさんのてるてる坊主を作る白い鳥「てるてる」"
       },
@@ -1195,6 +1414,11 @@
         "joy"
       ],
       "id": "241710691",
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "星を見上げるロマンチックな鳥ペア「ごらん、ボクらのために星が輝いてる」"
       },
@@ -1224,7 +1448,11 @@
         "sadness",
         "joy"
       ],
+      "has_text": true,
       "id": "241710692",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "感動して涙を流す白い鳥「やだ泣いちゃう」"
       },
@@ -1244,7 +1472,8 @@
         "感動",
         "涙",
         "結婚式"
-      ]
+      ],
+      "text_ja": "やだ泣いちゃう"
     },
     {
       "description": {
@@ -1254,7 +1483,13 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "241710693",
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "赤い糸で結ばれる2羽の白い鳥「ピーン」"
       },
@@ -1274,7 +1509,8 @@
         "運命",
         "ハート",
         "カップル"
-      ]
+      ],
+      "text_ja": "ピーン"
     }
   ],
   "license": "CC0-1.0",

@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、あいさつ・同意・お礼などのやり取りに使えるフォーマルな敬語表現のスタンプセット（全40種）。"
+    },
+    "tone": "formal"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +21,10 @@
       "id": "833735977",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "朝食プレートと女の子の朝の挨拶"
@@ -41,9 +55,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "833735978",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "花とミツバチの丁寧な朝の挨拶"
@@ -58,13 +76,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "おはようございます",
         "ミツバチ",
         "花",
         "敬語",
         "朝"
-      ]
+      ],
+      "text_ja": "おはようございます"
     },
     {
       "description": {
@@ -74,10 +97,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "833735979",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "青い椅子に座ってOKする灰色猫"
@@ -92,13 +119,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "OK",
         "猫",
         "ウインク",
         "了解",
         "かわいい"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -107,10 +138,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "833735980",
       "intent": [
         "answer",
         "agree"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "笑顔のピンクと緑のマカロンの返事"
@@ -125,12 +160,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "はーい",
         "マカロン",
         "お菓子",
         "返事"
-      ]
+      ],
+      "text_ja": "はーい"
     },
     {
       "description": {
@@ -140,9 +179,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "833735981",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "花柄ポットの上の小鳥のこんにちは"
@@ -162,7 +206,8 @@
         "小鳥",
         "ポット",
         "挨拶"
-      ]
+      ],
+      "text_ja": "こんにちは"
     },
     {
       "description": {
@@ -171,9 +216,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "833735982",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "かごから顔を出す小鳥のHello"
@@ -188,12 +238,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "Hello",
         "小鳥",
         "挨拶",
         "音符"
-      ]
+      ],
+      "text_ja": "Hello"
     },
     {
       "description": {
@@ -203,10 +257,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "833735983",
       "intent": [
         "greeting",
         "encourage"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "花畑で手を振る女の子の送り出し"
@@ -226,7 +285,8 @@
         "女の子",
         "花畑",
         "挨拶"
-      ]
+      ],
+      "text_ja": "今日もよい一日を♪"
     },
     {
       "description": {
@@ -236,10 +296,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "833735984",
       "intent": [
         "farewell",
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "かご入りの笑顔の花たちの気遣い"
@@ -254,12 +318,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "気をつけてね",
         "花",
         "かご",
         "見送り"
-      ]
+      ],
+      "text_ja": "気をつけてね"
     },
     {
       "description": {
@@ -269,10 +337,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "833735985",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "親指を立ててぐうと喜ぶ女の子"
@@ -287,12 +359,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ぐう",
         "グッド",
         "女の子",
         "賛成"
-      ]
+      ],
+      "text_ja": "ぐう"
     },
     {
       "description": {
@@ -301,10 +377,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "833735986",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "四つ葉のクローバーとてんとう虫の了解"
@@ -319,12 +399,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "了解です",
         "クローバー",
         "てんとう虫",
         "敬語"
-      ]
+      ],
+      "text_ja": "了解です"
     },
     {
       "description": {
@@ -334,10 +418,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "833735987",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "片手を挙げて挨拶する白くま"
@@ -352,12 +440,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "よろしく",
         "白くま",
         "挨拶",
         "かわいい"
-      ]
+      ],
+      "text_ja": "よろしく"
     },
     {
       "description": {
@@ -372,6 +464,9 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "お辞儀をしてよろしくお願いしますと言う女の子"
       },
@@ -385,6 +480,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "よろしくお願いします",
         "女の子",
@@ -399,10 +497,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "833735989",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ミモザと小鳥付きの承知いたしましたプレート"
@@ -417,12 +520,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "承知いたしました",
         "敬語",
         "ビジネス",
         "プレート"
-      ]
+      ],
+      "text_ja": "承知いたしました"
     },
     {
       "description": {
@@ -431,6 +538,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "833735990",
       "intent": [
         "agree",
@@ -454,7 +562,8 @@
         "グッド",
         "賛成",
         "フェルト"
-      ]
+      ],
+      "text_ja": "いいね！"
     },
     {
       "description": {
@@ -464,9 +573,14 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "833735991",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ピンクの花を持つピンクくまの感謝"
@@ -481,12 +595,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "感謝いたします",
         "くま",
         "花",
         "敬語"
-      ]
+      ],
+      "text_ja": "感謝いたします"
     },
     {
       "description": {
@@ -514,6 +633,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "こちらこそです",
         "ミツバチ",
@@ -529,9 +652,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "833735993",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "笑顔の2つのドーナツのありがと"
@@ -546,12 +673,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ありがと",
         "ドーナツ",
         "感謝",
         "お菓子"
-      ]
+      ],
+      "text_ja": "ありがと〜"
     },
     {
       "description": {
@@ -561,9 +692,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "833735994",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "いちごのかごと黒板のありがとうございます"
@@ -578,12 +713,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ありがとうございます",
         "いちご",
         "黒板",
         "敬語"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -593,9 +732,15 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "833735995",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "チューリップの鉢植えのいつもありがとう"
@@ -615,7 +760,8 @@
         "チューリップ",
         "花",
         "感謝"
-      ]
+      ],
+      "text_ja": "いつもありがとう"
     },
     {
       "description": {
@@ -625,9 +771,13 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "833735996",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ピンクのクッキープレートのありがとうございました"
@@ -642,12 +792,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ありがとうございました",
         "クッキー",
         "クローバー",
         "敬語"
-      ]
+      ],
+      "text_ja": "ありがとうございました"
     },
     {
       "description": {
@@ -657,10 +812,15 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "833735997",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "ラテアートのカップと女の子の労い"
@@ -675,13 +835,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おつかれさまです",
         "カフェ",
         "ラテ",
         "労い",
         "敬語"
-      ]
+      ],
+      "text_ja": "Cafe"
     },
     {
       "description": {
@@ -691,9 +855,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "833735998",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "イチゴ乗せパンケーキのおつかれさまです"
@@ -708,13 +876,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おつかれさまです",
         "パンケーキ",
         "スイーツ",
         "労い",
         "敬語"
-      ]
+      ],
+      "text_ja": "おつかれさまです"
     },
     {
       "description": {
@@ -724,9 +896,13 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "833735999",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "さくらんぼをくわえた青い小鳥の仕事労い"
@@ -741,13 +917,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おしごとおつかれさまです",
         "小鳥",
         "仕事",
         "労い",
         "敬語"
-      ]
+      ],
+      "text_ja": "おしごとおつかれさまです"
     },
     {
       "description": {
@@ -763,6 +943,10 @@
         "thanks",
         "apology"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "クローバーの横でペコリとお辞儀する女の子"
       },
@@ -776,6 +960,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ペコリ",
         "お辞儀",
@@ -790,9 +977,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "833736001",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "紫の背景に座る白いフクロウのこんばんは"
@@ -812,7 +1003,8 @@
         "フクロウ",
         "夜",
         "挨拶"
-      ]
+      ],
+      "text_ja": "こんばんは"
     },
     {
       "description": {
@@ -822,9 +1014,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "833736002",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "四つ葉を持つピンクの小鳥の気遣い"
@@ -839,12 +1036,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "むりしないでね",
         "小鳥",
         "気遣い",
         "労い"
-      ]
+      ],
+      "text_ja": "むりしないでね"
     },
     {
       "description": {
@@ -853,9 +1054,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "833736003",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "food",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "笑顔の青りんごのゆっくり休んでください"
@@ -870,12 +1077,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ゆっくり休んでください",
         "青りんご",
         "労い",
         "敬語"
-      ]
+      ],
+      "text_ja": "ゆっくり休んでください"
     },
     {
       "description": {
@@ -890,6 +1101,10 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "眠る白い猫のおやすみなさい"
       },
@@ -903,6 +1118,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おやすみなさい",
         "猫",
@@ -917,10 +1135,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "833736005",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "両手を広げていいですねと喜ぶ白うさぎ"
@@ -935,12 +1158,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "いいですね",
         "うさぎ",
         "賛成",
         "敬語"
-      ]
+      ],
+      "text_ja": "いいですね"
     },
     {
       "description": {
@@ -950,9 +1177,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "833736006",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ピンクと水色の笑顔の風船の楽しみです"
@@ -967,12 +1198,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "楽しみです",
         "風船",
         "わくわく",
         "敬語"
-      ]
+      ],
+      "text_ja": "楽しみです"
     },
     {
       "description": {
@@ -982,9 +1218,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "833736007",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "青い鳥とクローバーのお互いがんばりましょう"
@@ -999,13 +1240,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お互いがんばりましょう",
         "青い鳥",
         "クローバー",
         "応援",
         "敬語"
-      ]
+      ],
+      "text_ja": "お互いがんばりましょう"
     },
     {
       "description": {
@@ -1015,9 +1260,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "833736008",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "手を合わせて応援してますと言う女の子"
@@ -1032,12 +1282,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "応援してます",
         "女の子",
         "エール",
         "敬語"
-      ]
+      ],
+      "text_ja": "応援してます"
     },
     {
       "description": {
@@ -1052,6 +1306,9 @@
         "thanks",
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "キラキラの中で手を合わせて微笑む女の子"
       },
@@ -1065,6 +1322,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "キラキラ",
         "笑顔",
@@ -1080,9 +1340,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "833736010",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "花かごとオレンジの小鳥のお祝い"
@@ -1097,13 +1363,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おめでとうございます",
         "お祝い",
         "花",
         "小鳥",
         "敬語"
-      ]
+      ],
+      "text_ja": "おめでとうございます"
     },
     {
       "description": {
@@ -1116,6 +1386,10 @@
       "id": "833736011",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "たくさんのハートに囲まれて喜ぶ灰色うさぎ"
@@ -1130,6 +1404,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハート",
         "うさぎ",
@@ -1145,9 +1422,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "833736012",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "花のリースと青い小鳥のまた会おうね"
@@ -1167,7 +1449,8 @@
         "リース",
         "小鳥",
         "挨拶"
-      ]
+      ],
+      "text_ja": "また会おうね〜"
     },
     {
       "description": {
@@ -1176,10 +1459,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "833736013",
       "intent": [
         "farewell",
         "comfort"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "四つ葉付き封筒の返信不要です"
@@ -1194,13 +1482,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "返信不要です",
         "手紙",
         "気遣い",
         "敬語",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "返信不要です"
     },
     {
       "description": {
@@ -1210,6 +1502,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "833736014",
       "intent": [
         "comfort",
@@ -1228,12 +1521,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お気になさらずに",
         "気遣い",
         "優しい",
         "敬語"
-      ]
+      ],
+      "text_ja": "お気になさらずに"
     },
     {
       "description": {
@@ -1243,9 +1540,14 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "833736015",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "花柄布団で眠るおまんじゅう風の子の就寝挨拶"
@@ -1260,12 +1562,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "そろそろねます",
         "おやすみ",
         "布団",
         "夜"
-      ]
+      ],
+      "text_ja": "そろそろねます"
     },
     {
       "description": {
@@ -1275,9 +1581,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "833736016",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "小さな家と飛ぶ鳥のまたねの挨拶"
@@ -1297,7 +1607,8 @@
         "家",
         "鳥",
         "挨拶"
-      ]
+      ],
+      "text_ja": "ではまたね"
     }
   ],
   "license": "CC0-1.0",

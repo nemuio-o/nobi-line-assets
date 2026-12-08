@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、あいさつ・同意・お祝いなどのやり取りに使えるユーモア・ノリの良い表現のスタンプセット（全40種）。"
+    },
+    "tone": "playful"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,9 @@
       "id": "261022534",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "雪だるまの横でおはと挨拶する金色うんち頭マッチョ"
@@ -25,6 +39,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "マッチョ",
         "おはよう",
@@ -41,9 +58,13 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "261022535",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "雪の中で横になりぐっないと言う金色うんち頭マッチョ"
@@ -64,7 +85,8 @@
         "雪",
         "寝る",
         "名前入り"
-      ]
+      ],
+      "text_ja": "あまの"
     },
     {
       "description": {
@@ -77,6 +99,9 @@
       "id": "261022536",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "緑茶をスッと差し出しお疲れさまですと労うマッチョ"
@@ -142,6 +167,9 @@
         "joy"
       ],
       "id": "261022538",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハート背景で両手のハートを作る金色うんち頭マッチョ"
       },
@@ -155,6 +183,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "マッチョ",
         "ハート",
@@ -176,6 +208,9 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "人差し指を立ててよろしくと挨拶するマッチョ"
       },
@@ -189,6 +224,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "マッチョ",
         "よろしく",
@@ -208,6 +246,9 @@
       "id": "261022540",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "雪だるまと並んでさんきゅうんこと感謝するマッチョ"
@@ -237,6 +278,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261022541",
       "intent": [
         "agree"
@@ -260,7 +302,8 @@
         "相槌",
         "ポーズ",
         "名前入り"
-      ]
+      ],
+      "text_ja": "あまの"
     },
     {
       "description": {
@@ -269,6 +312,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261022542",
       "intent": [
         "agree"
@@ -292,7 +336,8 @@
         "腕組み",
         "納得",
         "名前入り"
-      ]
+      ],
+      "text_ja": "あまの"
     },
     {
       "description": {
@@ -319,6 +364,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "マッチョ",
         "どういたしまして",
@@ -365,6 +413,9 @@
         "joy"
       ],
       "id": "261022545",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ツリー衣装で怒りながらHAHAHAHAと笑うマッチョ"
       },
@@ -378,6 +429,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "マッチョ",
         "クリスマスツリー",
@@ -394,6 +448,7 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "261022546",
       "intent": [
         "apology"
@@ -417,7 +472,8 @@
         "謝罪",
         "ダジャレ",
         "名前入り"
-      ]
+      ],
+      "text_ja": "あまの"
     },
     {
       "description": {
@@ -426,6 +482,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "261022547",
       "intent": [
         "apology"
@@ -443,13 +500,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "マッチョ",
         "反省",
         "謝罪",
         "シュール",
         "名前入り"
-      ]
+      ],
+      "text_ja": "あまの"
     },
     {
       "description": {
@@ -496,6 +557,9 @@
       "intent": [
         "ok"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "堂々とピースサインを決める金色うんち頭マッチョ"
       },
@@ -509,6 +573,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "マッチョ",
         "ピース",
@@ -593,6 +660,9 @@
         "calm"
       ],
       "id": "261022552",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "こたつから顔だけ出して動きたくないと怠けるマッチョ"
       },
@@ -636,6 +706,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "マッチョ",
         "理不尽",
@@ -666,6 +739,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "マッチョ",
         "貪欲",
@@ -686,6 +762,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "マフラーを巻いて空気よんでくださいと突っ込むマッチョ"
       },
@@ -699,6 +778,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "マッチョ",
         "空気読んで",
@@ -716,6 +798,9 @@
         "sadness"
       ],
       "id": "261022556",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ベッドで震えてくっそ風邪引いたと寝込むマッチョ"
       },
@@ -745,6 +830,7 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "261022557",
       "name": {
         "ja": "体育座りでクソつらいと落ち込むマッチョ"
@@ -765,7 +851,8 @@
         "体育座り",
         "落ち込む",
         "名前入り"
-      ]
+      ],
+      "text_ja": "あまの"
     },
     {
       "description": {
@@ -804,7 +891,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261022559",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "赤いチェックのマフラーを巻いた金色うんち頭"
       },
@@ -818,13 +909,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "マフラー",
         "冬",
         "無言",
         "シュール",
         "名前入り"
-      ]
+      ],
+      "text_ja": "あまの"
     },
     {
       "description": {
@@ -834,7 +929,11 @@
         "fear",
         "tired"
       ],
+      "has_text": true,
       "id": "261022560",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "猛吹雪の中でビュォォォと耐えるマッチョ"
       },
@@ -854,7 +953,8 @@
         "雪",
         "寒い",
         "名前入り"
-      ]
+      ],
+      "text_ja": "あまの"
     },
     {
       "description": {
@@ -865,6 +965,9 @@
         "joy"
       ],
       "id": "261022561",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "宙に舞いながら春よこいと願うマッチョ"
       },
@@ -894,7 +997,11 @@
         "calm",
         "excitement"
       ],
+      "has_text": true,
       "id": "261022562",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "雪の夜空でそれは冬のせいと両手を広げるマッチョ"
       },
@@ -914,7 +1021,8 @@
         "雪",
         "夜空",
         "名前入り"
-      ]
+      ],
+      "text_ja": "あまの"
     },
     {
       "description": {
@@ -925,6 +1033,9 @@
         "joy"
       ],
       "id": "261022563",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "電球がピコーンと光ってひらめくマッチョ"
       },
@@ -953,7 +1064,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261022564",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "雪だるまの体になった金色うんち頭キャラ"
       },
@@ -967,13 +1082,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "雪だるま",
         "マフラー",
         "冬",
         "シュール",
         "名前入り"
-      ]
+      ],
+      "text_ja": "あまの"
     },
     {
       "description": {
@@ -1014,6 +1133,9 @@
         "surprise"
       ],
       "id": "261022566",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "氷の塊の中に閉じ込められたマッチョ"
       },
@@ -1077,6 +1199,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "サンタ帽で跳ねてメリークソリマスと祝うマッチョ"
       },
@@ -1109,6 +1235,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "クリスマスツリーのてっぺんに飾られた金色うんち頭"
       },
@@ -1122,6 +1252,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "クリスマスツリー",
         "オーナメント",
@@ -1211,6 +1344,9 @@
         "greeting",
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "頭にだるまをのせて明けましておめでとウンコと祝うマッチョ"
       },
@@ -1244,6 +1380,9 @@
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "みかんをのせて鏡餅になり今年もクソよろしくと挨拶するキャラ"

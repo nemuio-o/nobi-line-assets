@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、返答・お願い・質問などのやり取りに使えるくだけたネット・若者風表現のスタンプセット（全40種）。"
+    },
+    "tone": "slang"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,11 @@
       "id": "262011302",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "ハンモックでくつろぐフレンチブルドッグ"
@@ -47,6 +63,10 @@
         "request",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "配達バイクでキャンプに誘うフレンチブルドッグ"
       },
@@ -80,6 +100,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "テントから元気に顔を出す朝のフレンチブルドッグ"
       },
@@ -110,9 +134,13 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "262011305",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "紫の寝袋で熟睡するフレンチブルドッグ"
@@ -134,7 +162,8 @@
         "寝袋",
         "キャンプ",
         "睡眠"
-      ]
+      ],
+      "text_ja": "ZZZ"
     },
     {
       "description": {
@@ -144,6 +173,9 @@
         "calm"
       ],
       "id": "262011306",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "焚き火を静かに見つめるフレンチブルドッグ"
       },
@@ -177,6 +209,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "黄色い四駆に乗って集合時間を尋ねる犬"
       },
@@ -208,6 +244,10 @@
         "confusion"
       ],
       "id": "262011308",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "木の陰からじっと覗き込むフレンチブルドッグ"
       },
@@ -236,7 +276,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "262011309",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "焚き火やテントを思って泣くキャンプロス犬"
       },
@@ -257,7 +301,8 @@
         "悲しい",
         "涙",
         "ロス"
-      ]
+      ],
+      "text_ja": "CAMP LOSS"
     },
     {
       "description": {
@@ -270,6 +315,10 @@
       "id": "262011310",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "富士山を思い浮かべて目を輝かせる犬"
@@ -303,6 +352,10 @@
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ノートパソコンで検索するフレンチブルドッグ"
@@ -338,6 +391,10 @@
         "apology",
         "answer"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "渋滞の車で遅刻を詫びる4匹の犬"
       },
@@ -369,6 +426,9 @@
         "calm"
       ],
       "id": "262011313",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "焚き火のそばで居眠りするフレンチブルドッグ"
       },
@@ -402,6 +462,10 @@
       "id": "262011314",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "車にキャンプ道具を積み終えた犬"
@@ -437,6 +501,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "コック帽をかぶってキャンプ飯を考える犬"
       },
@@ -467,6 +535,10 @@
         "joy"
       ],
       "id": "262011316",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "椅子に座ってコーヒーを味わうフレンチブルドッグ"
       },
@@ -500,6 +572,10 @@
       "id": "262011317",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "天気予報とてるてる坊主を見て焦る犬"
@@ -536,6 +612,9 @@
         "greeting",
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "びしっとポーズを決めて到着を告げる犬"
       },
@@ -568,6 +647,10 @@
       "id": "262011319",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "ドッグフードの横でよだれを垂らして待つ犬"
@@ -603,6 +686,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "両腕で大きな丸を作ってOKする犬"
       },
@@ -616,6 +702,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "犬",
         "フレンチブルドッグ",
@@ -635,6 +724,9 @@
       "id": "262011321",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "三角テントから顔を出してキャンプに誘う犬"
@@ -666,6 +758,10 @@
         "joy"
       ],
       "id": "262011322",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "花に囲まれてわくわくするフレンチブルドッグ"
       },
@@ -696,6 +792,9 @@
         "excitement"
       ],
       "id": "262011323",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "カメラを持って撮れ高に満足する犬"
       },
@@ -709,6 +808,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "犬",
         "フレンチブルドッグ",
@@ -729,6 +831,10 @@
       "id": "262011324",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "大きな生ビールジョッキで乾杯する犬"
@@ -764,6 +870,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "スマホを持って集合写真を送ると伝える犬"
       },
@@ -777,6 +887,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "犬",
         "フレンチブルドッグ",
@@ -797,6 +910,9 @@
       "intent": [
         "question",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "受話器を耳に当てて電話の許可を聞く犬"
@@ -828,6 +944,10 @@
         "disgust"
       ],
       "id": "262011327",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "蚊取り線香の横で虫刺されを気にする犬"
       },
@@ -861,6 +981,10 @@
       "id": "262011328",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "茶色い寝袋にくるまって寒さを尋ねる犬"
@@ -896,6 +1020,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "舌を出してうちわを仰ぎ暑がる犬"
       },
@@ -927,6 +1055,10 @@
         "fear"
       ],
       "id": "262011330",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "強風に吹き飛ばされるフレンチブルドッグ"
       },
@@ -961,6 +1093,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "3匹並んで仰向けでごろごろする犬"
       },
@@ -994,6 +1129,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "黒い犬と追いかけっこしてドッグランを尋ねる犬"
       },
@@ -1023,9 +1161,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "262011333",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "大きなFightの旗を振って応援する犬"
@@ -1047,7 +1189,8 @@
         "応援",
         "旗",
         "ファイト"
-      ]
+      ],
+      "text_ja": "Fight"
     },
     {
       "description": {
@@ -1060,6 +1203,10 @@
       "id": "262011334",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "空を飛んで別れを告げるフレンチブルドッグ"
@@ -1095,6 +1242,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "腕時計と掛け時計を見て帰宅時間を聞く犬"
       },
@@ -1124,9 +1275,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "262011336",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "花に囲まれて優しく労うフレンチブルドッグ"
@@ -1147,7 +1303,8 @@
         "おつかれさま",
         "労い",
         "笑顔"
-      ]
+      ],
+      "text_ja": "おつかれさま〜"
     },
     {
       "description": {
@@ -1157,9 +1314,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "262011337",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ピンクのボードを掲げて感謝する犬"
@@ -1174,13 +1336,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "フレンチブルドッグ",
         "ありがとう",
         "感謝",
         "ボード"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -1192,6 +1358,9 @@
       "id": "262011338",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "涙を流して両手を合わせ謝る犬"
@@ -1222,6 +1391,9 @@
         "surprise"
       ],
       "id": "262011339",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "目玉を飛び出させて激しく驚く犬"
       },
@@ -1253,6 +1425,9 @@
         "excitement"
       ],
       "id": "262011340",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "背負いカゴに草を背負って大笑いする犬"
       },
@@ -1287,6 +1462,9 @@
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "両手で親指を立てて絶賛する犬"

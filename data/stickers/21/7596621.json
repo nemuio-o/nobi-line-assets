@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、慰め・気遣い・お礼・同意などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -7,9 +17,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "184567574",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "白ウサギ「いいね」"
@@ -24,12 +38,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "いいね",
         "賛成",
         "グッド"
-      ]
+      ],
+      "text_ja": "いいね"
     },
     {
       "description": {
@@ -39,10 +57,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "184567575",
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "2匹の白ウサギ「はーい」"
@@ -62,7 +84,8 @@
         "はーい",
         "返事",
         "了解"
-      ]
+      ],
+      "text_ja": "はーい"
     },
     {
       "description": {
@@ -72,9 +95,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "184567576",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "跳ねる白ウサギ「ありがとう!!」"
@@ -94,7 +121,8 @@
         "ありがとう",
         "感謝",
         "お礼"
-      ]
+      ],
+      "text_ja": "ありがとう!!"
     },
     {
       "description": {
@@ -105,6 +133,9 @@
         "joy"
       ],
       "id": "184567577",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "キラキラ浄化される白ウサギ「心の洗濯」"
       },
@@ -118,6 +149,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "うさぎ",
         "心の洗濯",
@@ -133,7 +167,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "184567578",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "白ウサギ「たのしみにしてます」"
       },
@@ -152,7 +190,8 @@
         "たのしみにしてます",
         "期待",
         "ワクワク"
-      ]
+      ],
+      "text_ja": "たのしみにしてます"
     },
     {
       "description": {
@@ -162,10 +201,15 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "184567579",
       "intent": [
         "farewell",
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "花を持つ白ウサギ「きをつけてね〜」"
@@ -185,7 +229,8 @@
         "きをつけてね",
         "見送り",
         "気遣い"
-      ]
+      ],
+      "text_ja": "きをつけてね〜"
     },
     {
       "description": {
@@ -195,9 +240,13 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "184567580",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "壁から覗く白ウサギ「大丈夫だよ…」"
@@ -217,7 +266,8 @@
         "大丈夫だよ",
         "慰め",
         "安心"
-      ]
+      ],
+      "text_ja": "大丈夫だよ…"
     },
     {
       "description": {
@@ -227,7 +277,11 @@
         "calm",
         "surprise"
       ],
+      "has_text": true,
       "id": "184567581",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "2匹の白ウサギ「私の心は漂白された」"
       },
@@ -241,13 +295,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "うさぎ",
         "漂白",
         "洗濯",
         "浄化",
         "シュール"
-      ]
+      ],
+      "text_ja": "私の心は漂白された"
     },
     {
       "description": {
@@ -257,10 +315,15 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "184567582",
       "intent": [
         "comfort",
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "頭に花を咲かせた白ウサギ「お疲れさまです」"
@@ -275,12 +338,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "うさぎ",
         "お疲れさまです",
         "労い",
         "敬語"
-      ]
+      ],
+      "text_ja": "お疲れさまです"
     },
     {
       "description": {
@@ -290,9 +358,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "184567583",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "喜ぶ2匹の白ウサギ「やったァァァーッ」"
@@ -312,7 +384,8 @@
         "やったー",
         "喜び",
         "達成"
-      ]
+      ],
+      "text_ja": "やったァァァーッ"
     },
     {
       "description": {
@@ -321,9 +394,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "184567584",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "2匹の白ウサギ「おねがいします」"
@@ -343,7 +420,8 @@
         "おねがいします",
         "依頼",
         "お願い"
-      ]
+      ],
+      "text_ja": "おねがいします"
     },
     {
       "description": {
@@ -353,9 +431,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "184567585",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "応援する白ウサギ「がんばって」"
@@ -375,7 +457,8 @@
         "がんばって",
         "応援",
         "エール"
-      ]
+      ],
+      "text_ja": "がんばって"
     },
     {
       "description": {
@@ -385,11 +468,15 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "184567586",
       "intent": [
         "thanks",
         "apology",
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "お辞儀する白ウサギ「ペこり」"
@@ -404,12 +491,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "うさぎ",
         "ペこり",
         "お辞儀",
         "挨拶"
-      ]
+      ],
+      "text_ja": "ペこり"
     },
     {
       "description": {
@@ -419,9 +510,13 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "184567587",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "白ウサギ「やさしい…」"
@@ -436,12 +531,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "やさしい",
         "感謝",
         "感動"
-      ]
+      ],
+      "text_ja": "やさしい…"
     },
     {
       "description": {
@@ -456,6 +555,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "作業服の2匹の白ウサギ「おまかせください」"
       },
@@ -469,6 +571,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "うさぎ",
         "おまかせください",
@@ -485,9 +590,13 @@
         "confusion",
         "surprise"
       ],
+      "has_text": true,
       "id": "184567589",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "白ウサギ「天キなの？」"
@@ -507,7 +616,8 @@
         "天気なの",
         "質問",
         "疑問"
-      ]
+      ],
+      "text_ja": "天キなの？"
     },
     {
       "description": {
@@ -518,6 +628,11 @@
         "tired"
       ],
       "id": "184567590",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "布団で寝る白ウサギ「サボり中…」"
       },
@@ -531,6 +646,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "サボり中",
@@ -547,6 +665,9 @@
         "sadness"
       ],
       "id": "184567591",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "正座する3匹の白ウサギ「ざんねん」"
       },
@@ -579,6 +700,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "慰める白ウサギ「ドンマイ…」"
       },
@@ -608,6 +732,9 @@
         "tired"
       ],
       "id": "184567593",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "魂が抜ける白ウサギ「ちーん」"
       },
@@ -640,6 +767,9 @@
         "comfort",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "川に流される白ウサギ「水に流そう」"
       },
@@ -668,7 +798,11 @@
         "sadness",
         "surprise"
       ],
+      "has_text": true,
       "id": "184567595",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "白ウサギ「すべて!! 水の泡!!!」"
       },
@@ -687,7 +821,8 @@
         "水の泡",
         "ショック",
         "失敗"
-      ]
+      ],
+      "text_ja": "すべて!!"
     },
     {
       "description": {
@@ -698,6 +833,9 @@
         "surprise"
       ],
       "id": "184567596",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "慌てる白ウサギ「あわあわ」"
       },
@@ -727,6 +865,9 @@
         "joy"
       ],
       "id": "184567597",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "泡に包まれる白ウサギ「あわあわ」"
       },
@@ -757,6 +898,9 @@
         "calm"
       ],
       "id": "184567598",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "洗濯板で洗う白ウサギ「これは選択しがたい」"
       },
@@ -790,6 +934,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "お風呂へ走る白ウサギ「おフロはいります」"
       },
@@ -818,7 +965,11 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "184567600",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ピカピカの白ウサギ「キレイ」"
       },
@@ -838,7 +989,8 @@
         "ピカピカ",
         "洗濯",
         "清潔"
-      ]
+      ],
+      "text_ja": "つるつる"
     },
     {
       "description": {
@@ -848,9 +1000,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "184567601",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "2匹の白ウサギ「クリヤ!!」"
@@ -865,12 +1021,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "うさぎ",
         "クリア",
         "達成",
         "キラキラ"
-      ]
+      ],
+      "text_ja": "クリヤ!!"
     },
     {
       "description": {
@@ -879,9 +1039,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "184567602",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "電話する白ウサギ「注文お願い！」"
@@ -901,7 +1065,8 @@
         "注文",
         "電話",
         "お願い"
-      ]
+      ],
+      "text_ja": "注文お願い！"
     },
     {
       "description": {
@@ -912,6 +1077,9 @@
         "excitement"
       ],
       "id": "184567603",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "泥だらけの2匹のウサギ「泥んこ」"
       },
@@ -941,7 +1109,11 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "184567604",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "輝く白ウサギ「まっ白」"
       },
@@ -955,13 +1127,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "うさぎ",
         "まっ白",
         "漂白",
         "洗濯",
         "純白"
-      ]
+      ],
+      "text_ja": "まっ白"
     },
     {
       "description": {
@@ -971,7 +1147,11 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "184567605",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "黒ずんだウサギ「まっ黒」"
       },
@@ -985,13 +1165,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "うさぎ",
         "まっ黒",
         "汚れ",
         "腹黒",
         "シュール"
-      ]
+      ],
+      "text_ja": "まっ黒"
     },
     {
       "description": {
@@ -1001,6 +1185,9 @@
         "calm"
       ],
       "id": "184567606",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "洗濯機を見守る白ウサギ"
       },
@@ -1031,6 +1218,9 @@
         "confusion"
       ],
       "id": "184567607",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "作業しながら無言の2匹の白ウサギ"
       },
@@ -1058,7 +1248,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "184567608",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "消臭スプレーを吹く白ウサギ"
       },
@@ -1078,7 +1272,8 @@
         "スプレー",
         "掃除",
         "家事"
-      ]
+      ],
+      "text_ja": "消臭"
     },
     {
       "description": {
@@ -1089,6 +1284,9 @@
         "calm"
       ],
       "id": "184567609",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "雑巾がけをする白ウサギ"
       },
@@ -1118,7 +1316,12 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "184567610",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "野球ユニフォームの白ウサギ「青春…」"
       },
@@ -1137,7 +1340,8 @@
         "野球",
         "青春",
         "部活"
-      ]
+      ],
+      "text_ja": "MAMANO"
     },
     {
       "description": {
@@ -1146,7 +1350,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "184567611",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "黒帯を締める白ウサギ「黒帯ですけど…」"
       },
@@ -1165,7 +1373,8 @@
         "黒帯",
         "柔道",
         "ドヤ顔"
-      ]
+      ],
+      "text_ja": "黒帯ですけど…"
     },
     {
       "description": {
@@ -1176,6 +1385,10 @@
         "calm"
       ],
       "id": "184567612",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "洗剤を持つ白ウサギ「主婦の味方よ」"
       },
@@ -1206,6 +1419,10 @@
         "gratitude"
       ],
       "id": "184567613",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "洗濯物を掲げる女性と白ウサギ「きれいになったネ」"
       },

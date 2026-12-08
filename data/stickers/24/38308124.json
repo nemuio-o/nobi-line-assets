@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・お祝い・慰め・気遣いなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +21,11 @@
       "id": "939842697",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "赤いポットを持っておはよー"
@@ -45,6 +60,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "朝食を食べておはようございます"
       },
@@ -58,6 +77,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "羊フード",
         "女の子",
@@ -78,6 +100,11 @@
       "id": "939842699",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "雪の窓辺でさむいね"
@@ -112,6 +139,11 @@
       "id": "939842700",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "暖炉のそばでこんばんは"
@@ -149,6 +181,11 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "おしるこを持っておつかれさまです"
       },
@@ -162,6 +199,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "羊フード",
         "女の子",
@@ -183,6 +223,11 @@
       "id": "939842702",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "たい焼きを抱えて寒い中おつかれさま"
@@ -219,6 +264,10 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "ろうそくを持っておやすみなさい"
       },
@@ -254,6 +303,11 @@
         "farewell",
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ベッドで眠りいい夢みてね"
       },
@@ -267,6 +321,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "羊フード",
         "女の子",
@@ -284,10 +341,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "939842705",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "きらめきと共に了解です"
@@ -302,13 +364,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "羊フード",
         "女の子",
         "了解です",
         "承諾",
         "敬語"
-      ]
+      ],
+      "text_ja": "了解です"
     },
     {
       "description": {
@@ -322,6 +389,10 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "サムズアップでいいね"
@@ -351,10 +422,16 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "939842707",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "雪の積もったOKサイン"
@@ -369,6 +446,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "羊フード",
         "女の子",
@@ -376,7 +456,8 @@
         "ウインク",
         "雪",
         "冬"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -389,6 +470,10 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "両手を広げていいよー"
@@ -425,6 +510,11 @@
         "thanks",
         "apology"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "雪の結晶の中で丁寧にお辞儀"
       },
@@ -438,6 +528,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "羊フード",
         "女の子",
@@ -459,6 +552,11 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "花に囲まれてありがとう"
       },
@@ -472,6 +570,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "羊フード",
         "女の子",
@@ -488,10 +589,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "939842711",
       "intent": [
         "request",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "メモの横でよろしくお願いします"
@@ -506,6 +612,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "羊フード",
         "女の子",
@@ -513,7 +622,8 @@
         "挨拶",
         "依頼",
         "敬語"
-      ]
+      ],
+      "text_ja": "よろしくお願いします"
     },
     {
       "description": {
@@ -523,7 +633,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "939842712",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "涙を流して大笑いHAHAHA"
       },
@@ -543,7 +658,8 @@
         "大笑い",
         "爆笑",
         "笑い涙"
-      ]
+      ],
+      "text_ja": "HAHAHA"
     },
     {
       "description": {
@@ -556,6 +672,11 @@
       "id": "939842713",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "ストーブの前で暖かくしてね"
@@ -592,6 +713,11 @@
         "farewell",
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "雪の屋根の下で気をつけてね"
       },
@@ -623,6 +749,11 @@
         "sadness"
       ],
       "id": "939842715",
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "氷漬けになって震える"
       },
@@ -653,6 +784,10 @@
         "sadness"
       ],
       "id": "939842716",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "水たまりができるほど大泣き"
       },
@@ -687,6 +822,10 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "ポンポンを振って応援してます"
       },
@@ -700,6 +839,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "羊フード",
         "女の子",
@@ -720,6 +862,11 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "たくさんのハートに包まれて喜ぶ"
       },
@@ -733,6 +880,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "羊フード",
         "女の子",
@@ -750,6 +900,11 @@
         "sadness"
       ],
       "id": "939842719",
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "氷嚢を乗せてうう…と寝込む"
       },
@@ -784,6 +939,10 @@
       "intent": [
         "comfort",
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "うさぎリンゴを持って早くよくなりますように"
@@ -820,6 +979,11 @@
         "celebrate",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "ブッシュドノエルとステキなクリスマスを"
       },
@@ -854,6 +1018,11 @@
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "food"
       ],
       "name": {
         "ja": "こたつで年末年始はゆっくり過ごしてね"
@@ -890,6 +1059,11 @@
         "greeting",
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "抹茶と和菓子で来年もよろしくおねがいします"
       },
@@ -903,6 +1077,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "羊フード",
         "女の子",
@@ -926,6 +1103,10 @@
         "greeting",
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "年越しそばを食べてよいお年を"
       },
@@ -939,6 +1120,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "羊フード",
         "女の子",
@@ -960,6 +1144,11 @@
       "intent": [
         "celebrate",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "富士山と初日の出HAPPY NEW YEAR"
@@ -997,6 +1186,11 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "梅の花の下で今年もよろしくおねがいします"
       },
@@ -1010,6 +1204,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "羊フード",
         "女の子",
@@ -1027,9 +1224,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "939842727",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "2027の風船を持って笑顔"
@@ -1044,6 +1247,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "羊フード",
         "女の子",
@@ -1051,7 +1257,8 @@
         "風船",
         "新年",
         "お祝い"
-      ]
+      ],
+      "text_ja": "2"
     },
     {
       "description": {
@@ -1065,6 +1272,11 @@
       "intent": [
         "celebrate",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "お雑煮のそばで穏やかでよい一年を"
@@ -1100,6 +1312,11 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "合格祈願の絵馬"
       },
@@ -1134,6 +1351,11 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "おみくじで大吉を引いて喜ぶ"
       },
@@ -1164,10 +1386,15 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "939842731",
       "intent": [
         "encourage",
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "光り輝く御守を差し出す"
@@ -1182,13 +1409,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "羊フード",
         "女の子",
         "お守り",
         "応援",
         "祈願"
-      ]
+      ],
+      "text_ja": "御守"
     },
     {
       "description": {
@@ -1198,10 +1429,16 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "939842732",
       "intent": [
         "celebrate",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "令和九年の梅型プレート"
@@ -1223,7 +1460,8 @@
         "梅",
         "正月",
         "新年"
-      ]
+      ],
+      "text_ja": "令和九年"
     },
     {
       "description": {
@@ -1236,6 +1474,11 @@
       "id": "939842733",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "food"
       ],
       "name": {
         "ja": "苺のバースデーケーキでお祝い"
@@ -1271,6 +1514,11 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "鬼のお面で豆まき福よこーい"
       },
@@ -1305,6 +1553,11 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "ハート型チョコでいつもありがとう"
       },
@@ -1338,6 +1591,11 @@
       "id": "939842736",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "そりで滑りながらではまたねー"

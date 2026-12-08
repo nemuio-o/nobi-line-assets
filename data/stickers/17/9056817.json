@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "family",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、お祝い・お礼・同意などのやり取りに使えるくだけたネット・若者風表現のスタンプセット（全40種）。"
+    },
+    "tone": "slang"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +21,9 @@
       "id": "232097766",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "やったーーーー！ 妊婦ちゃん"
@@ -30,6 +44,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "やったー",
         "妊婦",
@@ -46,6 +63,9 @@
         "confusion"
       ],
       "id": "232097767",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "え〜 妊婦ちゃん"
       },
@@ -65,6 +85,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "えー",
         "戸惑い",
@@ -83,6 +106,9 @@
       "id": "232097768",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "なるほど！ 妊婦ちゃん"
@@ -118,6 +144,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "232097769",
       "intent": [
         "ok"
@@ -141,13 +168,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "OK",
         "了解",
         "妊婦",
         "マタニティ",
         "承諾"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -233,6 +264,9 @@
         "tired"
       ],
       "id": "232097772",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "つかれた 妊婦ちゃん"
       },
@@ -373,6 +407,9 @@
         "tired"
       ],
       "id": "232097776",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "むくみ、やばいんだけど 足イラスト"
       },
@@ -442,6 +479,7 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "232097778",
       "name": {
         "ja": "ねむい 妊婦ちゃん"
@@ -468,7 +506,8 @@
         "妊娠中",
         "妊婦",
         "昼寝"
-      ]
+      ],
+      "text_ja": "ふぁ〜"
     },
     {
       "description": {
@@ -478,6 +517,9 @@
         "joy"
       ],
       "id": "232097779",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "精力つける 妊婦ちゃん"
       },
@@ -497,6 +539,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ごはん",
         "食欲",
@@ -550,7 +595,11 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "232097781",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "今日は検診日 エコー写真"
       },
@@ -570,13 +619,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal",
+        "realistic"
+      ],
       "tags": [
         "検診日",
         "妊婦健診",
         "エコー写真",
         "赤ちゃん",
         "マタニティ"
-      ]
+      ],
+      "text_ja": "今日は検診日"
     },
     {
       "description": {
@@ -585,6 +639,7 @@
       "emotion": [
         "fear"
       ],
+      "has_text": true,
       "id": "232097782",
       "name": {
         "ja": "緊張の一瞬 体重計"
@@ -611,7 +666,8 @@
         "検診",
         "緊張",
         "マタニティ"
-      ]
+      ],
+      "text_ja": "緊張の一瞬"
     },
     {
       "description": {
@@ -620,6 +676,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "232097783",
       "name": {
         "ja": "妊婦万歳！ 妊娠線も気にしない"
@@ -646,7 +703,8 @@
         "お腹",
         "ピース",
         "マタニティ"
-      ]
+      ],
+      "text_ja": "ばいーん"
     },
     {
       "description": {
@@ -655,6 +713,7 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "232097784",
       "name": {
         "ja": "準備バッチリ 入院セット"
@@ -675,13 +734,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "入院セット",
         "入院準備",
         "陣痛バッグ",
         "出産準備",
         "マタニティ"
-      ]
+      ],
+      "text_ja": "入院セット"
     },
     {
       "description": {
@@ -690,7 +754,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "232097785",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "ごほうび イチゴケーキ"
       },
@@ -716,7 +784,8 @@
         "スイーツ",
         "糖分",
         "息抜き"
-      ]
+      ],
+      "text_ja": "糖分万歳！"
     },
     {
       "description": {
@@ -725,6 +794,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "232097786",
       "name": {
         "ja": "ゆがんどる 骨盤イラスト"
@@ -751,7 +821,8 @@
         "腰痛",
         "マタニティ",
         "産後"
-      ]
+      ],
+      "text_ja": "こきっ"
     },
     {
       "description": {
@@ -796,6 +867,9 @@
         "fear"
       ],
       "id": "232097788",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "陣痛間隔10分切った！ 妊婦ちゃん"
       },
@@ -830,6 +904,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "232097789",
       "name": {
         "ja": "も〜無理、、 涙の妊婦ちゃん"
@@ -856,7 +931,8 @@
         "心折れる",
         "陣痛",
         "つらい"
-      ]
+      ],
+      "text_ja": "心折れる"
     },
     {
       "description": {
@@ -907,6 +983,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "産まれました ママと赤ちゃん"
       },
@@ -926,6 +1005,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "産まれました",
         "出産報告",
@@ -941,9 +1023,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "232097792",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "男の子だよ 青いおくるみの赤ちゃん"
@@ -970,7 +1056,8 @@
         "赤ちゃん",
         "おくるみ",
         "新生児"
-      ]
+      ],
+      "text_ja": "男の子だよ"
     },
     {
       "description": {
@@ -979,9 +1066,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "232097793",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "女の子だよ ピンクのおくるみの赤ちゃん"
@@ -1002,13 +1093,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "出産報告",
         "赤ちゃん",
         "おくるみ",
         "新生児"
-      ]
+      ],
+      "text_ja": "女の子だよ"
     },
     {
       "description": {
@@ -1017,7 +1112,11 @@
       "emotion": [
         "love"
       ],
+      "has_text": true,
       "id": "232097794",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "尊い 水色おくるみの赤ちゃん"
       },
@@ -1043,7 +1142,8 @@
         "新生児",
         "バンザイ",
         "親バカ"
-      ]
+      ],
+      "text_ja": "尊い"
     },
     {
       "description": {
@@ -1052,7 +1152,11 @@
       "emotion": [
         "love"
       ],
+      "has_text": true,
       "id": "232097795",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "見てて飽きない ばぶ赤ちゃん"
       },
@@ -1072,13 +1176,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "見てて飽きない",
         "ばぶ",
         "赤ちゃん",
         "親バカ",
         "かわいい"
-      ]
+      ],
+      "text_ja": "ばぶ ばぶ"
     },
     {
       "description": {
@@ -1088,6 +1196,9 @@
         "calm"
       ],
       "id": "232097796",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "沐浴しよ ごくらく〜赤ちゃん"
       },
@@ -1122,7 +1233,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "232097797",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ミルクの時間 哺乳瓶"
       },
@@ -1148,7 +1263,8 @@
         "授乳",
         "赤ちゃん",
         "育児"
-      ]
+      ],
+      "text_ja": "さまさま"
     },
     {
       "description": {
@@ -1157,9 +1273,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "232097798",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "退院しました おくるみ赤ちゃん"
@@ -1186,7 +1306,8 @@
         "出産",
         "赤ちゃん",
         "報告"
-      ]
+      ],
+      "text_ja": "退院しました"
     },
     {
       "description": {
@@ -1196,6 +1317,9 @@
         "sadness"
       ],
       "id": "232097799",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "めっちゃ張る 産後ママ"
       },
@@ -1231,6 +1355,9 @@
         "fear"
       ],
       "id": "232097800",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "抜け毛やばい 産後ママ"
       },
@@ -1304,6 +1431,9 @@
         "joy"
       ],
       "id": "232097802",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "で、出た〜〜 うんちとママ"
       },
@@ -1323,6 +1453,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "出た",
         "うんち",
@@ -1339,6 +1472,9 @@
         "sadness"
       ],
       "id": "232097803",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "縫ったとこ痛い 産後ママ"
       },
@@ -1358,6 +1494,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "痛い",
         "産後",
@@ -1373,9 +1512,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "232097804",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "散歩いってくる ベビーカー"
@@ -1402,7 +1545,8 @@
         "お出かけ",
         "赤ちゃん",
         "育児"
-      ]
+      ],
+      "text_ja": "ばぶー"
     },
     {
       "description": {
@@ -1412,6 +1556,10 @@
         "love"
       ],
       "id": "232097805",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "待ってるよ 笑顔の赤ちゃん"
       },
@@ -1431,6 +1579,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "待ってるよ",
         "赤ちゃん",

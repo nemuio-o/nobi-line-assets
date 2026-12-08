@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "partner",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、お願い・質問・お祝いなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +21,10 @@
       "id": "262005030",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "ヒモ系女子です ピースサインのチワワ"
@@ -49,6 +64,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "ヒモ系女子は嫌いですか？ 首をかしげるチワワ"
       },
@@ -87,6 +106,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "あなたのヒモになりたい 指をさすチワワ"
       },
@@ -106,6 +128,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ヒモになりたい",
         "アピール",
@@ -124,6 +149,9 @@
       "id": "262005033",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "働きたくない！ 頭を抱えて嫌がるチワワ"
@@ -163,6 +191,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "いまお金なくて… 照れ笑いするチワワ"
       },
@@ -200,6 +232,9 @@
       "id": "262005035",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "くぅ〜ん… みかん箱に入って甘えるチワワ"
@@ -239,6 +274,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "はむはむしてもいい？ 甘噛みするチワワ"
       },
@@ -277,6 +316,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "養って みかん箱からお願いするチワワ"
       },
@@ -296,6 +338,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "養って",
         "みかん箱",
@@ -312,6 +357,10 @@
         "tired"
       ],
       "id": "262005038",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ずっと寝ていたい ハートを浮かべて寝そべるチワワ"
       },
@@ -331,6 +380,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ずっと寝ていたい",
         "睡眠",
@@ -347,6 +399,9 @@
         "joy"
       ],
       "id": "262005039",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「ヒモ」という働き方改革 ピースするチワワ"
       },
@@ -382,6 +437,9 @@
         "calm"
       ],
       "id": "262005040",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "今はヒモ。前職もヒモ。 胸を張るチワワ"
       },
@@ -401,6 +459,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "前職もヒモ",
         "経歴",
@@ -419,6 +480,9 @@
       "id": "262005041",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "1000円ちょうだい！ 手を広げるチワワ"
@@ -458,6 +522,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "5000円ちょうだい！ 駆け寄ってねだるチワワ"
       },
@@ -496,6 +563,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "クレジットカードを貸して！ 手を差し出すチワワ"
       },
@@ -515,6 +585,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "クレジットカード",
         "貸して",
@@ -533,6 +606,11 @@
       "id": "262005044",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "お腹すいた〜 お腹を押さえるチワワ"
@@ -572,6 +650,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "お肉食べたい！ 骨付き肉を掲げるチワワ"
       },
@@ -609,6 +690,9 @@
       "id": "262005046",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "高級レストランがいいな フォークとスプーンを持つチワワ"
@@ -648,6 +732,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ごちそうさまでした 空のお皿を持つチワワ"
       },
@@ -686,6 +774,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "一緒にいるとホッとするんだ ハートを差し出すチワワ"
       },
@@ -721,6 +813,9 @@
         "calm"
       ],
       "id": "262005049",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ヒモか、ヒモ以外か 腕を組むチワワ"
       },
@@ -758,6 +853,9 @@
       "id": "262005050",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "他の男と遊んでもいいの？ 上目遣いのチワワ"
@@ -797,6 +895,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "家に行ってもいい？ ハートを浮かべて拝むチワワ"
       },
@@ -816,6 +918,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "家に行ってもいい",
         "お家デート",
@@ -832,6 +937,10 @@
         "joy"
       ],
       "id": "262005052",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "夫の金で豪遊なう 札束を握りしめるチワワ"
       },
@@ -870,6 +979,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "買いたいものいっぱいあります 買い物袋を持つチワワ"
       },
@@ -889,6 +1001,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "買い物",
         "ショッピング",
@@ -907,6 +1022,9 @@
       "id": "262005054",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "銀座に行きたい！ 飛び跳ねるチワワ"
@@ -943,6 +1061,10 @@
         "sadness"
       ],
       "id": "262005055",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "終電乗り過ごした… 落ち込むチワワ"
       },
@@ -980,6 +1102,9 @@
       "id": "262005056",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "家のカギ欲しいなぁ… 照れておねだりするチワワ"
@@ -1019,6 +1144,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "おつかれさま コーヒーを差し出すチワワ"
       },
@@ -1054,6 +1183,10 @@
         "love"
       ],
       "id": "262005058",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "あなたのそばで楽がしたいんです 微笑むチワワ"
       },
@@ -1092,6 +1225,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "貢いでもらった 札束を持って輝くチワワ"
       },
@@ -1111,6 +1247,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "貢いでもらった",
         "札束",
@@ -1129,6 +1268,9 @@
       "id": "262005060",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "今、ひま？ 頬に手を当てて聞くチワワ"
@@ -1149,6 +1291,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "今ひま",
         "予定",
@@ -1167,6 +1312,10 @@
       "id": "262005061",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "何時に帰ってくる？ スマホを持つチワワ"
@@ -1203,6 +1352,11 @@
         "joy"
       ],
       "id": "262005062",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "家事してます 魚としゃもじを持つチワワ"
       },
@@ -1238,6 +1392,9 @@
         "love"
       ],
       "id": "262005063",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ずっと一緒にいたい 照れて両手を組むチワワ"
       },
@@ -1276,6 +1433,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "そろそろ結婚したいなぁ 両手を合わせて願うチワワ"
       },
@@ -1311,6 +1471,10 @@
         "surprise"
       ],
       "id": "262005065",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "赤ちゃんできたかも お腹に手を当てるチワワ"
       },
@@ -1345,9 +1509,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "262005066",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "婚姻届をもらってきました 「結婚」の紙を持つチワワ"
@@ -1374,7 +1542,8 @@
         "報告",
         "チワワ",
         "幸せ"
-      ]
+      ],
+      "text_ja": "結婚"
     },
     {
       "description": {
@@ -1386,6 +1555,10 @@
       "id": "262005067",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "あなたにプレゼントがあります 箱を差し出すチワワ"
@@ -1406,6 +1579,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "プレゼント",
         "贈り物",
@@ -1424,6 +1600,9 @@
       "id": "262005068",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ぎゅーしてほしいなぁ ぬいぐるみを抱くチワワ"
@@ -1463,6 +1642,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "チューしたいなぁ ハートを持って口を尖らせるチワワ"
       },
@@ -1482,6 +1665,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "チュー",
         "キス",

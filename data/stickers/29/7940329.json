@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、お祝い・返答・応援などのやり取りに使えるくだけたネット・若者風表現のスタンプセット（全40種）。"
+    },
+    "tone": "slang"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,9 @@
       "id": "195644966",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「プロレスが好き！」と拳を上げるハチワレ猫"
@@ -43,6 +57,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "チャンピオンベルトを抱えるハチワレ猫"
       },
@@ -73,6 +90,9 @@
       "id": "195644968",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「1…2…3！！！」とフォールを決める猫"
@@ -105,6 +125,10 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "「2.99！！！」とカウントを止めるレフェリー猫"
       },
@@ -135,6 +159,10 @@
       "id": "195644970",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "「ドロップキック」を繰り出すハチワレ猫"
@@ -167,6 +195,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ラリアットを決めるハチワレ猫"
       },
@@ -196,6 +227,9 @@
       "id": "195644972",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ジャーマンスープレックスで投げるハチワレ猫"
@@ -228,6 +262,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "赤い車を頭上に持ち上げる怪力ハチワレ猫"
       },
@@ -255,9 +293,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "195644974",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「特リン」のチケットを掲げるハチワレ猫"
@@ -276,7 +318,8 @@
         "プロレス",
         "特リン",
         "チケット"
-      ]
+      ],
+      "text_ja": "特リン"
     },
     {
       "description": {
@@ -289,6 +332,9 @@
       "id": "195644975",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「指定席」のチケットを掲げるハチワレ猫"
@@ -321,6 +367,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「当日券」の列に並ぶハチワレ猫"
       },
@@ -352,6 +401,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "「良席」と目をハートにして喜ぶハチワレ猫"
       },
@@ -365,6 +418,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "プロレス",
         "良席",
@@ -382,6 +438,10 @@
       "id": "195644978",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "「当選」とガッツポーズで踊るハチワレ猫"
@@ -409,9 +469,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "195644979",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「落選」と四つん這いで落ち込むハチワレ猫"
@@ -430,7 +494,8 @@
         "プロレス",
         "落選",
         "悲しい"
-      ]
+      ],
+      "text_ja": "落選"
     },
     {
       "description": {
@@ -440,10 +505,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "195644980",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "大きな赤い「OK」を抱えるハチワレ猫"
@@ -462,7 +531,8 @@
         "プロレス",
         "OK",
         "返事"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -472,10 +542,14 @@
         "sadness",
         "anger"
       ],
+      "has_text": true,
       "id": "195644981",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "暗い背景で「NG」と断るハチワレ猫"
@@ -494,7 +568,8 @@
         "プロレス",
         "NG",
         "ダメ"
-      ]
+      ],
+      "text_ja": "NG"
     },
     {
       "description": {
@@ -507,6 +582,9 @@
       "id": "195644982",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「今、向かってます！」と走るハチワレ猫"
@@ -540,6 +618,9 @@
         "greeting",
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「着きました」と両手を上げて報告するハチワレ猫"
       },
@@ -570,6 +651,9 @@
       "id": "195644984",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「遅れます…」と汗を飛ばして転がり走るハチワレ猫"
@@ -602,6 +686,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「トイレトイレトイレ」と我慢してモジモジするハチワレ猫"
       },
@@ -633,6 +720,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「ありがとう」と魚を差し出すハチワレ猫"
       },
@@ -663,6 +753,9 @@
       "id": "195644987",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「ごめんなさい」と涙目で手を合わせるハチワレ猫"
@@ -696,6 +789,9 @@
         "greeting",
         "thanks"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「ぺこっ」と丁寧にお辞儀するハチワレ猫"
       },
@@ -709,6 +805,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "プロレス",
         "お辞儀",
@@ -726,6 +825,9 @@
       "id": "195644989",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「なに着て行く？」とプロレスTシャツを選ぶハチワレ猫"
@@ -758,6 +860,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "「サイン会」でトラ選手にときめくハチワレ猫"
       },
@@ -789,6 +895,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「遠征」とプロペラ機に乗って飛ぶハチワレ猫"
       },
@@ -816,9 +925,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "195644992",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「優勝」の赤い旗を掲げるハチワレ猫"
@@ -837,7 +950,8 @@
         "プロレス",
         "優勝",
         "おめでとう"
-      ]
+      ],
+      "text_ja": "優勝"
     },
     {
       "description": {
@@ -851,6 +965,9 @@
       "intent": [
         "celebrate",
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「最強タッグ」と2匹で手を繋いで上げる猫"
@@ -882,6 +999,10 @@
       "id": "195644994",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "「筋肉最高」とマッスルポーズをする茶猫"
@@ -915,6 +1036,9 @@
         "encourage",
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「プロテイン飲もうぜ！！！」とプロテインを掲げる猫"
       },
@@ -945,6 +1069,9 @@
       "id": "195644996",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「やったー」とコーナーポストに登って喜ぶハチワレ猫"
@@ -977,6 +1104,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "青いコーナーでうなだれて座り込むハチワレ猫"
       },
@@ -1007,6 +1137,10 @@
       "id": "195644998",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "大きな赤いハートを抱えて尻尾を振るハチワレ猫"
@@ -1039,6 +1173,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "「尊い」とハートの矢に射抜かれるハチワレ猫"
       },
@@ -1052,6 +1190,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "プロレス",
         "尊い",
@@ -1069,6 +1210,9 @@
       "id": "195645000",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「顔が良い」と照れて顔を覆うハチワレ猫"
@@ -1097,9 +1241,13 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "195645001",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「愛ですね。」と赤文字を指差すハチワレ猫"
@@ -1118,7 +1266,8 @@
         "プロレス",
         "愛",
         "猫"
-      ]
+      ],
+      "text_ja": "愛ですね。"
     },
     {
       "description": {
@@ -1131,6 +1280,10 @@
       "id": "195645002",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "羽の生えたお金が飛んでいき泣くハチワレ猫"
@@ -1163,6 +1316,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "カメラを構えてパシャリと写真を撮るハチワレ猫"
       },
@@ -1176,6 +1332,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "プロレス",
         "カメラ",
@@ -1193,6 +1352,9 @@
       "id": "195645004",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ティッシュで涙を拭いて号泣するハチワレ猫"
@@ -1225,6 +1387,9 @@
       "intent": [
         "greeting",
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「会場で会おう」と手を振るハチワレ猫"

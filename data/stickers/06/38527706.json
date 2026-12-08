@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、返答・了解・OK・質問などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +21,10 @@
       "intent": [
         "request",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "コーヒー行こ！と誘う喫茶クマ"
@@ -45,6 +59,10 @@
         "question",
         "request"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "一杯だけ寄る？と走る喫茶クマ"
       },
@@ -73,9 +91,14 @@
         "confusion",
         "joy"
       ],
+      "has_text": true,
       "id": "945447835",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "どこ行く？とメニューを見る喫茶クマ"
@@ -95,7 +118,8 @@
         "カフェ",
         "どこ行く",
         "相談"
-      ]
+      ],
+      "text_ja": "どこ行く？"
     },
     {
       "description": {
@@ -104,9 +128,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "945447836",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "店着いたと手を振る喫茶クマ"
@@ -126,7 +155,8 @@
         "カフェ",
         "到着",
         "連絡"
-      ]
+      ],
+      "text_ja": "店着いた"
     },
     {
       "description": {
@@ -140,6 +170,10 @@
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "席とっとくと知らせる喫茶クマ"
@@ -173,6 +207,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "混んでる！と手を振る喫茶クマ"
       },
@@ -204,6 +242,11 @@
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "空いたよと親指を立てる喫茶クマ"
@@ -237,6 +280,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "先に頼んでると両手を広げる喫茶クマ"
       },
@@ -264,9 +311,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "945447841",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "おすすめ聞いたと微笑む喫茶クマ"
@@ -286,7 +338,8 @@
         "カフェ",
         "おすすめ",
         "コーヒー"
-      ]
+      ],
+      "text_ja": "おすすめ聞いた"
     },
     {
       "description": {
@@ -299,6 +352,10 @@
       "id": "945447842",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "ホットにしたと喜ぶ喫茶クマ"
@@ -331,6 +388,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "アイスにしたとメモを見る喫茶クマ"
       },
@@ -360,6 +421,10 @@
         "excitement"
       ],
       "id": "945447844",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ラテ気分と走る喫茶クマ"
       },
@@ -389,6 +454,10 @@
         "excitement"
       ],
       "id": "945447845",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "浅煎りうまいと万歳する喫茶クマ"
       },
@@ -417,7 +486,12 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "945447846",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "深煎りが好きと目を閉じる喫茶クマ"
       },
@@ -436,7 +510,8 @@
         "コーヒー",
         "深煎り",
         "好み"
-      ]
+      ],
+      "text_ja": "深煎りが好き"
     },
     {
       "description": {
@@ -447,6 +522,10 @@
         "joy"
       ],
       "id": "945447847",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "酸味いいなと語る喫茶クマ"
       },
@@ -475,6 +554,10 @@
         "calm"
       ],
       "id": "945447848",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "香りがいいとボードを見る喫茶クマ"
       },
@@ -506,6 +589,10 @@
       "id": "945447849",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "豆買った！と袋を持つ喫茶クマ"
@@ -539,6 +626,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "豆分けようかと駆け寄る喫茶クマ"
       },
@@ -567,9 +658,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "945447851",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "挽いてくると張り切る喫茶クマ"
@@ -589,7 +685,8 @@
         "コーヒー豆",
         "準備",
         "カフェ"
-      ]
+      ],
+      "text_ja": "挽いてくる"
     },
     {
       "description": {
@@ -601,6 +698,10 @@
       "id": "945447852",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "今淹れてると目を閉じる喫茶クマ"
@@ -634,6 +735,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "一杯どうぞと座る喫茶クマ"
       },
@@ -666,6 +771,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ドリップ中と袋を持つ喫茶クマ"
       },
@@ -695,6 +804,10 @@
         "tired"
       ],
       "id": "945447855",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ちょっと休憩とコーヒーを飲むクマ"
       },
@@ -722,9 +835,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "945447856",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "作業してると手を振る喫茶クマ"
@@ -744,7 +862,8 @@
         "カフェ",
         "作業",
         "連絡"
-      ]
+      ],
+      "text_ja": "作業してる"
     },
     {
       "description": {
@@ -756,6 +875,10 @@
       "id": "945447857",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "電源ある？と確認する喫茶クマ"
@@ -789,6 +912,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ちょうど座れたと安心する喫茶クマ"
       },
@@ -818,6 +945,10 @@
         "excitement"
       ],
       "id": "945447859",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "甘いのもあると走る喫茶クマ"
       },
@@ -850,6 +981,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "今日はテイクアウトの喫茶クマ"
       },
@@ -878,9 +1013,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "945447861",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "喫茶店見つけたと手を振る喫茶クマ"
@@ -900,7 +1040,8 @@
         "喫茶店",
         "発見",
         "カフェ"
-      ]
+      ],
+      "text_ja": "喫茶店見つけた"
     },
     {
       "description": {
@@ -913,6 +1054,10 @@
       "id": "945447862",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "次はここ！と万歳する喫茶クマ"
@@ -946,6 +1091,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "もう一杯いく？と座る喫茶クマ"
       },
@@ -978,6 +1127,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "おいしかったと満足する喫茶クマ"
       },
@@ -1006,6 +1159,11 @@
         "calm"
       ],
       "id": "945447865",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "落ち着くねとスマホを見る喫茶クマ"
       },
@@ -1034,10 +1192,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "945447866",
       "intent": [
         "farewell",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "店出ますと手を振る喫茶クマ"
@@ -1057,7 +1220,8 @@
         "カフェ",
         "退店",
         "連絡"
-      ]
+      ],
+      "text_ja": "店出ます"
     },
     {
       "description": {
@@ -1070,6 +1234,10 @@
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "迎えに行くと手を挙げる喫茶クマ"
@@ -1103,6 +1271,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "また寄ろうとボードを見る喫茶クマ"
       },
@@ -1134,6 +1306,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ごちそうさまとお辞儀する喫茶クマ"
       },
@@ -1147,6 +1322,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "クマ",
         "ごちそうさま",
@@ -1165,6 +1343,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ありがとう！とお辞儀する喫茶クマ"
       },
@@ -1178,6 +1359,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "クマ",
         "ありがとう",
@@ -1192,10 +1376,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "945447871",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "了解！と親指を立てる喫茶クマ"
@@ -1215,7 +1403,8 @@
         "了解",
         "OK",
         "返事"
-      ]
+      ],
+      "text_ja": "了解！"
     },
     {
       "description": {
@@ -1226,6 +1415,10 @@
         "joy"
       ],
       "id": "945447872",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "いい休みだったとくつろぐ喫茶クマ"
       },

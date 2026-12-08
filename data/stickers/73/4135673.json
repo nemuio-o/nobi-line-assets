@@ -1,4 +1,16 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "family",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、返答・あいさつ・お願いなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,10 +20,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "65003878",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "了解（敬礼する白くまと小さな相棒）"
@@ -26,13 +42,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "白くま",
         "ゆるキャラ",
         "了解",
         "敬礼",
         "手描き"
-      ]
+      ],
+      "text_ja": "了解"
     },
     {
       "description": {
@@ -77,6 +97,9 @@
         "refuse",
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "今通話できない（バツ札を持つ白くま）"
       },
@@ -104,9 +127,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "65003881",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "先に謝った方が勝ち（チャンピオンベルトの白くま）"
@@ -126,7 +153,8 @@
         "チャンピオンベルト",
         "仲直り",
         "謝罪"
-      ]
+      ],
+      "text_ja": "先に謝った方が勝ち"
     },
     {
       "description": {
@@ -136,9 +164,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "65003882",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "行ってきます（鞄に相棒を入れる白くま）"
@@ -159,7 +191,8 @@
         "いってきます",
         "出発",
         "鞄"
-      ]
+      ],
+      "text_ja": "行ってきます"
     },
     {
       "description": {
@@ -171,6 +204,9 @@
       "id": "65003883",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ただいま（飛び出す小さな相棒と白くま）"
@@ -200,9 +236,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "65003884",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "待ってるね（白い犬の頭に乗る相棒）"
@@ -222,7 +262,8 @@
         "ゆるキャラ",
         "待ってるね",
         "お座り"
-      ]
+      ],
+      "text_ja": "待ってるね"
     },
     {
       "description": {
@@ -235,6 +276,9 @@
       "id": "65003885",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "迎えに行く（白い犬に乗って走る相棒）"
@@ -264,9 +308,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "65003886",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "日勤（並んで歩く白くまと相棒）"
@@ -287,7 +335,8 @@
         "日勤",
         "シフト",
         "仕事"
-      ]
+      ],
+      "text_ja": "日勤"
     },
     {
       "description": {
@@ -300,6 +349,10 @@
       "id": "65003887",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "夜勤（夜空を飛ぶ白くまと相棒）"
@@ -333,6 +386,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "遅番（亀に乗って進む白くまと相棒）"
       },
@@ -361,9 +417,13 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "65003889",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "早番（眠そうに歩く白くまと相棒）"
@@ -384,7 +444,8 @@
         "早番",
         "シフト",
         "眠い"
-      ]
+      ],
+      "text_ja": "早番"
     },
     {
       "description": {
@@ -394,9 +455,13 @@
         "tired",
         "anger"
       ],
+      "has_text": true,
       "id": "65003890",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "サービス残業（王冠と武器の白くま）"
@@ -417,7 +482,8 @@
         "残業",
         "仕事",
         "王冠"
-      ]
+      ],
+      "text_ja": "サービス残業"
     },
     {
       "description": {
@@ -431,6 +497,10 @@
       "intent": [
         "celebrate",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "今日は休み（紙吹雪で喜ぶ白くまと相棒）"
@@ -461,9 +531,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "65003892",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "今仕事終わった（タイムカードを押す白くま）"
@@ -484,7 +558,8 @@
         "退勤",
         "タイムカード",
         "仕事"
-      ]
+      ],
+      "text_ja": "TIME"
     },
     {
       "description": {
@@ -493,9 +568,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "65003893",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "シフト出た（シフト表を見せる白くま）"
@@ -516,7 +595,8 @@
         "シフト",
         "予定表",
         "仕事"
-      ]
+      ],
+      "text_ja": "シフト出た"
     },
     {
       "description": {
@@ -526,9 +606,13 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "65003894",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ありがとう…（相棒を抱きしめる白くま）"
@@ -543,13 +627,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "白くま",
         "ゆるキャラ",
         "ありがとう",
         "感謝",
         "キラキラ"
-      ]
+      ],
+      "text_ja": "ありがとう…"
     },
     {
       "description": {
@@ -562,6 +650,9 @@
       "id": "65003895",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "お疲れさま（相棒をなでる白くま）"
@@ -576,6 +667,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白くま",
         "ゆるキャラ",
@@ -625,10 +719,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "65003897",
       "intent": [
         "greeting",
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ぺこり（頭を下げる白くまと相棒）"
@@ -643,12 +741,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白くま",
         "ゆるキャラ",
         "お辞儀",
         "ぺこり"
-      ]
+      ],
+      "text_ja": "ぺこり"
     },
     {
       "description": {
@@ -658,9 +760,14 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "65003898",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "おやすみ（布団をかける相棒と白くま）"
@@ -681,7 +788,8 @@
         "おやすみ",
         "布団",
         "睡眠"
-      ]
+      ],
+      "text_ja": "おやすみ"
     },
     {
       "description": {
@@ -694,6 +802,10 @@
       "id": "65003899",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "おはよう（布団をはぐ相棒と白くま）"
@@ -724,7 +836,12 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "65003900",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "ワガママポーズ（ごろ寝する白くま）"
       },
@@ -744,7 +861,8 @@
         "ごろ寝",
         "わがまま",
         "リラックス"
-      ]
+      ],
+      "text_ja": "ワガママポーズ"
     },
     {
       "description": {
@@ -754,6 +872,9 @@
         "excitement"
       ],
       "id": "65003901",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "シュシャシャと高速で走る白くま"
       },
@@ -788,6 +909,9 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "あのね…と控えめに呼ぶ相棒"
       },
@@ -816,9 +940,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "65003903",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "あそぼ（けん玉を持つ白くま）"
@@ -839,7 +967,8 @@
         "けん玉",
         "あそぼ",
         "誘い"
-      ]
+      ],
+      "text_ja": "あそぼ"
     },
     {
       "description": {
@@ -852,6 +981,9 @@
       "id": "65003904",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "応援してるね（タイヤ引きの白くまと相棒）"
@@ -882,7 +1014,11 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "65003905",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おて（白い犬と小さな相棒）"
       },
@@ -896,12 +1032,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "ゆるキャラ",
         "おて",
         "かわいい"
-      ]
+      ],
+      "text_ja": "おて"
     },
     {
       "description": {
@@ -912,6 +1052,9 @@
         "joy"
       ],
       "id": "65003906",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "相棒を思い浮かべて照れる白くま"
       },
@@ -940,7 +1083,11 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "65003907",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "毛づくろいします（くしでとかす相棒）"
       },
@@ -954,13 +1101,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白くま",
         "ゆるキャラ",
         "毛づくろい",
         "くし",
         "仲良し"
-      ]
+      ],
+      "text_ja": "毛づくろいします"
     },
     {
       "description": {
@@ -972,6 +1123,9 @@
       "id": "65003908",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "忘れ物ない？（持ち物を確認する2体）"
@@ -1006,6 +1160,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "いかないで！（引き止める小さな相棒）"
       },
@@ -1034,6 +1191,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "65003910",
       "name": {
         "ja": "みかん缶の陰から覗く相棒"
@@ -1053,7 +1211,8 @@
         "みかん缶",
         "覗く",
         "ひょっこり"
-      ]
+      ],
+      "text_ja": "みかん"
     },
     {
       "description": {
@@ -1150,6 +1309,9 @@
         "love"
       ],
       "id": "65003914",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "つんつん（相棒をつつく白くま）"
       },
@@ -1179,6 +1341,9 @@
         "joy"
       ],
       "id": "65003915",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぐっ（頬に体当たりされる白くま）"
       },
@@ -1192,6 +1357,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "白くま",
         "ゆるキャラ",
@@ -1208,6 +1376,9 @@
         "confusion"
       ],
       "id": "65003916",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "このあと踏み出せるかどうかだな"
       },
@@ -1237,6 +1408,10 @@
         "joy"
       ],
       "id": "65003917",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "泡立て器と鉄球を構える2体"
       },

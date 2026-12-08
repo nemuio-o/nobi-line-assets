@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "関西弁",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、同意・了解・OK・否定・NGなどのやり取りに使える丁寧な表現（関西弁）のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -7,9 +17,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "257538318",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "おはよう（太陽を抱えるたぬき）"
@@ -24,13 +38,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "たぬき",
         "おはよう",
         "太陽",
         "朝",
         "手描き"
-      ]
+      ],
+      "text_ja": "おはよう"
     },
     {
       "description": {
@@ -43,6 +61,9 @@
       "id": "257538319",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "おやすみ（あくびするたぬき）"
@@ -73,9 +94,13 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "257538320",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ありがとうございます（ハートを持つたぬき）"
@@ -90,12 +115,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "たぬき",
         "ありがとう",
         "ハート",
         "感謝"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -105,9 +134,13 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "257538321",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "かたじけない（頭を下げるたぬき）"
@@ -122,12 +155,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "たぬき",
         "かたじけない",
         "お辞儀",
         "感謝"
-      ]
+      ],
+      "text_ja": "かたじけない"
     },
     {
       "description": {
@@ -137,7 +174,11 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "257538322",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "わ〜うれしい（ハートを飛ばすたぬき）"
       },
@@ -151,12 +192,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "たぬき",
         "嬉しい",
         "ハート",
         "笑顔"
-      ]
+      ],
+      "text_ja": "わ〜 うれしい"
     },
     {
       "description": {
@@ -166,6 +211,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "257538323",
       "name": {
         "ja": "ふふん どや（得意げなたぬき）"
@@ -185,7 +231,8 @@
         "ドヤ顔",
         "ふふん",
         "得意げ"
-      ]
+      ],
+      "text_ja": "ふふん"
     },
     {
       "description": {
@@ -195,6 +242,7 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "257538324",
       "name": {
         "ja": "てれちゃう（頬に手を当てるたぬき）"
@@ -214,7 +262,8 @@
         "照れ",
         "照れちゃう",
         "笑顔"
-      ]
+      ],
+      "text_ja": "てれちゃう"
     },
     {
       "description": {
@@ -253,6 +302,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "257538326",
       "intent": [
         "ok",
@@ -271,12 +321,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "たぬき",
         "承知",
         "敬礼",
         "了解"
-      ]
+      ],
+      "text_ja": "承知しました!!"
     },
     {
       "description": {
@@ -285,6 +339,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "257538327",
       "intent": [
         "ok",
@@ -308,7 +363,8 @@
         "OK",
         "了解",
         "笑顔"
-      ]
+      ],
+      "text_ja": "オッケー"
     },
     {
       "description": {
@@ -318,6 +374,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "257538328",
       "intent": [
         "agree",
@@ -336,12 +393,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "たぬき",
         "関西弁",
         "同意",
         "そうなんよー"
-      ]
+      ],
+      "text_ja": "そうなんよー"
     },
     {
       "description": {
@@ -353,6 +414,9 @@
       "id": "257538329",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "いってきまーす（軽快に走るたぬき）"
@@ -382,6 +446,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "257538330",
       "name": {
         "ja": "ひゃっほー（バンザイで跳ねるたぬき）"
@@ -401,7 +466,8 @@
         "バンザイ",
         "喜び",
         "ひゃっほー"
-      ]
+      ],
+      "text_ja": "ひゃっほー"
     },
     {
       "description": {
@@ -412,6 +478,9 @@
         "calm"
       ],
       "id": "257538331",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "よかったー（ほっと微笑むたぬき）"
       },
@@ -439,6 +508,7 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "257538332",
       "name": {
         "ja": "ぬけがら（白く脱力したたぬき）"
@@ -458,7 +528,8 @@
         "ぬけがら",
         "疲労",
         "脱力"
-      ]
+      ],
+      "text_ja": "ぬけがら"
     },
     {
       "description": {
@@ -486,6 +557,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "たぬき",
         "了解",
@@ -500,7 +574,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "257538334",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "ごはん（山盛りご飯を食べるたぬき）"
       },
@@ -519,7 +598,8 @@
         "ごはん",
         "食事",
         "茶碗"
-      ]
+      ],
+      "text_ja": "ごはん"
     },
     {
       "description": {
@@ -530,6 +610,9 @@
         "calm"
       ],
       "id": "257538335",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "パン（食パンになったたぬき）"
       },
@@ -558,6 +641,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "257538336",
       "name": {
         "ja": "麺（そばをすするたぬき）"
@@ -577,7 +661,8 @@
         "麺",
         "そば",
         "食事"
-      ]
+      ],
+      "text_ja": "麺"
     },
     {
       "description": {
@@ -616,6 +701,9 @@
         "joy"
       ],
       "id": "257538338",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "うし（カウベルをつけたたぬき）"
       },
@@ -643,7 +731,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "257538339",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぶた（ブタの着ぐるみを着たたぬき）"
       },
@@ -657,12 +749,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "たぬき",
         "ぶた",
         "着ぐるみ",
         "変身"
-      ]
+      ],
+      "text_ja": "ぶた"
     },
     {
       "description": {
@@ -673,6 +769,9 @@
         "calm"
       ],
       "id": "257538340",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "とり（ニワトリになったたぬき）"
       },
@@ -701,6 +800,9 @@
         "joy"
       ],
       "id": "257538341",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "さかな（青い魚になったたぬき）"
       },
@@ -729,6 +831,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "257538342",
       "intent": [
         "no",
@@ -747,12 +850,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "たぬき",
         "関西弁",
         "もぐもぐ",
         "とぼける"
-      ]
+      ],
+      "text_ja": "たべてへん"
     },
     {
       "description": {
@@ -780,6 +887,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "たぬき",
         "関西弁",
@@ -794,6 +904,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "257538344",
       "intent": [
         "agree",
@@ -812,12 +923,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "たぬき",
         "関西弁",
         "賛成",
         "笑顔"
-      ]
+      ],
+      "text_ja": "ええやないの"
     },
     {
       "description": {
@@ -890,6 +1005,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "257538347",
       "intent": [
         "agree",
@@ -908,12 +1024,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "たぬき",
         "関西弁",
         "賛成",
         "笑顔"
-      ]
+      ],
+      "text_ja": "ええんと"
     },
     {
       "description": {
@@ -926,6 +1046,9 @@
       "id": "257538348",
       "intent": [
         "no"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "あかんっ（頭を抱えるたぬき）"
@@ -940,6 +1063,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "たぬき",
         "関西弁",
@@ -955,6 +1081,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "257538349",
       "intent": [
         "celebrate"
@@ -977,7 +1104,8 @@
         "やったー",
         "ガッツポーズ",
         "喜び"
-      ]
+      ],
+      "text_ja": "ヤッタァァ!!"
     },
     {
       "description": {
@@ -988,6 +1116,9 @@
         "excitement"
       ],
       "id": "257538350",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "早っ!!（残像が出るほど素早いたぬき）"
       },
@@ -1017,6 +1148,9 @@
         "disgust"
       ],
       "id": "257538351",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "遅っ!!（杖をついて老けたたぬき）"
       },
@@ -1045,6 +1179,7 @@
         "anger",
         "sadness"
       ],
+      "has_text": true,
       "id": "257538352",
       "intent": [
         "refuse",
@@ -1063,12 +1198,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "たぬき",
         "関西弁",
         "駄々をこねる",
         "いやや"
-      ]
+      ],
+      "text_ja": "いやや いやや"
     },
     {
       "description": {
@@ -1082,6 +1221,9 @@
       "intent": [
         "celebrate",
         "encourage"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "すごい!!でかした（褒めるたぬき）"
@@ -1140,7 +1282,11 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "257538355",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "星がきれい（星になったたぬき）"
       },
@@ -1159,7 +1305,8 @@
         "星",
         "夜空",
         "きれい"
-      ]
+      ],
+      "text_ja": "星がきれい"
     },
     {
       "description": {
@@ -1168,6 +1315,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "257538356",
       "name": {
         "ja": "ゲラゲラ（お腹を抱えて笑うたぬき）"
@@ -1187,7 +1335,8 @@
         "爆笑",
         "ゲラゲラ",
         "笑い"
-      ]
+      ],
+      "text_ja": "ゲラゲラ"
     },
     {
       "description": {
@@ -1197,6 +1346,7 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "257538357",
       "name": {
         "ja": "ええなあ（よだれを垂らすたぬき）"
@@ -1211,12 +1361,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "たぬき",
         "関西弁",
         "羨ましい",
         "よだれ"
-      ]
+      ],
+      "text_ja": "ええなあ"
     }
   ],
   "license": "CC0-1.0",

@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、あいさつ・慰め・気遣い・別れ・おやすみなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +18,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "210076918",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "アイスティーとハンバーガーの「おはよ〜っ！」スタンプ"
@@ -31,7 +45,8 @@
         "アイスティー",
         "朝",
         "ゆきえ"
-      ]
+      ],
+      "text_ja": "おはよ〜っ！"
     },
     {
       "description": {
@@ -43,6 +58,11 @@
       "id": "210076919",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "トロピカルパンケーキと女の子の「おはようございます」スタンプ"
@@ -77,6 +97,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "笑顔のサンドイッチの「こんにちは」スタンプ"
       },
@@ -109,6 +132,10 @@
       "id": "210076921",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "紫のクリームソーダと女の子の「こんばんは」スタンプ"
@@ -144,6 +171,10 @@
         "answer",
         "agree"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "ピンクの花飾りをつけた女の子の「はーい」スタンプ"
       },
@@ -157,6 +188,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "はーい",
         "返事",
@@ -177,6 +211,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "シャボン玉を吹く女の子の「OKです」スタンプ"
@@ -211,6 +248,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "花束を抱えた女の子の「ありがとうございます」スタンプ"
       },
@@ -224,6 +265,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "ありがとうございます",
         "花束",
@@ -240,9 +285,13 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "210076925",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "パステルカラーの雲型カード「ありがとうございます」スタンプ"
@@ -257,13 +306,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ありがとうございます",
         "メッセージカード",
         "感謝",
         "敬語",
         "ゆきえ"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -277,6 +331,9 @@
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "アイスコーヒーといちごクリームの「おつかれさま〜」スタンプ"
@@ -312,6 +369,10 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "かき氷と白玉あんみつの「おつかれさまでーす」スタンプ"
       },
@@ -341,10 +402,15 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "210076928",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "「Good job」のラテアートと女の子の「おつかれさまです」スタンプ"
@@ -365,7 +431,8 @@
         "ラテアート",
         "労い",
         "ゆきえ"
-      ]
+      ],
+      "text_ja": "Good job"
     },
     {
       "description": {
@@ -379,6 +446,11 @@
       "intent": [
         "comfort",
         "farewell"
+      ],
+      "motif": [
+        "food",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "手帳とコーヒーの「本日もおつかれさまでした。」スタンプ"
@@ -412,6 +484,9 @@
       "id": "210076930",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "温泉につかってくつろぐ女の子の「ゆっくりしてね〜」スタンプ"
@@ -447,6 +522,11 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "夜空の下で布団に入る女の子の「おやすみなさい」スタンプ"
       },
@@ -460,6 +540,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おやすみなさい",
         "布団",
@@ -480,6 +563,9 @@
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "眠そうな三日月と星たちの「おやすみなさい」スタンプ"
@@ -514,6 +600,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "海辺で手を振る女の子の「ではではまたね〜」スタンプ"
       },
@@ -546,6 +636,10 @@
       "id": "210076934",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "麦わら帽子で汗を拭く女の子の「暑いですね〜」スタンプ"
@@ -580,6 +674,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "溶けるソフトクリームと冷水の「まだまだ暑いですね〜」スタンプ"
       },
@@ -610,6 +707,10 @@
         "sadness"
       ],
       "id": "210076936",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "暑さでバテて「ぐで〜っ」と座り込む女の子"
       },
@@ -640,6 +741,11 @@
         "excitement"
       ],
       "id": "210076937",
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "麦わら帽子で音符と踊るご機嫌な女の子"
       },
@@ -653,6 +759,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "楽しい",
         "麦わら帽子",
@@ -672,6 +781,10 @@
       "id": "210076938",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "大きなスイカの後ろから「応援しています」と微笑む女の子"
@@ -719,6 +832,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "体調に気をつけて",
         "トマト",
@@ -738,6 +855,9 @@
       "id": "210076940",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "白い枕に寄り添うクマの「おだいじにしてくださいね〜」スタンプ"
@@ -773,6 +893,10 @@
         "question",
         "comfort"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "ひまわりとオレンジの「大丈夫ですか？心配しています」スタンプ"
       },
@@ -807,6 +931,9 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "頭を下げて「よろしくお願いします」と挨拶する女の子"
       },
@@ -820,6 +947,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "よろしくお願いします",
         "お辞儀",
@@ -839,6 +970,11 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "親指を立てて「ぐー」とウインクする女の子"
@@ -870,6 +1006,9 @@
         "calm"
       ],
       "id": "210076944",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "麦わら帽子で両頬に手を当て「にっこり」微笑む女の子"
       },
@@ -883,6 +1022,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "にっこり",
         "笑顔",
@@ -901,6 +1043,10 @@
       "id": "210076945",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "オレンジのホールケーキと女の子の「Happy Birthday」スタンプ"
@@ -936,6 +1082,9 @@
         "farewell",
         "encourage"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "片手を振って「たのしんできてね〜っ」と送り出す女の子"
       },
@@ -965,10 +1114,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "210076947",
       "intent": [
         "greeting",
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "南国の花枠の「ステキな休日をお過ごし下さいね」スタンプ"
@@ -989,7 +1142,8 @@
         "ハイビスカス",
         "メッセージ",
         "ゆきえ"
-      ]
+      ],
+      "text_ja": "ステキな休日をお過ごし下さいね"
     },
     {
       "description": {
@@ -1000,6 +1154,11 @@
         "joy"
       ],
       "id": "210076948",
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "ハートを飛ばしてウインクする麦わら帽子の女の子"
       },
@@ -1030,6 +1189,11 @@
         "calm"
       ],
       "id": "210076949",
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "大きなスイカを美味しそうに食べる麦わら帽子の女の子"
       },
@@ -1062,6 +1226,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "キノコに腰かけて「朝晩涼しくなってきましたね」と話す女の子"
       },
@@ -1092,6 +1260,10 @@
         "joy"
       ],
       "id": "210076951",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "紅葉の中で手を振るクマの「さわやか〜」スタンプ"
       },
@@ -1105,6 +1277,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "さわやか",
         "秋",
@@ -1124,6 +1299,11 @@
       "id": "210076952",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "ベレー帽の女の子と秋カフェの「おはようございます」スタンプ"
@@ -1159,6 +1339,10 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "ニット帽で毛布にくるまる女の子の「おやすみなさい」スタンプ"
       },
@@ -1193,6 +1377,11 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "food",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "モンブランとラテの「おつかれさまです」秋スタンプ"
       },
@@ -1226,6 +1415,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "どんぐりと紅葉の「ありがとうございます」秋スタンプ"
       },
@@ -1239,6 +1431,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ありがとうございます",
         "秋",
@@ -1259,6 +1454,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "キノコ帽子の女の子が手を振る「またね〜」スタンプ"
       },
@@ -1272,6 +1471,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "またね",
         "秋",
@@ -1291,6 +1493,9 @@
       "id": "210076957",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "カボチャとおばけの「Happy Halloween」スタンプ"

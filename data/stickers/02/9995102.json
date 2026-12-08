@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・お祝い・応援などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +18,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "262084718",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "餅花の枝に止まるシマエナガのことよろ"
@@ -25,13 +39,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "クレヨン",
         "シマエナガ",
         "ことよろ",
         "お正月",
         "餅花"
-      ]
+      ],
+      "text_ja": "ことよろ"
     },
     {
       "description": {
@@ -46,6 +64,9 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "鏡餅とシマエナガの今年もよろしくです"
       },
@@ -59,6 +80,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "クレヨン",
         "シマエナガ",
@@ -75,10 +99,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "262084720",
       "intent": [
         "thanks",
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "正月飾りと吊るし雛のお世話になりました"
@@ -93,13 +121,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "クレヨン",
         "お世話になりました",
         "正月飾り",
         "だるま",
         "年末"
-      ]
+      ],
+      "text_ja": "お世話になりました"
     },
     {
       "description": {
@@ -112,6 +144,9 @@
       "intent": [
         "greeting",
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "獅子舞の上に乗るシマエナガのあけおめ"
@@ -126,6 +161,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "クレヨン",
         "獅子舞",
@@ -141,6 +179,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "262084722",
       "intent": [
         "greeting",
@@ -159,13 +198,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "クレヨン",
         "ネズミ",
         "だるま",
         "今年もよろしく",
         "子年"
-      ]
+      ],
+      "text_ja": "今年もよろしく"
     },
     {
       "description": {
@@ -175,9 +218,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "262084723",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "筆を持つペンギンと年賀状キャラの年賀状ありがとう"
@@ -192,13 +240,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "クレヨン",
         "ペンギン",
         "年賀状",
         "ありがとう",
         "お正月"
-      ]
+      ],
+      "text_ja": "年賀状ありがとう"
     },
     {
       "description": {
@@ -208,9 +260,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "262084724",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "感謝ですの板を持つペンギン"
@@ -225,13 +282,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "クレヨン",
         "ペンギン",
         "感謝です",
         "ありがとう",
         "梅"
-      ]
+      ],
+      "text_ja": "感謝です。"
     },
     {
       "description": {
@@ -241,9 +302,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "262084725",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "おせち料理と並ぶペンギンのありがとう"
@@ -258,13 +324,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "クレヨン",
         "ペンギン",
         "おせち",
         "伊達巻",
         "ありがとう"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -277,6 +348,10 @@
       "intent": [
         "greeting",
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "犬張り子とシマエナガのあけましておめでとう"
@@ -291,6 +366,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "クレヨン",
         "犬張り子",
@@ -311,6 +389,9 @@
         "greeting",
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "羽子板と羽根を乗せたシマエナガの明けましておめでとう"
       },
@@ -324,6 +405,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "クレヨン",
         "羽子板",
@@ -345,6 +429,9 @@
         "greeting",
         "celebrate"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "門松の横で羽織姿のペンギンが挨拶する年賀イラスト"
       },
@@ -358,6 +445,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "クレヨン",
         "ペンギン",
@@ -373,10 +463,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "262084729",
       "intent": [
         "greeting",
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "書き初めと筆キャラのあけましておめでとう"
@@ -391,13 +485,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "クレヨン",
         "書き初め",
         "筆",
         "あけましておめでとう",
         "お正月"
-      ]
+      ],
+      "text_ja": "あけましておめでとう"
     },
     {
       "description": {
@@ -407,10 +505,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "262084730",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "お屠蘇の盃に乗るシマエナガのよろしくです"
@@ -425,13 +527,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "クレヨン",
         "シマエナガ",
         "お屠蘇",
         "よろしくです",
         "お正月"
-      ]
+      ],
+      "text_ja": "よろしくです"
     },
     {
       "description": {
@@ -441,10 +547,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "262084731",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "黄緑ボードから覗くペンギンのよろしくお願いいたします"
@@ -459,13 +569,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "handdrawn"
+      ],
       "tags": [
         "クレヨン",
         "ペンギン",
         "よろしくお願いいたします",
         "丁寧",
         "挨拶"
-      ]
+      ],
+      "text_ja": "よろしくお願いいたします"
     },
     {
       "description": {
@@ -475,10 +590,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "262084732",
       "intent": [
         "greeting",
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "南天の実と葉に囲まれたhappy new year"
@@ -493,13 +612,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "クレヨン",
         "happy new year",
         "南天",
         "お正月",
         "おしゃれ"
-      ]
+      ],
+      "text_ja": "happy new year"
     },
     {
       "description": {
@@ -508,10 +631,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "262084733",
       "intent": [
         "greeting",
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "赤い丸の謹賀新年と二羽のシマエナガ"
@@ -526,13 +653,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "クレヨン",
         "謹賀新年",
         "シマエナガ",
         "梅",
         "お正月"
-      ]
+      ],
+      "text_ja": "謹賀新年"
     },
     {
       "description": {
@@ -541,9 +672,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "262084734",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "初日の出と笑顔の富士山のおはようございます"
@@ -558,13 +693,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "クレヨン",
         "富士山",
         "初日の出",
         "おはようございます",
         "朝の挨拶"
-      ]
+      ],
+      "text_ja": "おはようございます"
     },
     {
       "description": {
@@ -573,9 +712,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "262084735",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "こんにちはの凧を揚げるペンギン"
@@ -590,13 +734,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "クレヨン",
         "ペンギン",
         "凧揚げ",
         "こんにちは",
         "お正月"
-      ]
+      ],
+      "text_ja": "こんにちは"
     },
     {
       "description": {
@@ -609,6 +757,10 @@
       "id": "262084736",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ナイトキャップでこんばんはと手を振るペンギン"
@@ -623,6 +775,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "クレヨン",
         "ペンギン",
@@ -643,6 +798,11 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "布団でぐっすり眠るペンギンのおやすみなさい"
       },
@@ -656,6 +816,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "クレヨン",
         "ペンギン",
@@ -672,9 +836,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "262084738",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "温かいカップを持つペンギンのお疲れさまです"
@@ -689,13 +858,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "クレヨン",
         "ペンギン",
         "お疲れさまです",
         "カップ",
         "労い"
-      ]
+      ],
+      "text_ja": "お疲れさまです"
     },
     {
       "description": {
@@ -706,6 +879,10 @@
         "calm"
       ],
       "id": "262084739",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "毛布にくるまりストーブの前で今日も寒いねと言うペンギン"
       },
@@ -719,6 +896,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "クレヨン",
         "ペンギン",
@@ -741,6 +922,9 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "だるまとペンギンのよいお年を"
       },
@@ -754,6 +938,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "クレヨン",
         "ペンギン",
@@ -774,6 +961,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "破魔矢を持って了解ですはーい！と答えるペンギン"
       },
@@ -787,6 +978,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "クレヨン",
         "ペンギン",
@@ -803,7 +997,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "262084742",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "小判を抱えてお金が貯まりますようにと願うペンギン"
       },
@@ -817,13 +1016,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "クレヨン",
         "ペンギン",
         "小判",
         "金運",
         "お願い"
-      ]
+      ],
+      "text_ja": "お金が貯まりますように"
     },
     {
       "description": {
@@ -836,6 +1039,9 @@
       "id": "262084743",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ポンポンを振ってファイトと応援するペンギンとシマエナガ"
@@ -850,6 +1056,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "クレヨン",
         "ペンギン",
@@ -865,7 +1074,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "262084744",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "お餅を伸ばして食欲がとまりませんと言うペンギン"
       },
@@ -879,13 +1093,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "クレヨン",
         "ペンギン",
         "お餅",
         "食欲",
         "お正月"
-      ]
+      ],
+      "text_ja": "食欲がとまりません"
     },
     {
       "description": {
@@ -895,9 +1113,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "262084745",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "祝の赤い扇子を広げておめでとうと祝うペンギン"
@@ -912,13 +1135,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "クレヨン",
         "ペンギン",
         "おめでとう",
         "扇子",
         "お祝い"
-      ]
+      ],
+      "text_ja": "祝"
     },
     {
       "description": {
@@ -930,6 +1157,9 @@
       "id": "262084746",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "神社の鈴を鳴らして合格しますようにと祈るペンギン"
@@ -944,6 +1174,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "クレヨン",
         "ペンギン",
@@ -961,9 +1194,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "262084747",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "大きな合格祈願のお守りに寄り添うペンギン"
@@ -978,6 +1216,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "クレヨン",
         "ペンギン",
@@ -985,7 +1226,8 @@
         "お守り",
         "受験",
         "桜"
-      ]
+      ],
+      "text_ja": "合格祈願"
     },
     {
       "description": {
@@ -994,9 +1236,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "262084748",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "大きな鉛筆とノートでがんばってねと応援するペンギン"
@@ -1011,13 +1257,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "クレヨン",
         "ペンギン",
         "がんばってね",
         "鉛筆",
         "勉強"
-      ]
+      ],
+      "text_ja": "fight"
     },
     {
       "description": {
@@ -1030,6 +1280,9 @@
       "id": "262084749",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "鉢巻を締めて今日からがんばりマスと意気込むペンギン"
@@ -1044,6 +1297,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "クレヨン",
         "ペンギン",
@@ -1061,9 +1317,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "262084750",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "マスクを着けてお大事にねと気遣うペンギン"
@@ -1078,13 +1339,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "クレヨン",
         "ペンギン",
         "お大事にね",
         "マスク",
         "お見舞い"
-      ]
+      ],
+      "text_ja": "お大事にね"
     },
     {
       "description": {
@@ -1094,9 +1359,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "262084751",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "シマエナガが乗る健康第一の絵馬"
@@ -1111,13 +1380,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "クレヨン",
         "健康第一",
         "絵馬",
         "シマエナガ",
         "お正月"
-      ]
+      ],
+      "text_ja": "健康第一"
     },
     {
       "description": {
@@ -1130,6 +1403,11 @@
       "id": "262084752",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "卒業証書の筒を持って卒業おめでとうと祝うペンギン"
@@ -1144,6 +1422,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "クレヨン",
         "ペンギン",
@@ -1160,7 +1441,12 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "262084753",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "福の紙袋からちらっと覗くペンギン"
       },
@@ -1174,13 +1460,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "クレヨン",
         "ペンギン",
         "福袋",
         "ちらっ",
         "お正月"
-      ]
+      ],
+      "text_ja": "福"
     },
     {
       "description": {
@@ -1190,9 +1481,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "262084754",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "打ち出の小槌を振るステキな一年になりますようにのペンギン"
@@ -1207,13 +1503,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "クレヨン",
         "ペンギン",
         "打ち出の小槌",
         "小判",
         "お正月"
-      ]
+      ],
+      "text_ja": "ステキな一年になりますように"
     },
     {
       "description": {
@@ -1226,6 +1526,9 @@
       "id": "262084755",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "おみくじの大吉と幸せな一年になりますように"
@@ -1240,6 +1543,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "クレヨン",
         "おみくじ",
@@ -1256,9 +1562,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "262084756",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "のし袋を差し出してありがとうございますと言うペンギン"
@@ -1273,13 +1584,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "handdrawn"
+      ],
       "tags": [
         "クレヨン",
         "ペンギン",
         "ありがとうございます",
         "お年玉",
         "感謝"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -1289,6 +1605,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "262084757",
       "intent": [
         "farewell"
@@ -1306,13 +1623,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "クレヨン",
         "ネズミ",
         "またね",
         "見送り",
         "かわいい"
-      ]
+      ],
+      "text_ja": "ま"
     }
   ],
   "license": "CC0-1.0",

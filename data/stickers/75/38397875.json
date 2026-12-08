@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "partner",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、お祝い・同意・お礼などのやり取りに使えるくだけたネット・若者風表現のスタンプセット（全40種）。"
+    },
+    "tone": "slang"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +19,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "942144857",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature",
+        "text_only"
       ],
       "name": {
         "ja": "祝❤おめでと"
@@ -31,7 +47,8 @@
         "花束",
         "クラッカー",
         "でか文字"
-      ]
+      ],
+      "text_ja": "祝❤おめでと"
     },
     {
       "description": {
@@ -43,6 +60,9 @@
       "id": "942144858",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "おはよう！"
@@ -73,9 +93,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "942144859",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "マジ最高！"
@@ -96,7 +120,8 @@
         "王冠",
         "月桂樹",
         "称賛"
-      ]
+      ],
+      "text_ja": "マジ最高！"
     },
     {
       "description": {
@@ -108,6 +133,9 @@
       "id": "942144860",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ほんとごめん"
@@ -122,6 +150,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "子ラマ",
         "ごめん",
@@ -138,9 +169,13 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "942144861",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "おやすみ♪"
@@ -161,7 +196,8 @@
         "ナイトキャップ",
         "三日月",
         "星"
-      ]
+      ],
+      "text_ja": "おやすみ♪"
     },
     {
       "description": {
@@ -174,6 +210,9 @@
       "id": "942144862",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "わーいやった"
@@ -208,6 +247,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ありがと❤"
       },
@@ -221,6 +263,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "子ラマ",
         "ありがとう",
@@ -240,6 +285,10 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "りょ！です♪"
@@ -275,6 +324,10 @@
         "thanks",
         "greeting"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "どうもペコリ"
       },
@@ -288,6 +341,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "子ラマ",
         "ペコリ",
@@ -305,6 +361,10 @@
         "excitement"
       ],
       "id": "942144866",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "超!!尊い❤"
       },
@@ -318,6 +378,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "子ラマ",
         "尊い",
@@ -337,6 +400,10 @@
       "id": "942144867",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "いま帰るね"
@@ -367,9 +434,13 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "942144868",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "えっまじ？"
@@ -390,7 +461,8 @@
         "まじ",
         "星",
         "驚き"
-      ]
+      ],
+      "text_ja": "えっまじ？"
     },
     {
       "description": {
@@ -400,9 +472,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "942144869",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "たしかに！"
@@ -423,7 +499,8 @@
         "共感",
         "クローバー",
         "緑"
-      ]
+      ],
+      "text_ja": "たしかに！"
     },
     {
       "description": {
@@ -436,6 +513,9 @@
       "id": "942144870",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "いま行くね"
@@ -467,6 +547,9 @@
         "calm"
       ],
       "id": "942144871",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "そーっチラッ"
       },
@@ -500,6 +583,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "いつも感謝！"
       },
@@ -530,6 +617,9 @@
         "excitement"
       ],
       "id": "942144873",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "大!!爆笑w"
       },
@@ -597,6 +687,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "イイよOK!"
       },
@@ -626,6 +719,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "942144876",
       "intent": [
         "agree"
@@ -649,7 +743,8 @@
         "王冠",
         "ロゼット",
         "賛成"
-      ]
+      ],
+      "text_ja": "大!!賛成!"
     },
     {
       "description": {
@@ -662,6 +757,9 @@
       "id": "942144877",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "めちゃすごい"
@@ -676,6 +774,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "子ラマ",
         "すごい",
@@ -693,6 +794,10 @@
         "joy"
       ],
       "id": "942144878",
+      "motif": [
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "大❤好き!"
       },
@@ -706,6 +811,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "子ラマ",
         "大好き",
@@ -756,6 +864,10 @@
         "excitement"
       ],
       "id": "942144880",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "さあ♪ごはん"
       },
@@ -789,6 +901,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "またねー!"
       },
@@ -802,6 +918,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "子ラマ",
         "またね",
@@ -821,6 +940,9 @@
       "id": "942144882",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "全力応援!"
@@ -855,6 +977,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "パチパチ!"
       },
@@ -884,6 +1009,10 @@
         "joy"
       ],
       "id": "942144884",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "るんるん♪"
       },
@@ -897,6 +1026,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "子ラマ",
         "るんるん",
@@ -917,6 +1049,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ハイ!了解!"
@@ -947,6 +1082,9 @@
         "sadness"
       ],
       "id": "942144886",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "うるっぴえん"
       },
@@ -979,6 +1117,9 @@
       "id": "942144887",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ぎゅっハグ♡"
@@ -1013,6 +1154,10 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "よろしく♪"
       },
@@ -1026,6 +1171,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "子ラマ",
         "よろしく",
@@ -1046,6 +1194,10 @@
       "intent": [
         "agree",
         "answer"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "なるほど!"
@@ -1080,6 +1232,9 @@
         "answer",
         "ok"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "はーいです!"
       },
@@ -1109,9 +1264,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "942144891",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "祝★乾杯♪"
@@ -1126,13 +1285,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "子ラマ",
         "乾杯",
         "ドリンク",
         "星",
         "お祝い"
-      ]
+      ],
+      "text_ja": "祝★乾杯♪"
     },
     {
       "description": {
@@ -1145,6 +1308,9 @@
       "id": "942144892",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "うそでしょ"
@@ -1208,9 +1374,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "942144894",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "おつかれ♡"
@@ -1231,7 +1402,8 @@
         "ティーカップ",
         "花",
         "ハート"
-      ]
+      ],
+      "text_ja": "おつかれ♡"
     },
     {
       "description": {
@@ -1244,6 +1416,10 @@
       "id": "942144895",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "まじ助かる"
@@ -1278,6 +1454,9 @@
       "intent": [
         "thanks",
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "まさに神!!"

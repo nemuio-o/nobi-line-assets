@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、あいさつ・返答・了解・OKなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +18,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "179009718",
       "intent": [
         "greeting"
@@ -25,13 +36,19 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal",
+        "handdrawn"
+      ],
       "tags": [
         "ギャグ",
         "シュール",
         "Hey",
         "挨拶",
         "手描き"
-      ]
+      ],
+      "text_ja": "Hey"
     },
     {
       "description": {
@@ -41,6 +58,7 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "179009719",
       "name": {
         "ja": "両手を広げて微笑む謎キャラのだいすき"
@@ -55,13 +73,19 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal",
+        "handdrawn"
+      ],
       "tags": [
         "ギャグ",
         "シュール",
         "大好き",
         "愛情",
         "手描き"
-      ]
+      ],
+      "text_ja": "だいすき"
     },
     {
       "description": {
@@ -84,6 +108,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "handdrawn"
+      ],
       "tags": [
         "ギャグ",
         "シュール",
@@ -100,6 +128,7 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "179009721",
       "name": {
         "ja": "ピンクの唇と文字のChu KISS"
@@ -114,13 +143,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "ギャグ",
         "キス",
         "Chu",
         "唇",
         "ポップ"
-      ]
+      ],
+      "text_ja": "Chu"
     },
     {
       "description": {
@@ -130,9 +164,13 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "179009722",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "笑顔のピンクハートのはっぴーばーすでー"
@@ -147,13 +185,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "誕生日",
         "おめでとう",
         "ハート",
         "お祝い",
         "手描き"
-      ]
+      ],
+      "text_ja": "はっぴーばーすでー"
     },
     {
       "description": {
@@ -163,9 +206,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "179009723",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "黄色い犬の顔のこんにちワンワン"
@@ -180,13 +227,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "犬",
         "こんにちは",
         "ダジャレ",
         "挨拶",
         "手描き"
-      ]
+      ],
+      "text_ja": "こんにちワンワン"
     },
     {
       "description": {
@@ -196,9 +248,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "179009724",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "赤ワイングラスのこんばんワイン"
@@ -219,7 +275,8 @@
         "ダジャレ",
         "挨拶",
         "お酒"
-      ]
+      ],
+      "text_ja": "こんばんワイン"
     },
     {
       "description": {
@@ -229,9 +286,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "179009725",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "青い魚のイラストのお久しぶりです。"
@@ -246,13 +307,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "魚",
         "お久しぶり",
         "挨拶",
         "手描き",
         "シンプル"
-      ]
+      ],
+      "text_ja": "お久しぶりです。"
     },
     {
       "description": {
@@ -261,6 +327,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "179009726",
       "intent": [
         "answer",
@@ -279,13 +346,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "連絡",
         "返信不要",
         "手描き",
         "シンプル",
         "会話"
-      ]
+      ],
+      "text_ja": "以上です。返信は不要です。"
     },
     {
       "description": {
@@ -294,6 +366,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "179009727",
       "intent": [
         "agree",
@@ -312,13 +385,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "ぜひ",
         "賛成",
         "笑顔",
         "手描き",
         "返事"
-      ]
+      ],
+      "text_ja": "ぜひっ"
     },
     {
       "description": {
@@ -327,6 +404,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "179009728",
       "intent": [
         "apology"
@@ -344,13 +422,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "ごめんなさい",
         "謝罪",
         "涙",
         "しょんぼり",
         "手描き"
-      ]
+      ],
+      "text_ja": "ごめんなさい…"
     },
     {
       "description": {
@@ -360,6 +442,7 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "179009729",
       "intent": [
         "greeting",
@@ -378,13 +461,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "handdrawn"
+      ],
       "tags": [
         "よろしく",
         "挨拶",
         "丁寧",
         "笑顔",
         "手描き"
-      ]
+      ],
+      "text_ja": "よろしくお願いします。"
     },
     {
       "description": {
@@ -393,6 +481,7 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "179009730",
       "intent": [
         "question"
@@ -410,13 +499,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "handdrawn"
+      ],
       "tags": [
         "はてな",
         "疑問",
         "なにが",
         "質問",
         "手描き"
-      ]
+      ],
+      "text_ja": "?"
     },
     {
       "description": {
@@ -426,6 +520,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "179009731",
       "intent": [
         "answer",
@@ -444,13 +539,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "はーい",
         "返事",
         "了解",
         "笑顔",
         "手描き"
-      ]
+      ],
+      "text_ja": "はーい!"
     },
     {
       "description": {
@@ -459,6 +558,7 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "179009732",
       "name": {
         "ja": "怒り顔を浮かべる丸顔キャラの怒ってます。"
@@ -473,13 +573,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "怒り",
         "怒ってます",
         "不機嫌",
         "手描き",
         "シンプル"
-      ]
+      ],
+      "text_ja": "怒ってます。"
     },
     {
       "description": {
@@ -489,6 +594,7 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "179009733",
       "intent": [
         "answer"
@@ -506,13 +612,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "いえいえ",
         "謙遜",
         "返事",
         "手描き",
         "シンプル"
-      ]
+      ],
+      "text_ja": "いえいえ"
     },
     {
       "description": {
@@ -522,9 +633,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "179009734",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ハイビスカスと英字のALIGATO"
@@ -539,13 +654,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ありがとう",
         "感謝",
         "ハイビスカス",
         "花",
         "南国"
-      ]
+      ],
+      "text_ja": "ALIGATO"
     },
     {
       "description": {
@@ -555,6 +674,7 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "179009735",
       "name": {
         "ja": "玉ねぎイラストのお気に入りだよ! MY FAVORITE"
@@ -569,13 +689,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "お気に入り",
         "玉ねぎ",
         "野菜",
         "おすすめ",
         "手描き"
-      ]
+      ],
+      "text_ja": "わたしのお気に入りだよ!"
     },
     {
       "description": {
@@ -585,9 +709,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "179009736",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ハイビスカスとカタカナのアリゴザ"
@@ -602,13 +730,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ありがとう",
         "アリゴザ",
         "ギャグ",
         "ハイビスカス",
         "感謝"
-      ]
+      ],
+      "text_ja": "アリガトウゴザイマス"
     },
     {
       "description": {
@@ -618,9 +750,14 @@
         "joy",
         "confusion"
       ],
+      "has_text": true,
       "id": "179009737",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "南国の葉とバナナのワタシmeジャネ?"
@@ -635,13 +772,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "handdrawn"
+      ],
       "tags": [
         "ギャグ",
         "お笑い",
         "バナナ",
         "南国",
         "ツッコミ"
-      ]
+      ],
+      "text_ja": "ワタシ me"
     },
     {
       "description": {
@@ -651,6 +793,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "179009738",
       "intent": [
         "agree"
@@ -674,7 +817,8 @@
         "パロディ",
         "賛成",
         "ギャグ"
-      ]
+      ],
+      "text_ja": "いーね"
     },
     {
       "description": {
@@ -684,9 +828,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "179009739",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "マイクと音符のカラオケいこ"
@@ -707,7 +855,8 @@
         "マイク",
         "音楽",
         "遊び"
-      ]
+      ],
+      "text_ja": "カラオケいこ"
     },
     {
       "description": {
@@ -717,6 +866,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "179009740",
       "intent": [
         "ok",
@@ -735,13 +885,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "大丈夫",
         "OK",
         "了解",
         "手描き",
         "返事"
-      ]
+      ],
+      "text_ja": "大丈夫です!"
     },
     {
       "description": {
@@ -751,6 +905,7 @@
         "excitement",
         "fear"
       ],
+      "has_text": true,
       "id": "179009741",
       "name": {
         "ja": "大小の文字が並ぶひっし必死"
@@ -771,7 +926,8 @@
         "ギャグ",
         "焦り",
         "勢い"
-      ]
+      ],
+      "text_ja": "ひっし"
     },
     {
       "description": {
@@ -781,7 +937,11 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "179009742",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "笑顔の太陽イラストの晴れてるよ!"
       },
@@ -795,13 +955,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "晴れ",
         "天気",
         "太陽",
         "笑顔",
         "手描き"
-      ]
+      ],
+      "text_ja": "晴れてるよ!"
     },
     {
       "description": {
@@ -811,7 +976,11 @@
         "calm",
         "sadness"
       ],
+      "has_text": true,
       "id": "179009743",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "青い雨の斜線と雨だね。"
       },
@@ -825,13 +994,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "雨",
         "天気",
         "手描き",
         "シンプル",
         "会話"
-      ]
+      ],
+      "text_ja": "雨だね。"
     },
     {
       "description": {
@@ -841,6 +1015,7 @@
         "calm",
         "disgust"
       ],
+      "has_text": true,
       "id": "179009744",
       "intent": [
         "refuse"
@@ -858,13 +1033,19 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal",
+        "minimal"
+      ],
       "tags": [
         "嘘",
         "ツッコミ",
         "吹き出し",
         "文字スタンプ",
         "否定"
-      ]
+      ],
+      "text_ja": "それ、嘘だよ。"
     },
     {
       "description": {
@@ -873,6 +1054,7 @@
       "emotion": [
         "disgust"
       ],
+      "has_text": true,
       "id": "179009745",
       "name": {
         "ja": "湯気のような線に囲まれた臭そうです。"
@@ -887,13 +1069,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "臭い",
         "ギャグ",
         "シュール",
         "文字スタンプ",
         "ツッコミ"
-      ]
+      ],
+      "text_ja": "臭そうです。"
     },
     {
       "description": {
@@ -903,9 +1089,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "179009746",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "少女漫画風女性のありがとっ"
@@ -920,13 +1110,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "retro"
+      ],
       "tags": [
         "少女漫画",
         "レトロ",
         "ありがとう",
         "感謝",
         "女性"
-      ]
+      ],
+      "text_ja": "ありがとっ"
     },
     {
       "description": {
@@ -936,9 +1131,14 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "179009747",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "少女漫画風横顔のおねがい"
@@ -953,13 +1153,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "少女漫画",
         "レトロ",
         "お願い",
         "依頼",
         "女性"
-      ]
+      ],
+      "text_ja": "おねがい"
     },
     {
       "description": {
@@ -969,10 +1173,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "179009748",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "金髪少女の横顔のおつかれサマンサ"
@@ -987,13 +1195,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro"
+      ],
       "tags": [
         "少女漫画",
         "お疲れ様",
         "ダジャレ",
         "レトロ",
         "労い"
-      ]
+      ],
+      "text_ja": "おつかれサマンサ"
     },
     {
       "description": {
@@ -1003,6 +1216,7 @@
         "surprise",
         "anger"
       ],
+      "has_text": true,
       "id": "179009749",
       "intent": [
         "question"
@@ -1020,13 +1234,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "realistic"
+      ],
       "tags": [
         "驚き",
         "目",
         "なんですって",
         "聞き返し",
         "シュール"
-      ]
+      ],
+      "text_ja": "なんですって?"
     },
     {
       "description": {
@@ -1036,7 +1255,11 @@
         "disgust",
         "surprise"
       ],
+      "has_text": true,
       "id": "179009750",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "ムダ毛の描かれた脚のbefore"
       },
@@ -1050,13 +1273,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "美容",
         "脚",
         "ビフォー",
         "ギャグ",
         "手描き"
-      ]
+      ],
+      "text_ja": "before"
     },
     {
       "description": {
@@ -1066,7 +1294,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "179009751",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "ピカピカに輝く脚のafter"
       },
@@ -1080,13 +1312,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "美容",
         "脚",
         "アフター",
         "キラキラ",
         "ギャグ"
-      ]
+      ],
+      "text_ja": "after"
     },
     {
       "description": {
@@ -1096,7 +1333,11 @@
         "surprise",
         "sadness"
       ],
+      "has_text": true,
       "id": "179009752",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "買い物袋と飛んでいくお金の買いすぎた"
       },
@@ -1110,13 +1351,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "買い物",
         "買いすぎ",
         "お金",
         "散財",
         "ショッピング"
-      ]
+      ],
+      "text_ja": "買いすぎた"
     },
     {
       "description": {
@@ -1129,6 +1374,10 @@
       "id": "179009753",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "山の麓を指す矢印のまだこのへん"
@@ -1143,6 +1392,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "handdrawn"
+      ],
       "tags": [
         "進捗",
         "まだ",
@@ -1158,7 +1411,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "179009754",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "上を指差す手のイラストのこれ"
       },
@@ -1172,13 +1429,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "これ",
         "指差し",
         "手",
         "シンプル",
         "指示"
-      ]
+      ],
+      "text_ja": "これ"
     },
     {
       "description": {
@@ -1188,6 +1450,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "179009755",
       "intent": [
         "answer"
@@ -1205,13 +1468,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "こんな感じ",
         "笑顔",
         "シンプル",
         "手描き",
         "説明"
-      ]
+      ],
+      "text_ja": "こんな感じ"
     },
     {
       "description": {
@@ -1221,6 +1489,7 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "179009756",
       "intent": [
         "ok",
@@ -1239,13 +1508,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "handdrawn"
+      ],
       "tags": [
         "かしこまりました",
         "了解",
         "手書き",
         "丁寧",
         "文字スタンプ"
-      ]
+      ],
+      "text_ja": "かしこまりました"
     },
     {
       "description": {
@@ -1254,6 +1528,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "179009757",
       "intent": [
         "apology"
@@ -1271,13 +1546,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "handdrawn"
+      ],
       "tags": [
         "申し訳ございません",
         "謝罪",
         "反省",
         "手書き",
         "文字スタンプ"
-      ]
+      ],
+      "text_ja": "申し訳ございません"
     }
   ],
   "license": "CC0-1.0",

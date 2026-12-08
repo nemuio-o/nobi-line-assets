@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、お願い・質問・同意などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +21,10 @@
       "id": "61318430",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ピンクの太陽と笑顔のトイプードルのおはよう"
@@ -25,6 +39,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "トイプードル",
@@ -44,6 +61,10 @@
       "id": "61318431",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "黄色い三日月の上で丸くなるトイプードル"
@@ -78,6 +99,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "2匹で寄り添ってお礼を言うトイプードル"
       },
@@ -91,6 +115,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "犬",
         "トイプードル",
@@ -110,6 +138,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "青い縦線と涙で深く謝るトイプードル"
       },
@@ -123,6 +154,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "トイプードル",
@@ -142,6 +176,9 @@
       "id": "61318434",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "上を見上げて挨拶するトイプードル"
@@ -176,6 +213,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "骨をくわえて歩き出すトイプードル"
       },
@@ -208,6 +248,10 @@
       "id": "61318436",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "犬小屋から顔を出して迎えるトイプードル"
@@ -243,6 +287,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "胸を張って上を向くトイプードル"
       },
@@ -256,6 +303,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "犬",
         "トイプードル",
@@ -273,6 +324,10 @@
         "surprise"
       ],
       "id": "61318438",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "前足だけで逆立ち気味のトイプードル"
       },
@@ -286,6 +341,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "犬",
         "トイプードル",
@@ -306,6 +364,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "前足を伸ばして頭を下げお願いする犬"
       },
@@ -319,6 +380,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "トイプードル",
@@ -339,6 +403,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "首を傾げて見つめるトイプードル"
       },
@@ -352,6 +419,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "トイプードル",
@@ -369,6 +439,9 @@
         "fear"
       ],
       "id": "61318441",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ボールをくわえて猛ダッシュするトイプードル"
       },
@@ -399,6 +472,10 @@
         "calm"
       ],
       "id": "61318442",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "落ち葉を見つめて退屈するトイプードル"
       },
@@ -432,6 +509,11 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "二本足で立ってくす玉を祝うトイプードル"
       },
@@ -462,6 +544,9 @@
         "sadness"
       ],
       "id": "61318444",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "震えながらじっと立つトイプードル"
       },
@@ -495,6 +580,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "伏せてじっと待機するトイプードル"
       },
@@ -527,6 +615,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "大小2匹で驚いて聞き返すトイプードル"
       },
@@ -557,6 +648,9 @@
         "sadness"
       ],
       "id": "61318447",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "床にぺたんと倒れて疲れ切るトイプードル"
       },
@@ -589,6 +683,9 @@
       "id": "61318448",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "長い影を落として見送る後ろ姿の犬"
@@ -623,6 +720,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "大きな赤い花丸に手を添えるトイプードル"
       },
@@ -653,6 +754,10 @@
         "excitement"
       ],
       "id": "61318450",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "虹の背景で大笑いするトイプードル"
       },
@@ -683,6 +788,9 @@
         "love"
       ],
       "id": "61318451",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "赤い頬で舌をぺろりと出すトイプードル"
       },
@@ -696,6 +804,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "トイプードル",
@@ -715,6 +826,9 @@
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "目を輝かせて笑顔で褒めるトイプードル"
@@ -746,6 +860,10 @@
         "joy"
       ],
       "id": "61318453",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "音符の中で期待に目を輝かせるトイプードル"
       },
@@ -759,6 +877,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "トイプードル",
@@ -776,6 +897,9 @@
         "sadness"
       ],
       "id": "61318454",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ショックで仰け反るトイプードル"
       },
@@ -809,6 +933,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "潤んだ瞳でじっと見つめるトイプードル"
       },
@@ -822,6 +949,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "pop"
+      ],
       "tags": [
         "犬",
         "トイプードル",
@@ -839,6 +970,10 @@
         "sadness"
       ],
       "id": "61318456",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "よだれを垂らしてお腹を空かせる犬"
       },
@@ -872,6 +1007,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ピンクのハートを浮かべて話を聞きたがる犬"
       },
@@ -885,6 +1024,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "トイプードル",
@@ -904,6 +1046,9 @@
       "id": "61318458",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "黄色い布を前足で引いて呼びかける犬"
@@ -936,6 +1081,9 @@
       "id": "61318459",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ハテナに囲まれて首を傾げるトイプードル"
@@ -971,6 +1119,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ピンクの大きな丸の中でOKを出す犬"
       },
@@ -984,6 +1135,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "トイプードル",
@@ -1004,6 +1158,9 @@
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "青いバツ印を背に顔を背けるトイプードル"
@@ -1038,6 +1195,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ウインクして頬を染める挨拶の犬"
       },
@@ -1051,6 +1212,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "トイプードル",
@@ -1069,6 +1233,10 @@
       "id": "61318463",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "お座りして横向きで待つトイプードル"
@@ -1100,6 +1268,9 @@
         "confusion"
       ],
       "id": "61318464",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "緑のキャップを深々と被って目を隠す犬"
       },
@@ -1113,6 +1284,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "犬",
         "トイプードル",
@@ -1130,6 +1304,9 @@
         "calm"
       ],
       "id": "61318465",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "地面の匂いを熱心に嗅ぐトイプードル"
       },
@@ -1159,6 +1336,10 @@
         "anger"
       ],
       "id": "61318466",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "炎を背負って怒りマークを出す眼鏡の男性"
       },
@@ -1192,6 +1373,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "キラキラの中で満面の笑みで褒める男性"
       },
@@ -1205,6 +1390,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "人物",
         "男性",
@@ -1221,9 +1409,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "61318468",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
       ],
       "name": {
         "ja": "満面の笑みで指示を出す眼鏡の男性"
@@ -1244,7 +1438,8 @@
         "おすわり",
         "笑顔",
         "犬"
-      ]
+      ],
+      "text_ja": "おすわり！"
     },
     {
       "description": {
@@ -1255,6 +1450,11 @@
         "joy"
       ],
       "id": "61318469",
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "愛犬と頬を寄せ合ってLOVEを伝える男性"
       },
@@ -1268,6 +1468,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "犬",
         "トイプードル",

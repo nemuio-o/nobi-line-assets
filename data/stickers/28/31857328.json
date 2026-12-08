@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、返答・慰め・気遣い・お祝いなどのやり取りに使えるユーモア・ノリの良い表現のスタンプセット（全40種）。"
+    },
+    "tone": "playful"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +21,10 @@
       "id": "795045553",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "本当にどうもありがンティウス(？)"
@@ -24,6 +39,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ありがとう",
         "感謝",
@@ -42,6 +60,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ごめんなぴぃ〜"
       },
@@ -55,6 +76,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ごめん",
         "謝罪",
@@ -73,6 +97,9 @@
       "intent": [
         "ok"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "E…いーですよ"
       },
@@ -86,6 +113,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "いいですよ",
         "承諾",
@@ -104,6 +134,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "こんにちハニー 養蜂場の人"
       },
@@ -117,6 +150,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "こんにちは",
         "挨拶",
@@ -134,6 +170,10 @@
       "id": "795045557",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "ぎゅ…"
@@ -163,6 +203,9 @@
         "joy"
       ],
       "id": "795045558",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "るんるん"
       },
@@ -191,6 +234,9 @@
         "anger"
       ],
       "id": "795045559",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ウオアアアアア"
       },
@@ -219,6 +265,9 @@
         "fear"
       ],
       "id": "795045560",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ウワァー"
       },
@@ -250,6 +299,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "なでりなでり"
       },
@@ -278,6 +331,9 @@
         "joy"
       ],
       "id": "795045562",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "なはははは"
       },
@@ -309,6 +365,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おめでとうございます！長い帽子でお祝いするわね"
       },
@@ -322,6 +381,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "おめでとう",
         "お祝い",
@@ -339,6 +401,10 @@
       "id": "795045564",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "消灯時間 おやすみ"
@@ -368,6 +434,10 @@
         "love"
       ],
       "id": "795045565",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "めためたにみたされている"
       },
@@ -396,6 +466,9 @@
         "calm"
       ],
       "id": "795045566",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "微笑するフェイス"
       },
@@ -409,6 +482,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "微笑み",
         "シュール",
@@ -424,6 +500,10 @@
         "anger"
       ],
       "id": "795045567",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "笑！と見せかけて怒"
       },
@@ -437,6 +517,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "怒り",
         "笑顔",
@@ -451,9 +534,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "795045568",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "はい"
@@ -468,12 +555,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "はい",
         "返事",
         "了解",
         "クマ"
-      ]
+      ],
+      "text_ja": "はい"
     },
     {
       "description": {
@@ -483,6 +574,10 @@
         "fear"
       ],
       "id": "795045569",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "破裂するよ！逃げて！！！"
       },
@@ -511,6 +606,9 @@
         "surprise"
       ],
       "id": "795045570",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "分裂……した……"
       },
@@ -524,6 +622,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "分裂",
         "シュール",
@@ -539,6 +640,9 @@
         "excitement"
       ],
       "id": "795045571",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぐるるるるる"
       },
@@ -552,6 +656,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ぐるぐる",
         "回転",
@@ -567,6 +674,9 @@
         "tired"
       ],
       "id": "795045572",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "もうだめかもしれにゃー"
       },
@@ -595,6 +705,9 @@
         "fear"
       ],
       "id": "795045573",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おしよせる不安"
       },
@@ -623,6 +736,9 @@
         "anger"
       ],
       "id": "795045574",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "今の私は社会基盤を壊しかねない"
       },
@@ -636,6 +752,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ストレス",
         "限界",
@@ -651,6 +770,10 @@
         "excitement"
       ],
       "id": "795045575",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "お金を使いまくりんぐ"
       },
@@ -681,6 +804,9 @@
       "id": "795045576",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "解散！良いお年を！"
@@ -713,6 +839,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ご理解いただけましたか？"
       },
@@ -726,6 +855,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "polite"
+      ],
       "tags": [
         "確認",
         "質問",
@@ -744,6 +877,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "素晴らしく理解力が高いね〜〜〜"
       },
@@ -757,6 +894,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "褒める",
         "理解力",
@@ -774,6 +914,9 @@
       "id": "795045579",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "オレだよオレ"
@@ -806,6 +949,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "詐欺ラインですか？"
       },
@@ -835,6 +982,9 @@
         "joy"
       ],
       "id": "795045581",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おへそ叩くのやめられない"
       },
@@ -848,6 +998,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "シュール",
         "ネタ",
@@ -863,6 +1016,9 @@
         "anger"
       ],
       "id": "795045582",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "魂同士のガチバトル"
       },
@@ -876,6 +1032,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "バトル",
         "勝負",
@@ -891,6 +1050,10 @@
         "calm"
       ],
       "id": "795045583",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "どこからともなく金木犀の香り"
       },
@@ -922,6 +1085,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "臀部着陸を許可してください"
       },
@@ -935,6 +1102,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "お願い",
         "許可",
@@ -950,6 +1120,9 @@
         "calm"
       ],
       "id": "795045585",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "真顔で座るクマ"
       },
@@ -963,6 +1136,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "真顔",
         "じーっ",
@@ -978,6 +1154,9 @@
         "anger"
       ],
       "id": "795045586",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "眉間のシワは強者の証"
       },
@@ -1009,6 +1188,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "手を取りあいましょう"
       },
@@ -1022,6 +1204,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "握手",
         "和解",
@@ -1037,6 +1223,9 @@
         "confusion"
       ],
       "id": "795045588",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "腹から声出してコレ"
       },
@@ -1050,6 +1239,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "シュール",
         "ネタ",
@@ -1064,9 +1256,13 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "795045589",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "破壊も創造も請け負います"
@@ -1081,12 +1277,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "お任せ",
         "GOD",
         "ネタ",
         "シュール"
-      ]
+      ],
+      "text_ja": "GOD"
     },
     {
       "description": {
@@ -1096,6 +1296,10 @@
         "tired"
       ],
       "id": "795045590",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "感情を抑えた結果 押し寿司になってしまった"
       },
@@ -1109,6 +1313,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "押し寿司",
         "我慢",
@@ -1126,6 +1333,10 @@
       "id": "795045591",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "虹の根元にいま〜す"
@@ -1155,6 +1366,10 @@
         "joy"
       ],
       "id": "795045592",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "重力超越登山で幸せになりマウンテン"
       },
@@ -1168,6 +1383,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "登山",
         "山",

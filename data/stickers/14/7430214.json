@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "family"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、了解・OK・同意・あいさつなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +18,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "179262238",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "おにぎりを頬張るおはよう四角枠スタンプ"
@@ -31,7 +46,8 @@
         "おにぎり",
         "四角枠",
         "ママ"
-      ]
+      ],
+      "text_ja": "by.ママ"
     },
     {
       "description": {
@@ -41,9 +57,14 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "179262239",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "星空の青い枠でおやすみと眠る白丸キャラ"
@@ -64,7 +85,8 @@
         "星空",
         "四角枠",
         "ママ"
-      ]
+      ],
+      "text_ja": "ママ"
     },
     {
       "description": {
@@ -77,6 +99,10 @@
       "id": "179262240",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "赤いハート旗を振ってファイトと応援する白丸キャラ"
@@ -111,6 +137,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "目を潤ませてありがとうと感謝する白丸キャラ"
       },
@@ -124,6 +153,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "白丸キャラ",
         "ありがとう",
@@ -145,6 +177,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "白い四角枠に大きなOKと赤いハートの白丸キャラ"
       },
@@ -158,6 +194,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "白丸キャラ",
         "OK",
@@ -178,6 +217,9 @@
         "ok",
         "answer"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "黄色い枠で片手を上げてはいと答える白丸キャラ"
       },
@@ -191,6 +233,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "白丸キャラ",
         "はい",
@@ -211,6 +256,9 @@
         "ok",
         "answer"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ピンクの枠で両手を上げてはーいと喜ぶ白丸キャラ"
       },
@@ -224,6 +272,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "白丸キャラ",
         "はーい",
@@ -244,6 +295,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "黄色い枠でピースしていいよと応じる白丸キャラ"
@@ -277,6 +331,10 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "オレンジ枠で敬礼して了解と答える白丸キャラ"
@@ -312,6 +370,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "緑の枠でキリッとりょと返事する白丸キャラ"
       },
@@ -343,6 +404,9 @@
       "id": "179262248",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "黄色い枠でうんうんと頷く白丸キャラ"
@@ -377,6 +441,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "赤い枠で親指を立ててぐーっとする白丸キャラ"
       },
@@ -390,6 +457,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "白丸キャラ",
         "ぐーっ",
@@ -409,6 +479,10 @@
       "id": "179262250",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "湯呑みからおつかれさまですと覗く白丸キャラ"
@@ -443,6 +517,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "マグカップ姿でおつかれさまと労う白丸キャラ"
       },
@@ -456,6 +534,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "白丸キャラ",
         "おつかれさま",
@@ -476,6 +557,10 @@
       "intent": [
         "comfort",
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "ビールジョッキを掲げておつと乾杯する白丸キャラ"
@@ -506,9 +591,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "179262253",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "王冠をかぶっておめでとうと祝う白丸キャラ"
@@ -523,13 +612,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "白丸キャラ",
         "おめでとう",
         "王冠",
         "キラキラ",
         "ママ"
-      ]
+      ],
+      "text_ja": "ママ"
     },
     {
       "description": {
@@ -544,6 +637,9 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "緑の枠で頭を下げてよろしくと挨拶する白丸キャラ"
       },
@@ -557,6 +653,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白丸キャラ",
         "よろしく",
@@ -572,9 +671,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "179262255",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "薄紫の枠で手を合わせておねがいしますと頼む白丸キャラ"
@@ -589,13 +692,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "白丸キャラ",
         "おねがいします",
         "合掌",
         "紫枠",
         "ママ"
-      ]
+      ],
+      "text_ja": "ママ"
     },
     {
       "description": {
@@ -605,10 +713,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "179262256",
       "intent": [
         "greeting",
         "thanks"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "水色の枠でぺこりとお辞儀する白丸キャラ"
@@ -623,13 +735,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白丸キャラ",
         "ぺこり",
         "お辞儀",
         "水色枠",
         "ママ"
-      ]
+      ],
+      "text_ja": "ママ"
     },
     {
       "description": {
@@ -638,7 +754,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "179262257",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "サーモンピンク枠の端からちらっと覗く白丸キャラ"
       },
@@ -652,13 +772,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "白丸キャラ",
         "ちらっ",
         "覗く",
         "ピンク枠",
         "ママ"
-      ]
+      ],
+      "text_ja": "ママ"
     },
     {
       "description": {
@@ -671,6 +795,9 @@
       "id": "179262258",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "黄色い枠で草むらからこんにちはと覗く白丸キャラ"
@@ -705,6 +832,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "星が光る青い枠でこんばんはと挨拶する白丸キャラ"
       },
@@ -738,6 +869,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "黄色い枠でピースしてやったーと喜ぶ白丸キャラ"
       },
@@ -767,7 +901,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "179262261",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "水色の枠で片手を上げてわーいと笑う白丸キャラ"
       },
@@ -787,7 +925,8 @@
         "笑顔",
         "水色枠",
         "ママ"
-      ]
+      ],
+      "text_ja": "ママ"
     },
     {
       "description": {
@@ -798,6 +937,10 @@
         "joy"
       ],
       "id": "179262262",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "赤い枠でピンクのハートを抱くだいすき白丸キャラ"
       },
@@ -811,6 +954,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "白丸キャラ",
         "だいすき",
@@ -827,6 +973,10 @@
         "love"
       ],
       "id": "179262263",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ピンクの枠で赤いハートを投げキッスする白丸キャラ"
       },
@@ -840,6 +990,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "白丸キャラ",
         "投げキッス",
@@ -856,7 +1009,11 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "179262264",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "黄色い枠から顔を出してわくわくする白丸キャラ"
       },
@@ -876,7 +1033,8 @@
         "期待",
         "黄色枠",
         "ママ"
-      ]
+      ],
+      "text_ja": "ママ"
     },
     {
       "description": {
@@ -887,6 +1045,10 @@
         "excitement"
       ],
       "id": "179262265",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "オレンジ枠でお腹を抱えてwwwと大笑いする白丸キャラ"
       },
@@ -917,6 +1079,9 @@
         "fear"
       ],
       "id": "179262266",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "赤い枠で灰色になり驚愕するびっくり白丸キャラ"
       },
@@ -949,6 +1114,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "赤オレンジ枠ではてなを三つ浮かべる白丸キャラ"
       },
@@ -962,6 +1130,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "白丸キャラ",
         "はてな",
@@ -979,6 +1150,10 @@
         "excitement"
       ],
       "id": "179262268",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ピンクの枠で音符を浮かべて楽しそうに歌う白丸キャラ"
       },
@@ -992,6 +1167,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "白丸キャラ",
         "音符",
@@ -1009,6 +1187,10 @@
         "joy"
       ],
       "id": "179262269",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "オレンジ枠で電球が光ってひらめく白丸キャラ"
       },
@@ -1039,6 +1221,9 @@
         "confusion"
       ],
       "id": "179262270",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "青い枠で無言の点々を見つめる白丸キャラ"
       },
@@ -1052,6 +1237,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "白丸キャラ",
         "無言",
@@ -1068,7 +1256,11 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "179262271",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "青い枠で灰色になりちーんと固まる白丸キャラ"
       },
@@ -1088,7 +1280,8 @@
         "ショック",
         "燃え尽き",
         "ママ"
-      ]
+      ],
+      "text_ja": "ママ"
     },
     {
       "description": {
@@ -1097,7 +1290,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "179262272",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "水色の枠で滝のように涙を流す泣白丸キャラ"
       },
@@ -1117,7 +1314,8 @@
         "号泣",
         "涙",
         "ママ"
-      ]
+      ],
+      "text_ja": "by.ママ"
     },
     {
       "description": {
@@ -1127,7 +1325,11 @@
         "fear",
         "confusion"
       ],
+      "has_text": true,
       "id": "179262273",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "紺色の枠で冷や汗をかく白丸キャラ"
       },
@@ -1147,7 +1349,8 @@
         "焦り",
         "冷や汗",
         "ママ"
-      ]
+      ],
+      "text_ja": "ママ"
     },
     {
       "description": {
@@ -1159,6 +1362,10 @@
       "id": "179262274",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "青い枠でうつむいてごめんと謝る白丸キャラ"
@@ -1190,6 +1397,9 @@
         "surprise"
       ],
       "id": "179262275",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "青い枠で縦線を浴びてガーンとショックを受ける白丸キャラ"
       },
@@ -1221,6 +1431,9 @@
         "surprise"
       ],
       "id": "179262276",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "暗い縦線の中で頬に手を当て絶望する白丸キャラ"
       },
@@ -1250,9 +1463,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "179262277",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "黄緑の枠で走り去りながらまたねと別れる白丸キャラ"
@@ -1273,7 +1490,8 @@
         "別れ",
         "黄緑枠",
         "ママ"
-      ]
+      ],
+      "text_ja": "ママ"
     }
   ],
   "license": "CC0-1.0",

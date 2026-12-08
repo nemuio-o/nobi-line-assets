@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "general"
+    ],
+    "dialect": "関西弁",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、同意・了解・OK・質問などのやり取りに使える丁寧な表現（関西弁）のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +18,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "725313465",
       "intent": [
         "request"
@@ -25,13 +36,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "ゴリラ",
         "関西弁",
         "たこ焼き",
         "食べたい",
         "大阪"
-      ]
+      ],
+      "text_ja": "たこ焼き食べたい"
     },
     {
       "description": {
@@ -70,6 +85,7 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "725313467",
       "name": {
         "ja": "寝転がって足を上げるゴリラのなんのこっちゃ"
@@ -84,13 +100,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "dialect"
+      ],
       "tags": [
         "ゴリラ",
         "関西弁",
         "なんのこっちゃ",
         "脱力",
         "ツッコミ"
-      ]
+      ],
+      "text_ja": "なんのこっちゃ"
     },
     {
       "description": {
@@ -100,6 +121,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "725313468",
       "intent": [
         "agree"
@@ -117,13 +139,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "dialect"
+      ],
       "tags": [
         "ゴリラ",
         "関西弁",
         "天才",
         "褒める",
         "絶賛"
-      ]
+      ],
+      "text_ja": "天才やな"
     },
     {
       "description": {
@@ -133,6 +160,7 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "725313469",
       "intent": [
         "apology"
@@ -150,13 +178,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "ゴリラ",
         "関西弁",
         "すみません",
         "謝罪",
         "ゆるい"
-      ]
+      ],
+      "text_ja": "すんまへん"
     },
     {
       "description": {
@@ -166,6 +198,7 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "725313470",
       "name": {
         "ja": "とぼけた顔で立つゴリラのしらんけど"
@@ -180,13 +213,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "ゴリラ",
         "関西弁",
         "知らんけど",
         "とぼける",
         "無責任"
-      ]
+      ],
+      "text_ja": "しらんけど"
     },
     {
       "description": {
@@ -240,6 +277,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ゴリラ",
         "どや顔",
@@ -273,6 +313,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "dialect"
+      ],
       "tags": [
         "ゴリラ",
         "関西弁",
@@ -289,6 +333,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "725313474",
       "intent": [
         "ok",
@@ -307,13 +352,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "ゴリラ",
         "関西弁",
         "いいよ",
         "了解",
         "承諾"
-      ]
+      ],
+      "text_ja": "ええで"
     },
     {
       "description": {
@@ -322,9 +371,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "725313475",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "お金のマークを作る紫ゴリラの高いで?"
@@ -339,13 +392,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "ゴリラ",
         "関西弁",
         "お金",
         "高い",
         "商売"
-      ]
+      ],
+      "text_ja": "高いで?"
     },
     {
       "description": {
@@ -355,7 +412,11 @@
         "fear",
         "sadness"
       ],
+      "has_text": true,
       "id": "725313476",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "腕を抱えて震える青ゴリラのさぶっ"
       },
@@ -369,13 +430,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "ゴリラ",
         "関西弁",
         "寒い",
         "震える",
         "冬"
-      ]
+      ],
+      "text_ja": "さぶっ"
     },
     {
       "description": {
@@ -385,6 +450,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "725313477",
       "name": {
         "ja": "片手を差し出して褒める赤紫ゴリラのすごいやん"
@@ -399,13 +465,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "ゴリラ",
         "関西弁",
         "すごい",
         "褒める",
         "笑顔"
-      ]
+      ],
+      "text_ja": "すごいやん"
     },
     {
       "description": {
@@ -415,7 +485,11 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "725313478",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートに囲まれて喜ぶ茶色ゴリラのめっちゃすき"
       },
@@ -429,13 +503,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "ゴリラ",
         "関西弁",
         "好き",
         "ハート",
         "愛情"
-      ]
+      ],
+      "text_ja": "めっちゃすき"
     },
     {
       "description": {
@@ -445,6 +523,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "725313479",
       "intent": [
         "agree"
@@ -462,13 +541,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "ゴリラ",
         "関西弁",
         "最高",
         "笑顔",
         "絶賛"
-      ]
+      ],
+      "text_ja": "最高やん"
     },
     {
       "description": {
@@ -477,6 +560,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "725313480",
       "intent": [
         "ok",
@@ -495,13 +579,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "ゴリラ",
         "関西弁",
         "OK",
         "了解",
         "笑顔"
-      ]
+      ],
+      "text_ja": "おっけーやで"
     },
     {
       "description": {
@@ -510,6 +598,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "725313481",
       "intent": [
         "ok",
@@ -528,13 +617,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "pop"
+      ],
       "tags": [
         "ゴリラ",
         "関西弁",
         "了解",
         "敬礼",
         "キラキラ"
-      ]
+      ],
+      "text_ja": "りょーかいやで"
     },
     {
       "description": {
@@ -544,9 +638,13 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "725313482",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "バナナを枕にして寝るゴリラのおはよーさん"
@@ -561,13 +659,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "ゴリラ",
         "関西弁",
         "おはよう",
         "バナナ",
         "朝"
-      ]
+      ],
+      "text_ja": "おはよーさん"
     },
     {
       "description": {
@@ -577,6 +679,7 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "725313483",
       "intent": [
         "comfort",
@@ -595,13 +698,19 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite",
+        "dialect"
+      ],
       "tags": [
         "ゴリラ",
         "関西弁",
         "お疲れ様",
         "労い",
         "リラックス"
-      ]
+      ],
+      "text_ja": "おつかれさん"
     },
     {
       "description": {
@@ -611,6 +720,7 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "725313484",
       "intent": [
         "greeting",
@@ -629,13 +739,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "dialect"
+      ],
       "tags": [
         "ゴリラ",
         "関西弁",
         "よろしく",
         "お願い",
         "お辞儀"
-      ]
+      ],
+      "text_ja": "よろしゅう たのんます"
     },
     {
       "description": {
@@ -645,9 +760,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "725313485",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "花に囲まれるピンクゴリラのありがとさん"
@@ -662,13 +781,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "dialect"
+      ],
       "tags": [
         "ゴリラ",
         "関西弁",
         "ありがとう",
         "感謝",
         "花"
-      ]
+      ],
+      "text_ja": "ありがとさん"
     },
     {
       "description": {
@@ -678,6 +802,7 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "725313486",
       "intent": [
         "thanks"
@@ -695,13 +820,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "ゴリラ",
         "関西弁",
         "おおきに",
         "ありがとう",
         "感謝"
-      ]
+      ],
+      "text_ja": "おおきにー"
     },
     {
       "description": {
@@ -710,6 +839,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "725313487",
       "intent": [
         "agree"
@@ -727,13 +857,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "ゴリラ",
         "関西弁",
         "そやな",
         "同意",
         "相槌"
-      ]
+      ],
+      "text_ja": "そやな"
     },
     {
       "description": {
@@ -743,6 +877,7 @@
         "surprise",
         "anger"
       ],
+      "has_text": true,
       "id": "725313488",
       "name": {
         "ja": "ビシッとツッコむゴリラのなんでやねん"
@@ -757,13 +892,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "dialect"
+      ],
       "tags": [
         "ゴリラ",
         "関西弁",
         "なんでやねん",
         "ツッコミ",
         "お笑い"
-      ]
+      ],
+      "text_ja": "なんでやねん"
     },
     {
       "description": {
@@ -773,6 +913,7 @@
         "confusion",
         "surprise"
       ],
+      "has_text": true,
       "id": "725313489",
       "intent": [
         "question"
@@ -790,13 +931,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "ゴリラ",
         "関西弁",
         "ほんまに",
         "疑問",
         "質問"
-      ]
+      ],
+      "text_ja": "ほんまに?"
     },
     {
       "description": {
@@ -806,6 +951,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "725313490",
       "intent": [
         "agree"
@@ -823,13 +969,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "ゴリラ",
         "関西弁",
         "ほんまそれ",
         "共感",
         "同意"
-      ]
+      ],
+      "text_ja": "ほんまそれ"
     },
     {
       "description": {
@@ -839,6 +989,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "725313491",
       "intent": [
         "encourage"
@@ -856,13 +1007,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "ゴリラ",
         "関西弁",
         "やったるで",
         "やる気",
         "気合"
-      ]
+      ],
+      "text_ja": "やったるで"
     },
     {
       "description": {
@@ -872,6 +1027,7 @@
         "disgust",
         "calm"
       ],
+      "has_text": true,
       "id": "725313492",
       "intent": [
         "no",
@@ -890,13 +1046,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "ゴリラ",
         "関西弁",
         "あかん",
         "ダメ出し",
         "呆れ"
-      ]
+      ],
+      "text_ja": "あかんやろ"
     },
     {
       "description": {
@@ -906,6 +1066,7 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "725313493",
       "intent": [
         "agree"
@@ -923,13 +1084,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "ゴリラ",
         "関西弁",
         "素敵",
         "拍手",
         "褒める"
-      ]
+      ],
+      "text_ja": "すてきやん"
     },
     {
       "description": {
@@ -939,6 +1104,7 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "725313494",
       "intent": [
         "question"
@@ -956,13 +1122,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "ゴリラ",
         "関西弁",
         "そうなん",
         "質問",
         "相槌"
-      ]
+      ],
+      "text_ja": "そーなん?"
     },
     {
       "description": {
@@ -972,6 +1142,7 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "725313495",
       "name": {
         "ja": "真顔でアップになるゴリラのうそやん"
@@ -986,13 +1157,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "dialect"
+      ],
       "tags": [
         "ゴリラ",
         "関西弁",
         "嘘やん",
         "驚き",
         "真顔"
-      ]
+      ],
+      "text_ja": "うそやん"
     },
     {
       "description": {
@@ -1002,6 +1178,7 @@
         "joy",
         "disgust"
       ],
+      "has_text": true,
       "id": "725313496",
       "name": {
         "ja": "肩を揺らして笑う大きなゴリラのあほちゃう"
@@ -1016,13 +1193,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "dialect"
+      ],
       "tags": [
         "ゴリラ",
         "関西弁",
         "あほちゃう",
         "ツッコミ",
         "笑い"
-      ]
+      ],
+      "text_ja": "あほちゃう"
     },
     {
       "description": {
@@ -1032,6 +1214,7 @@
         "surprise",
         "joy"
       ],
+      "has_text": true,
       "id": "725313497",
       "name": {
         "ja": "壁の陰から覗いて褒めるゴリラのはや"
@@ -1052,7 +1235,8 @@
         "素早い",
         "壁",
         "リアクション"
-      ]
+      ],
+      "text_ja": "はや"
     },
     {
       "description": {
@@ -1062,6 +1246,7 @@
         "disgust",
         "calm"
       ],
+      "has_text": true,
       "id": "725313498",
       "name": {
         "ja": "壁の陰から睨むゴリラのおそ"
@@ -1082,7 +1267,8 @@
         "遅い",
         "待機",
         "ジト目"
-      ]
+      ],
+      "text_ja": "おそ"
     },
     {
       "description": {
@@ -1092,6 +1278,7 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "725313499",
       "intent": [
         "question",
@@ -1110,13 +1297,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "ゴリラ",
         "関西弁",
         "大丈夫",
         "心配",
         "質問"
-      ]
+      ],
+      "text_ja": "大丈夫なん?"
     },
     {
       "description": {
@@ -1126,6 +1317,7 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "725313500",
       "intent": [
         "comfort",
@@ -1144,13 +1336,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "ゴリラ",
         "関西弁",
         "大丈夫",
         "安心",
         "優しい"
-      ]
+      ],
+      "text_ja": "大丈夫やで"
     },
     {
       "description": {
@@ -1160,9 +1356,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "725313501",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "花と星を浮かべて手を振るゴリラのほなまた"
@@ -1177,13 +1377,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "ゴリラ",
         "関西弁",
         "ほなまた",
         "バイバイ",
         "別れ"
-      ]
+      ],
+      "text_ja": "ほなまた"
     },
     {
       "description": {
@@ -1193,9 +1397,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "725313502",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "寝転んだまま出発を告げるゴリラの今出たで"
@@ -1210,13 +1418,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "ゴリラ",
         "関西弁",
         "今出た",
         "遅刻",
         "ギャグ"
-      ]
+      ],
+      "text_ja": "今出たで"
     },
     {
       "description": {
@@ -1226,6 +1438,7 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "725313503",
       "intent": [
         "answer"
@@ -1243,13 +1456,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "ゴリラ",
         "関西弁",
         "わからない",
         "お手上げ",
         "返事"
-      ]
+      ],
+      "text_ja": "わからへん"
     },
     {
       "description": {
@@ -1259,6 +1476,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "725313504",
       "intent": [
         "agree",
@@ -1277,13 +1495,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "ゴリラ",
         "関西弁",
         "いいんじゃない",
         "賛成",
         "堂々"
-      ]
+      ],
+      "text_ja": "ええんちゃう"
     }
   ],
   "license": "CC0-1.0",

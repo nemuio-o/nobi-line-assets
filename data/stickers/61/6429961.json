@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "partner",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、お願い・同意・質問などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +19,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "146208198",
       "name": {
         "ja": "ペン手書きのモノクロ文字「休みの日」"
@@ -22,13 +34,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "手書き",
         "ペン",
         "休みの日",
         "誘い",
         "モノクロ"
-      ]
+      ],
+      "text_ja": "休みの日"
     },
     {
       "description": {
@@ -37,6 +54,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "146208199",
       "intent": [
         "request"
@@ -54,13 +72,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "手書き",
         "ペン",
         "あそびに行こ",
         "誘い",
         "モノクロ"
-      ]
+      ],
+      "text_ja": "あそびに行こ"
     },
     {
       "description": {
@@ -70,6 +93,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "146208200",
       "intent": [
         "request"
@@ -87,13 +111,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "手書き",
         "ペン",
         "ドライブ",
         "誘い",
         "モノクロ"
-      ]
+      ],
+      "text_ja": "ドライブいこ"
     },
     {
       "description": {
@@ -106,6 +135,9 @@
       "id": "146208201",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ペン手書きのモノクロ文字「デートしよ」"
@@ -120,6 +152,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "手書き",
         "ペン",
@@ -136,7 +172,11 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "146208202",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ペン手書きのモノクロ文字「ふたりで」"
       },
@@ -150,13 +190,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "手書き",
         "ペン",
         "ふたりで",
         "デート",
         "モノクロ"
-      ]
+      ],
+      "text_ja": "ふたりで"
     },
     {
       "description": {
@@ -165,6 +210,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "146208203",
       "intent": [
         "request"
@@ -182,13 +228,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "手書き",
         "ペン",
         "映画",
         "誘い",
         "デート"
-      ]
+      ],
+      "text_ja": "映画みにいこ"
     },
     {
       "description": {
@@ -197,6 +248,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "146208204",
       "intent": [
         "request"
@@ -214,13 +266,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "手書き",
         "ペン",
         "飲み会",
         "誘い",
         "モノクロ"
-      ]
+      ],
+      "text_ja": "のみにいこ"
     },
     {
       "description": {
@@ -229,9 +286,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "146208205",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ペン手書きのモノクロ文字「ごはんたべに行こ」"
@@ -246,13 +307,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "手書き",
         "ペン",
         "ごはん",
         "食事",
         "誘い"
-      ]
+      ],
+      "text_ja": "ごはんたべに行こ"
     },
     {
       "description": {
@@ -262,6 +328,7 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "146208206",
       "name": {
         "ja": "ペン手書きのモノクロ文字「一緒に」"
@@ -276,13 +343,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "手書き",
         "ペン",
         "一緒に",
         "誘い",
         "モノクロ"
-      ]
+      ],
+      "text_ja": "一緒に"
     },
     {
       "description": {
@@ -291,6 +363,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "146208207",
       "intent": [
         "request"
@@ -308,13 +381,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "手書き",
         "ペン",
         "買い物",
         "誘い",
         "モノクロ"
-      ]
+      ],
+      "text_ja": "かいもの行こ"
     },
     {
       "description": {
@@ -324,6 +402,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "146208208",
       "intent": [
         "request"
@@ -341,13 +420,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "手書き",
         "ペン",
         "カラオケ",
         "誘い",
         "モノクロ"
-      ]
+      ],
+      "text_ja": "カラオケいこ"
     },
     {
       "description": {
@@ -357,9 +441,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "146208209",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ペン手書きのモノクロ文字「海とかプールいこ」"
@@ -374,13 +462,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "手書き",
         "ペン",
         "海",
         "プール",
         "夏"
-      ]
+      ],
+      "text_ja": "海とかプールいこ"
     },
     {
       "description": {
@@ -403,6 +496,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "手書き",
         "ペン",
@@ -418,6 +515,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "146208211",
       "intent": [
         "request"
@@ -435,13 +533,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "手書き",
         "ペン",
         "どこか行こ",
         "お出かけ",
         "誘い"
-      ]
+      ],
+      "text_ja": "どこか行こ"
     },
     {
       "description": {
@@ -451,6 +554,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "146208212",
       "intent": [
         "request"
@@ -468,13 +572,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "手書き",
         "ペン",
         "旅行",
         "誘い",
         "モノクロ"
-      ]
+      ],
+      "text_ja": "旅行いこ"
     },
     {
       "description": {
@@ -483,9 +592,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "146208213",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ペン手書きのモノクロ文字「べんきょうしよ」"
@@ -500,13 +613,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "手書き",
         "ペン",
         "勉強",
         "誘い",
         "学生"
-      ]
+      ],
+      "text_ja": "べんきょうしよ"
     },
     {
       "description": {
@@ -516,6 +634,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "146208214",
       "intent": [
         "request"
@@ -533,13 +652,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "手書き",
         "ペン",
         "遊園地",
         "デート",
         "誘い"
-      ]
+      ],
+      "text_ja": "ゆうえんちいこ"
     },
     {
       "description": {
@@ -549,6 +673,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "146208215",
       "intent": [
         "request"
@@ -566,13 +691,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "手書き",
         "ペン",
         "楽しいこと",
         "誘い",
         "モノクロ"
-      ]
+      ],
+      "text_ja": "たのしーことしよ"
     },
     {
       "description": {
@@ -600,6 +730,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "手書き",
         "ペン",
@@ -616,6 +750,7 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "146208217",
       "intent": [
         "question",
@@ -634,13 +769,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "手書き",
         "ペン",
         "うちくる",
         "誘い",
         "自宅"
-      ]
+      ],
+      "text_ja": "うちくる？"
     },
     {
       "description": {
@@ -650,6 +790,7 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "146208218",
       "name": {
         "ja": "ペン手書きのモノクロ文字「バレンタインデー」"
@@ -664,13 +805,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "手書き",
         "ペン",
         "バレンタインデー",
         "イベント",
         "恋愛"
-      ]
+      ],
+      "text_ja": "バレンタインデー"
     },
     {
       "description": {
@@ -694,6 +840,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "手書き",
         "ペン",
@@ -709,6 +859,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "146208220",
       "intent": [
         "celebrate"
@@ -726,13 +877,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "手書き",
         "ペン",
         "誕生日",
         "記念日",
         "モノクロ"
-      ]
+      ],
+      "text_ja": "誕生日"
     },
     {
       "description": {
@@ -741,9 +897,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "146208221",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ペン手書きのモノクロ文字「クリスマス」"
@@ -758,13 +919,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "手書き",
         "ペン",
         "クリスマス",
         "冬",
         "イベント"
-      ]
+      ],
+      "text_ja": "クリスマス"
     },
     {
       "description": {
@@ -773,6 +939,7 @@
       "emotion": [
         "love"
       ],
+      "has_text": true,
       "id": "146208222",
       "name": {
         "ja": "ペン手書きのモノクロ文字「あなたのことが」"
@@ -787,13 +954,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "手書き",
         "ペン",
         "告白",
         "恋愛",
         "あなたのことが"
-      ]
+      ],
+      "text_ja": "あなたのことが"
     },
     {
       "description": {
@@ -816,6 +988,11 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "手書き",
         "ペン",
@@ -831,6 +1008,7 @@
       "emotion": [
         "love"
       ],
+      "has_text": true,
       "id": "146208224",
       "name": {
         "ja": "ペン手書きのモノクロ文字「ずっと前から好きでした」"
@@ -845,13 +1023,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "手書き",
         "ペン",
         "ずっと前から好きでした",
         "告白",
         "恋愛"
-      ]
+      ],
+      "text_ja": "ずっと前から好きでした"
     },
     {
       "description": {
@@ -875,6 +1058,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "手書き",
         "ペン",
@@ -891,6 +1078,7 @@
         "love",
         "excitement"
       ],
+      "has_text": true,
       "id": "146208226",
       "name": {
         "ja": "ペン手書きのモノクロ文字「好きだ!!」"
@@ -905,13 +1093,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "手書き",
         "ペン",
         "好きだ",
         "告白",
         "情熱"
-      ]
+      ],
+      "text_ja": "好きだ!!"
     },
     {
       "description": {
@@ -921,7 +1114,11 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "146208227",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ペン手書きのモノクロ文字「大好きだよ」"
       },
@@ -935,13 +1132,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "手書き",
         "ペン",
         "大好きだよ",
         "カップル",
         "愛情"
-      ]
+      ],
+      "text_ja": "大好きだよ"
     },
     {
       "description": {
@@ -950,7 +1152,11 @@
       "emotion": [
         "love"
       ],
+      "has_text": true,
       "id": "146208228",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ペン手書きのモノクロ文字「あいしてるよ」"
       },
@@ -964,13 +1170,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "手書き",
         "ペン",
         "あいしてるよ",
         "愛情",
         "カップル"
-      ]
+      ],
+      "text_ja": "あいしてるよ"
     },
     {
       "description": {
@@ -980,6 +1191,7 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "146208229",
       "name": {
         "ja": "ペン手書きのモノクロ文字「世界で一番大好きです」"
@@ -994,13 +1206,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "手書き",
         "ペン",
         "世界で一番大好きです",
         "告白",
         "愛情"
-      ]
+      ],
+      "text_ja": "世界で一番大好きです"
     },
     {
       "description": {
@@ -1010,6 +1227,7 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "146208230",
       "name": {
         "ja": "ペン手書きのモノクロ文字「ぼくと」"
@@ -1024,13 +1242,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "手書き",
         "ペン",
         "ぼくと",
         "告白",
         "組み合わせ"
-      ]
+      ],
+      "text_ja": "ぼくと"
     },
     {
       "description": {
@@ -1040,6 +1263,7 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "146208231",
       "name": {
         "ja": "ペン手書きのモノクロ文字「わたしと」"
@@ -1054,13 +1278,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "手書き",
         "ペン",
         "わたしと",
         "告白",
         "組み合わせ"
-      ]
+      ],
+      "text_ja": "わたしと"
     },
     {
       "description": {
@@ -1070,6 +1299,7 @@
         "love",
         "fear"
       ],
+      "has_text": true,
       "id": "146208232",
       "intent": [
         "request",
@@ -1088,13 +1318,19 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "手書き",
         "ペン",
         "付き合ってくれませんか",
         "告白",
         "恋愛"
-      ]
+      ],
+      "text_ja": "付き合ってくれませんか？"
     },
     {
       "description": {
@@ -1103,6 +1339,7 @@
       "emotion": [
         "love"
       ],
+      "has_text": true,
       "id": "146208233",
       "intent": [
         "request"
@@ -1120,13 +1357,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "手書き",
         "ペン",
         "付き合って下さい",
         "告白",
         "恋愛"
-      ]
+      ],
+      "text_ja": "付き合って下さい"
     },
     {
       "description": {
@@ -1136,9 +1378,13 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "146208234",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ペン手書きのモノクロ文字「かわいい」"
@@ -1153,13 +1399,19 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "手書き",
         "ペン",
         "かわいい",
         "褒める",
         "モノクロ"
-      ]
+      ],
+      "text_ja": "かわいい"
     },
     {
       "description": {
@@ -1169,6 +1421,7 @@
         "love",
         "sadness"
       ],
+      "has_text": true,
       "id": "146208235",
       "intent": [
         "request"
@@ -1186,13 +1439,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "手書き",
         "ペン",
         "逢いたい",
         "恋愛",
         "モノクロ"
-      ]
+      ],
+      "text_ja": "逢いたい"
     },
     {
       "description": {
@@ -1202,6 +1460,7 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "146208236",
       "intent": [
         "agree",
@@ -1220,13 +1479,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "手書き",
         "ペン",
         "ぼくも",
         "返事",
         "共感"
-      ]
+      ],
+      "text_ja": "ぼくも"
     },
     {
       "description": {
@@ -1236,6 +1500,7 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "146208237",
       "intent": [
         "agree",
@@ -1254,13 +1519,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "手書き",
         "ペン",
         "わたしも",
         "返事",
         "共感"
-      ]
+      ],
+      "text_ja": "わたしも"
     }
   ],
   "license": "CC0-1.0",

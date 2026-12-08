@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "partner"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、同意・あいさつ・お願いなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +19,15 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "232008198",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "焼肉LOVEのハートを添えて「どう思う？」と聞く白うさぎ"
@@ -25,13 +42,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "minimal"
+      ],
       "tags": [
         "焼肉",
         "うさぎ",
         "どう思う",
         "質問",
         "ハート"
-      ]
+      ],
+      "text_ja": "焼肉 LOVE"
     },
     {
       "description": {
@@ -44,6 +66,11 @@
       "id": "232008199",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "焼肉LOVEのハートとともに「お金ないよ」と覗く白うさぎ"
@@ -58,6 +85,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "焼肉",
         "うさぎ",
@@ -73,7 +103,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "232008200",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "焼肉LOVEのハートを抱えて「笑」と微笑む白うさぎ"
       },
@@ -87,13 +123,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "焼肉",
         "うさぎ",
         "笑い",
         "笑顔",
         "ハート"
-      ]
+      ],
+      "text_ja": "笑"
     },
     {
       "description": {
@@ -104,6 +144,11 @@
         "joy"
       ],
       "id": "232008201",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "沼に浸かりながら「沼だよ」と語る焼肉LOVEの白うさぎ"
       },
@@ -134,6 +179,11 @@
         "love"
       ],
       "id": "232008202",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "拳を合わせて「友情」を確かめる焼肉LOVEの2羽の白うさぎ"
       },
@@ -162,7 +212,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "232008203",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "「・・・。」と無言で微笑む焼肉LOVEの白うさぎ"
       },
@@ -182,7 +238,8 @@
         "無言",
         "微笑み",
         "ハート"
-      ]
+      ],
+      "text_ja": "焼肉 LOVE"
     },
     {
       "description": {
@@ -193,6 +250,11 @@
         "love"
       ],
       "id": "232008204",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "頬を染めて「かっこいい」と褒める焼肉LOVEの白うさぎ"
       },
@@ -206,6 +268,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "焼肉",
         "うさぎ",
@@ -223,6 +288,11 @@
         "joy"
       ],
       "id": "232008205",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "頬に手を当てて「かわいい」と愛でる焼肉LOVEの白うさぎ"
       },
@@ -236,6 +306,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "minimal"
+      ],
       "tags": [
         "焼肉",
         "うさぎ",
@@ -252,6 +326,11 @@
         "sadness"
       ],
       "id": "232008206",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "ティッシュを持って「泣いた」と涙を流す焼肉LOVEの白うさぎ"
       },
@@ -285,6 +364,11 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "「おはよう」と爽やかに挨拶する焼肉LOVEの白うさぎ"
       },
@@ -298,6 +382,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "焼肉",
         "うさぎ",
@@ -317,6 +404,11 @@
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "リュックを背負って「いってきます」と出かける焼肉LOVEのうさぎ"
@@ -352,6 +444,11 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "窓から顔を出して「いってらっしゃい」と見送る焼肉LOVEのうさぎ"
       },
@@ -386,6 +483,11 @@
         "agree",
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "キラキラしながら「最高」と親指を立てる焼肉LOVEのうさぎ"
       },
@@ -399,6 +501,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal",
+        "pop"
+      ],
       "tags": [
         "焼肉",
         "うさぎ",
@@ -418,6 +524,11 @@
       "id": "232008214",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "膝を抱えて座り「なるほど」とひらめく焼肉LOVEのうさぎ"
@@ -452,6 +563,11 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "笑顔で「いいね」と賛同する焼肉LOVEの白うさぎ"
       },
@@ -465,6 +581,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "焼肉",
         "うさぎ",
@@ -485,6 +604,11 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "ハートを差し出して「それな」と共感する焼肉LOVEのうさぎ"
       },
@@ -498,6 +622,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "焼肉",
         "うさぎ",
@@ -514,6 +641,11 @@
         "joy"
       ],
       "id": "232008220",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "ハートを持ち上げて「嬉しい」と喜ぶ焼肉LOVEのうさぎ"
       },
@@ -527,6 +659,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "焼肉",
         "うさぎ",
@@ -543,6 +678,11 @@
         "sadness"
       ],
       "id": "232008222",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "涙を浮かべて「悲しいよ」と訴える焼肉LOVEのうさぎ"
       },
@@ -572,6 +712,11 @@
         "surprise"
       ],
       "id": "232008224",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "衝撃を受けて「マジか」と固まる焼肉LOVEのうさぎ"
       },
@@ -585,6 +730,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "焼肉",
         "うさぎ",
@@ -602,6 +750,11 @@
         "surprise"
       ],
       "id": "232008226",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "冷や汗をかいて激しく焦る焼肉LOVEの白うさぎ"
       },
@@ -636,6 +789,11 @@
         "refuse",
         "no"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "冷や汗を浮かべて「嫌です」と断る焼肉LOVEのうさぎ"
       },
@@ -649,6 +807,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "焼肉",
         "うさぎ",
@@ -666,6 +827,11 @@
         "surprise"
       ],
       "id": "232008230",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "暗い縦線の中で「やばい」と凍りつく焼肉LOVEのうさぎ"
       },
@@ -695,7 +861,13 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "232008232",
+      "motif": [
+        "animal",
+        "food",
+        "text_only"
+      ],
       "name": {
         "ja": "大きな文字で「大好き」と愛を伝える焼肉LOVEのうさぎ"
       },
@@ -709,13 +881,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "焼肉",
         "うさぎ",
         "大好き",
         "愛情",
         "ハート"
-      ]
+      ],
+      "text_ja": "焼肉 LOVE"
     },
     {
       "description": {
@@ -728,6 +904,11 @@
       "id": "232008234",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "体育座りで「待ってるよ」と待つ焼肉LOVEのうさぎ"
@@ -762,6 +943,11 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "ハートに抱きついて「お願いします」と頼む焼肉LOVEのうさぎ"
       },
@@ -775,6 +961,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "焼肉",
         "うさぎ",
@@ -795,6 +984,11 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "ハートに寄り添って「心配だなぁ」と気遣う焼肉LOVEのうさぎ"
       },
@@ -808,6 +1002,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "焼肉",
         "うさぎ",
@@ -825,6 +1022,11 @@
         "joy"
       ],
       "id": "232008240",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "音符を浮かべて「楽しみ」とワクワクする焼肉LOVEのうさぎ"
       },
@@ -838,6 +1040,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "焼肉",
         "うさぎ",
@@ -859,6 +1064,11 @@
         "agree",
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "優しく見守って「わかる」と共感する焼肉LOVEのうさぎ"
       },
@@ -872,6 +1082,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "焼肉",
         "うさぎ",
@@ -892,6 +1105,11 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "ハートの後ろから「全部ほしい」と欲張る焼肉LOVEのうさぎ"
       },
@@ -905,6 +1123,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "焼肉",
         "うさぎ",
@@ -924,6 +1145,11 @@
       "id": "232008246",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "スマホを見ながら「調べるよ」と応じる焼肉LOVEのうさぎ"
@@ -955,6 +1181,11 @@
         "joy"
       ],
       "id": "232008248",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "看板や書類を抱えて「お知らせ」を伝える焼肉LOVEのうさぎ"
       },
@@ -968,6 +1199,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "焼肉",
         "うさぎ",
@@ -987,6 +1221,11 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "座ってこちらを見つめ「どうする？」と相談する焼肉LOVEのうさぎ"
       },
@@ -1000,6 +1239,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "焼肉",
         "うさぎ",
@@ -1019,6 +1261,11 @@
       "id": "232008252",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "黄色いポンポンを振り「ファイト」と応援する焼肉LOVEのうさぎ"
@@ -1053,6 +1300,11 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "まっすぐ立って「頑張ります」と宣言する焼肉LOVEのうさぎ"
       },
@@ -1066,6 +1318,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "焼肉",
         "うさぎ",
@@ -1085,6 +1340,11 @@
       "id": "232008257",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "スプーンとフォークを持って「食べたい」と願う焼肉LOVEのうさぎ"
@@ -1119,6 +1379,11 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "タンバリンやボールを持って「遊ぼうよ」と誘う焼肉LOVEのうさぎ"
       },
@@ -1132,6 +1397,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "焼肉",
         "うさぎ",
@@ -1148,10 +1416,16 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "232008261",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "大きな「OK」とともに笑顔を見せる焼肉LOVEのうさぎ"
@@ -1166,13 +1440,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "焼肉",
         "うさぎ",
         "OK",
         "了解",
         "ハート"
-      ]
+      ],
+      "text_ja": "焼肉 LOVE"
     },
     {
       "description": {
@@ -1187,6 +1465,11 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "正座して「お疲れ様です」と労う焼肉LOVEの白うさぎ"
       },
@@ -1200,6 +1483,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "焼肉",
         "うさぎ",
@@ -1221,6 +1508,11 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "星と三日月の下で「おやすみ」と眠る焼肉LOVEのうさぎ"
       },
@@ -1234,6 +1526,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "焼肉",
         "うさぎ",
@@ -1253,6 +1548,11 @@
       "id": "232008267",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "壁からひょっこり「またね」と挨拶する焼肉LOVEのうさぎ"

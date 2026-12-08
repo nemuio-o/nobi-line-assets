@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、お願い・返答・別れ・おやすみなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -7,6 +18,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "231392078",
       "intent": [
         "answer",
@@ -31,7 +43,8 @@
         "行きます",
         "歩行者用信号",
         "出発"
-      ]
+      ],
+      "text_ja": "行きます。"
     },
     {
       "description": {
@@ -44,6 +57,9 @@
       "id": "231392079",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "赤が消えて青だけの行くしかない。の信号機"
@@ -74,6 +90,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "231392080",
       "intent": [
         "request"
@@ -97,7 +114,8 @@
         "行こう",
         "お誘い",
         "歩行者用信号"
-      ]
+      ],
+      "text_ja": "行こう。"
     },
     {
       "description": {
@@ -106,6 +124,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "231392081",
       "intent": [
         "request"
@@ -129,7 +148,8 @@
         "待って",
         "停止",
         "歩行者用信号"
-      ]
+      ],
+      "text_ja": "待って。"
     },
     {
       "description": {
@@ -140,6 +160,9 @@
         "love"
       ],
       "id": "231392082",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "青が消えて赤だけのずっと待つよ。の信号機"
       },
@@ -237,6 +260,7 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "231392085",
       "intent": [
         "question",
@@ -261,7 +285,8 @@
         "え？待って",
         "驚き",
         "歩行者用信号"
-      ]
+      ],
+      "text_ja": "え？待って。"
     },
     {
       "description": {
@@ -374,6 +399,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "青背景に黄色ピクトのOKです。の信号機"
       },
@@ -433,6 +461,7 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "231392091",
       "intent": [
         "answer"
@@ -456,7 +485,8 @@
         "多分行く",
         "曖昧",
         "半透明"
-      ]
+      ],
+      "text_ja": "多分行く。"
     },
     {
       "description": {
@@ -465,7 +495,11 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "231392092",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "青い人型がシャッ。と素早く駆け抜ける信号機"
       },
@@ -485,7 +519,8 @@
         "シャッ",
         "素早い",
         "ダッシュ"
-      ]
+      ],
+      "text_ja": "シャッ。"
     },
     {
       "description": {
@@ -498,6 +533,9 @@
       "id": "231392093",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "赤い人型が枠の端に隠れるちょっと待って。の信号機"
@@ -528,9 +566,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "231392094",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "青い人型が枠から飛び出すでかけます。の信号機"
@@ -551,7 +593,8 @@
         "でかけます",
         "外出",
         "出発"
-      ]
+      ],
+      "text_ja": "でかけます。"
     },
     {
       "description": {
@@ -564,6 +607,9 @@
       "id": "231392095",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "赤と青の人型が外へ歩く一緒にかえろ。の信号機"
@@ -593,9 +639,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "231392096",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "上下どちらも空っぽの居ません。の信号機"
@@ -616,7 +667,8 @@
         "不在",
         "空っぽ",
         "ネタ"
-      ]
+      ],
+      "text_ja": "居ません。"
     },
     {
       "description": {
@@ -626,6 +678,7 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "231392097",
       "intent": [
         "refuse",
@@ -650,7 +703,8 @@
         "多分行かない",
         "曖昧",
         "半透明"
-      ]
+      ],
+      "text_ja": "多分行かない。"
     },
     {
       "description": {
@@ -693,7 +747,12 @@
         "confusion",
         "disgust"
       ],
+      "has_text": true,
       "id": "231392099",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "赤と青が逆向きに傾く方向性の違い。の信号機"
       },
@@ -707,13 +766,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "信号機",
         "方向性の違い",
         "すれ違い",
         "ネタ",
         "歩行者用信号"
-      ]
+      ],
+      "text_ja": "方向性の違い。"
     },
     {
       "description": {
@@ -724,6 +787,9 @@
         "fear"
       ],
       "id": "231392100",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "赤い人型が下の枠へ落ちる大変だよ。の信号機"
       },
@@ -757,6 +823,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "赤と青が枠を飛び出す一緒にでかけよ。の信号機"
       },
@@ -785,7 +854,11 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "231392102",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "青い人型が駆け足する走る。の信号機"
       },
@@ -805,7 +878,8 @@
         "走る",
         "急ぐ",
         "歩行者用信号"
-      ]
+      ],
+      "text_ja": "走る。"
     },
     {
       "description": {
@@ -814,7 +888,11 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "231392103",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "残像を残して全力で走る。の青信号"
       },
@@ -834,7 +912,8 @@
         "全力で走る",
         "ダッシュ",
         "急ぐ"
-      ]
+      ],
+      "text_ja": "全力で走る。"
     },
     {
       "description": {
@@ -843,9 +922,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "231392104",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "スカート姿の人型が待つ待って。の信号機"
@@ -866,7 +949,8 @@
         "待って",
         "スカート",
         "歩行者用信号"
-      ]
+      ],
+      "text_ja": "待って。"
     },
     {
       "description": {
@@ -879,6 +963,9 @@
       "id": "231392105",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "青と赤が上の枠に並ぶ一緒に居るよ。の信号機"
@@ -947,6 +1034,9 @@
         "question",
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "上下どちらも青信号の一緒に行く？の信号機"
       },
@@ -981,6 +1071,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "青いビックリマークが灯るわかったよ。の信号機"
       },
@@ -1010,6 +1103,7 @@
         "fear",
         "surprise"
       ],
+      "has_text": true,
       "id": "231392109",
       "name": {
         "ja": "赤い！！！が光るピンチ。の信号機"
@@ -1030,7 +1124,8 @@
         "ピンチ",
         "緊急",
         "ビックリマーク"
-      ]
+      ],
+      "text_ja": "！！！"
     },
     {
       "description": {
@@ -1043,6 +1138,9 @@
       "id": "231392110",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "二人の青い人型が先導するフォローミー。の信号機"
@@ -1073,6 +1171,9 @@
         "excitement"
       ],
       "id": "231392111",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "赤も青も歩いている立ち止まらないよ。の信号機"
       },
@@ -1101,7 +1202,11 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "231392112",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "怒りマーク付きの赤信号で怒。を表す信号機"
       },
@@ -1121,7 +1226,8 @@
         "怒",
         "怒りマーク",
         "不機嫌"
-      ]
+      ],
+      "text_ja": "怒。"
     },
     {
       "description": {
@@ -1131,9 +1237,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "231392113",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "青い人型二人が踊るパーリナイ。の信号機"
@@ -1154,7 +1264,8 @@
         "パーリナイ",
         "ダンス",
         "パーティー"
-      ]
+      ],
+      "text_ja": "パーリナイ。"
     },
     {
       "description": {
@@ -1166,6 +1277,9 @@
       "id": "231392114",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "青い人型が枠を去るかえります。の信号機"
@@ -1201,6 +1315,9 @@
         "answer",
         "greeting"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "青い人型が赤い人型の元へ来たよ。の信号機"
       },
@@ -1230,9 +1347,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "231392116",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "カバンを持って枠から走る定時で退社。の信号機"
@@ -1247,13 +1369,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "信号機",
         "定時で退社",
         "ビジネス",
         "退勤",
         "走る"
-      ]
+      ],
+      "text_ja": "定時で退社。"
     },
     {
       "description": {
@@ -1263,7 +1389,12 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "231392117",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "カバンを持って歩く今日も出勤。の信号機"
       },
@@ -1277,13 +1408,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "信号機",
         "今日も出勤",
         "通勤",
         "ビジネス",
         "カバン"
-      ]
+      ],
+      "text_ja": "今日も出勤。"
     }
   ],
   "license": "CC0-1.0",

@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・同意・了解・OKなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,10 +18,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "593029782",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "OKですと丸を作るひよこ"
@@ -26,12 +40,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ひよこ",
         "了解",
         "OK",
         "敬語"
-      ]
+      ],
+      "text_ja": "OKです"
     },
     {
       "description": {
@@ -46,6 +64,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "了解ですと敬礼するひよこ"
       },
@@ -59,6 +80,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ひよこ",
         "了解",
@@ -73,10 +97,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "593029784",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ウインクで了解しましたと言うひよこ"
@@ -91,12 +119,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ひよこ",
         "了解",
         "ウインク",
         "敬語"
-      ]
+      ],
+      "text_ja": "了解しました！"
     },
     {
       "description": {
@@ -111,6 +143,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "承知しましたと敬礼するひよこ"
       },
@@ -124,6 +159,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ひよこ",
         "承知",
@@ -144,6 +182,9 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "キラキラの中で親指を立てるひよこ"
       },
@@ -157,6 +198,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ひよこ",
         "いいね",
@@ -175,6 +219,9 @@
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ウインクしてグッドサインを出すひよこ"
@@ -205,6 +252,9 @@
         "excitement"
       ],
       "id": "593029788",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "赤い集中線の中で喜ぶひよこ"
       },
@@ -218,6 +268,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ひよこ",
         "喜び",
@@ -233,6 +286,10 @@
         "sadness"
       ],
       "id": "593029789",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "雨の中で涙ぐむひよこ"
       },
@@ -261,9 +318,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "593029790",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "花飾りとともにありがとうございますと伝えるひよこ"
@@ -278,12 +340,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ひよこ",
         "ありがとう",
         "感謝",
         "敬語"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -296,6 +362,9 @@
       "id": "593029791",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "感涙してありがとうございますと喜ぶひよこ"
@@ -310,6 +379,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "ひよこ",
         "ありがとう",
@@ -325,10 +398,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "593029792",
       "intent": [
         "request",
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "よろしくお願いしますとお辞儀するひよこ"
@@ -343,12 +420,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ひよこ",
         "お願い",
         "お辞儀",
         "敬語"
-      ]
+      ],
+      "text_ja": "よろしくお願いいたします"
     },
     {
       "description": {
@@ -360,6 +441,9 @@
       "id": "593029793",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "真剣な顔でよろしくお願いしますと頼むひよこ"
@@ -374,6 +458,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ひよこ",
         "お願い",
@@ -389,10 +476,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "593029794",
       "intent": [
         "greeting",
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ペコリと頭を下げるひよこ"
@@ -407,12 +498,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ひよこ",
         "お辞儀",
         "ペコリ",
         "挨拶"
-      ]
+      ],
+      "text_ja": "ペコリ"
     },
     {
       "description": {
@@ -422,9 +517,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "593029795",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "電球を光らせていいですねと賛同するひよこ"
@@ -439,12 +539,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ひよこ",
         "賛成",
         "ひらめき",
         "敬語"
-      ]
+      ],
+      "text_ja": "いいですね！"
     },
     {
       "description": {
@@ -457,6 +562,9 @@
       "id": "593029796",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "キラキラ目を輝かせてステキですと褒めるひよこ"
@@ -471,6 +579,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "ひよこ",
         "素敵",
@@ -490,6 +602,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "キラキラ笑顔で助かりますと感謝するひよこ"
       },
@@ -503,6 +618,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "ひよこ",
         "助かる",
@@ -521,6 +640,9 @@
       "id": "593029798",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "汗を飛ばして深く謝るひよこ"
@@ -555,6 +677,11 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "湯のみを添えておつかれさまですと労うひよこ"
       },
@@ -568,6 +695,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ひよこ",
         "お疲れ様",
@@ -583,6 +713,9 @@
         "sadness"
       ],
       "id": "593029800",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "涙の池を作って号泣するひよこ"
       },
@@ -615,6 +748,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ではのちほどと手を振るひよこ"
       },
@@ -628,6 +764,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ひよこ",
         "また後で",
@@ -644,6 +783,10 @@
         "joy"
       ],
       "id": "593029802",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ピンクのハートに囲まれて微笑むひよこ"
       },
@@ -657,6 +800,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ひよこ",
         "ハート",
@@ -671,7 +817,11 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "593029803",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ギザギザ吹き出しで強く驚くひよこ"
       },
@@ -690,7 +840,8 @@
         "驚き",
         "びっくり",
         "衝撃"
-      ]
+      ],
+      "text_ja": "!!!!"
     },
     {
       "description": {
@@ -700,6 +851,9 @@
         "anger"
       ],
       "id": "593029804",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "赤い集中線の中で怒るひよこ"
       },
@@ -731,6 +885,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "電話を持ってのちほど連絡しますと伝えるひよこ"
       },
@@ -744,6 +901,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ひよこ",
         "電話",
@@ -763,6 +923,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ピンクのポンポンで応援するひよこ"
       },
@@ -776,6 +939,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ひよこ",
         "応援",
@@ -795,6 +961,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "お風呂に浸かってゆっくり休んでくださいと労うひよこ"
       },
@@ -808,6 +977,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ひよこ",
         "お風呂",
@@ -823,9 +995,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "593029808",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "温かい飲み物を持ってお大事になさってくださいと気遣うひよこ"
@@ -840,12 +1017,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ひよこ",
         "お大事に",
         "気遣い",
         "敬語"
-      ]
+      ],
+      "text_ja": "お大事になさってください"
     },
     {
       "description": {
@@ -855,9 +1036,13 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "593029809",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "メールマーク付きで返信不要ですと伝えるひよこ"
@@ -872,12 +1057,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ひよこ",
         "返信不要",
         "気遣い",
         "敬語"
-      ]
+      ],
+      "text_ja": "返信不要です"
     },
     {
       "description": {
@@ -889,6 +1078,9 @@
       "id": "593029810",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "書類を差し出してご確認お願いしますと頼むひよこ"
@@ -903,6 +1095,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ひよこ",
         "確認",
@@ -922,6 +1117,10 @@
         "ok",
         "answer"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ノートパソコンの前で確認しますと答えるひよこ"
       },
@@ -935,6 +1134,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ひよこ",
         "パソコン",
@@ -951,6 +1153,10 @@
         "joy"
       ],
       "id": "593029812",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "音符を浮かべてたのしみですと弾むひよこ"
       },
@@ -964,6 +1170,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ひよこ",
         "楽しみ",
@@ -980,6 +1190,9 @@
         "excitement"
       ],
       "id": "593029813",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "後光を背に日の出のように現れるひよこ"
       },
@@ -1012,6 +1225,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "パンかごから顔を出しておはようございますと挨拶するひよこ"
       },
@@ -1025,6 +1242,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ひよこ",
         "おはよう",
@@ -1044,6 +1265,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おうちの中からこんにちはと挨拶するひよこ"
       },
@@ -1057,6 +1281,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ひよこ",
         "こんにちは",
@@ -1076,6 +1303,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "雲の上で星を持ってこんばんはと挨拶するひよこ"
       },
@@ -1089,6 +1320,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ひよこ",
         "こんばんは",
@@ -1109,6 +1343,10 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ナイトキャップをかぶっておやすみなさいと挨拶するひよこ"
       },
@@ -1122,6 +1360,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ひよこ",
         "おやすみ",
@@ -1138,6 +1379,9 @@
         "tired"
       ],
       "id": "593029818",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "青い背景でうずまきを浮かべて困惑するひよこ"
       },
@@ -1170,6 +1414,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "紙吹雪とともにおめでとうございますと祝うひよこ"
       },
@@ -1183,6 +1431,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ひよこ",
         "おめでとう",
@@ -1198,9 +1449,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "593029820",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "くす玉が割れて祝と喜ぶひよこ"
@@ -1220,7 +1476,8 @@
         "お祝い",
         "くす玉",
         "祝福"
-      ]
+      ],
+      "text_ja": "祝"
     },
     {
       "description": {
@@ -1235,6 +1492,10 @@
         "greeting",
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "鏡餅風になりあけましておめでとうございますと挨拶するひよこ"
       },
@@ -1248,6 +1509,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ひよこ",
         "お正月",

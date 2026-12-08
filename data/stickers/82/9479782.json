@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・了解・OK・質問などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,10 +18,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "245637966",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "転がりながら松原了解にゃ！！！と叫ぶ白猫"
@@ -26,13 +40,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "retro"
+      ],
       "tags": [
         "白猫",
         "猫",
         "了解",
         "劇画",
         "シュール"
-      ]
+      ],
+      "text_ja": "松原 了解にゃ！！！"
     },
     {
       "description": {
@@ -42,10 +61,14 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "245637967",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "茶色い毛玉に埋もれてお疲れさまにゃんの白猫"
@@ -60,13 +83,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "白猫",
         "猫",
         "お疲れさま",
         "劇画",
         "労い"
-      ]
+      ],
+      "text_ja": "松原"
     },
     {
       "description": {
@@ -76,9 +103,13 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "245637968",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "逆立ちのように頭をつけて松原感謝だにゃ！の白猫"
@@ -93,13 +124,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro"
+      ],
       "tags": [
         "白猫",
         "猫",
         "感謝",
         "お辞儀",
         "劇画"
-      ]
+      ],
+      "text_ja": "松原 感謝だにゃ！"
     },
     {
       "description": {
@@ -109,9 +145,13 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "245637969",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "前転するように頭を下げ松原激しく反省の白猫"
@@ -126,13 +166,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "白猫",
         "猫",
         "反省",
         "謝罪",
         "劇画"
-      ]
+      ],
+      "text_ja": "松原 激しく反省"
     },
     {
       "description": {
@@ -142,7 +186,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "245637970",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "床を叩きながらニャハハハ！と大笑いする白猫"
       },
@@ -156,13 +204,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "白猫",
         "猫",
         "大笑い",
         "爆笑",
         "劇画"
-      ]
+      ],
+      "text_ja": "ニャハハハ！ニャハハハ！"
     },
     {
       "description": {
@@ -171,7 +223,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "245637971",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "頭にコブを作り涙を流してにゃん…と泣く白猫"
       },
@@ -191,7 +247,8 @@
         "泣く",
         "涙",
         "タンコブ"
-      ]
+      ],
+      "text_ja": "にゃん…"
     },
     {
       "description": {
@@ -204,6 +261,10 @@
       "id": "245637972",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "四角い箱に首を突っ込み何でも話しなさいの白猫"
@@ -218,6 +279,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "retro"
+      ],
       "tags": [
         "白猫",
         "猫",
@@ -239,6 +304,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "黄色いハンガーに引っかかり松原に任せなさいの白猫"
       },
@@ -252,6 +320,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "白猫",
         "猫",
@@ -272,6 +343,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "大口を開けてさよなら！と叫んで去る白猫"
       },
@@ -285,6 +359,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "白猫",
         "猫",
@@ -301,10 +378,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "245637975",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "前足を揃えてよろしくお願いしまんにゃの白猫"
@@ -319,13 +400,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白猫",
         "猫",
         "よろしくお願いします",
         "挨拶",
         "お辞儀"
-      ]
+      ],
+      "text_ja": "よろしくお願いしまんにゃ"
     },
     {
       "description": {
@@ -335,9 +420,13 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "245637976",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "大きな鼻ちょうちんを膨らませ松原寝るにゃんの白猫"
@@ -358,7 +447,8 @@
         "寝る",
         "鼻ちょうちん",
         "おやすみ"
-      ]
+      ],
+      "text_ja": "松原 寝るにゃん"
     },
     {
       "description": {
@@ -368,10 +458,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "245637977",
       "intent": [
         "greeting",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "二本足でぴょんと跳ねて松原起きたでの白猫"
@@ -392,7 +487,8 @@
         "起きた",
         "朝",
         "ジャンプ"
-      ]
+      ],
+      "text_ja": "松原 起きたで"
     },
     {
       "description": {
@@ -402,6 +498,9 @@
         "anger"
       ],
       "id": "245637978",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "腰を反らせて威嚇しにゃめとんかお前の白猫"
       },
@@ -415,6 +514,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "白猫",
         "猫",
@@ -431,7 +533,11 @@
         "anger",
         "surprise"
       ],
+      "has_text": true,
       "id": "245637979",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ネズミに噛みつかれ松原怒るよ？と睨む白猫"
       },
@@ -445,13 +551,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "白猫",
         "猫",
         "怒るよ",
         "ネズミ",
         "劇画"
-      ]
+      ],
+      "text_ja": "松原 怒るよ？"
     },
     {
       "description": {
@@ -462,6 +572,10 @@
         "fear"
       ],
       "id": "245637980",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ポンデリング風の花飾りを首に巻きや、やんのか？"
       },
@@ -475,6 +589,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "白猫",
         "猫",
@@ -492,6 +609,10 @@
         "sadness"
       ],
       "id": "245637981",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "涙目で拳を構えて松原のにゃんこパンチ！の白猫"
       },
@@ -505,6 +626,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "白猫",
         "猫",
@@ -521,9 +645,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "245637982",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "赤い受話器を耳に当てて話しちゅ？と聞く白猫"
@@ -544,7 +672,8 @@
         "電話",
         "話中",
         "質問"
-      ]
+      ],
+      "text_ja": "話しちゅ？"
     },
     {
       "description": {
@@ -554,7 +683,11 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "245637983",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "受話器を握ったまま涙を流しつながらにゃい…の白猫"
       },
@@ -574,7 +707,8 @@
         "電話",
         "つながらない",
         "泣く"
-      ]
+      ],
+      "text_ja": "つながらにゃい…"
     },
     {
       "description": {
@@ -584,7 +718,11 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "245637984",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "サバ缶に寄りかかり松原やってらんにゃいの白猫"
       },
@@ -604,7 +742,8 @@
         "やってられない",
         "サバ缶",
         "脱力"
-      ]
+      ],
+      "text_ja": "サバ缶"
     },
     {
       "description": {
@@ -614,7 +753,11 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "245637985",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "寝転がって足を上げ松原やる気スイッチOFFの白猫"
       },
@@ -634,7 +777,8 @@
         "やる気スイッチOFF",
         "無気力",
         "ゴロゴロ"
-      ]
+      ],
+      "text_ja": "松原 やる気スイッチOFF"
     },
     {
       "description": {
@@ -645,6 +789,9 @@
         "tired"
       ],
       "id": "245637986",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "大の字で寝転びうえ〜い・うぇ〜いの白猫"
       },
@@ -658,6 +805,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "白猫",
         "猫",
@@ -673,7 +823,11 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "245637987",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "のけぞって白目をむきまじにゃーん！！と驚く白猫"
       },
@@ -693,7 +847,8 @@
         "まじ",
         "驚き",
         "のけぞる"
-      ]
+      ],
+      "text_ja": "まじにゃーん！！"
     },
     {
       "description": {
@@ -703,7 +858,11 @@
         "surprise",
         "sadness"
       ],
+      "has_text": true,
       "id": "245637988",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "宙に飛び上がりにゃんてこったと叫ぶ白猫"
       },
@@ -723,7 +882,8 @@
         "なんてこった",
         "驚き",
         "ショック"
-      ]
+      ],
+      "text_ja": "にゃんてこった"
     },
     {
       "description": {
@@ -736,6 +896,9 @@
       "id": "245637989",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "逆立ちで激しく震え松原何でもやります！の白猫"
@@ -750,6 +913,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "白猫",
         "猫",
@@ -766,6 +932,9 @@
         "calm"
       ],
       "id": "245637990",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "隙間から顔を出して・・・と無言で見つめる白猫"
       },
@@ -779,6 +948,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "白猫",
         "猫",
@@ -794,7 +966,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "245637991",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "壁の陰からちらっと顔を覗かせる白猫"
       },
@@ -814,7 +990,8 @@
         "ちらっ",
         "覗く",
         "様子見"
-      ]
+      ],
+      "text_ja": "ちらっ"
     },
     {
       "description": {
@@ -823,7 +1000,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "245637992",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "黄色い額縁の窓に張り付いてじーっと見つめる白猫"
       },
@@ -843,7 +1024,8 @@
         "じー",
         "窓",
         "見つめる"
-      ]
+      ],
+      "text_ja": "じー"
     },
     {
       "description": {
@@ -854,6 +1036,9 @@
         "anger"
       ],
       "id": "245637993",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "部屋の隅の壁をガリガリ引っ掻いて落ち込む白猫"
       },
@@ -882,9 +1067,13 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "245637994",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "逆立ちポーズで首を傾げん？と聞く白猫"
@@ -899,13 +1088,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "白猫",
         "猫",
         "ん？",
         "疑問",
         "逆立ち"
-      ]
+      ],
+      "text_ja": "ん？"
     },
     {
       "description": {
@@ -915,9 +1108,13 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "245637995",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "座り込んであ？ととぼけて聞き返す白猫"
@@ -932,13 +1129,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "白猫",
         "猫",
         "あ？",
         "聞き返し",
         "劇画"
-      ]
+      ],
+      "text_ja": "あ？"
     },
     {
       "description": {
@@ -948,9 +1149,13 @@
         "fear",
         "sadness"
       ],
+      "has_text": true,
       "id": "245637996",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "水平に伸び切っていやあああと叫ぶ白猫"
@@ -971,7 +1176,8 @@
         "いやだ",
         "絶叫",
         "拒否"
-      ]
+      ],
+      "text_ja": "いやああああ"
     },
     {
       "description": {
@@ -981,7 +1187,11 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "245637997",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぺたんと倒れて白目をむき、ちーんとなる白猫"
       },
@@ -1001,7 +1211,8 @@
         "ちーん",
         "撃沈",
         "疲れ"
-      ]
+      ],
+      "text_ja": "ちーん"
     },
     {
       "description": {
@@ -1013,6 +1224,9 @@
         "sadness"
       ],
       "id": "245637998",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "頭を抱えて大口を開けあかぁぁあん！と叫ぶ白猫"
       },
@@ -1026,6 +1240,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "白猫",
         "猫",
@@ -1043,6 +1260,9 @@
         "love"
       ],
       "id": "245637999",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "トイレットペーパーを抱き松原いいなぁって思うの"
       },
@@ -1056,6 +1276,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "白猫",
         "猫",
@@ -1075,6 +1298,9 @@
       "id": "245638000",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "丸まって後ろを向き松原見てくれるまで待ってるから"
@@ -1106,6 +1332,9 @@
         "joy"
       ],
       "id": "245638001",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "スプーンとフォークを握り食べたい！食べたい！の白猫"
       },
@@ -1135,9 +1364,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "245638002",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "雄叫びを上げてベストを尽くせ！と鼓舞する白猫"
@@ -1158,7 +1391,8 @@
         "ベストを尽くせ",
         "応援",
         "気合"
-      ]
+      ],
+      "text_ja": "ベストを尽くせ！"
     },
     {
       "description": {
@@ -1169,6 +1403,9 @@
         "sadness"
       ],
       "id": "245638003",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "顔を隠して丸くなり凄く恥ずかしいのの白猫"
       },
@@ -1182,6 +1419,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "白猫",
         "猫",
@@ -1198,9 +1438,13 @@
         "fear",
         "calm"
       ],
+      "has_text": true,
       "id": "245638004",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "四つん這いで汗をかきヤバい話はスルーだの白猫"
@@ -1221,7 +1465,8 @@
         "スルー",
         "回避",
         "冷や汗"
-      ]
+      ],
+      "text_ja": "松原はヤバい話はスルーだ"
     },
     {
       "description": {
@@ -1231,10 +1476,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "245638005",
       "intent": [
         "celebrate",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "頭に鏡餅を乗せてあけおめだにゃんの白猫"
@@ -1255,7 +1505,8 @@
         "あけおめ",
         "鏡餅",
         "お正月"
-      ]
+      ],
+      "text_ja": "あけおめだにゃん"
     }
   ],
   "license": "CC0-1.0",

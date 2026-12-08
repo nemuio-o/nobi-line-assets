@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、返答・お祝い・質問などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,10 +19,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "257471854",
       "intent": [
         "question",
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "受話器で誘う魚釣りに行きませんか?"
@@ -32,7 +48,8 @@
         "魚釣り",
         "誘い",
         "電話"
-      ]
+      ],
+      "text_ja": "魚釣りに行きませんか?"
     },
     {
       "description": {
@@ -42,10 +59,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "257471855",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "敬礼して行きます!"
@@ -66,7 +87,8 @@
         "参加",
         "敬礼",
         "了解"
-      ]
+      ],
+      "text_ja": "行きます!"
     },
     {
       "description": {
@@ -75,10 +97,14 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "257471856",
       "intent": [
         "refuse",
         "apology"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "涙を浮かべて行かれません…"
@@ -99,7 +125,8 @@
         "断る",
         "悔しい",
         "涙"
-      ]
+      ],
+      "text_ja": "行かれません…"
     },
     {
       "description": {
@@ -109,9 +136,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "257471857",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "釣り竿を持って釣り行ってきます"
@@ -132,7 +163,8 @@
         "行ってきます",
         "釣り竿",
         "出発"
-      ]
+      ],
+      "text_ja": "釣り行ってきます"
     },
     {
       "description": {
@@ -142,9 +174,13 @@
         "calm",
         "excitement"
       ],
+      "has_text": true,
       "id": "257471858",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "手を挙げて釣れた?"
@@ -165,7 +201,8 @@
         "釣れた",
         "質問",
         "釣果"
-      ]
+      ],
+      "text_ja": "釣れた?"
     },
     {
       "description": {
@@ -175,9 +212,13 @@
         "fear",
         "confusion"
       ],
+      "has_text": true,
       "id": "257471859",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "汗をかいて今、来たばかりです"
@@ -198,7 +239,8 @@
         "言い訳",
         "汗",
         "到着"
-      ]
+      ],
+      "text_ja": "今、来たばかりです"
     },
     {
       "description": {
@@ -208,7 +250,11 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "257471860",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ため息をつく沈まないウキをずーっと見てました"
       },
@@ -228,7 +274,8 @@
         "ウキ",
         "釣れない",
         "ため息"
-      ]
+      ],
+      "text_ja": "沈まないウキをずーっと見てました"
     },
     {
       "description": {
@@ -238,9 +285,13 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "257471861",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "縦線を背負って釣れません"
@@ -261,7 +312,8 @@
         "釣れません",
         "ボウズ",
         "落ち込み"
-      ]
+      ],
+      "text_ja": "釣れません"
     },
     {
       "description": {
@@ -270,7 +322,11 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "257471862",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "マイクを持って諦めかけた…その時!"
       },
@@ -290,7 +346,8 @@
         "その時",
         "実況",
         "盛り上がり"
-      ]
+      ],
+      "text_ja": "諦めかけた…その時!"
     },
     {
       "description": {
@@ -300,7 +357,11 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "257471863",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "竿がしなるキターー!!"
       },
@@ -320,7 +381,8 @@
         "キター",
         "ヒット",
         "大物"
-      ]
+      ],
+      "text_ja": "キターー!!"
     },
     {
       "description": {
@@ -330,7 +392,12 @@
         "surprise",
         "sadness"
       ],
+      "has_text": true,
       "id": "257471864",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "糸が切れてバレた!"
       },
@@ -350,7 +417,8 @@
         "バレた",
         "失敗",
         "ショック"
-      ]
+      ],
+      "text_ja": "バレた!"
     },
     {
       "description": {
@@ -360,7 +428,11 @@
         "surprise",
         "sadness"
       ],
+      "has_text": true,
       "id": "257471865",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "呆然と固まる時が止まった…"
       },
@@ -380,7 +452,8 @@
         "時が止まった",
         "呆然",
         "ショック"
-      ]
+      ],
+      "text_ja": "時が止まった…"
     },
     {
       "description": {
@@ -390,6 +463,10 @@
         "calm"
       ],
       "id": "257471866",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "竿を構えて魚釣りには夢がある…"
       },
@@ -419,7 +496,12 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "257471867",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "ゴミ袋を抱える釣り人に悪い奴はいねぇだ"
       },
@@ -439,7 +521,8 @@
         "ゴミ拾い",
         "マナー",
         "釣り人"
-      ]
+      ],
+      "text_ja": "釣り人に悪い奴はいねぇだ"
     },
     {
       "description": {
@@ -449,6 +532,9 @@
         "calm"
       ],
       "id": "257471868",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "格言を語る永遠に幸せになりたかったら釣りを覚えなさい"
       },
@@ -482,6 +568,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "手を合わせる今日も海に感謝なのです"
       },
@@ -511,7 +600,12 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "257471870",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "頬に手を当てて魚釣り行きたい病"
       },
@@ -531,7 +625,8 @@
         "魚釣り行きたい病",
         "釣りに行きたい",
         "ため息"
-      ]
+      ],
+      "text_ja": "魚釣り行きたい病"
     },
     {
       "description": {
@@ -540,7 +635,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "257471871",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "釣りバカの薬を差し出すカピバラ"
       },
@@ -554,13 +653,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "カピバラ",
         "釣り",
         "釣りバカ",
         "薬",
         "ユーモア"
-      ]
+      ],
+      "text_ja": "さつ"
     },
     {
       "description": {
@@ -570,7 +673,11 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "257471872",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ため息をつく潮が悪い…"
       },
@@ -590,7 +697,8 @@
         "潮が悪い",
         "言い訳",
         "釣れない"
-      ]
+      ],
+      "text_ja": "潮が悪い…"
     },
     {
       "description": {
@@ -600,7 +708,11 @@
         "fear",
         "sadness"
       ],
+      "has_text": true,
       "id": "257471873",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "不気味な背景のボウズの呪いで苦しんでいる…"
       },
@@ -620,7 +732,8 @@
         "ボウズ",
         "呪い",
         "釣れない"
-      ]
+      ],
+      "text_ja": "呪われました"
     },
     {
       "description": {
@@ -630,9 +743,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "257471874",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ドヤ顔で釣れました"
@@ -653,7 +770,8 @@
         "釣れました",
         "ドヤ顔",
         "報告"
-      ]
+      ],
+      "text_ja": "釣れました"
     },
     {
       "description": {
@@ -663,7 +781,12 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "257471875",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "小魚を吊るすちっちゃいの釣れた"
       },
@@ -677,13 +800,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "カピバラ",
         "釣り",
         "小魚",
         "釣れた",
         "かわいい"
-      ]
+      ],
+      "text_ja": "ちっちゃいの釣れた"
     },
     {
       "description": {
@@ -693,7 +820,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "257471876",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "感激するたくさん釣れた!"
       },
@@ -713,7 +844,8 @@
         "たくさん釣れた",
         "大漁",
         "喜び"
-      ]
+      ],
+      "text_ja": "たくさん釣れた!"
     },
     {
       "description": {
@@ -724,6 +856,9 @@
         "joy"
       ],
       "id": "257471877",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "嬉し涙を流すまさかの…大物釣れた"
       },
@@ -737,6 +872,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "カピバラ",
         "釣り",
@@ -753,7 +891,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "257471878",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "3匹で喜ぶ釣れた釣れた"
       },
@@ -773,7 +915,8 @@
         "釣れた",
         "3匹",
         "歓喜"
-      ]
+      ],
+      "text_ja": "釣れた"
     },
     {
       "description": {
@@ -783,7 +926,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "257471879",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "にやりと笑う爆釣"
       },
@@ -803,7 +950,8 @@
         "爆釣",
         "にやり",
         "大漁"
-      ]
+      ],
+      "text_ja": "爆釣"
     },
     {
       "description": {
@@ -813,9 +961,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "257471880",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "3匹で飛び跳ねるやった〜!"
@@ -836,7 +988,8 @@
         "喜び",
         "3匹",
         "お祝い"
-      ]
+      ],
+      "text_ja": "やった〜!"
     },
     {
       "description": {
@@ -849,6 +1002,9 @@
       "id": "257471881",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "3匹で祝うおめでとう"
@@ -878,7 +1034,11 @@
       "emotion": [
         "fear"
       ],
+      "has_text": true,
       "id": "257471882",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "灯台にしがみつく強風"
       },
@@ -898,7 +1058,8 @@
         "強風",
         "天気",
         "灯台"
-      ]
+      ],
+      "text_ja": "強風"
     },
     {
       "description": {
@@ -908,7 +1069,12 @@
         "calm",
         "fear"
       ],
+      "has_text": true,
       "id": "257471883",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "傘を差しかける雨降るかも…"
       },
@@ -928,7 +1094,8 @@
         "天気",
         "傘",
         "釣り"
-      ]
+      ],
+      "text_ja": "雨降るかも…"
     },
     {
       "description": {
@@ -938,7 +1105,12 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "257471884",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "レインコートで耐える雨"
       },
@@ -958,7 +1130,8 @@
         "雨",
         "レインコート",
         "天気"
-      ]
+      ],
+      "text_ja": "雨"
     },
     {
       "description": {
@@ -967,7 +1140,11 @@
       "emotion": [
         "fear"
       ],
+      "has_text": true,
       "id": "257471885",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "荒波に怯える大しけ"
       },
@@ -987,7 +1164,8 @@
         "大しけ",
         "海",
         "荒波"
-      ]
+      ],
+      "text_ja": "大しけ"
     },
     {
       "description": {
@@ -997,7 +1175,11 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "257471886",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "プラカードを掲げる今日の釣果"
       },
@@ -1017,7 +1199,8 @@
         "今日の釣果",
         "釣果",
         "報告"
-      ]
+      ],
+      "text_ja": "今日の釣果"
     },
     {
       "description": {
@@ -1027,7 +1210,11 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "257471887",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "お手上げのアタリ無し…"
       },
@@ -1047,7 +1234,8 @@
         "アタリ無し",
         "釣れない",
         "ため息"
-      ]
+      ],
+      "text_ja": "アタリ無し…"
     },
     {
       "description": {
@@ -1056,9 +1244,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "257471888",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "敬礼して異常なしです"
@@ -1079,7 +1271,8 @@
         "異常なし",
         "敬礼",
         "報告"
-      ]
+      ],
+      "text_ja": "異常なしです"
     },
     {
       "description": {
@@ -1089,7 +1282,12 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "257471889",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "網を掲げるタモ出番ナシ"
       },
@@ -1109,7 +1307,8 @@
         "タモ",
         "釣れない",
         "道具"
-      ]
+      ],
+      "text_ja": "タモ出番ナシ"
     },
     {
       "description": {
@@ -1118,7 +1317,12 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "257471890",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "涙を浮かべる逃がした魚は大きい…"
       },
@@ -1138,7 +1342,8 @@
         "逃がした魚は大きい",
         "悔しい",
         "後悔"
-      ]
+      ],
+      "text_ja": "逃がした魚は大きい…"
     },
     {
       "description": {
@@ -1148,7 +1353,11 @@
         "tired",
         "confusion"
       ],
+      "has_text": true,
       "id": "257471891",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "大量の釣り具を抱えてがちゃがちゃ"
       },
@@ -1168,7 +1377,8 @@
         "釣り道具",
         "大荷物",
         "準備"
-      ]
+      ],
+      "text_ja": "がちゃがちゃ"
     },
     {
       "description": {
@@ -1178,9 +1388,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "257471892",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "大漁旗風背景で大きな鯛を釣る大漁"
@@ -1195,13 +1409,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "カピバラ",
         "釣り",
         "大漁",
         "鯛",
         "お祝い"
-      ]
+      ],
+      "text_ja": "大漁"
     },
     {
       "description": {
@@ -1214,6 +1432,9 @@
       "id": "257471893",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "エプロンとスプーンで美味しく頂きました"

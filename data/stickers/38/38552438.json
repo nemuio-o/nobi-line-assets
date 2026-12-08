@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、謝罪・返答・別れ・おやすみなどのやり取りに使えるフォーマルな敬語表現のスタンプセット（全40種）。"
+    },
+    "tone": "formal"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +20,9 @@
       "id": "946051073",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "おはようございます"
@@ -43,6 +56,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "お疲れさまです"
       },
@@ -56,6 +72,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "お疲れさまです",
         "労い",
@@ -74,6 +94,10 @@
       "id": "946051075",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ミーティング入ります"
@@ -107,6 +131,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "画面共有しますね"
       },
@@ -138,6 +166,9 @@
       "id": "946051077",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "音声聞こえますか？"
@@ -171,6 +202,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ミュートでした、すみません"
       },
@@ -184,6 +218,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ミュート",
         "すみません",
@@ -203,6 +240,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "カメラオフで失礼します"
       },
@@ -216,6 +256,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "カメラオフ",
         "オンライン会議",
@@ -234,6 +277,9 @@
       "id": "946051080",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "回線落ちました"
@@ -267,6 +313,10 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "少し遅れます"
       },
@@ -280,6 +330,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "遅れます",
         "遅刻",
@@ -299,6 +352,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "資料送ります"
       },
@@ -312,6 +368,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "資料",
         "送付",
@@ -330,6 +389,9 @@
       "id": "946051083",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "確認します"
@@ -363,6 +425,9 @@
       "intent": [
         "ok"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "確認しました"
       },
@@ -395,6 +460,9 @@
       "intent": [
         "ok"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "承知しました"
       },
@@ -408,6 +476,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "承知しました",
         "敬礼",
@@ -427,6 +498,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ありがとうございます"
       },
@@ -440,6 +514,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ありがとうございます",
         "感謝",
@@ -459,6 +537,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "よろしくお願いします"
       },
@@ -472,6 +553,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "よろしくお願いします",
         "お願い",
@@ -490,6 +574,10 @@
       "id": "946051088",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "チャットに書きます"
@@ -523,6 +611,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "後ほど返信します"
       },
@@ -536,6 +628,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "返信",
         "連絡",
@@ -554,6 +649,10 @@
       "id": "946051090",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "今日はここまで"
@@ -587,6 +686,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "お先に失礼します"
       },
@@ -600,6 +702,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お先に失礼します",
         "退勤",
@@ -618,6 +723,10 @@
       "id": "946051092",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "在宅勤務中です"
@@ -648,6 +757,10 @@
         "calm"
       ],
       "id": "946051093",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "集中してます"
       },
@@ -679,6 +792,9 @@
       "id": "946051094",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ちょっと離席します"
@@ -712,6 +828,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "戻りました"
       },
@@ -744,6 +863,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ランチ行ってきます"
       },
@@ -757,6 +880,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ランチ",
         "昼休み",
@@ -773,6 +899,9 @@
         "calm"
       ],
       "id": "946051097",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "休憩します"
       },
@@ -802,6 +931,10 @@
         "excitement"
       ],
       "id": "946051098",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "もう少しで終わります"
       },
@@ -831,6 +964,11 @@
         "tired"
       ],
       "id": "946051099",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "残業します"
       },
@@ -859,7 +997,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "946051100",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "明日に回します"
       },
@@ -879,7 +1021,8 @@
         "仕事",
         "切り替え",
         "白猫"
-      ]
+      ],
+      "text_ja": "明日"
     },
     {
       "description": {
@@ -891,6 +1034,10 @@
       "id": "946051101",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "助かります"
@@ -905,6 +1052,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "助かります",
         "感謝",
@@ -924,6 +1075,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "すみません、もう一度お願いします"
       },
@@ -937,6 +1091,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "すみません",
         "もう一度",
@@ -953,6 +1110,9 @@
         "confusion"
       ],
       "id": "946051103",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "声が遠いです"
       },
@@ -984,6 +1144,10 @@
       "id": "946051104",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "背景うるさくてすみません"
@@ -1017,6 +1181,11 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "子どもが乱入しました"
       },
@@ -1049,6 +1218,10 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "猫が乱入しました"
       },
@@ -1078,6 +1251,9 @@
         "fear"
       ],
       "id": "946051107",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ネット不安定です"
       },
@@ -1107,6 +1283,9 @@
         "calm"
       ],
       "id": "946051108",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "再接続します"
       },
@@ -1136,6 +1315,10 @@
         "tired"
       ],
       "id": "946051109",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "会議長い…"
       },
@@ -1149,6 +1332,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "会議",
         "長い",
@@ -1165,6 +1351,9 @@
         "tired"
       ],
       "id": "946051110",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "眠い…"
       },
@@ -1194,6 +1383,10 @@
         "tired"
       ],
       "id": "946051111",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "コーヒー飲みたい"
       },
@@ -1225,6 +1418,9 @@
       "id": "946051112",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "お疲れさまでした"

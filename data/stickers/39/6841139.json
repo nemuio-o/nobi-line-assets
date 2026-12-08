@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "friends"
+    ],
+    "dialect": "関西弁",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、応援・返答・質問などのやり取りに使える親しみやすい日常表現（関西弁）のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -71,6 +82,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "160297954",
       "intent": [
         "greeting"
@@ -92,7 +104,8 @@
         "イノシシ",
         "呼びかけ",
         "おーい"
-      ]
+      ],
+      "text_ja": "おーい!!"
     },
     {
       "description": {
@@ -105,6 +118,9 @@
       "id": "160297956",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ガンバフンバと両腕で力こぶを作るイノシシ"
@@ -263,6 +279,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "仕事とデスクでペンを持つイノシシ"
       },
@@ -291,6 +310,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "160297969",
       "intent": [
         "answer"
@@ -313,7 +333,8 @@
         "休み",
         "休日",
         "喜び"
-      ]
+      ],
+      "text_ja": "休み"
     },
     {
       "description": {
@@ -392,6 +413,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "乾杯とビールジョッキを掲げるイノシシ"
       },
@@ -437,6 +461,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "イノシシ",
         "あばよ",
@@ -469,6 +496,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "イノシシ",
         "ほんまそれ",
@@ -529,6 +559,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "dialect"
+      ],
       "tags": [
         "イノシシ",
         "知らんけど",
@@ -604,7 +638,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": false,
       "id": "160297993",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "音符に囲まれてご機嫌に踊るイノシシ"
       },
@@ -712,6 +750,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "イノシシ",
         "待って",
@@ -789,6 +830,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "テヘッとかわいく照れるイノシシ"
       },
@@ -818,6 +862,9 @@
         "calm"
       ],
       "id": "160298008",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "もぐもぐとおにぎりを食べるイノシシ"
       },
@@ -847,6 +894,9 @@
         "joy"
       ],
       "id": "160298009",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "Chuと投げキッスするイノシシ"
       },
@@ -889,6 +939,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "イノシシ",
         "ズコー",
@@ -907,6 +960,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "なんでやねんと赤い蝶ネクタイでツッコむイノシシ"
       },
@@ -920,6 +976,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "dialect"
+      ],
       "tags": [
         "イノシシ",
         "なんでやねん",
@@ -978,6 +1038,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "イノシシ",
         "サングラス",
@@ -1082,6 +1145,7 @@
       "emotion": [
         "anger"
       ],
+      "has_text": false,
       "id": "160298017",
       "name": {
         "ja": "怒りマークを2つ出して腕組みするイノシシ"
@@ -1124,6 +1188,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "イノシシ",
         "じー",
@@ -1172,6 +1239,9 @@
       "id": "160298020",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ドロンと忍者姿で煙に消えるイノシシ"

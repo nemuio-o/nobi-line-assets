@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、お願い・返答・了解・OKなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +21,9 @@
       "id": "945822025",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "スライダーでキーを下げる白文鳥"
@@ -44,6 +58,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "カラオケ画面を見上げて試す白文鳥"
       },
@@ -77,6 +95,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "リモコンを持って曲を入れる白文鳥"
       },
@@ -106,7 +127,12 @@
         "confusion",
         "sadness"
       ],
+      "has_text": true,
       "id": "945822028",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "音符を思い浮かべて低音に悩む白文鳥"
       },
@@ -126,7 +152,8 @@
         "音程",
         "低音",
         "歌"
-      ]
+      ],
+      "text_ja": "ここ、低すぎた"
     },
     {
       "description": {
@@ -137,6 +164,10 @@
         "fear"
       ],
       "id": "945822029",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "上昇する音符を前に構える白文鳥"
       },
@@ -150,6 +181,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "文鳥",
         "カラオケ",
@@ -169,6 +203,9 @@
       "id": "945822030",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "マイクを持って片翼を挙げる白文鳥"
@@ -202,6 +239,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "調整バーを指さしてキー上げを頼む白文鳥"
       },
@@ -234,6 +275,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "赤い蝶ネクタイで両翼を広げる白文鳥"
       },
@@ -264,6 +308,9 @@
         "fear"
       ],
       "id": "945822033",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "汗をかいてマイクを握る白文鳥"
       },
@@ -298,6 +345,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "少し悩みつつもキーを了承する白文鳥"
       },
@@ -330,6 +380,9 @@
       "id": "945822035",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "マイクを片手にリモコンを求める白文鳥"
@@ -364,6 +417,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "上向きの矢印と音符で張り切る白文鳥"
       },
@@ -377,6 +434,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "文鳥",
         "カラオケ",
@@ -395,6 +455,10 @@
       "id": "945822037",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "マイクを持って順番を待つ白文鳥"
@@ -429,6 +493,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "上下の矢印を見て出だしを確認する白文鳥"
       },
@@ -461,6 +528,10 @@
       "id": "945822039",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "音符を思い浮かべて再挑戦する白文鳥"
@@ -496,6 +567,9 @@
         "ok",
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "汗をかいて一息つき大丈夫と伝える白文鳥"
       },
@@ -526,6 +600,10 @@
         "excitement"
       ],
       "id": "945822041",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "虫眼鏡を手に歌いやすさを喜ぶ白文鳥"
       },
@@ -558,6 +636,9 @@
       "id": "945822042",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "採点波形モニターを見て喜ぶ白文鳥"
@@ -592,6 +673,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "リモコンを操作してキーを記憶する白文鳥"
       },
@@ -625,6 +709,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ヘッドホンで聴きながら音程を覚える白文鳥"
       },
@@ -638,6 +726,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "文鳥",
         "カラオケ",
@@ -656,6 +747,9 @@
       "id": "945822045",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "設定スライダーを思い浮かべて頼む白文鳥"
@@ -690,6 +784,9 @@
         "ok",
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "一息ついて低音パートを引き受ける白文鳥"
       },
@@ -723,6 +820,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "レベルメーターを掲げて高音を託す白文鳥"
       },
@@ -736,6 +836,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "文鳥",
         "カラオケ",
@@ -753,6 +856,9 @@
         "joy"
       ],
       "id": "945822048",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "波形の吹き出しを浮かべて納得する白文鳥"
       },
@@ -785,6 +891,9 @@
       "intent": [
         "ok"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "マイクを握って満面の笑みの白文鳥"
       },
@@ -816,6 +925,10 @@
       "id": "945822050",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "青い音符を浮かべて低めキーを選ぶ白文鳥"
@@ -850,6 +963,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "スライダーを上げて発声準備する白文鳥"
       },
@@ -863,6 +979,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "文鳥",
         "カラオケ",
@@ -882,6 +1001,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "マイクを持って出だしの音を頼む白文鳥"
       },
@@ -895,6 +1018,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "文鳥",
         "カラオケ",
@@ -914,6 +1040,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "チューナーを見て音程を合わせる白文鳥"
       },
@@ -927,6 +1056,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "文鳥",
         "カラオケ",
@@ -946,6 +1078,9 @@
       "id": "945822054",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ベスト姿でOKサインしてハモリに誘う白文鳥"
@@ -980,6 +1115,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "設定パネルを持って高音を任せる白文鳥"
       },
@@ -1012,6 +1150,9 @@
       "id": "945822056",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "蝶ネクタイ姿で親指を立てる白文鳥"
@@ -1046,6 +1187,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "赤いマフラーを巻いて歌う白文鳥"
       },
@@ -1079,6 +1223,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "両翼を広げてキー変更を確認する白文鳥"
       },
@@ -1111,6 +1258,9 @@
       "id": "945822059",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "青いタオルを首にかけてキーを相談する白文鳥"
@@ -1146,6 +1296,10 @@
         "answer",
         "ok"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "青いパーカーを着て熱唱する白文鳥"
       },
@@ -1159,6 +1313,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "文鳥",
         "カラオケ",
@@ -1179,6 +1336,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "目を閉じて両翼を合わせ伴奏を願う白文鳥"
       },
@@ -1192,6 +1352,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "文鳥",
         "カラオケ",
@@ -1212,6 +1375,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ベレー帽とマグカップで一息つく白文鳥"
       },
@@ -1225,6 +1391,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "文鳥",
         "カラオケ",
@@ -1244,6 +1413,9 @@
       "id": "945822063",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "両翼を広げて高音成功を大喜びする白文鳥"
@@ -1278,6 +1450,9 @@
       "intent": [
         "request",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ヘッドホンを首にかけて手を振る白文鳥"

@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "関西弁",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、質問・同意・了解・OKなどのやり取りに使えるユーモア・ノリの良い表現（関西弁）のスタンプセット（全40種）。"
+    },
+    "tone": "playful"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +19,9 @@
         "joy"
       ],
       "id": "258632974",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "舌を出しててへりんちょと照れる餃子キャラ"
       },
@@ -21,6 +35,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "餃子",
         "てへぺろ",
@@ -37,6 +54,7 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "258632975",
       "intent": [
         "question"
@@ -54,13 +72,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "餃子",
         "ぷ？",
         "疑問",
         "きょとん",
         "ゆるキャラ"
-      ]
+      ],
+      "text_ja": "ぷ？"
     },
     {
       "description": {
@@ -103,6 +125,7 @@
         "calm",
         "surprise"
       ],
+      "has_text": true,
       "id": "258632977",
       "name": {
         "ja": "口を縦に開けてぴょーとぼーっとする餃子キャラ"
@@ -117,13 +140,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "餃子",
         "ぴょー",
         "脱力",
         "シュール",
         "ゆるキャラ"
-      ]
+      ],
+      "text_ja": "ぴょー"
     },
     {
       "description": {
@@ -162,6 +189,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "258632979",
       "name": {
         "ja": "無言でじぃ…と見つめる餃子キャラ"
@@ -182,7 +210,8 @@
         "見つめる",
         "視線",
         "ゆるキャラ"
-      ]
+      ],
+      "text_ja": "じぃ…"
     },
     {
       "description": {
@@ -241,6 +270,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "餃子",
         "おぉん",
@@ -260,6 +292,9 @@
       "id": "258632982",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "星を浮かべていちりあるなと納得する餃子キャラ"
@@ -306,6 +341,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "餃子",
         "はてな",
@@ -325,6 +363,9 @@
       "id": "258632984",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ほんとは？と本音を聞き出す餃子キャラ"
@@ -359,6 +400,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートを飛ばしてもっかいってみ？と迫る餃子キャラ"
       },
@@ -372,6 +416,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "餃子",
         "もっかい言ってみ",
@@ -388,6 +435,7 @@
         "anger",
         "joy"
       ],
+      "has_text": true,
       "id": "258632986",
       "name": {
         "ja": "にっこり笑顔でおこやでと伝える餃子キャラ"
@@ -402,13 +450,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "dialect"
+      ],
       "tags": [
         "餃子",
         "おこ",
         "怒り",
         "関西弁",
         "シュール"
-      ]
+      ],
+      "text_ja": "おこやで"
     },
     {
       "description": {
@@ -418,10 +471,14 @@
         "calm",
         "anger"
       ],
+      "has_text": true,
       "id": "258632987",
       "intent": [
         "encourage",
         "question"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "星を飛ばしてやるきだせ？と煽る餃子キャラ"
@@ -436,13 +493,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "pop"
+      ],
       "tags": [
         "餃子",
         "やる気出せ",
         "励まし",
         "煽り",
         "ゆるキャラ"
-      ]
+      ],
+      "text_ja": "やるきだせ？"
     },
     {
       "description": {
@@ -453,6 +515,9 @@
         "sadness"
       ],
       "id": "258632988",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ぼんやりしてゆめかナと現実逃避する餃子キャラ"
       },
@@ -481,7 +546,11 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "258632989",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハート付きでピキッとイラつく餃子キャラ"
       },
@@ -495,13 +564,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "餃子",
         "ピキッ",
         "怒り",
         "イライラ",
         "シュール"
-      ]
+      ],
+      "text_ja": "ピキッ"
     },
     {
       "description": {
@@ -511,6 +584,7 @@
         "anger",
         "disgust"
       ],
+      "has_text": true,
       "id": "258632990",
       "name": {
         "ja": "イライラ波線と共に大きくあほと突っ込む餃子キャラ"
@@ -525,13 +599,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "dialect"
+      ],
       "tags": [
         "餃子",
         "あほ",
         "ツッコミ",
         "関西弁",
         "ゆるキャラ"
-      ]
+      ],
+      "text_ja": "あほ"
     },
     {
       "description": {
@@ -540,6 +619,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "258632991",
       "intent": [
         "agree",
@@ -558,13 +638,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "餃子",
         "うん",
         "相槌",
         "返事",
         "ゆるキャラ"
-      ]
+      ],
+      "text_ja": "うん"
     },
     {
       "description": {
@@ -574,7 +658,11 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "258632992",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "舌を出してこ♡と可愛く反応する餃子キャラ"
       },
@@ -588,13 +676,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "餃子",
         "ハート",
         "かわいい",
         "ゆるキャラ",
         "手描き"
-      ]
+      ],
+      "text_ja": "こ"
     },
     {
       "description": {
@@ -604,6 +697,7 @@
         "fear",
         "surprise"
       ],
+      "has_text": true,
       "id": "258632993",
       "name": {
         "ja": "赤い涙を流してぎゃーと絶叫する餃子キャラ"
@@ -624,7 +718,8 @@
         "絶叫",
         "パニック",
         "涙"
-      ]
+      ],
+      "text_ja": "ぎゃー"
     },
     {
       "description": {
@@ -652,6 +747,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "dialect"
+      ],
       "tags": [
         "餃子",
         "ええやん",
@@ -668,6 +767,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "258632995",
       "intent": [
         "ok",
@@ -692,7 +792,8 @@
         "許す",
         "ネタ",
         "ゆるキャラ"
-      ]
+      ],
+      "text_ja": "くるしゅうない"
     },
     {
       "description": {
@@ -746,6 +847,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "餃子",
         "調子乗んなよ",
@@ -761,9 +865,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "258632998",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "星を添えてにーはおと中華風に挨拶する餃子キャラ"
@@ -784,7 +892,8 @@
         "挨拶",
         "中華",
         "こんにちは"
-      ]
+      ],
+      "text_ja": "にーはお"
     },
     {
       "description": {
@@ -794,6 +903,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "258632999",
       "intent": [
         "ok",
@@ -818,7 +928,8 @@
         "OK",
         "了解",
         "ゆるキャラ"
-      ]
+      ],
+      "text_ja": "おけ"
     },
     {
       "description": {
@@ -899,6 +1010,9 @@
       "id": "258633002",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ハートを浮かべやれるだけやってみると意気込む餃子キャラ"
@@ -994,9 +1108,13 @@
         "calm",
         "sadness"
       ],
+      "has_text": true,
       "id": "258633005",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "じーんとしてそれもじんせいやと悟る餃子キャラ"
@@ -1011,13 +1129,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "餃子",
         "それも人生や",
         "慰め",
         "達観",
         "関西弁"
-      ]
+      ],
+      "text_ja": "じーん"
     },
     {
       "description": {
@@ -1031,6 +1153,9 @@
       "intent": [
         "comfort",
         "encourage"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "悪魔の角と尻尾でたべてわすれよと囁く餃子キャラ"
@@ -1061,6 +1186,7 @@
         "confusion",
         "excitement"
       ],
+      "has_text": true,
       "id": "258633007",
       "name": {
         "ja": "たべたいとやせたいが燃え上がる葛藤の餃子キャラ"
@@ -1081,7 +1207,8 @@
         "痩せたい",
         "ダイエット",
         "葛藤"
-      ]
+      ],
+      "text_ja": "たべたい"
     },
     {
       "description": {
@@ -1153,6 +1280,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "258633010",
       "name": {
         "ja": "波線の口でてれながらてんさいと言う餃子キャラ"
@@ -1173,7 +1301,8 @@
         "褒める",
         "自画自賛",
         "ゆるキャラ"
-      ]
+      ],
+      "text_ja": "てんさい"
     },
     {
       "description": {
@@ -1247,6 +1376,7 @@
         "surprise",
         "fear"
       ],
+      "has_text": true,
       "id": "258633013",
       "name": {
         "ja": "目線黒塗りで大量のああああに埋もれる餃子キャラ"
@@ -1267,7 +1397,8 @@
         "悶絶",
         "パニック",
         "ネタ"
-      ]
+      ],
+      "text_ja": "あああああああ"
     }
   ],
   "license": "CC0-1.0",

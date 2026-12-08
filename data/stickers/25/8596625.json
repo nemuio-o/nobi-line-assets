@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、同意・了解・OK・お願いなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +21,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "りょ！"
@@ -25,6 +38,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "オカメインコ",
         "りょ",
@@ -44,6 +60,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "OK"
@@ -74,10 +93,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "216939032",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "了解です"
@@ -92,13 +115,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "オカメインコ",
         "了解です",
         "敬礼",
         "丁寧",
         "返事"
-      ]
+      ],
+      "text_ja": "了解です"
     },
     {
       "description": {
@@ -111,6 +138,11 @@
       "id": "216939033",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "Thanks you"
@@ -145,6 +177,11 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "ありがとう"
       },
@@ -178,6 +215,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ありがとうございます"
       },
@@ -191,6 +231,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "オカメインコ",
         "ありがとうございます",
@@ -209,6 +252,9 @@
       "id": "216939036",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ごめんね"
@@ -243,6 +289,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "すみません…"
       },
@@ -275,6 +324,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ごめん…"
       },
@@ -288,6 +340,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "オカメインコ",
         "ごめん",
@@ -308,6 +363,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おねがい"
       },
@@ -321,6 +379,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "オカメインコ",
         "おねがい",
@@ -341,6 +402,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おねがいします"
       },
@@ -354,6 +418,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "オカメインコ",
         "おねがいします",
@@ -373,6 +440,9 @@
       "id": "216939041",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "がんばれ!"
@@ -407,6 +477,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ファイト"
       },
@@ -420,6 +493,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "オカメインコ",
         "ファイト",
@@ -439,6 +515,10 @@
       "id": "216939043",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "おつかれさま"
@@ -473,6 +553,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "お疲れ様です"
       },
@@ -486,6 +569,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "オカメインコ",
         "お疲れ様です",
@@ -505,6 +591,9 @@
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "Good"
@@ -535,9 +624,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "216939046",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "いいね"
@@ -558,7 +651,8 @@
         "吹き出し",
         "お座り",
         "賛成"
-      ]
+      ],
+      "text_ja": "いいね"
     },
     {
       "description": {
@@ -570,6 +664,10 @@
       "id": "216939047",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "おはよう"
@@ -604,6 +702,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "おやすみ"
       },
@@ -636,6 +738,9 @@
       "id": "216939049",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "祝"
@@ -670,6 +775,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "おめでとう"
       },
@@ -683,6 +792,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "オカメインコ",
         "おめでとう",
@@ -702,6 +814,9 @@
       "id": "216939051",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "!?"
@@ -735,6 +850,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "？"
       },
@@ -765,6 +883,9 @@
         "fear"
       ],
       "id": "216939053",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "!!ぴえー"
       },
@@ -798,6 +919,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "Bye Bye"
       },
@@ -828,6 +952,9 @@
         "tired"
       ],
       "id": "216939055",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "しょぼ〜ん"
       },
@@ -858,6 +985,10 @@
         "confusion"
       ],
       "id": "216939056",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "うっ…。"
       },
@@ -886,7 +1017,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "216939057",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "泣"
       },
@@ -906,7 +1041,8 @@
         "涙",
         "悲しい",
         "うるうる"
-      ]
+      ],
+      "text_ja": "泣"
     },
     {
       "description": {
@@ -920,6 +1056,9 @@
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "NG"
@@ -950,7 +1089,11 @@
         "excitement",
         "joy"
       ],
+      "has_text": false,
       "id": "216939059",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぷるぷる羽ばたき"
       },
@@ -964,6 +1107,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "オカメインコ",
         "羽ばたく",
@@ -981,6 +1127,9 @@
         "calm"
       ],
       "id": "216939060",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "じーっ"
       },
@@ -1010,6 +1159,9 @@
         "anger"
       ],
       "id": "216939061",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "静かな怒りの炎"
       },
@@ -1038,7 +1190,11 @@
       "emotion": [
         "anger"
       ],
+      "has_text": false,
       "id": "216939062",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぷんぷん怒り"
       },
@@ -1069,6 +1225,9 @@
         "excitement"
       ],
       "id": "216939063",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ドヤ"
       },
@@ -1082,6 +1241,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "オカメインコ",
         "ドヤ顔",
@@ -1098,6 +1260,9 @@
         "joy"
       ],
       "id": "216939064",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぷっ"
       },
@@ -1128,6 +1293,9 @@
         "excitement"
       ],
       "id": "216939065",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "オオー"
       },
@@ -1141,6 +1309,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "オカメインコ",
         "オオー",
@@ -1157,9 +1328,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "216939066",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ねえねえねえ"
@@ -1180,7 +1355,8 @@
         "呼びかけ",
         "かまって",
         "たくさん"
-      ]
+      ],
+      "text_ja": "ねえ"
     },
     {
       "description": {
@@ -1191,6 +1367,10 @@
         "joy"
       ],
       "id": "216939067",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "chu"
       },
@@ -1204,6 +1384,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "オカメインコ",
         "投げキッス",
@@ -1219,7 +1402,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "216939068",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "笑"
       },
@@ -1239,7 +1426,8 @@
         "笑顔",
         "にっこり",
         "ウケる"
-      ]
+      ],
+      "text_ja": "笑"
     },
     {
       "description": {
@@ -1252,6 +1440,9 @@
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ヨロシク"

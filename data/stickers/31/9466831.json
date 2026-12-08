@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、質問・同意・謝罪などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +19,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "245158638",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "朝日とフグ「おはよう」"
@@ -31,7 +46,8 @@
         "挨拶",
         "朝日",
         "海"
-      ]
+      ],
+      "text_ja": "おはよう"
     },
     {
       "description": {
@@ -71,9 +87,13 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "245158640",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ゴカイとフグ「ごかい」"
@@ -94,7 +114,8 @@
         "誤解",
         "釣り",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "ごかい"
     },
     {
       "description": {
@@ -138,6 +159,9 @@
         "sadness"
       ],
       "id": "245158642",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ぐったり倒れるフグ「だうんです」"
       },
@@ -183,6 +207,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "フグ",
         "なにやってんの",
@@ -227,9 +254,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "245158645",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "手紙を持つフグ「連絡まってま〜す」"
@@ -250,7 +281,8 @@
         "まってまーす",
         "待ち",
         "返信"
-      ]
+      ],
+      "text_ja": "連絡"
     },
     {
       "description": {
@@ -259,9 +291,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "245158646",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "泳ぐフグとイカ「いいね！」"
@@ -282,7 +318,8 @@
         "いいね",
         "賛成",
         "称賛"
-      ]
+      ],
+      "text_ja": "いいね！"
     },
     {
       "description": {
@@ -291,6 +328,7 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "245158647",
       "intent": [
         "question"
@@ -314,7 +352,8 @@
         "まじ？",
         "驚き",
         "確認"
-      ]
+      ],
+      "text_ja": "まじ？"
     },
     {
       "description": {
@@ -325,6 +364,9 @@
         "excitement"
       ],
       "id": "245158648",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "バッグを持つフグ「おでかけ」"
       },
@@ -338,6 +380,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "フグ",
         "おでかけ",
@@ -353,6 +398,7 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "245158649",
       "intent": [
         "thanks"
@@ -375,7 +421,8 @@
         "ありがとう",
         "感謝",
         "お礼"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -385,6 +432,7 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "245158650",
       "name": {
         "ja": "浮かぶ4匹のフグ「なんかひま〜」"
@@ -399,12 +447,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "フグ",
         "なんかひま",
         "退屈",
         "暇"
-      ]
+      ],
+      "text_ja": "なんかひま〜"
     },
     {
       "description": {
@@ -413,7 +465,11 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "245158651",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "海底に沈むフグ「だる〜っ」"
       },
@@ -433,7 +489,8 @@
         "だるい",
         "疲労",
         "やる気なし"
-      ]
+      ],
+      "text_ja": "だる〜っ"
     },
     {
       "description": {
@@ -471,6 +528,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "245158653",
       "intent": [
         "question",
@@ -489,12 +547,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "フグ",
         "詳細",
         "確認",
         "質問"
-      ]
+      ],
+      "text_ja": "詳細"
     },
     {
       "description": {
@@ -566,7 +628,12 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "245158656",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "魚をさばくフグ「調理中」"
       },
@@ -586,7 +653,8 @@
         "料理",
         "魚",
         "キッチン"
-      ]
+      ],
+      "text_ja": "調理中"
     },
     {
       "description": {
@@ -597,6 +665,9 @@
         "joy"
       ],
       "id": "245158657",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "掃除道具を持つフグ「おそうじ」"
       },
@@ -658,6 +729,7 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "245158659",
       "name": {
         "ja": "肩をすくめるフグ「やれやれ…」"
@@ -677,7 +749,8 @@
         "やれやれ",
         "呆れ",
         "仕方ない"
-      ]
+      ],
+      "text_ja": "やれやれ…"
     },
     {
       "description": {
@@ -688,6 +761,9 @@
         "tired"
       ],
       "id": "245158660",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "浜辺で座るフグ「黄昏中」"
       },
@@ -748,6 +824,10 @@
         "tired"
       ],
       "id": "245158662",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "雨にしょんぼりするフグ「雨か…」"
       },
@@ -846,6 +926,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "星と眠るフグ「おやすみ」"
       },
@@ -892,6 +975,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "フグ",
         "またねー",
@@ -937,6 +1023,7 @@
         "sadness",
         "confusion"
       ],
+      "has_text": true,
       "id": "245158668",
       "intent": [
         "refuse",
@@ -961,7 +1048,8 @@
         "予定",
         "断る",
         "ごめん"
-      ]
+      ],
+      "text_ja": "都合悪い"
     },
     {
       "description": {
@@ -971,10 +1059,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "245158669",
       "intent": [
         "thanks",
         "apology"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "頭を下げるフグ「かたぢけない」"
@@ -994,7 +1086,8 @@
         "かたぢけない",
         "感謝",
         "恐縮"
-      ]
+      ],
+      "text_ja": "かたぢけない"
     },
     {
       "description": {
@@ -1004,7 +1097,11 @@
         "surprise",
         "calm"
       ],
+      "has_text": true,
       "id": "245158670",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "感心するフグ「へえ〜」"
       },
@@ -1023,7 +1120,8 @@
         "へえー",
         "感心",
         "相槌"
-      ]
+      ],
+      "text_ja": "へえ〜"
     },
     {
       "description": {
@@ -1083,6 +1181,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "フグ",
         "よっ",
@@ -1126,7 +1227,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "245158674",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "気持ちよさそうに浮かぶフグ「気分上々」"
       },
@@ -1140,12 +1245,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "フグ",
         "気分上々",
         "ご機嫌",
         "楽しい"
-      ]
+      ],
+      "text_ja": "気分上々"
     },
     {
       "description": {
@@ -1156,6 +1265,9 @@
         "surprise"
       ],
       "id": "245158675",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "吊り上げられるフグ「やられた」"
       },
@@ -1218,6 +1330,9 @@
         "calm"
       ],
       "id": "245158677",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "悩むフグ「考え中」"
       },

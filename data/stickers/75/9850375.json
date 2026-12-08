@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "partner",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、あいさつ・お祝い・別れ・おやすみなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -165,6 +176,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "マイペースって8割方褒め言葉じゃないよね？？"
       },
@@ -257,6 +271,9 @@
         "excitement"
       ],
       "id": "257548502",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "立てるんねん、ほんとわ"
       },
@@ -443,9 +460,13 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "257548508",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "おやすみぃ"
@@ -466,7 +487,8 @@
         "星",
         "就寝",
         "眠い"
-      ]
+      ],
+      "text_ja": "おやすみぃ"
     },
     {
       "description": {
@@ -476,6 +498,9 @@
         "tired"
       ],
       "id": "257548509",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "暑すぎな"
       },
@@ -523,6 +548,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "カメ",
         "おつかれ",
@@ -668,6 +696,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "Happy Birthday"
       },
@@ -696,6 +727,7 @@
       "emotion": [
         "gratitude"
       ],
+      "has_text": true,
       "id": "257548516",
       "intent": [
         "thanks",
@@ -714,13 +746,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "カメ",
         "お辞儀",
         "ぺこり",
         "感謝",
         "挨拶"
-      ]
+      ],
+      "text_ja": "ペコリ"
     },
     {
       "description": {
@@ -733,6 +769,9 @@
       "intent": [
         "greeting",
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "明けましておめでとう！"
@@ -764,6 +803,9 @@
         "joy"
       ],
       "id": "257548518",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "夢見て何が悪い!!"
       },
@@ -777,6 +819,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "カメ",
         "夢",
@@ -797,6 +842,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ありがとう！"
       },
@@ -810,6 +858,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "カメ",
         "ありがとう",
@@ -857,10 +908,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "257548521",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "りょうかいっ！"
@@ -881,7 +936,8 @@
         "グッド",
         "立ち姿",
         "承諾"
-      ]
+      ],
+      "text_ja": "りょうかいっ！"
     },
     {
       "description": {
@@ -891,6 +947,7 @@
         "confusion",
         "joy"
       ],
+      "has_text": true,
       "id": "257548522",
       "intent": [
         "question"
@@ -908,13 +965,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "カメ",
         "親指",
         "指紋",
         "ツッコミ",
         "ネタ"
-      ]
+      ],
+      "text_ja": "え、なに親指に見えるって？"
     },
     {
       "description": {
@@ -941,6 +1002,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "カメ",
         "こんばんは",
@@ -987,6 +1051,9 @@
         "excitement"
       ],
       "id": "257548525",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "本気で行くぜ！"
       },
@@ -1049,6 +1116,9 @@
         "joy"
       ],
       "id": "257548527",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "好きっ！大好きっ！"
       },
@@ -1081,6 +1151,9 @@
       "intent": [
         "celebrate",
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "Merry Xmas"
@@ -1209,6 +1282,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "こんなぼくでも好きになってくれますか？"
       },
@@ -1255,6 +1331,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "カメ",
         "頑張ろう",

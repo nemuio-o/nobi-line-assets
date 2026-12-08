@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "食べ物・グルメモチーフを中心に、お祝い・あいさつ・謝罪などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +18,14 @@
         "confusion",
         "surprise"
       ],
+      "has_text": true,
       "id": "185425710",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "え"
@@ -31,7 +46,8 @@
         "耳",
         "え",
         "聞き返し"
-      ]
+      ],
+      "text_ja": "え"
     },
     {
       "description": {
@@ -40,9 +56,14 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "185425711",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "イチゴめんなさい"
@@ -63,7 +84,8 @@
         "ごめんなさい",
         "謝罪",
         "涙"
-      ]
+      ],
+      "text_ja": "イチゴめんなさい"
     },
     {
       "description": {
@@ -72,9 +94,14 @@
       "emotion": [
         "gratitude"
       ],
+      "has_text": true,
       "id": "185425712",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "ありがとうございます"
@@ -89,13 +116,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "イチゴ",
         "おじさん",
         "ありがとう",
         "お辞儀",
         "感謝"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -105,6 +136,10 @@
         "anger"
       ],
       "id": "185425713",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "おこっ"
       },
@@ -133,10 +168,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "185425714",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "OK"
@@ -157,7 +197,8 @@
         "OK",
         "了解",
         "承諾"
-      ]
+      ],
+      "text_ja": "O"
     },
     {
       "description": {
@@ -167,10 +208,15 @@
         "disgust",
         "anger"
       ],
+      "has_text": true,
       "id": "185425715",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "NG"
@@ -191,7 +237,8 @@
         "NG",
         "青ざめ",
         "拒否"
-      ]
+      ],
+      "text_ja": "N"
     },
     {
       "description": {
@@ -201,10 +248,15 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "185425716",
       "intent": [
         "thanks",
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "おつかれさまでした"
@@ -225,7 +277,8 @@
         "ラテアート",
         "おつかれさま",
         "コーヒー"
-      ]
+      ],
+      "text_ja": "おつかれさまでした"
     },
     {
       "description": {
@@ -237,6 +290,11 @@
       "id": "185425717",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "おはよっ"
@@ -268,6 +326,11 @@
         "sadness"
       ],
       "id": "185425718",
+      "motif": [
+        "human",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "体重計ショック"
       },
@@ -297,7 +360,12 @@
         "surprise",
         "fear"
       ],
+      "has_text": false,
       "id": "185425719",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "ヘタが取れるほどの衝撃"
       },
@@ -328,6 +396,11 @@
         "calm"
       ],
       "id": "185425720",
+      "motif": [
+        "human",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "ひまかも…"
       },
@@ -356,7 +429,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": false,
       "id": "185425721",
+      "motif": [
+        "human",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "パソコン作業中"
       },
@@ -390,6 +469,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "どっかいこっ"
       },
@@ -418,7 +501,12 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": false,
       "id": "185425723",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "体育座りで泣く"
       },
@@ -447,10 +535,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "185425724",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "よろしくお願いします"
@@ -465,13 +558,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "イチゴ",
         "おじさん",
         "よろしく",
         "お辞儀",
         "丁寧"
-      ]
+      ],
+      "text_ja": "よろしくお願いします"
     },
     {
       "description": {
@@ -482,6 +579,11 @@
         "love"
       ],
       "id": "185425725",
+      "motif": [
+        "human",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "HAPPY!"
       },
@@ -495,6 +597,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "イチゴ",
         "おじさん",
@@ -514,6 +619,10 @@
       "id": "185425726",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "きげん直してね"
@@ -548,6 +657,11 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "human",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "申し訳ございません"
       },
@@ -561,6 +675,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "イチゴ",
         "おじさん",
@@ -580,6 +697,11 @@
       "id": "185425728",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "おやすみZzz"
@@ -613,6 +735,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "？"
       },
@@ -641,7 +767,12 @@
       "emotion": [
         "anger"
       ],
+      "has_text": false,
       "id": "185425730",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "ちゃぶ台返し"
       },
@@ -672,6 +803,10 @@
         "joy"
       ],
       "id": "185425731",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "メロンに着替え"
       },
@@ -685,6 +820,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "イチゴ",
         "メロン",
@@ -701,7 +839,12 @@
         "calm",
         "fear"
       ],
+      "has_text": false,
       "id": "185425732",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "ドアの陰から覗く"
       },
@@ -732,6 +875,11 @@
         "calm"
       ],
       "id": "185425733",
+      "motif": [
+        "human",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "まだかなぁ"
       },
@@ -761,7 +909,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": false,
       "id": "185425734",
+      "motif": [
+        "human",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "目玉焼きクッキング"
       },
@@ -791,7 +945,12 @@
         "fear",
         "tired"
       ],
+      "has_text": false,
       "id": "185425735",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "青ざめて倒れる"
       },
@@ -821,7 +980,12 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "185425736",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "不調なり"
       },
@@ -841,7 +1005,8 @@
         "不調",
         "めまい",
         "体調不良"
-      ]
+      ],
+      "text_ja": "不調なり"
     },
     {
       "description": {
@@ -853,6 +1018,11 @@
       "id": "185425737",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "旅に出ます"
@@ -883,7 +1053,12 @@
         "sadness",
         "tired"
       ],
+      "has_text": false,
       "id": "185425738",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "白黒で落ち込む"
       },
@@ -897,6 +1072,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "イチゴ",
         "おじさん",
@@ -914,6 +1092,11 @@
         "calm"
       ],
       "id": "185425739",
+      "motif": [
+        "human",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "居酒屋で一杯"
       },
@@ -943,6 +1126,10 @@
         "excitement"
       ],
       "id": "185425740",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "とうっ"
       },
@@ -971,7 +1158,12 @@
       "emotion": [
         "calm"
       ],
+      "has_text": false,
       "id": "185425741",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "コーヒーブレイク"
       },
@@ -1000,7 +1192,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "185425742",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "一期一笑"
       },
@@ -1020,7 +1217,8 @@
         "一期一笑",
         "ジャンプ",
         "笑顔"
-      ]
+      ],
+      "text_ja": "一期一笑（イチゴイチエ）"
     },
     {
       "description": {
@@ -1030,6 +1228,10 @@
         "joy"
       ],
       "id": "185425743",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "おぬしも悪よのう"
       },
@@ -1063,6 +1265,10 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "やめてくれ〜"
       },
@@ -1091,7 +1297,12 @@
       "emotion": [
         "calm"
       ],
+      "has_text": false,
       "id": "185425745",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "焚き火キャンプ"
       },
@@ -1121,9 +1332,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "185425746",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "はぴば"
@@ -1144,7 +1360,8 @@
         "誕生日",
         "ケーキ",
         "はぴば"
-      ]
+      ],
+      "text_ja": "はぴば"
     },
     {
       "description": {
@@ -1153,9 +1370,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": false,
       "id": "185425747",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "food"
       ],
       "name": {
         "ja": "イチゴサンタ"
@@ -1191,6 +1414,11 @@
         "celebrate",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "HAPPY HALLOWEEN"
       },
@@ -1219,10 +1447,16 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "185425749",
       "intent": [
         "greeting",
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "あけましておめでとう"
@@ -1243,7 +1477,8 @@
         "あけおめ",
         "鏡餅",
         "正月"
-      ]
+      ],
+      "text_ja": "あけましておめでとう"
     }
   ],
   "license": "CC0-1.0",

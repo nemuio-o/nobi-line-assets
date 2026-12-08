@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "friends"
+    ],
+    "dialect": "関西弁",
+    "summary": {
+      "ja": "人物キャラクターを中心に、同意・返答・了解・OKなどのやり取りに使えるくだけたネット・若者風表現（関西弁）のスタンプセット（全40種）。"
+    },
+    "tone": "slang"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +21,9 @@
       "id": "251795262",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "やあ"
@@ -40,6 +54,9 @@
         "surprise"
       ],
       "id": "251795263",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "サングラスが吹き飛ぶ驚き"
       },
@@ -68,6 +85,7 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "251795264",
       "intent": [
         "greeting"
@@ -91,7 +109,8 @@
         "おはよう",
         "寝起き",
         "毛布"
-      ]
+      ],
+      "text_ja": "…おはよ。"
     },
     {
       "description": {
@@ -104,6 +123,10 @@
       "id": "251795265",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "寝坊しました。"
@@ -133,6 +156,7 @@
       "emotion": [
         "gratitude"
       ],
+      "has_text": true,
       "id": "251795266",
       "intent": [
         "thanks"
@@ -150,13 +174,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "サングラス",
         "キャップ",
         "ありがとう",
         "お辞儀",
         "感謝"
-      ]
+      ],
+      "text_ja": "THX"
     },
     {
       "description": {
@@ -166,6 +194,7 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "251795267",
       "name": {
         "ja": "絶句 すぎすぎ"
@@ -186,7 +215,8 @@
         "絶句",
         "赤面",
         "驚き"
-      ]
+      ],
+      "text_ja": "絶句"
     },
     {
       "description": {
@@ -195,6 +225,7 @@
       "emotion": [
         "disgust"
       ],
+      "has_text": true,
       "id": "251795268",
       "name": {
         "ja": "キモっ"
@@ -215,7 +246,8 @@
         "引き",
         "キモ",
         "冷たい目"
-      ]
+      ],
+      "text_ja": "キモ"
     },
     {
       "description": {
@@ -225,6 +257,9 @@
         "joy"
       ],
       "id": "251795269",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "草。"
       },
@@ -254,6 +289,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "251795270",
       "name": {
         "ja": "HAHAHA"
@@ -274,7 +310,8 @@
         "大笑い",
         "立体文字",
         "面白い"
-      ]
+      ],
+      "text_ja": "HAHAHA"
     },
     {
       "description": {
@@ -285,6 +322,9 @@
         "calm"
       ],
       "id": "251795271",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "暇。"
       },
@@ -314,7 +354,11 @@
         "calm",
         "tired"
       ],
+      "has_text": false,
       "id": "251795272",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "とぼとぼ歩き"
       },
@@ -328,6 +372,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "サングラス",
         "キャップ",
@@ -344,6 +391,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "251795273",
       "intent": [
         "ok",
@@ -368,7 +416,8 @@
         "了解",
         "敬礼",
         "ビシッ"
-      ]
+      ],
+      "text_ja": "了解です。"
     },
     {
       "description": {
@@ -382,6 +431,9 @@
       "intent": [
         "answer",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "はーい!!!"
@@ -415,6 +467,10 @@
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "YES"
@@ -476,6 +532,9 @@
         "sadness"
       ],
       "id": "251795277",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "寒すぎる"
       },
@@ -567,6 +626,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "ねえねえ"
       },
@@ -600,6 +663,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "何してるの？"
       },
@@ -628,7 +695,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": false,
       "id": "251795282",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "ビールで一杯"
       },
@@ -661,6 +733,9 @@
       "id": "251795283",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "遊んでくれ！"
@@ -814,6 +889,7 @@
         "anger",
         "disgust"
       ],
+      "has_text": false,
       "id": "251795288",
       "name": {
         "ja": "ぷいっ"
@@ -845,6 +921,10 @@
         "joy"
       ],
       "id": "251795289",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "食べすぎた…"
       },
@@ -858,6 +938,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "サングラス",
         "犬",
@@ -876,6 +959,9 @@
       "id": "251795290",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "法定速度で急ぎます！"
@@ -906,6 +992,9 @@
         "tired"
       ],
       "id": "251795291",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "暑すぎる"
       },
@@ -934,6 +1023,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "251795292",
       "intent": [
         "apology"
@@ -957,7 +1047,8 @@
         "ごめんなさい",
         "謝罪",
         "合掌"
-      ]
+      ],
+      "text_ja": "ごめんなさい"
     },
     {
       "description": {
@@ -967,7 +1058,11 @@
         "love",
         "joy"
       ],
+      "has_text": false,
       "id": "251795293",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "照れハート"
       },
@@ -981,6 +1076,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "サングラス",
         "キャップ",
@@ -997,7 +1095,11 @@
         "fear",
         "sadness"
       ],
+      "has_text": true,
       "id": "251795294",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ガーン（電池やばい）"
       },
@@ -1017,7 +1119,8 @@
         "スマホ",
         "充電切れ",
         "ガーン"
-      ]
+      ],
+      "text_ja": "でんちやばい"
     },
     {
       "description": {
@@ -1030,6 +1133,10 @@
       "id": "251795295",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "おやすー。"
@@ -1059,7 +1166,11 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "251795296",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "お金が欲しい"
       },
@@ -1079,7 +1190,8 @@
         "お金",
         "円マーク",
         "本音"
-      ]
+      ],
+      "text_ja": "￥"
     },
     {
       "description": {
@@ -1089,6 +1201,7 @@
         "calm",
         "disgust"
       ],
+      "has_text": true,
       "id": "251795297",
       "intent": [
         "no",
@@ -1107,13 +1220,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "サングラス",
         "キャップ",
         "NO",
         "拒否",
         "吹き出し"
-      ]
+      ],
+      "text_ja": "NO"
     },
     {
       "description": {
@@ -1165,6 +1282,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "サングラス",
         "キャップ",
@@ -1184,6 +1304,9 @@
       "id": "251795300",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "考えとくわ。"
@@ -1214,10 +1337,14 @@
         "disgust",
         "calm"
       ],
+      "has_text": true,
       "id": "251795301",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ダメ絶対"
@@ -1238,7 +1365,8 @@
         "ダメ絶対",
         "骨",
         "拒否"
-      ]
+      ],
+      "text_ja": "ダメ絶対"
     }
   ],
   "license": "CC0-1.0",

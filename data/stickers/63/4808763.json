@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、慰め・気遣い・応援・同意などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,7 +19,11 @@
         "confusion",
         "fear"
       ],
+      "has_text": true,
       "id": "88651694",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "オロオロする幕末の侍"
       },
@@ -22,13 +37,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "幕末",
         "侍",
         "袴",
         "オロオロ",
         "手描き"
-      ]
+      ],
+      "text_ja": "オロオロ"
     },
     {
       "description": {
@@ -40,6 +59,9 @@
       "id": "88651695",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ホラ キレイになっちゅう！"
@@ -54,6 +76,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "幕末",
         "侍",
@@ -70,10 +95,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "88651696",
       "intent": [
         "agree",
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "そうかよと笑顔で座る侍"
@@ -94,7 +123,8 @@
         "土佐弁",
         "笑顔",
         "正座"
-      ]
+      ],
+      "text_ja": "そうかよ"
     },
     {
       "description": {
@@ -104,10 +134,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "88651697",
       "intent": [
         "encourage",
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "空を見てみいや"
@@ -128,7 +163,8 @@
         "土佐弁",
         "空",
         "指差し"
-      ]
+      ],
+      "text_ja": "空を見てみいや"
     },
     {
       "description": {
@@ -139,6 +175,9 @@
         "calm"
       ],
       "id": "88651698",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "う〜ん…と考え込む侍"
       },
@@ -169,6 +208,11 @@
         "joy"
       ],
       "id": "88651699",
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "緑の傘をさす侍"
       },
@@ -182,6 +226,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "幕末",
         "侍",
@@ -198,10 +245,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "88651700",
       "intent": [
         "greeting",
         "encourage"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "夜明けぜよ"
@@ -222,7 +274,8 @@
         "土佐弁",
         "夜明け",
         "朝日"
-      ]
+      ],
+      "text_ja": "夜明けぜよ"
     },
     {
       "description": {
@@ -235,6 +288,10 @@
       "id": "88651701",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "バランスも大事ぜよ（逆立ち）"
@@ -265,6 +322,9 @@
         "calm"
       ],
       "id": "88651702",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "目を閉じて穏やかに立つ侍"
       },
@@ -278,6 +338,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "幕末",
         "侍",
@@ -294,6 +357,9 @@
         "love"
       ],
       "id": "88651703",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "地球を抱きしめる侍"
       },
@@ -324,6 +390,9 @@
         "joy"
       ],
       "id": "88651704",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "にっこり正座する侍"
       },
@@ -337,6 +406,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "幕末",
         "侍",
@@ -354,6 +426,9 @@
         "excitement"
       ],
       "id": "88651705",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "歯を見せて大笑いする侍"
       },
@@ -388,6 +463,11 @@
         "comfort",
         "request"
       ],
+      "motif": [
+        "human",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "まあ一杯やりや"
       },
@@ -417,6 +497,9 @@
         "calm"
       ],
       "id": "88651707",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "片足を上げてとぼける侍"
       },
@@ -430,6 +513,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "幕末",
         "侍",
@@ -449,6 +535,9 @@
       "id": "88651708",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "はてなを浮かべて驚く侍"
@@ -479,11 +568,16 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "88651709",
       "intent": [
         "ok",
         "comfort",
         "encourage"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "大丈夫！と頭上で丸を作る侍"
@@ -504,7 +598,8 @@
         "大丈夫",
         "花",
         "安心"
-      ]
+      ],
+      "text_ja": "大丈夫！"
     },
     {
       "description": {
@@ -514,9 +609,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "88651710",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "もうすぐ着くきね。"
@@ -537,7 +636,8 @@
         "土佐弁",
         "移動",
         "到着"
-      ]
+      ],
+      "text_ja": "もうすぐ着くきね。"
     },
     {
       "description": {
@@ -550,6 +650,10 @@
       "id": "88651711",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "たまには雨も楽しみや"
@@ -580,7 +684,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "88651712",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "愛は大事ぜよ"
       },
@@ -594,13 +703,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "幕末",
         "侍",
         "土佐弁",
         "ハート",
         "愛"
-      ]
+      ],
+      "text_ja": "愛は大事ぜよ"
     },
     {
       "description": {
@@ -613,6 +726,9 @@
       "id": "88651713",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "行ってくるぜよ"
@@ -648,6 +764,10 @@
         "comfort",
         "request"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "ちょっと休んでみんかよ"
       },
@@ -677,6 +797,9 @@
         "excitement"
       ],
       "id": "88651715",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ウンウンとダンベルを上げる侍"
       },
@@ -705,10 +828,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "88651716",
       "intent": [
         "comfort",
         "encourage"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "ゆっくり考えてみや"
@@ -729,7 +857,8 @@
         "土佐弁",
         "頬杖",
         "考える"
-      ]
+      ],
+      "text_ja": "ゆっくり考えてみや"
     },
     {
       "description": {
@@ -740,6 +869,9 @@
         "joy"
       ],
       "id": "88651717",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "手鏡を眺める侍"
       },
@@ -773,6 +905,10 @@
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "うん！えいと思うぜよ"
@@ -808,6 +944,11 @@
         "farewell",
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "ゆっくり眠りよ"
       },
@@ -839,6 +980,10 @@
         "confusion"
       ],
       "id": "88651720",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "う〜んそりゃ困ったのう"
       },
@@ -868,6 +1013,9 @@
         "calm"
       ],
       "id": "88651721",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "静かに正座して微笑む侍"
       },
@@ -881,6 +1029,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "handdrawn"
+      ],
       "tags": [
         "幕末",
         "侍",
@@ -897,9 +1049,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "88651722",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "一緒に歌わんかね♪"
@@ -921,7 +1079,8 @@
         "ギター",
         "歌",
         "音符"
-      ]
+      ],
+      "text_ja": "一緒に歌わんかね"
     },
     {
       "description": {
@@ -931,10 +1090,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "88651723",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "了解ぜよ"
@@ -955,7 +1118,8 @@
         "土佐弁",
         "了解",
         "ジャンプ"
-      ]
+      ],
+      "text_ja": "了解ぜよ"
     },
     {
       "description": {
@@ -964,9 +1128,14 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "88651724",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "もう寝るぜよ"
@@ -988,7 +1157,8 @@
         "眠い",
         "あくび",
         "おやすみ"
-      ]
+      ],
+      "text_ja": "もう寝るぜよ"
     },
     {
       "description": {
@@ -1001,6 +1171,10 @@
       "intent": [
         "comfort",
         "encourage"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "深呼吸してみいや"
@@ -1030,7 +1204,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "88651726",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "鏡を見てみるかよ"
       },
@@ -1050,7 +1228,8 @@
         "土佐弁",
         "手鏡",
         "確認"
-      ]
+      ],
+      "text_ja": "鏡を見てみるかよ"
     },
     {
       "description": {
@@ -1060,6 +1239,9 @@
         "joy"
       ],
       "id": "88651727",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "お腹を抱えて爆笑する侍"
       },
@@ -1091,6 +1273,9 @@
       "id": "88651728",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "よっし！と気合を入れる侍"
@@ -1124,6 +1309,10 @@
       "id": "88651729",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "おはようと伸びをする侍"
@@ -1159,6 +1348,9 @@
         "thanks",
         "apology"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "目を閉じて手を合わせる侍"
       },
@@ -1188,6 +1380,10 @@
         "calm"
       ],
       "id": "88651731",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "文机で手紙を書く侍"
       },
@@ -1217,6 +1413,10 @@
         "calm"
       ],
       "id": "88651732",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "雨粒を手のひらで受ける侍"
       },
@@ -1245,7 +1445,11 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "88651733",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "たまには下もと足元を見る侍"
       },
@@ -1264,7 +1468,8 @@
         "侍",
         "足元",
         "発見"
-      ]
+      ],
+      "text_ja": "たまには下も"
     }
   ],
   "license": "CC0-1.0",

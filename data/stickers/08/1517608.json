@@ -1,4 +1,16 @@
 {
+  "context": {
+    "audience": [
+      "partner",
+      "family",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、慰め・気遣い・返答・お願いなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -12,6 +24,10 @@
       "intent": [
         "question",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "じー。じー。"
@@ -47,6 +63,11 @@
         "greeting",
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ハートを浮かべて駆け寄りハグ"
       },
@@ -79,6 +100,10 @@
       "id": "18610396",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "頬をすり寄せて甘える"
@@ -114,6 +139,11 @@
         "comfort",
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ぎゅううう"
       },
@@ -148,6 +178,11 @@
         "agree",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "手を繋いでハート"
       },
@@ -161,6 +196,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "手繋ぎ",
         "デート",
@@ -180,6 +218,10 @@
       "id": "18610399",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "デートしようねー♡"
@@ -215,6 +257,10 @@
         "comfort",
         "request"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "一緒いようねぇ〜"
       },
@@ -247,6 +293,11 @@
       "id": "18610401",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "手を取って楽しくダンス"
@@ -281,6 +332,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "ハグ待ち。"
       },
@@ -313,6 +368,9 @@
       "id": "18610403",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "あああああ（引っ張られる）"
@@ -348,6 +406,11 @@
         "comfort",
         "request"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ハートを浮かべて甘えかかる"
       },
@@ -361,6 +424,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "甘える",
         "ラブラブ",
@@ -381,6 +447,10 @@
       "intent": [
         "thanks",
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "ちゅっ♡"
@@ -415,6 +485,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "後ろからぎゅっと抱きつく"
       },
@@ -448,6 +522,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "目を光らせてロックオン"
       },
@@ -461,6 +538,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ロックオン",
         "集中線",
@@ -480,6 +560,10 @@
       "id": "18610408",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "ROCK ON♡"
@@ -510,9 +594,15 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "18610409",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
       ],
       "name": {
         "ja": "愛のシールド防御"
@@ -533,7 +623,8 @@
         "ハート",
         "カップル",
         "ツンデレ"
-      ]
+      ],
+      "text_ja": "SHIELD"
     },
     {
       "description": {
@@ -546,6 +637,9 @@
       "id": "18610410",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ささっ（風呂敷で逃走）"
@@ -579,6 +673,9 @@
       "id": "18610411",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "たいほにゃー"
@@ -614,6 +711,9 @@
         "agree",
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "デートの予定をメモ"
       },
@@ -646,6 +746,9 @@
       "id": "18610413",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ちらっ そわそわ"
@@ -680,6 +783,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "いってきます。"
       },
@@ -712,6 +819,10 @@
       "id": "18610415",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "いってらっしゃい。"
@@ -746,6 +857,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "ただいま。"
       },
@@ -778,6 +893,10 @@
       "id": "18610417",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "お帰りなさい♡"
@@ -813,6 +932,11 @@
         "question",
         "request"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "何食べる？？"
       },
@@ -845,6 +969,11 @@
       "id": "18610419",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "お腹がぐうううきゅるるる"
@@ -879,6 +1008,11 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "お弁当の中で幸せ"
       },
@@ -892,6 +1026,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "お弁当",
         "ランチ",
@@ -911,6 +1048,11 @@
       "id": "18610421",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
       ],
       "name": {
         "ja": "もぐもぐディナー"
@@ -940,9 +1082,14 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "18610422",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "ROCKETで急行！"
@@ -963,7 +1110,8 @@
         "向かってる",
         "カップル",
         "ダッシュ"
-      ]
+      ],
+      "text_ja": "ROCKET"
     },
     {
       "description": {
@@ -977,6 +1125,10 @@
       "intent": [
         "answer",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "到着!!"
@@ -1011,6 +1163,11 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "カフェでまったりティータイム"
       },
@@ -1044,6 +1201,11 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "お祝いロールケーキ"
       },
@@ -1075,6 +1237,11 @@
       "id": "18610426",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
       ],
       "name": {
         "ja": "並んでお勉強・読書"
@@ -1109,6 +1276,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "泡風呂でリラックス"
       },
@@ -1141,6 +1312,11 @@
       "id": "18610428",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
       ],
       "name": {
         "ja": "一緒にすやすやZzz"
@@ -1176,6 +1352,10 @@
         "comfort",
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "寝ているクマをポンポン"
       },
@@ -1210,6 +1390,11 @@
         "celebrate",
         "answer"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "赤いオープンカーでドライブ"
       },
@@ -1242,6 +1427,10 @@
       "id": "18610431",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "並んで映画鑑賞"
@@ -1276,6 +1465,11 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "王様クマに甘える"
       },
@@ -1308,6 +1502,11 @@
       "id": "18610433",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
       ],
       "name": {
         "ja": "愛が重すぎるハグ"

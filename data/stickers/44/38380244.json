@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "partner",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、お願い・お礼・慰め・気遣いなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +21,10 @@
       "id": "941681081",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "電話に誘われず大ダメージのうさぎ"
@@ -43,6 +58,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "かわいいと言われず涙目のうさぎ"
       },
@@ -56,6 +74,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "かわいい",
@@ -72,7 +93,11 @@
         "sadness",
         "anger"
       ],
+      "has_text": true,
       "id": "941681083",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "待ちくたびれて拗ねるうさぎ"
       },
@@ -92,7 +117,8 @@
         "待ちくたびれ",
         "ため息",
         "RPG風"
-      ]
+      ],
+      "text_ja": "残り0"
     },
     {
       "description": {
@@ -104,6 +130,9 @@
       "id": "941681084",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "放置されて毎秒ダメージのうさぎ"
@@ -134,7 +163,12 @@
         "sadness",
         "disgust"
       ],
+      "has_text": true,
       "id": "941681085",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "返事が雑で大ダメージのうさぎ"
       },
@@ -154,7 +188,8 @@
         "雑",
         "ショック",
         "RPG風"
-      ]
+      ],
+      "text_ja": "-999"
     },
     {
       "description": {
@@ -167,6 +202,10 @@
       "id": "941681086",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "好きで回復を求めるうさぎ"
@@ -181,6 +220,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "好き",
@@ -197,9 +239,13 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "941681087",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "HP残り1で倒れ込むうさぎ"
@@ -220,7 +266,8 @@
         "へたり込み",
         "HP残り1",
         "RPG風"
-      ]
+      ],
+      "text_ja": "残り1"
     },
     {
       "description": {
@@ -230,6 +277,9 @@
         "sadness"
       ],
       "id": "941681088",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "塩対応でしおしおのうさぎ"
       },
@@ -262,6 +312,10 @@
       "id": "941681089",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "電話での回復を求めるうさぎ"
@@ -297,6 +351,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "好きでHP限界突破するうさぎ"
       },
@@ -310,6 +367,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "うさぎ",
         "好き",
@@ -330,6 +390,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "返信が来てHP回復するうさぎ"
       },
@@ -343,6 +407,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "返信",
@@ -359,9 +426,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "941681092",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "かわいいに大喜びのうさぎ"
@@ -376,13 +448,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "かわいい",
         "照れ",
         "嬉しい",
         "RPG風"
-      ]
+      ],
+      "text_ja": "+999"
     },
     {
       "description": {
@@ -393,6 +469,10 @@
         "surprise"
       ],
       "id": "941681093",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "未読無視でダメージを受けるうさぎ"
       },
@@ -422,7 +502,12 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "941681094",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "返信の遅さにじわじわ効くうさぎ"
       },
@@ -442,7 +527,8 @@
         "時計",
         "待ち",
         "RPG風"
-      ]
+      ],
+      "text_ja": "-300"
     },
     {
       "description": {
@@ -451,7 +537,12 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "941681095",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "寝落ちされて寂しいうさぎ"
       },
@@ -471,7 +562,8 @@
         "寂しい",
         "布団",
         "RPG風"
-      ]
+      ],
+      "text_ja": "…"
     },
     {
       "description": {
@@ -482,6 +574,9 @@
         "sadness"
       ],
       "id": "941681096",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ゲームに負けてショックなうさぎ"
       },
@@ -511,7 +606,13 @@
         "sadness",
         "anger"
       ],
+      "has_text": true,
       "id": "941681097",
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "女の子の話に傷つくうさぎ"
       },
@@ -525,13 +626,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "やきもち",
         "失恋ハート",
         "嫉妬",
         "RPG風"
-      ]
+      ],
+      "text_ja": "-600"
     },
     {
       "description": {
@@ -542,6 +647,9 @@
         "surprise"
       ],
       "id": "941681098",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "髪を切ったのに気づかれないうさぎ"
       },
@@ -555,6 +663,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "うさぎ",
         "ヘアスタイル",
@@ -570,9 +681,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "941681099",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "デートに誘われず落ち込むうさぎ"
@@ -593,7 +708,8 @@
         "カレンダー",
         "寂しい",
         "RPG風"
-      ]
+      ],
+      "text_ja": "-999"
     },
     {
       "description": {
@@ -604,6 +720,10 @@
         "excitement"
       ],
       "id": "941681100",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "うさぎの好き攻撃9999ダメージ"
       },
@@ -617,6 +737,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "好き",
@@ -633,9 +756,13 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "941681101",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "マットの上で帰りを待つうさぎ"
@@ -656,7 +783,8 @@
         "玄関",
         "健気",
         "RPG風"
-      ]
+      ],
+      "text_ja": "うさぎはあなたの帰りを待っている。"
     },
     {
       "description": {
@@ -666,9 +794,13 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "941681102",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "壁から覗いてかまってほしそうなうさぎ"
@@ -689,7 +821,8 @@
         "かまって",
         "壁",
         "RPG風"
-      ]
+      ],
+      "text_ja": "かまってほしそうにこちらを見ている。"
     },
     {
       "description": {
@@ -699,9 +832,13 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "941681103",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "起きたてで目をこするうさぎ"
@@ -722,7 +859,8 @@
         "起きたて",
         "眠い",
         "RPG風"
-      ]
+      ],
+      "text_ja": "…"
     },
     {
       "description": {
@@ -731,9 +869,15 @@
       "emotion": [
         "love"
       ],
+      "has_text": true,
       "id": "941681104",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
       ],
       "name": {
         "ja": "ハートを抱えて会いたそうなうさぎ"
@@ -748,13 +892,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "会いたい",
         "ハート",
         "恋人",
         "RPG風"
-      ]
+      ],
+      "text_ja": "会いたそうな気配を感じる…。"
     },
     {
       "description": {
@@ -765,6 +913,9 @@
         "sadness"
       ],
       "id": "941681105",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "地面に渦巻きを描いて拗ねるうさぎ"
       },
@@ -794,7 +945,11 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "941681106",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "両手で頬を隠して照れるうさぎ"
       },
@@ -808,13 +963,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "照れる",
         "赤面",
         "かわいい",
         "RPG風"
-      ]
+      ],
+      "text_ja": "うさぎは照れている。"
     },
     {
       "description": {
@@ -827,6 +986,9 @@
       "id": "941681107",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "目を閉じて褒め待ちするうさぎ"
@@ -841,6 +1003,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "うさぎ",
         "褒めて",
@@ -857,9 +1022,13 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "941681108",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "寝そべって暇そうなうさぎ"
@@ -880,7 +1049,8 @@
         "ごろごろ",
         "かまって",
         "RPG風"
-      ]
+      ],
+      "text_ja": "ひまなうさぎが現れた！"
     },
     {
       "description": {
@@ -890,9 +1060,13 @@
         "sadness",
         "love"
       ],
+      "has_text": true,
       "id": "941681109",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ぬいぐるみを抱く寂しがりうさぎ"
@@ -913,7 +1087,8 @@
         "ぬいぐるみ",
         "甘え",
         "RPG風"
-      ]
+      ],
+      "text_ja": "さみしがりのうさぎが現れた！"
     },
     {
       "description": {
@@ -922,7 +1097,11 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "941681110",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "腕組みしてご機嫌ななめのうさぎ"
       },
@@ -942,7 +1121,8 @@
         "ご機嫌ななめ",
         "腕組み",
         "RPG風"
-      ]
+      ],
+      "text_ja": "うさぎはご機嫌ななめだ。"
     },
     {
       "description": {
@@ -951,9 +1131,14 @@
       "emotion": [
         "love"
       ],
+      "has_text": true,
       "id": "941681111",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ハート付きで上目づかいするうさぎ"
@@ -968,13 +1153,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "上目遣い",
         "あざとい",
         "お願い",
         "RPG風"
-      ]
+      ],
+      "text_ja": "うさぎの上目づかい！"
     },
     {
       "description": {
@@ -984,9 +1173,14 @@
         "love",
         "excitement"
       ],
+      "has_text": true,
       "id": "941681112",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ラブレターで会いたい攻撃するうさぎ"
@@ -1007,7 +1201,8 @@
         "手紙",
         "ラブレター",
         "RPG風"
-      ]
+      ],
+      "text_ja": "うさぎの『会いたい』攻撃！"
     },
     {
       "description": {
@@ -1020,6 +1215,9 @@
       "id": "941681113",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "首を傾げてかわいいをおねだりするうさぎ"
@@ -1034,6 +1232,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "うさぎ",
         "かわいい",
@@ -1050,9 +1252,13 @@
         "sadness",
         "love"
       ],
+      "has_text": true,
       "id": "941681114",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "涙の雫と指差しであなた不足のうさぎ"
@@ -1073,7 +1279,8 @@
         "あなた不足",
         "寂しい",
         "RPG風"
-      ]
+      ],
+      "text_ja": "うさぎはあなた不足だ。"
     },
     {
       "description": {
@@ -1086,6 +1293,10 @@
       "id": "941681115",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "スマホを持って電話したがるうさぎ"
@@ -1100,6 +1311,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "うさぎ",
         "電話",
@@ -1116,10 +1330,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "941681116",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "目を閉じて許してあげるうさぎ"
@@ -1134,13 +1352,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "うさぎ",
         "仲直り",
         "許す",
         "上から目線",
         "RPG風"
-      ]
+      ],
+      "text_ja": "うさぎは許してあげることにした。"
     },
     {
       "description": {
@@ -1150,9 +1372,13 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "941681117",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "枕を抱えた寝る前のうさぎ"
@@ -1173,7 +1399,8 @@
         "寝る前",
         "枕",
         "RPG風"
-      ]
+      ],
+      "text_ja": "Zz"
     },
     {
       "description": {
@@ -1183,9 +1410,13 @@
         "love",
         "anger"
       ],
+      "has_text": true,
       "id": "941681118",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "振り返り頬を染める機嫌取りチャンスのうさぎ"
@@ -1206,7 +1437,8 @@
         "チャンス",
         "ツンデレ",
         "RPG風"
-      ]
+      ],
+      "text_ja": "うさぎの機嫌をとるチャンスだ！"
     },
     {
       "description": {
@@ -1216,9 +1448,15 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "941681119",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
       ],
       "name": {
         "ja": "両手を広げて甘やかされ待ちのうさぎ"
@@ -1233,13 +1471,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "甘える",
         "ハグ待ち",
         "恋人",
         "RPG風"
-      ]
+      ],
+      "text_ja": "うさぎは甘やかされ待ちだ。"
     },
     {
       "description": {
@@ -1249,9 +1491,13 @@
         "love",
         "surprise"
       ],
+      "has_text": true,
       "id": "941681120",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "照れて汗をかきながら逃げ出すうさぎ"
@@ -1272,7 +1518,8 @@
         "逃走",
         "恥ずかしい",
         "RPG風"
-      ]
+      ],
+      "text_ja": "うさぎは照れて逃げ出した！"
     }
   ],
   "license": "CC0-1.0",

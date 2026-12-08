@@ -1,4 +1,16 @@
 {
+  "context": {
+    "audience": [
+      "partner",
+      "family",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、別れ・おやすみ・お願い・同意などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,10 +20,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "245097158",
       "intent": [
         "answer",
         "agree"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "ピンクの花飾り付きはいよ・ママ"
@@ -26,6 +43,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ママ",
         "母親",
@@ -33,7 +53,8 @@
         "はいよ",
         "返事",
         "家族"
-      ]
+      ],
+      "text_ja": "はいよ ママ"
     },
     {
       "description": {
@@ -42,10 +63,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "245097159",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "黄色い花飾り付きOK!・ママ"
@@ -67,7 +93,8 @@
         "OK",
         "了解",
         "家族"
-      ]
+      ],
+      "text_ja": "OK! ママ"
     },
     {
       "description": {
@@ -77,10 +104,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "245097160",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "紫の花付き了解!・ママ"
@@ -102,7 +134,8 @@
         "了解",
         "返事",
         "家族"
-      ]
+      ],
+      "text_ja": "了解! ママ"
     },
     {
       "description": {
@@ -112,9 +145,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "245097161",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "ハートの葉付き・ただいま・ママ"
@@ -136,7 +175,8 @@
         "ただいま",
         "帰宅",
         "家族"
-      ]
+      ],
+      "text_ja": "ただいま ママ"
     },
     {
       "description": {
@@ -146,9 +186,13 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "245097162",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "チューリップ付きおかえりなさい・ママ"
@@ -170,7 +214,8 @@
         "おかえりなさい",
         "出迎え",
         "家族"
-      ]
+      ],
+      "text_ja": "おかえりなさい ママ"
     },
     {
       "description": {
@@ -180,9 +225,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "245097163",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "ピンクの葉飾り付き行って来ます・ママ"
@@ -197,6 +247,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ママ",
         "母親",
@@ -204,7 +257,8 @@
         "行って来ます",
         "外出",
         "家族"
-      ]
+      ],
+      "text_ja": "行って来ます ママ"
     },
     {
       "description": {
@@ -214,9 +268,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "245097164",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "黄色い花付き行ってらっしゃい・ママ"
@@ -238,7 +297,8 @@
         "行ってらっしゃい",
         "見送り",
         "家族"
-      ]
+      ],
+      "text_ja": "行ってらっしゃい ママ"
     },
     {
       "description": {
@@ -247,9 +307,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "245097165",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "チューリップ付き今から家を出るね・ママ"
@@ -271,7 +335,8 @@
         "今から家を出るね",
         "出発",
         "連絡"
-      ]
+      ],
+      "text_ja": "今から家を出るね ママ"
     },
     {
       "description": {
@@ -281,9 +346,14 @@
         "anger",
         "love"
       ],
+      "has_text": true,
       "id": "245097166",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "ひまわり付き早く帰って来なさい!・ママ"
@@ -305,7 +375,8 @@
         "早く帰って来なさい",
         "門限",
         "家族"
-      ]
+      ],
+      "text_ja": "早く帰って来なさい! ママ"
     },
     {
       "description": {
@@ -314,9 +385,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "245097167",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "青い花付き今どこにいるの?・ママ"
@@ -338,7 +414,8 @@
         "今どこにいるの",
         "確認",
         "連絡"
-      ]
+      ],
+      "text_ja": "今どこにいるの? ママ"
     },
     {
       "description": {
@@ -348,9 +425,14 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "245097168",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "ピンクの木付き迎えに行こうか?・ママ"
@@ -365,6 +447,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ママ",
         "母親",
@@ -372,7 +457,8 @@
         "迎えに行こうか",
         "迎え",
         "家族"
-      ]
+      ],
+      "text_ja": "迎えに行こうか? ママ"
     },
     {
       "description": {
@@ -382,9 +468,14 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "245097169",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "青い小花付きごめんちょっと遅れます・ママ"
@@ -406,7 +497,8 @@
         "遅れます",
         "謝罪",
         "連絡"
-      ]
+      ],
+      "text_ja": "ごめんちょっと遅れます ママ"
     },
     {
       "description": {
@@ -416,9 +508,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "245097170",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "赤いハート付き到着しました・ママ"
@@ -440,7 +538,8 @@
         "到着しました",
         "到着",
         "連絡"
-      ]
+      ],
+      "text_ja": "到着しました ママ"
     },
     {
       "description": {
@@ -450,9 +549,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "245097171",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "ハート付き迎えに来てぇ・ママ"
@@ -474,7 +578,8 @@
         "迎えに来て",
         "お願い",
         "家族"
-      ]
+      ],
+      "text_ja": "迎えに来てぇ ママ"
     },
     {
       "description": {
@@ -484,10 +589,15 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "245097172",
       "intent": [
         "request",
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "ピンクのハート付きよろしくね・ママ"
@@ -502,6 +612,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ママ",
         "母親",
@@ -509,7 +622,8 @@
         "よろしくね",
         "お願い",
         "ハート"
-      ]
+      ],
+      "text_ja": "よろしくね ママ"
     },
     {
       "description": {
@@ -519,9 +633,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "245097173",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "2色の花付きありがとう・ママ"
@@ -543,7 +662,8 @@
         "ありがとう",
         "感謝",
         "家族"
-      ]
+      ],
+      "text_ja": "ありがとう ママ"
     },
     {
       "description": {
@@ -552,9 +672,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "245097174",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "黄色い葉付き返信不要・ママ"
@@ -576,7 +701,8 @@
         "返信不要",
         "気遣い",
         "連絡"
-      ]
+      ],
+      "text_ja": "返信不要 ママ"
     },
     {
       "description": {
@@ -586,9 +712,14 @@
         "calm",
         "anger"
       ],
+      "has_text": true,
       "id": "245097175",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "ピンクの花火風飾り付き返事は?・ママ"
@@ -603,6 +734,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ママ",
         "母親",
@@ -610,7 +744,8 @@
         "返事は",
         "確認",
         "催促"
-      ]
+      ],
+      "text_ja": "返事は? ママ"
     },
     {
       "description": {
@@ -619,9 +754,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "245097176",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "赤い花飾り付きパパには内緒でね・ママ"
@@ -643,7 +783,8 @@
         "パパには内緒",
         "内緒",
         "家族"
-      ]
+      ],
+      "text_ja": "パパには内緒でね ママ"
     },
     {
       "description": {
@@ -652,9 +793,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "245097177",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "青い星飾り付きパパに相談しなさい・ママ"
@@ -676,7 +822,8 @@
         "パパに相談",
         "父親",
         "家族"
-      ]
+      ],
+      "text_ja": "パパに相談しなさい ママ"
     },
     {
       "description": {
@@ -686,10 +833,16 @@
         "anger",
         "calm"
       ],
+      "has_text": true,
       "id": "245097178",
       "intent": [
         "refuse",
         "no"
+      ],
+      "motif": [
+        "human",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "りんごの木付きおこづかい無し!・ママ"
@@ -711,7 +864,8 @@
         "おこづかい無し",
         "お小遣い",
         "家族"
-      ]
+      ],
+      "text_ja": "おこづかい無し! ママ"
     },
     {
       "description": {
@@ -720,9 +874,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "245097179",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "水玉ハート付きおはよう・ママ"
@@ -737,6 +896,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ママ",
         "母親",
@@ -744,7 +906,8 @@
         "おはよう",
         "挨拶",
         "朝"
-      ]
+      ],
+      "text_ja": "おはよう ママ"
     },
     {
       "description": {
@@ -754,9 +917,14 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "245097180",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "黄色い星付きおやすみ・ママ"
@@ -778,7 +946,8 @@
         "おやすみ",
         "夜",
         "睡眠"
-      ]
+      ],
+      "text_ja": "おやすみ ママ"
     },
     {
       "description": {
@@ -787,9 +956,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "245097181",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "赤いチューリップ付きこれ買って来て↓↓・ママ"
@@ -811,7 +984,8 @@
         "買って来て",
         "買い物",
         "お願い"
-      ]
+      ],
+      "text_ja": "これ買って来て↓↓ ママ"
     },
     {
       "description": {
@@ -821,9 +995,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "245097182",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "オレンジのハート付きなんかいる?・ママ"
@@ -845,7 +1024,8 @@
         "なんかいる",
         "買い物",
         "家族"
-      ]
+      ],
+      "text_ja": "なんかいる? ママ"
     },
     {
       "description": {
@@ -854,9 +1034,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "245097183",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "ピンクの花付きご飯いるの?いらないの?・ママ"
@@ -871,6 +1057,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ママ",
         "母親",
@@ -878,7 +1067,8 @@
         "ご飯いるの",
         "夕飯",
         "確認"
-      ]
+      ],
+      "text_ja": "ご飯いるの?いらないの? ママ"
     },
     {
       "description": {
@@ -888,9 +1078,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "245097184",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "カラフルな花飾り付きお誕生日おめでとう・ママ"
@@ -905,6 +1100,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ママ",
         "母親",
@@ -912,7 +1110,8 @@
         "お誕生日おめでとう",
         "誕生日",
         "お祝い"
-      ]
+      ],
+      "text_ja": "お誕生日おめでとう ママ"
     },
     {
       "description": {
@@ -922,10 +1121,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "245097185",
       "intent": [
         "celebrate",
         "agree"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "赤い花付き100点満点!・ママ"
@@ -947,7 +1151,8 @@
         "100点満点",
         "褒める",
         "テスト"
-      ]
+      ],
+      "text_ja": "100点満点! ママ"
     },
     {
       "description": {
@@ -957,7 +1162,11 @@
         "sadness",
         "surprise"
       ],
+      "has_text": true,
       "id": "245097186",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "紫の雫付きママショックだわ"
       },
@@ -978,7 +1187,8 @@
         "ショック",
         "落ち込み",
         "家族"
-      ]
+      ],
+      "text_ja": "ママショックだわ"
     },
     {
       "description": {
@@ -987,9 +1197,14 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "245097187",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "青い花付きごめん・ママ"
@@ -1011,7 +1226,8 @@
         "ごめん",
         "謝罪",
         "家族"
-      ]
+      ],
+      "text_ja": "ごめん ママ"
     },
     {
       "description": {
@@ -1021,9 +1237,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "245097188",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "カラフルな花付きお疲れさま・ママ"
@@ -1038,6 +1259,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ママ",
         "母親",
@@ -1045,7 +1269,8 @@
         "お疲れさま",
         "労い",
         "家族"
-      ]
+      ],
+      "text_ja": "お疲れさま ママ"
     },
     {
       "description": {
@@ -1054,9 +1279,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "245097189",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "オレンジの花付きいいね・ママ"
@@ -1078,7 +1308,8 @@
         "いいね",
         "褒める",
         "称賛"
-      ]
+      ],
+      "text_ja": "いいね ママ"
     },
     {
       "description": {
@@ -1088,7 +1319,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "245097190",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "たくさんのハート付きちゅっ・ママ"
       },
@@ -1102,6 +1338,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ママ",
         "母親",
@@ -1109,7 +1348,8 @@
         "ちゅっ",
         "愛情",
         "ハート"
-      ]
+      ],
+      "text_ja": "ちゅっ ママ"
     },
     {
       "description": {
@@ -1119,7 +1359,11 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "245097191",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "青い雫付きママダウンしてます"
       },
@@ -1140,7 +1384,8 @@
         "ダウン",
         "体調不良",
         "疲れ"
-      ]
+      ],
+      "text_ja": "ママダウンしてます"
     },
     {
       "description": {
@@ -1149,9 +1394,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "245097192",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "黄色い花付き電話ちょうだい・ママ"
@@ -1173,7 +1423,8 @@
         "電話ちょうだい",
         "電話",
         "連絡"
-      ]
+      ],
+      "text_ja": "電話ちょうだい ママ"
     },
     {
       "description": {
@@ -1183,9 +1434,13 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "245097193",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "キャンディ風飾り付きゆっくり休んでね・ママ"
@@ -1200,6 +1455,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ママ",
         "母親",
@@ -1207,7 +1465,8 @@
         "ゆっくり休んでね",
         "休息",
         "気遣い"
-      ]
+      ],
+      "text_ja": "ゆっくり休んでね ママ"
     },
     {
       "description": {
@@ -1217,10 +1476,15 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "245097194",
       "intent": [
         "comfort",
         "farewell"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "赤い小花付き気をつけてね・ママ"
@@ -1242,7 +1506,8 @@
         "気をつけてね",
         "気遣い",
         "見送り"
-      ]
+      ],
+      "text_ja": "気をつけてね ママ"
     },
     {
       "description": {
@@ -1252,9 +1517,14 @@
         "excitement",
         "love"
       ],
+      "has_text": true,
       "id": "245097195",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "星がいっぱいの頑張って!ママ応援してるよ"
@@ -1269,6 +1539,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ママ",
         "母親",
@@ -1276,7 +1549,8 @@
         "頑張って",
         "応援",
         "エール"
-      ]
+      ],
+      "text_ja": "頑張って! ママ応援してるよ"
     },
     {
       "description": {
@@ -1286,7 +1560,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "245097196",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "大きなハート付き大好きよ・ママ"
       },
@@ -1300,6 +1579,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ママ",
         "母親",
@@ -1307,7 +1589,8 @@
         "大好きよ",
         "愛情",
         "ハート"
-      ]
+      ],
+      "text_ja": "大好きよ ママ"
     },
     {
       "description": {
@@ -1317,9 +1600,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "245097197",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "ピンクの花飾り付きんじゃまたね・ママ"
@@ -1334,6 +1622,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ママ",
         "母親",
@@ -1341,7 +1632,8 @@
         "またね",
         "別れ",
         "挨拶"
-      ]
+      ],
+      "text_ja": "んじゃまたね ママ"
     }
   ],
   "license": "CC0-1.0",

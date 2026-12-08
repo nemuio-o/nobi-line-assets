@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、同意・返答・慰め・気遣いなどのやり取りに使えるくだけたネット・若者風表現のスタンプセット（全40種）。"
+    },
+    "tone": "slang"
+  },
   "items": [
     {
       "description": {
@@ -13,6 +24,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "穏やかに微笑む女性のりょーかい"
       },
@@ -26,6 +40,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "女性",
         "りょーかい",
@@ -46,6 +63,9 @@
       "intent": [
         "question",
         "comfort"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "心配そうに見つめる女性の大丈夫?"
@@ -77,6 +97,9 @@
         "sadness"
       ],
       "id": "242083232",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "困り眉で考え込む女性"
       },
@@ -107,6 +130,9 @@
         "joy"
       ],
       "id": "242083233",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "優しく微笑むロングヘアの女性"
       },
@@ -140,6 +166,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ボブヘアの女性のありがとう"
       },
@@ -153,6 +182,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女性",
         "ありがとう",
@@ -170,6 +202,9 @@
         "disgust"
       ],
       "id": "242083235",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "無言で見つめる女性の…。"
       },
@@ -183,6 +218,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "女性",
         "無言",
@@ -200,6 +239,9 @@
         "confusion"
       ],
       "id": "242083236",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ぽかんと口を開けて驚く女性"
       },
@@ -213,6 +255,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女性",
         "驚き",
@@ -230,6 +275,9 @@
         "joy"
       ],
       "id": "242083237",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "頬を真っ赤にして照れる女性"
       },
@@ -243,6 +291,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女性",
         "照れ",
@@ -259,10 +310,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "242083238",
       "intent": [
         "answer",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "へぇ〜そうなんだ〜と相槌を打つ人"
@@ -283,7 +338,8 @@
         "へぇ",
         "ゆるい",
         "会話"
-      ]
+      ],
+      "text_ja": "へぇ〜"
     },
     {
       "description": {
@@ -293,7 +349,11 @@
         "anger",
         "disgust"
       ],
+      "has_text": true,
       "id": "242083239",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "口を尖らせてブーブーと不満げな人"
       },
@@ -313,7 +373,8 @@
         "拗ねる",
         "不機嫌",
         "ゆるい"
-      ]
+      ],
+      "text_ja": "ブー"
     },
     {
       "description": {
@@ -324,6 +385,9 @@
         "tired"
       ],
       "id": "242083240",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ジト目でしょんぼりする短髪の人"
       },
@@ -337,6 +401,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ジト目",
         "しょんぼり",
@@ -354,6 +421,9 @@
         "disgust"
       ],
       "id": "242083241",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "口を結んで不満をこらえる短髪の人"
       },
@@ -383,10 +453,15 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "242083242",
       "intent": [
         "comfort",
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "優しく微笑むおつかれさまでした"
@@ -401,13 +476,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おつかれさまでした",
         "労い",
         "笑顔",
         "挨拶",
         "敬語"
-      ]
+      ],
+      "text_ja": "おつかれさまでした"
     },
     {
       "description": {
@@ -421,6 +500,9 @@
       "intent": [
         "answer",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "片手を挙げてはーい"
@@ -452,6 +534,10 @@
         "surprise"
       ],
       "id": "242083244",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "呆れて口を開ける緑の服の人"
       },
@@ -465,6 +551,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "呆れ",
         "半目",
@@ -482,6 +571,10 @@
         "excitement"
       ],
       "id": "242083245",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "ニカッと笑ってピースする人"
       },
@@ -512,6 +605,9 @@
         "tired"
       ],
       "id": "242083246",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "渋い顔で耐える白いクマ風キャラ"
       },
@@ -525,6 +621,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "minimal"
+      ],
       "tags": [
         "クマ",
         "ゆるい",
@@ -542,6 +642,9 @@
         "confusion"
       ],
       "id": "242083247",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "汗だくで目を泳がせる白いクマ風キャラ"
       },
@@ -572,6 +675,9 @@
         "joy"
       ],
       "id": "242083248",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "のんびり微笑む白いクマ風キャラ"
       },
@@ -585,6 +691,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "minimal"
+      ],
       "tags": [
         "クマ",
         "笑顔",
@@ -601,6 +711,9 @@
         "surprise"
       ],
       "id": "242083249",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "目を見開いて唖然とする白いクマ風キャラ"
       },
@@ -614,6 +727,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "クマ",
         "驚き",
@@ -631,6 +747,9 @@
         "confusion"
       ],
       "id": "242083250",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "困り眉で微笑む白いクマ風キャラ"
       },
@@ -661,6 +780,9 @@
         "sadness"
       ],
       "id": "242083251",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "目を閉じて嘆く白いクマ風キャラ"
       },
@@ -691,6 +813,10 @@
         "calm"
       ],
       "id": "242083252",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "太眉と口ひげのダンディな白いクマ風キャラ"
       },
@@ -704,6 +830,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "クマ",
         "ひげ",
@@ -721,6 +850,9 @@
         "confusion"
       ],
       "id": "242083253",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぽかんと上を見る白いクマ風キャラ"
       },
@@ -734,6 +866,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "クマ",
         "ぽかん",
@@ -750,6 +885,9 @@
         "anger"
       ],
       "id": "242083254",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "鋭く睨みつける白いクマ風キャラ"
       },
@@ -779,6 +917,10 @@
         "joy"
       ],
       "id": "242083255",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ウィンクしててへぺろする白いクマ風キャラ"
       },
@@ -792,6 +934,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "クマ",
         "てへぺろ",
@@ -809,6 +954,9 @@
         "joy"
       ],
       "id": "242083256",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "目を細めてほっこり笑う白いクマ風キャラ"
       },
@@ -822,6 +970,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "クマ",
         "ほっこり",
@@ -839,6 +990,9 @@
         "tired"
       ],
       "id": "242083257",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "半目で口を開けて呆れる白いクマ風キャラ"
       },
@@ -852,6 +1006,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "クマ",
         "呆れ",
@@ -871,6 +1028,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "明るく挨拶するオハヨー!!"
       },
@@ -884,6 +1044,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "クマ",
         "オハヨー",
@@ -900,6 +1063,9 @@
         "tired"
       ],
       "id": "242083259",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "眠気の泡を浮かべるクソねみ〜"
       },
@@ -931,6 +1097,9 @@
       "id": "242083260",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "にやりと共感するそれなー"
@@ -965,6 +1134,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "渋い顔で不満を漏らすえー"
       },
@@ -994,9 +1166,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "242083262",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "満面の笑みで称える神!!"
@@ -1017,7 +1193,8 @@
         "称賛",
         "最高",
         "ありがとう"
-      ]
+      ],
+      "text_ja": "神"
     },
     {
       "description": {
@@ -1027,7 +1204,11 @@
         "joy",
         "disgust"
       ],
+      "has_text": true,
       "id": "242083263",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ジト目でツッコむそれは草"
       },
@@ -1041,13 +1222,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "クマ",
         "それは草",
         "草",
         "ツッコミ",
         "笑い"
-      ]
+      ],
+      "text_ja": "それは"
     },
     {
       "description": {
@@ -1057,6 +1242,9 @@
         "anger"
       ],
       "id": "242083264",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "怒り顔の尖り耳キャラ"
       },
@@ -1087,6 +1275,9 @@
         "calm"
       ],
       "id": "242083265",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ニヤリとほくそ笑む猫風キャラ"
       },
@@ -1100,6 +1291,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "ニヤリ",
@@ -1117,6 +1311,9 @@
         "calm"
       ],
       "id": "242083266",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "まつげ付きで可愛く微笑む猫風キャラ"
       },
@@ -1130,6 +1327,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "笑顔",
@@ -1147,6 +1347,9 @@
         "fear"
       ],
       "id": "242083267",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "目が充血して呆然とする猫風キャラ"
       },
@@ -1160,6 +1363,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "衝撃",
@@ -1176,6 +1382,9 @@
         "joy"
       ],
       "id": "242083268",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "歯を見せてニッと笑う猫風キャラ"
       },
@@ -1189,6 +1398,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "ニッ",
@@ -1206,6 +1418,9 @@
         "excitement"
       ],
       "id": "242083269",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "大きく口を開けて無邪気に笑う猫風キャラ"
       },
@@ -1219,6 +1434,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "猫",
         "大笑い",

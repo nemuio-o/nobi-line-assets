@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、同意・慰め・気遣い・了解・OKなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +18,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "208279371",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "黒板にチョークで書いたおはようございます"
@@ -31,7 +45,8 @@
         "おはようございます",
         "太陽",
         "朝の挨拶"
-      ]
+      ],
+      "text_ja": "おはようございます。"
     },
     {
       "description": {
@@ -41,10 +56,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "208279373",
       "intent": [
         "greeting",
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "葉っぱのリースとhave a nice dayの黒板"
@@ -65,7 +84,8 @@
         "have a nice day",
         "リース",
         "ボタニカル"
-      ]
+      ],
+      "text_ja": "have a nice day"
     },
     {
       "description": {
@@ -108,6 +128,9 @@
       "id": "208279377",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "三日月と星のおやすみ黒板"
@@ -155,6 +178,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "黒板",
         "チョーク",
@@ -171,9 +197,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "208279381",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "food",
+        "object"
       ],
       "name": {
         "ja": "オムライスとごはんは？の黒板"
@@ -194,7 +225,8 @@
         "ごはんは",
         "オムライス",
         "食事"
-      ]
+      ],
+      "text_ja": "本日のmenu"
     },
     {
       "description": {
@@ -204,9 +236,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "208279383",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ピンクの雲枠とThank youの黒板"
@@ -221,13 +257,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "黒板",
         "チョーク",
         "Thank you",
         "感謝",
         "スマイル"
-      ]
+      ],
+      "text_ja": "Thank you"
     },
     {
       "description": {
@@ -236,6 +276,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "208279385",
       "intent": [
         "apology"
@@ -259,7 +300,8 @@
         "ごめんなさい",
         "謝罪",
         "涙"
-      ]
+      ],
+      "text_ja": "ごめんなさい。"
     },
     {
       "description": {
@@ -269,9 +311,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "208279387",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "カラフルな風船と祝の黒板"
@@ -286,13 +332,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "黒板",
         "チョーク",
         "祝",
         "風船",
         "お祝い"
-      ]
+      ],
+      "text_ja": "祝"
     },
     {
       "description": {
@@ -320,6 +371,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "黒板",
         "チョーク",
@@ -335,10 +389,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "208279391",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "縦書きでよろしくお願いしますの黒板"
@@ -353,13 +411,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "黒板",
         "チョーク",
         "よろしくお願いします",
         "縦書き",
         "学校"
-      ]
+      ],
+      "text_ja": "〇月×日"
     },
     {
       "description": {
@@ -372,6 +434,9 @@
       "intent": [
         "celebrate",
         "encourage"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "大きな花丸とよくできましたの黒板"
@@ -401,6 +466,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "208279395",
       "intent": [
         "agree",
@@ -425,7 +491,8 @@
         "いいね",
         "グッド",
         "親指"
-      ]
+      ],
+      "text_ja": "いいね"
     },
     {
       "description": {
@@ -434,6 +501,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "208279397",
       "intent": [
         "ok",
@@ -458,7 +526,8 @@
         "OK",
         "ハンドサイン",
         "了解"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -502,7 +571,11 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "208279401",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "指差しポーズとPointの黒板"
       },
@@ -522,7 +595,8 @@
         "Point",
         "重要",
         "指差し"
-      ]
+      ],
+      "text_ja": "Point"
     },
     {
       "description": {
@@ -549,6 +623,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "黒板",
         "チョーク",
@@ -569,6 +646,9 @@
         "answer",
         "ok"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "手紙イラストと連絡するねの黒板"
       },
@@ -582,6 +662,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "黒板",
         "チョーク",
@@ -597,9 +680,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "208279407",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "四つ葉とmemo連絡下さいの黒板"
@@ -620,7 +707,8 @@
         "連絡下さい",
         "メモ",
         "クローバー"
-      ]
+      ],
+      "text_ja": "memo"
     },
     {
       "description": {
@@ -630,10 +718,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "208279409",
       "intent": [
         "farewell",
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "チョーク猫が気をつけてと呼びかける黒板"
@@ -648,13 +740,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "黒板",
         "チョーク",
         "気をつけて",
         "猫",
         "見送り"
-      ]
+      ],
+      "text_ja": "気をつけて！"
     },
     {
       "description": {
@@ -664,9 +760,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "208279411",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ショートケーキとごゆっくりの黒板"
@@ -687,7 +787,8 @@
         "ごゆっくり",
         "ケーキ",
         "休憩"
-      ]
+      ],
+      "text_ja": "ごゆっくり…"
     },
     {
       "description": {
@@ -697,7 +798,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "208279413",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "五線譜の音符でウレシイと描く黒板"
       },
@@ -717,7 +822,8 @@
         "ウレシイ",
         "音符",
         "五線譜"
-      ]
+      ],
+      "text_ja": "ウ・レ・シ・イ"
     },
     {
       "description": {
@@ -727,6 +833,10 @@
         "sadness"
       ],
       "id": "208279415",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "雨傘とBad...の黒板"
       },
@@ -757,9 +867,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "208279417",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "桜の花びらとバイバイの黒板"
@@ -780,7 +894,8 @@
         "バイバイ",
         "桜",
         "見送り"
-      ]
+      ],
+      "text_ja": "バイバイ"
     },
     {
       "description": {
@@ -789,9 +904,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "208279419",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "目覚まし時計と何時？の黒板"
@@ -812,7 +931,8 @@
         "何時",
         "時計",
         "待ち合わせ"
-      ]
+      ],
+      "text_ja": "何時？"
     },
     {
       "description": {
@@ -823,6 +943,10 @@
         "tired"
       ],
       "id": "208279421",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "居眠りパンダと休み時間の黒板"
       },
@@ -851,6 +975,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "208279423",
       "intent": [
         "request"
@@ -868,13 +993,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "黒板",
         "チョーク",
         "あそぼ",
         "まるばつゲーム",
         "お誘い"
-      ]
+      ],
+      "text_ja": "あ・そ・ぼ"
     },
     {
       "description": {
@@ -883,6 +1012,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "208279425",
       "intent": [
         "agree",
@@ -907,7 +1037,8 @@
         "うん",
         "返事",
         "相槌"
-      ]
+      ],
+      "text_ja": "うん"
     },
     {
       "description": {
@@ -933,6 +1064,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "黒板",
         "チョーク",
@@ -1014,9 +1148,13 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "208279429",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "湯気カップとお疲れ様の黒板"
@@ -1031,13 +1169,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "黒板",
         "チョーク",
         "お疲れ様",
         "コーヒー",
         "労い"
-      ]
+      ],
+      "text_ja": "お疲れ様"
     },
     {
       "description": {
@@ -1046,10 +1188,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "208279430",
       "intent": [
         "comfort",
         "encourage"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "雲と虹のなるようになる黒板"
@@ -1064,13 +1210,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "黒板",
         "チョーク",
         "なるようになる",
         "虹",
         "励まし"
-      ]
+      ],
+      "text_ja": "なるようになる。"
     },
     {
       "description": {
@@ -1080,7 +1230,11 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "208279431",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "虹色グラデーションの幸の黒板"
       },
@@ -1094,13 +1248,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "黒板",
         "チョーク",
         "幸",
         "幸せ",
         "カラフル"
-      ]
+      ],
+      "text_ja": "幸"
     },
     {
       "description": {
@@ -1109,6 +1268,7 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "208279432",
       "name": {
         "ja": "白い吹き出しのビックリマーク黒板"
@@ -1123,13 +1283,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "黒板",
         "チョーク",
         "ビックリマーク",
         "驚き",
         "吹き出し"
-      ]
+      ],
+      "text_ja": "！"
     },
     {
       "description": {
@@ -1138,6 +1302,7 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "208279433",
       "intent": [
         "question"
@@ -1155,13 +1320,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "黒板",
         "チョーク",
         "ハテナ",
         "疑問",
         "吹き出し"
-      ]
+      ],
+      "text_ja": "？"
     },
     {
       "description": {
@@ -1171,6 +1340,9 @@
         "joy"
       ],
       "id": "208279434",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "キラキラに囲まれた男の子の似顔絵黒板"
       },
@@ -1184,6 +1356,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "pop"
+      ],
       "tags": [
         "黒板",
         "チョーク",
@@ -1200,6 +1376,10 @@
         "joy"
       ],
       "id": "208279435",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "ピンクの花に囲まれた女の子の似顔絵黒板"
       },
@@ -1213,6 +1393,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "黒板",
         "チョーク",
@@ -1229,6 +1412,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "208279436",
       "name": {
         "ja": "ピースするへのへのもへじのイェーイ黒板"
@@ -1249,7 +1433,8 @@
         "へのへのもへじ",
         "イェーイ",
         "ピース"
-      ]
+      ],
+      "text_ja": "イェーイ"
     },
     {
       "description": {
@@ -1259,7 +1444,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "208279437",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "相合傘とLOVEの黒板"
       },
@@ -1273,13 +1463,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "黒板",
         "チョーク",
         "相合傘",
         "LOVE",
         "ハート"
-      ]
+      ],
+      "text_ja": "××"
     }
   ],
   "license": "CC0-1.0",

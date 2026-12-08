@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、別れ・おやすみ・あいさつ・質問などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +19,13 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "945875665",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "眠そうな枕と布団の枕が待ってる"
@@ -31,7 +46,8 @@
         "枕が待ってる",
         "睡眠",
         "夜更かし"
-      ]
+      ],
+      "text_ja": "枕が待ってる"
     },
     {
       "description": {
@@ -41,7 +57,11 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "945875666",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "震える目覚まし時計の就寝アラームセット"
       },
@@ -61,7 +81,8 @@
         "就寝",
         "睡眠",
         "準備"
-      ]
+      ],
+      "text_ja": "就寝アラームセット"
     },
     {
       "description": {
@@ -71,9 +92,13 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "945875667",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "すっぽり潜り込んだ布団に入った"
@@ -94,7 +119,8 @@
         "就寝",
         "おやすみ",
         "ベッド"
-      ]
+      ],
+      "text_ja": "布団に入った"
     },
     {
       "description": {
@@ -105,6 +131,10 @@
         "tired"
       ],
       "id": "945875668",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "拳を握って今日こそ早く寝ると決意する男性とスマホ"
       },
@@ -134,7 +164,12 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "945875669",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "夜空画面に切り替わるナイトモード入！のスマホ"
       },
@@ -154,7 +189,8 @@
         "夜",
         "就寝準備",
         "月"
-      ]
+      ],
+      "text_ja": "ナイトモード入！"
     },
     {
       "description": {
@@ -165,6 +201,10 @@
         "tired"
       ],
       "id": "945875670",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "画面輝度バーの明るさ下げたよ"
       },
@@ -198,6 +238,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "スマホと充電器が並ぶ寝る準備できた"
       },
@@ -227,6 +270,10 @@
         "calm"
       ],
       "id": "945875672",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ブルーライトカット眼鏡をかける今夜は対策中の男性"
       },
@@ -260,6 +307,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "キラキラ目で誘うあと一分だけのスマホ"
       },
@@ -273,6 +323,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "スマホ",
         "あと一分だけ",
@@ -288,7 +341,12 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "945875674",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "暗い部屋で通知きてると気づくパジャマ男性"
       },
@@ -308,7 +366,8 @@
         "スマホ",
         "夜",
         "驚き"
-      ]
+      ],
+      "text_ja": "！"
     },
     {
       "description": {
@@ -318,7 +377,11 @@
         "excitement",
         "tired"
       ],
+      "has_text": true,
       "id": "945875675",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "動画再生画面の一本だけ"
       },
@@ -338,7 +401,8 @@
         "夜更かし",
         "スマホ",
         "再生"
-      ]
+      ],
+      "text_ja": "一本だけ"
     },
     {
       "description": {
@@ -349,6 +413,9 @@
         "tired"
       ],
       "id": "945875676",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "SNS画面の最後まで見ちゃう"
       },
@@ -378,7 +445,11 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "945875677",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "開いた本と続きが気になる"
       },
@@ -398,7 +469,8 @@
         "続きが気になる",
         "夜更かし",
         "漫画"
-      ]
+      ],
+      "text_ja": "続きが"
     },
     {
       "description": {
@@ -409,6 +481,9 @@
         "tired"
       ],
       "id": "945875678",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "カラフルなパズル盤面の区切れない"
       },
@@ -422,6 +497,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "パズルゲーム",
         "ゲーム",
@@ -442,6 +520,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "呆れた顔のスマホがまだ見るの？と問うイラスト"
       },
@@ -455,6 +536,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "スマホ",
         "まだ見るの",
@@ -472,6 +556,9 @@
         "joy"
       ],
       "id": "945875680",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "目を輝かせて僕も見ちゃうと言うスマホ"
       },
@@ -485,6 +572,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "スマホ",
         "僕も見ちゃう",
@@ -500,7 +590,12 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "945875681",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ベッドに座ってまぶた限界と半目になる男性"
       },
@@ -520,7 +615,8 @@
         "眠い",
         "ベッド",
         "夜更かし"
-      ]
+      ],
+      "text_ja": "まぶた限界"
     },
     {
       "description": {
@@ -530,7 +626,12 @@
         "tired",
         "joy"
       ],
+      "has_text": true,
       "id": "945875682",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "布団でスマホを2時間見てたと笑顔で語る男性"
       },
@@ -550,7 +651,8 @@
         "布団",
         "パジャマ",
         "あるある"
-      ]
+      ],
+      "text_ja": "スマホを2時間見てた"
     },
     {
       "description": {
@@ -559,6 +661,7 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "945875683",
       "name": {
         "ja": "へにょっと潰れた枕のもう沈みそう"
@@ -579,7 +682,8 @@
         "眠い",
         "睡眠",
         "限界"
-      ]
+      ],
+      "text_ja": "もう沈みそう"
     },
     {
       "description": {
@@ -588,7 +692,11 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "945875684",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "青い画面で僕も眠いよとうとうとするスマホ"
       },
@@ -608,7 +716,8 @@
         "眠い",
         "おやすみ",
         "夜更かし"
-      ]
+      ],
+      "text_ja": "ZZZ"
     },
     {
       "description": {
@@ -621,6 +730,10 @@
       "id": "945875685",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "鳴り響く時計にもう鳴るの？と顔をしかめる男性"
@@ -651,6 +764,10 @@
         "tired"
       ],
       "id": "945875686",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "枕に沈んでまぶたが重いと呟く男性"
       },
@@ -680,9 +797,13 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "945875687",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "充電しながら僕も休むねと眠るスマホ"
@@ -703,7 +824,8 @@
         "僕も休むね",
         "おやすみ",
         "睡眠"
-      ]
+      ],
+      "text_ja": "ZZZ"
     },
     {
       "description": {
@@ -716,6 +838,9 @@
       "id": "945875688",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "スマホと充電器が安らぐ電源つないで寝よう"
@@ -745,7 +870,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "945875689",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "差し込み口に向かう充電コードの端子にぴたり"
       },
@@ -765,7 +894,8 @@
         "スマホ",
         "就寝準備",
         "ガジェット"
-      ]
+      ],
+      "text_ja": "端子にぴたり"
     },
     {
       "description": {
@@ -775,6 +905,9 @@
         "tired"
       ],
       "id": "945875690",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "赤ゲージ寸前の電池もへとへと"
       },
@@ -807,6 +940,10 @@
       "id": "945875691",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "棚にスマホを置いて通知は朝に確認する男性"
@@ -841,6 +978,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "暗い画面で画面オフだよと眠るスマホ"
       },
@@ -870,9 +1010,13 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "945875693",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "枕に顔を埋めて頭、預けるねと眠る男性"
@@ -893,7 +1037,8 @@
         "頭預けるね",
         "睡眠",
         "おやすみ"
-      ]
+      ],
+      "text_ja": "ZZZ"
     },
     {
       "description": {
@@ -903,7 +1048,11 @@
         "surprise",
         "tired"
       ],
+      "has_text": true,
       "id": "945875694",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "注意マークと目覚まし時計の二度寝注意報"
       },
@@ -923,7 +1072,8 @@
         "二度寝",
         "寝坊",
         "朝"
-      ]
+      ],
+      "text_ja": "二度寝注意報"
     },
     {
       "description": {
@@ -937,6 +1087,9 @@
       "intent": [
         "comfort",
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ベッドの上でまくらへどうぞと誘う枕"
@@ -967,7 +1120,12 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "945875696",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "目覚ましの横で眠る起床まであと少しの男性"
       },
@@ -987,7 +1145,8 @@
         "目覚まし時計",
         "朝",
         "睡眠"
-      ]
+      ],
+      "text_ja": "起床まであと少し"
     },
     {
       "description": {
@@ -1000,6 +1159,10 @@
       "id": "945875697",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "朝日の窓辺でぼんやり朝だね、と起きる男性"
@@ -1029,9 +1192,14 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "945875698",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "寝癖頭で起床、まだ夢心地のパジャマ男性"
@@ -1052,7 +1220,8 @@
         "まだ夢心地",
         "朝",
         "眠い"
-      ]
+      ],
+      "text_ja": "起床、"
     },
     {
       "description": {
@@ -1062,7 +1231,11 @@
         "tired",
         "surprise"
       ],
+      "has_text": true,
       "id": "945875699",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "寝ぼけ顔で光る朝の通知だ…のスマホ"
       },
@@ -1082,7 +1255,8 @@
         "朝",
         "充電",
         "通知"
-      ]
+      ],
+      "text_ja": "朝の通知だ…"
     },
     {
       "description": {
@@ -1092,6 +1266,10 @@
         "tired"
       ],
       "id": "945875700",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "布団から手を伸ばすアラームが遠い…の男性"
       },
@@ -1121,7 +1299,11 @@
         "tired",
         "confusion"
       ],
+      "has_text": true,
       "id": "945875701",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "汗をかいて光る深夜あるあるのスマホ"
       },
@@ -1141,7 +1323,8 @@
         "夜更かし",
         "汗",
         "眠い"
-      ]
+      ],
+      "text_ja": "深夜あるある"
     },
     {
       "description": {
@@ -1154,6 +1337,10 @@
       "id": "945875702",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "スマホから手を離して朝の頭で返すと言う男性"
@@ -1184,7 +1371,11 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "945875703",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "通知バッジを光らせ新着だけ見ようと誘うスマホ"
       },
@@ -1198,13 +1389,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "スマホ",
         "新着だけ見よう",
         "通知",
         "夜更かし",
         "誘惑"
-      ]
+      ],
+      "text_ja": "！"
     },
     {
       "description": {
@@ -1218,6 +1413,10 @@
       "intent": [
         "ok",
         "farewell"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "敬礼して消灯時刻守るよと誓う男性とスマホ"

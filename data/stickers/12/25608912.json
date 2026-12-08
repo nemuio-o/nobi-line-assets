@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、慰め・気遣い・了解・OK・同意などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +18,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "650344734",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "牛乳パックとパンでおはようと挨拶するシマエナガ"
@@ -31,7 +46,8 @@
         "朝",
         "牛乳",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おはよう"
     },
     {
       "description": {
@@ -41,9 +57,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "650344735",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "いちご柄の下でHELLOと寄り添う2羽のシマエナガ"
@@ -64,7 +85,8 @@
         "挨拶",
         "いちご",
         "仲良し"
-      ]
+      ],
+      "text_ja": "HELLO"
     },
     {
       "description": {
@@ -74,10 +96,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "650344736",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "木のうろから顔を出しりょと答えるシマエナガ"
@@ -98,7 +124,8 @@
         "了解",
         "木",
         "森"
-      ]
+      ],
+      "text_ja": "りょ"
     },
     {
       "description": {
@@ -113,6 +140,10 @@
         "answer",
         "ok"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "花を飾ったグラスの横ではーいと返事するシマエナガ"
       },
@@ -126,6 +157,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シマエナガ",
         "ヒヨコ",
@@ -142,10 +176,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "650344738",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "レンガ看板の上ではい！かしこまりましたのシマエナガ"
@@ -160,13 +198,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シマエナガ",
         "ヒヨコ",
         "かしこまりました",
         "敬語",
         "承諾"
-      ]
+      ],
+      "text_ja": "かしこまりました"
     },
     {
       "description": {
@@ -176,10 +218,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "650344739",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "シャボン玉のOとKを吹いてOKと伝えるシマエナガ"
@@ -194,13 +240,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シマエナガ",
         "OK",
         "シャボン玉",
         "了解",
         "ゆるかわ"
-      ]
+      ],
+      "text_ja": "O"
     },
     {
       "description": {
@@ -228,6 +278,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "シマエナガ",
         "了解です",
@@ -244,10 +298,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "650344741",
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "切り株の上で大丈夫ですと優しく伝えるシマエナガ"
@@ -268,7 +326,8 @@
         "大丈夫です",
         "切り株",
         "優しい"
-      ]
+      ],
+      "text_ja": "大丈夫です"
     },
     {
       "description": {
@@ -281,6 +340,10 @@
       "id": "650344742",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "花とリボンに囲まれありがとうと微笑むシマエナガ"
@@ -315,6 +378,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "花柄の丸背景でありがとううれしいと喜ぶシマエナガ"
       },
@@ -347,6 +413,9 @@
       "id": "650344744",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "黄色い花輪の上でThank youとウインクするシマエナガ"
@@ -381,6 +450,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "四つ葉の枠内でありがとうございますと感謝するシマエナガ"
       },
@@ -394,6 +467,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シマエナガ",
         "ヒヨコ",
@@ -410,9 +486,13 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "650344746",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "枝の上でどういたしましてと看板を下げるシマエナガ"
@@ -427,13 +507,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シマエナガ",
         "どういたしまして",
         "木",
         "看板",
         "丁寧"
-      ]
+      ],
+      "text_ja": "どういたしまして"
     },
     {
       "description": {
@@ -447,6 +531,10 @@
       "intent": [
         "thanks",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "リンゴを持ってこちらこそですと伝えるシマエナガ"
@@ -477,9 +565,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "650344748",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ヒヨコと並んでうんうんと優しく頷くシマエナガ"
@@ -500,7 +593,8 @@
         "うんうん",
         "相槌",
         "優しい"
-      ]
+      ],
+      "text_ja": "うんうん"
     },
     {
       "description": {
@@ -510,9 +604,15 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "650344749",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "花カゴに入ってほんのきもちですと贈るシマエナガ"
@@ -527,13 +627,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シマエナガ",
         "ヒヨコ",
         "ほんのきもちです",
         "花カゴ",
         "贈り物"
-      ]
+      ],
+      "text_ja": "ほんのきもちです"
     },
     {
       "description": {
@@ -543,10 +647,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "650344750",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "コーヒーカップを持ってはおつかれさまのシマエナガ"
@@ -567,7 +675,8 @@
         "コーヒー",
         "労い",
         "バナナ"
-      ]
+      ],
+      "text_ja": "おつかれさま"
     },
     {
       "description": {
@@ -582,6 +691,9 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "クローバー枠で今日も1日お疲れさまですのシマエナガ"
       },
@@ -595,6 +707,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シマエナガ",
         "お疲れさまです",
@@ -611,10 +726,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "650344752",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "木枠ボードの横でよろしくお願いしますと挨拶するシマエナガ"
@@ -629,13 +749,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シマエナガ",
         "ヒヨコ",
         "よろしくお願いします",
         "敬語",
         "挨拶"
-      ]
+      ],
+      "text_ja": "よろしくお願いします"
     },
     {
       "description": {
@@ -645,9 +769,14 @@
         "love",
         "gratitude"
       ],
+      "has_text": true,
       "id": "650344753",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "大きなハートの上でお願いしますと手を合わせるシマエナガ"
@@ -662,13 +791,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シマエナガ",
         "ヒヨコ",
         "お願いします",
         "ハート",
         "依頼"
-      ]
+      ],
+      "text_ja": "お願いします"
     },
     {
       "description": {
@@ -679,6 +812,10 @@
         "excitement"
       ],
       "id": "650344754",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "大きなパンケーキの前でわ〜い！！と喜ぶシマエナガ"
       },
@@ -712,6 +849,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "木の看板の前でご都合いかが？と尋ねるシマエナガ"
       },
@@ -725,6 +866,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シマエナガ",
         "ご都合いかが",
@@ -745,6 +889,10 @@
       "intent": [
         "farewell",
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "虹の上から顔を出しよい1日をのシマエナガ"
@@ -776,6 +924,9 @@
         "excitement"
       ],
       "id": "650344757",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "フラフープを回しながらたのしみ♪と弾むシマエナガ"
       },
@@ -808,6 +959,10 @@
       "id": "650344758",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "花アーチの下で身体に気をつけてねと気遣うシマエナガ"
@@ -843,6 +998,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "草花と蝶の中で喜んでと弾むシマエナガ"
       },
@@ -856,6 +1015,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シマエナガ",
         "喜んで",
@@ -872,9 +1034,14 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "650344760",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "大きな緑の木からおだいじにと見守るシマエナガ"
@@ -895,7 +1062,8 @@
         "おだいじに",
         "木",
         "お見舞い"
-      ]
+      ],
+      "text_ja": "おだいじに"
     },
     {
       "description": {
@@ -909,6 +1077,9 @@
       "intent": [
         "question",
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "花に囲まれ大丈夫ですか？と心配するシマエナガ"
@@ -1043,6 +1214,10 @@
         "comfort",
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "小枝のリースの中で気をつけてねと寄り添う2羽"
       },
@@ -1075,6 +1250,10 @@
       "id": "650344766",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "スマホを抱えてまたLINEしますと伝えるシマエナガ"
@@ -1141,6 +1320,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "花に囲まれておめでとうと祝福するシマエナガ"
       },
@@ -1154,6 +1336,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シマエナガ",
         "おめでとう",
@@ -1174,6 +1359,9 @@
       "id": "650344769",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "プレゼント箱から顔を出してHappy Birthdayのシマエナガ"
@@ -1208,6 +1396,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "風船に乗ってまたねと飛んでいくシマエナガ"
       },
@@ -1240,6 +1431,9 @@
       "id": "650344771",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "星空の窓辺でこんばんはと挨拶するシマエナガ"
@@ -1274,6 +1468,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "歯ブラシ入りマグカップでGood nightのシマエナガ"
       },
@@ -1303,9 +1500,14 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "650344773",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "三日月の下で帽子をかぶりおやすみなさいのシマエナガ"
@@ -1326,7 +1528,8 @@
         "おやすみなさい",
         "三日月",
         "睡眠"
-      ]
+      ],
+      "text_ja": "おやすみなさい"
     }
   ],
   "license": "CC0-1.0",

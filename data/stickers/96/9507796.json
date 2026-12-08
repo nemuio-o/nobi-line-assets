@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、お願い・質問・返答などのやり取りに使えるくだけたネット・若者風表現のスタンプセット（全40種）。"
+    },
+    "tone": "slang"
+  },
   "items": [
     {
       "description": {
@@ -7,9 +18,13 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "246650214",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "びっくりする白い子猫のえ!?マジ!?"
@@ -24,13 +39,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "子猫",
         "驚き",
         "マジ",
         "質問",
         "手描き"
-      ]
+      ],
+      "text_ja": "え!?"
     },
     {
       "description": {
@@ -40,7 +59,12 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "246650215",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "小さく呟く白い子犬のリ・ア・ル・ガ・チ"
       },
@@ -54,13 +78,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "子犬",
         "リアルガチ",
         "ハート",
         "真剣",
         "かわいい"
-      ]
+      ],
+      "text_ja": "リ・ア・ル・ガ・チ"
     },
     {
       "description": {
@@ -70,9 +99,13 @@
         "calm",
         "excitement"
       ],
+      "has_text": true,
       "id": "246650216",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "足を組んで尋ねる白い子猫のボクの命令は?"
@@ -93,7 +126,8 @@
         "命令",
         "ツンデレ",
         "質問"
-      ]
+      ],
+      "text_ja": "ボクの命令は?"
     },
     {
       "description": {
@@ -103,9 +137,14 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "246650217",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ハートに囲まれる白い子犬のぜったい"
@@ -120,13 +159,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "子犬",
         "絶対",
         "ハート",
         "愛情",
         "かわいい"
-      ]
+      ],
+      "text_ja": "ぜった♡い"
     },
     {
       "description": {
@@ -136,7 +179,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "246650218",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハートを添えて褒める白い子犬のしゅてき"
       },
@@ -150,13 +198,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "子犬",
         "素敵",
         "褒める",
         "ハート",
         "うっとり"
-      ]
+      ],
+      "text_ja": "しゅてき"
     },
     {
       "description": {
@@ -167,6 +219,9 @@
         "disgust"
       ],
       "id": "246650219",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "怒りマークを浮かべる白い子猫のうっっざ"
       },
@@ -196,9 +251,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "246650220",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "素早く手招きする白い子猫のあそんであげます"
@@ -219,7 +278,8 @@
         "ツンデレ",
         "誘い",
         "シュッ"
-      ]
+      ],
+      "text_ja": "あそんであげます"
     },
     {
       "description": {
@@ -229,7 +289,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "246650221",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "子犬たちに囲まれる白い子猫のわーいわーい"
       },
@@ -249,7 +313,8 @@
         "わーい",
         "はしゃぐ",
         "仲良し"
-      ]
+      ],
+      "text_ja": "わ♡いわ♡い"
     },
     {
       "description": {
@@ -259,9 +324,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "246650222",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "買い物袋を抱える白い子犬の買っといたよ"
@@ -276,13 +346,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "子犬",
         "買い物",
         "報告",
         "親切",
         "かわいい"
-      ]
+      ],
+      "text_ja": "買っといたよ"
     },
     {
       "description": {
@@ -292,9 +366,13 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "246650223",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "子犬を撫でて褒める白い子猫のよくできました"
@@ -315,7 +393,8 @@
         "よくできました",
         "撫でる",
         "褒める"
-      ]
+      ],
+      "text_ja": "よくできました"
     },
     {
       "description": {
@@ -325,9 +404,14 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "246650224",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "尻尾を振る白い子犬のぼくらのぶんとっておくね"
@@ -342,13 +426,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "子犬",
         "もふもふ",
         "キープ",
         "約束",
         "かわいい"
-      ]
+      ],
+      "text_ja": "ぼくらのぶんとっておくね"
     },
     {
       "description": {
@@ -358,9 +446,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "246650225",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "クッションでクッキーを食べる子猫のまかせます"
@@ -381,7 +474,8 @@
         "お願い",
         "くつろぎ",
         "お菓子"
-      ]
+      ],
+      "text_ja": "まかせます よろしくなのです"
     },
     {
       "description": {
@@ -393,6 +487,9 @@
       "id": "246650226",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "指を鳴らして呼び出す白い子猫のパチッ…"
@@ -407,6 +504,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "子猫",
         "ドS",
@@ -423,10 +523,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "246650227",
       "intent": [
         "answer",
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "素早く駆けつける子犬と子猫のおよびでしか"
@@ -441,13 +545,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "子猫",
         "子犬",
         "参上",
         "忠犬",
         "挨拶"
-      ]
+      ],
+      "text_ja": "およびでしか"
     },
     {
       "description": {
@@ -457,9 +565,13 @@
         "excitement",
         "fear"
       ],
+      "has_text": true,
       "id": "246650228",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "両手を広げて叫ぶ白い子猫の信じろー"
@@ -480,7 +592,8 @@
         "必死",
         "説得",
         "叫び"
-      ]
+      ],
+      "text_ja": "信じろー"
     },
     {
       "description": {
@@ -493,6 +606,9 @@
       "id": "246650229",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "舌を出してうっとりする子犬のしんじま〜しゅ"
@@ -507,6 +623,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "子犬",
         "信じる",
@@ -523,7 +643,11 @@
         "disgust",
         "calm"
       ],
+      "has_text": true,
       "id": "246650230",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "冷たい目線で見下す白い子猫の蔑む目"
       },
@@ -543,7 +667,8 @@
         "ジト目",
         "ドS",
         "冷たい"
-      ]
+      ],
+      "text_ja": "蔑む目"
     },
     {
       "description": {
@@ -554,6 +679,10 @@
         "excitement"
       ],
       "id": "246650231",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハートに囲まれて震える子犬のぞわわわぁ"
       },
@@ -583,9 +712,13 @@
         "fear",
         "confusion"
       ],
+      "has_text": true,
       "id": "246650232",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "怯えて後ずさる白い子猫のいったい何を考えているのです"
@@ -606,7 +739,8 @@
         "怯える",
         "質問",
         "困惑"
-      ]
+      ],
+      "text_ja": "いったい何を考えているのです"
     },
     {
       "description": {
@@ -616,7 +750,12 @@
         "love",
         "excitement"
       ],
+      "has_text": true,
       "id": "246650233",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "子猫の妄想でいっぱいの子犬の君の事でいっぱうぃ"
       },
@@ -636,7 +775,8 @@
         "妄想",
         "大好き",
         "ハート"
-      ]
+      ],
+      "text_ja": "君の事でいっぱうぃ"
     },
     {
       "description": {
@@ -646,9 +786,14 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "246650234",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "キラキラおねだりする白い子猫のほしいな"
@@ -663,13 +808,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "子猫",
         "欲しい",
         "おねだり",
         "キラキラ",
         "かわいい"
-      ]
+      ],
+      "text_ja": "ほしいな♥"
     },
     {
       "description": {
@@ -679,7 +829,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "246650235",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "巨大な袋を引きずる子犬のじぇんぶあげゆ"
       },
@@ -693,13 +848,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "子犬",
         "全部あげる",
         "プレゼント",
         "健気",
         "かわいい"
-      ]
+      ],
+      "text_ja": "じぇんぶあげゆ"
     },
     {
       "description": {
@@ -709,9 +868,13 @@
         "confusion",
         "disgust"
       ],
+      "has_text": true,
       "id": "246650236",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "こめかみを指差す白い子猫の大丈夫?(脳みそ)"
@@ -726,13 +889,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "子猫",
         "大丈夫",
         "ツッコミ",
         "毒舌",
         "質問"
-      ]
+      ],
+      "text_ja": "大丈夫?(脳みそ)"
     },
     {
       "description": {
@@ -743,6 +910,10 @@
         "excitement"
       ],
       "id": "246650237",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "頭を抱えて悶える子犬のかわゆすぎてつらひ"
       },
@@ -756,6 +927,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "子犬",
         "かわいい",
@@ -772,9 +946,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "246650238",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "猛スピードで突っ込む白い子猫のとつげきします!"
@@ -795,7 +973,8 @@
         "走る",
         "急ぐ",
         "勢い"
-      ]
+      ],
+      "text_ja": "とつげきします!"
     },
     {
       "description": {
@@ -805,10 +984,15 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "246650239",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "お弁当を用意して待つ子犬の気をつけて来てね"
@@ -829,7 +1013,8 @@
         "待機",
         "お迎え",
         "優しい"
-      ]
+      ],
+      "text_ja": "気をつけて来てね♥"
     },
     {
       "description": {
@@ -839,10 +1024,14 @@
         "sadness",
         "love"
       ],
+      "has_text": true,
       "id": "246650240",
       "intent": [
         "farewell",
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ハンカチで涙を拭く子犬の気をつけて帰ってね"
@@ -863,7 +1052,8 @@
         "気をつけて",
         "寂しい",
         "涙"
-      ]
+      ],
+      "text_ja": "気をつけて帰ってね"
     },
     {
       "description": {
@@ -873,9 +1063,13 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "246650241",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "振り返る白い子猫の君もですよ"
@@ -896,7 +1090,8 @@
         "ツンデレ",
         "気遣い",
         "返事"
-      ]
+      ],
+      "text_ja": "君もですよ"
     },
     {
       "description": {
@@ -906,7 +1101,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "246650242",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "花に囲まれて赤面する子犬のてれてれ"
       },
@@ -920,13 +1120,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "子犬",
         "照れる",
         "赤面",
         "花",
         "かわいい"
-      ]
+      ],
+      "text_ja": "てれてれ"
     },
     {
       "description": {
@@ -939,6 +1143,9 @@
       "id": "246650243",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "そっぽを向く白い子猫のほめてません"
@@ -953,6 +1160,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "子猫",
         "ツンデレ",
@@ -969,7 +1179,11 @@
         "fear",
         "surprise"
       ],
+      "has_text": true,
       "id": "246650244",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "毛を逆立てて怯える白い子猫の変態の気配"
       },
@@ -989,7 +1203,8 @@
         "警戒",
         "ぞわっ",
         "ギャグ"
-      ]
+      ],
+      "text_ja": "変態の気配"
     },
     {
       "description": {
@@ -999,9 +1214,13 @@
         "fear",
         "confusion"
       ],
+      "has_text": true,
       "id": "246650245",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "地面に伏せて目を合わせる子犬のバレた?"
@@ -1022,7 +1241,8 @@
         "バレた",
         "焦り",
         "質問"
-      ]
+      ],
+      "text_ja": "バレた?"
     },
     {
       "description": {
@@ -1032,9 +1252,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "246650246",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "星を浮かべて尋ねるペアの何時頃が良い?"
@@ -1049,13 +1274,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "子猫",
         "子犬",
         "待ち合わせ",
         "時間",
         "質問"
-      ]
+      ],
+      "text_ja": "何時頃が良い?"
     },
     {
       "description": {
@@ -1065,10 +1294,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "246650247",
       "intent": [
         "question",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "地図を広げて相談するペアの待ち合わせどうします"
@@ -1089,7 +1322,8 @@
         "待ち合わせ",
         "相談",
         "予定"
-      ]
+      ],
+      "text_ja": "待ち合わせどうします"
     },
     {
       "description": {
@@ -1099,10 +1333,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "246650248",
       "intent": [
         "answer",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "矢印を並べる白い子犬のURLはっとくね"
@@ -1123,7 +1361,8 @@
         "共有",
         "連絡",
         "おすすめ"
-      ]
+      ],
+      "text_ja": "ここ良さそう♥ URLはっとくね"
     },
     {
       "description": {
@@ -1133,10 +1372,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "246650249",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "マグカップを持つ白い子猫の良いですねそこにしましょう"
@@ -1151,13 +1395,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "子猫",
         "賛成",
         "決定",
         "カフェ",
         "丁寧"
-      ]
+      ],
+      "text_ja": "良いですね そこにしましょう"
     },
     {
       "description": {
@@ -1167,7 +1415,11 @@
         "fear",
         "excitement"
       ],
+      "has_text": true,
       "id": "246650250",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "必死に逃げる白い子猫の命の危機を感じたボクは走った。"
       },
@@ -1187,7 +1439,8 @@
         "全力疾走",
         "危機",
         "ギャグ"
-      ]
+      ],
+      "text_ja": "その時、命の危機を感じたボクは走った。"
     },
     {
       "description": {
@@ -1197,7 +1450,12 @@
         "love",
         "excitement"
       ],
+      "has_text": true,
       "id": "246650251",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "花を持って子猫を追いかける子犬のドドドド"
       },
@@ -1217,7 +1475,8 @@
         "追いかける",
         "花",
         "ギャグ"
-      ]
+      ],
+      "text_ja": "ドドドド"
     },
     {
       "description": {
@@ -1226,9 +1485,13 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "246650252",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "シャーッと威嚇する白い子猫のはなしをきけ!"
@@ -1249,7 +1512,8 @@
         "威嚇",
         "怒り",
         "シャー"
-      ]
+      ],
+      "text_ja": "はなしをきけ!"
     },
     {
       "description": {
@@ -1259,7 +1523,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "246650253",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "寄り添うペアのそんなことより今日もしゅき"
       },
@@ -1279,7 +1548,8 @@
         "好き",
         "仲良し",
         "ハート"
-      ]
+      ],
+      "text_ja": "そんなことより今日もしゅき♥"
     }
   ],
   "license": "CC0-1.0",

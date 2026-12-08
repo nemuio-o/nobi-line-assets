@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、慰め・気遣い・質問・了解・OKなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -25,6 +35,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ネズミ",
         "薬剤師",
@@ -40,6 +53,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "156503487",
       "intent": [
         "ok",
@@ -64,7 +78,8 @@
         "おっけーです",
         "了解",
         "白衣"
-      ]
+      ],
+      "text_ja": "おっけー"
     },
     {
       "description": {
@@ -142,6 +157,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "156503490",
       "intent": [
         "comfort"
@@ -165,7 +181,8 @@
         "おくすりどーぞ",
         "薬袋",
         "お見舞い"
-      ]
+      ],
+      "text_ja": "おくすり"
     },
     {
       "description": {
@@ -175,6 +192,7 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "156503491",
       "intent": [
         "comfort"
@@ -198,7 +216,8 @@
         "おだいじに",
         "お見舞い",
         "白衣"
-      ]
+      ],
+      "text_ja": "おだいじにー"
     },
     {
       "description": {
@@ -225,6 +244,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ネズミ",
         "薬剤師",
@@ -245,6 +267,9 @@
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "手を合わせてよろしくお願いしますと言うネズミ薬剤師"
@@ -340,7 +365,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "156503496",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "眼鏡をクイッと上げて説明しましょうと言うネズミ薬剤師"
       },
@@ -360,7 +389,8 @@
         "説明しましょう",
         "眼鏡",
         "服薬指導"
-      ]
+      ],
+      "text_ja": "説明"
     },
     {
       "description": {
@@ -369,6 +399,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "156503497",
       "name": {
         "ja": "メスシリンダーの陰からちらっと覗くネズミ薬剤師"
@@ -389,7 +420,8 @@
         "ちらっ",
         "メスシリンダー",
         "覗き見"
-      ]
+      ],
+      "text_ja": "ちらっ"
     },
     {
       "description": {
@@ -399,6 +431,7 @@
         "calm",
         "sadness"
       ],
+      "has_text": true,
       "id": "156503498",
       "intent": [
         "question",
@@ -423,7 +456,8 @@
         "大丈夫",
         "心配",
         "気遣い"
-      ]
+      ],
+      "text_ja": "大丈夫？"
     },
     {
       "description": {
@@ -469,6 +503,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "ごはんたべてねろと諭すネズミ薬剤師"
       },
@@ -511,6 +548,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ネズミ",
         "薬剤師",
@@ -654,6 +694,9 @@
         "love"
       ],
       "id": "156503506",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートを浮かべてえへへと照れるネズミ薬剤師"
       },
@@ -700,6 +743,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ネズミ",
         "薬剤師",
@@ -732,6 +778,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ネズミ",
         "薬剤師",
@@ -747,6 +796,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "156503509",
       "name": {
         "ja": "袖で涙をぬぐいぐすんと泣くネズミ薬剤師"
@@ -767,7 +817,8 @@
         "ぐすん",
         "涙",
         "悲しい"
-      ]
+      ],
+      "text_ja": "ぐすん"
     },
     {
       "description": {
@@ -780,6 +831,9 @@
       "id": "156503510",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "カバンを提げて在宅にいってきますと言うネズミ薬剤師"
@@ -794,6 +848,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ネズミ",
         "薬剤師",
@@ -809,6 +866,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "156503511",
       "name": {
         "ja": "受話器と処方箋を持つ疑義照会のネズミ薬剤師"
@@ -829,7 +887,8 @@
         "疑義照会",
         "電話",
         "薬局"
-      ]
+      ],
+      "text_ja": "疑義"
     },
     {
       "description": {
@@ -840,6 +899,9 @@
         "sadness"
       ],
       "id": "156503512",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "パソコンに向かい薬歴おわらん…と嘆くネズミ薬剤師"
       },
@@ -869,6 +931,7 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "156503513",
       "intent": [
         "comfort"
@@ -892,7 +955,8 @@
         "おつかれさまです",
         "ホットミルク",
         "労い"
-      ]
+      ],
+      "text_ja": "HOT MILK"
     },
     {
       "description": {
@@ -931,7 +995,11 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "156503515",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "顔を青ざめてぱたむと倒れ込むネズミ薬剤師"
       },
@@ -951,7 +1019,8 @@
         "ぱたむ",
         "ダウン",
         "限界"
-      ]
+      ],
+      "text_ja": "ぱたむ"
     },
     {
       "description": {
@@ -960,7 +1029,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "156503516",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "お茶を飲んでひとやすみするネズミ薬剤師"
       },
@@ -980,7 +1053,8 @@
         "ひとやすみ",
         "お茶",
         "休憩"
-      ]
+      ],
+      "text_ja": "ひとやすみ"
     },
     {
       "description": {
@@ -1085,7 +1159,11 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "156503520",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "両手に軟膏ベラを構えてすっと凛々しいネズミ薬剤師"
       },
@@ -1105,7 +1183,8 @@
         "軟膏ベラ",
         "二刀流",
         "すっ"
-      ]
+      ],
+      "text_ja": "すっ"
     },
     {
       "description": {
@@ -1128,6 +1207,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ネズミ",
         "薬剤師",
@@ -1191,6 +1273,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ネズミ",
         "薬剤師",
@@ -1221,6 +1306,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ネズミ",
         "薬剤師",

@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、質問・同意・謝罪などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +21,9 @@
       "id": "169225070",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「どうぞ」と羽を差し出す黄緑のインコ"
@@ -25,6 +38,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "インコ",
         "鳥",
@@ -41,6 +57,9 @@
         "joy"
       ],
       "id": "169225071",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「うれしい」と両翼を広げて喜ぶインコ"
       },
@@ -54,6 +73,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "インコ",
         "鳥",
@@ -70,6 +92,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "169225072",
       "intent": [
         "ok",
@@ -88,13 +111,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ロボット",
         "OK",
         "了解",
         "返事",
         "シュール"
-      ]
+      ],
+      "text_ja": "Ok"
     },
     {
       "description": {
@@ -121,6 +148,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ロボット",
         "ありがとう",
@@ -154,6 +184,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "polite"
+      ],
       "tags": [
         "ロボット",
         "すみません",
@@ -186,6 +220,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "polite"
+      ],
       "tags": [
         "ロボット",
         "お願いします",
@@ -202,6 +240,7 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "169225076",
       "name": {
         "ja": "「明日からがんばる」と歩くグレーのロボット"
@@ -216,13 +255,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ロボット",
         "明日から",
         "がんばる",
         "やる気",
         "シュール"
-      ]
+      ],
+      "text_ja": "明日から"
     },
     {
       "description": {
@@ -232,6 +275,7 @@
         "calm",
         "fear"
       ],
+      "has_text": false,
       "id": "169225077",
       "name": {
         "ja": "壁の陰からひょっこり覗く黄色いキャラ"
@@ -246,6 +290,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ゆるキャラ",
         "覗き見",
@@ -276,6 +323,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ゆるキャラ",
         "悩み",
@@ -292,6 +342,7 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "169225079",
       "name": {
         "ja": "「ズコッ」と横にひっくり返る黄色いキャラ"
@@ -306,13 +357,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ゆるキャラ",
         "ズコッ",
         "ツッコミ",
         "ズッコケ",
         "シュール"
-      ]
+      ],
+      "text_ja": "ズコッ"
     },
     {
       "description": {
@@ -336,6 +391,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ゆるキャラ",
         "難しい",
@@ -398,6 +456,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ゆるキャラ",
         "悲しい",
@@ -452,6 +513,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "「行けます」と虹色の光をまとって手を上げる猫"
       },
@@ -465,6 +530,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "行けます",
@@ -498,6 +566,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "アルパカ",
         "元気",
@@ -530,6 +601,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "polite"
+      ],
       "tags": [
         "クラゲ",
         "そう思います",
@@ -549,6 +624,9 @@
       "id": "169225087",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「いってきます」とリュックを背負って走る青い動物"
@@ -583,6 +661,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「少し遅れます」と困り顔で走る水色の猫"
       },
@@ -596,6 +677,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "猫",
         "遅刻",
@@ -629,6 +714,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "クラゲ",
         "もうすぐ着く",
@@ -649,6 +737,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「着きました」とリュック姿で立ち止まる青い動物"
       },
@@ -662,6 +753,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "動物",
         "着きました",
@@ -692,6 +786,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おばけ",
         "よかった",
@@ -709,6 +806,11 @@
         "sadness"
       ],
       "id": "169225092",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "「おなかすいた」と空のお皿の前で座る白い猫"
       },
@@ -722,6 +824,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "お腹すいた",
@@ -739,6 +844,9 @@
         "tired"
       ],
       "id": "169225093",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「ヒマです」と小さな虫を見上げて座る白い猫"
       },
@@ -752,6 +860,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "暇",
@@ -769,6 +880,9 @@
         "calm"
       ],
       "id": "169225094",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「がんばります」と真顔で気合を入れる白い猫"
       },
@@ -782,6 +896,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "がんばります",
@@ -798,6 +915,9 @@
         "calm"
       ],
       "id": "169225095",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「みてるよ」と丸くなってこちらを窺う白い猫"
       },
@@ -811,6 +931,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "見てる",
@@ -831,6 +954,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「まちがえた」とすました顔で座る白い猫"
       },
@@ -844,6 +970,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "間違えた",
@@ -864,6 +993,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「いまどこ？」と大の字で立つ謎の黄色いキャラ"
       },
@@ -877,6 +1009,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ゆるキャラ",
         "いまどこ",
@@ -893,6 +1028,9 @@
         "sadness"
       ],
       "id": "169225098",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「ひさん」と滝のような涙を流す黒髪男性の顔"
       },
@@ -906,6 +1044,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "男性",
         "悲惨",
@@ -925,6 +1066,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「てへぺろ」と舌を出してごまかす黒髪男性の顔"
       },
@@ -938,6 +1082,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "男性",
         "てへぺろ",
@@ -959,6 +1106,9 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「お疲れさまです」と真顔で労う黒髪男性の顔"
       },
@@ -972,6 +1122,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "polite"
+      ],
       "tags": [
         "男性",
         "お疲れ様",
@@ -989,6 +1143,9 @@
         "disgust"
       ],
       "id": "169225101",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「えー」と気の抜けた返事をする黒髪男性の顔"
       },
@@ -1002,6 +1159,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "男性",
         "えー",
@@ -1021,6 +1181,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「明日は何時に集合ですか？」と尋ねる黒髪男性"
       },
@@ -1034,6 +1197,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "男性",
         "集合時間",
@@ -1053,6 +1219,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「まってます」と真顔で待機する黒髪男性"
       },
@@ -1066,6 +1235,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "男性",
         "待ってます",
@@ -1082,6 +1254,9 @@
         "excitement"
       ],
       "id": "169225104",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「ヒャッハー」と肩を尖らせて叫ぶ黒髪男性"
       },
@@ -1095,6 +1270,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "男性",
         "ヒャッハー",
@@ -1114,6 +1292,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "「かたじけない」と古風に感謝する黒髪男性"
       },
@@ -1127,6 +1309,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "男性",
         "かたじけない",
@@ -1146,6 +1331,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「な、なんだってー」と衝撃を受ける黒髪男性"
       },
@@ -1159,6 +1347,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "男性",
         "なんだって",
@@ -1180,6 +1371,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「了解です」と微笑んで承諾する黒髪男性"
       },
@@ -1193,6 +1387,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "polite"
+      ],
       "tags": [
         "男性",
         "了解",
@@ -1213,6 +1411,9 @@
         "refuse",
         "answer"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「予定入ってます」と泣きながら断る黒髪男性"
       },
@@ -1226,6 +1427,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "男性",
         "予定あり",
@@ -1242,9 +1446,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "169225109",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "「がんばって」と7人分の顔で応援する黒髪男性たち"
@@ -1259,13 +1467,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "男性",
         "がんばって",
         "応援",
         "集団",
         "シュール"
-      ]
+      ],
+      "text_ja": "がんばって"
     }
   ],
   "license": "CC0-1.0",

@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・了解・OK・同意などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -7,10 +17,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "260866734",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "大きなOKの文字から顔を出す小鳥と動物たち"
@@ -25,13 +39,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "小鳥",
         "OK",
         "了解",
         "ゆるかわ",
         "動物"
-      ]
+      ],
+      "text_ja": "ok"
     },
     {
       "description": {
@@ -41,10 +59,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "260866735",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "赤い丸の了解ですの文字を囲む3羽の小鳥"
@@ -59,13 +81,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "小鳥",
         "了解です",
         "承諾",
         "ゆるかわ",
         "鳥"
-      ]
+      ],
+      "text_ja": "了解"
     },
     {
       "description": {
@@ -74,10 +100,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "260866736",
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "3羽並んで元気に手を挙げはーいと返事する小鳥"
@@ -92,13 +122,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "小鳥",
         "はーい",
         "返事",
         "ゆるかわ",
         "鳥"
-      ]
+      ],
+      "text_ja": "はーい"
     },
     {
       "description": {
@@ -108,10 +142,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "260866737",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "星に囲まれウインクしてわかりましたの小鳥"
@@ -132,7 +171,8 @@
         "ウインク",
         "承諾",
         "星"
-      ]
+      ],
+      "text_ja": "わかりました"
     },
     {
       "description": {
@@ -145,6 +185,11 @@
       "id": "260866738",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "鳥の巣の布団から目覚めおはようと挨拶する小鳥"
@@ -175,9 +220,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "260866739",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "シロツメクサの草原でこんにちはと傾く小鳥"
@@ -192,13 +241,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "小鳥",
         "こんにちは",
         "クローバー",
         "挨拶",
         "ゆるかわ"
-      ]
+      ],
+      "text_ja": "こんにちは"
     },
     {
       "description": {
@@ -211,6 +264,10 @@
       "id": "260866740",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "三日月の夜にランタンを灯しこんばんはの小鳥"
@@ -241,10 +298,15 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "260866741",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ハートを添えてよろしくおねがいしますの小鳥"
@@ -259,13 +321,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "小鳥",
         "よろしくおねがいします",
         "ハート",
         "挨拶",
         "丁寧"
-      ]
+      ],
+      "text_ja": "よろしくおねがいします"
     },
     {
       "description": {
@@ -275,9 +341,14 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "260866742",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "赤いハートを浮かべてありがとうと手を振る小鳥"
@@ -298,7 +369,8 @@
         "感謝",
         "ハート",
         "笑顔"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -311,6 +383,10 @@
       "id": "260866743",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "大きなハートを抱いていつもありがとうと微笑む小鳥"
@@ -325,6 +401,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "小鳥",
         "いつもありがとう",
@@ -341,9 +420,13 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "260866744",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "目を細めてどういたしましてと微笑む小鳥"
@@ -358,13 +441,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "小鳥",
         "どういたしまして",
         "笑顔",
         "丁寧",
         "ゆるかわ"
-      ]
+      ],
+      "text_ja": "どういたしまして"
     },
     {
       "description": {
@@ -379,6 +467,9 @@
         "greeting",
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "緑背景から3羽で顔を出しお元気ですかーの小鳥"
       },
@@ -392,6 +483,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "小鳥",
         "お元気ですか",
@@ -408,10 +502,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "260866746",
       "intent": [
         "greeting",
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "深々と頭を下げてぺこりと礼をする小鳥"
@@ -426,13 +524,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "小鳥",
         "ぺこり",
         "お辞儀",
         "礼",
         "ゆるかわ"
-      ]
+      ],
+      "text_ja": "ぺこり"
     },
     {
       "description": {
@@ -442,10 +545,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "260866747",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ウインクして両手でぐっと親指を立てる小鳥"
@@ -466,7 +573,8 @@
         "サムズアップ",
         "ウインク",
         "いいね"
-      ]
+      ],
+      "text_ja": "ぐっ"
     },
     {
       "description": {
@@ -479,6 +587,9 @@
       "id": "260866748",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "3羽でジャンプしてやったー！と喜ぶ小鳥たち"
@@ -510,6 +621,9 @@
         "love"
       ],
       "id": "260866749",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "3羽並んで目を閉じうれしいと弾む小鳥たち"
       },
@@ -523,6 +637,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "小鳥",
         "うれしい",
@@ -540,6 +657,10 @@
         "joy"
       ],
       "id": "260866750",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ピンクの花と輝きに包まれてうっとりする小鳥"
       },
@@ -553,6 +674,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "小鳥",
         "幸せ",
@@ -570,6 +695,10 @@
         "love"
       ],
       "id": "260866751",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ピンク背景で3羽仲良くにこっと微笑む小鳥たち"
       },
@@ -583,6 +712,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "小鳥",
         "にこっ",
@@ -601,6 +733,9 @@
         "surprise"
       ],
       "id": "260866752",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "光を放ってぱぁぁぁと目を輝かせる小鳥"
       },
@@ -614,6 +749,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "小鳥",
         "ぱぁぁぁ",
@@ -632,6 +770,10 @@
         "excitement"
       ],
       "id": "260866753",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "たくさんの赤いハートを飛ばして喜ぶ小鳥"
       },
@@ -665,6 +807,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "赤いハチマキ姿でフレーフレーと応援する小鳥"
       },
@@ -695,6 +840,9 @@
         "surprise"
       ],
       "id": "260866755",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "顔を真っ赤にして両手で覆い照れる小鳥"
       },
@@ -708,6 +856,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "小鳥",
         "照れる",
@@ -724,7 +875,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "260866756",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "涙を浮かべて笑い転げる笑の小鳥"
       },
@@ -744,7 +899,8 @@
         "爆笑",
         "大笑い",
         "楽しい"
-      ]
+      ],
+      "text_ja": "笑"
     },
     {
       "description": {
@@ -754,9 +910,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "260866757",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "手紙の吹き出しと連絡ありがとうの感謝する小鳥"
@@ -777,7 +938,8 @@
         "手紙",
         "感謝",
         "ハート"
-      ]
+      ],
+      "text_ja": "連絡ありがとう"
     },
     {
       "description": {
@@ -791,6 +953,9 @@
       "intent": [
         "question",
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "？を浮かべて心配そうに大丈夫？と尋ねる小鳥"
@@ -821,10 +986,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "260866759",
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ウインクして大丈夫ですと明るく答える小鳥"
@@ -845,7 +1014,8 @@
         "ウインク",
         "返答",
         "安心"
-      ]
+      ],
+      "text_ja": "大丈夫です"
     },
     {
       "description": {
@@ -859,6 +1029,10 @@
       "intent": [
         "farewell",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ノートPCの前でまた連絡しますと手を振る小鳥"
@@ -889,9 +1063,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "260866761",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "スマホの画面から顔を出し連絡くださいと頼む小鳥"
@@ -912,7 +1091,8 @@
         "スマホ",
         "お願い",
         "連絡"
-      ]
+      ],
+      "text_ja": "連絡"
     },
     {
       "description": {
@@ -925,6 +1105,9 @@
       "id": "260866762",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "3羽で集まってどーしましょ？と相談する小鳥たち"
@@ -959,6 +1142,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "氷嚢を乗せて寝込む仲間をお大事にで看病する小鳥"
       },
@@ -987,7 +1174,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "260866764",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "斜めに3羽並んでじ〜〜っと見つめる小鳥たち"
       },
@@ -1001,13 +1192,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "小鳥",
         "じー",
         "見つめる",
         "視線",
         "ゆるかわ"
-      ]
+      ],
+      "text_ja": "じ〜〜"
     },
     {
       "description": {
@@ -1019,6 +1214,9 @@
       "id": "260866765",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "大小の？？を浮かべて首を傾げる小鳥"
@@ -1052,6 +1250,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "涙の池を作ってすみません…と平伏して謝る小鳥"
       },
@@ -1080,7 +1281,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "260866767",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぽろぽろ涙をこぼして泣の文字と泣く小鳥"
       },
@@ -1100,7 +1305,8 @@
         "泣く",
         "涙",
         "悲しい"
-      ]
+      ],
+      "text_ja": "泣"
     },
     {
       "description": {
@@ -1110,7 +1316,11 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "260866768",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "横線に覆われてしょぼーんと背中を向けて落ち込む小鳥"
       },
@@ -1130,7 +1340,8 @@
         "落ち込む",
         "後ろ姿",
         "ショック"
-      ]
+      ],
+      "text_ja": "しょぼーん"
     },
     {
       "description": {
@@ -1142,6 +1353,9 @@
         "sadness"
       ],
       "id": "260866769",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "顔半分に影が差してショックを受ける小鳥"
       },
@@ -1171,6 +1385,10 @@
         "tired"
       ],
       "id": "260866770",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "目が回ってぺたんと伏せて脱力する小鳥"
       },
@@ -1201,6 +1419,9 @@
         "calm"
       ],
       "id": "260866771",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "鼻ちょうちんを膨らませ3羽重なってZZZと眠る小鳥"
       },
@@ -1235,6 +1456,10 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "露天風呂に浸かっておつかれさまですの犬と小鳥"
       },
@@ -1267,6 +1492,11 @@
       "id": "260866773",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "三日月の下で水玉の布団に入りおやすみなさいの小鳥"

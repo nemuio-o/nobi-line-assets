@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、質問・お願い・同意などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,10 @@
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "よろしく！"
@@ -43,6 +58,9 @@
       "id": "167487559",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "？？"
@@ -77,6 +95,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "おやすみ"
       },
@@ -110,6 +132,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "どういたしまして"
       },
@@ -139,7 +165,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": false,
       "id": "167487562",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "キラキラ笑顔"
       },
@@ -153,6 +183,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "猫",
         "丸い",
@@ -172,6 +205,9 @@
       "id": "167487563",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "もうちょっとまって！"
@@ -206,6 +242,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "あそぼ!!"
       },
@@ -219,6 +258,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "猫",
         "丸い",
@@ -235,9 +277,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": false,
       "id": "167487565",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "パーティーお祝い"
@@ -272,6 +319,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "いま手がはなせません"
       },
@@ -305,6 +355,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "やったー！"
       },
@@ -334,6 +387,10 @@
         "tired"
       ],
       "id": "167487568",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "おなかすいた…"
       },
@@ -363,7 +420,12 @@
         "love",
         "joy"
       ],
+      "has_text": false,
       "id": "167487569",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハートいっぱい"
       },
@@ -377,6 +439,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "丸い",
@@ -393,6 +458,9 @@
         "calm"
       ],
       "id": "167487570",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "キリッ"
       },
@@ -422,6 +490,9 @@
         "surprise"
       ],
       "id": "167487571",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "!?"
       },
@@ -455,6 +526,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ありがとう"
       },
@@ -468,6 +542,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "サバトラ",
         "猫",
@@ -485,6 +562,9 @@
         "tired"
       ],
       "id": "167487573",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "しょんぼり…"
       },
@@ -519,6 +599,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "りょうかい！"
       },
@@ -552,6 +635,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "がんばれ!!"
       },
@@ -583,6 +669,10 @@
       "id": "167487576",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "おはよう"
@@ -618,6 +708,10 @@
         "thanks",
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "おつかれさま！"
       },
@@ -650,6 +744,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "いってきまーす！"
       },
@@ -679,6 +777,9 @@
         "surprise"
       ],
       "id": "167487579",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ハッ…!!"
       },
@@ -713,6 +814,9 @@
         "question",
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "だいじょうぶ？"
       },
@@ -743,6 +847,9 @@
         "surprise"
       ],
       "id": "167487581",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "あわわわ…"
       },
@@ -776,6 +883,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "どうしよう…？"
       },
@@ -806,6 +916,9 @@
         "sadness"
       ],
       "id": "167487584",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おてあげ…"
       },
@@ -835,6 +948,9 @@
         "surprise"
       ],
       "id": "167487585",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ええええー!?"
       },
@@ -863,9 +979,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "167487586",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ごめんなさい…"
@@ -886,7 +1006,8 @@
         "ごめんなさい",
         "土下座",
         "謝罪"
-      ]
+      ],
+      "text_ja": "ごめんなさい…"
     },
     {
       "description": {
@@ -896,6 +1017,9 @@
         "tired"
       ],
       "id": "167487587",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ねむい…"
       },
@@ -929,6 +1053,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "まだ？"
       },
@@ -957,7 +1084,11 @@
       "emotion": [
         "anger"
       ],
+      "has_text": false,
       "id": "167487589",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "怒ってひっくり返る"
       },
@@ -988,6 +1119,9 @@
         "surprise"
       ],
       "id": "167487590",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "あうっ"
       },
@@ -1017,7 +1151,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": false,
       "id": "167487591",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "キャハハ笑い"
       },
@@ -1047,7 +1185,12 @@
         "surprise",
         "confusion"
       ],
+      "has_text": false,
       "id": "167487592",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "宇宙猫"
       },
@@ -1061,6 +1204,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "茶トラ",
         "猫",
@@ -1078,6 +1224,9 @@
         "joy"
       ],
       "id": "167487593",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "わくわく"
       },
@@ -1111,6 +1260,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "なるほど！"
       },
@@ -1124,6 +1276,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "茶トラ",
         "猫",
@@ -1140,7 +1295,12 @@
         "love",
         "calm"
       ],
+      "has_text": false,
       "id": "167487595",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "仲良し寄り添い"
       },
@@ -1170,7 +1330,12 @@
         "anger",
         "excitement"
       ],
+      "has_text": false,
       "id": "167487596",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ねこパンチ合戦"
       },
@@ -1200,7 +1365,11 @@
         "calm",
         "love"
       ],
+      "has_text": false,
       "id": "167487597",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おんぶでまったり"
       },
@@ -1230,7 +1399,11 @@
         "joy",
         "calm"
       ],
+      "has_text": false,
       "id": "167487598",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ひょっこり2匹"
       },

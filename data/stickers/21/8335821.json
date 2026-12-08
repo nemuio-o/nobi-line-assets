@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、同意・別れ・おやすみ・謝罪などのやり取りに使えるくだけたネット・若者風表現のスタンプセット（全40種）。"
+    },
+    "tone": "slang"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,9 @@
       "id": "208357198",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ダブルピースのCCチュウ「チョベリグ〜」"
@@ -42,6 +56,9 @@
         "anger"
       ],
       "id": "208357199",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "悔しがるCCチュウ「私のバカバカバカ」"
       },
@@ -70,9 +87,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "208357200",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "クラッカーを鳴らすCCチュウ「おめでとう」"
@@ -92,7 +114,8 @@
         "おめでとう",
         "お祝い",
         "クラッカー"
-      ]
+      ],
+      "text_ja": "おめでとう"
     },
     {
       "description": {
@@ -139,6 +162,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "笑顔のCCチュウ「ありがとう」"
       },
@@ -168,6 +194,10 @@
         "love"
       ],
       "id": "208357203",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "イチゴを食べるCCチュウ「ちょすぬ〜」"
       },
@@ -181,6 +211,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "CCチュウ",
         "イチゴ",
@@ -201,6 +234,9 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "劇画調CCチュウ「ヨロピク」"
       },
@@ -214,6 +250,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro",
+        "realistic"
+      ],
       "tags": [
         "CCチュウ",
         "ヨロピク",
@@ -233,6 +273,9 @@
       "id": "208357205",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "てへぺろCCチュウ「いっけね☆」"
@@ -263,6 +306,9 @@
         "joy"
       ],
       "id": "208357206",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "少女漫画風CCチュウ「尊い」"
       },
@@ -292,6 +338,9 @@
         "sadness"
       ],
       "id": "208357207",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "号泣するCCチュウ「ふぬぅん」"
       },
@@ -320,9 +369,13 @@
         "joy",
         "sadness"
       ],
+      "has_text": true,
       "id": "208357208",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "走るCCチュウ「めんご めんごー」"
@@ -343,7 +396,8 @@
         "死語",
         "謝罪",
         "ごめん"
-      ]
+      ],
+      "text_ja": "めんご めんごー"
     },
     {
       "description": {
@@ -354,6 +408,9 @@
         "surprise"
       ],
       "id": "208357209",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ショックを受けるCCチュウ「チョベリバ」"
       },
@@ -426,6 +483,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "CCチュウ",
         "余裕",
@@ -441,9 +501,13 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "208357212",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "爆睡するCCチュウ「いってきます」"
@@ -464,7 +528,8 @@
         "寝坊",
         "鼻ちょうちん",
         "布団"
-      ]
+      ],
+      "text_ja": "いってきます"
     },
     {
       "description": {
@@ -477,6 +542,9 @@
       "id": "208357213",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ダイナミックなCCチュウ「おやすみ」"
@@ -507,6 +575,9 @@
         "fear"
       ],
       "id": "208357214",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "燃え上がるCCチュウ「ちょちょちょ…」"
       },
@@ -578,6 +649,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "pop"
+      ],
       "tags": [
         "CCチュウ",
         "ズコー",
@@ -628,7 +703,12 @@
         "surprise",
         "excitement"
       ],
+      "has_text": true,
       "id": "208357218",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "ワープするCCチュウ「ワープ」"
       },
@@ -647,7 +727,8 @@
         "ワープ",
         "登場",
         "移動"
-      ]
+      ],
+      "text_ja": "ワープ"
     },
     {
       "description": {
@@ -658,6 +739,9 @@
         "excitement"
       ],
       "id": "208357219",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "飛び上がるCCチュウ「うれC〜」"
       },
@@ -671,6 +755,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "CCチュウ",
         "うれC",
@@ -688,6 +775,10 @@
         "joy"
       ],
       "id": "208357220",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "ロケット花火に乗るCCチュウ「楽し〜」"
       },
@@ -717,6 +808,10 @@
         "joy"
       ],
       "id": "208357221",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "青空のCCチュウ「大スキ！」"
       },
@@ -730,6 +825,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "CCチュウ",
         "大スキ",
@@ -807,6 +905,9 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ピースするCCチュウ「チョーグー」"
       },
@@ -836,6 +937,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "208357225",
       "name": {
         "ja": "手を突き出すCCチュウ「パーッ」"
@@ -850,12 +952,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "CCチュウ",
         "パーッ",
         "ツッコミ",
         "ハイタッチ"
-      ]
+      ],
+      "text_ja": "パーッ"
     },
     {
       "description": {
@@ -865,6 +971,9 @@
         "calm"
       ],
       "id": "208357226",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "振り返るCCチュウ「ちょさぬ」"
       },
@@ -896,6 +1005,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ワカメに囲まれるCCチュウ「わけワカメ」"
       },
@@ -925,6 +1037,7 @@
         "surprise",
         "fear"
       ],
+      "has_text": true,
       "id": "208357228",
       "name": {
         "ja": "驚愕するCCチュウ「おったまげ!!」"
@@ -945,7 +1058,8 @@
         "死語",
         "驚き",
         "ショック"
-      ]
+      ],
+      "text_ja": "おったまげ!!"
     },
     {
       "description": {
@@ -958,6 +1072,9 @@
       "id": "208357229",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "うるうる瞳のCCチュウ「ちょ…しゅ…」"
@@ -972,6 +1089,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "CCチュウ",
         "上目遣い",
@@ -990,6 +1110,10 @@
       "id": "208357230",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "小悪魔風CCチュウ「ダメだね」"
@@ -1082,6 +1206,9 @@
         "excitement"
       ],
       "id": "208357233",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ディスコで踊るCCチュウ"
       },
@@ -1114,6 +1241,9 @@
       "id": "208357234",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "慰めるCCチュウ「ドンマイ」"
@@ -1157,6 +1287,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "CCチュウ",
         "泣き笑い",
@@ -1172,6 +1305,7 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "208357236",
       "name": {
         "ja": "倒れ込むCCチュウ「ばたんきゅー」"
@@ -1192,7 +1326,8 @@
         "死語",
         "疲労",
         "ダウン"
-      ]
+      ],
+      "text_ja": "ばたんきゅー"
     },
     {
       "description": {

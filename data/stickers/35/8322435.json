@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、同意・あいさつ・お願いなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +21,9 @@
       "id": "207970062",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "そげそげ"
@@ -24,6 +38,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "小鳥",
         "炎",
@@ -43,6 +60,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "OK!"
@@ -74,6 +94,10 @@
         "joy"
       ],
       "id": "207970064",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "はっぴー"
       },
@@ -87,6 +111,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "小鳥",
         "炎",
@@ -106,6 +133,9 @@
       "id": "207970065",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ぼく、かがりっぴーです"
@@ -137,6 +167,10 @@
         "excitement"
       ],
       "id": "207970066",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "こころおどるっぴ〜"
       },
@@ -167,6 +201,9 @@
         "joy"
       ],
       "id": "207970067",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ふろっぴ〜"
       },
@@ -201,6 +238,10 @@
         "thanks",
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "おつかれっぴ"
       },
@@ -230,9 +271,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "207970069",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "おめでとっぴー"
@@ -253,7 +299,8 @@
         "お祝い",
         "紙吹雪",
         "拍手"
-      ]
+      ],
+      "text_ja": "おめでとっぴー♪"
     },
     {
       "description": {
@@ -263,9 +310,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "207970070",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ありがとっぴー"
@@ -286,7 +338,8 @@
         "感謝",
         "星",
         "お礼"
-      ]
+      ],
+      "text_ja": "ありがとっぴー"
     },
     {
       "description": {
@@ -297,6 +350,9 @@
         "excitement"
       ],
       "id": "207970071",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "うれぴー！"
       },
@@ -331,6 +387,9 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "よろしくっぴ"
       },
@@ -344,6 +403,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "小鳥",
         "よろしく",
@@ -360,6 +422,9 @@
         "anger"
       ],
       "id": "207970073",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ど怒っぴー！"
       },
@@ -390,6 +455,9 @@
         "love"
       ],
       "id": "207970074",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "感動したっぴ"
       },
@@ -403,6 +471,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "小鳥",
         "感動",
@@ -419,6 +490,9 @@
         "excitement"
       ],
       "id": "207970075",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "行くっぴー"
       },
@@ -449,6 +523,10 @@
         "tired"
       ],
       "id": "207970076",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ず〜ん…"
       },
@@ -481,6 +559,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "飲もっぴー"
       },
@@ -510,6 +592,9 @@
         "joy"
       ],
       "id": "207970078",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "べ〜"
       },
@@ -539,7 +624,12 @@
         "tired",
         "anger"
       ],
+      "has_text": true,
       "id": "207970079",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "あついっぴ〜!!"
       },
@@ -559,7 +649,8 @@
         "火を吹く",
         "炎",
         "夏"
-      ]
+      ],
+      "text_ja": "あついっぴ〜!!"
     },
     {
       "description": {
@@ -571,6 +662,10 @@
       "id": "207970080",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "おはよっぴー"
@@ -601,6 +696,9 @@
         "sadness"
       ],
       "id": "207970081",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "かなぴー…"
       },
@@ -630,6 +728,9 @@
         "joy"
       ],
       "id": "207970082",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "うまっぴー"
       },
@@ -663,6 +764,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ねえねえ"
       },
@@ -693,6 +797,9 @@
         "joy"
       ],
       "id": "207970084",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "はずかぴー"
       },
@@ -706,6 +813,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "小鳥",
         "恥ずかしい",
@@ -723,6 +833,9 @@
         "excitement"
       ],
       "id": "207970085",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ウケるっぴ！"
       },
@@ -751,9 +864,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "207970086",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "バイバイっぴー"
@@ -774,7 +891,8 @@
         "手を振る",
         "さよなら",
         "別れ"
-      ]
+      ],
+      "text_ja": "バイバイっぴー"
     },
     {
       "description": {
@@ -784,9 +902,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "207970087",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "がんばれっぴー！"
@@ -807,7 +929,8 @@
         "がんばれ",
         "大声",
         "エール"
-      ]
+      ],
+      "text_ja": "がんばれっぴー！"
     },
     {
       "description": {
@@ -818,6 +941,9 @@
         "fear"
       ],
       "id": "207970088",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぴ〜〜〜〜!!"
       },
@@ -846,7 +972,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "207970089",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ドヤッ"
       },
@@ -860,13 +990,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "小鳥",
         "ドヤ顔",
         "自信",
         "キラキラ",
         "自慢"
-      ]
+      ],
+      "text_ja": "ドヤッ"
     },
     {
       "description": {
@@ -880,6 +1014,9 @@
       "intent": [
         "question",
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "大丈夫っぴ？"
@@ -910,10 +1047,14 @@
         "calm",
         "disgust"
       ],
+      "has_text": true,
       "id": "207970091",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "No!"
@@ -934,7 +1075,8 @@
         "拒否",
         "制止",
         "お断り"
-      ]
+      ],
+      "text_ja": "No!"
     },
     {
       "description": {
@@ -944,6 +1086,9 @@
         "surprise"
       ],
       "id": "207970092",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぴっ!!"
       },
@@ -972,9 +1117,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "207970093",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ごめんっぴ"
@@ -989,13 +1138,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "小鳥",
         "ごめん",
         "謝罪",
         "お願い",
         "申し訳ない"
-      ]
+      ],
+      "text_ja": "ごめんっぴ"
     },
     {
       "description": {
@@ -1006,6 +1159,9 @@
         "sadness"
       ],
       "id": "207970094",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "風邪っぴ…"
       },
@@ -1036,6 +1192,9 @@
         "calm"
       ],
       "id": "207970095",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "暇っぴ…"
       },
@@ -1069,6 +1228,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "Zzz"
       },
@@ -1097,9 +1259,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "207970097",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "うんうん"
@@ -1120,7 +1286,8 @@
         "うんうん",
         "納得",
         "相槌"
-      ]
+      ],
+      "text_ja": "うんうん"
     },
     {
       "description": {
@@ -1133,6 +1300,9 @@
       "id": "207970098",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "遅くなるっぴ…"
@@ -1162,7 +1332,11 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "207970099",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "考え中"
       },
@@ -1182,7 +1356,8 @@
         "吹き出し",
         "はてな",
         "悩み"
-      ]
+      ],
+      "text_ja": "？"
     },
     {
       "description": {
@@ -1193,6 +1368,9 @@
         "tired"
       ],
       "id": "207970100",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "…"
       },
@@ -1223,6 +1401,10 @@
         "joy"
       ],
       "id": "207970101",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ひらめき"
       },

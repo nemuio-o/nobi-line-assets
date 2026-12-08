@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、質問・同意・謝罪などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +21,10 @@
       "id": "399626542",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "蝶ネクタイで勢ぞろいのおめでとー!!"
@@ -42,9 +56,13 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "399626543",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "子犬の手でパチパチ拍手する柴犬"
@@ -65,7 +83,8 @@
         "パチパチ",
         "お祝い",
         "子犬"
-      ]
+      ],
+      "text_ja": "パチパチパチパチ"
     },
     {
       "description": {
@@ -75,9 +94,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "399626544",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "胴上げとくす玉で優勝"
@@ -98,7 +121,8 @@
         "胴上げ",
         "くす玉",
         "お祝い"
-      ]
+      ],
+      "text_ja": "優勝"
     },
     {
       "description": {
@@ -108,7 +132,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "399626545",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "桃からパカーンと飛び出す柴犬"
       },
@@ -122,13 +150,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "柴犬",
         "パカーン",
         "桃",
         "誕生",
         "登場"
-      ]
+      ],
+      "text_ja": "パカーン"
     },
     {
       "description": {
@@ -137,7 +169,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "399626546",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "口を大きく開けてあははと笑う柴犬"
       },
@@ -157,7 +194,8 @@
         "笑顔",
         "爆笑",
         "嬉しい"
-      ]
+      ],
+      "text_ja": "あはは"
     },
     {
       "description": {
@@ -167,7 +205,12 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "399626547",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "照れ笑いする黒柴のえへへ"
       },
@@ -187,7 +230,8 @@
         "えへへ",
         "照れ笑い",
         "笑顔"
-      ]
+      ],
+      "text_ja": "えへへ"
     },
     {
       "description": {
@@ -197,7 +241,12 @@
         "confusion",
         "surprise"
       ],
+      "has_text": true,
       "id": "399626548",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "歯ブラシの上でゲシュタルト崩壊"
       },
@@ -211,13 +260,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "柴犬",
         "ゲシュタルト崩壊",
         "シュール",
         "困惑",
         "ネタ"
-      ]
+      ],
+      "text_ja": "ゲシュタルト崩壊"
     },
     {
       "description": {
@@ -227,7 +280,11 @@
         "calm",
         "anger"
       ],
+      "has_text": true,
       "id": "399626549",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "渋い顔でやはりな…"
       },
@@ -247,7 +304,8 @@
         "シリアス",
         "納得",
         "渋い"
-      ]
+      ],
+      "text_ja": "やはりな…"
     },
     {
       "description": {
@@ -260,6 +318,9 @@
       "id": "399626550",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "仰向けになってありがとうございます"
@@ -274,6 +335,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "柴犬",
         "黒柴",
@@ -291,10 +355,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "399626551",
       "intent": [
         "greeting",
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "勢いよくお辞儀するペコリ"
@@ -309,13 +377,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "柴犬",
         "ペコリ",
         "お辞儀",
         "挨拶",
         "礼儀"
-      ]
+      ],
+      "text_ja": "ペコリ"
     },
     {
       "description": {
@@ -324,9 +396,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "399626552",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "2匹並んでゴメンナサイ"
@@ -347,7 +423,8 @@
         "謝罪",
         "反省",
         "2匹"
-      ]
+      ],
+      "text_ja": "ゴメンナサイ"
     },
     {
       "description": {
@@ -357,9 +434,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "399626553",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ワイロの箱からお願いします"
@@ -380,7 +462,8 @@
         "ワイロ",
         "お願い",
         "ユーモア"
-      ]
+      ],
+      "text_ja": "お願いします"
     },
     {
       "description": {
@@ -389,10 +472,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "399626554",
       "intent": [
         "answer",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "元気よく前足を上げるはーい"
@@ -413,7 +500,8 @@
         "返事",
         "挙手",
         "元気"
-      ]
+      ],
+      "text_ja": "はーい"
     },
     {
       "description": {
@@ -423,10 +511,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "399626555",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "3匹で積み重なって了解です"
@@ -441,13 +533,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "柴犬",
         "了解です",
         "了解",
         "3匹",
         "敬語"
-      ]
+      ],
+      "text_ja": "了解です"
     },
     {
       "description": {
@@ -456,10 +552,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "399626556",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "赤いOKの文字でオッケー!"
@@ -480,7 +580,8 @@
         "OK",
         "了解",
         "承諾"
-      ]
+      ],
+      "text_ja": "オッケー!"
     },
     {
       "description": {
@@ -491,6 +592,9 @@
         "love"
       ],
       "id": "399626557",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ほっぺを両手で挟まれる柴犬"
       },
@@ -504,6 +608,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "柴犬",
         "ほっぺ",
@@ -520,7 +627,11 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "399626558",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートを浮かべてキュンとする恐竜"
       },
@@ -534,13 +645,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "キュン",
         "ときめき",
         "ハート",
         "恐竜",
         "かわいい"
-      ]
+      ],
+      "text_ja": "キュン"
     },
     {
       "description": {
@@ -550,7 +665,11 @@
         "calm",
         "disgust"
       ],
+      "has_text": true,
       "id": "399626559",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ほっぺが潰れるムニッ…"
       },
@@ -570,7 +689,8 @@
         "ほっぺ",
         "もちもち",
         "ゆるい"
-      ]
+      ],
+      "text_ja": "ムニッ…"
     },
     {
       "description": {
@@ -579,9 +699,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "399626560",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "マップピンの中から今どこですか?"
@@ -603,7 +727,8 @@
         "待ち合わせ",
         "場所",
         "確認"
-      ]
+      ],
+      "text_ja": "今どこですか?"
     },
     {
       "description": {
@@ -613,9 +738,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "399626561",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ユニコーン遊具で向かってます"
@@ -636,7 +765,8 @@
         "移動中",
         "待ち合わせ",
         "ユニコーン"
-      ]
+      ],
+      "text_ja": "向かってます"
     },
     {
       "description": {
@@ -647,6 +777,9 @@
         "confusion"
       ],
       "id": "399626562",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "リードに繋がれたまま急げっ"
       },
@@ -660,6 +793,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "柴犬",
         "急げ",
@@ -675,9 +811,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "399626563",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "股のぞきでおーい"
@@ -698,7 +838,8 @@
         "股のぞき",
         "呼びかけ",
         "ユーモア"
-      ]
+      ],
+      "text_ja": "おーい"
     },
     {
       "description": {
@@ -708,9 +849,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "399626564",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "3匹で駆け寄るなになにー?"
@@ -731,7 +876,8 @@
         "興味津々",
         "3匹",
         "質問"
-      ]
+      ],
+      "text_ja": "なになにー?"
     },
     {
       "description": {
@@ -741,7 +887,11 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "399626565",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "モザイクの陰からチラリ"
       },
@@ -761,7 +911,8 @@
         "覗く",
         "モザイク",
         "様子見"
-      ]
+      ],
+      "text_ja": "チラリ"
     },
     {
       "description": {
@@ -770,9 +921,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "399626566",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "舌を出してテヘっ"
@@ -793,7 +948,8 @@
         "てへぺろ",
         "照れ",
         "ごまかし"
-      ]
+      ],
+      "text_ja": "テヘっ"
     },
     {
       "description": {
@@ -803,7 +959,13 @@
         "excitement",
         "anger"
       ],
+      "has_text": true,
       "id": "399626567",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "高速パンチを繰り出すデュクシ"
       },
@@ -817,6 +979,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "柴犬",
         "黒柴",
@@ -824,7 +989,8 @@
         "パンチ",
         "ツッコミ",
         "遊び"
-      ]
+      ],
+      "text_ja": "デュクシ"
     },
     {
       "description": {
@@ -833,7 +999,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "399626568",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "すまし顔で届かぬわ"
       },
@@ -853,7 +1023,8 @@
         "余裕",
         "すまし顔",
         "ネタ"
-      ]
+      ],
+      "text_ja": "届かぬわ"
     },
     {
       "description": {
@@ -862,7 +1033,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "399626569",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "無表情で効かぬわ"
       },
@@ -876,13 +1051,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "柴犬",
         "効かぬわ",
         "余裕",
         "無表情",
         "強がり"
-      ]
+      ],
+      "text_ja": "効かぬわ"
     },
     {
       "description": {
@@ -895,6 +1074,10 @@
       "id": "399626570",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "宇宙空間でグッバイする柴犬"
@@ -909,6 +1092,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "柴犬",
         "グッバイ",
@@ -925,9 +1111,14 @@
         "anger",
         "calm"
       ],
+      "has_text": true,
       "id": "399626571",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "眼鏡を光らせてで、そのエビデンスは?"
@@ -942,6 +1133,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "柴犬",
         "黒柴",
@@ -949,7 +1143,8 @@
         "眼鏡",
         "論破",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "で、そのエビデンスは?"
     },
     {
       "description": {
@@ -959,7 +1154,11 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "399626572",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "お腹の上で子犬をぽよん"
       },
@@ -979,7 +1178,8 @@
         "お腹",
         "トランポリン",
         "癒し"
-      ]
+      ],
+      "text_ja": "ぽよん"
     },
     {
       "description": {
@@ -989,9 +1189,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "399626573",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "湯気の立つお茶でお疲れ様です"
@@ -1006,13 +1211,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "柴犬",
         "お疲れ様です",
         "お茶",
         "労い",
         "敬語"
-      ]
+      ],
+      "text_ja": "お疲れ様です"
     },
     {
       "description": {
@@ -1022,9 +1231,13 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "399626574",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "紐に絡まってマジですか"
@@ -1045,7 +1258,8 @@
         "マジですか",
         "驚き",
         "困惑"
-      ]
+      ],
+      "text_ja": "マジですか"
     },
     {
       "description": {
@@ -1054,7 +1268,11 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "399626575",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "集中線の中でえっと驚く柴犬"
       },
@@ -1074,7 +1292,8 @@
         "驚き",
         "衝撃",
         "集中線"
-      ]
+      ],
+      "text_ja": "えっ"
     },
     {
       "description": {
@@ -1084,10 +1303,14 @@
         "anger",
         "disgust"
       ],
+      "has_text": true,
       "id": "399626576",
       "intent": [
         "refuse",
         "no"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "駄々をこねるヤダヤダ"
@@ -1108,7 +1331,8 @@
         "駄々をこねる",
         "拒否",
         "イヤ"
-      ]
+      ],
+      "text_ja": "ヤダヤダヤダヤダヤダーッ"
     },
     {
       "description": {
@@ -1117,7 +1341,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "399626577",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "うつむいてしくしく泣く黒柴"
       },
@@ -1137,7 +1365,8 @@
         "しくしく",
         "泣く",
         "落ち込み"
-      ]
+      ],
+      "text_ja": "しくしく"
     },
     {
       "description": {
@@ -1147,7 +1376,11 @@
         "surprise",
         "fear"
       ],
+      "has_text": true,
       "id": "399626578",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "勢いよく滑って!?と驚く柴犬"
       },
@@ -1167,7 +1400,8 @@
         "吹き飛ぶ",
         "勢い",
         "ハプニング"
-      ]
+      ],
+      "text_ja": "!?"
     },
     {
       "description": {
@@ -1178,6 +1412,9 @@
         "surprise"
       ],
       "id": "399626579",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ボウリングのピンを吹き飛ばす柴犬"
       },
@@ -1207,7 +1444,11 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "399626580",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "2匹で寝そべるだらだら"
       },
@@ -1227,7 +1468,8 @@
         "ゴロゴロ",
         "休日",
         "リラックス"
-      ]
+      ],
+      "text_ja": "だらだら"
     },
     {
       "description": {
@@ -1237,9 +1479,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "399626581",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "子犬を背負ってではでは"
@@ -1260,7 +1506,8 @@
         "またね",
         "別れ",
         "挨拶"
-      ]
+      ],
+      "text_ja": "ではでは…"
     }
   ],
   "license": "CC0-1.0",

@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・同意・お祝いなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,10 @@
       "id": "13631",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "笑顔で番号札を見せる"
@@ -43,6 +58,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "HELLOと手を振る"
       },
@@ -74,6 +92,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "帽子を取って挨拶する"
       },
@@ -102,6 +123,9 @@
         "surprise"
       ],
       "id": "13634",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "白いうさぎがきらめく"
       },
@@ -129,10 +153,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "13635",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "OKと手を上げる"
@@ -151,7 +179,8 @@
         "うさぎ",
         "OK",
         "指サイン"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -162,6 +191,9 @@
         "gratitude"
       ],
       "id": "13636",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "丁寧におじぎする"
       },
@@ -175,6 +207,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "うさぎ",
         "おじぎ",
@@ -190,6 +225,9 @@
         "joy"
       ],
       "id": "13637",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "両手を広げて喜ぶ"
       },
@@ -218,6 +256,10 @@
         "joy"
       ],
       "id": "13638",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハートを飛ばす鳥"
       },
@@ -245,9 +287,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "13639",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "YESと花に囲まれる"
@@ -266,7 +313,8 @@
         "うさぎ",
         "YES",
         "花"
-      ]
+      ],
+      "text_ja": "YES"
     },
     {
       "description": {
@@ -279,6 +327,9 @@
       "id": "13640",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "元気に応援する"
@@ -310,6 +361,9 @@
       "id": "13641",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "手を振って別れる"
@@ -367,6 +421,9 @@
         "joy"
       ],
       "id": "13643",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ロケットで飛ぶ"
       },
@@ -395,6 +452,10 @@
         "joy"
       ],
       "id": "13644",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "LOVEを抱える"
       },
@@ -425,6 +486,9 @@
       "id": "13645",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "一緒に遊ぼうと誘う"
@@ -482,6 +546,10 @@
         "joy"
       ],
       "id": "13647",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ひらめく"
       },
@@ -510,6 +578,9 @@
         "excitement"
       ],
       "id": "13648",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "怒って突進する"
       },
@@ -538,6 +609,9 @@
         "calm"
       ],
       "id": "13649",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "考え込む"
       },
@@ -566,6 +640,9 @@
         "surprise"
       ],
       "id": "13650",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "黒髪のカエル"
       },
@@ -594,6 +671,10 @@
         "surprise"
       ],
       "id": "13651",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "二人がぶつかる"
       },
@@ -607,6 +688,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "二人",
         "衝突",
@@ -624,6 +708,11 @@
       "id": "13652",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "誕生日を祝う"
@@ -653,6 +742,9 @@
         "fear"
       ],
       "id": "13653",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "驚いて飛び上がる"
       },
@@ -684,6 +776,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "飲み物を掲げる"
       },
@@ -712,6 +807,9 @@
         "calm"
       ],
       "id": "13655",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "飲み物を飲む"
       },
@@ -740,6 +838,10 @@
         "excitement"
       ],
       "id": "13656",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "大きな荷物を運ぶ"
       },
@@ -768,6 +870,10 @@
         "calm"
       ],
       "id": "13657",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ぐっすり眠る"
       },
@@ -796,6 +902,9 @@
         "joy"
       ],
       "id": "13658",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートを抱える"
       },
@@ -824,6 +933,10 @@
         "calm"
       ],
       "id": "13659",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "テレビを見ながら寝る"
       },
@@ -852,6 +965,9 @@
         "excitement"
       ],
       "id": "13660",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "マイクで歌う"
       },
@@ -880,6 +996,9 @@
         "tired"
       ],
       "id": "13661",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "新聞を読む"
       },
@@ -908,6 +1027,10 @@
         "joy"
       ],
       "id": "13662",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "天使のように飛ぶ"
       },
@@ -936,6 +1059,9 @@
         "fear"
       ],
       "id": "13663",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "驚いて立ち上がる"
       },
@@ -964,6 +1090,10 @@
         "excitement"
       ],
       "id": "13664",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "指を立てて合図する"
       },
@@ -992,6 +1122,10 @@
         "surprise"
       ],
       "id": "13665",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "頭上に輪を浮かべる"
       },
@@ -1023,6 +1157,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "案内板の前に立つ"
       },
@@ -1051,6 +1188,10 @@
         "tired"
       ],
       "id": "13667",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "机で作業する"
       },
@@ -1079,6 +1220,10 @@
         "excitement"
       ],
       "id": "13668",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "音楽を楽しむ"
       },
@@ -1107,6 +1252,10 @@
         "sadness"
       ],
       "id": "13669",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "暑さでぐったりする"
       },
@@ -1135,6 +1284,9 @@
         "confusion"
       ],
       "id": "13670",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "二人で立つ"
       },

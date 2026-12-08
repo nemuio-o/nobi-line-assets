@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、質問・否定・NG・謝罪などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -7,6 +18,7 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "149511270",
       "name": {
         "ja": "社畜 吹き出しニンジン"
@@ -33,7 +45,8 @@
         "仕事",
         "残業",
         "ネタ"
-      ]
+      ],
+      "text_ja": "社畜"
     },
     {
       "description": {
@@ -42,7 +55,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "149511271",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "何のために生きているのか… ニンジン"
       },
@@ -62,13 +79,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "虚無",
         "社畜",
         "ニンジン",
         "人生",
         "仕事"
-      ]
+      ],
+      "text_ja": "何のために生きているのか…"
     },
     {
       "description": {
@@ -115,6 +136,7 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "149511273",
       "name": {
         "ja": "いつになったら終わるのか… ニンジン"
@@ -141,7 +163,8 @@
         "ニンジン",
         "社畜",
         "疲れ"
-      ]
+      ],
+      "text_ja": "いつになったら終わるのか…"
     },
     {
       "description": {
@@ -223,6 +246,7 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "149511276",
       "intent": [
         "question"
@@ -252,7 +276,8 @@
         "ニンジン",
         "社畜",
         "仕事"
-      ]
+      ],
+      "text_ja": "定時はいつだっけ？"
     },
     {
       "description": {
@@ -261,6 +286,7 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "149511277",
       "intent": [
         "question"
@@ -290,7 +316,8 @@
         "ニンジン",
         "仕事",
         "疲れ"
-      ]
+      ],
+      "text_ja": "今日は何日だっけ？"
     },
     {
       "description": {
@@ -334,6 +361,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "149511279",
       "name": {
         "ja": "休日出勤確定。 横たわるニンジン"
@@ -360,7 +388,8 @@
         "ニンジン",
         "絶望",
         "仕事"
-      ]
+      ],
+      "text_ja": "休日出勤確定。"
     },
     {
       "description": {
@@ -369,6 +398,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "149511280",
       "intent": [
         "apology"
@@ -392,13 +422,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ごめん",
         "仕事が入った",
         "謝罪",
         "ニンジン",
         "連絡"
-      ]
+      ],
+      "text_ja": "ごめん…仕事が入った"
     },
     {
       "description": {
@@ -442,7 +476,11 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "149511282",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "帰りたい… ニンジン"
       },
@@ -468,7 +506,8 @@
         "社畜",
         "ニンジン",
         "本音"
-      ]
+      ],
+      "text_ja": "帰りたい…"
     },
     {
       "description": {
@@ -582,6 +621,7 @@
       "emotion": [
         "disgust"
       ],
+      "has_text": true,
       "id": "149511286",
       "name": {
         "ja": "うれしくないサービス ニンジン"
@@ -608,7 +648,8 @@
         "皮肉",
         "ニンジン",
         "仕事"
-      ]
+      ],
+      "text_ja": "うれしくないサービス"
     },
     {
       "description": {
@@ -652,6 +693,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "149511288",
       "name": {
         "ja": "やりがい 真顔のニンジン"
@@ -672,13 +714,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "やりがい",
         "仕事",
         "シュール",
         "ニンジン",
         "社畜"
-      ]
+      ],
+      "text_ja": "やりがい"
     },
     {
       "description": {
@@ -687,6 +733,7 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "149511289",
       "name": {
         "ja": "疲労 大きく傾くニンジン"
@@ -713,7 +760,8 @@
         "社畜",
         "ニンジン",
         "仕事"
-      ]
+      ],
+      "text_ja": "疲労"
     },
     {
       "description": {
@@ -796,6 +844,10 @@
         "tired"
       ],
       "id": "149511292",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "積みあがる仕事 3本のニンジン"
       },
@@ -869,6 +921,9 @@
         "tired"
       ],
       "id": "149511294",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "お腹すいた ニンジン"
       },
@@ -939,6 +994,9 @@
         "sadness"
       ],
       "id": "149511296",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "遠くへ行きたい 2本のニンジン"
       },
@@ -993,6 +1051,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "現実逃避",
         "社畜",
@@ -1078,6 +1139,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "149511300",
       "name": {
         "ja": "我慢 じっと耐えるニンジン"
@@ -1104,7 +1166,8 @@
         "社畜",
         "ニンジン",
         "仕事"
-      ]
+      ],
+      "text_ja": "我慢"
     },
     {
       "description": {
@@ -1184,6 +1247,10 @@
         "tired"
       ],
       "id": "149511303",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "昼ごはん食べてない… ニンジン"
       },
@@ -1219,6 +1286,9 @@
         "calm"
       ],
       "id": "149511304",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "どこもいっしょ 並ぶ2本のニンジン"
       },
@@ -1362,6 +1432,9 @@
         "sadness"
       ],
       "id": "149511308",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "辞めたい… 傾くニンジン"
       },

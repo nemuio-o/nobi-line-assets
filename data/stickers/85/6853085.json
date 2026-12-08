@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・了解・OK・同意などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -9,6 +20,10 @@
         "calm"
       ],
       "id": "160711822",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "音符を響かせてバイオリンを奏でる燕尾服の白猫"
       },
@@ -38,10 +53,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "160711823",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "音符デザインの赤い「OK!!」を掲げるバイオリン猫"
@@ -62,7 +82,8 @@
         "OK",
         "音符",
         "了解"
-      ]
+      ],
+      "text_ja": "OK!!"
     },
     {
       "description": {
@@ -72,9 +93,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "160711824",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ハイビスカスの花に囲まれて「Thank you」と感謝するバイオリン猫"
@@ -95,7 +121,8 @@
         "ありがとう",
         "感謝",
         "花"
-      ]
+      ],
+      "text_ja": "Thank you"
     },
     {
       "description": {
@@ -104,9 +131,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "160711825",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "困り眉でバイオリンを抱え「SORRY…」と謝る白猫"
@@ -127,7 +158,8 @@
         "ごめん",
         "謝罪",
         "SORRY"
-      ]
+      ],
+      "text_ja": "SORRY…"
     },
     {
       "description": {
@@ -136,9 +168,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "160711826",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "弓を振って「BYE」と見送るバイオリン猫"
@@ -159,7 +195,8 @@
         "バイバイ",
         "別れ",
         "手を振る"
-      ]
+      ],
+      "text_ja": "BYE"
     },
     {
       "description": {
@@ -170,6 +207,9 @@
         "calm"
       ],
       "id": "160711827",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "暗い丸背景の中で無言で佇むバイオリン猫"
       },
@@ -202,6 +242,10 @@
       "intent": [
         "ok"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "キラリとウインクして弓を構えるバイオリン猫"
       },
@@ -232,6 +276,10 @@
         "calm"
       ],
       "id": "160711829",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "星空の下で鼻ちょうちんを出して眠るバイオリン猫"
       },
@@ -262,6 +310,9 @@
         "calm"
       ],
       "id": "160711830",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "丼を何杯も重ねて満腹のげっぷをするバイオリン猫"
       },
@@ -292,6 +343,9 @@
         "anger"
       ],
       "id": "160711831",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "炎を背負いバイオリンを壊しそうなほど激怒する白猫"
       },
@@ -322,6 +376,9 @@
         "excitement"
       ],
       "id": "160711832",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "目をキラキラ輝かせてバイオリンを抱きしめる白猫"
       },
@@ -335,6 +392,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "猫",
         "バイオリン",
@@ -351,6 +411,9 @@
         "joy"
       ],
       "id": "160711833",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "大口を開けて愉快そうに爆笑するバイオリン猫"
       },
@@ -381,6 +444,9 @@
         "tired"
       ],
       "id": "160711834",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "バイオリンを落として四つん這いで絶望する白猫"
       },
@@ -411,6 +477,10 @@
         "joy"
       ],
       "id": "160711835",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "たくさんの赤いハートに包まれて照れるバイオリン猫"
       },
@@ -440,6 +510,9 @@
         "surprise"
       ],
       "id": "160711836",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "目を飛び出させてビクッと驚くバイオリン猫"
       },
@@ -469,6 +542,10 @@
         "sadness"
       ],
       "id": "160711837",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "夕焼けの海を背に静かに涙を流すバイオリン猫"
       },
@@ -500,6 +577,9 @@
         "surprise"
       ],
       "id": "160711838",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "砂煙を上げて慌てて駆け出すバイオリン猫"
       },
@@ -530,6 +610,10 @@
         "surprise"
       ],
       "id": "160711839",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "雷雲の前で「!?」と顔面蒼白で驚愕するバイオリン猫"
       },
@@ -562,6 +646,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "丸椅子に座ってはてなマークを浮かべるバイオリン猫"
       },
@@ -592,6 +679,11 @@
         "excitement"
       ],
       "id": "160711841",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "カレーライスを前に涎を垂らすバイオリン猫"
       },
@@ -626,6 +718,9 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "笑顔で弓を掲げて「YES!!」と応じるバイオリン猫"
       },
@@ -655,10 +750,14 @@
         "anger",
         "disgust"
       ],
+      "has_text": true,
       "id": "160711843",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "眉をひそめて赤い「NO!」で断るバイオリン猫"
@@ -679,7 +778,8 @@
         "NO",
         "拒否",
         "断る"
-      ]
+      ],
+      "text_ja": "NO!"
     },
     {
       "description": {
@@ -690,6 +790,9 @@
         "tired"
       ],
       "id": "160711844",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "壁際に座り込んでぽつんと寂しがるバイオリン猫"
       },
@@ -723,6 +826,11 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "バースデーケーキと音符で「HAPPY BIRTHDAY」と祝うバイオリン猫"
       },
@@ -754,6 +862,10 @@
         "fear"
       ],
       "id": "160711846",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ピンクのマフラーを巻いて枯れ葉と風に震えるバイオリン猫"
       },
@@ -767,6 +879,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "バイオリン",
@@ -784,6 +899,10 @@
         "tired"
       ],
       "id": "160711847",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "真っ赤な太陽の集中線のもとで溶けそうになるバイオリン猫"
       },
@@ -817,6 +936,11 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "水色のパジャマ姿で伸びをして「Good morning」と起きる猫"
       },
@@ -849,6 +973,11 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "ナイトキャップとパジャマで子守唄を弾く「Good night」の猫"
       },
@@ -880,6 +1009,9 @@
         "joy"
       ],
       "id": "160711850",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "勢いよく吹き出して笑うバイオリン猫"
       },
@@ -910,6 +1042,9 @@
         "calm"
       ],
       "id": "160711851",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "三点リーダーを浮かべて無言で体育座りするバイオリン猫"
       },
@@ -944,6 +1079,9 @@
         "greeting",
         "thanks"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "目を閉じて穏やかに一礼するバイオリン猫"
       },
@@ -957,6 +1095,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "猫",
         "バイオリン",
@@ -973,6 +1114,9 @@
         "sadness"
       ],
       "id": "160711853",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "弓が折れて大粒の涙を流して号泣するバイオリン猫"
       },
@@ -1004,6 +1148,9 @@
         "sadness"
       ],
       "id": "160711854",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "顔を青ざめさせてため息をつき目を拭うバイオリン猫"
       },
@@ -1037,6 +1184,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "赤いハートを浮かべて両手を広げて歓迎するバイオリン猫"
       },
@@ -1067,6 +1218,10 @@
         "surprise"
       ],
       "id": "160711856",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "勢いよくずっこけて転ぶバイオリン猫"
       },
@@ -1080,6 +1235,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "バイオリン",
@@ -1100,6 +1258,9 @@
       "intent": [
         "apology",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "バイオリンを横に置いて勢いよく土下座する白猫"
@@ -1131,6 +1292,10 @@
         "calm"
       ],
       "id": "160711858",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ピンクの花びらの中から顔を出すバイオリン猫"
       },
@@ -1144,6 +1309,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "バイオリン",
@@ -1164,6 +1332,11 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "カラフルな音符の中で演奏し「お願いします」と頼むバイオリン猫"
       },
@@ -1177,6 +1350,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "猫",
         "バイオリン",
@@ -1193,9 +1370,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "160711860",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "花束を抱えてピースし「大成功」と喜ぶバイオリン猫"
@@ -1217,7 +1399,8 @@
         "花束",
         "ピース",
         "お祝い"
-      ]
+      ],
+      "text_ja": "大成功"
     },
     {
       "description": {
@@ -1228,6 +1411,9 @@
         "excitement"
       ],
       "id": "160711861",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "鋭い目つきで集中してバイオリンを構える白猫"
       },

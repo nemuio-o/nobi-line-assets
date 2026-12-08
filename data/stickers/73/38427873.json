@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "family",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "食べ物・グルメモチーフを中心に、返答・お願い・質問などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,9 @@
       "id": "942909417",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ごはんある??"
@@ -42,6 +56,9 @@
       "id": "942909418",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ごはんどうする?"
@@ -75,6 +92,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "ごはんいります"
       },
@@ -107,6 +128,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "ごはんできてるよ"
       },
@@ -120,6 +144,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ごはんできた",
         "料理",
@@ -138,6 +165,9 @@
       "id": "942909421",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ごはん何もないよー"
@@ -168,6 +198,10 @@
         "excitement"
       ],
       "id": "942909422",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "おみやげあるよー"
       },
@@ -200,6 +234,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "まってまーす"
       },
@@ -231,6 +268,9 @@
       "id": "942909424",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ごはんいりません"
@@ -326,6 +366,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "連絡下さい"
       },
@@ -358,6 +401,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "まだ?"
       },
@@ -389,6 +435,9 @@
       "id": "942909429",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "今から帰る"
@@ -452,6 +501,9 @@
       "id": "942909431",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "むかえに行こうか?"
@@ -643,6 +695,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "何時くらいになる?"
       },
@@ -673,6 +728,10 @@
       "id": "942909438",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "food",
+        "object"
       ],
       "name": {
         "ja": "家にいまーす"
@@ -737,6 +796,9 @@
       "id": "942909440",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "コレかってきて"
@@ -941,6 +1003,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "了解",
         "敬礼",
@@ -960,6 +1025,9 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "おつかれさまー"
       },
@@ -973,6 +1041,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "おつかれさま",
         "おにぎり",
@@ -1038,6 +1109,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "よろしく",
         "お辞儀",
@@ -1056,6 +1130,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "おねがいしまーす"
       },
@@ -1069,6 +1146,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "お願いします",
         "お願い",
@@ -1087,6 +1167,9 @@
       "id": "942909451",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ご心配なく"
@@ -1215,6 +1298,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "おめでとー"
       },
@@ -1246,6 +1332,9 @@
       "id": "942909456",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ガンバーレ"

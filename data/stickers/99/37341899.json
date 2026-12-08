@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "family"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、お祝い・慰め・気遣い・お礼などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,11 @@
       "id": "916044961",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "「お誕生日おめでとう」と花束を持つシマエナガ"
@@ -25,6 +41,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "シマエナガ",
         "鳥",
@@ -44,6 +63,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "「お誕生日おめでとうございます」とプレゼントを持つシマエナガ"
       },
@@ -57,6 +79,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "シマエナガ",
         "誕生日",
@@ -75,6 +101,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "「いつもありがとう」とハートを抱えるシマエナガ"
       },
@@ -88,6 +117,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シマエナガ",
         "ありがとう",
@@ -105,6 +137,10 @@
       "id": "916044964",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "「結婚おめでとう」と白い花束を持つシマエナガ"
@@ -150,6 +186,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シマエナガ",
         "結婚祝い",
@@ -167,6 +206,9 @@
       "id": "916044966",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "「末永くお幸せに」と赤いリボンを結ぶシマエナガ"
@@ -199,6 +241,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「出産おめでとう」と赤ちゃんを抱くシマエナガ"
       },
@@ -212,6 +257,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シマエナガ",
         "出産祝い",
@@ -243,6 +291,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シマエナガ",
         "出産祝い",
@@ -261,6 +312,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "「赤ちゃんが生まれたんですね」と微笑むシマエナガ"
       },
@@ -274,6 +329,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シマエナガ",
         "出産祝い",
@@ -293,6 +351,9 @@
         "comfort",
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "「母子ともにお元気で」と花束を持つシマエナガ"
       },
@@ -306,6 +367,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シマエナガ",
         "出産祝い",
@@ -337,6 +401,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シマエナガ",
         "就職祝い",
@@ -354,6 +421,9 @@
       "id": "916044972",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "「昇進おめでとう」と花束を抱えるシマエナガ"
@@ -382,6 +452,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "916044973",
       "intent": [
         "celebrate"
@@ -403,7 +474,8 @@
         "シマエナガ",
         "合格祝い",
         "合格"
-      ]
+      ],
+      "text_ja": "合格"
     },
     {
       "description": {
@@ -416,6 +488,9 @@
       "id": "916044974",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "「卒業おめでとう」と角帽をかぶるシマエナガ"
@@ -447,6 +522,9 @@
       "id": "916044975",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "「入学おめでとう」と赤いランドセルを背負うシマエナガ"
@@ -480,6 +558,9 @@
         "thanks",
         "comfort"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "「退職お疲れさまでした」と青い花束を持つシマエナガ"
       },
@@ -493,6 +574,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シマエナガ",
         "退職祝い",
@@ -512,6 +596,9 @@
         "encourage",
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "「新しい門出を応援します」と花束を差し出すシマエナガ"
       },
@@ -525,6 +612,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シマエナガ",
         "門出",
@@ -605,6 +695,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "「開店おめでとうございます」と花束を持つシマエナガ"
       },
@@ -636,6 +729,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "「おめでとうございます」と紙吹雪の中で祝うシマエナガ"
       },
@@ -649,6 +745,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "シマエナガ",
         "おめでとう",
@@ -666,6 +766,9 @@
       "id": "916044982",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "「お祝いの気持ちです」とハートのリボンを持つシマエナガ"
@@ -698,6 +801,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "「プレゼントありがとう」と箱を抱えて喜ぶシマエナガ"
       },
@@ -728,6 +834,10 @@
       "id": "916044984",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "「素敵な贈り物をありがとう」と青い花束を持つシマエナガ"
@@ -760,6 +870,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "「お心遣いありがとうございます」と花束を抱えるシマエナガ"
       },
@@ -773,6 +886,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "シマエナガ",
         "お礼",
@@ -791,6 +908,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "「感謝しています」とピンクの箱を持つシマエナガ"
       },
@@ -804,6 +924,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シマエナガ",
         "感謝",
@@ -822,6 +945,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "「本当にありがとう」とハートに囲まれるシマエナガ"
       },
@@ -835,6 +961,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シマエナガ",
         "ありがとう",
@@ -853,6 +982,9 @@
       "intent": [
         "celebrate",
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "「退院おめでとう」と花束を持ってウインクするシマエナガ"
@@ -884,6 +1016,9 @@
       "id": "916044989",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "「快気祝いありがとう」と水色の箱を持つシマエナガ"
@@ -929,6 +1064,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シマエナガ",
         "お見舞い",
@@ -948,6 +1086,9 @@
         "comfort",
         "encourage"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "「一日も早い回復を祈っています」とハートを抱くシマエナガ"
       },
@@ -961,6 +1102,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シマエナガ",
         "お見舞い",
@@ -1010,6 +1154,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "「ご自愛ください」とピンクの花束を持つシマエナガ"
       },
@@ -1023,6 +1170,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "シマエナガ",
         "ご自愛",
@@ -1085,6 +1236,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シマエナガ",
         "お悔やみ",
@@ -1116,6 +1270,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シマエナガ",
         "謝罪",
@@ -1135,6 +1292,9 @@
         "comfort",
         "request"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "「いつでも連絡してね」とスマホを持つシマエナガ"
       },
@@ -1148,6 +1308,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シマエナガ",
         "連絡",
@@ -1166,6 +1329,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "「そばにいるよ」とハートを抱えて微笑むシマエナガ"
       },
@@ -1179,6 +1345,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シマエナガ",
         "そばにいるよ",
@@ -1196,6 +1365,9 @@
       "id": "916044999",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "「季節の変わり目ご自愛ください」とマフラーを巻くシマエナガ"
@@ -1227,6 +1399,9 @@
       "id": "916045000",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "「また会えるのを楽しみに」と星の中で手を振るシマエナガ"

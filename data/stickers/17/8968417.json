@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "family"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・了解・OK・同意などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +21,11 @@
       "id": "229331462",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "おはよー フランスパンと黒ねこ"
@@ -45,9 +61,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "229331463",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "おはようございます 太陽と黒ねこ"
@@ -68,13 +89,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おはようございます",
         "黒ねこ",
         "太陽",
         "敬語",
         "朝"
-      ]
+      ],
+      "text_ja": "おはようございます"
     },
     {
       "description": {
@@ -83,9 +108,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "229331464",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "OK クローバーと黒ねこ"
@@ -106,13 +136,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "OK",
         "黒ねこ",
         "四つ葉",
         "了解",
         "承諾"
-      ]
+      ],
+      "text_ja": "O"
     },
     {
       "description": {
@@ -124,6 +158,10 @@
       "id": "229331465",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "はーい 星と黒ねこ"
@@ -144,6 +182,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "はーい",
         "黒ねこ",
@@ -162,6 +203,10 @@
       "id": "229331466",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "承知しました。 赤ボーダー黒ねこ"
@@ -182,6 +227,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "承知しました",
         "黒ねこ",
@@ -200,6 +248,10 @@
       "id": "229331467",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "まるです ハートと黒ねこ"
@@ -220,6 +272,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "まるです",
         "黒ねこ",
@@ -238,6 +293,9 @@
       "id": "229331468",
       "intent": [
         "no"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ばつデス 腕クロス黒ねこ"
@@ -277,6 +335,9 @@
       "intent": [
         "ok"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "了解です 2匹の黒ねこ"
       },
@@ -296,6 +357,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "了解です",
         "黒ねこ",
@@ -311,9 +376,13 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "229331470",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "YES 吹き出しと黒ねこ"
@@ -334,13 +403,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "YES",
         "黒ねこ",
         "承諾",
         "賛成",
         "英語"
-      ]
+      ],
+      "text_ja": "YES"
     },
     {
       "description": {
@@ -352,6 +425,9 @@
       "id": "229331471",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "よき 魚を頭に乗せた黒ねこ"
@@ -372,6 +448,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "よき",
         "黒ねこ",
@@ -387,9 +467,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "229331472",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "いいね 風船を持つ黒ねこ"
@@ -416,7 +500,8 @@
         "風船",
         "賛成",
         "褒める"
-      ]
+      ],
+      "text_ja": "い"
     },
     {
       "description": {
@@ -425,9 +510,15 @@
       "emotion": [
         "gratitude"
       ],
+      "has_text": true,
       "id": "229331473",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "ありがとう ハート吹き出し黒ねこ"
@@ -448,13 +539,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ありがとう",
         "黒ねこ",
         "ハート",
         "感謝",
         "星"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -463,9 +558,14 @@
       "emotion": [
         "gratitude"
       ],
+      "has_text": true,
       "id": "229331474",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ありがとうございます 目を閉じる黒ねこ"
@@ -486,13 +586,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ありがとうございます",
         "黒ねこ",
         "感謝",
         "敬語",
         "花"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -504,6 +608,9 @@
       "id": "229331475",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "いつもありがとう 2匹の黒ねこ"
@@ -539,9 +646,14 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "229331476",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "SORRY 涙を流す黒ねこ"
@@ -568,7 +680,8 @@
         "黒ねこ",
         "涙",
         "謝罪"
-      ]
+      ],
+      "text_ja": "SORRY"
     },
     {
       "description": {
@@ -580,6 +693,10 @@
       "id": "229331477",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "よろしくお願いします 花枠黒ねこ"
@@ -600,6 +717,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "よろしくお願いします",
         "黒ねこ",
@@ -615,9 +735,14 @@
       "emotion": [
         "gratitude"
       ],
+      "has_text": true,
       "id": "229331478",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "こちらこそです 赤リボン黒ねこ"
@@ -638,13 +763,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "こちらこそです",
         "黒ねこ",
         "返礼",
         "敬語",
         "肉球"
-      ]
+      ],
+      "text_ja": "こちらこそです"
     },
     {
       "description": {
@@ -656,6 +785,9 @@
       "id": "229331479",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "今どこ？ ピンク看板の黒ねこ"
@@ -676,6 +808,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "今どこ",
         "黒ねこ",
@@ -694,6 +829,9 @@
       "id": "229331480",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "なるほどです。 緑看板の黒ねこ"
@@ -714,6 +852,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "なるほどです",
         "黒ねこ",
@@ -732,6 +873,9 @@
       "id": "229331481",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "では後ほど 紫看板の黒ねこ"
@@ -752,6 +896,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "では後ほど",
         "黒ねこ",
@@ -770,6 +917,10 @@
       "id": "229331482",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "はっぴーばーすでー♪ 三角帽黒ねこ"
@@ -809,6 +960,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "おめでとう 花束を持つ黒ねこ"
       },
@@ -828,6 +983,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "おめでとう",
         "黒ねこ",
@@ -846,6 +1004,9 @@
       "id": "229331484",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "おーい！！！ 黒背景の黒ねこ"
@@ -881,9 +1042,13 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "229331485",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ん！？ ？を浮かべる黒ねこ"
@@ -910,7 +1075,8 @@
         "疑問",
         "はてな",
         "驚き"
-      ]
+      ],
+      "text_ja": "？"
     },
     {
       "description": {
@@ -920,6 +1086,9 @@
         "surprise"
       ],
       "id": "229331486",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "あっ。 気づいた黒ねこ"
       },
@@ -939,6 +1108,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "あっ",
         "黒ねこ",
@@ -957,6 +1129,9 @@
       "id": "229331487",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "うんうんうんうん 首を振る黒ねこ"
@@ -996,6 +1171,11 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "おつかれー ビールジョッキ黒ねこ"
       },
@@ -1034,6 +1214,11 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "おつかれ様です カップを乗せた黒ねこ"
       },
@@ -1053,6 +1238,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おつかれ様です",
         "黒ねこ",
@@ -1069,6 +1257,10 @@
         "joy"
       ],
       "id": "229331490",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "WWWW 口元に手を当てる黒ねこ"
       },
@@ -1088,6 +1280,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "WWW",
         "笑い",
@@ -1106,6 +1301,9 @@
       "id": "229331491",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "おかえりー 屋根から覗く黒ねこ"
@@ -1142,6 +1340,9 @@
         "calm"
       ],
       "id": "229331492",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "・・・ 無言で見つめる黒ねこ"
       },
@@ -1179,6 +1380,9 @@
       "id": "229331493",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "どしたぁー？ 首を傾げる黒ねこ"
@@ -1218,6 +1422,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "つきましたー 旗を振る黒ねこ"
       },
@@ -1237,6 +1444,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "つきましたー",
         "黒ねこ",
@@ -1252,9 +1462,14 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "229331495",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ファイト！！ 雲の後ろの黒ねこ"
@@ -1281,7 +1496,8 @@
         "応援",
         "エール",
         "雲"
-      ]
+      ],
+      "text_ja": "ファイト！！"
     },
     {
       "description": {
@@ -1290,7 +1506,11 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "229331496",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ココ重要 指差し棒の黒ねこ"
       },
@@ -1310,13 +1530,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ココ重要",
         "黒ねこ",
         "強調",
         "ポイント",
         "説明"
-      ]
+      ],
+      "text_ja": "ココ重要"
     },
     {
       "description": {
@@ -1325,7 +1549,12 @@
       "emotion": [
         "love"
       ],
+      "has_text": true,
       "id": "229331497",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "Chu- ハートを飛ばす黒ねこ"
       },
@@ -1345,13 +1574,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "Chu",
         "投げキッス",
         "ハート",
         "黒ねこ",
         "愛情"
-      ]
+      ],
+      "text_ja": "Chu-"
     },
     {
       "description": {
@@ -1363,6 +1596,10 @@
       "id": "229331498",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "こんばんは 夜空と黒ねこ"
@@ -1399,6 +1636,11 @@
         "tired"
       ],
       "id": "229331499",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "うとうと 居眠りする黒ねこ"
       },
@@ -1418,6 +1660,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うとうと",
         "黒ねこ",
@@ -1436,6 +1681,10 @@
       "id": "229331500",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "Zzz 三日月で眠る黒ねこ"
@@ -1474,6 +1723,10 @@
       "id": "229331501",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ではでは 葉っぱと黒ねこ"

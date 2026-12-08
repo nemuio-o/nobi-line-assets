@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "family"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、了解・OK・同意・お礼などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -13,6 +24,10 @@
         "thanks",
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "腕を伸ばしながらおつかれさまですと労うくま耳パーカーの子"
       },
@@ -26,6 +41,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ストレッチ",
         "お疲れ様",
@@ -47,6 +65,10 @@
         "farewell",
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "肩を伸ばしてお疲れ様でしたと気遣うピンクズボンの子"
       },
@@ -60,6 +82,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ストレッチ",
         "お疲れ様でした",
@@ -80,6 +106,10 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "体側を伸ばしながらりょうかいですと応じる子ども"
@@ -115,6 +145,11 @@
         "ok",
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "脇腹を伸ばしてりょうかいですありがとうございますと言う子ども"
       },
@@ -128,6 +163,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ストレッチ",
         "りょうかい",
@@ -148,6 +187,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "アキレス腱を伸ばしながらかしこまりですと応じる子ども"
       },
@@ -161,6 +204,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ストレッチ",
         "かしこまりました",
@@ -180,6 +226,10 @@
       "id": "487832611",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "股関節を伸ばしてケガしないようにと呼びかける子ども"
@@ -215,6 +265,10 @@
         "question",
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "太ももを伸ばしながら大丈夫？と気遣う子ども"
       },
@@ -249,6 +303,10 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "2人並んで太ももストレッチしよろしくですと挨拶する子ども"
       },
@@ -262,6 +320,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ストレッチ",
         "よろしくです",
@@ -278,10 +339,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "487832614",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "座って脚を伸ばしながらOKと応える子ども"
@@ -296,13 +362,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "ストレッチ",
         "OK",
         "了解",
         "準備運動",
         "くま耳"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -316,6 +386,10 @@
       "intent": [
         "comfort",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "笑顔で座ってストレッチし大丈夫だよと安心させる子ども"
@@ -351,6 +425,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "伸脚しながらうん大丈夫！よろしくねと言う子ども"
       },
@@ -383,6 +461,10 @@
       "intent": [
         "comfort",
         "request"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "伸脚しながらひと休みしましょと勧める子ども"
@@ -418,6 +500,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "膝を回してうんうん大丈夫OKだよ!!と応じる子ども"
       },
@@ -451,6 +537,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "しゃがんで目を閉じこちらこそどうもありがとうと感謝する子ども"
       },
@@ -464,6 +554,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ストレッチ",
         "こちらこそ",
@@ -484,6 +578,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "猫の伸びのポーズでありがとうございまーすと感謝する子ども"
       },
@@ -497,6 +595,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ストレッチ",
         "ヨガ",
@@ -517,6 +618,11 @@
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
       ],
       "name": {
         "ja": "背中を伸ばしながらよろしくお願いしますですと挨拶する子ども"
@@ -552,6 +658,9 @@
         "greeting",
         "encourage"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "上体を反らせておはよう今日も一日ファイトだねと言う子ども"
       },
@@ -584,6 +693,9 @@
       "id": "487832623",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "背筋を反らせておはよう今日もいい天気だと挨拶する子ども"
@@ -618,6 +730,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "手足をぶらぶら振って肩の力を抜いて〜と促す子ども"
       },
@@ -651,6 +766,11 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ぶらぶら体操しながらまたこんどゆっくり聞かせてねと言う子ども"
       },
@@ -664,6 +784,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ストレッチ",
         "またこんど",
@@ -679,10 +802,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "487832626",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "両手を広げて了解でーすと体で表現する子ども"
@@ -697,13 +825,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "了解",
         "OK",
         "くま耳",
         "承知",
         "体操"
-      ]
+      ],
+      "text_ja": "了"
     },
     {
       "description": {
@@ -712,10 +844,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "487832627",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "OとKの文字を両手に掲げOKでーすと笑う子ども"
@@ -730,13 +867,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "OK",
         "了解",
         "笑顔",
         "くま耳",
         "キラキラ"
-      ]
+      ],
+      "text_ja": "O"
     },
     {
       "description": {
@@ -745,10 +886,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "487832628",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "親指を立ててぐっと賛成する子ども"
@@ -763,13 +909,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ぐっ",
         "いいね",
         "サムズアップ",
         "くま耳",
         "キラキラ"
-      ]
+      ],
+      "text_ja": "ぐっ"
     },
     {
       "description": {
@@ -778,10 +928,16 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "487832629",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "親指を立ててりょうかいと応じるピンクズボンの子"
@@ -796,13 +952,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "りょうかい",
         "了解",
         "サムズアップ",
         "くま耳",
         "承諾"
-      ]
+      ],
+      "text_ja": "りょうかい"
     },
     {
       "description": {
@@ -812,9 +972,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "487832630",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "赤いファイト旗を掲げて応援する子ども"
@@ -835,7 +1000,8 @@
         "旗",
         "ガッツポーズ",
         "くま耳"
-      ]
+      ],
+      "text_ja": "ファイト"
     },
     {
       "description": {
@@ -848,6 +1014,10 @@
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "バドミントンラケットを持ち行けるよーと伝える子ども"
@@ -882,6 +1052,9 @@
         "apology",
         "refuse"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ラケットを持って行けなくてごめんですと泣く子ども"
       },
@@ -913,6 +1086,11 @@
       "id": "487832633",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
       ],
       "name": {
         "ja": "赤い車を運転していま向かってますと伝える子ども"
@@ -948,6 +1126,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "片膝をついて両手を広げ御意と応じる子ども"
       },
@@ -961,6 +1143,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "御意",
         "了解",
@@ -981,6 +1167,11 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ハートに囲まれて感謝ありがとうございますと伝える子ども"
       },
@@ -994,6 +1185,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "感謝",
         "ありがとう",
@@ -1014,6 +1208,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "目をキラキラさせてすばらしい尊敬と称える子ども"
       },
@@ -1027,6 +1225,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "尊敬",
         "すばらしい",
@@ -1046,6 +1247,11 @@
       "id": "487832637",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "花に囲まれて両手を広げありがとうと笑う子ども"
@@ -1081,6 +1287,11 @@
         "farewell",
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "花畑の中で手を振りおつかれさまですと労う子ども"
       },
@@ -1094,6 +1305,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "お疲れ様",
         "花",
@@ -1113,6 +1328,10 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "涙を浮かべて深く頭を下げ申し訳ないですと謝る子ども"
       },
@@ -1126,6 +1345,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "申し訳ないです",
         "謝罪",
@@ -1143,6 +1365,10 @@
         "joy"
       ],
       "id": "487832640",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "目元を拭ってうるうる泣きそうな子ども"
       },
@@ -1177,6 +1403,10 @@
         "thanks",
         "greeting"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "頭を下げてどうもどうもとお辞儀する子ども"
       },
@@ -1190,6 +1420,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "どうも",
         "お辞儀",
@@ -1209,6 +1443,10 @@
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "アップで大きく手を挙げてはいと返事する子ども"
@@ -1240,6 +1478,9 @@
         "excitement"
       ],
       "id": "487832643",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ベンチで飴を持ちたのしみわくわくと待つ子ども"
       },
@@ -1274,6 +1515,11 @@
         "greeting",
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ハートに囲まれてペコリとお辞儀する子ども"
       },
@@ -1287,6 +1533,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ペコリ",
         "お辞儀",
@@ -1306,6 +1556,11 @@
       "id": "487832645",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "ぬいぐるみとソファに座りおやすみと眠る子ども"

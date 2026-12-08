@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "関西弁",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・同意・質問などのやり取りに使える親しみやすい日常表現（関西弁）のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,9 @@
       "id": "835742417",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「どした？」と駆け寄る柴犬スタンプ"
@@ -44,6 +58,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「うぃ〜っす」と挨拶するスカーフ柴犬スタンプ"
       },
@@ -75,6 +92,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「ぐっもーにん」と朝食を持つ柴犬スタンプ"
       },
@@ -88,6 +108,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "柴犬",
         "おはよう",
@@ -107,6 +130,9 @@
       "id": "835742420",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「おつかれさま」と伏せて労う柴犬スタンプ"
@@ -138,6 +164,9 @@
       "id": "835742421",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「ハロー、ハーワーユー？」とサングラスで挨拶する柴犬スタンプ"
@@ -172,6 +201,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "「こんにちは」と壁から覗く柴犬スタンプ"
       },
@@ -203,6 +236,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「起きてる？」と振り返る柴犬スタンプ"
       },
@@ -231,6 +267,11 @@
         "calm"
       ],
       "id": "835742424",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "「今起きた」と布団から顔を出す柴犬スタンプ"
       },
@@ -261,6 +302,9 @@
         "calm"
       ],
       "id": "835742425",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「ねむい…」と目を細める柴犬スタンプ"
       },
@@ -292,6 +336,11 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "「おやすみ」と布団で眠る柴犬スタンプ"
       },
@@ -321,6 +370,9 @@
         "tired"
       ],
       "id": "835742427",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「寝る」と大の字に寝転がる柴犬スタンプ"
       },
@@ -352,6 +404,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「はよ寝ろ」と促す半目の柴犬スタンプ"
       },
@@ -380,9 +435,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "835742429",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "「よろ」の紙を掲げる柴犬スタンプ"
@@ -402,7 +462,8 @@
         "よろ",
         "よろしく",
         "犬"
-      ]
+      ],
+      "text_ja": "よろ"
     },
     {
       "description": {
@@ -415,6 +476,9 @@
       "id": "835742430",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「おねがいします」と頭を傾ける柴犬スタンプ"
@@ -429,6 +493,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "柴犬",
         "お願いします",
@@ -444,9 +511,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "835742431",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "「りょ」の紙を掲げる柴犬スタンプ"
@@ -466,7 +538,8 @@
         "りょ",
         "了解",
         "犬"
-      ]
+      ],
+      "text_ja": "りょ"
     },
     {
       "description": {
@@ -475,9 +548,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "835742432",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「OK」の文字を抱える柴犬スタンプ"
@@ -497,7 +574,8 @@
         "OK",
         "了解",
         "犬"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -509,6 +587,9 @@
       "id": "835742433",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「許す！！！」と腕を組む柴犬スタンプ"
@@ -539,6 +620,9 @@
         "joy"
       ],
       "id": "835742434",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「なんでやねん」とツッコミを入れる柴犬スタンプ"
       },
@@ -552,6 +636,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "dialect"
+      ],
       "tags": [
         "柴犬",
         "なんでやねん",
@@ -570,6 +658,9 @@
       "id": "835742435",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「だよね」とうなずく柴犬スタンプ"
@@ -602,6 +693,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「けっこうです」と断る柴犬スタンプ"
       },
@@ -633,6 +727,9 @@
       "id": "835742437",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「あざっす！！！」と感謝する柴犬スタンプ"
@@ -667,6 +764,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「ありがとう」と大きな丸に乗る柴犬スタンプ"
       },
@@ -698,6 +798,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「はいよー」と丸まって返事する柴犬スタンプ"
       },
@@ -727,6 +830,9 @@
         "joy"
       ],
       "id": "835742440",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「ピース」と両手を上げる柴犬スタンプ"
       },
@@ -757,6 +863,9 @@
       "id": "835742441",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「why?」と腕を組んで首をかしげる柴犬スタンプ"
@@ -790,6 +899,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「？？？」と不思議がる柴犬スタンプ"
       },
@@ -819,6 +931,9 @@
         "disgust"
       ],
       "id": "835742443",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「うざっ！！！」と呆れる柴犬スタンプ"
       },
@@ -847,6 +962,9 @@
         "joy"
       ],
       "id": "835742444",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「プッ」と笑いをこらえる柴犬スタンプ"
       },
@@ -878,6 +996,9 @@
       "id": "835742445",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「がんば！！！」と応援するスカーフ柴犬スタンプ"
@@ -911,6 +1032,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「GO！！！」と片手を上げる柴犬スタンプ"
       },
@@ -943,6 +1067,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「はい、おっ〜」とほっかむりする柴犬スタンプ"
       },
@@ -974,6 +1101,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「ぐっ！」と親指を立てる柴犬スタンプ"
       },
@@ -987,6 +1117,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "柴犬",
         "グッド",
@@ -1004,6 +1137,9 @@
       "id": "835742449",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「えっ！？」と驚いて振り向く柴犬スタンプ"
@@ -1033,6 +1169,9 @@
         "anger"
       ],
       "id": "835742450",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「ガルルル…」と威嚇する柴犬スタンプ"
       },
@@ -1063,6 +1202,10 @@
         "calm"
       ],
       "id": "835742451",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "落ち葉を見て背中を向けて座る柴犬スタンプ"
       },
@@ -1092,6 +1235,9 @@
         "joy"
       ],
       "id": "835742452",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「ひゃっほーい」と大ジャンプする柴犬スタンプ"
       },
@@ -1123,6 +1269,9 @@
       "id": "835742453",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「めんご」と照れくさそうに謝る柴犬スタンプ"
@@ -1157,6 +1306,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「またあとで！」と挨拶する柴犬スタンプ"
       },
@@ -1189,6 +1341,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「またな」と片手を上げて別れる柴犬スタンプ"
       },
@@ -1218,6 +1373,9 @@
         "joy"
       ],
       "id": "835742456",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "緑のほっかむりをして踊るような柴犬スタンプ"
       },

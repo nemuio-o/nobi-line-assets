@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、質問・別れ・おやすみ・お願いなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,10 @@
       "id": "193063038",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "小ネズミと手を挙げておはようと挨拶する白うさぎ"
@@ -25,6 +40,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "おはよう",
@@ -45,6 +63,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "目を閉じて胸に手を当て了解と答える白うさぎ"
       },
@@ -58,6 +79,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "了解",
@@ -75,9 +99,14 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "193063040",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "Thank you very muchのハートを飛ばしありがとうのうさぎ"
@@ -92,13 +121,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "うさぎ",
         "ありがとう",
         "感謝",
         "ハート",
         "Thankyou"
-      ]
+      ],
+      "text_ja": "Thank you very much"
     },
     {
       "description": {
@@ -108,10 +141,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "193063041",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "小ネズミを抱えてよろしくと微笑む白うさぎ"
@@ -126,13 +163,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "よろしく",
         "挨拶",
         "ネズミ",
         "ゆるかわ"
-      ]
+      ],
+      "text_ja": "よろしく"
     },
     {
       "description": {
@@ -147,6 +188,9 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ピンクのティーカップに浸かりおつかれと労う白うさぎ"
       },
@@ -160,6 +204,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "おつかれ",
@@ -176,9 +223,13 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "193063043",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ピンクの枕に顔をうずめおやすみと眠る白うさぎ"
@@ -193,13 +244,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "おやすみ",
         "睡眠",
         "クッション",
         "夜"
-      ]
+      ],
+      "text_ja": "おやすみ"
     },
     {
       "description": {
@@ -212,6 +267,10 @@
       "id": "193063044",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "ティーポットとカップを持ちお茶しようと誘う白うさぎ"
@@ -246,6 +305,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "指を差してそれ、いい！と目を輝かせる白うさぎ"
       },
@@ -259,6 +321,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "うさぎ",
         "それいい",
@@ -280,6 +345,9 @@
         "agree",
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "胸の前で手を組み行きたい！と目を輝かせる白うさぎ"
       },
@@ -293,6 +361,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "うさぎ",
         "行きたい",
@@ -309,9 +380,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "193063047",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "スマホでお店を調べながらどこにする？と聞く白うさぎ"
@@ -332,7 +409,8 @@
         "スマホ",
         "相談",
         "お店選び"
-      ]
+      ],
+      "text_ja": "どこにする？"
     },
     {
       "description": {
@@ -342,9 +420,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "193063048",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "オムライスとハンバーグを思い浮かべ何食べる？の白うさぎ"
@@ -365,7 +448,8 @@
         "食事",
         "スマホ",
         "質問"
-      ]
+      ],
+      "text_ja": "何食べる？"
     },
     {
       "description": {
@@ -377,6 +461,10 @@
       "id": "193063049",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "クッションに座りスマホを見て何時にする？の白うさぎ"
@@ -412,6 +500,10 @@
         "farewell",
         "request"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "2本のストローでジュースを飲みまた行こうねの白うさぎ"
       },
@@ -446,6 +538,9 @@
         "celebrate",
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "笑顔で拍手しながらぱちぱちと称賛する白うさぎ"
       },
@@ -459,6 +554,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "うさぎ",
         "ぱちぱち",
@@ -475,9 +573,13 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "193063052",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "目を閉じてふれーふれーと優しく応援する白うさぎ"
@@ -498,7 +600,8 @@
         "応援",
         "エール",
         "優しい"
-      ]
+      ],
+      "text_ja": "ふれー ふれー"
     },
     {
       "description": {
@@ -508,10 +611,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "193063053",
       "intent": [
         "comfort",
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "頬に手を当て気をつけてねと心配そうに見送る白うさぎ"
@@ -532,7 +639,8 @@
         "気遣い",
         "心配",
         "見送り"
-      ]
+      ],
+      "text_ja": "気をつけてね"
     },
     {
       "description": {
@@ -543,6 +651,9 @@
         "fear"
       ],
       "id": "193063054",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "冷や汗をかきながら大きなうの字を並べる白うさぎ"
       },
@@ -572,6 +683,9 @@
         "surprise"
       ],
       "id": "193063055",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "目を丸くして大きなえの字に驚く白うさぎ"
       },
@@ -601,6 +715,9 @@
         "calm"
       ],
       "id": "193063056",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "口元に手を当て大きなかの字が並ぶ白うさぎ"
       },
@@ -614,6 +731,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "が",
@@ -630,6 +750,9 @@
         "calm"
       ],
       "id": "193063057",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "目を閉じて大きなでの字の横に立つ白うさぎ"
       },
@@ -643,6 +766,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "で",
@@ -661,6 +787,9 @@
       "id": "193063058",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "小ネズミを見下ろしわかった？と尋ねる白うさぎ"
@@ -695,6 +824,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "耳に手を当てて今なにか言った？と聞き返す白うさぎ"
       },
@@ -708,6 +840,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "うさぎ",
         "今なにか言った",
@@ -725,6 +861,9 @@
         "sadness"
       ],
       "id": "193063060",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ため息をつきやっぱりと納得する白うさぎ"
       },
@@ -755,6 +894,9 @@
         "sadness"
       ],
       "id": "193063061",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "腕を組んで困ったねえと悩む白うさぎ"
       },
@@ -785,6 +927,10 @@
         "anger"
       ],
       "id": "193063062",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "舌を出してあっかんべとからかう白うさぎ"
       },
@@ -818,6 +964,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "仰向けでじたばたして駄々をこねる白うさぎ"
       },
@@ -847,6 +996,9 @@
         "anger"
       ],
       "id": "193063064",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おしぼりを捻ってこうしてこうしてと怒る白うさぎ"
       },
@@ -876,6 +1028,9 @@
         "anger"
       ],
       "id": "193063065",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "足元でグリグリしてこうしてやる〜と怒る白うさぎ"
       },
@@ -905,9 +1060,13 @@
         "anger",
         "calm"
       ],
+      "has_text": true,
       "id": "193063066",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ぷいっと顔を背けてためないと言い張る白うさぎ"
@@ -922,13 +1081,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "ためない",
         "すねる",
         "ゆるかわ",
         "文字"
-      ]
+      ],
+      "text_ja": "ためない"
     },
     {
       "description": {
@@ -939,6 +1102,9 @@
         "excitement"
       ],
       "id": "193063067",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "お腹を抱えて転げ回って大笑いする白うさぎ"
       },
@@ -971,6 +1137,10 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "舌を出しててへぺろとごまかす白うさぎ"
       },
@@ -999,7 +1169,11 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "193063069",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "目をまん丸にしてびっくりと固まる白うさぎ"
       },
@@ -1013,13 +1187,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "びっくり",
         "驚き",
         "固まる",
         "ゆるかわ"
-      ]
+      ],
+      "text_ja": "びっくり"
     },
     {
       "description": {
@@ -1029,6 +1207,9 @@
         "sadness"
       ],
       "id": "193063070",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "片耳を折って顔を覆いしくしく…と泣く白うさぎ"
       },
@@ -1059,6 +1240,9 @@
         "calm"
       ],
       "id": "193063071",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "目を閉じてつーんとすねる白うさぎ"
       },
@@ -1072,6 +1256,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "つーん",
@@ -1091,6 +1278,10 @@
       "id": "193063072",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "黄色いクッションで寝転びまだぁ？と待つ白うさぎ"
@@ -1125,6 +1316,9 @@
       "intent": [
         "no"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "口に手を当ててないないと微笑む白うさぎ"
       },
@@ -1138,6 +1332,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "ないない",
@@ -1155,6 +1352,10 @@
         "fear"
       ],
       "id": "193063074",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "強い寒風に吹かれて震える黄色いコートの白うさぎ"
       },
@@ -1185,6 +1386,9 @@
         "calm"
       ],
       "id": "193063075",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ため息をつき終わったぁとほっとする白うさぎ"
       },
@@ -1217,6 +1421,9 @@
       "id": "193063076",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ちょこんと座りすこしやすもうと目を閉じる白うさぎ"
@@ -1251,6 +1458,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ピンクの枕を抱えてもうねようと眠る白うさぎ"
       },
@@ -1264,6 +1474,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "もう寝よう",

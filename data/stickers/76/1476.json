@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、あいさつ・同意・応援などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,9 @@
       "id": "27402",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ピースで元気にあいさつ"
@@ -39,6 +53,9 @@
         "calm"
       ],
       "id": "27403",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "手を額の近くに上げて見つめる"
       },
@@ -69,6 +86,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "親指を立ててにっこり"
       },
@@ -96,9 +116,14 @@
         "joy",
         "surprise"
       ],
+      "has_text": true,
       "id": "27405",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "OKサインを掲げる"
@@ -117,7 +142,8 @@
         "OK",
         "手を上げる",
         "笑顔"
-      ]
+      ],
+      "text_ja": "OK?"
     },
     {
       "description": {
@@ -128,6 +154,9 @@
         "calm"
       ],
       "id": "27406",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "まっすぐ微笑む"
       },
@@ -155,6 +184,9 @@
         "calm"
       ],
       "id": "27407",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "紫の服で静かに立つ"
       },
@@ -183,6 +215,10 @@
         "joy"
       ],
       "id": "27408",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ハートを差し出す"
       },
@@ -196,6 +232,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハート",
         "差し出す",
@@ -213,6 +252,9 @@
       "id": "27409",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "手を上げて呼びかける"
@@ -242,6 +284,9 @@
         "surprise"
       ],
       "id": "27410",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "手を添えてにやり"
       },
@@ -269,6 +314,9 @@
         "joy"
       ],
       "id": "27411",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "色とりどりに囲まれて笑う"
       },
@@ -282,6 +330,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "白い髪",
         "カラフル",
@@ -296,6 +347,9 @@
         "calm"
       ],
       "id": "27412",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "静かに見つめる"
       },
@@ -324,6 +378,9 @@
         "excitement"
       ],
       "id": "27413",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "前のめりに叫ぶ"
       },
@@ -352,6 +409,10 @@
         "tired"
       ],
       "id": "27414",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "頭を抱えてうずくまる"
       },
@@ -383,6 +444,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "拳を上げて奮起する"
       },
@@ -411,6 +475,9 @@
         "fear"
       ],
       "id": "27416",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "衝撃に驚く"
       },
@@ -439,6 +506,9 @@
         "excitement"
       ],
       "id": "27417",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "大口で叫ぶ"
       },
@@ -467,6 +537,9 @@
         "tired"
       ],
       "id": "27418",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "腕を預けて目を閉じる"
       },
@@ -495,6 +568,9 @@
         "tired"
       ],
       "id": "27419",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "力なく横たわる"
       },
@@ -523,6 +599,9 @@
         "tired"
       ],
       "id": "27420",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "仰向けに近い姿勢で目を閉じる"
       },
@@ -551,6 +630,9 @@
         "excitement"
       ],
       "id": "27421",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "白い服で大笑い"
       },
@@ -578,6 +660,9 @@
         "excitement"
       ],
       "id": "27422",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "赤い部分のある物を前に掲げる"
       },
@@ -591,6 +676,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "赤い部分",
         "白黒",
@@ -606,6 +694,10 @@
         "joy"
       ],
       "id": "27423",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ハートに囲まれて照れる"
       },
@@ -619,6 +711,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハート",
         "金色の髪",
@@ -634,6 +729,9 @@
         "excitement"
       ],
       "id": "27424",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "口を開けて喜ぶ"
       },
@@ -661,6 +759,9 @@
         "surprise"
       ],
       "id": "27425",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "中央に衝撃形が描かれる"
       },
@@ -674,6 +775,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "衝撃形",
         "カラフル",
@@ -688,6 +792,10 @@
         "calm"
       ],
       "id": "27426",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "花に囲まれて無表情"
       },
@@ -701,6 +809,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "花",
         "無表情",
@@ -715,6 +826,9 @@
         "sadness"
       ],
       "id": "27427",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "影の中でうつむく"
       },
@@ -743,6 +857,9 @@
         "fear"
       ],
       "id": "27428",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "目を見開いて驚く"
       },
@@ -771,6 +888,9 @@
         "excitement"
       ],
       "id": "27429",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "二人で前へ身を乗り出す"
       },
@@ -798,6 +918,9 @@
         "joy"
       ],
       "id": "27430",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "色彩の中で笑う"
       },
@@ -811,6 +934,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "笑顔",
         "カラフル",
@@ -826,6 +952,9 @@
         "excitement"
       ],
       "id": "27431",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "胸を張って笑う"
       },
@@ -853,6 +982,9 @@
         "joy"
       ],
       "id": "27432",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "スプーンを手に口元に手を添える"
       },
@@ -880,6 +1012,9 @@
         "calm"
       ],
       "id": "27433",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "顔に手を添えて横を向く"
       },
@@ -893,6 +1028,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "横向き",
         "顔に手を添える",
@@ -907,6 +1045,10 @@
         "calm"
       ],
       "id": "27434",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "花模様の中で佇む"
       },
@@ -920,6 +1062,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "花",
         "白黒",
@@ -934,6 +1079,9 @@
         "joy"
       ],
       "id": "27435",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "紫色の影の中で笑う"
       },
@@ -961,6 +1109,9 @@
         "joy"
       ],
       "id": "27436",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "物を手に片手を上げる"
       },
@@ -992,6 +1143,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "首をかしげて疑問"
       },
@@ -1020,6 +1174,10 @@
         "surprise"
       ],
       "id": "27438",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "口元を隠して照れる"
       },
@@ -1051,6 +1209,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "メガホンで呼びかける"
       },
@@ -1079,6 +1240,9 @@
         "calm"
       ],
       "id": "27440",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "手を添えて微笑む"
       },
@@ -1107,6 +1271,9 @@
       ],
       "id": "27441",
       "intent": [],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "目を丸くして見つめる"
       },

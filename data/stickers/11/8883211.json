@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "食べ物・グルメモチーフを中心に、慰め・気遣い・質問・同意などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +18,7 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "226650174",
       "intent": [
         "comfort"
@@ -31,7 +42,8 @@
         "ハグ",
         "仲良し",
         "癒し"
-      ]
+      ],
+      "text_ja": "ぎゅ"
     },
     {
       "description": {
@@ -72,6 +84,7 @@
         "surprise",
         "fear"
       ],
+      "has_text": true,
       "id": "226650176",
       "name": {
         "ja": "口を押さえて驚くラッコ「!!」"
@@ -91,7 +104,8 @@
         "驚き",
         "びっくり",
         "ショック"
-      ]
+      ],
+      "text_ja": "!!"
     },
     {
       "description": {
@@ -177,6 +191,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ラッコ",
         "どゆこと",
@@ -192,6 +209,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "226650180",
       "intent": [
         "agree",
@@ -216,7 +234,8 @@
         "ハイタッチ",
         "協力",
         "一致"
-      ]
+      ],
+      "text_ja": "がしっ"
     },
     {
       "description": {
@@ -256,6 +275,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "226650182",
       "intent": [
         "ok",
@@ -274,13 +294,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ラッコ",
         "貝",
         "OK",
         "了解",
         "承諾"
-      ]
+      ],
+      "text_ja": "パカ"
     },
     {
       "description": {
@@ -289,6 +313,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "226650183",
       "intent": [
         "no",
@@ -307,13 +332,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ラッコ",
         "貝",
         "NG",
         "不可",
         "拒否"
-      ]
+      ],
+      "text_ja": "パカ"
     },
     {
       "description": {
@@ -327,6 +356,9 @@
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ビールを差し出すラッコ「オツカレ」"
@@ -357,6 +389,9 @@
         "calm"
       ],
       "id": "226650185",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "料理するラッコ「トントン」"
       },
@@ -390,6 +425,9 @@
       "intent": [
         "farewell",
         "comfort"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "布団を掛けるラッコ「おやすみ」"
@@ -438,6 +476,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ラッコ",
         "大丈夫？",
@@ -454,6 +495,9 @@
         "joy"
       ],
       "id": "226650188",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートとうっとりするラッコ"
       },
@@ -483,6 +527,9 @@
         "tired"
       ],
       "id": "226650189",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "暑さでぐったりするラッコ「あちぃ」"
       },
@@ -547,6 +594,9 @@
         "joy"
       ],
       "id": "226650191",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "目がドルマークのラッコ「チャリーン」"
       },
@@ -560,6 +610,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ラッコ",
         "チャリーン",
@@ -592,6 +645,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ラッコ",
         "はてな",
@@ -611,6 +667,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "バナナを持つラッコ「承知」"
       },
@@ -624,6 +683,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ラッコ",
         "承知",
@@ -639,6 +701,7 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "226650194",
       "name": {
         "ja": "倒れ込むラッコ「パタリ」"
@@ -659,7 +722,8 @@
         "疲労",
         "力尽きる",
         "ダウン"
-      ]
+      ],
+      "text_ja": "パタリ"
     },
     {
       "description": {
@@ -715,6 +779,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ラッコ",
         "いい仕事してますね",
@@ -760,6 +827,7 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "226650198",
       "name": {
         "ja": "真顔ラッコ「テンションUP中」"
@@ -774,13 +842,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ラッコ",
         "テンションUP中",
         "高揚",
         "真顔",
         "シュール"
-      ]
+      ],
+      "text_ja": "テンションUP中"
     },
     {
       "description": {
@@ -790,6 +862,7 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "226650199",
       "name": {
         "ja": "真顔ラッコ「テンションDown中」"
@@ -804,13 +877,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ラッコ",
         "テンションDown中",
         "落ち込み",
         "真顔",
         "シュール"
-      ]
+      ],
+      "text_ja": "テンションDown中"
     },
     {
       "description": {
@@ -823,6 +900,9 @@
       "id": "226650200",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "紙吹雪とラッコ「おめでとう」"
@@ -837,6 +917,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ラッコ",
         "おめでとう",
@@ -852,6 +935,7 @@
         "calm",
         "disgust"
       ],
+      "has_text": true,
       "id": "226650201",
       "name": {
         "ja": "冷めた目のラッコ「フーン」"
@@ -871,7 +955,8 @@
         "フーン",
         "無関心",
         "冷たい目"
-      ]
+      ],
+      "text_ja": "フーン"
     },
     {
       "description": {
@@ -884,6 +969,9 @@
       "id": "226650202",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "バナナを持つラッコ「で？」"
@@ -898,6 +986,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ラッコ",
         "で？",
@@ -927,6 +1018,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ラッコ",
         "イカ",
@@ -945,6 +1039,9 @@
       "id": "226650206",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "魚を持つラッコ「おはよう」"
@@ -975,6 +1072,7 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "226650208",
       "intent": [
         "thanks"
@@ -997,7 +1095,8 @@
         "ありがとう",
         "感謝",
         "貝"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -1012,6 +1111,9 @@
         "comfort",
         "thanks"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "アイスを持つラッコ「お疲れ様」"
       },
@@ -1025,6 +1127,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ラッコ",
         "お疲れ様",
@@ -1074,6 +1179,10 @@
         "sadness"
       ],
       "id": "226650214",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "黄色い傘をさすラッコ"
       },
@@ -1103,9 +1212,13 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "226650215",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "水上バイクのラッコ「渡米してくる」"
@@ -1120,13 +1233,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ラッコ",
         "渡米してくる",
         "ジェットスキー",
         "海",
         "シュール"
-      ]
+      ],
+      "text_ja": "渡米してくる"
     },
     {
       "description": {
@@ -1136,6 +1253,9 @@
         "confusion"
       ],
       "id": "226650217",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "食べ物を選ぶラッコ「迷う…」"
       },
@@ -1228,6 +1348,9 @@
       "id": "226650221",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "プレゼントを持つラッコ「ハッピーバースデー」"

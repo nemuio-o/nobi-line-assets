@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "関西弁",
+    "summary": {
+      "ja": "動物キャラクターを中心に、同意・返答・慰め・気遣いなどのやり取りに使える丁寧な表現（関西弁）のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +18,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "234763294",
       "intent": [
         "agree"
@@ -25,13 +36,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "そっか",
         "相槌",
         "シュール",
         "ゆるい",
         "納得"
-      ]
+      ],
+      "text_ja": "そっか"
     },
     {
       "description": {
@@ -40,9 +55,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "234763295",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "カートを押してうんうんわかるわかる"
@@ -57,13 +76,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "うんうん",
         "わかる",
         "共感",
         "相槌",
         "シュール"
-      ]
+      ],
+      "text_ja": "うんうんわかるわかる"
     },
     {
       "description": {
@@ -72,10 +95,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "234763296",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "三輪車に乗ってOKです♪"
@@ -90,13 +117,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "polite"
+      ],
       "tags": [
         "OKです",
         "了解",
         "三輪車",
         "敬語",
         "シュール"
-      ]
+      ],
+      "text_ja": "OKです♪"
     },
     {
       "description": {
@@ -105,6 +137,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "234763297",
       "intent": [
         "ok",
@@ -123,13 +156,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "polite"
+      ],
       "tags": [
         "了解しました",
         "了解",
         "敬礼",
         "敬語",
         "シュール"
-      ]
+      ],
+      "text_ja": "了解しました"
     },
     {
       "description": {
@@ -138,6 +176,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "234763298",
       "name": {
         "ja": "口元に手を当ててキシシシ"
@@ -152,13 +191,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "キシシシ",
         "笑い",
         "いたずら",
         "企み",
         "シュール"
-      ]
+      ],
+      "text_ja": "キシシシ"
     },
     {
       "description": {
@@ -168,6 +211,7 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "234763299",
       "name": {
         "ja": "鼻水を垂らしてふ〜ん"
@@ -182,13 +226,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ふーん",
         "鼻水",
         "ぼんやり",
         "風邪",
         "シュール"
-      ]
+      ],
+      "text_ja": "ふ〜ん"
     },
     {
       "description": {
@@ -197,6 +245,7 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "234763300",
       "name": {
         "ja": "飲み物を吹き出すぶぴ"
@@ -211,13 +260,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "吹き出す",
         "驚き",
         "ぶぴ",
         "リアクション",
         "シュール"
-      ]
+      ],
+      "text_ja": "ぶぴ"
     },
     {
       "description": {
@@ -227,7 +280,11 @@
         "tired",
         "fear"
       ],
+      "has_text": true,
       "id": "234763301",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "マフラーとニット帽で震える寒〜"
       },
@@ -247,7 +304,8 @@
         "寒い",
         "冬",
         "マフラー"
-      ]
+      ],
+      "text_ja": "寒〜"
     },
     {
       "description": {
@@ -257,6 +315,7 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "234763302",
       "intent": [
         "answer"
@@ -280,7 +339,8 @@
         "そうなんだ",
         "相槌",
         "ゆるい"
-      ]
+      ],
+      "text_ja": "へ〜そうなんだ"
     },
     {
       "description": {
@@ -290,6 +350,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "234763303",
       "name": {
         "ja": "頬をつつかれるフクロウのおいしいネ"
@@ -304,13 +365,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "フクロウ",
         "おいしい",
         "ほっぺ",
         "かわいい",
         "満足"
-      ]
+      ],
+      "text_ja": "ポー♪おいしいネ"
     },
     {
       "description": {
@@ -320,6 +385,7 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "234763304",
       "intent": [
         "thanks"
@@ -337,13 +403,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "串カツ",
         "ありがとうございます",
         "感謝",
         "掃除",
         "エプロン"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -353,6 +423,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "234763305",
       "name": {
         "ja": "テンション高く笑うウホッピョ"
@@ -373,7 +444,8 @@
         "ハイテンション",
         "ウホ",
         "陽気"
-      ]
+      ],
+      "text_ja": "ウホ"
     },
     {
       "description": {
@@ -382,6 +454,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "234763306",
       "name": {
         "ja": "吹き出して笑うぶーぴー笑笑"
@@ -396,13 +469,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "串カツ",
         "爆笑",
         "笑笑",
         "吹き出す",
         "シュール"
-      ]
+      ],
+      "text_ja": "ぶーぴー"
     },
     {
       "description": {
@@ -412,6 +489,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "234763307",
       "name": {
         "ja": "ニヤリと笑うしらんけど笑"
@@ -426,13 +504,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "串カツ",
         "しらんけど",
         "関西弁",
         "ニヤリ",
         "ネタ"
-      ]
+      ],
+      "text_ja": "しらんけど"
     },
     {
       "description": {
@@ -442,6 +524,7 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "234763308",
       "name": {
         "ja": "ひっくり返るズデーン"
@@ -456,13 +539,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "串カツ",
         "ズデーン",
         "ズッコケ",
         "ツッコミ",
         "コケる"
-      ]
+      ],
+      "text_ja": "ズデーン"
     },
     {
       "description": {
@@ -471,6 +558,7 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "234763309",
       "name": {
         "ja": "目を飛び出させてえ〜〜"
@@ -491,7 +579,8 @@
         "驚き",
         "目玉",
         "リアクション"
-      ]
+      ],
+      "text_ja": "え〜〜"
     },
     {
       "description": {
@@ -517,6 +606,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "串カツ",
         "どないですか",
@@ -533,9 +625,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "234763311",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "food",
+        "object"
       ],
       "name": {
         "ja": "ペシペシ叩いてなるほどなるほど"
@@ -550,13 +647,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "串カツ",
         "なるほど",
         "納得",
         "ツッコミ",
         "飲み会"
-      ]
+      ],
+      "text_ja": "なるほど²"
     },
     {
       "description": {
@@ -565,7 +666,11 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "234763312",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "うちわで仰ぐアハアハ汗"
       },
@@ -585,7 +690,8 @@
         "汗",
         "うちわ",
         "夏"
-      ]
+      ],
+      "text_ja": "アハアハ"
     },
     {
       "description": {
@@ -608,6 +714,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "串カツ",
         "じー",
@@ -624,6 +733,7 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "234763314",
       "intent": [
         "comfort"
@@ -641,13 +751,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "串カツ",
         "おつかれさまです",
         "労い",
         "お風呂",
         "シュール"
-      ]
+      ],
+      "text_ja": "おつかれさまです"
     },
     {
       "description": {
@@ -656,10 +770,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "234763315",
       "intent": [
         "answer",
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "食事しながらあとで連絡致します"
@@ -674,13 +792,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "串カツ",
         "あとで連絡",
         "食事中",
         "連絡",
         "敬語"
-      ]
+      ],
+      "text_ja": "あとで連絡致します"
     },
     {
       "description": {
@@ -690,9 +812,14 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "234763316",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "猫と一緒に布団でおやすみなさい"
@@ -713,7 +840,8 @@
         "おやすみなさい",
         "睡眠",
         "夜"
-      ]
+      ],
+      "text_ja": "おやすみなさい"
     },
     {
       "description": {
@@ -740,6 +868,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "串カツ",
         "OK",
@@ -788,7 +919,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "234763319",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "尻尾を振ってフリフリする白猫"
       },
@@ -808,7 +944,8 @@
         "ご機嫌",
         "リボン",
         "音符"
-      ]
+      ],
+      "text_ja": "フリフリ"
     },
     {
       "description": {
@@ -818,7 +955,11 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "234763320",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "背中に串カツを乗せてるんるんもふもふ"
       },
@@ -832,13 +973,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "串カツ",
         "るんるん",
         "もふもふ",
         "癒し"
-      ]
+      ],
+      "text_ja": "るんるん"
     },
     {
       "description": {
@@ -847,9 +992,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "234763321",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ピースしてチラ見するおっはよーん"
@@ -870,7 +1020,8 @@
         "挨拶",
         "ピース",
         "明るい"
-      ]
+      ],
+      "text_ja": "おっはよーん"
     },
     {
       "description": {
@@ -883,6 +1034,10 @@
       "id": "234763322",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "着物風で微笑むこんにちは"
@@ -913,7 +1068,12 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "234763323",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "サングラスがずれてえっと驚く白猫"
       },
@@ -933,7 +1093,8 @@
         "驚き",
         "ショック",
         "サングラス"
-      ]
+      ],
+      "text_ja": "え"
     },
     {
       "description": {
@@ -946,6 +1107,10 @@
       "id": "234763324",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "鼻をほじりながらさようですか"
@@ -960,6 +1125,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "さようですか",
@@ -976,9 +1144,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "234763325",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "マントをなびかせてふぁいと"
@@ -999,7 +1172,8 @@
         "応援",
         "エール",
         "マント"
-      ]
+      ],
+      "text_ja": "ふぁいと"
     },
     {
       "description": {
@@ -1008,7 +1182,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "234763326",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "頬を膨らませてぶっちょび笑々"
       },
@@ -1022,13 +1201,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "笑い",
         "ぶっちょび",
         "変顔",
         "シュール"
-      ]
+      ],
+      "text_ja": "ぶっちょび"
     },
     {
       "description": {
@@ -1038,7 +1221,11 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "234763327",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "段ボール箱に入ってテンション下り丸"
       },
@@ -1058,7 +1245,8 @@
         "落ち込み",
         "段ボール",
         "しょんぼり"
-      ]
+      ],
+      "text_ja": "テンション下り丸"
     },
     {
       "description": {
@@ -1068,7 +1256,12 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "234763328",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ヘッドホンでノリノリのテンション上り丸"
       },
@@ -1088,7 +1281,8 @@
         "音楽",
         "ヘッドホン",
         "ノリノリ"
-      ]
+      ],
+      "text_ja": "テンション上り丸"
     },
     {
       "description": {
@@ -1098,9 +1292,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "234763329",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "温泉に浸かっておつかれさまです"
@@ -1121,7 +1320,8 @@
         "温泉",
         "お風呂",
         "労い"
-      ]
+      ],
+      "text_ja": "おつかれさまです"
     },
     {
       "description": {
@@ -1131,10 +1331,16 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "234763330",
       "intent": [
         "comfort",
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "緑の傘を差して大丈夫さっ"
@@ -1155,7 +1361,8 @@
         "励まし",
         "傘",
         "雨"
-      ]
+      ],
+      "text_ja": "大丈夫さっ"
     },
     {
       "description": {
@@ -1195,9 +1402,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "234763332",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "赤いマントで飛ぶありがとうございます"
@@ -1212,13 +1424,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "猫",
         "ありがとうございます",
         "感謝",
         "マント",
         "敬語"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -1229,6 +1445,9 @@
         "excitement"
       ],
       "id": "234763333",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "股のぞきして嬉し〜♡"
       },
@@ -1242,6 +1461,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "嬉しい",

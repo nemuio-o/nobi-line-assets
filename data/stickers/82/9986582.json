@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、同意・あいさつ・了解・OKなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +18,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "261863558",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "トイプードルたちが伝える「ありがとうございます 加賀」"
@@ -25,13 +39,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "トイプードル",
         "犬",
         "加賀",
         "ありがとう",
         "敬語"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -41,10 +59,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "261863559",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "トイプードルたちが伝える「よろしくお願いします 加賀」"
@@ -59,13 +81,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "トイプードル",
         "犬",
         "加賀",
         "よろしく",
         "敬語"
-      ]
+      ],
+      "text_ja": "よろしくお願いします"
     },
     {
       "description": {
@@ -75,10 +101,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "261863560",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "トイプードルたちが伝える「今後もお願いします 加賀」"
@@ -93,13 +123,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "トイプードル",
         "犬",
         "加賀",
         "お願いします",
         "敬語"
-      ]
+      ],
+      "text_ja": "今後もお願いします"
     },
     {
       "description": {
@@ -109,10 +143,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "261863561",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "トイプードルたちが伝える「承知いたしました 加賀」"
@@ -127,13 +165,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "トイプードル",
         "犬",
         "加賀",
         "承知しました",
         "敬語"
-      ]
+      ],
+      "text_ja": "承知いたしました"
     },
     {
       "description": {
@@ -143,10 +186,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "261863562",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "トイプードルたちが伝える「了解しました 加賀」"
@@ -161,13 +208,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "トイプードル",
         "犬",
         "加賀",
         "了解",
         "敬語"
-      ]
+      ],
+      "text_ja": "了解しました"
     },
     {
       "description": {
@@ -176,10 +227,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261863563",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "トイプードルたちが伝える「わかりました 加賀」"
@@ -200,7 +255,8 @@
         "加賀",
         "わかりました",
         "返事"
-      ]
+      ],
+      "text_ja": "わかりました"
     },
     {
       "description": {
@@ -210,10 +266,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "261863564",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "トイプードルたちが伝える「はい 加賀」"
@@ -234,7 +295,8 @@
         "加賀",
         "はい",
         "返事"
-      ]
+      ],
+      "text_ja": "はい"
     },
     {
       "description": {
@@ -243,10 +305,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "261863565",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "トイプードルたちが伝える「OKです 加賀」"
@@ -267,7 +333,8 @@
         "加賀",
         "OK",
         "返事"
-      ]
+      ],
+      "text_ja": "OKです"
     },
     {
       "description": {
@@ -277,7 +344,11 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "261863566",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "トイプードルたちが伝える「頑張ります 加賀」"
       },
@@ -297,7 +368,8 @@
         "加賀",
         "頑張ります",
         "やる気"
-      ]
+      ],
+      "text_ja": "頑張ります"
     },
     {
       "description": {
@@ -307,9 +379,13 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "261863567",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "トイプードルたちが伝える「申し訳ございません 加賀」"
@@ -324,13 +400,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "トイプードル",
         "犬",
         "加賀",
         "申し訳ございません",
         "謝罪"
-      ]
+      ],
+      "text_ja": "申し訳ございません"
     },
     {
       "description": {
@@ -339,9 +419,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "261863568",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "トイプードルたちが伝える「ごめんなさい 加賀」"
@@ -362,7 +446,8 @@
         "加賀",
         "ごめんなさい",
         "謝罪"
-      ]
+      ],
+      "text_ja": "ごめんなさい"
     },
     {
       "description": {
@@ -372,10 +457,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "261863569",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "トイプードルたちが伝える「お疲れ様です 加賀」"
@@ -390,13 +479,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "トイプードル",
         "犬",
         "加賀",
         "お疲れ様",
         "労い"
-      ]
+      ],
+      "text_ja": "お疲れ様です"
     },
     {
       "description": {
@@ -406,9 +499,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "261863570",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "トイプードルたちが伝える「頑張ってください 加賀」"
@@ -429,7 +526,8 @@
         "加賀",
         "頑張ってください",
         "応援"
-      ]
+      ],
+      "text_ja": "頑張ってください"
     },
     {
       "description": {
@@ -439,10 +537,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "261863571",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "トイプードルたちが伝える「賛成です 加賀」"
@@ -457,13 +559,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "トイプードル",
         "犬",
         "加賀",
         "賛成",
         "同意"
-      ]
+      ],
+      "text_ja": "賛成です"
     },
     {
       "description": {
@@ -472,9 +578,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "261863572",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "トイプードルたちが伝える「いいですね 加賀」"
@@ -495,7 +605,8 @@
         "加賀",
         "いいですね",
         "賛成"
-      ]
+      ],
+      "text_ja": "いいですね"
     },
     {
       "description": {
@@ -505,10 +616,14 @@
         "calm",
         "anger"
       ],
+      "has_text": true,
       "id": "261863573",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "トイプードルたちが伝える「反対です 加賀」"
@@ -529,7 +644,8 @@
         "加賀",
         "反対",
         "拒否"
-      ]
+      ],
+      "text_ja": "反対です"
     },
     {
       "description": {
@@ -539,9 +655,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "261863574",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "トイプードルたちが伝える「こんにちは 加賀」"
@@ -562,7 +682,8 @@
         "加賀",
         "こんにちは",
         "挨拶"
-      ]
+      ],
+      "text_ja": "こんにちは"
     },
     {
       "description": {
@@ -572,9 +693,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "261863575",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "トイプードルたちが伝える「こんばんは 加賀」"
@@ -595,7 +720,8 @@
         "加賀",
         "こんばんは",
         "挨拶"
-      ]
+      ],
+      "text_ja": "こんばんは"
     },
     {
       "description": {
@@ -604,9 +730,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "261863576",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "トイプードルたちが伝える「おはようございます 加賀」"
@@ -621,13 +751,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "トイプードル",
         "犬",
         "加賀",
         "おはよう",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おはようございます"
     },
     {
       "description": {
@@ -637,9 +771,13 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "261863577",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "トイプードルたちが伝える「おやすみなさい 加賀」"
@@ -660,7 +798,8 @@
         "加賀",
         "おやすみ",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おやすみなさい"
     },
     {
       "description": {
@@ -670,9 +809,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "261863578",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "トイプードルたちが伝える「おめでとうございます 加賀」"
@@ -693,7 +836,8 @@
         "加賀",
         "おめでとう",
         "お祝い"
-      ]
+      ],
+      "text_ja": "おめでとうございます"
     },
     {
       "description": {
@@ -703,9 +847,13 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "261863579",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "トイプードルたちが伝える「大変でしたね 加賀」"
@@ -726,7 +874,8 @@
         "加賀",
         "大変でしたね",
         "慰め"
-      ]
+      ],
+      "text_ja": "大変でしたね"
     },
     {
       "description": {
@@ -735,9 +884,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "261863580",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "トイプードルたちが伝える「残念でしたね 加賀」"
@@ -758,7 +911,8 @@
         "加賀",
         "残念",
         "慰め"
-      ]
+      ],
+      "text_ja": "残念でしたね"
     },
     {
       "description": {
@@ -768,7 +922,11 @@
         "confusion",
         "sadness"
       ],
+      "has_text": true,
       "id": "261863581",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "トイプードルたちが伝える「困りましたね 加賀」"
       },
@@ -788,7 +946,8 @@
         "加賀",
         "困りましたね",
         "相談"
-      ]
+      ],
+      "text_ja": "困りましたね"
     },
     {
       "description": {
@@ -798,9 +957,13 @@
         "confusion",
         "fear"
       ],
+      "has_text": true,
       "id": "261863582",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "トイプードルたちが伝える「どうしましょう 加賀」"
@@ -821,7 +984,8 @@
         "加賀",
         "どうしよう",
         "質問"
-      ]
+      ],
+      "text_ja": "どうしましょう"
     },
     {
       "description": {
@@ -830,9 +994,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261863583",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "トイプードルたちが伝える「なるほど 加賀」"
@@ -853,7 +1022,8 @@
         "加賀",
         "なるほど",
         "相槌"
-      ]
+      ],
+      "text_ja": "なるほど"
     },
     {
       "description": {
@@ -862,7 +1032,11 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "261863584",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "トイプードルたちが伝える「びっくりです 加賀」"
       },
@@ -882,7 +1056,8 @@
         "加賀",
         "びっくり",
         "驚き"
-      ]
+      ],
+      "text_ja": "びっくりです"
     },
     {
       "description": {
@@ -892,9 +1067,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "261863585",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "トイプードルたちが伝える「すばらしい 加賀」"
@@ -915,7 +1094,8 @@
         "加賀",
         "すばらしい",
         "褒める"
-      ]
+      ],
+      "text_ja": "すばらしい"
     },
     {
       "description": {
@@ -925,9 +1105,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "261863586",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "トイプードルたちが伝える「どういたしまして 加賀」"
@@ -948,7 +1132,8 @@
         "加賀",
         "どういたしまして",
         "返事"
-      ]
+      ],
+      "text_ja": "どういたしまして"
     },
     {
       "description": {
@@ -957,9 +1142,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261863587",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "トイプードルたちが伝える「また連絡します 加賀」"
@@ -980,7 +1169,8 @@
         "加賀",
         "連絡",
         "またね"
-      ]
+      ],
+      "text_ja": "また連絡します"
     },
     {
       "description": {
@@ -989,9 +1179,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261863588",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "トイプードルたちが伝える「あとで連絡します 加賀」"
@@ -1012,7 +1206,8 @@
         "加賀",
         "あとで連絡",
         "連絡"
-      ]
+      ],
+      "text_ja": "あとで連絡します"
     },
     {
       "description": {
@@ -1021,9 +1216,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261863589",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "トイプードルたちが伝える「待ちます 加賀」"
@@ -1044,7 +1243,8 @@
         "加賀",
         "待ちます",
         "待機"
-      ]
+      ],
+      "text_ja": "待ちます"
     },
     {
       "description": {
@@ -1054,9 +1254,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "261863590",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "トイプードルたちが伝える「お待ちしております 加賀」"
@@ -1071,13 +1275,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "トイプードル",
         "犬",
         "加賀",
         "お待ちしてます",
         "敬語"
-      ]
+      ],
+      "text_ja": "お待ちしております"
     },
     {
       "description": {
@@ -1087,7 +1295,11 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "261863591",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "トイプードルたちが伝える「楽しみにしています 加賀」"
       },
@@ -1107,7 +1319,8 @@
         "加賀",
         "楽しみ",
         "期待"
-      ]
+      ],
+      "text_ja": "楽しみにしています"
     },
     {
       "description": {
@@ -1117,9 +1330,13 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "261863592",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "トイプードルたちが伝える「また会いたいです 加賀」"
@@ -1140,7 +1357,8 @@
         "加賀",
         "また会いたい",
         "再会"
-      ]
+      ],
+      "text_ja": "また会いたいです"
     },
     {
       "description": {
@@ -1150,9 +1368,13 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "261863593",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "トイプードルたちが伝える「お先に失礼致します 加賀」"
@@ -1173,7 +1395,8 @@
         "加賀",
         "お先に失礼します",
         "退勤"
-      ]
+      ],
+      "text_ja": "お先に失礼致します"
     },
     {
       "description": {
@@ -1182,9 +1405,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261863594",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "トイプードルたちが伝える「帰ります 加賀」"
@@ -1205,7 +1432,8 @@
         "加賀",
         "帰ります",
         "帰宅"
-      ]
+      ],
+      "text_ja": "帰ります"
     },
     {
       "description": {
@@ -1215,9 +1443,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "261863595",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "トイプードルたちが伝える「帰宅しました 加賀」"
@@ -1238,7 +1470,8 @@
         "加賀",
         "帰宅しました",
         "連絡"
-      ]
+      ],
+      "text_ja": "帰宅しました"
     },
     {
       "description": {
@@ -1247,10 +1480,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261863596",
       "intent": [
         "question",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "トイプードルたちが伝える「お時間いいですか？ 加賀」"
@@ -1271,7 +1508,8 @@
         "加賀",
         "お時間いいですか",
         "質問"
-      ]
+      ],
+      "text_ja": "お時間いいですか？"
     },
     {
       "description": {
@@ -1281,9 +1519,13 @@
         "tired",
         "fear"
       ],
+      "has_text": true,
       "id": "261863597",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "トイプードルたちが伝える「バタバタしていて… 加賀」"
@@ -1298,13 +1540,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "トイプードル",
         "犬",
         "加賀",
         "忙しい",
         "連絡"
-      ]
+      ],
+      "text_ja": "バタバタしていて…"
     }
   ],
   "license": "CC0-1.0",

@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、あいさつ・同意・慰め・気遣いなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,10 +18,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "239059302",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "「了解」の文字に乗るどんぐり帽の棒人間2人"
@@ -26,13 +41,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "了解",
         "秋",
         "どんぐり",
         "承諾"
-      ]
+      ],
+      "text_ja": "了解"
     },
     {
       "description": {
@@ -45,6 +64,10 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "親指を立てて「了解でーす」と笑う大小2人の棒人間"
@@ -59,6 +82,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "了解",
@@ -75,10 +101,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "239059304",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "大きな「OK」の文字に手を乗せる2人の棒人間"
@@ -93,13 +123,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal",
+        "pop"
+      ],
       "tags": [
         "棒人間",
         "OK",
         "了解",
         "キラキラ",
         "承諾"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -114,6 +149,10 @@
         "answer",
         "agree"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "両手を上げて「はーいっ」と返事する2人の棒人間"
       },
@@ -127,6 +166,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "はーい",
@@ -148,6 +191,9 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "キャンディを抱えて「よろしくお願いします」と挨拶する棒人間"
       },
@@ -161,6 +207,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal",
+        "pop"
+      ],
       "tags": [
         "棒人間",
         "よろしくお願いします",
@@ -182,6 +232,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「嬉しい〜っっありがとー！！」と抱き合って喜ぶ棒人間"
       },
@@ -195,6 +248,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "ありがとう",
@@ -216,6 +273,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "敬礼ポーズで「了解しました」と応じる2人の棒人間"
       },
@@ -229,6 +289,11 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "了解しました",
@@ -250,6 +315,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "魔法使い姿で「おまかせください」と杖を振る棒人間"
       },
@@ -263,6 +331,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal",
+        "pop"
+      ],
       "tags": [
         "棒人間",
         "おまかせください",
@@ -283,6 +355,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "吸血鬼のマント姿で「うんうん」と頷く棒人間"
       },
@@ -296,6 +371,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal",
+        "pop"
+      ],
       "tags": [
         "棒人間",
         "うんうん",
@@ -316,6 +395,10 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "手を合わせて「いいねいいね」と喜ぶ2人の棒人間"
       },
@@ -329,6 +412,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "いいね",
@@ -349,6 +435,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "ピンクのコスモスを抱えて「ありがとうございます」と感謝する棒人間"
       },
@@ -362,6 +452,11 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "ありがとうございます",
@@ -382,6 +477,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "手を合わせて「助かります！」と感謝する2人の棒人間"
       },
@@ -395,6 +493,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal",
+        "pop"
+      ],
       "tags": [
         "棒人間",
         "助かります",
@@ -415,6 +517,11 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "おにぎりを頬張りながら「おはよ〜」と挨拶する2人の棒人間"
       },
@@ -428,6 +535,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "おはよう",
@@ -448,6 +558,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ハートを浮かべて「おはようございます」と飛び跳ねる棒人間"
       },
@@ -461,6 +575,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "おはようございます",
@@ -482,6 +599,10 @@
         "greeting",
         "encourage"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "「おはよう 今日も1日がんばろうネ！！」と応援する2人の棒人間"
       },
@@ -495,6 +616,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "おはよう",
@@ -515,6 +639,10 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ウインクして「今日もお互いがんばろうネ」と励ます2人の棒人間"
       },
@@ -528,6 +656,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "がんばろう",
@@ -548,6 +679,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "はんてんを着て「今日も寒いね」とぶるぶる震える棒人間たち"
       },
@@ -561,6 +696,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "寒い",
@@ -581,6 +719,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "マフラーを巻いて「しっかり防寒してね」と気遣う2人の棒人間"
       },
@@ -594,6 +736,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "防寒",
@@ -614,6 +759,11 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "お揃いのマフラーで「風邪引かないようにネ」と寄り添う棒人間"
       },
@@ -627,6 +777,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "風邪引かないで",
@@ -647,6 +801,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "ニット帽と赤いミトンで「あたたかくしてねっ」と呼びかける棒人間"
       },
@@ -660,6 +818,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "あたたかくしてね",
@@ -681,6 +842,11 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "human",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "大きなりんごの中から「行ってらっしゃい」と見送る2人の棒人間"
       },
@@ -694,6 +860,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "行ってらっしゃい",
@@ -714,6 +883,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "キャンディを持って「待ってるねっ」と微笑む2人の棒人間"
       },
@@ -727,6 +900,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "待ってるね",
@@ -744,6 +920,10 @@
         "excitement"
       ],
       "id": "239059324",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ハートを浮かべて「楽しみにしてます」と喜ぶ2人の棒人間"
       },
@@ -757,6 +937,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "楽しみにしてます",
@@ -778,6 +962,11 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "human",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "大きなコーヒーカップの横で「おつかれさま」と労う棒人間"
       },
@@ -791,6 +980,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "お疲れさま",
@@ -813,6 +1005,10 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "あったかスープを作りながら「今日も1日おつかれさまです。」と労う棒人間"
       },
@@ -826,6 +1022,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "お疲れさま",
@@ -846,6 +1045,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "温泉に入って「ゆっくり休んでね」とくつろぐ2人の棒人間"
       },
@@ -859,6 +1062,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "ゆっくり休んでね",
@@ -879,6 +1085,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "キャンバスに「ありがとう」と描く画家姿の棒人間"
       },
@@ -892,6 +1102,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "ありがとう",
@@ -912,6 +1125,11 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "星空の下で「THANK YOU」のリボンを掲げる棒人間"
       },
@@ -925,6 +1143,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "ありがとう",
@@ -945,6 +1166,11 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "大きなどんぐりを抱えて「いつもありがとう」と笑う棒人間"
       },
@@ -958,6 +1184,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "いつもありがとう",
@@ -977,6 +1206,11 @@
       "intent": [
         "ok"
       ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "積み上がった本を読んで「確認します」と調べる棒人間"
       },
@@ -990,6 +1224,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "確認します",
@@ -1009,6 +1246,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "汗を流して「お役に立てず、すみませんっ」と謝る2人の棒人間"
       },
@@ -1022,6 +1262,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "すみません",
@@ -1042,6 +1286,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "赤いハチマキを巻いて「お互い頑張ろう」と気合を入れる棒人間"
       },
@@ -1055,6 +1302,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "頑張ろう",
@@ -1075,6 +1325,11 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "イチョウの葉を持って「こんにちは」と挨拶する2人の棒人間"
       },
@@ -1088,6 +1343,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "こんにちは",
@@ -1108,6 +1366,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "オバケの仮装をして「こんばんは」と挨拶する2人の棒人間"
       },
@@ -1121,6 +1383,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "こんばんは",
@@ -1141,6 +1406,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ジャック・オー・ランタンの後ろで「Happy Halloween」と祝う棒人間"
       },
@@ -1154,6 +1422,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "ハロウィン",
@@ -1174,6 +1445,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ハートを差し出して「おだいじに はやくよくなりますように」と祈る棒人間"
       },
@@ -1187,6 +1462,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "お大事に",
@@ -1207,6 +1485,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "「またLINEします」と書かれたピンクのスマホを持つ棒人間"
       },
@@ -1220,6 +1502,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "またLINEします",
@@ -1242,6 +1528,11 @@
         "farewell",
         "comfort"
       ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "布団にくるまって「あったかくして寝てね おやすみ」と眠る棒人間"
       },
@@ -1255,6 +1546,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "おやすみ",
@@ -1276,6 +1570,10 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "雲の上で寄り添い「おやすみなさい」と眠る2人の棒人間"
       },
@@ -1289,6 +1587,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "おやすみなさい",
@@ -1309,6 +1611,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "ホウキに乗って夜空を飛びながら「またね〜」と手を振る棒人間"
       },
@@ -1322,6 +1628,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "またね",

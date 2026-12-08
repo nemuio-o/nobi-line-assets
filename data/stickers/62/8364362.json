@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、同意・あいさつ・了解・OKなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -7,9 +17,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "209226982",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "くちばしを開けておはようございまーすのオカメインコ"
@@ -24,13 +38,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "オカメインコ",
         "インコ",
         "実写",
         "おはようございます",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おはようございまーす"
     },
     {
       "description": {
@@ -40,9 +58,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "209226983",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "右を向いてこんにちはと挨拶するオカメインコ"
@@ -57,13 +79,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "オカメインコ",
         "インコ",
         "実写",
         "こんにちは",
         "挨拶"
-      ]
+      ],
+      "text_ja": "こんにちは"
     },
     {
       "description": {
@@ -73,9 +99,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "209226984",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "黄色い星を浮かべてこんばんはのオカメインコ"
@@ -90,13 +121,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "オカメインコ",
         "インコ",
         "実写",
         "こんばんは",
         "星"
-      ]
+      ],
+      "text_ja": "こんばんは"
     },
     {
       "description": {
@@ -106,10 +141,14 @@
         "calm",
         "sadness"
       ],
+      "has_text": true,
       "id": "209226985",
       "intent": [
         "apology",
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "首を傾げて夜分遅くに失礼しますのオカメインコ"
@@ -124,13 +163,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "オカメインコ",
         "インコ",
         "実写",
         "夜分遅くに失礼します",
         "敬語"
-      ]
+      ],
+      "text_ja": "夜分遅くに失礼します"
     },
     {
       "description": {
@@ -139,10 +183,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "209226986",
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "くちばしを開けてはーいと返事するオカメインコ"
@@ -157,13 +206,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "オカメインコ",
         "インコ",
         "実写",
         "はーい",
         "返事"
-      ]
+      ],
+      "text_ja": "はーい"
     },
     {
       "description": {
@@ -173,10 +226,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "209226987",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "大きなOKの文字のOに収まるオカメインコ"
@@ -191,13 +248,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "オカメインコ",
         "インコ",
         "実写",
         "OK",
         "了解"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -207,10 +268,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "209226988",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "ふんわり佇み了解でーすと答えるオカメインコ"
@@ -225,13 +291,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "オカメインコ",
         "インコ",
         "実写",
         "了解です",
         "承諾"
-      ]
+      ],
+      "text_ja": "了解でーす"
     },
     {
       "description": {
@@ -241,10 +311,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "209226989",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "キリッと前を見てうんわかったーのオカメインコ"
@@ -259,13 +333,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "オカメインコ",
         "インコ",
         "実写",
         "わかった",
         "了解"
-      ]
+      ],
+      "text_ja": "うん"
     },
     {
       "description": {
@@ -275,9 +353,14 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "209226990",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "赤いハートを浮かべありがとうのオカメインコ"
@@ -292,13 +375,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "オカメインコ",
         "インコ",
         "実写",
         "ありがとう",
         "感謝"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -311,6 +398,9 @@
       "id": "209226991",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "羽を広げてペコペコありがとうございますのオカメインコ"
@@ -325,6 +415,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "オカメインコ",
         "インコ",
@@ -341,9 +435,13 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "209226992",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "涙を浮かべて感謝してもしきれませんのオカメインコ"
@@ -358,13 +456,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "オカメインコ",
         "インコ",
         "実写",
         "感謝",
         "感涙"
-      ]
+      ],
+      "text_ja": "感謝してもしきれません"
     },
     {
       "description": {
@@ -374,9 +476,14 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "209226993",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "赤いハートに向かってどういたしましてのオカメインコ"
@@ -391,13 +498,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "オカメインコ",
         "インコ",
         "実写",
         "どういたしまして",
         "ハート"
-      ]
+      ],
+      "text_ja": "どういたしまして"
     },
     {
       "description": {
@@ -407,10 +518,15 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "209226994",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "正面で口を開けておつかれーと労うオカメインコ"
@@ -425,13 +541,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "オカメインコ",
         "インコ",
         "実写",
         "おつかれ",
         "労い"
-      ]
+      ],
+      "text_ja": "おつかれー"
     },
     {
       "description": {
@@ -441,10 +561,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "209226995",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "小首を傾げてお疲れ様ですと労うオカメインコ"
@@ -459,13 +583,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "オカメインコ",
         "インコ",
         "実写",
         "お疲れ様です",
         "敬語"
-      ]
+      ],
+      "text_ja": "お疲れ様です"
     },
     {
       "description": {
@@ -475,10 +604,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "209226996",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ペコペコとお辞儀してよろしくお願いしますのオカメインコ"
@@ -493,13 +626,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "オカメインコ",
         "インコ",
         "実写",
         "よろしくお願いします",
         "お辞儀"
-      ]
+      ],
+      "text_ja": "ペコ"
     },
     {
       "description": {
@@ -509,9 +647,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "209226997",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "真っ直ぐ見つめてお願いしまーすのオカメインコ"
@@ -526,13 +668,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "オカメインコ",
         "インコ",
         "実写",
         "お願いします",
         "依頼"
-      ]
+      ],
+      "text_ja": "お願いしまーす"
     },
     {
       "description": {
@@ -542,9 +688,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "209226998",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "見上げてうんうんと頷くオカメインコ"
@@ -559,13 +709,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "オカメインコ",
         "インコ",
         "実写",
         "うんうん",
         "相槌"
-      ]
+      ],
+      "text_ja": "うん"
     },
     {
       "description": {
@@ -575,9 +729,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "209226999",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "口を開けていいねいいねーと絶賛するオカメインコ"
@@ -592,13 +751,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "オカメインコ",
         "インコ",
         "実写",
         "いいね",
         "賛成"
-      ]
+      ],
+      "text_ja": "いいね"
     },
     {
       "description": {
@@ -608,9 +771,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "209227000",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "横向きでくちばしを開けてでしょーと自慢するオカメインコ"
@@ -625,13 +793,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "オカメインコ",
         "インコ",
         "実写",
         "でしょー",
         "得意げ"
-      ]
+      ],
+      "text_ja": "でしょー"
     },
     {
       "description": {
@@ -641,9 +813,13 @@
         "surprise",
         "calm"
       ],
+      "has_text": true,
       "id": "209227001",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "口を大きく開けてなるほどと納得するオカメインコ"
@@ -658,13 +834,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "オカメインコ",
         "インコ",
         "実写",
         "なるほど",
         "納得"
-      ]
+      ],
+      "text_ja": "なるほど"
     },
     {
       "description": {
@@ -674,9 +854,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "209227002",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "傾いて口を開けそだねーと共感するオカメインコ"
@@ -691,13 +875,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "オカメインコ",
         "インコ",
         "実写",
         "そだねー",
         "共感"
-      ]
+      ],
+      "text_ja": "そだねー"
     },
     {
       "description": {
@@ -707,10 +895,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "209227003",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "賛成するようにそうしよーと答えるオカメインコ"
@@ -725,13 +918,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "オカメインコ",
         "インコ",
         "実写",
         "そうしよう",
         "賛成"
-      ]
+      ],
+      "text_ja": "そうしよー"
     },
     {
       "description": {
@@ -741,9 +938,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "209227004",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "集中線の中でやったー！と叫ぶオカメインコ"
@@ -758,13 +959,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "オカメインコ",
         "インコ",
         "実写",
         "やったー",
         "歓喜"
-      ]
+      ],
+      "text_ja": "やったー！"
     },
     {
       "description": {
@@ -775,7 +980,12 @@
         "love",
         "excitement"
       ],
+      "has_text": true,
       "id": "209227005",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハートを浮かべて楽しみーと期待するオカメインコ"
       },
@@ -789,13 +999,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "オカメインコ",
         "インコ",
         "実写",
         "楽しみ",
         "ハート"
-      ]
+      ],
+      "text_ja": "楽しみー"
     },
     {
       "description": {
@@ -806,6 +1020,10 @@
         "joy"
       ],
       "id": "209227006",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "4つの赤いハートに囲まれて照れるオカメインコ"
       },
@@ -819,6 +1037,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "オカメインコ",
         "インコ",
@@ -835,10 +1057,15 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "209227007",
       "intent": [
         "thanks",
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "深々と頭を下げて恐縮ですと礼をするオカメインコ"
@@ -853,13 +1080,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "オカメインコ",
         "インコ",
         "実写",
         "恐縮です",
         "お辞儀"
-      ]
+      ],
+      "text_ja": "恐縮です"
     },
     {
       "description": {
@@ -869,9 +1101,13 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "209227008",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "首を傾げてんー…どうしようと悩むオカメインコ"
@@ -886,13 +1122,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "オカメインコ",
         "インコ",
         "実写",
         "どうしよう",
         "悩み"
-      ]
+      ],
+      "text_ja": "んー…"
     },
     {
       "description": {
@@ -904,6 +1144,9 @@
       "id": "209227009",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "3つの？を浮かべて首を傾げるオカメインコ"
@@ -918,6 +1161,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "オカメインコ",
         "インコ",
@@ -933,9 +1179,13 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "209227010",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "集中線の中でなんですとと驚くオカメインコ"
@@ -950,13 +1200,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "オカメインコ",
         "インコ",
         "実写",
         "なんですと",
         "驚き"
-      ]
+      ],
+      "text_ja": "なんですと"
     },
     {
       "description": {
@@ -965,7 +1219,11 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "209227011",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "口を大きく開けええーっマジかぁと驚くオカメインコ"
       },
@@ -979,13 +1237,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "オカメインコ",
         "インコ",
         "実写",
         "マジか",
         "びっくり"
-      ]
+      ],
+      "text_ja": "ええーっ"
     },
     {
       "description": {
@@ -994,7 +1256,11 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "209227012",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "きょとんとしてちょっと何言ってるか分かんないのオカメインコ"
       },
@@ -1008,13 +1274,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "realistic"
+      ],
       "tags": [
         "オカメインコ",
         "インコ",
         "実写",
         "分かんない",
         "ツッコミ"
-      ]
+      ],
+      "text_ja": "ちょっと何言ってるか分かんない"
     },
     {
       "description": {
@@ -1024,7 +1295,11 @@
         "surprise",
         "sadness"
       ],
+      "has_text": true,
       "id": "209227013",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "絶叫するようになんてこったーのオカメインコ"
       },
@@ -1038,13 +1313,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "オカメインコ",
         "インコ",
         "実写",
         "なんてこった",
         "ショック"
-      ]
+      ],
+      "text_ja": "なんてこったー"
     },
     {
       "description": {
@@ -1053,7 +1332,11 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "209227014",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "正面を睨んで怒っちゃうよもう！！のオカメインコ"
       },
@@ -1067,13 +1350,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "オカメインコ",
         "インコ",
         "実写",
         "怒っちゃうよ",
         "プンプン"
-      ]
+      ],
+      "text_ja": "怒っちゃうよ"
     },
     {
       "description": {
@@ -1083,7 +1370,11 @@
         "anger",
         "tired"
       ],
+      "has_text": true,
       "id": "209227015",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ジト目になってほんっとやんなっちゃうのオカメインコ"
       },
@@ -1097,13 +1388,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "オカメインコ",
         "インコ",
         "実写",
         "やんなっちゃう",
         "呆れ"
-      ]
+      ],
+      "text_ja": "ほんっと"
     },
     {
       "description": {
@@ -1112,7 +1407,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "209227016",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "うつむいて涙を流し悲しい…と呟くオカメインコ"
       },
@@ -1126,13 +1425,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "オカメインコ",
         "インコ",
         "実写",
         "悲しい",
         "涙"
-      ]
+      ],
+      "text_ja": "悲しい…"
     },
     {
       "description": {
@@ -1141,7 +1444,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "209227017",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ガーンの縦線の中で残念…と落ち込むオカメインコ"
       },
@@ -1155,13 +1462,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "オカメインコ",
         "インコ",
         "実写",
         "残念",
         "落ち込む"
-      ]
+      ],
+      "text_ja": "残念…"
     },
     {
       "description": {
@@ -1170,9 +1481,14 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "209227018",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "涙を浮かべてあぁ〜ホントごめーんのオカメインコ"
@@ -1187,13 +1503,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "オカメインコ",
         "インコ",
         "実写",
         "ごめん",
         "謝罪"
-      ]
+      ],
+      "text_ja": "あぁ〜"
     },
     {
       "description": {
@@ -1203,9 +1523,13 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "209227019",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "汗を飛ばして土下座風に申し訳ございませんのオカメインコ"
@@ -1220,13 +1544,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "オカメインコ",
         "インコ",
         "実写",
         "申し訳ございません",
         "謝罪"
-      ]
+      ],
+      "text_ja": "申し訳ございません"
     },
     {
       "description": {
@@ -1236,9 +1565,13 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "209227020",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "羽に顔をうずめておやすみなさーいのオカメインコ"
@@ -1253,13 +1586,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "オカメインコ",
         "インコ",
         "実写",
         "おやすみなさい",
         "睡眠"
-      ]
+      ],
+      "text_ja": "おやすみなさーい"
     },
     {
       "description": {
@@ -1269,9 +1606,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "209227021",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "羽ばたきながらまたねーと飛ぶオカメインコ"
@@ -1286,13 +1628,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "オカメインコ",
         "インコ",
         "実写",
         "またねー",
         "バイバイ"
-      ]
+      ],
+      "text_ja": "またねー"
     }
   ],
   "license": "CC0-1.0",

@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "partner",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、お願い・質問・あいさつなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,9 @@
       "id": "881238097",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "赤い花束を抱えてデートに誘えと迫る恐竜着ぐるみ"
@@ -43,6 +57,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハートを飛ばしながら返信に愛を込めろと迫る白猫着ぐるみ"
       },
@@ -56,6 +74,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "着ぐるみ",
@@ -107,6 +128,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "手を振ってねえねえと呼びかける柴犬着ぐるみ"
       },
@@ -138,6 +162,9 @@
       "id": "881238101",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "肉球を前に出して具体的に褒めろと迫る白猫着ぐるみ"
@@ -171,6 +198,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートを抱えて通知だけ見るなと訴えるハリネズミ着ぐるみ"
       },
@@ -184,6 +214,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハリネズミ",
         "着ぐるみ",
@@ -202,6 +235,10 @@
       "id": "881238103",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "スマホを見つめて返信をしろと促す垂れ耳犬着ぐるみ"
@@ -231,9 +268,14 @@
         "anger",
         "calm"
       ],
+      "has_text": true,
       "id": "881238104",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "トーク画面を見せてLINEを見ろと迫るトラ着ぐるみ"
@@ -253,7 +295,8 @@
         "着ぐるみ",
         "LINE",
         "既読"
-      ]
+      ],
+      "text_ja": "LINEを見ろ"
     },
     {
       "description": {
@@ -266,6 +309,9 @@
       "id": "881238105",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ハートに囲まれて今日も好きと言えと迫る恐竜着ぐるみ"
@@ -280,6 +326,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "恐竜",
         "着ぐるみ",
@@ -299,6 +348,10 @@
       "intent": [
         "request",
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ナイトキャップとくまのぬいぐるみでおやすみを求める着ぐるみ"
@@ -328,10 +381,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "881238107",
       "intent": [
         "request",
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "口元に手を当てておはようと言えと呼ぶひよこ着ぐるみ"
@@ -351,7 +408,8 @@
         "着ぐるみ",
         "おはよう",
         "朝"
-      ]
+      ],
+      "text_ja": "おはようって言え"
     },
     {
       "description": {
@@ -364,6 +422,9 @@
       "id": "881238108",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "腕組みしてため息で黙って褒めろと拗ねる灰猫着ぐるみ"
@@ -428,6 +489,10 @@
       "id": "881238110",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "汗をかいて男いるのか疑うパンダ着ぐるみ"
@@ -495,6 +560,9 @@
         "request",
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "両手を組んで好きなら安心させろと願うくま着ぐるみ"
       },
@@ -508,6 +576,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "くま",
         "着ぐるみ",
@@ -527,6 +598,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "腕組みしてはてなを浮かべ女はいないよねと確認する三毛猫着ぐるみ"
       },
@@ -540,6 +614,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "三毛猫",
         "着ぐるみ",
@@ -572,6 +649,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "恐竜",
         "着ぐるみ",
@@ -591,6 +671,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "両手を頬に添えてもっと大きな声で言えと迫るうさぎ着ぐるみ"
       },
@@ -604,6 +687,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "着ぐるみ",
@@ -621,6 +707,9 @@
       "id": "881238116",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "怒りマーク付きで指差しもう1回言えと迫る灰猫着ぐるみ"
@@ -653,6 +742,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートを抱えて愛してるも聞こうかとねだるハリネズミ着ぐるみ"
       },
@@ -666,6 +758,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハリネズミ",
         "着ぐるみ",
@@ -684,6 +779,9 @@
       "id": "881238118",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "怒りマークとはてなで浮気かと問い詰めるトラ着ぐるみ"
@@ -717,6 +815,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "わたあめを掲げて会って機嫌を取れと要求するくま着ぐるみ"
       },
@@ -730,6 +831,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "くま",
         "着ぐるみ",
@@ -762,6 +867,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ひつじ",
         "着ぐるみ",
@@ -777,9 +885,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "881238121",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "乙女心の本を開いて学べと教えるリス着ぐるみ"
@@ -794,12 +907,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "リス",
         "着ぐるみ",
         "乙女心",
         "読書"
-      ]
+      ],
+      "text_ja": "乙女心"
     },
     {
       "description": {
@@ -841,9 +958,14 @@
         "love",
         "sadness"
       ],
+      "has_text": true,
       "id": "881238123",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "寝そべってスマホを見つめ用がなくてもLINEしろと訴えるひよこ着ぐるみ"
@@ -863,7 +985,8 @@
         "着ぐるみ",
         "LINE",
         "かまって"
-      ]
+      ],
+      "text_ja": "…"
     },
     {
       "description": {
@@ -876,6 +999,10 @@
       "id": "881238124",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "大きなハートを抱いてだーいすきって言えと迫るうさぎ着ぐるみ"
@@ -890,6 +1017,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "着ぐるみ",
@@ -907,6 +1037,9 @@
       "id": "881238125",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "震えながら言い訳より先に謝れと睨む垂れ耳犬着ぐるみ"
@@ -940,6 +1073,10 @@
       "intent": [
         "question",
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "虫眼鏡を覗いて誰といるか言えと探る灰猫着ぐるみ"
@@ -1003,6 +1140,9 @@
         "question",
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "はてなを浮かべてどこが好きか言えと尋ねる柴犬着ぐるみ"
       },
@@ -1032,6 +1172,9 @@
         "excitement"
       ],
       "id": "881238129",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "机を叩いてばんと迫るくま着ぐるみ"
       },
@@ -1064,6 +1207,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "紙袋を持って言葉より行動で見せろと歩くハリネズミ着ぐるみ"
       },
@@ -1077,6 +1224,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "ハリネズミ",
         "着ぐるみ",
@@ -1095,6 +1246,11 @@
       "id": "881238131",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "スマホを片手に電話を嫌がるなと促すパンダ着ぐるみ"
@@ -1128,6 +1284,11 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "星柄の布団で眠る姿に寝落ちするなと釘を刺すひよこ着ぐるみ"
       },
@@ -1156,6 +1317,7 @@
         "anger",
         "calm"
       ],
+      "has_text": true,
       "id": "881238133",
       "intent": [
         "request"
@@ -1178,7 +1340,8 @@
         "着ぐるみ",
         "忘れるな",
         "注意"
-      ]
+      ],
+      "text_ja": "…"
     },
     {
       "description": {
@@ -1188,9 +1351,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "881238134",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "ケーキを思い浮かべて好きな物を覚えろとメモさせるうさぎ着ぐるみ"
@@ -1205,12 +1373,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "うさぎ",
         "着ぐるみ",
         "好きな物",
         "ケーキ"
-      ]
+      ],
+      "text_ja": "好きな物を覚えろ"
     },
     {
       "description": {
@@ -1223,6 +1396,9 @@
       "id": "881238135",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "指輪の箱を差し出して旦那になれと迫る垂れ耳犬着ぐるみ"
@@ -1237,6 +1413,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "犬",
         "着ぐるみ",
@@ -1255,6 +1434,9 @@
       "id": "881238136",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "去ろうとする猫を引き止め会話を終わらせるなと頼むトラ着ぐるみ"

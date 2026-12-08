@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "family"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、別れ・おやすみ・質問・あいさつなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,10 @@
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "片翼を挙げて元気よく返事するインコ"
@@ -25,6 +40,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "インコ",
         "コザクラインコ",
@@ -46,6 +64,11 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "ハートと星の中でOKを伝えるインコ"
       },
@@ -59,6 +82,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "インコ",
         "コザクラインコ",
@@ -78,6 +104,9 @@
       "id": "893203411",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "両翼を広げて笑顔で感謝するインコ"
@@ -112,6 +141,11 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "ナイトキャップをかぶって雲の上で眠るインコ"
       },
@@ -125,6 +159,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "インコ",
         "コザクラインコ",
@@ -143,6 +180,9 @@
       "id": "893203413",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "段ボール箱から顔を出して帰宅を告げるインコ"
@@ -174,6 +214,10 @@
         "joy"
       ],
       "id": "893203414",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "首を傾げてハートに包まれるインコ"
       },
@@ -187,6 +231,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "インコ",
         "コザクラインコ",
@@ -208,6 +255,10 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "四つ葉のクローバーをくわえて挨拶するインコ"
       },
@@ -221,6 +272,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "インコ",
         "コザクラインコ",
@@ -236,9 +290,13 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "893203416",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "きょとんと首を傾げて聞き返すインコ"
@@ -259,7 +317,8 @@
         "ん",
         "疑問",
         "首傾げ"
-      ]
+      ],
+      "text_ja": "ん?"
     },
     {
       "description": {
@@ -270,6 +329,11 @@
         "tired"
       ],
       "id": "893203417",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "うっとりした寝顔ですやすや眠るインコ"
       },
@@ -303,6 +367,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "大きく羽ばたいて達成を喜ぶインコ"
       },
@@ -316,6 +383,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "インコ",
         "コザクラインコ",
@@ -333,6 +403,10 @@
         "excitement"
       ],
       "id": "893203419",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "音符に囲まれてご機嫌なインコ"
       },
@@ -346,6 +420,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "インコ",
         "コザクラインコ",
@@ -366,6 +443,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "タピオカミルクティーを飲みながら労うインコ"
       },
@@ -379,6 +459,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "インコ",
         "コザクラインコ",
@@ -398,6 +481,9 @@
       "id": "893203421",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "麦わら帽子とスーツケースで旅立つインコ"
@@ -429,6 +515,11 @@
         "love"
       ],
       "id": "893203422",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "テーブルの縁からそっと覗くインコ"
       },
@@ -442,6 +533,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "インコ",
         "コザクラインコ",
@@ -459,6 +553,10 @@
         "calm"
       ],
       "id": "893203423",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "水色の毛布に包まれて甘えるインコ"
       },
@@ -472,6 +570,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "インコ",
         "コザクラインコ",
@@ -490,6 +591,9 @@
       "id": "893203424",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "くちばしを大きく開けて驚くインコ"
@@ -524,6 +628,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "カメラと鞄を持って見送る旅行風のインコ"
       },
@@ -556,6 +663,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ピンクの花と太陽の下で朝の挨拶をするインコ"
       },
@@ -569,6 +680,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "インコ",
         "コザクラインコ",
@@ -590,6 +704,11 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "花冠をかぶって目を閉じ感謝するインコ"
       },
@@ -603,6 +722,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "インコ",
         "コザクラインコ",
@@ -621,6 +743,10 @@
       "id": "893203428",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "木のドアの陰から顔を出して帰宅を告げるインコ"
@@ -654,6 +780,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ハテナを浮かべて首をかしげるインコ"
       },
@@ -667,6 +796,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "インコ",
         "コザクラインコ",
@@ -687,6 +819,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "翼を広げて宙へ飛び立つ気合のインコ"
       },
@@ -700,6 +835,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "インコ",
         "コザクラインコ",
@@ -717,6 +855,10 @@
         "joy"
       ],
       "id": "893203431",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ピンクのハートを抱えて目を閉じるインコ"
       },
@@ -730,6 +872,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "インコ",
         "コザクラインコ",
@@ -750,6 +895,9 @@
       "intent": [
         "agree",
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "黒いサングラスをかけて決めるインコ"
@@ -781,6 +929,10 @@
         "joy"
       ],
       "id": "893203433",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "青いヘッドホンで音楽に浸るインコ"
       },
@@ -813,6 +965,10 @@
       "id": "893203434",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "花柄の黄色いカップに入って労うインコ"
@@ -848,6 +1004,10 @@
         "encourage",
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "クローバーをくわえてウインクするインコ"
       },
@@ -879,6 +1039,9 @@
       "id": "893203436",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "衝撃背景の中で大声で驚くインコ"
@@ -913,6 +1076,11 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "三日月の下で布団に包まれて眠るインコ"
       },
@@ -926,6 +1094,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "インコ",
         "コザクラインコ",
@@ -948,6 +1119,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "翼を額に当てて敬礼するインコ"
       },
@@ -961,6 +1135,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "インコ",
         "コザクラインコ",
@@ -978,6 +1156,10 @@
         "joy"
       ],
       "id": "893203439",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハートの中で優しく見つめるインコ"
       },
@@ -991,6 +1173,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "インコ",
         "コザクラインコ",
@@ -1009,6 +1194,9 @@
       "id": "893203440",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "片翼を振って明るく別れを告げるインコ"
@@ -1040,6 +1228,9 @@
         "love"
       ],
       "id": "893203441",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "毛布にくるまって目を細めるインコ"
       },
@@ -1053,6 +1244,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "インコ",
         "コザクラインコ",
@@ -1069,9 +1263,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "893203442",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "段ボール箱から帰宅完了を知らせるインコ"
@@ -1092,7 +1290,8 @@
         "おうちについたよ",
         "帰宅",
         "段ボール"
-      ]
+      ],
+      "text_ja": "おうちについたよ！"
     },
     {
       "description": {
@@ -1103,6 +1302,9 @@
         "excitement"
       ],
       "id": "893203443",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "金の王冠をかぶって羽を広げるインコ"
       },
@@ -1132,10 +1334,15 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "893203444",
       "intent": [
         "question",
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "首を傾げて気遣うインコ"
@@ -1150,13 +1357,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "インコ",
         "コザクラインコ",
         "どしたの",
         "心配",
         "質問"
-      ]
+      ],
+      "text_ja": "どしたの?"
     },
     {
       "description": {
@@ -1169,6 +1380,10 @@
       "id": "893203445",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "紙吹雪の中でウインクして応援するインコ"
@@ -1183,6 +1398,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "インコ",
         "コザクラインコ",
@@ -1202,6 +1420,11 @@
       "id": "893203446",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "吹き出しを浮かべてじっと待つインコ"
@@ -1233,6 +1456,9 @@
         "calm"
       ],
       "id": "893203447",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "指に頬を寄せて甘えるインコ"
       },
@@ -1263,6 +1489,10 @@
         "joy"
       ],
       "id": "893203448",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハートを抱いて満面の笑みで愛を伝えるインコ"
       },
@@ -1276,6 +1506,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "インコ",
         "コザクラインコ",

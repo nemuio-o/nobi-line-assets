@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、あいさつ・別れ・おやすみ・了解・OKなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -7,6 +17,7 @@
       "emotion": [
         "gratitude"
       ],
+      "has_text": true,
       "id": "261507014",
       "intent": [
         "thanks"
@@ -30,13 +41,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ありがとうございます",
         "小村",
         "トイプードル",
         "敬語",
         "感謝"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -45,6 +60,7 @@
       "emotion": [
         "gratitude"
       ],
+      "has_text": true,
       "id": "261507015",
       "intent": [
         "greeting"
@@ -68,13 +84,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "よろしくお願いします",
         "小村",
         "トイプードル",
         "挨拶",
         "敬語"
-      ]
+      ],
+      "text_ja": "小村"
     },
     {
       "description": {
@@ -106,6 +126,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "今後もお願いします",
         "小村",
@@ -121,6 +144,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261507017",
       "intent": [
         "ok"
@@ -144,13 +168,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "承知いたしました",
         "小村",
         "トイプードル",
         "了解",
         "敬語"
-      ]
+      ],
+      "text_ja": "承知いたしました"
     },
     {
       "description": {
@@ -159,6 +188,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261507018",
       "intent": [
         "ok"
@@ -182,13 +212,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "了解しました",
         "小村",
         "トイプードル",
         "了解",
         "敬語"
-      ]
+      ],
+      "text_ja": "了解しました"
     },
     {
       "description": {
@@ -197,6 +231,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261507019",
       "intent": [
         "ok"
@@ -226,7 +261,8 @@
         "トイプードル",
         "了解",
         "返信"
-      ]
+      ],
+      "text_ja": "わかりました"
     },
     {
       "description": {
@@ -235,6 +271,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261507020",
       "intent": [
         "answer"
@@ -258,13 +295,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "はい",
         "小村",
         "トイプードル",
         "返事",
         "シンプル"
-      ]
+      ],
+      "text_ja": "はい"
     },
     {
       "description": {
@@ -273,6 +314,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "261507021",
       "intent": [
         "ok"
@@ -302,7 +344,8 @@
         "トイプードル",
         "承諾",
         "返信"
-      ]
+      ],
+      "text_ja": "OKです"
     },
     {
       "description": {
@@ -311,6 +354,7 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "261507022",
       "intent": [
         "answer"
@@ -334,13 +378,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "頑張ります",
         "小村",
         "トイプードル",
         "やる気",
         "敬語"
-      ]
+      ],
+      "text_ja": "頑張ります"
     },
     {
       "description": {
@@ -349,6 +397,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "261507023",
       "intent": [
         "apology"
@@ -372,13 +421,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "申し訳ございません",
         "小村",
         "トイプードル",
         "謝罪",
         "敬語"
-      ]
+      ],
+      "text_ja": "申し訳ございません"
     },
     {
       "description": {
@@ -387,6 +440,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "261507024",
       "intent": [
         "apology"
@@ -416,7 +470,8 @@
         "トイプードル",
         "謝罪",
         "日常"
-      ]
+      ],
+      "text_ja": "ごめんなさい"
     },
     {
       "description": {
@@ -425,6 +480,7 @@
       "emotion": [
         "gratitude"
       ],
+      "has_text": true,
       "id": "261507025",
       "intent": [
         "comfort"
@@ -448,13 +504,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お疲れ様です",
         "小村",
         "トイプードル",
         "労い",
         "敬語"
-      ]
+      ],
+      "text_ja": "お疲れ様です"
     },
     {
       "description": {
@@ -486,6 +546,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "頑張ってください",
         "小村",
@@ -501,6 +564,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "261507027",
       "intent": [
         "agree"
@@ -524,13 +588,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "賛成です",
         "小村",
         "トイプードル",
         "同意",
         "返信"
-      ]
+      ],
+      "text_ja": "賛成です"
     },
     {
       "description": {
@@ -577,6 +645,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261507029",
       "intent": [
         "refuse"
@@ -606,7 +675,8 @@
         "トイプードル",
         "反対",
         "意思表示"
-      ]
+      ],
+      "text_ja": "反対です"
     },
     {
       "description": {
@@ -615,6 +685,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "261507030",
       "intent": [
         "greeting"
@@ -644,7 +715,8 @@
         "トイプードル",
         "挨拶",
         "昼"
-      ]
+      ],
+      "text_ja": "こんにちは"
     },
     {
       "description": {
@@ -653,6 +725,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261507031",
       "intent": [
         "greeting"
@@ -682,7 +755,8 @@
         "トイプードル",
         "挨拶",
         "夜"
-      ]
+      ],
+      "text_ja": "こんばんは"
     },
     {
       "description": {
@@ -691,6 +765,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "261507032",
       "intent": [
         "greeting"
@@ -714,13 +789,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おはようございます",
         "小村",
         "トイプードル",
         "挨拶",
         "朝"
-      ]
+      ],
+      "text_ja": "おはようございます"
     },
     {
       "description": {
@@ -729,6 +808,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261507033",
       "intent": [
         "farewell"
@@ -758,7 +838,8 @@
         "トイプードル",
         "挨拶",
         "睡眠"
-      ]
+      ],
+      "text_ja": "おやすみなさい"
     },
     {
       "description": {
@@ -790,6 +871,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おめでとうございます",
         "小村",
@@ -805,6 +889,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261507035",
       "intent": [
         "comfort"
@@ -834,7 +919,8 @@
         "トイプードル",
         "労い",
         "共感"
-      ]
+      ],
+      "text_ja": "大変でしたね"
     },
     {
       "description": {
@@ -843,6 +929,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "261507036",
       "intent": [
         "comfort"
@@ -872,7 +959,8 @@
         "トイプードル",
         "慰め",
         "共感"
-      ]
+      ],
+      "text_ja": "残念でしたね"
     },
     {
       "description": {
@@ -881,6 +969,7 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "261507037",
       "name": {
         "ja": "困りましたね トイプードル小村"
@@ -907,7 +996,8 @@
         "トイプードル",
         "悩み",
         "共感"
-      ]
+      ],
+      "text_ja": "困りましたね"
     },
     {
       "description": {
@@ -916,6 +1006,7 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "261507038",
       "intent": [
         "question"
@@ -945,7 +1036,8 @@
         "トイプードル",
         "相談",
         "質問"
-      ]
+      ],
+      "text_ja": "どうしましょう"
     },
     {
       "description": {
@@ -954,6 +1046,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261507039",
       "intent": [
         "agree"
@@ -983,7 +1076,8 @@
         "トイプードル",
         "納得",
         "相槌"
-      ]
+      ],
+      "text_ja": "なるほど"
     },
     {
       "description": {
@@ -1012,6 +1106,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "びっくりです",
         "小村",
@@ -1027,6 +1124,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "261507041",
       "intent": [
         "celebrate"
@@ -1056,7 +1154,8 @@
         "トイプードル",
         "称賛",
         "褒める"
-      ]
+      ],
+      "text_ja": "すばらしい"
     },
     {
       "description": {
@@ -1065,6 +1164,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "261507042",
       "intent": [
         "answer"
@@ -1088,13 +1188,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "どういたしまして",
         "小村",
         "トイプードル",
         "返信",
         "敬語"
-      ]
+      ],
+      "text_ja": "どういたしまして"
     },
     {
       "description": {
@@ -1103,6 +1207,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261507043",
       "intent": [
         "farewell"
@@ -1132,7 +1237,8 @@
         "トイプードル",
         "連絡",
         "挨拶"
-      ]
+      ],
+      "text_ja": "また連絡します"
     },
     {
       "description": {
@@ -1141,6 +1247,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261507044",
       "intent": [
         "farewell"
@@ -1170,7 +1277,8 @@
         "トイプードル",
         "連絡",
         "予告"
-      ]
+      ],
+      "text_ja": "あとで連絡します"
     },
     {
       "description": {
@@ -1179,6 +1287,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261507045",
       "name": {
         "ja": "待ちます トイプードル小村"
@@ -1205,7 +1314,8 @@
         "トイプードル",
         "待機",
         "連絡"
-      ]
+      ],
+      "text_ja": "待ちます"
     },
     {
       "description": {
@@ -1214,6 +1324,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261507046",
       "name": {
         "ja": "お待ちしております トイプードル小村"
@@ -1234,13 +1345,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お待ちしております",
         "小村",
         "トイプードル",
         "待機",
         "敬語"
-      ]
+      ],
+      "text_ja": "お待ちしております"
     },
     {
       "description": {
@@ -1249,6 +1364,7 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "261507047",
       "name": {
         "ja": "楽しみにしています トイプードル小村"
@@ -1269,13 +1385,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "楽しみにしています",
         "小村",
         "トイプードル",
         "楽しみ",
         "敬語"
-      ]
+      ],
+      "text_ja": "楽しみにしています"
     },
     {
       "description": {
@@ -1284,6 +1404,7 @@
       "emotion": [
         "love"
       ],
+      "has_text": true,
       "id": "261507048",
       "name": {
         "ja": "また会いたいです トイプードル小村"
@@ -1310,7 +1431,8 @@
         "トイプードル",
         "再会",
         "挨拶"
-      ]
+      ],
+      "text_ja": "また会いたいです"
     },
     {
       "description": {
@@ -1319,6 +1441,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261507049",
       "intent": [
         "farewell"
@@ -1342,13 +1465,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お先に失礼致します",
         "小村",
         "トイプードル",
         "退勤",
         "敬語"
-      ]
+      ],
+      "text_ja": "お先に失礼致します"
     },
     {
       "description": {
@@ -1357,6 +1484,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261507050",
       "intent": [
         "farewell"
@@ -1386,7 +1514,8 @@
         "トイプードル",
         "帰宅",
         "連絡"
-      ]
+      ],
+      "text_ja": "帰ります"
     },
     {
       "description": {
@@ -1395,6 +1524,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261507051",
       "intent": [
         "greeting"
@@ -1418,13 +1548,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "帰宅しました",
         "小村",
         "トイプードル",
         "帰宅",
         "報告"
-      ]
+      ],
+      "text_ja": "帰宅しました"
     },
     {
       "description": {
@@ -1433,9 +1567,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261507052",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "お時間いいですか？ トイプードル小村"
@@ -1462,7 +1600,8 @@
         "トイプードル",
         "質問",
         "連絡"
-      ]
+      ],
+      "text_ja": "お時間いいですか？"
     },
     {
       "description": {
@@ -1471,6 +1610,7 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "261507053",
       "intent": [
         "apology"
@@ -1494,13 +1634,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "バタバタしていて",
         "小村",
         "トイプードル",
         "忙しい",
         "連絡"
-      ]
+      ],
+      "text_ja": "バタバタしていて・・"
     }
   ],
   "license": "CC0-1.0",

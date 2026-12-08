@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "博多弁",
+    "summary": {
+      "ja": "動物キャラクターを中心に、返答・同意・了解・OKなどのやり取りに使える親しみやすい日常表現（博多弁）のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -13,6 +24,10 @@
         "question",
         "request"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "よかですか？（手を合わせる白猫）"
       },
@@ -26,6 +41,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "dialect"
+      ],
       "tags": [
         "博多弁",
         "白猫",
@@ -42,10 +61,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "240237015",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "よかよ！（頷く白猫）"
@@ -60,13 +84,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "dialect"
+      ],
       "tags": [
         "博多弁",
         "白猫",
         "ハート",
         "了解",
         "いいよ"
-      ]
+      ],
+      "text_ja": "よかよ！"
     },
     {
       "description": {
@@ -79,6 +108,9 @@
       "id": "240237016",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "よかと？（はてなを浮かべる白猫）"
@@ -93,6 +125,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "pop"
+      ],
       "tags": [
         "博多弁",
         "白猫",
@@ -108,10 +144,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "240237017",
       "intent": [
         "ok",
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "よかよか！（手を振る白猫）"
@@ -126,12 +166,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "博多弁",
         "白猫",
         "大丈夫",
         "承諾"
-      ]
+      ],
+      "text_ja": "よかよか！"
     },
     {
       "description": {
@@ -141,9 +185,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "240237018",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "たのむけん（お願いする白猫）"
@@ -158,12 +207,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "dialect"
+      ],
       "tags": [
         "博多弁",
         "白猫",
         "お願い",
         "ハート"
-      ]
+      ],
+      "text_ja": "たのむけん"
     },
     {
       "description": {
@@ -173,10 +227,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "240237019",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "了解ばい！（敬礼する白猫）"
@@ -191,13 +249,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "pop"
+      ],
       "tags": [
         "博多弁",
         "白猫",
         "了解",
         "敬礼",
         "キラキラ"
-      ]
+      ],
+      "text_ja": "了解ばい！"
     },
     {
       "description": {
@@ -210,6 +273,10 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "よかばい！（手を挙げる白猫）"
@@ -224,6 +291,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "博多弁",
         "白猫",
@@ -239,10 +309,14 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "240237021",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "うんにゃ！（否定する白猫）"
@@ -257,12 +331,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "pop"
+      ],
       "tags": [
         "博多弁",
         "白猫",
         "否定",
         "バツ"
-      ]
+      ],
+      "text_ja": "うんにゃ！"
     },
     {
       "description": {
@@ -274,6 +353,9 @@
       "id": "240237022",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "なんしようと？（首を傾げる白猫）"
@@ -288,6 +370,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "博多弁",
         "白猫",
@@ -302,9 +387,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "240237023",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "知っとう？（耳を傾ける白猫）"
@@ -319,12 +408,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "博多弁",
         "白猫",
         "知ってる",
         "質問"
-      ]
+      ],
+      "text_ja": "知っとう？"
     },
     {
       "description": {
@@ -334,10 +427,14 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "240237024",
       "intent": [
         "answer",
         "no"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "知らんばい（首を傾げてとぼける白猫）"
@@ -352,12 +449,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "博多弁",
         "白猫",
         "知らない",
         "とぼける"
-      ]
+      ],
+      "text_ja": "知らんばい"
     },
     {
       "description": {
@@ -367,9 +468,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "240237025",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "知っとうばい（得意げな白猫）"
@@ -384,12 +489,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "pop"
+      ],
       "tags": [
         "博多弁",
         "白猫",
         "知ってる",
         "キラキラ"
-      ]
+      ],
+      "text_ja": "知っとうばい"
     },
     {
       "description": {
@@ -399,9 +509,14 @@
         "sadness",
         "love"
       ],
+      "has_text": true,
       "id": "240237026",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "すんまっしぇん（手を合わせて謝る白猫）"
@@ -416,13 +531,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "博多弁",
         "白猫",
         "ごめん",
         "謝罪",
         "ハート"
-      ]
+      ],
+      "text_ja": "すんまっしぇん"
     },
     {
       "description": {
@@ -434,6 +553,10 @@
       "id": "240237027",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "申しわけなか…（泣いて土下座する白猫）"
@@ -448,6 +571,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "博多弁",
         "白猫",
@@ -464,7 +590,11 @@
         "anger",
         "disgust"
       ],
+      "has_text": true,
       "id": "240237028",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "せからしか！（両手を振る白猫）"
       },
@@ -478,12 +608,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "dialect"
+      ],
       "tags": [
         "博多弁",
         "白猫",
         "うるさい",
         "ツッコミ"
-      ]
+      ],
+      "text_ja": "せからしか！"
     },
     {
       "description": {
@@ -492,7 +627,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "240237029",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "バリうける（震えて笑う白猫）"
       },
@@ -506,12 +645,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "博多弁",
         "白猫",
         "笑い",
         "うける"
-      ]
+      ],
+      "text_ja": "バリうける"
     },
     {
       "description": {
@@ -526,6 +669,10 @@
         "encourage",
         "agree"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "がんばるけん（拳を挙げる白猫）"
       },
@@ -539,6 +686,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "博多弁",
         "白猫",
@@ -558,6 +708,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "がんばりんしゃい（黄色いポンポンで応援する白猫）"
       },
@@ -571,6 +724,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "博多弁",
         "白猫",
@@ -585,7 +741,11 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "240237032",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "バリきつか（汗を拭う白猫）"
       },
@@ -599,13 +759,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "博多弁",
         "白猫",
         "疲れた",
         "きつい",
         "汗"
-      ]
+      ],
+      "text_ja": "バリきつか"
     },
     {
       "description": {
@@ -615,10 +779,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "240237033",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "まかせんしゃい（胸を叩く白猫）"
@@ -633,12 +802,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "dialect"
+      ],
       "tags": [
         "博多弁",
         "白猫",
         "任せて",
         "ハート"
-      ]
+      ],
+      "text_ja": "まかせんしゃい"
     },
     {
       "description": {
@@ -651,6 +825,10 @@
       "id": "240237034",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "もうよか…（背を向けていじける白猫）"
@@ -665,6 +843,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "博多弁",
         "白猫",
@@ -680,6 +861,9 @@
         "anger"
       ],
       "id": "240237035",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "はがいか！（怒りで震える白猫）"
       },
@@ -693,6 +877,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "博多弁",
         "白猫",
@@ -709,6 +896,10 @@
         "anger"
       ],
       "id": "240237036",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ばかちんが！（怒りマークの白猫）"
       },
@@ -722,6 +913,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "dialect"
+      ],
       "tags": [
         "博多弁",
         "白猫",
@@ -737,9 +932,13 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "240237037",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "いっちょんわからん（両手を広げる白猫）"
@@ -754,12 +953,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "博多弁",
         "白猫",
         "わからない",
         "お手上げ"
-      ]
+      ],
+      "text_ja": "いっちょんわからん"
     },
     {
       "description": {
@@ -770,6 +973,10 @@
         "love"
       ],
       "id": "240237038",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "うれしか！（ハートの中で跳ねる白猫）"
       },
@@ -783,6 +990,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "dialect"
+      ],
       "tags": [
         "博多弁",
         "白猫",
@@ -804,6 +1015,11 @@
         "celebrate",
         "encourage"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "すごか！（目を輝かせる白猫）"
       },
@@ -817,6 +1033,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "博多弁",
         "白猫",
@@ -837,6 +1056,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "まっとって（汗をかいてお願いする白猫）"
       },
@@ -850,6 +1072,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "博多弁",
         "白猫",
@@ -871,6 +1096,9 @@
         "answer",
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "今から行くけん（走る白猫）"
       },
@@ -884,6 +1112,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "博多弁",
         "白猫",
@@ -904,6 +1135,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "まっとうよ！（手を振る白猫）"
       },
@@ -917,6 +1151,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "博多弁",
         "白猫",
@@ -931,10 +1168,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "240237043",
       "intent": [
         "answer",
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "着いたばい！（旗の横で手を挙げる白猫）"
@@ -949,13 +1190,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "博多弁",
         "白猫",
         "到着",
         "旗",
         "待ち合わせ"
-      ]
+      ],
+      "text_ja": "1"
     },
     {
       "description": {
@@ -968,6 +1213,11 @@
       "id": "240237044",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "おつかれたい（お茶を持つ白猫）"
@@ -982,6 +1232,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "dialect"
+      ],
       "tags": [
         "博多弁",
         "白猫",
@@ -998,7 +1252,11 @@
         "tired",
         "disgust"
       ],
+      "has_text": true,
       "id": "240237045",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "どげんでもよか（無気力に座る白猫）"
       },
@@ -1012,12 +1270,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "博多弁",
         "白猫",
         "無気力",
         "どうでもいい"
-      ]
+      ],
+      "text_ja": "どげんでもよか"
     },
     {
       "description": {
@@ -1027,6 +1289,10 @@
         "sadness"
       ],
       "id": "240237046",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "かなしか…（涙を流す白猫）"
       },
@@ -1040,6 +1306,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "博多弁",
         "白猫",
@@ -1061,6 +1330,9 @@
         "agree",
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "あ〜ね！（手を打って納得する白猫）"
       },
@@ -1074,6 +1346,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect",
+        "pop"
+      ],
       "tags": [
         "博多弁",
         "白猫",
@@ -1091,6 +1367,10 @@
         "sadness"
       ],
       "id": "240237048",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "別によかろうもん（ツンと背を向ける白猫）"
       },
@@ -1104,6 +1384,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "博多弁",
         "白猫",
@@ -1121,6 +1404,10 @@
         "joy"
       ],
       "id": "240237049",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "バリすいとうよ（ハートを抱える白猫）"
       },
@@ -1134,6 +1421,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "dialect"
+      ],
       "tags": [
         "博多弁",
         "白猫",
@@ -1150,7 +1441,12 @@
         "calm",
         "sadness"
       ],
+      "has_text": true,
       "id": "240237050",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "バリしけとうね（地面に棒で字を書く白猫）"
       },
@@ -1164,13 +1460,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "博多弁",
         "白猫",
         "静か",
         "寂しい",
         "ハート"
-      ]
+      ],
+      "text_ja": "バリしけとうね"
     },
     {
       "description": {
@@ -1183,6 +1483,11 @@
       "intent": [
         "question",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "起きとう？（夜にスマホを見る白猫）"
@@ -1197,6 +1502,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "博多弁",
         "白猫",
@@ -1213,6 +1521,9 @@
         "tired"
       ],
       "id": "240237052",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ねむかぁ…（横になってうとうとする白猫）"
       },
@@ -1226,6 +1537,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "博多弁",
         "白猫",
@@ -1246,6 +1560,9 @@
         "refuse",
         "no"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "すかん！（ぷんすか怒る白猫）"
       },
@@ -1259,6 +1576,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "博多弁",
         "白猫",

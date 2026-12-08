@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、質問・同意・返答などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -9,6 +20,10 @@
         "calm"
       ],
       "id": "191453702",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "電車の席の横で立つ始発終電のOL"
       },
@@ -43,6 +58,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "首を傾げて労働基準法を疑問視するOL"
       },
@@ -73,6 +91,10 @@
         "disgust"
       ],
       "id": "191453704",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "居酒屋の飲み会に参加するスーツのOL"
       },
@@ -103,6 +125,10 @@
         "tired"
       ],
       "id": "191453705",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "上司のデスク前で叱責を聞くOL"
       },
@@ -133,6 +159,10 @@
         "fear"
       ],
       "id": "191453706",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "部屋着でマグカップを持ち日曜夜に絶望するOL"
       },
@@ -146,6 +176,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "OL",
         "サザエさん症候群",
@@ -167,6 +200,10 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "上司のデスク横で頭を下げるOL"
       },
@@ -180,6 +217,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "OL",
         "上司",
@@ -196,7 +236,11 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "191453708",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "深夜の明かりが灯るオフィスビル"
       },
@@ -216,7 +260,8 @@
         "徹夜",
         "残業",
         "深夜"
-      ]
+      ],
+      "text_ja": "三日連続徹夜…"
     },
     {
       "description": {
@@ -227,6 +272,10 @@
         "tired"
       ],
       "id": "191453709",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "デスクのPCに向かって黙々と働くOL"
       },
@@ -257,6 +306,10 @@
         "sadness"
       ],
       "id": "191453710",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "暗い顔でデスクに座るOL"
       },
@@ -287,6 +340,10 @@
         "sadness"
       ],
       "id": "191453711",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "電車に座って虚無になるOL"
       },
@@ -300,6 +357,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "OL",
         "電車",
@@ -317,6 +377,9 @@
         "tired"
       ],
       "id": "191453712",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "地下階段を上りながら格差を嘆くOL"
       },
@@ -347,6 +410,10 @@
         "sadness"
       ],
       "id": "191453713",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "つり革に掴まって限界を訴えるOL"
       },
@@ -377,6 +444,10 @@
         "sadness"
       ],
       "id": "191453714",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ベンチでスマホを見る通勤のOL"
       },
@@ -407,6 +478,10 @@
         "tired"
       ],
       "id": "191453715",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "後ろ姿でモニターを見つめる残業OL"
       },
@@ -440,6 +515,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "両手を広げてブラック企業を否定するOL"
       },
@@ -471,6 +549,9 @@
       "id": "191453717",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "敬礼ポーズで真面目さをアピールするOL"
@@ -505,6 +586,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "右肩上がりのグラフを指さして鼓舞するOL"
       },
@@ -534,6 +618,10 @@
         "anger"
       ],
       "id": "191453719",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "デスクの椅子から振り返って叱るOL"
       },
@@ -567,6 +655,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "腕を組んで一般論を語るOL"
       },
@@ -580,6 +671,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "OL",
         "普通",
@@ -599,6 +693,9 @@
       "id": "191453721",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "同僚の肩を叩いて励ますOL"
@@ -629,10 +726,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "191453722",
       "intent": [
         "agree",
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "顎に手を当てて共感するOL"
@@ -647,13 +748,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "OL",
         "共感",
         "経験",
         "敬語",
         "仕事"
-      ]
+      ],
+      "text_ja": "私も似た経験ありますよ"
     },
     {
       "description": {
@@ -665,6 +770,9 @@
       "id": "191453723",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "片手を上げてあっさり答えるOL"
@@ -698,6 +806,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "デスクの前で首を傾げてとぼけるOL"
       },
@@ -728,6 +840,11 @@
         "sadness"
       ],
       "id": "191453725",
+      "motif": [
+        "human",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "電車内でパンを持って座るOL"
       },
@@ -757,6 +874,10 @@
         "tired"
       ],
       "id": "191453726",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "早朝の電車のドア横に立つOL"
       },
@@ -787,6 +908,10 @@
         "tired"
       ],
       "id": "191453727",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "オフィスでPCに向かい責任感を語るOL"
       },
@@ -817,6 +942,10 @@
         "tired"
       ],
       "id": "191453728",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "電車の席に座ってうつむく有給なしのOL"
       },
@@ -847,6 +976,10 @@
         "tired"
       ],
       "id": "191453729",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ピンクの部屋着でスマホを見て落ち着かないOL"
       },
@@ -860,6 +993,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "OL",
         "日曜日",
@@ -877,6 +1013,9 @@
         "calm"
       ],
       "id": "191453730",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "夜のオフィスに1人残って仕事するOL"
       },
@@ -907,6 +1046,11 @@
         "sadness"
       ],
       "id": "191453731",
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "通勤電車でうつむく月月火水木金金のOL"
       },
@@ -937,6 +1081,9 @@
         "sadness"
       ],
       "id": "191453732",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "夜のオフィスを見上げて現実を語るOL"
       },
@@ -966,7 +1113,12 @@
         "fear",
         "tired"
       ],
+      "has_text": true,
       "id": "191453733",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "俯瞰のオフィスで働き続ける社員たち"
       },
@@ -985,7 +1137,8 @@
         "残業",
         "同調圧力",
         "社畜"
-      ]
+      ],
+      "text_ja": "一人だけ早く帰るなんて許されないよ"
     },
     {
       "description": {
@@ -996,6 +1149,10 @@
         "calm"
       ],
       "id": "191453734",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "休日に自宅でPCを開くピンクの部屋着OL"
       },
@@ -1009,6 +1166,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "OL",
         "持ち帰り仕事",
@@ -1026,6 +1186,10 @@
         "confusion"
       ],
       "id": "191453735",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ドアの前で腕時計を見て罪悪感を抱くOL"
       },
@@ -1056,6 +1220,9 @@
         "fear"
       ],
       "id": "191453736",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "乾いた笑顔で口元に手を当てるOL"
       },
@@ -1085,6 +1252,9 @@
         "tired"
       ],
       "id": "191453737",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "受話器を耳に当ててメモを取るOL"
       },
@@ -1119,6 +1289,9 @@
         "refuse",
         "comfort"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "振り返って警告する後ろ姿のOL"
       },
@@ -1148,6 +1321,9 @@
         "tired"
       ],
       "id": "191453739",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "歩道橋の手すりに寄りかかり嘆くOL"
       },
@@ -1178,6 +1354,11 @@
         "calm"
       ],
       "id": "191453740",
+      "motif": [
+        "human",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "ちゃぶ台で缶ビールを飲む帰宅後のOL"
       },
@@ -1191,6 +1372,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "OL",
         "晩酌",
@@ -1208,6 +1392,10 @@
         "sadness"
       ],
       "id": "191453741",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "電車の席で目を閉じて白くなるOL"
       },

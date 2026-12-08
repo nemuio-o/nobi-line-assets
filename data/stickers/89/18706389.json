@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、返答・慰め・気遣い・同意などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +21,9 @@
       "id": "482453166",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "「むふー デデーン」と冬服で得意げなフリーレン"
@@ -167,6 +180,9 @@
       "intent": [
         "ok"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "目を半開きにして猫口で微笑むフリーレン"
       },
@@ -198,6 +214,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「了解です。」とトランクに座るフリーレン"
       },
@@ -211,6 +230,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "フリーレン",
         "了解",
@@ -260,6 +282,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "「ありがとうございます。」と本の山に座るフリーレン"
       },
@@ -273,6 +299,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "フリーレン",
         "ありがとう",
@@ -290,6 +319,9 @@
       "id": "482453175",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "雪の中で祈るように手を組むフリーレン"
@@ -322,6 +354,9 @@
         "agree",
         "answer"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "「そうかもね。」と本を読みながら答えるフリーレン"
       },
@@ -352,6 +387,9 @@
       "id": "482453177",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "トランクに座って地図を眺めるフリーレン"
@@ -384,6 +422,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "「ガサッ」と頭に葉っぱを乗せて驚くフリーレン"
       },
@@ -397,6 +438,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "フリーレン",
         "ガサッ"
@@ -444,6 +488,9 @@
       "id": "482453180",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「ぼりぼり」とパンをかじるフリーレン"
@@ -507,6 +554,9 @@
       "id": "482453182",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "「もしかして今ちょっと空気悪い…？」と尋ねるフリーレン"
@@ -626,6 +676,7 @@
         "calm",
         "disgust"
       ],
+      "has_text": true,
       "id": "482453186",
       "intent": [
         "refuse",
@@ -644,11 +695,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "フリーレン",
         "フェルン",
         "拒否"
-      ]
+      ],
+      "text_ja": "え、嫌です。"
     },
     {
       "description": {
@@ -675,6 +730,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "フリーレン",
         "フェルン",
@@ -692,6 +750,9 @@
       "id": "482453188",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "「本気でございますか？」と問いかけるフェルン"
@@ -972,6 +1033,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「…驚いた。」と横目でカップを持つキャラ"
       },
@@ -1035,6 +1099,9 @@
         "comfort",
         "thanks"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "勇者パーティー4人が祈りを捧げるイラスト"
       },
@@ -1066,6 +1133,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「…ええと、小っちゃくて可愛いなと思いました。」と語る女性"
       },
@@ -1079,6 +1149,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "フリーレン",
         "かわいい"
@@ -1158,6 +1231,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「人類最強であるこの南の勇者が。」と不敵に笑う勇者"
       },
@@ -1188,6 +1264,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "「鉱山で300年働くことになっちゃった。私の旅もここで終わりだね。」と立つフリーレン"
       },
@@ -1217,6 +1296,9 @@
       "id": "482453205",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ベッドから落ちて「あーあ」と寝転ぶフリーレン"

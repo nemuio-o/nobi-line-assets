@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "partner"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・お祝い・慰め・気遣いなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +19,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "249898822",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "太陽と並んだ子猫のおはよう"
@@ -30,7 +46,8 @@
         "挨拶",
         "子猫",
         "朝"
-      ]
+      ],
+      "text_ja": "おはよう"
     },
     {
       "description": {
@@ -43,6 +60,9 @@
       "id": "249898823",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "大あくびでおはようございますの子猫"
@@ -72,9 +92,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "249898824",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "花飾りの白黒子猫のこんにちは"
@@ -89,12 +114,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "minimal"
+      ],
       "tags": [
         "こんにちは",
         "挨拶",
         "ハチワレ",
         "子猫"
-      ]
+      ],
+      "text_ja": "こんにちは!"
     },
     {
       "description": {
@@ -109,6 +139,10 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "頭にお茶を乗せた子猫のお疲れ様"
       },
@@ -122,6 +156,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お疲れ様",
         "お茶",
@@ -137,9 +174,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "249898826",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "コーヒーと毛づくろい子猫のお疲れ様です"
@@ -154,12 +196,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal",
+        "realistic"
+      ],
       "tags": [
         "お疲れ様です",
         "コーヒー",
         "毛づくろい",
         "子猫"
-      ]
+      ],
+      "text_ja": "お疲れ様です"
     },
     {
       "description": {
@@ -169,9 +217,13 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "249898827",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "丸枠ですやすや眠る子猫のおやすみ"
@@ -191,7 +243,8 @@
         "睡眠",
         "夜",
         "子猫"
-      ]
+      ],
+      "text_ja": "おやすみ"
     },
     {
       "description": {
@@ -201,10 +254,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "249898828",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "見上げる茶白子猫の了解"
@@ -219,12 +276,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop",
+        "realistic"
+      ],
       "tags": [
         "了解",
         "承諾",
         "キラキラ",
         "子猫"
-      ]
+      ],
+      "text_ja": "了解!"
     },
     {
       "description": {
@@ -234,10 +296,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "249898829",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "潤んだ瞳の黒白子猫のOK"
@@ -252,12 +318,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "OK",
         "了承",
         "子猫",
         "潤んだ瞳"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -266,10 +336,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "249898830",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "横顔のキジ白子猫の分かりました"
@@ -284,12 +358,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "分かりました",
         "了解",
         "横顔",
         "子猫"
-      ]
+      ],
+      "text_ja": "分かりました"
     },
     {
       "description": {
@@ -299,9 +377,14 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "249898831",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ピンクのハートと子猫のありがとう"
@@ -316,12 +399,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ありがとう",
         "感謝",
         "ハート",
         "子猫"
-      ]
+      ],
+      "text_ja": "ありがとう!"
     },
     {
       "description": {
@@ -331,9 +418,14 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "249898832",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ハート背景の白黒猫のありがとうございます"
@@ -348,12 +440,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "ありがとうございます",
         "感謝",
         "丁寧",
         "子猫"
-      ]
+      ],
+      "text_ja": "ありがとうございます♡"
     },
     {
       "description": {
@@ -363,9 +461,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "249898833",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "どアップ子猫のどういたしまして"
@@ -385,7 +487,8 @@
         "どアップ",
         "返事",
         "子猫"
-      ]
+      ],
+      "text_ja": "どういたしまして"
     },
     {
       "description": {
@@ -398,6 +501,9 @@
       "id": "249898834",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "真っ直ぐ見つめて何時に帰ると聞く子猫"
@@ -412,6 +518,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "何時に帰る",
         "帰宅",
@@ -427,9 +536,13 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "249898835",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "くつろぐ白黒猫の気をつけて帰ってきてね"
@@ -444,12 +557,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal",
+        "realistic"
+      ],
       "tags": [
         "気をつけて",
         "帰宅",
         "見守り",
         "子猫"
-      ]
+      ],
+      "text_ja": "気をつけて帰ってきてね"
     },
     {
       "description": {
@@ -459,9 +577,13 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "249898836",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "仰向けで今どこと尋ねる子猫"
@@ -476,12 +598,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal",
+        "realistic"
+      ],
       "tags": [
         "今どこ",
         "確認",
         "はてな",
         "子猫"
-      ]
+      ],
+      "text_ja": "?"
     },
     {
       "description": {
@@ -491,10 +618,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "249898837",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "お座りする白黒子猫のよろしくお願いします"
@@ -509,12 +640,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "よろしくお願いします",
         "挨拶",
         "丁寧",
         "子猫"
-      ]
+      ],
+      "text_ja": "よろしくお願いします"
     },
     {
       "description": {
@@ -529,6 +666,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "蝶ネクタイ姿の白黒猫のかしこまりました"
       },
@@ -542,6 +682,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "かしこまりました",
         "蝶ネクタイ",
@@ -556,9 +700,13 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "249898839",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "目を見開きマジかと驚くキジ白子猫"
@@ -578,7 +726,8 @@
         "驚き",
         "びっくり",
         "子猫"
-      ]
+      ],
+      "text_ja": "マジか"
     },
     {
       "description": {
@@ -588,9 +737,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "249898840",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "大きく口を開けやったーと喜ぶ子猫"
@@ -610,7 +764,8 @@
         "喜び",
         "音符",
         "子猫"
-      ]
+      ],
+      "text_ja": "やった〜!!"
     },
     {
       "description": {
@@ -623,6 +778,10 @@
       "id": "249898841",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "ビールジョッキと白黒猫の乾杯"
@@ -637,6 +796,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "乾杯",
         "ビール",
@@ -655,6 +817,9 @@
       "id": "249898842",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ため息をつきそっかと落ち込む子猫"
@@ -684,6 +849,9 @@
         "tired"
       ],
       "id": "249898843",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "仰向けでぐったり疲れたと言う子猫"
       },
@@ -712,6 +880,9 @@
         "sadness"
       ],
       "id": "249898844",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "涙を流してえーんと泣く子猫"
       },
@@ -744,6 +915,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "泣く子猫をよしよしと慰める猫"
       },
@@ -757,6 +931,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "よしよし",
         "慰め",
@@ -776,6 +953,10 @@
       "intent": [
         "celebrate",
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "花丸付きでたいへんよくできましたの子猫"
@@ -805,9 +986,13 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "249898847",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "くつろぎながらゆっくり休んでねと言う子猫"
@@ -822,12 +1007,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "ゆっくり休んでね",
         "くつろぎ",
         "気遣い",
         "子猫"
-      ]
+      ],
+      "text_ja": "ゆっくり休んでね"
     },
     {
       "description": {
@@ -837,9 +1026,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "249898848",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "キラキラと今日も頑張ろうと言う茶トラ子猫"
@@ -854,12 +1047,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "頑張ろう",
         "応援",
         "茶トラ",
         "子猫"
-      ]
+      ],
+      "text_ja": "今日も頑張ろう!"
     },
     {
       "description": {
@@ -869,9 +1066,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "249898849",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "草むらに座る茶トラ子猫のまたね"
@@ -886,12 +1087,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "またね",
         "バイバイ",
         "茶トラ",
         "子猫"
-      ]
+      ],
+      "text_ja": "またね!"
     },
     {
       "description": {
@@ -901,9 +1106,13 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "249898850",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "2匹並んでごめんねと謝る子猫"
@@ -918,12 +1127,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "ごめんね",
         "謝罪",
         "2匹",
         "子猫"
-      ]
+      ],
+      "text_ja": "ごめんね"
     },
     {
       "description": {
@@ -933,7 +1146,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "249898851",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "口を開けてにゃははと笑う白黒子猫"
       },
@@ -947,12 +1164,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "にゃはは",
         "爆笑",
         "笑顔",
         "子猫"
-      ]
+      ],
+      "text_ja": "にゃははwww"
     },
     {
       "description": {
@@ -966,6 +1187,10 @@
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "スマホを触り調べてみるねと言う茶トラ子猫"
@@ -996,6 +1221,10 @@
         "confusion"
       ],
       "id": "249898853",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "花の陰からじーっと見つめる白黒子猫"
       },
@@ -1009,6 +1238,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "minimal"
+      ],
       "tags": [
         "じー",
         "見つめる",
@@ -1025,6 +1258,9 @@
         "calm"
       ],
       "id": "249898854",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "誇らしげにドヤッとする白黒猫"
       },
@@ -1038,6 +1274,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "ドヤ顔",
         "自慢",
@@ -1053,7 +1292,11 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "249898855",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "タバコをくわえて無言で佇む白黒猫"
       },
@@ -1067,12 +1310,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "minimal"
+      ],
       "tags": [
         "無言",
         "一服",
         "シュール",
         "子猫"
-      ]
+      ],
+      "text_ja": "…"
     },
     {
       "description": {
@@ -1087,6 +1335,9 @@
         "encourage",
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "前足を伸ばし猫の手貸そうかと聞く子猫"
       },
@@ -1100,6 +1351,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "猫の手",
         "手伝う",
@@ -1118,6 +1372,9 @@
       "id": "249898857",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ダンベルの横でジム行ってくると言う子猫"
@@ -1148,6 +1405,10 @@
         "joy"
       ],
       "id": "249898858",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハート枠の2匹の子猫の好き"
       },
@@ -1161,6 +1422,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "好き",
         "ハート",
@@ -1177,6 +1441,9 @@
         "excitement"
       ],
       "id": "249898859",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "キリッと愛してると見つめる子猫"
       },
@@ -1205,10 +1472,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "249898860",
       "intent": [
         "celebrate",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "鏡餅と子猫のHappy New Year"
@@ -1228,7 +1500,8 @@
         "新年",
         "お正月",
         "子猫"
-      ]
+      ],
+      "text_ja": "Happy New Year"
     },
     {
       "description": {
@@ -1241,6 +1514,10 @@
       "id": "249898861",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "ケーキと三角帽子の子猫のHappy Birthday"
@@ -1255,6 +1532,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "誕生日",
         "おめでとう",

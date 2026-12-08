@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、質問・応援・あいさつなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +19,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "20071",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "爪を突き出してイエス"
@@ -29,7 +44,8 @@
         "爪",
         "YES",
         "喜び"
-      ]
+      ],
+      "text_ja": "YES!"
     },
     {
       "description": {
@@ -39,7 +55,11 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "20072",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "腕を組んでうなる"
       },
@@ -57,7 +77,8 @@
         "腕組み",
         "考える",
         "吹き出し"
-      ]
+      ],
+      "text_ja": "UMMM..."
     },
     {
       "description": {
@@ -70,6 +91,9 @@
       "id": "20073",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "首をかしげる"
@@ -98,7 +122,11 @@
         "surprise",
         "excitement"
       ],
+      "has_text": true,
       "id": "20074",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "拳を掲げて驚く"
       },
@@ -116,7 +144,8 @@
         "拳",
         "驚き",
         "黄色い服"
-      ]
+      ],
+      "text_ja": "!!!"
     },
     {
       "description": {
@@ -127,6 +156,9 @@
         "surprise"
       ],
       "id": "20075",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "爪を構えて飛び込む"
       },
@@ -155,6 +187,9 @@
         "surprise"
       ],
       "id": "20076",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "影を背負って立つ"
       },
@@ -181,10 +216,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "20077",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "オーケーの合図"
@@ -203,7 +242,8 @@
         "OK",
         "合図",
         "笑顔"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -212,10 +252,14 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "20078",
       "intent": [
         "refuse",
         "no"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ノーと身を引く"
@@ -234,7 +278,8 @@
         "NO",
         "拒否",
         "腕"
-      ]
+      ],
+      "text_ja": "NO!"
     },
     {
       "description": {
@@ -245,6 +290,9 @@
         "sadness"
       ],
       "id": "20079",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "顔をしかめて耐える"
       },
@@ -273,6 +321,9 @@
         "calm"
       ],
       "id": "20080",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "腕を組んでにらむ"
       },
@@ -301,6 +352,10 @@
         "calm"
       ],
       "id": "20081",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "雪の森を歩く"
       },
@@ -329,6 +384,9 @@
         "excitement"
       ],
       "id": "20082",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "爪を鳴らして威嚇"
       },
@@ -357,6 +415,9 @@
         "confusion"
       ],
       "id": "20083",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "腕を伸ばして向き合う"
       },
@@ -385,6 +446,9 @@
         "surprise"
       ],
       "id": "20084",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "勢いよく振り向く"
       },
@@ -415,6 +479,9 @@
       "id": "20085",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "待ってと手を伸ばす"
@@ -478,6 +545,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "飛び上がってイエス"
       },
@@ -508,6 +578,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "疑問符を浮かべる"
       },
@@ -535,9 +608,14 @@
         "confusion",
         "surprise"
       ],
+      "has_text": true,
       "id": "20089",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "本気かと問い返す"
@@ -556,7 +634,8 @@
         "SERIOUS",
         "疑問",
         "顔"
-      ]
+      ],
+      "text_ja": "SERIOUS?"
     },
     {
       "description": {
@@ -566,7 +645,11 @@
         "surprise",
         "sadness"
       ],
+      "has_text": true,
       "id": "20090",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "勢いよく倒れる"
       },
@@ -584,7 +667,8 @@
         "倒れる",
         "BOOM",
         "衝撃"
-      ]
+      ],
+      "text_ja": "BOOM"
     },
     {
       "description": {
@@ -594,9 +678,13 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "20091",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "考え込む横顔"
@@ -615,7 +703,8 @@
         "THINKING",
         "横顔",
         "思案"
-      ]
+      ],
+      "text_ja": "THINKING..."
     },
     {
       "description": {
@@ -626,6 +715,9 @@
         "excitement"
       ],
       "id": "20092",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "大声で吠える"
       },
@@ -654,6 +746,9 @@
         "fear"
       ],
       "id": "20093",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "吹き飛ばされる"
       },
@@ -685,6 +780,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "カモンと挑発する"
       },
@@ -711,6 +809,7 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "20095",
       "name": {
         "ja": "目を見開いて反応する"
@@ -729,7 +828,8 @@
         "目",
         "驚き",
         "吹き出し"
-      ]
+      ],
+      "text_ja": "!"
     },
     {
       "description": {
@@ -742,6 +842,9 @@
       "id": "20096",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "うつむいてソーリー"
@@ -771,6 +874,9 @@
         "fear"
       ],
       "id": "20097",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "爪を突き出して叫ぶ"
       },
@@ -800,6 +906,9 @@
       "id": "20098",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ゴーと飛び出す"
@@ -833,6 +942,9 @@
         "refuse",
         "no"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ノーと叫ぶ"
       },
@@ -861,6 +973,9 @@
         "sadness"
       ],
       "id": "20100",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "衝撃で倒れ込む"
       },
@@ -888,9 +1003,13 @@
         "confusion",
         "surprise"
       ],
+      "has_text": true,
       "id": "20101",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "何事かと聞き返す"
@@ -909,7 +1028,8 @@
         "WHAT",
         "疑問",
         "顔"
-      ]
+      ],
+      "text_ja": "WHAT?"
     },
     {
       "description": {
@@ -919,6 +1039,9 @@
         "joy"
       ],
       "id": "20102",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "含み笑いをする"
       },
@@ -949,6 +1072,9 @@
       "id": "20103",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "捕まえに行く"
@@ -981,6 +1107,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ここにいると名乗る"
       },
@@ -1008,7 +1137,11 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "20105",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "黙って座る"
       },
@@ -1022,11 +1155,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "座る",
         "無言",
         "白黒"
-      ]
+      ],
+      "text_ja": "…"
     },
     {
       "description": {
@@ -1035,9 +1172,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "20106",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "腕を伸ばして歓迎する"
@@ -1056,7 +1197,8 @@
         "WELCOME",
         "歓迎",
         "手を伸ばす"
-      ]
+      ],
+      "text_ja": "WELCOME!"
     },
     {
       "description": {
@@ -1070,6 +1212,9 @@
       "intent": [
         "request",
         "no"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ストップをかける"
@@ -1099,6 +1244,9 @@
         "anger"
       ],
       "id": "20108",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "爪を立てて突進する"
       },
@@ -1127,6 +1275,9 @@
         "excitement"
       ],
       "id": "20109",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "大声で飛び出す"
       },
@@ -1153,9 +1304,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "20110",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "窓辺からこんにちは"
@@ -1174,7 +1329,8 @@
         "HELLO",
         "挨拶",
         "女性"
-      ]
+      ],
+      "text_ja": "HELLO!"
     }
   ],
   "license": "CC0-1.0",

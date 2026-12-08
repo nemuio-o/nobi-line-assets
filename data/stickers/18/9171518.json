@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "関西弁",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、返答・同意・慰め・気遣いなどのやり取りに使える丁寧な表現（関西弁）のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -7,6 +17,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "235619766",
       "intent": [
         "answer"
@@ -30,7 +41,8 @@
         "串カツ",
         "ニヤリ",
         "お笑い"
-      ]
+      ],
+      "text_ja": "ケケケ"
     },
     {
       "description": {
@@ -43,6 +55,9 @@
       "id": "235619767",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "なんでやね〜ん♡"
@@ -57,6 +72,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "dialect"
+      ],
       "tags": [
         "なんでやねん",
         "漫才",
@@ -77,6 +96,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ちーす"
       },
@@ -90,6 +113,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "ちーす",
         "挨拶",
@@ -246,6 +272,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "承知♡"
       },
@@ -259,6 +288,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "承知",
         "了解",
@@ -280,6 +312,9 @@
         "comfort",
         "thanks"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "ごくろうさまです"
       },
@@ -293,6 +328,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ご苦労様です",
         "お茶",
@@ -314,6 +352,9 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "おつかれさまです"
       },
@@ -327,6 +368,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お疲れ様です",
         "ビール",
@@ -360,6 +404,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ありがとうございます",
         "感謝",
@@ -513,6 +560,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "おはよう"
       },
@@ -559,6 +609,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "こんにちは",
         "挨拶",
@@ -839,6 +892,7 @@
         "fear",
         "surprise"
       ],
+      "has_text": true,
       "id": "235619791",
       "intent": [
         "request"
@@ -862,7 +916,8 @@
         "大阪",
         "ピンチ",
         "串カツ"
-      ]
+      ],
+      "text_ja": "二度づけ禁止"
     },
     {
       "description": {
@@ -1021,6 +1076,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "？",
         "疑問",
@@ -1172,6 +1230,9 @@
         "farewell",
         "answer"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "後で連絡しまーす"
       },
@@ -1205,6 +1266,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "おめでとう"
       },
@@ -1218,6 +1282,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "おめでとう",
         "お祝い",
@@ -1272,6 +1339,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "おやすみなさい"
       },
@@ -1319,6 +1389,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "はいはい",
         "聞き流す",

@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、返答・了解・OK・同意などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -7,6 +17,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "256606926",
       "intent": [
         "agree",
@@ -25,13 +36,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "野球",
         "ピンク",
         "参加します",
         "ユニフォーム",
         "返事"
-      ]
+      ],
+      "text_ja": "参加します！"
     },
     {
       "description": {
@@ -58,6 +73,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "野球",
         "ピンク",
@@ -74,6 +93,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "256606928",
       "intent": [
         "ok",
@@ -92,13 +112,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "野球",
         "ピンク",
         "OKです",
         "了解",
         "笑顔"
-      ]
+      ],
+      "text_ja": "OKです"
     },
     {
       "description": {
@@ -126,6 +151,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "野球",
         "ピンク",
@@ -141,6 +169,7 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "256606930",
       "intent": [
         "answer",
@@ -159,13 +188,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "野球",
         "ピンク",
         "向かってます",
         "走る",
         "移動"
-      ]
+      ],
+      "text_ja": "向かってます！"
     },
     {
       "description": {
@@ -193,6 +226,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "野球",
         "ピンク",
@@ -209,6 +245,7 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "256606932",
       "intent": [
         "answer"
@@ -226,13 +263,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "野球",
         "ピンク",
         "駅に着いた",
         "到着",
         "連絡"
-      ]
+      ],
+      "text_ja": "駅に着いたとこですー"
     },
     {
       "description": {
@@ -258,6 +300,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "野球",
         "ピンク",
@@ -277,6 +322,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ピンクタイヤの車で「向かってまーす」と走る野球キャラ"
       },
@@ -290,6 +338,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "野球",
         "ピンク",
@@ -310,6 +361,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "車を停めて「駐車場着きました」と報告するピンク帽の野球キャラ"
       },
@@ -323,6 +377,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "野球",
         "ピンク",
@@ -339,9 +396,14 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "256606936",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "車の中で「駐車場空き待ち」と待つピンク帽の野球キャラ"
@@ -356,13 +418,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "野球",
         "ピンク",
         "駐車場",
         "空き待ち",
         "車"
-      ]
+      ],
+      "text_ja": "駐車場空き待ち"
     },
     {
       "description": {
@@ -371,7 +437,12 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "256606937",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "ピンクの傘を差して「本日中止」としょんぼりする野球キャラ"
       },
@@ -385,13 +456,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "野球",
         "ピンク",
         "本日中止",
         "雨天中止",
         "傘"
-      ]
+      ],
+      "text_ja": "本日中止"
     },
     {
       "description": {
@@ -414,6 +489,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "野球",
         "ピンク",
@@ -444,6 +522,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "野球",
         "ピンク",
@@ -460,6 +541,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "256606940",
       "intent": [
         "request"
@@ -477,13 +559,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "野球",
         "ピンク",
         "時間厳守",
         "お願い",
         "グローブ"
-      ]
+      ],
+      "text_ja": "時間厳守でおねがいします"
     },
     {
       "description": {
@@ -492,9 +578,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "256606941",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "バットを手に「部費払ってー」と呼びかけるピンク帽の野球キャラ"
@@ -509,13 +599,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "野球",
         "ピンク",
         "部費",
         "バット",
         "お願い"
-      ]
+      ],
+      "text_ja": "部費払ってー"
     },
     {
       "description": {
@@ -528,6 +622,9 @@
       "id": "256606942",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "手を合わせて「助っ人さん急募！」と訴えるピンク帽の野球キャラ"
@@ -542,6 +639,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "野球",
         "ピンク",
@@ -558,10 +658,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "256606943",
       "intent": [
         "answer",
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "スマホを手に「あとで連絡します」と伝えるピンク帽の野球キャラ"
@@ -576,13 +680,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "野球",
         "ピンク",
         "あとで連絡します",
         "スマホ",
         "連絡"
-      ]
+      ],
+      "text_ja": "あとで連絡します"
     },
     {
       "description": {
@@ -595,6 +703,9 @@
       "id": "256606944",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ビールジョッキを持って「打ち上げ行こ！」と誘うピンク帽のキャラ"
@@ -609,6 +720,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "野球",
         "ピンク",
@@ -625,6 +739,7 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "256606945",
       "intent": [
         "thanks"
@@ -642,13 +757,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "野球",
         "ピンク",
         "ありがとうございました",
         "脱帽",
         "感謝"
-      ]
+      ],
+      "text_ja": "ペコリ"
     },
     {
       "description": {
@@ -676,6 +796,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "野球",
         "ピンク",
@@ -692,6 +815,7 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "256606947",
       "intent": [
         "thanks"
@@ -709,13 +833,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "野球",
         "ピンク",
         "助かります",
         "感謝",
         "嬉し涙"
-      ]
+      ],
+      "text_ja": "助かります！"
     },
     {
       "description": {
@@ -725,6 +854,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "256606948",
       "intent": [
         "ok",
@@ -743,13 +873,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "野球",
         "ピンク",
         "了解",
         "ボール",
         "返事"
-      ]
+      ],
+      "text_ja": "了解！"
     },
     {
       "description": {
@@ -758,6 +893,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "256606949",
       "intent": [
         "answer",
@@ -776,13 +912,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "野球",
         "ピンク",
         "ハーイ",
         "グローブ",
         "返事"
-      ]
+      ],
+      "text_ja": "ハーイ！"
     },
     {
       "description": {
@@ -792,6 +932,7 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "256606950",
       "intent": [
         "thanks"
@@ -809,13 +950,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "野球",
         "ピンク",
         "ありがとう",
         "感謝",
         "笑顔"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -841,6 +986,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "野球",
         "ピンク",
@@ -857,6 +1005,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "256606952",
       "intent": [
         "ok",
@@ -875,13 +1024,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "野球",
         "ピンク",
         "大丈夫",
         "投球",
         "安心"
-      ]
+      ],
+      "text_ja": "大丈夫！"
     },
     {
       "description": {
@@ -890,6 +1043,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "256606953",
       "name": {
         "ja": "涙を拭いて「残念！」としょんぼりするピンク帽の野球キャラ"
@@ -904,13 +1058,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "野球",
         "ピンク",
         "残念",
         "涙",
         "悔しい"
-      ]
+      ],
+      "text_ja": "残念！"
     },
     {
       "description": {
@@ -937,6 +1095,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "野球",
         "ピンク",
@@ -970,6 +1131,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "野球",
         "ピンク",
@@ -985,6 +1149,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "256606956",
       "intent": [
         "agree"
@@ -1002,13 +1167,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "野球",
         "ピンク",
         "イイネ",
         "サムズアップ",
         "賛成"
-      ]
+      ],
+      "text_ja": "イイネ！"
     },
     {
       "description": {
@@ -1035,6 +1204,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "野球",
         "ピンク",
@@ -1051,6 +1223,7 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "256606958",
       "intent": [
         "thanks"
@@ -1068,13 +1241,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "野球",
         "ピンク",
         "サンキュー",
         "ウインク",
         "感謝"
-      ]
+      ],
+      "text_ja": "サンキュー！"
     },
     {
       "description": {
@@ -1101,6 +1278,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "野球",
         "ピンク",
@@ -1117,9 +1297,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "256606960",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "茶碗と箸を持ち「ごはん食べて帰ります」と伝えるピンク帽のキャラ"
@@ -1134,13 +1318,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "野球",
         "ピンク",
         "ごはん食べて帰ります",
         "食事",
         "連絡"
-      ]
+      ],
+      "text_ja": "ごはん食べて帰ります"
     },
     {
       "description": {
@@ -1150,6 +1338,7 @@
         "sadness",
         "surprise"
       ],
+      "has_text": true,
       "id": "256606961",
       "name": {
         "ja": "落球して「ガーン」とショックを受けるピンク帽の野球キャラ"
@@ -1164,13 +1353,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "野球",
         "ピンク",
         "ガーン",
         "エラー",
         "ショック"
-      ]
+      ],
+      "text_ja": "ポロリ"
     },
     {
       "description": {
@@ -1180,6 +1373,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "256606962",
       "name": {
         "ja": "スライディングして「セーフ！」と微笑むピンク帽の野球キャラ"
@@ -1194,13 +1388,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "野球",
         "ピンク",
         "セーフ",
         "スライディング",
         "安堵"
-      ]
+      ],
+      "text_ja": "ザザー"
     },
     {
       "description": {
@@ -1210,6 +1408,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "256606963",
       "intent": [
         "celebrate"
@@ -1227,13 +1426,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "野球",
         "ピンク",
         "ヤッタネ",
         "ヒット",
         "喜び"
-      ]
+      ],
+      "text_ja": "ヤッタネ！"
     },
     {
       "description": {
@@ -1242,6 +1445,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "256606964",
       "intent": [
         "farewell"
@@ -1259,13 +1463,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "野球",
         "ピンク",
         "またねー",
         "別れ",
         "バット"
-      ]
+      ],
+      "text_ja": "またねー！"
     },
     {
       "description": {
@@ -1288,6 +1496,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "野球",
         "ピンク",

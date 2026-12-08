@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、別れ・おやすみ・同意・了解・OKなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -7,10 +17,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "9992304",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ピンクの吹き出しとウインクする花"
@@ -25,6 +39,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "OK",
         "吹き出し",
@@ -32,7 +49,8 @@
         "ピンク",
         "了解",
         "かわいい"
-      ]
+      ],
+      "text_ja": "OK!"
     },
     {
       "description": {
@@ -41,6 +59,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "9992305",
       "intent": [
         "ok",
@@ -59,6 +78,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "了解",
         "吹き出し",
@@ -66,7 +88,8 @@
         "敬語",
         "返事",
         "いいね"
-      ]
+      ],
+      "text_ja": "了解です!"
     },
     {
       "description": {
@@ -75,10 +98,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "9992306",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "OK吹き出しと白いウサギ"
@@ -93,6 +121,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "OK",
         "ウサギ",
@@ -100,7 +131,8 @@
         "ハート",
         "返事",
         "かわいい"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -109,10 +141,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "9992307",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "緑の吹き出しと笑顔の花"
@@ -127,6 +163,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "了解",
         "花",
@@ -134,7 +173,8 @@
         "緑",
         "敬語",
         "返事"
-      ]
+      ],
+      "text_ja": "りょうかいしました!!"
     },
     {
       "description": {
@@ -143,9 +183,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "9992308",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "青空と雲のおはよう挨拶"
@@ -160,6 +204,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "おはよう",
         "挨拶",
@@ -167,7 +214,8 @@
         "太陽",
         "青空",
         "朝"
-      ]
+      ],
+      "text_ja": "おはようっ"
     },
     {
       "description": {
@@ -179,6 +227,9 @@
       "id": "9992309",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "夜空の三日月と星のおやすみ"
@@ -212,6 +263,9 @@
       "id": "9992310",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "赤いチューリップのこんにちは"
@@ -247,6 +301,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "夜空の赤い屋根の家とこんばんは"
       },
@@ -260,6 +317,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "こんばんは",
         "挨拶",
@@ -277,9 +337,13 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "9992312",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "コーヒーカップのおつかれさま"
@@ -294,6 +358,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おつかれさま",
         "労い",
@@ -301,7 +368,8 @@
         "マグカップ",
         "吹き出し",
         "休憩"
-      ]
+      ],
+      "text_ja": "おつかれさまっ"
     },
     {
       "description": {
@@ -311,10 +379,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "9992313",
       "intent": [
         "comfort",
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "手を挙げる2匹のクマのおつかれ"
@@ -336,7 +409,8 @@
         "吹き出し",
         "音符",
         "仲良し"
-      ]
+      ],
+      "text_ja": "おつかれ"
     },
     {
       "description": {
@@ -346,9 +420,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "9992314",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "駆け出すダックスフントのいってきまーす"
@@ -370,7 +449,8 @@
         "外出",
         "吹き出し",
         "走る"
-      ]
+      ],
+      "text_ja": "いってきまーす"
     },
     {
       "description": {
@@ -380,9 +460,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "9992315",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "花たちが見送るいってらっしゃーい"
@@ -397,6 +482,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "いってらっしゃい",
         "見送り",
@@ -404,7 +492,8 @@
         "吹き出し",
         "ハート",
         "挨拶"
-      ]
+      ],
+      "text_ja": "いってらっしゃーい!!"
     },
     {
       "description": {
@@ -417,6 +506,10 @@
       "id": "9992316",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "food",
+        "object"
       ],
       "name": {
         "ja": "キャンディとありがとう"
@@ -431,6 +524,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ありがとう",
         "感謝",
@@ -447,9 +543,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "9992317",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "目をぎゅっと閉じる青い雲のごめんね"
@@ -464,6 +564,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ごめんね",
         "謝罪",
@@ -471,7 +574,8 @@
         "水色",
         "汗",
         "反省"
-      ]
+      ],
+      "text_ja": "ごめ〜んね"
     },
     {
       "description": {
@@ -484,6 +588,9 @@
       "id": "9992318",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "笑顔のハートといつもありがとう"
@@ -498,6 +605,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ありがとう",
         "感謝",
@@ -519,6 +629,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "クローバーと虹のありがとうございます"
       },
@@ -532,6 +645,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ありがとうございます",
         "感謝",
@@ -548,10 +664,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "9992320",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "マカロンとヨロシクです"
@@ -566,6 +686,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "よろしく",
         "マカロン",
@@ -573,7 +696,8 @@
         "吹き出し",
         "お願い",
         "挨拶"
-      ]
+      ],
+      "text_ja": "ヨロシクです"
     },
     {
       "description": {
@@ -583,9 +707,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "9992321",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "2匹のウサギとどういたしまして"
@@ -607,7 +736,8 @@
         "返事",
         "親切",
         "ハート"
-      ]
+      ],
+      "text_ja": "どういたしまして"
     },
     {
       "description": {
@@ -617,9 +747,14 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "9992322",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "ハートを抱えるミツバチの感謝"
@@ -641,7 +776,8 @@
         "虹",
         "吹き出し",
         "ありがとう"
-      ]
+      ],
+      "text_ja": "感謝っ"
     },
     {
       "description": {
@@ -651,9 +787,13 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "9992323",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "お辞儀する花とおねがい致します"
@@ -668,6 +808,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "お願いします",
         "敬語",
@@ -675,7 +819,8 @@
         "花",
         "吹き出し",
         "依頼"
-      ]
+      ],
+      "text_ja": "おねがい致します"
     },
     {
       "description": {
@@ -686,6 +831,10 @@
         "excitement"
       ],
       "id": "9992324",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "双葉の芽とわーいっ"
       },
@@ -720,6 +869,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "赤とピンクの花のやったーっ"
       },
@@ -733,6 +885,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "やったー",
         "喜ぶ",
@@ -749,9 +904,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "9992326",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "水色の魚といいね"
@@ -766,6 +926,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "いいね",
         "魚",
@@ -773,7 +936,8 @@
         "褒める",
         "ハート",
         "水色"
-      ]
+      ],
+      "text_ja": "いいね!"
     },
     {
       "description": {
@@ -783,7 +947,12 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "9992327",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "白い花とすてき"
       },
@@ -797,6 +966,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "すてき",
         "褒める",
@@ -804,7 +977,8 @@
         "キラキラ",
         "ハート",
         "嬉しい"
-      ]
+      ],
+      "text_ja": "すてき!!"
     },
     {
       "description": {
@@ -814,7 +988,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "9992328",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "手を叩いて笑う小人"
       },
@@ -835,7 +1013,8 @@
         "小人",
         "楽しい",
         "面白い"
-      ]
+      ],
+      "text_ja": "w 笑 w"
     },
     {
       "description": {
@@ -844,7 +1023,12 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "9992329",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "涙を流すクマと悲の吹き出し"
       },
@@ -865,7 +1049,8 @@
         "涙",
         "吹き出し",
         "しょんぼり"
-      ]
+      ],
+      "text_ja": "悲"
     },
     {
       "description": {
@@ -875,7 +1060,12 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "9992330",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハートに包まれるネコと嬉の吹き出し"
       },
@@ -896,7 +1086,8 @@
         "吹き出し",
         "笑顔",
         "喜ぶ"
-      ]
+      ],
+      "text_ja": "嬉"
     },
     {
       "description": {
@@ -906,7 +1097,11 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "9992331",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "うずくまるウサギと凹む吹き出し"
       },
@@ -927,7 +1122,8 @@
         "ずーん",
         "吹き出し",
         "ショック"
-      ]
+      ],
+      "text_ja": "ずーん"
     },
     {
       "description": {
@@ -936,6 +1132,7 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "9992332",
       "name": {
         "ja": "目を丸くして驚く栗"
@@ -957,7 +1154,8 @@
         "ダジャレ",
         "衝撃",
         "汗"
-      ]
+      ],
+      "text_ja": "ビックリっ"
     },
     {
       "description": {
@@ -968,6 +1166,10 @@
         "joy"
       ],
       "id": "9992333",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "寄り添って弾むクマとウサギのわくわく"
       },
@@ -981,6 +1183,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わくわく",
         "楽しみ",
@@ -998,7 +1203,12 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "9992334",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "赤いチューリップのたのしみ"
       },
@@ -1012,6 +1222,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "楽しみ",
         "チューリップ",
@@ -1019,7 +1232,8 @@
         "期待",
         "ハート",
         "笑顔"
-      ]
+      ],
+      "text_ja": "たのしみ"
     },
     {
       "description": {
@@ -1032,6 +1246,9 @@
       "id": "9992335",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "虹を引く流れ星とやったね"
@@ -1046,6 +1263,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "やったね",
         "流れ星",
@@ -1062,6 +1282,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "9992336",
       "name": {
         "ja": "目を細めて笑う丸顔キャラとあはは"
@@ -1083,7 +1304,8 @@
         "楽しい",
         "笑顔",
         "明るい"
-      ]
+      ],
+      "text_ja": "あはは"
     },
     {
       "description": {
@@ -1092,6 +1314,7 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "9992337",
       "intent": [
         "question"
@@ -1109,6 +1332,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "はてな",
         "疑問",
@@ -1116,7 +1342,8 @@
         "吹き出し",
         "不思議",
         "質問"
-      ]
+      ],
+      "text_ja": "???"
     },
     {
       "description": {
@@ -1126,10 +1353,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "9992338",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "頷く赤と黄色の花とうんうん"
@@ -1151,7 +1382,8 @@
         "花",
         "吹き出し",
         "共感"
-      ]
+      ],
+      "text_ja": "うんうん"
     },
     {
       "description": {
@@ -1160,6 +1392,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "9992339",
       "intent": [
         "farewell"
@@ -1184,7 +1417,8 @@
         "吹き出し",
         "挨拶",
         "バイバイ"
-      ]
+      ],
+      "text_ja": "ではでは"
     },
     {
       "description": {
@@ -1197,6 +1431,10 @@
       "id": "9992340",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "青空の笑顔の雲とまたね"
@@ -1228,9 +1466,13 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "9992341",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "目を閉じたピンクの枕とおやすみなさい"
@@ -1245,6 +1487,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "おやすみなさい",
         "枕",
@@ -1252,7 +1498,8 @@
         "夜",
         "敬語",
         "ピンク"
-      ]
+      ],
+      "text_ja": "おやすみなさい"
     },
     {
       "description": {
@@ -1265,6 +1512,10 @@
       "id": "9992342",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "虹の下の羊といいゆめみてね"
@@ -1296,7 +1547,12 @@
         "calm",
         "joy"
       ],
+      "has_text": false,
       "id": "9992343",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "笑顔の四つ葉のクローバー"
       },
@@ -1310,6 +1566,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "クローバー",
         "四つ葉",

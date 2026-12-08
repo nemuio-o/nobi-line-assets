@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、了解・OK・お願い・同意などのやり取りに使えるフォーマルな敬語表現のスタンプセット（全40種）。"
+    },
+    "tone": "formal"
+  },
   "items": [
     {
       "description": {
@@ -8,10 +18,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "235311614",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "承知しました（たけまさ）"
@@ -26,13 +41,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "名前スタンプ",
         "たけまさ",
         "猫",
         "敬語",
         "承知"
-      ]
+      ],
+      "text_ja": "承知しました たけまさ"
     },
     {
       "description": {
@@ -45,6 +64,10 @@
       "id": "235311615",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ありがとうございます（たけまさ）"
@@ -59,6 +82,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "名前スタンプ",
         "たけまさ",
@@ -78,6 +104,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "OKです！（たけまさ）"
@@ -108,10 +137,15 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "235311617",
       "intent": [
         "request",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "よろしくお願いします（たけまさ）"
@@ -126,13 +160,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "名前スタンプ",
         "たけまさ",
         "猫",
         "よろしく",
         "お辞儀"
-      ]
+      ],
+      "text_ja": "よろしくお願いします たけまさ"
     },
     {
       "description": {
@@ -142,9 +180,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "235311618",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ありがとうございました（たけまさ）"
@@ -159,13 +202,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "名前スタンプ",
         "たけまさ",
         "猫",
         "感謝",
         "お礼"
-      ]
+      ],
+      "text_ja": "ありがとうございました たけまさ"
     },
     {
       "description": {
@@ -178,6 +225,9 @@
       "id": "235311619",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "お世話になっております（たけまさ）"
@@ -192,6 +242,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "名前スタンプ",
         "たけまさ",
@@ -213,6 +266,10 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "お疲れさまです（たけまさ）"
       },
@@ -226,6 +283,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "名前スタンプ",
         "たけまさ",
@@ -246,6 +306,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "おはようございます（たけまさ）"
       },
@@ -259,6 +323,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "名前スタンプ",
         "たけまさ",
@@ -280,6 +347,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "おめでとうございます（たけまさ）"
       },
@@ -293,6 +364,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "名前スタンプ",
         "たけまさ",
@@ -313,6 +387,9 @@
       "id": "235311623",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "応援してます!!（たけまさ）"
@@ -342,10 +419,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "235311624",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "〇ですの旗を振る猫（たけまさ）"
@@ -367,7 +448,8 @@
         "旗",
         "マル",
         "了解"
-      ]
+      ],
+      "text_ja": "〇です"
     },
     {
       "description": {
@@ -382,6 +464,9 @@
         "comfort",
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "お疲れさまでした（たけまさ）"
       },
@@ -395,6 +480,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "名前スタンプ",
         "たけまさ",
@@ -413,6 +501,9 @@
       "id": "235311626",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ご確認お願いします（たけまさ）"
@@ -447,6 +538,9 @@
         "question",
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ご都合いかがですか？（たけまさ）"
       },
@@ -475,9 +569,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "235311628",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "こんにちは！たけまさです"
@@ -498,7 +596,8 @@
         "猫",
         "こんにちは",
         "挨拶"
-      ]
+      ],
+      "text_ja": "こんにちは！ たけまさです"
     },
     {
       "description": {
@@ -511,6 +610,9 @@
       "id": "235311629",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "お願いします（たけまさ）"
@@ -525,6 +627,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "名前スタンプ",
         "たけまさ",
@@ -545,6 +650,10 @@
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "確認しました!!（たけまさ）"
@@ -579,6 +688,10 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "さすがです！（たけまさ感動〜）"
       },
@@ -611,6 +724,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "申し訳ございません（たけまさ）"
       },
@@ -624,6 +740,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "名前スタンプ",
         "たけまさ",
@@ -642,6 +761,9 @@
       "id": "235311633",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "行ってきます！（たけまさ）"
@@ -671,10 +793,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "235311634",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "御意（たけまさ）"
@@ -689,13 +816,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "名前スタンプ",
         "たけまさ",
         "猫",
         "御意",
         "了解"
-      ]
+      ],
+      "text_ja": "御意 たけまさ"
     },
     {
       "description": {
@@ -709,6 +840,10 @@
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "はいっ!!（たけまさ）"
@@ -745,6 +880,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "かしこまりです！（たけまさ）"
       },
@@ -758,6 +896,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "名前スタンプ",
         "たけまさ",
@@ -774,7 +916,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "235311637",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "嬉しいです!!（たけまさ）"
       },
@@ -788,13 +935,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "名前スタンプ",
         "たけまさ",
         "猫",
         "嬉しい",
         "音符"
-      ]
+      ],
+      "text_ja": "たけまさ 嬉しいです!!"
     },
     {
       "description": {
@@ -806,6 +957,10 @@
       "id": "235311638",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "ごはん行きましょう（たけまさ）"
@@ -836,9 +991,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "235311639",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "飲みに行きましょう！（たけまさ）"
@@ -860,7 +1021,8 @@
         "ビール",
         "飲み会",
         "誘い"
-      ]
+      ],
+      "text_ja": "飲みに行きましょう！ たけまさ"
     },
     {
       "description": {
@@ -872,6 +1034,9 @@
       "id": "235311640",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "お返事不要です（たけまさ）"
@@ -904,6 +1069,10 @@
       "id": "235311641",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "お電話ください（たけまさ）"
@@ -939,6 +1108,9 @@
         "encourage",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "がんばります！（たけまさ）"
       },
@@ -973,6 +1145,9 @@
         "thanks",
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "お手数おかけしました（たけまさ）"
       },
@@ -986,6 +1161,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "名前スタンプ",
         "たけまさ",
@@ -1007,6 +1185,9 @@
         "no",
         "refuse"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "NGです…（たけまさ）"
       },
@@ -1020,6 +1201,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "名前スタンプ",
         "たけまさ",
@@ -1040,6 +1224,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ごちそうさまでした♪（たけまさ）"
       },
@@ -1053,6 +1240,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "名前スタンプ",
         "たけまさ",
@@ -1072,6 +1262,10 @@
       "id": "235311646",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "お誕生日おめでとうございます（たけまさ）"
@@ -1108,6 +1302,9 @@
         "greeting",
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "お待ちしております（たけまさ）"
       },
@@ -1121,6 +1318,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "名前スタンプ",
         "たけまさ",
@@ -1141,6 +1341,10 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "遅れます（たけまさ）"
       },
@@ -1154,6 +1358,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "名前スタンプ",
         "たけまさ",
@@ -1171,6 +1378,9 @@
         "excitement"
       ],
       "id": "235311649",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "草むらから飛び出す猫（たけまさ）"
       },
@@ -1203,6 +1413,11 @@
       "id": "235311650",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "おやすみなさい♪（たけまさ）"
@@ -1238,6 +1453,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "残業です（たけまさ）"
       },
@@ -1272,6 +1491,10 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "遅い時間にすみません（たけまさ）"
       },
@@ -1302,6 +1525,9 @@
         "anger"
       ],
       "id": "235311653",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "プンプン（たけまさ）"
       },

@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、あいさつ・同意・慰め・気遣いなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +21,9 @@
       "id": "207668382",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "白狐を抱いてキラキラ微笑む狐耳男子"
@@ -25,6 +38,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "和風",
         "狐耳",
@@ -46,6 +62,10 @@
         "greeting",
         "comfort"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "おつかれさまとタピオカを差し出す狐耳男子"
       },
@@ -59,6 +79,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "和風",
         "狐耳",
@@ -79,6 +102,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "がってん！と敬礼する狐耳男子"
@@ -114,6 +140,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "グッと両手でサムズアップする狐耳男子"
       },
@@ -146,6 +176,10 @@
       "id": "207668386",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "ありがとーっと駆け寄る狐耳男子"
@@ -181,6 +215,9 @@
         "greeting",
         "thanks"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ペコッと丁寧にお辞儀する狐耳男子"
       },
@@ -194,6 +231,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "和風",
         "狐耳",
@@ -213,6 +253,9 @@
       "id": "207668388",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "おはよーと朝の食卓で眠そうな狐耳男子"
@@ -248,6 +291,10 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "おやすみ♪と段ボール箱で眠る狐耳男子"
       },
@@ -278,6 +325,10 @@
         "excitement"
       ],
       "id": "207668390",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "段ボール箱に入ってキラキラ輝く狐耳男子"
       },
@@ -291,6 +342,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "和風",
         "狐耳",
@@ -308,6 +363,10 @@
         "joy"
       ],
       "id": "207668391",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ハートに囲まれてしゃがみ込む狐耳男子"
       },
@@ -338,6 +397,10 @@
         "excitement"
       ],
       "id": "207668392",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "うひゃーっと頬を染めて照れる狐耳男子"
       },
@@ -368,6 +431,10 @@
         "joy"
       ],
       "id": "207668393",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "しゅきしゅきと甘える狐耳男子"
       },
@@ -398,6 +465,10 @@
         "calm"
       ],
       "id": "207668394",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "たぴっとタピオカを飲む狐耳男子"
       },
@@ -411,6 +482,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "和風",
         "狐耳",
@@ -428,6 +502,9 @@
         "excitement"
       ],
       "id": "207668395",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "きゃっきゃっとはしゃぐ狐耳男子"
       },
@@ -461,6 +538,11 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "human",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "てへっと舌を出して照れ笑いする狐耳男子"
       },
@@ -491,6 +573,9 @@
         "excitement"
       ],
       "id": "207668397",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ニヤァ…と企み笑いする狐耳男子"
       },
@@ -520,9 +605,13 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "207668398",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "きゅるんと上目遣いで見つめる狐耳男子"
@@ -537,13 +626,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "和風",
         "狐耳",
         "きゅるん",
         "おねだり",
         "かわいい"
-      ]
+      ],
+      "text_ja": "きゅるん"
     },
     {
       "description": {
@@ -554,6 +648,9 @@
         "excitement"
       ],
       "id": "207668399",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ドヤァァと腕を組む狐耳男子"
       },
@@ -586,6 +683,10 @@
       "id": "207668400",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "ほめてほめて！と甘える狐耳男子"
@@ -621,6 +722,9 @@
         "encourage",
         "comfort"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "えらいぞ～！と白狐を撫でる狐耳男子"
       },
@@ -654,6 +758,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "わかる～とちゃぶ台で共感する狐耳男子"
       },
@@ -683,6 +790,9 @@
         "surprise"
       ],
       "id": "207668403",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "赤いビックリマークでハッとする狐耳男子"
       },
@@ -715,6 +825,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "疑問符に囲まれて首をかしげる狐耳男子"
       },
@@ -744,7 +857,11 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "207668405",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "…と無言で立ち尽くす狐耳男子"
       },
@@ -758,13 +875,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "和風",
         "狐耳",
         "無言",
         "沈黙",
         "シュール"
-      ]
+      ],
+      "text_ja": "…"
     },
     {
       "description": {
@@ -777,6 +898,10 @@
       "id": "207668406",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "ん？とスマホを見ながら振り返る狐耳男子"
@@ -808,6 +933,9 @@
         "sadness"
       ],
       "id": "207668407",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "むうーーっと頬を膨らませる狐耳男子"
       },
@@ -821,6 +949,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "和風",
         "狐耳",
@@ -841,6 +972,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "バッと元気よく飛び出す狐耳男子"
       },
@@ -854,6 +988,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "和風",
         "狐耳",
@@ -870,6 +1007,9 @@
         "sadness"
       ],
       "id": "207668409",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "しゅん…と耳を垂らして落ち込む狐耳男子"
       },
@@ -900,6 +1040,9 @@
         "confusion"
       ],
       "id": "207668410",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "もーっ！と怒りマークで拗ねる狐耳男子"
       },
@@ -942,6 +1085,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "和風",
         "白狐",
@@ -959,6 +1105,9 @@
         "sadness"
       ],
       "id": "207668412",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ガーン…と衝撃を受ける狐耳男子"
       },
@@ -972,6 +1121,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "和風",
         "狐耳",
@@ -989,6 +1141,9 @@
         "confusion"
       ],
       "id": "207668413",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "おろろろと汗をかいて焦る狐耳男子"
       },
@@ -1019,6 +1174,9 @@
         "confusion"
       ],
       "id": "207668414",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "じーっと座って見つめる狐耳男子"
       },
@@ -1049,6 +1207,9 @@
         "joy"
       ],
       "id": "207668415",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ちらっと壁の陰から覗く狐耳男子"
       },
@@ -1062,6 +1223,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "和風",
         "狐耳",
@@ -1079,6 +1243,9 @@
         "fear"
       ],
       "id": "207668416",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ゴゴゴゴと壁の陰から睨む狐耳男子"
       },
@@ -1108,7 +1275,12 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "207668417",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "クッションに横たわり…とぼんやりする狐耳男子"
       },
@@ -1128,7 +1300,8 @@
         "ぼんやり",
         "疲れ",
         "スマホ"
-      ]
+      ],
+      "text_ja": "…"
     },
     {
       "description": {
@@ -1142,6 +1315,9 @@
       "intent": [
         "refuse",
         "no"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "やだやだと床で駄々をこねる狐耳男子"
@@ -1176,6 +1352,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "え～と気乗りしない表情の狐耳男子"
       },
@@ -1205,6 +1384,9 @@
         "tired"
       ],
       "id": "207668420",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "くたぁ…とソファでぐったりする狐耳男子"
       },
@@ -1218,6 +1400,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "和風",
         "狐耳",
@@ -1235,6 +1420,9 @@
         "sadness"
       ],
       "id": "207668421",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "毛布にくるまり縦線と人魂で消耗する狐耳男子"
       },

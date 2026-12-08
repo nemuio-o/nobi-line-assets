@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "大きな文字表現を中心に、お願い・返答・了解・OKなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -7,9 +18,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "190252262",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "シンプル黒文字「買うものある？」"
@@ -24,13 +39,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "買い物",
         "買うものある",
         "確認",
         "文字のみ",
         "連絡"
-      ]
+      ],
+      "text_ja": "買うものある？"
     },
     {
       "description": {
@@ -39,9 +58,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "190252263",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "青い手描きイラスト「牛乳」"
@@ -56,13 +79,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "牛乳",
         "買い物",
         "朝食",
         "紙パック",
         "手描き"
-      ]
+      ],
+      "text_ja": "牛乳"
     },
     {
       "description": {
@@ -71,6 +98,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "190252264",
       "intent": [
         "request"
@@ -88,13 +116,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "ヨーグルト",
         "買い物",
         "朝食",
         "乳製品",
         "手描き"
-      ]
+      ],
+      "text_ja": "ヨーグルト"
     },
     {
       "description": {
@@ -106,6 +138,10 @@
       "id": "190252265",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "山型食パンの手描きイラスト「パン」"
@@ -120,6 +156,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "パン",
         "食パン",
@@ -152,6 +191,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "チーズ",
         "買い物",
@@ -184,6 +226,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "たまご",
         "卵",
@@ -200,9 +245,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "190252268",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "房になった手描きイラスト「バナナ」"
@@ -217,13 +266,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "バナナ",
         "フルーツ",
         "買い物",
         "朝食",
         "手描き"
-      ]
+      ],
+      "text_ja": "バナナ"
     },
     {
       "description": {
@@ -232,6 +285,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "190252269",
       "intent": [
         "request"
@@ -249,13 +303,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "納豆",
         "買い物",
         "朝食",
         "和食",
         "手描き"
-      ]
+      ],
+      "text_ja": "納豆"
     },
     {
       "description": {
@@ -264,9 +322,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "190252270",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "個数付きの手描きイラスト「牛乳 2」"
@@ -281,13 +344,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "牛乳",
         "2個",
         "買い物",
         "数量",
         "手描き"
-      ]
+      ],
+      "text_ja": "2"
     },
     {
       "description": {
@@ -296,6 +363,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "190252271",
       "intent": [
         "request"
@@ -313,13 +381,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "ヨーグルト",
         "2個",
         "買い物",
         "数量",
         "手描き"
-      ]
+      ],
+      "text_ja": "2"
     },
     {
       "description": {
@@ -328,9 +400,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "190252272",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "個数付きの手描きイラスト「パン 2」"
@@ -345,13 +422,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "パン",
         "2個",
         "買い物",
         "数量",
         "手描き"
-      ]
+      ],
+      "text_ja": "2"
     },
     {
       "description": {
@@ -360,6 +441,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "190252273",
       "intent": [
         "request"
@@ -377,13 +459,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "チーズ",
         "2個",
         "買い物",
         "数量",
         "手描き"
-      ]
+      ],
+      "text_ja": "2"
     },
     {
       "description": {
@@ -409,6 +495,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "納豆",
         "2個",
@@ -424,9 +513,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "190252275",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "紫色の手書き数字「+2」"
@@ -441,13 +534,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "数字",
         "追加",
         "買い物",
         "数量",
         "文字のみ"
-      ]
+      ],
+      "text_ja": "+2"
     },
     {
       "description": {
@@ -456,9 +553,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "190252276",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "黄緑色の手書き数字「+3」"
@@ -473,13 +575,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "数字",
         "追加",
         "買い物",
         "数量",
         "文字のみ"
-      ]
+      ],
+      "text_ja": "+3"
     },
     {
       "description": {
@@ -492,6 +598,9 @@
       "intent": [
         "no",
         "answer"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "オレンジ文字「ない」"
@@ -506,6 +615,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "ない",
         "在庫確認",
@@ -521,10 +633,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "190252278",
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "ピンク文字「ある」"
@@ -539,13 +655,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "minimal"
+      ],
       "tags": [
         "ある",
         "在庫確認",
         "買い物",
         "返答",
         "文字のみ"
-      ]
+      ],
+      "text_ja": "ある"
     },
     {
       "description": {
@@ -554,9 +675,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "190252279",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "赤いシンプル文字「買ってきて」"
@@ -571,13 +696,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "買ってきて",
         "買い物",
         "お願い",
         "依頼",
         "文字のみ"
-      ]
+      ],
+      "text_ja": "買ってきて"
     },
     {
       "description": {
@@ -587,10 +716,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "190252280",
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "水色のシンプル文字「全部買った」"
@@ -605,13 +738,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "全部買った",
         "買い物",
         "完了",
         "報告",
         "文字のみ"
-      ]
+      ],
+      "text_ja": "全部買った"
     },
     {
       "description": {
@@ -620,10 +757,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "190252281",
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "黄緑色のシンプル文字「買った」"
@@ -638,13 +779,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "買った",
         "買い物",
         "報告",
         "連絡",
         "文字のみ"
-      ]
+      ],
+      "text_ja": "買った"
     },
     {
       "description": {
@@ -653,10 +798,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "190252282",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "青紫色のシンプル文字「買う」"
@@ -671,13 +820,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "買う",
         "買い物",
         "承諾",
         "予定",
         "文字のみ"
-      ]
+      ],
+      "text_ja": "買う"
     },
     {
       "description": {
@@ -703,6 +856,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "はてな",
         "疑問",
@@ -719,6 +876,7 @@
         "confusion",
         "sadness"
       ],
+      "has_text": true,
       "id": "190252284",
       "intent": [
         "apology",
@@ -737,13 +895,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "間違えた",
         "バツ",
         "訂正",
         "取り消し",
         "手描き"
-      ]
+      ],
+      "text_ja": "間違えた"
     },
     {
       "description": {
@@ -752,9 +915,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "190252285",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "茶色のシンプル文字「できたら」"
@@ -769,13 +936,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "できたら",
         "お願い",
         "買い物",
         "控えめ",
         "文字のみ"
-      ]
+      ],
+      "text_ja": "できたら"
     },
     {
       "description": {
@@ -790,6 +961,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "黄色と赤縁の手描き文字「OK」"
       },
@@ -803,6 +977,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "OK",
         "承諾",
@@ -822,6 +999,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "切れ目入りの手描きイラスト「ウインナー」"
       },
@@ -835,6 +1015,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "ウインナー",
         "ソーセージ",
@@ -867,6 +1050,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "ハム",
         "買い物",
@@ -882,6 +1069,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "190252289",
       "intent": [
         "request"
@@ -899,13 +1087,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "ベーコン",
         "買い物",
         "朝食",
         "加工肉",
         "手描き"
-      ]
+      ],
+      "text_ja": "ベーコン"
     },
     {
       "description": {
@@ -914,6 +1107,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "190252290",
       "intent": [
         "request"
@@ -931,13 +1125,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "トマト",
         "野菜",
         "買い物",
         "朝食",
         "手描き"
-      ]
+      ],
+      "text_ja": "トマト"
     },
     {
       "description": {
@@ -946,6 +1144,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "190252291",
       "intent": [
         "request"
@@ -963,13 +1162,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "レタス",
         "野菜",
         "買い物",
         "サラダ",
         "手描き"
-      ]
+      ],
+      "text_ja": "レタス"
     },
     {
       "description": {
@@ -981,6 +1184,9 @@
       "id": "190252292",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "鮭切り身の手描きイラスト「魚」"
@@ -995,6 +1201,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "魚",
         "鮭",
@@ -1010,9 +1219,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "190252293",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "白いマグカップの手描きイラスト「コーヒー」"
@@ -1027,13 +1240,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "コーヒー",
         "飲み物",
         "買い物",
         "朝食",
         "手描き"
-      ]
+      ],
+      "text_ja": "コーヒー"
     },
     {
       "description": {
@@ -1060,6 +1277,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "ジュース",
         "飲み物",
@@ -1075,6 +1295,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "190252295",
       "intent": [
         "request"
@@ -1092,13 +1313,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "バター",
         "乳製品",
         "買い物",
         "朝食",
         "手描き"
-      ]
+      ],
+      "text_ja": "バター"
     },
     {
       "description": {
@@ -1110,6 +1335,9 @@
       "id": "190252296",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "茶色の湯呑みの手描きイラスト「茶」"
@@ -1124,6 +1352,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "お茶",
         "湯呑み",
@@ -1139,9 +1370,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "190252297",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "赤い小瓶の手描きイラスト「ジャム」"
@@ -1156,13 +1391,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "ジャム",
         "パン",
         "買い物",
         "朝食",
         "手描き"
-      ]
+      ],
+      "text_ja": "ジャム"
     },
     {
       "description": {
@@ -1174,6 +1413,9 @@
       "id": "190252298",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "きな粉の山の手描きイラスト「きなこ」"
@@ -1188,6 +1430,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "きなこ",
         "和食材",
@@ -1220,6 +1465,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "ケチャップ",
         "調味料",
@@ -1235,6 +1483,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "190252300",
       "intent": [
         "request"
@@ -1252,13 +1501,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "マヨネーズ",
         "調味料",
         "買い物",
         "キッチン",
         "手描き"
-      ]
+      ],
+      "text_ja": "マヨネーズ"
     },
     {
       "description": {
@@ -1267,6 +1520,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "190252301",
       "intent": [
         "request"
@@ -1284,13 +1538,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "ドレッシング",
         "調味料",
         "買い物",
         "サラダ",
         "手描き"
-      ]
+      ],
+      "text_ja": "ドレッシング"
     }
   ],
   "license": "CC0-1.0",

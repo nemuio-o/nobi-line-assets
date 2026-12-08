@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、お願い・返答・慰め・気遣いなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +19,7 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "221936910",
       "intent": [
         "encourage",
@@ -26,11 +38,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "飛行機",
         "息抜き",
         "労い"
-      ]
+      ],
+      "text_ja": "息抜きしないとだめヨ"
     },
     {
       "description": {
@@ -40,6 +56,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "221936911",
       "intent": [
         "comfort"
@@ -57,11 +74,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "飛行機",
         "忘れる",
         "励まし"
-      ]
+      ],
+      "text_ja": "忘れましょ"
     },
     {
       "description": {
@@ -71,6 +92,7 @@
         "sadness",
         "love"
       ],
+      "has_text": true,
       "id": "221936912",
       "intent": [
         "request"
@@ -88,10 +110,14 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "飛行機",
         "忘れないで"
-      ]
+      ],
+      "text_ja": "忘れないで〜"
     },
     {
       "description": {
@@ -100,6 +126,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "221936913",
       "intent": [
         "farewell"
@@ -117,11 +144,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "飛行機",
         "またあとで",
         "挨拶"
-      ]
+      ],
+      "text_ja": "またあとで"
     },
     {
       "description": {
@@ -131,9 +162,13 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "221936914",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "飛行機「雨だ〜」"
@@ -148,11 +183,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "飛行機",
         "雨",
         "天気"
-      ]
+      ],
+      "text_ja": "雨だ〜"
     },
     {
       "description": {
@@ -162,6 +201,7 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "221936915",
       "intent": [
         "encourage"
@@ -179,11 +219,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "飛行機",
         "頑張る",
         "仕事"
-      ]
+      ],
+      "text_ja": "明日もがんばります"
     },
     {
       "description": {
@@ -193,6 +237,7 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "221936916",
       "intent": [
         "answer"
@@ -210,10 +255,14 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "飛行機",
         "暇"
-      ]
+      ],
+      "text_ja": "今日も暇だ〜"
     },
     {
       "description": {
@@ -223,6 +272,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "221936917",
       "intent": [
         "request",
@@ -241,10 +291,14 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "飛行機",
         "予定"
-      ]
+      ],
+      "text_ja": "今日の予定を決めましょ"
     },
     {
       "description": {
@@ -254,6 +308,7 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "221936918",
       "intent": [
         "answer"
@@ -271,10 +326,14 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "飛行機",
         "忙しい"
-      ]
+      ],
+      "text_ja": "今日もやることいっぱい"
     },
     {
       "description": {
@@ -284,6 +343,7 @@
         "tired",
         "confusion"
       ],
+      "has_text": true,
       "id": "221936919",
       "intent": [
         "request",
@@ -302,10 +362,14 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "飛行機",
         "相談"
-      ]
+      ],
+      "text_ja": "もうやめない？"
     },
     {
       "description": {
@@ -315,6 +379,7 @@
         "calm",
         "excitement"
       ],
+      "has_text": true,
       "id": "221936920",
       "intent": [
         "encourage",
@@ -333,10 +398,14 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "飛行機",
         "チャンス"
-      ]
+      ],
+      "text_ja": "それを逃さないで"
     },
     {
       "description": {
@@ -346,6 +415,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "221936921",
       "intent": [
         "answer"
@@ -363,11 +433,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "飛行機",
         "予約",
         "旅行"
-      ]
+      ],
+      "text_ja": "予約とれました〜"
     },
     {
       "description": {
@@ -377,6 +451,7 @@
         "tired",
         "love"
       ],
+      "has_text": true,
       "id": "221936922",
       "intent": [
         "answer"
@@ -394,10 +469,14 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "飛行機",
         "飲みすぎ"
-      ]
+      ],
+      "text_ja": "昨日も飲みすぎ"
     },
     {
       "description": {
@@ -407,6 +486,7 @@
         "calm",
         "sadness"
       ],
+      "has_text": true,
       "id": "221936923",
       "intent": [
         "apology"
@@ -424,11 +504,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "飛行機",
         "謝罪",
         "敬語"
-      ]
+      ],
+      "text_ja": "申し訳ございません"
     },
     {
       "description": {
@@ -437,6 +522,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "221936924",
       "intent": [
         "encourage"
@@ -454,10 +540,14 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "飛行機",
         "信念"
-      ]
+      ],
+      "text_ja": "信念が必要"
     },
     {
       "description": {
@@ -467,6 +557,7 @@
         "calm",
         "excitement"
       ],
+      "has_text": true,
       "id": "221936925",
       "intent": [
         "answer"
@@ -484,10 +575,14 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "飛行機",
         "理由"
-      ]
+      ],
+      "text_ja": "拒む理由があるのよ きっと"
     },
     {
       "description": {
@@ -497,6 +592,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "221936926",
       "intent": [
         "celebrate"
@@ -514,11 +610,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "飛行機",
         "勝ち",
         "褒める"
-      ]
+      ],
+      "text_ja": "あなたの勝ちヨ"
     },
     {
       "description": {
@@ -528,6 +628,7 @@
         "calm",
         "anger"
       ],
+      "has_text": true,
       "id": "221936927",
       "intent": [
         "no"
@@ -545,10 +646,14 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "飛行機",
         "否定"
-      ]
+      ],
+      "text_ja": "それは違うヨ"
     },
     {
       "description": {
@@ -558,6 +663,7 @@
         "confusion",
         "fear"
       ],
+      "has_text": true,
       "id": "221936928",
       "intent": [
         "request",
@@ -576,10 +682,14 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "飛行機",
         "まずい"
-      ]
+      ],
+      "text_ja": "それは、、まずいよね〜"
     },
     {
       "description": {
@@ -589,6 +699,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "221936929",
       "intent": [
         "agree"
@@ -606,11 +717,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "飛行機",
         "同意",
         "そのとおり"
-      ]
+      ],
+      "text_ja": "そのとおり！"
     },
     {
       "description": {
@@ -620,6 +735,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "221936930",
       "intent": [
         "celebrate"
@@ -637,11 +753,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "飛行機",
         "お祝い",
         "おめでとう"
-      ]
+      ],
+      "text_ja": "おめでとうございます"
     },
     {
       "description": {
@@ -650,6 +770,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "221936931",
       "intent": [
         "request"
@@ -667,11 +788,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "飛行機",
         "待機",
         "敬語"
-      ]
+      ],
+      "text_ja": "お待ちください"
     },
     {
       "description": {
@@ -681,6 +807,7 @@
         "excitement",
         "surprise"
       ],
+      "has_text": true,
       "id": "221936932",
       "intent": [
         "answer"
@@ -698,10 +825,14 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "飛行機",
         "ひらめき"
-      ]
+      ],
+      "text_ja": "ひらめきました！"
     },
     {
       "description": {
@@ -711,6 +842,7 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "221936933",
       "intent": [
         "request",
@@ -729,10 +861,14 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "飛行機",
         "気をつけて"
-      ]
+      ],
+      "text_ja": "気を付けて！"
     },
     {
       "description": {
@@ -742,6 +878,7 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "221936934",
       "intent": [
         "apology",
@@ -760,10 +897,14 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "飛行機",
         "負け"
-      ]
+      ],
+      "text_ja": "負けました"
     },
     {
       "description": {
@@ -772,6 +913,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "221936935",
       "intent": [
         "ok"
@@ -789,10 +931,14 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "飛行機",
         "間に合う"
-      ]
+      ],
+      "text_ja": "間に合わせます"
     },
     {
       "description": {
@@ -802,6 +948,7 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "221936936",
       "intent": [
         "encourage"
@@ -819,10 +966,14 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "飛行機",
         "笑顔"
-      ]
+      ],
+      "text_ja": "笑って！"
     },
     {
       "description": {
@@ -832,6 +983,7 @@
         "fear",
         "surprise"
       ],
+      "has_text": true,
       "id": "221936937",
       "intent": [
         "request",
@@ -850,10 +1002,14 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "飛行機",
         "注意"
-      ]
+      ],
+      "text_ja": "その扉は開けないで〜"
     },
     {
       "description": {
@@ -863,6 +1019,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "221936938",
       "intent": [
         "celebrate"
@@ -880,10 +1037,14 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "飛行機",
         "爆笑"
-      ]
+      ],
+      "text_ja": "笑いが止まらない"
     },
     {
       "description": {
@@ -893,6 +1054,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "221936939",
       "intent": [
         "greeting",
@@ -911,10 +1073,14 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "飛行機",
         "挨拶"
-      ]
+      ],
+      "text_ja": "ご機嫌いかが？"
     },
     {
       "description": {
@@ -924,6 +1090,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "221936940",
       "intent": [
         "comfort",
@@ -942,11 +1109,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "飛行機",
         "無事",
         "安心"
-      ]
+      ],
+      "text_ja": "ご無事でよかった"
     },
     {
       "description": {
@@ -956,6 +1127,7 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "221936941",
       "intent": [
         "answer"
@@ -973,10 +1145,14 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "飛行機",
         "準備"
-      ]
+      ],
+      "text_ja": "明日の準備をしないと…"
     },
     {
       "description": {
@@ -986,6 +1162,7 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "221936942",
       "intent": [
         "answer"
@@ -1003,10 +1180,14 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "飛行機",
         "早起き"
-      ]
+      ],
+      "text_ja": "早起きしないと"
     },
     {
       "description": {
@@ -1016,6 +1197,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "221936943",
       "intent": [
         "thanks"
@@ -1033,11 +1215,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "飛行機",
         "嬉しい",
         "お礼"
-      ]
+      ],
+      "text_ja": "お役にたてて嬉しいです"
     },
     {
       "description": {
@@ -1047,6 +1233,7 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "221936944",
       "intent": [
         "thanks"
@@ -1064,10 +1251,14 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "飛行機",
         "ありがとう"
-      ]
+      ],
+      "text_ja": "分かってくれてありがとう"
     },
     {
       "description": {
@@ -1077,6 +1268,7 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "221936945",
       "intent": [
         "request"
@@ -1094,10 +1286,14 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "飛行機",
         "急ぐ"
-      ]
+      ],
+      "text_ja": "急がないと…"
     },
     {
       "description": {
@@ -1106,6 +1302,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "221936946",
       "intent": [
         "ok"
@@ -1123,11 +1320,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "飛行機",
         "点検",
         "確認"
-      ]
+      ],
+      "text_ja": "確認いたします"
     },
     {
       "description": {
@@ -1137,9 +1338,13 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "221936947",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "飛行機「もう....泣かないで」"
@@ -1154,11 +1359,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "飛行機",
         "慰め",
         "泣かないで"
-      ]
+      ],
+      "text_ja": "もう....泣かないで"
     },
     {
       "description": {
@@ -1168,6 +1377,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "221936948",
       "intent": [
         "farewell",
@@ -1186,10 +1396,14 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "飛行機",
         "帰宅"
-      ]
+      ],
+      "text_ja": "おうちに帰る"
     },
     {
       "description": {
@@ -1199,10 +1413,14 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "221936949",
       "intent": [
         "request",
         "ok"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "飛行機「私にやらせて」"
@@ -1217,11 +1435,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "電車",
         "ラピート",
         "やる気"
-      ]
+      ],
+      "text_ja": "私にやらせて"
     }
   ],
   "license": "CC0-1.0",

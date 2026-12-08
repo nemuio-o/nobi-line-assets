@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "partner",
+      "friends"
+    ],
+    "dialect": "関西弁",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、同意・了解・OK・返答などのやり取りに使える親しみやすい日常表現（関西弁）のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +19,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "62890198",
       "intent": [
         "ok",
@@ -32,7 +44,8 @@
         "りょ",
         "了解",
         "敬礼"
-      ]
+      ],
+      "text_ja": "りょ"
     },
     {
       "description": {
@@ -60,6 +73,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "文房具",
         "羽ペン",
@@ -181,6 +197,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "四つ葉のしおりの横で気遣うキャラ"
       },
@@ -292,6 +311,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "文房具",
         "鉛筆",
@@ -343,6 +365,9 @@
       "id": "62890208",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ペットボトルを持って水分補給を促すキャラ"
@@ -402,6 +427,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "62890210",
       "intent": [
         "agree"
@@ -425,7 +451,8 @@
         "ですよね",
         "共感",
         "同意"
-      ]
+      ],
+      "text_ja": "ですよね！"
     },
     {
       "description": {
@@ -468,6 +495,9 @@
       "intent": [
         "celebrate",
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "定規を持って星3つと評価するキャラ"
@@ -549,6 +579,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "文房具",
         "三角定規",
@@ -582,6 +615,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "文房具",
         "カッターマット",
@@ -696,6 +732,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "本の横で頭を抱えて聞き返すキャラ"
       },
@@ -741,6 +780,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "文房具",
         "鉛筆",
@@ -760,6 +802,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "花に囲まれて両手を合わせ頼むキャラ"
       },
@@ -773,6 +818,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "お願い",
         "懇願",
@@ -830,6 +878,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "文房具",
         "ホッチキス",
@@ -849,6 +900,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ピンクの色鉛筆を持って労うキャラ"
       },
@@ -862,6 +916,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "文房具",
         "色鉛筆",
@@ -929,6 +987,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "文房具",
         "色鉛筆",
@@ -1023,6 +1084,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "文房具",
         "クレヨン",
@@ -1053,6 +1117,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "文房具",
         "三角定規",
@@ -1082,6 +1149,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "文房具",
         "画鋲",
@@ -1099,6 +1169,9 @@
         "surprise"
       ],
       "id": "62890232",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "穴あけパンチの横で倒れ込むキャラ"
       },
@@ -1141,6 +1214,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "文房具",
         "鉛筆",
@@ -1156,6 +1232,7 @@
         "calm",
         "disgust"
       ],
+      "has_text": true,
       "id": "62890234",
       "intent": [
         "no",
@@ -1180,7 +1257,8 @@
         "ダメです",
         "NG",
         "断る"
-      ]
+      ],
+      "text_ja": "NG"
     },
     {
       "description": {
@@ -1207,6 +1285,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "文房具",
         "鉛筆",
@@ -1240,6 +1322,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "文房具",
         "ホッチキス",
@@ -1259,6 +1345,9 @@
       "id": "62890237",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "花束を持って祝福するキャラ"

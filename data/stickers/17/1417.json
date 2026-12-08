@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、お礼・お祝い・別れ・おやすみなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -7,6 +18,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "26130",
       "intent": [
         "ok"
@@ -28,7 +40,8 @@
         "オレンジ",
         "手上げ",
         "OK"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -37,6 +50,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "26131",
       "intent": [
         "no"
@@ -58,7 +72,8 @@
         "灰色",
         "涙",
         "NG"
-      ]
+      ],
+      "text_ja": "NG"
     },
     {
       "description": {
@@ -99,6 +114,9 @@
         "excitement"
       ],
       "id": "26133",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "音符で楽しく踊る"
       },
@@ -129,6 +147,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "手を合わせて感謝"
       },
@@ -158,6 +179,9 @@
       "id": "26135",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ハート目でお願い"
@@ -270,6 +294,9 @@
         "love"
       ],
       "id": "26139",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートに囲まれて微笑む"
       },
@@ -353,6 +380,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "26142",
       "name": {
         "ja": "無言でたたずむ"
@@ -367,11 +395,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "灰色",
         "無表情",
         "三点リーダー"
-      ]
+      ],
+      "text_ja": "…"
     },
     {
       "description": {
@@ -469,6 +501,9 @@
       "id": "26146",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "クラッカーでお祝い"
@@ -594,6 +629,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "オレンジ",
         "鉛筆",
@@ -609,6 +647,9 @@
         "joy"
       ],
       "id": "26151",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ウインクとハート"
       },
@@ -694,6 +735,9 @@
         "excitement"
       ],
       "id": "26154",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "羽でふわりと飛ぶ"
       },
@@ -748,6 +792,9 @@
         "anger"
       ],
       "id": "26156",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "傘を持って険しい顔"
       },
@@ -775,6 +822,10 @@
         "calm"
       ],
       "id": "26157",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "木陰から覗く"
       },
@@ -829,7 +880,11 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "26159",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "布団でおやすみ"
       },
@@ -843,11 +898,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "灰色",
         "ピンクの布団",
         "睡眠"
-      ]
+      ],
+      "text_ja": "z"
     },
     {
       "description": {
@@ -873,6 +932,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "黄色",
         "お辞儀",
@@ -973,6 +1035,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "二人で音楽に合わせて踊る"
       },
@@ -1000,6 +1066,9 @@
         "joy"
       ],
       "id": "26165",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "お菓子を取り出して食べる"
       },
@@ -1027,6 +1096,9 @@
         "joy"
       ],
       "id": "26166",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "エプロンで料理する"
       },
@@ -1053,9 +1125,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "26167",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "手を振ってまたね"
@@ -1074,7 +1150,8 @@
         "黄色",
         "手を振る",
         "See You"
-      ]
+      ],
+      "text_ja": "See You"
     },
     {
       "description": {
@@ -1114,9 +1191,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "26169",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "みんなでありがとう"
@@ -1135,7 +1217,8 @@
         "三人",
         "Thanks",
         "ハート"
-      ]
+      ],
+      "text_ja": "Thanks"
     }
   ],
   "license": "CC0-1.0",

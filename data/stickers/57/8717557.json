@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "family",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、別れ・おやすみ・お祝い・慰め・気遣いなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -7,7 +18,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "221460606",
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "イクメンやってます パパウサギ"
       },
@@ -33,7 +50,8 @@
         "育児",
         "ウサギ",
         "息子"
-      ]
+      ],
+      "text_ja": "イクメンやってます"
     },
     {
       "description": {
@@ -42,7 +60,12 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "221460607",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "息子、只今ミルク中 パパウサギ"
       },
@@ -68,7 +91,8 @@
         "パパ",
         "育児",
         "ウサギ"
-      ]
+      ],
+      "text_ja": "グビグビ"
     },
     {
       "description": {
@@ -77,7 +101,12 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "221460608",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "息子のオムツ交換中 パパウサギ"
       },
@@ -103,7 +132,8 @@
         "パパ",
         "育児",
         "ウサギ"
-      ]
+      ],
+      "text_ja": "息子のオムツ交換中"
     },
     {
       "description": {
@@ -113,6 +143,10 @@
         "joy"
       ],
       "id": "221460609",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ごはん中です 子ウサギ"
       },
@@ -148,6 +182,11 @@
         "calm"
       ],
       "id": "221460610",
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "寝かしつけ中です パパウサギ"
       },
@@ -183,6 +222,10 @@
         "tired"
       ],
       "id": "221460611",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "息子よ…寝てくれ パパウサギ"
       },
@@ -218,6 +261,10 @@
         "calm"
       ],
       "id": "221460612",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "息子、只今ねんね中 パパウサギ"
       },
@@ -253,6 +300,10 @@
         "calm"
       ],
       "id": "221460613",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "やっと落ち着いた パパウサギ"
       },
@@ -288,6 +339,10 @@
         "joy"
       ],
       "id": "221460614",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "おふろ中 パパウサギ"
       },
@@ -326,6 +381,11 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "S・O・S たすけて〜！ パパウサギ"
       },
@@ -345,6 +405,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "SOS",
         "助けて",
@@ -361,6 +424,10 @@
         "tired"
       ],
       "id": "221460616",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "疲れた… 魂が抜けるパパウサギ"
       },
@@ -398,6 +465,10 @@
       "id": "221460617",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "ちょっと相談なんだけどいい？ 親子ウサギ"
@@ -437,6 +508,11 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "送ってきます！ 親子ウサギ"
       },
@@ -475,6 +551,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "お迎えいってきます！ パパウサギ"
       },
@@ -509,9 +589,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "221460620",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "お迎えよろしく！ パパウサギ"
@@ -538,7 +623,8 @@
         "パパ",
         "ウサギ",
         "家族"
-      ]
+      ],
+      "text_ja": "お迎えよろしく！"
     },
     {
       "description": {
@@ -550,6 +636,11 @@
       "id": "221460621",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
       ],
       "name": {
         "ja": "おつかれさま！ 親子ウサギ"
@@ -589,6 +680,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "おでかけしてきます 親子ウサギ"
       },
@@ -624,6 +719,10 @@
         "joy"
       ],
       "id": "221460623",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ごきげんです 子ウサギ"
       },
@@ -659,6 +758,9 @@
         "anger"
       ],
       "id": "221460624",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ごきげんナナメ 子ウサギ"
       },
@@ -697,6 +799,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "育児の大変さがわかりました パパウサギ"
       },
@@ -732,6 +838,11 @@
         "love"
       ],
       "id": "221460626",
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "息子と待ってるよ 親子ウサギ"
       },
@@ -770,6 +881,11 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "息子の為にがんばってね！ 親子ウサギ"
       },
@@ -805,6 +921,10 @@
         "excitement"
       ],
       "id": "221460628",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "息子の為にがんばる！ パパウサギ"
       },
@@ -843,6 +963,11 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "先に寝ます 親子ウサギ"
       },
@@ -878,6 +1003,10 @@
         "calm"
       ],
       "id": "221460630",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "じーっ… 浮き輪のパパウサギ"
       },
@@ -897,6 +1026,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "じーっ",
         "無言",
@@ -915,6 +1047,11 @@
       "id": "221460631",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
       ],
       "name": {
         "ja": "今から帰るよ〜 荷車パパウサギ"
@@ -950,7 +1087,13 @@
       "emotion": [
         "love"
       ],
+      "has_text": true,
       "id": "221460632",
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "令和ベイビー欲しいなぁ パパウサギ"
       },
@@ -976,7 +1119,8 @@
         "願望",
         "パパ",
         "ウサギ"
-      ]
+      ],
+      "text_ja": "令和"
     },
     {
       "description": {
@@ -988,6 +1132,10 @@
       "id": "221460633",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "今、手が離せないので… パパウサギ"
@@ -1024,6 +1172,9 @@
         "joy"
       ],
       "id": "221460634",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "うちの息子くん元気です ハイハイ子ウサギ"
       },
@@ -1059,6 +1210,9 @@
         "joy"
       ],
       "id": "221460635",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "日々成長してます by息子"
       },
@@ -1094,6 +1248,10 @@
         "love"
       ],
       "id": "221460636",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "うちの息子は世界一かわいい！ 親子ウサギ"
       },
@@ -1113,6 +1271,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "世界一かわいい",
         "親バカ",
@@ -1131,6 +1292,11 @@
       "id": "221460637",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "お大事に！ 四つ葉の親子ウサギ"
@@ -1170,6 +1336,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "1歳になりました 誕生日ケーキ"
       },
@@ -1207,6 +1377,10 @@
       "id": "221460639",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "2歳になりました 誕生日ケーキ"
@@ -1246,6 +1420,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "3歳になりました 誕生日ケーキ"
       },
@@ -1284,6 +1462,11 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "おめでとう！ クラッカーパパウサギ"
       },
@@ -1319,6 +1502,11 @@
         "excitement"
       ],
       "id": "221460642",
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "パァァァァ 草原の親子ウサギ"
       },
@@ -1338,6 +1526,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "キラキラ",
         "感動",
@@ -1353,9 +1544,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "221460643",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "了解 親子ウサギ"
@@ -1382,7 +1578,8 @@
         "返事",
         "パパ",
         "ウサギ"
-      ]
+      ],
+      "text_ja": "了解"
     },
     {
       "description": {
@@ -1391,9 +1588,14 @@
       "emotion": [
         "gratitude"
       ],
+      "has_text": true,
       "id": "221460644",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "ありがとう！ ぺこり親子ウサギ"
@@ -1414,13 +1616,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ありがとう",
         "感謝",
         "お辞儀",
         "パパ",
         "ウサギ"
-      ]
+      ],
+      "text_ja": "ペコペコ"
     },
     {
       "description": {
@@ -1432,6 +1638,10 @@
       "id": "221460645",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "またね 抱っこ紐の親子ウサギ"

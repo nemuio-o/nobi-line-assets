@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、あいさつ・質問・同意などのやり取りに使えるフォーマルな敬語表現のスタンプセット（全40種）。"
+    },
+    "tone": "formal"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +18,13 @@
         "joy",
         "surprise"
       ],
+      "has_text": true,
       "id": "253814206",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "すごいと話すサッカーボール"
@@ -25,12 +39,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "サッカー",
         "サッカーボール",
         "すごい",
         "吹き出し"
-      ]
+      ],
+      "text_ja": "すごい"
     },
     {
       "description": {
@@ -40,9 +58,13 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "253814207",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "え？と聞き返すサッカーボール"
@@ -57,12 +79,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "サッカー",
         "サッカーボール",
         "え",
         "疑問"
-      ]
+      ],
+      "text_ja": "え？"
     },
     {
       "description": {
@@ -71,6 +97,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "253814208",
       "intent": [
         "answer"
@@ -88,12 +115,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "サッカー",
         "サッカーボール",
         "ふーん",
         "相づち"
-      ]
+      ],
+      "text_ja": "ふーん"
     },
     {
       "description": {
@@ -102,9 +133,13 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "253814209",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "マジですかと驚くサッカーボール"
@@ -119,12 +154,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "サッカー",
         "サッカーボール",
         "マジですか",
         "驚き"
-      ]
+      ],
+      "text_ja": "マジですか"
     },
     {
       "description": {
@@ -134,6 +173,7 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "253814210",
       "name": {
         "ja": "つらいと訴えるサッカーボール"
@@ -148,12 +188,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "サッカー",
         "サッカーボール",
         "つらい",
         "弱音"
-      ]
+      ],
+      "text_ja": "つらい"
     },
     {
       "description": {
@@ -163,6 +207,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "253814211",
       "intent": [
         "agree"
@@ -180,12 +225,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "サッカー",
         "サッカーボール",
         "うんうん",
         "共感"
-      ]
+      ],
+      "text_ja": "うんうん"
     },
     {
       "description": {
@@ -194,6 +243,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "253814212",
       "intent": [
         "ok",
@@ -212,12 +262,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "サッカー",
         "サッカーボール",
         "了解です",
         "承諾"
-      ]
+      ],
+      "text_ja": "了解です"
     },
     {
       "description": {
@@ -226,6 +281,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "253814213",
       "intent": [
         "ok",
@@ -244,12 +300,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "サッカー",
         "サッカーボール",
         "了解",
         "承諾"
-      ]
+      ],
+      "text_ja": "了解"
     },
     {
       "description": {
@@ -259,6 +319,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "253814214",
       "intent": [
         "greeting"
@@ -276,12 +337,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "サッカー",
         "サッカーボール",
         "おはよう",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おはようございます"
     },
     {
       "description": {
@@ -291,6 +356,7 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "253814215",
       "intent": [
         "farewell",
@@ -309,12 +375,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "サッカー",
         "サッカーボール",
         "おやすみ",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おやすみなさい"
     },
     {
       "description": {
@@ -323,6 +393,7 @@
       "emotion": [
         "gratitude"
       ],
+      "has_text": true,
       "id": "253814216",
       "intent": [
         "thanks"
@@ -340,12 +411,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "サッカー",
         "サッカーボール",
         "ありがとう",
         "感謝"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -355,10 +431,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "253814217",
       "intent": [
         "greeting",
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "おつかれさまですと労うサッカーボール"
@@ -373,12 +453,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "サッカー",
         "サッカーボール",
         "お疲れ様",
         "労い"
-      ]
+      ],
+      "text_ja": "おつかれさまです"
     },
     {
       "description": {
@@ -388,6 +473,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "253814218",
       "intent": [
         "agree"
@@ -405,12 +491,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "サッカー",
         "サッカーボール",
         "賛成",
         "同意"
-      ]
+      ],
+      "text_ja": "賛成です"
     },
     {
       "description": {
@@ -420,6 +510,7 @@
         "calm",
         "anger"
       ],
+      "has_text": true,
       "id": "253814219",
       "intent": [
         "refuse",
@@ -438,12 +529,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "サッカー",
         "サッカーボール",
         "反対",
         "拒否"
-      ]
+      ],
+      "text_ja": "反対です"
     },
     {
       "description": {
@@ -453,6 +548,7 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "253814220",
       "intent": [
         "thanks"
@@ -470,12 +566,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "サッカー",
         "サッカーボール",
         "ありがとう",
         "感謝"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -484,10 +584,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "253814221",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "いいねと褒めるサッカーボール"
@@ -502,12 +606,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "サッカー",
         "サッカーボール",
         "いいね",
         "肯定"
-      ]
+      ],
+      "text_ja": "いいね"
     },
     {
       "description": {
@@ -517,6 +625,7 @@
         "joy",
         "surprise"
       ],
+      "has_text": true,
       "id": "253814222",
       "name": {
         "ja": "わーと歓声を上げるサッカーボール"
@@ -531,12 +640,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "サッカー",
         "サッカーボール",
         "わー",
         "喜び"
-      ]
+      ],
+      "text_ja": "わー"
     },
     {
       "description": {
@@ -546,6 +659,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "253814223",
       "name": {
         "ja": "たのしみと期待するサッカーボール"
@@ -560,12 +674,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "サッカー",
         "サッカーボール",
         "楽しみ",
         "期待"
-      ]
+      ],
+      "text_ja": "たのしみ"
     },
     {
       "description": {
@@ -574,6 +692,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "253814224",
       "intent": [
         "thanks"
@@ -591,12 +710,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "サッカー",
         "サッカーボール",
         "嬉しい",
         "喜び"
-      ]
+      ],
+      "text_ja": "うれしい"
     },
     {
       "description": {
@@ -606,9 +729,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "253814225",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "やったーと祝うサッカーボール"
@@ -623,12 +750,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "サッカー",
         "サッカーボール",
         "やったー",
         "喜び"
-      ]
+      ],
+      "text_ja": "やったー"
     },
     {
       "description": {
@@ -638,6 +769,7 @@
         "confusion",
         "surprise"
       ],
+      "has_text": true,
       "id": "253814226",
       "intent": [
         "question"
@@ -655,12 +787,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "サッカー",
         "サッカーボール",
         "What",
         "英語"
-      ]
+      ],
+      "text_ja": "What?"
     },
     {
       "description": {
@@ -669,6 +805,7 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "253814227",
       "intent": [
         "question"
@@ -686,12 +823,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "サッカー",
         "サッカーボール",
         "Why",
         "英語"
-      ]
+      ],
+      "text_ja": "Why?"
     },
     {
       "description": {
@@ -701,6 +842,7 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "253814228",
       "intent": [
         "question"
@@ -718,12 +860,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "サッカー",
         "サッカーボール",
         "Pardon",
         "英語"
-      ]
+      ],
+      "text_ja": "Pardon?"
     },
     {
       "description": {
@@ -732,6 +879,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "253814229",
       "intent": [
         "apology"
@@ -749,12 +897,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "サッカー",
         "サッカーボール",
         "Sorry",
         "謝罪"
-      ]
+      ],
+      "text_ja": "Sorry."
     },
     {
       "description": {
@@ -764,6 +916,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "253814230",
       "intent": [
         "request",
@@ -782,12 +935,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "サッカー",
         "サッカーボール",
         "よろしく",
         "挨拶"
-      ]
+      ],
+      "text_ja": "よろしくお願いします"
     },
     {
       "description": {
@@ -797,6 +954,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "253814231",
       "intent": [
         "agree"
@@ -814,12 +972,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "サッカー",
         "サッカーボール",
         "いいと思います",
         "賛成"
-      ]
+      ],
+      "text_ja": "いいと思います"
     },
     {
       "description": {
@@ -829,6 +992,7 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "253814232",
       "intent": [
         "greeting"
@@ -846,12 +1010,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "サッカー",
         "サッカーボール",
         "お世話になっております",
         "敬語"
-      ]
+      ],
+      "text_ja": "お世話になっております"
     },
     {
       "description": {
@@ -861,6 +1030,7 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "253814233",
       "intent": [
         "apology"
@@ -878,12 +1048,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "サッカー",
         "サッカーボール",
         "失礼いたしました",
         "謝罪"
-      ]
+      ],
+      "text_ja": "失礼いたしました"
     },
     {
       "description": {
@@ -893,6 +1068,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "253814234",
       "intent": [
         "greeting"
@@ -910,12 +1086,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "サッカー",
         "サッカーボール",
         "やあ",
         "挨拶"
-      ]
+      ],
+      "text_ja": "やあ"
     },
     {
       "description": {
@@ -924,9 +1104,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "253814235",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "連絡ですと切り出すサッカーボール"
@@ -941,12 +1125,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "サッカー",
         "サッカーボール",
         "連絡",
         "お知らせ"
-      ]
+      ],
+      "text_ja": "連絡です"
     },
     {
       "description": {
@@ -955,6 +1143,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "253814236",
       "intent": [
         "answer"
@@ -972,12 +1161,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "サッカー",
         "サッカーボール",
         "以上です",
         "報告"
-      ]
+      ],
+      "text_ja": "以上です"
     },
     {
       "description": {
@@ -986,9 +1179,13 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "253814237",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "マ？と短く驚くサッカーボール"
@@ -1003,12 +1200,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "サッカー",
         "サッカーボール",
         "マ",
         "驚き"
-      ]
+      ],
+      "text_ja": "マ？（マジ？）"
     },
     {
       "description": {
@@ -1017,10 +1218,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "253814238",
       "intent": [
         "greeting",
         "apology"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "夜分失礼いたしますと気遣うサッカーボール"
@@ -1035,12 +1240,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal"
+      ],
       "tags": [
         "サッカー",
         "サッカーボール",
         "夜分失礼",
         "敬語"
-      ]
+      ],
+      "text_ja": "夜分失礼いたします"
     },
     {
       "description": {
@@ -1049,9 +1259,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "253814239",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "遅くなってすみませんと謝るサッカーボール"
@@ -1066,12 +1280,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "サッカー",
         "サッカーボール",
         "遅くなってすみません",
         "謝罪"
-      ]
+      ],
+      "text_ja": "遅くなってすみません"
     },
     {
       "description": {
@@ -1080,6 +1298,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "253814240",
       "intent": [
         "answer"
@@ -1097,12 +1316,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "サッカー",
         "サッカーボール",
         "あとで返信",
         "連絡"
-      ]
+      ],
+      "text_ja": "あとで返信します"
     },
     {
       "description": {
@@ -1111,6 +1334,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "253814241",
       "intent": [
         "farewell",
@@ -1129,12 +1353,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "サッカー",
         "サッカーボール",
         "今から帰ります",
         "帰宅"
-      ]
+      ],
+      "text_ja": "今から帰ります"
     },
     {
       "description": {
@@ -1144,6 +1372,7 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "253814242",
       "name": {
         "ja": "好きですと告白するサッカーボール"
@@ -1158,12 +1387,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "サッカー",
         "サッカーボール",
         "好きです",
         "告白"
-      ]
+      ],
+      "text_ja": "好きです"
     },
     {
       "description": {
@@ -1173,9 +1406,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "253814243",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "おーいと呼びかけるサッカーボール"
@@ -1190,12 +1427,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "サッカー",
         "サッカーボール",
         "おーい",
         "呼びかけ"
-      ]
+      ],
+      "text_ja": "おーい"
     },
     {
       "description": {
@@ -1205,6 +1446,7 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "253814244",
       "intent": [
         "question"
@@ -1222,12 +1464,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "サッカー",
         "サッカーボール",
         "えっ",
         "驚き"
-      ]
+      ],
+      "text_ja": "えっっっ"
     },
     {
       "description": {
@@ -1236,6 +1482,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "253814245",
       "intent": [
         "farewell"
@@ -1253,12 +1500,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "サッカー",
         "サッカーボール",
         "じゃ",
         "さよなら"
-      ]
+      ],
+      "text_ja": "じゃ"
     }
   ],
   "license": "CC0-1.0",

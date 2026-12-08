@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、同意・謝罪・断りなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -62,6 +73,7 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "8401",
       "name": {
         "ja": "並んで眠る"
@@ -80,7 +92,8 @@
         "青いキャラクター",
         "橙色のキャラクター",
         "Zzz"
-      ]
+      ],
+      "text_ja": "Zzz"
     },
     {
       "description": {
@@ -91,6 +104,9 @@
         "calm"
       ],
       "id": "8402",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートに囲まれて眠る"
       },
@@ -104,6 +120,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "青いキャラクター",
         "ハート",
@@ -131,6 +150,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "翼",
         "白黒",
@@ -228,6 +250,9 @@
         "joy"
       ],
       "id": "8407",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートを出して並ぶ"
       },
@@ -241,6 +266,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "三つの顔",
         "ハート",
@@ -339,6 +367,9 @@
         "joy"
       ],
       "id": "8411",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートを浮かべる"
       },
@@ -352,6 +383,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "触手",
         "ハート",
@@ -393,6 +427,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "8413",
       "intent": [
         "apology"
@@ -414,7 +449,8 @@
         "涙",
         "謝罪",
         "SORRY"
-      ]
+      ],
+      "text_ja": "SORRY"
     },
     {
       "description": {
@@ -424,9 +460,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "8414",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "花に囲まれて感謝する"
@@ -445,7 +485,8 @@
         "THANKS",
         "花",
         "笑顔"
-      ]
+      ],
+      "text_ja": "THANKS"
     },
     {
       "description": {
@@ -540,6 +581,9 @@
         "excitement"
       ],
       "id": "8418",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ギターを弾いて歌う"
       },
@@ -651,6 +695,9 @@
         "excitement"
       ],
       "id": "8422",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "星に囲まれて喜ぶ"
       },
@@ -664,6 +711,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "青いキャラクター",
         "星",
@@ -720,6 +770,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "輪",
         "羽",
@@ -734,6 +787,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "8425",
       "intent": [
         "agree"
@@ -755,7 +809,8 @@
         "YES",
         "札",
         "灰色のキャラクター"
-      ]
+      ],
+      "text_ja": "Yes"
     },
     {
       "description": {
@@ -764,6 +819,7 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "8426",
       "intent": [
         "refuse"
@@ -785,7 +841,8 @@
         "NO",
         "札",
         "灰色のキャラクター"
-      ]
+      ],
+      "text_ja": "No"
     },
     {
       "description": {
@@ -852,6 +909,9 @@
         "surprise"
       ],
       "id": "8429",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "食べ物を前に迷う"
       },
@@ -908,6 +968,9 @@
         "joy"
       ],
       "id": "8431",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "翼のある姿で飛ぶ"
       },
@@ -936,6 +999,10 @@
         "anger"
       ],
       "id": "8432",
+      "motif": [
+        "text_only",
+        "object"
+      ],
       "name": {
         "ja": "力を見せつける"
       },
@@ -964,6 +1031,9 @@
         "excitement"
       ],
       "id": "8433",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "棍棒を構えて叫ぶ"
       },
@@ -992,6 +1062,10 @@
         "excitement"
       ],
       "id": "8434",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "口を開けて叫ぶ"
       },
@@ -1020,6 +1094,11 @@
         "excitement"
       ],
       "id": "8435",
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "緑の姿を掲げる"
       },
@@ -1048,6 +1127,10 @@
         "excitement"
       ],
       "id": "8436",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "王冠をつけて浮かぶ"
       },
@@ -1076,6 +1159,9 @@
         "excitement"
       ],
       "id": "8437",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "杖を持つ骸骨の姿"
       },
@@ -1104,6 +1190,9 @@
         "excitement"
       ],
       "id": "8438",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "紫の光をまとって構える"
       },

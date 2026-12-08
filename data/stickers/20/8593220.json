@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、返答・質問・謝罪などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,11 @@
       "id": "216810718",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "布団の上でニワトリが鳴く朝のタヌキ"
@@ -46,6 +62,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "メモ帳を開いて予定を尋ねるタヌキ"
       },
@@ -80,6 +99,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "キラキラと敬礼して了解するタヌキ"
       },
@@ -93,6 +115,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "タヌキ",
         "了解",
@@ -111,6 +136,9 @@
       "id": "216810721",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "胸元で手を組んで感謝するタヌキ"
@@ -143,6 +171,9 @@
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "片手を大きく振って挨拶するタヌキ"
@@ -177,6 +208,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "胸を叩いて頼もしく引き受けるタヌキ"
       },
@@ -204,9 +238,14 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "216810724",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "眉を下げて申し訳なさそうにするタヌキ"
@@ -221,12 +260,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "タヌキ",
         "ごめん",
         "謝罪",
         "反省"
-      ]
+      ],
+      "text_ja": "ごめん"
     },
     {
       "description": {
@@ -235,9 +278,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "216810725",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "後ろを向いて落ち込み反省するタヌキ"
@@ -257,7 +304,8 @@
         "反省してます",
         "後ろ姿",
         "謝罪"
-      ]
+      ],
+      "text_ja": "反省してます"
     },
     {
       "description": {
@@ -271,6 +319,9 @@
       "intent": [
         "apology",
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "おそるおそる振り返るタヌキ"
@@ -305,6 +356,10 @@
         "answer",
         "ok"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "桜の花びらの中で両手を挙げるタヌキ"
       },
@@ -318,6 +373,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "タヌキ",
         "はーい",
@@ -334,6 +392,9 @@
         "tired"
       ],
       "id": "216810728",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "座り込んで目を細める眠そうなタヌキ"
       },
@@ -365,6 +426,11 @@
       "id": "216810729",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "星空の下で布団に入って眠るタヌキ"
@@ -400,6 +466,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "地球儀を回して行き先を尋ねるタヌキ"
       },
@@ -434,6 +503,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "料理を思い浮かべて食事を尋ねるタヌキ"
       },
@@ -464,6 +537,9 @@
         "confusion"
       ],
       "id": "216810732",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "壁の陰からひょっこり覗くタヌキ"
       },
@@ -496,6 +572,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "テーブルの端から顔を出して尋ねるタヌキ"
       },
@@ -524,9 +603,13 @@
         "calm",
         "excitement"
       ],
+      "has_text": true,
       "id": "216810734",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "リュックに荷物を詰めるタヌキ"
@@ -547,7 +630,8 @@
         "リュック",
         "お出かけ",
         "支度"
-      ]
+      ],
+      "text_ja": "準備中"
     },
     {
       "description": {
@@ -561,6 +645,9 @@
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "リュックを背負って親指を立てるタヌキ"
@@ -590,9 +677,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "216810736",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "音符を浮かべて楽しそうに向かうタヌキ"
@@ -613,7 +705,8 @@
         "移動",
         "リュック",
         "音符"
-      ]
+      ],
+      "text_ja": "向かってます"
     },
     {
       "description": {
@@ -623,9 +716,13 @@
         "fear",
         "excitement"
       ],
+      "has_text": true,
       "id": "216810737",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "オオカミに追われて猛ダッシュするタヌキ"
@@ -646,7 +743,8 @@
         "ダッシュ",
         "オオカミ",
         "急ぐ"
-      ]
+      ],
+      "text_ja": "全力で向かってます"
     },
     {
       "description": {
@@ -660,6 +758,10 @@
       "intent": [
         "apology",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "木の上で足止めされるタヌキ"
@@ -694,6 +796,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "赤い旗の立つ丘を見つめるタヌキ"
       },
@@ -723,6 +828,9 @@
         "calm"
       ],
       "id": "216810740",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "アヒルのおもちゃとお風呂に浸かるタヌキ"
       },
@@ -753,6 +861,11 @@
         "love"
       ],
       "id": "216810741",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "ビールを美味しそうに飲むタヌキ"
       },
@@ -786,6 +899,11 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "頬杖をついて相槌を打つ晩酌タヌキ"
       },
@@ -817,6 +935,11 @@
       "id": "216810743",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "お猪口に日本酒を注ぎながら聞くタヌキ"
@@ -851,6 +974,11 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "お猪口を傾けてうなずくタヌキ"
       },
@@ -881,6 +1009,10 @@
         "calm"
       ],
       "id": "216810745",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "顔を真っ赤にして酔い潰れるタヌキ"
       },
@@ -914,6 +1046,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "スマホを持って笑顔で返信を待つタヌキ"
       },
@@ -944,6 +1080,10 @@
         "tired"
       ],
       "id": "216810747",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "スマホを見て無言で呆れるタヌキ"
       },
@@ -977,6 +1117,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "落とし穴に気づいて注意喚起するタヌキ"
       },
@@ -1009,6 +1152,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "落とし穴の中から助けを呼ぶタヌキ"
       },
@@ -1038,6 +1185,9 @@
         "anger"
       ],
       "id": "216810750",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "湯気を出して怒りを募らせるタヌキ"
       },
@@ -1066,6 +1216,9 @@
         "fear"
       ],
       "id": "216810751",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "頭におばけが乗って震えるタヌキ"
       },
@@ -1096,6 +1249,10 @@
         "joy"
       ],
       "id": "216810752",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "目を輝かせて胸を躍らせるタヌキ"
       },
@@ -1109,6 +1266,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "タヌキ",
         "ワクワク",
@@ -1125,6 +1285,9 @@
         "joy"
       ],
       "id": "216810753",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ピンクの背景で満面の笑みのタヌキ"
       },
@@ -1138,6 +1301,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "タヌキ",
         "ニコニコ",
@@ -1157,6 +1323,9 @@
       "id": "216810754",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "日の丸の扇子を振って応援するタヌキ"
@@ -1187,9 +1356,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "216810755",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "泡たっぷりの生ビールジョッキの労い"
@@ -1210,7 +1384,8 @@
         "乾杯",
         "労い",
         "お酒"
-      ]
+      ],
+      "text_ja": "おつかれさま"
     },
     {
       "description": {
@@ -1221,6 +1396,10 @@
         "excitement"
       ],
       "id": "216810756",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ブタの貯金箱を振るタヌキ"
       },
@@ -1234,6 +1413,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "タヌキ",
         "貯金箱",
@@ -1253,6 +1435,10 @@
       "id": "216810757",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "花束を抱えて感謝を伝えるタヌキ"

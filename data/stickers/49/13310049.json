@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、同意・返答・お祝いなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -13,6 +23,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "りょうかいです！と飛び跳ねるフクロウ"
       },
@@ -26,6 +39,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "フクロウ",
         "本",
@@ -46,6 +62,9 @@
         "comfort",
         "celebrate"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "おつかれさーんとビールを掲げるフクロウ"
       },
@@ -59,6 +78,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "フクロウ",
         "ビール",
@@ -74,6 +96,7 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "351494976",
       "intent": [
         "thanks"
@@ -91,12 +114,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "フクロウ",
         "ありがとう",
         "感謝",
         "丁寧"
-      ]
+      ],
+      "text_ja": "ありがとうございます！"
     },
     {
       "description": {
@@ -123,6 +151,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "フクロウ",
         "土下座",
@@ -141,6 +172,9 @@
       "id": "351494978",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ばいばいまたねと手を振るフクロウ"
@@ -174,6 +208,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "おはよう…と眠そうに挨拶するフクロウ"
       },
@@ -202,10 +239,14 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "351494980",
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "おやすみばいばい…と本を枕に眠るフクロウ"
@@ -225,7 +266,8 @@
         "おやすみ",
         "睡眠",
         "本"
-      ]
+      ],
+      "text_ja": "zzz…"
     },
     {
       "description": {
@@ -253,6 +295,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "フクロウ",
         "よろしく",
@@ -305,6 +350,9 @@
         "answer",
         "ok"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "はいはいはいはいと軽く手を振るフクロウ"
       },
@@ -337,6 +385,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ソレ本当ですかぁ…？と疑うフクロウ"
       },
@@ -366,6 +417,9 @@
         "surprise"
       ],
       "id": "351494985",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ヤッバ!!!!!と顔を覆うフクロウ"
       },
@@ -394,10 +448,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "351494986",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ギリOK！とマル札を上げるフクロウ"
@@ -417,7 +475,8 @@
         "ギリOK",
         "合格",
         "マル"
-      ]
+      ],
+      "text_ja": "○"
     },
     {
       "description": {
@@ -430,6 +489,9 @@
       "id": "351494987",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "拍手してキラキラ喜ぶフクロウ"
@@ -444,6 +506,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "フクロウ",
         "拍手",
@@ -461,6 +526,9 @@
       "id": "351494988",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "そんなに？と目を見開いて驚くフクロウ"
@@ -493,6 +561,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ですよね〜と笑顔で同意するフクロウ"
       },
@@ -522,6 +593,9 @@
         "excitement"
       ],
       "id": "351494990",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "パッとひらめいて歓喜するフクロウ"
       },
@@ -535,6 +609,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "フクロウ",
         "喜び",
@@ -551,6 +628,9 @@
         "joy"
       ],
       "id": "351494991",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートを浮かべて喜ぶフクロウ"
       },
@@ -564,6 +644,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "フクロウ",
         "ハート",
@@ -580,6 +664,9 @@
         "excitement"
       ],
       "id": "351494992",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "キラキラと片翼を上げて紹介するフクロウ"
       },
@@ -593,6 +680,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "フクロウ",
         "キラキラ",
@@ -608,9 +698,13 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "351494993",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "全然わかんないと小さく佇むフクロウ"
@@ -630,7 +724,8 @@
         "わからない",
         "疑問",
         "本"
-      ]
+      ],
+      "text_ja": "全然わかんない"
     },
     {
       "description": {
@@ -640,9 +735,13 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "351494994",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "残業中と虚ろに立つフクロウ"
@@ -662,7 +761,8 @@
         "残業",
         "仕事",
         "疲れ"
-      ]
+      ],
+      "text_ja": "残業中"
     },
     {
       "description": {
@@ -675,6 +775,9 @@
       "id": "351494995",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "へー。と無関心に聞くフクロウ"
@@ -708,6 +811,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "イイ…っすねと頬を染めるフクロウ"
       },
@@ -740,6 +846,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "天才ですね。と真顔で褒めるフクロウ"
       },
@@ -753,6 +862,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "フクロウ",
         "天才",
@@ -769,6 +881,9 @@
         "joy"
       ],
       "id": "351494998",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "頭上に電球が灯ってひらめくフクロウ"
       },
@@ -801,6 +916,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "おめでとう！とクラッカーを鳴らすフクロウ"
       },
@@ -814,6 +933,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "フクロウ",
         "おめでとう",
@@ -832,6 +954,9 @@
       "id": "351495000",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "わーい!!と両翼を広げて喜ぶフクロウ"
@@ -862,6 +987,9 @@
         "surprise"
       ],
       "id": "351495001",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "白目でショックを受けて震えるフクロウ"
       },
@@ -894,6 +1022,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "?!と本を飛ばして驚くフクロウ"
       },
@@ -922,6 +1053,10 @@
         "sadness"
       ],
       "id": "351495003",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "うぐ…。と涙の海で突っ伏すフクロウ"
       },
@@ -951,6 +1086,9 @@
         "confusion"
       ],
       "id": "351495004",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "…。と無言で小さく佇むフクロウ"
       },
@@ -964,6 +1102,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "フクロウ",
         "無言",
@@ -980,6 +1121,9 @@
         "disgust"
       ],
       "id": "351495005",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "怒りマークを出して睨むフクロウ"
       },
@@ -1009,6 +1153,9 @@
         "excitement"
       ],
       "id": "351495006",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ワッハッと本を飛ばして笑うフクロウ"
       },
@@ -1038,6 +1185,9 @@
         "calm"
       ],
       "id": "351495007",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ZZZZ…と鼻ちょうちんで居眠りするフクロウ"
       },
@@ -1067,6 +1217,9 @@
         "confusion"
       ],
       "id": "351495008",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ちらっと壁の陰から覗くフクロウ"
       },
@@ -1095,6 +1248,9 @@
         "fear"
       ],
       "id": "351495009",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "…ヒャと本を落として飛び上がるフクロウ"
       },
@@ -1140,6 +1296,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "フクロウ",
         "かしこまりました",
@@ -1192,6 +1351,9 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "いってらっしゃいと見送るフクロウ"
       },
@@ -1223,6 +1385,9 @@
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "行ってきます！と敬礼して出かけるフクロウ"

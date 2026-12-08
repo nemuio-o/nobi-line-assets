@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、同意・返答・了解・OKなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,10 +19,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "932208889",
       "intent": [
         "ok",
         "encourage"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "野球ユニフォームでバットを構えるラッコ「ばっちこーい」"
@@ -32,7 +47,8 @@
         "ばっちこい",
         "気合",
         "デカ文字"
-      ]
+      ],
+      "text_ja": "ばっちこーい"
     },
     {
       "description": {
@@ -41,7 +57,11 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "932208890",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "塁上でリードする野球ラッコ「リーリーリー」"
       },
@@ -61,7 +81,8 @@
         "リード",
         "掛け声",
         "デカ文字"
-      ]
+      ],
+      "text_ja": "リーリーリー"
     },
     {
       "description": {
@@ -104,6 +125,7 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "932208892",
       "intent": [
         "thanks"
@@ -127,7 +149,8 @@
         "感動",
         "合掌",
         "感謝"
-      ]
+      ],
+      "text_ja": "おおおお"
     },
     {
       "description": {
@@ -136,6 +159,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "932208893",
       "intent": [
         "greeting"
@@ -159,7 +183,8 @@
         "呼びかけ",
         "挨拶",
         "手振り"
-      ]
+      ],
+      "text_ja": "おーい"
     },
     {
       "description": {
@@ -169,6 +194,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "932208894",
       "intent": [
         "ok",
@@ -193,7 +219,8 @@
         "返事",
         "ジャンプ",
         "元気"
-      ]
+      ],
+      "text_ja": "はーい"
     },
     {
       "description": {
@@ -202,10 +229,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "932208895",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "落ち着いて聞くラッコ「聞きましょう 言ってみ」"
@@ -226,7 +257,8 @@
         "相談",
         "待機",
         "デカ文字"
-      ]
+      ],
+      "text_ja": "言ってみ"
     },
     {
       "description": {
@@ -268,6 +300,7 @@
         "calm",
         "excitement"
       ],
+      "has_text": true,
       "id": "932208897",
       "intent": [
         "ok",
@@ -292,7 +325,8 @@
         "了解",
         "納得",
         "うむ"
-      ]
+      ],
+      "text_ja": "うむ!!"
     },
     {
       "description": {
@@ -302,6 +336,7 @@
         "surprise",
         "fear"
       ],
+      "has_text": true,
       "id": "932208898",
       "name": {
         "ja": "黒い衝撃背景で気づくラッコ「はっ!!」"
@@ -316,13 +351,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ラッコ",
         "はっ",
         "気づき",
         "衝撃",
         "集中線"
-      ]
+      ],
+      "text_ja": "はっ!!"
     },
     {
       "description": {
@@ -331,6 +370,7 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "932208899",
       "name": {
         "ja": "顎が外れるほど驚くラッコ「な…」"
@@ -351,7 +391,8 @@
         "衝撃",
         "集中線",
         "リアクション"
-      ]
+      ],
+      "text_ja": "な…"
     },
     {
       "description": {
@@ -361,6 +402,7 @@
         "fear",
         "surprise"
       ],
+      "has_text": true,
       "id": "932208900",
       "name": {
         "ja": "両手を上げて叫ぶラッコ「キャーー」"
@@ -381,7 +423,8 @@
         "叫び",
         "パニック",
         "驚き"
-      ]
+      ],
+      "text_ja": "キャーー"
     },
     {
       "description": {
@@ -423,6 +466,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "932208902",
       "intent": [
         "question",
@@ -441,13 +485,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "ラッコ",
         "くわしく",
         "詳細",
         "興味津々",
         "2匹"
-      ]
+      ],
+      "text_ja": "くわしく"
     },
     {
       "description": {
@@ -461,6 +510,10 @@
       "intent": [
         "agree",
         "answer"
+      ],
+      "motif": [
+        "human",
+        "text_only"
       ],
       "name": {
         "ja": "人差し指を立てて閃くラッコ「なるほど」"
@@ -491,6 +544,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "932208904",
       "intent": [
         "agree"
@@ -514,7 +568,8 @@
         "そうそう",
         "共感",
         "相づち"
-      ]
+      ],
+      "text_ja": "そうそう"
     },
     {
       "description": {
@@ -525,6 +580,9 @@
         "joy"
       ],
       "id": "932208905",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "手でハートを作るピンクのラッコ「スキ♥」"
       },
@@ -538,6 +596,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ラッコ",
         "スキ",
@@ -554,7 +615,11 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "932208906",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ピンクのハートを背に照れるラッコ「えへへへ」"
       },
@@ -568,13 +633,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ラッコ",
         "えへへ",
         "照れ",
         "ハート",
         "笑顔"
-      ]
+      ],
+      "text_ja": "えへへへ"
     },
     {
       "description": {
@@ -584,10 +653,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "932208907",
       "intent": [
         "celebrate",
         "agree"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ハートに囲まれて褒めるピンクラッコ「すばらしい」"
@@ -602,13 +675,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ラッコ",
         "すばらしい",
         "称賛",
         "拍手",
         "ハート"
-      ]
+      ],
+      "text_ja": "すばらしい"
     },
     {
       "description": {
@@ -618,9 +695,13 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "932208908",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ピンクの光に包まれて頬に手を当てるラッコ「感謝」"
@@ -635,13 +716,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "ラッコ",
         "感謝",
         "お礼",
         "ピンク",
         "キラキラ"
-      ]
+      ],
+      "text_ja": "感謝"
     },
     {
       "description": {
@@ -654,6 +740,9 @@
       "id": "932208909",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "星を散らして指差すラッコ「それな」"
@@ -683,6 +772,7 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "932208910",
       "name": {
         "ja": "ギョッとして立ちすくむラッコ「えええっ」"
@@ -703,7 +793,8 @@
         "驚き",
         "びっくり",
         "リアクション"
-      ]
+      ],
+      "text_ja": "えええっ"
     },
     {
       "description": {
@@ -713,6 +804,7 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "932208911",
       "name": {
         "ja": "丸テーブルで考え込むラッコ「うーん」"
@@ -733,7 +825,8 @@
         "悩み",
         "考え中",
         "テーブル"
-      ]
+      ],
+      "text_ja": "うーん"
     },
     {
       "description": {
@@ -761,6 +854,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ラッコ",
         "ちがいます",
@@ -781,6 +877,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "おでこに手を当てて苦笑いするラッコ「あちゃ〜」"
       },
@@ -794,6 +893,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ラッコ",
         "あちゃー",
@@ -842,6 +944,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "932208915",
       "intent": [
         "answer",
@@ -860,13 +963,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ラッコ",
         "訂正します",
         "修正",
         "連絡",
         "真顔"
-      ]
+      ],
+      "text_ja": "訂正します"
     },
     {
       "description": {
@@ -906,10 +1013,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "932208917",
       "intent": [
         "ok",
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "桜の花びらと案内するラッコ「どうぞどうぞ」"
@@ -924,13 +1035,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ラッコ",
         "どうぞどうぞ",
         "譲る",
         "案内",
         "花"
-      ]
+      ],
+      "text_ja": "どうぞどうぞ"
     },
     {
       "description": {
@@ -940,6 +1055,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "932208918",
       "intent": [
         "celebrate"
@@ -963,7 +1079,8 @@
         "ジャンプ",
         "喜び",
         "元気"
-      ]
+      ],
+      "text_ja": "わーい"
     },
     {
       "description": {
@@ -973,9 +1090,13 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "932208919",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "侍姿でお礼するラッコ「かたじけない」"
@@ -996,7 +1117,8 @@
         "侍",
         "和風",
         "感謝"
-      ]
+      ],
+      "text_ja": "かたじけない"
     },
     {
       "description": {
@@ -1043,6 +1165,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "両手で指を差して返すラッコ「おまえもなー」"
       },
@@ -1056,6 +1181,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "ラッコ",
         "おまえもなー",
@@ -1073,6 +1202,9 @@
         "surprise"
       ],
       "id": "932208922",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "座布団の上で冷や汗を拭くラッコ「やばい」"
       },
@@ -1102,6 +1234,7 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "932208923",
       "intent": [
         "refuse"
@@ -1125,7 +1258,8 @@
         "しんどい",
         "ぐったり",
         "疲労"
-      ]
+      ],
+      "text_ja": "むり しんどい"
     },
     {
       "description": {
@@ -1153,6 +1287,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ラッコ",
         "おことわり",
@@ -1169,6 +1306,7 @@
         "surprise",
         "tired"
       ],
+      "has_text": true,
       "id": "932208925",
       "name": {
         "ja": "派手にひっくり返るラッコ「ズコー」"
@@ -1183,13 +1321,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "pop"
+      ],
       "tags": [
         "ラッコ",
         "ズコー",
         "ずっこけ",
         "ツッコミ",
         "コミカル"
-      ]
+      ],
+      "text_ja": "ズコー"
     },
     {
       "description": {
@@ -1199,7 +1342,11 @@
         "anger",
         "tired"
       ],
+      "has_text": true,
       "id": "932208926",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ため息をついて膨れるピンクラッコ「んもー」"
       },
@@ -1213,13 +1360,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ラッコ",
         "んもー",
         "ぷんぷん",
         "呆れ",
         "ピンク"
-      ]
+      ],
+      "text_ja": "んもー"
     },
     {
       "description": {
@@ -1229,6 +1380,7 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "932208927",
       "name": {
         "ja": "暗い縦影の中でがっくりするラッコ「どよーん」"
@@ -1249,7 +1401,8 @@
         "落ち込み",
         "ショック",
         "がっくり"
-      ]
+      ],
+      "text_ja": "どよーん"
     },
     {
       "description": {
@@ -1259,6 +1412,9 @@
         "sadness"
       ],
       "id": "932208928",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "涙の池を作って泣く子ラッコ「ぴー」"
       },
@@ -1272,6 +1428,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ラッコ",
         "泣く",

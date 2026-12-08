@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、別れ・おやすみ・謝罪・あいさつなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +19,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "23930",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "ハートに囲まれて感謝"
@@ -29,7 +45,8 @@
         "ありがとう",
         "ハート",
         "笑顔"
-      ]
+      ],
+      "text_ja": "Thank you"
     },
     {
       "description": {
@@ -39,9 +56,13 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "23931",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "汗をかいて謝る"
@@ -60,7 +81,8 @@
         "ごめん",
         "汗",
         "困り顔"
-      ]
+      ],
+      "text_ja": "Sorry…"
     },
     {
       "description": {
@@ -69,9 +91,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "23932",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "二人でごあいさつ"
@@ -90,7 +116,8 @@
         "HELLO",
         "二人",
         "あいさつ"
-      ]
+      ],
+      "text_ja": "HELLO!"
     },
     {
       "description": {
@@ -100,9 +127,14 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "23933",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "おやすみなさい"
@@ -121,7 +153,8 @@
         "おやすみ",
         "ベッド",
         "夜"
-      ]
+      ],
+      "text_ja": "GOOD NIGHT"
     },
     {
       "description": {
@@ -132,6 +165,10 @@
         "excitement"
       ],
       "id": "23934",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "きらきら決めポーズ"
       },
@@ -158,9 +195,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "23935",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "OKポーズ"
@@ -179,7 +220,8 @@
         "OK",
         "文字",
         "ポーズ"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -189,9 +231,13 @@
         "sadness",
         "confusion"
       ],
+      "has_text": true,
       "id": "23936",
       "intent": [
         "no"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "だめのポーズ"
@@ -210,7 +256,8 @@
         "NO",
         "文字",
         "しょんぼり"
-      ]
+      ],
+      "text_ja": "NO"
     },
     {
       "description": {
@@ -221,6 +268,9 @@
         "excitement"
       ],
       "id": "23937",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "舌を出して笑う"
       },
@@ -249,6 +299,10 @@
         "gratitude"
       ],
       "id": "23938",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "ごちそうを楽しむ"
       },
@@ -277,6 +331,10 @@
         "joy"
       ],
       "id": "23939",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ハートを抱えて喜ぶ"
       },
@@ -290,6 +348,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハート",
         "喜び",
@@ -305,6 +366,9 @@
         "joy"
       ],
       "id": "23940",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "大声で呼びかける"
       },
@@ -332,6 +396,9 @@
         "calm"
       ],
       "id": "23941",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "静かにたたずむ"
       },
@@ -345,6 +412,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "白黒",
         "正面",
@@ -360,6 +430,9 @@
         "excitement"
       ],
       "id": "23942",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "帽子でおでかけ"
       },
@@ -388,6 +461,10 @@
         "excitement"
       ],
       "id": "23943",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "音楽に合わせて踊る"
       },
@@ -416,6 +493,10 @@
         "excitement"
       ],
       "id": "23944",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "雲の上を飛ぶ"
       },
@@ -443,7 +524,11 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "23945",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "食卓でひと休み"
       },
@@ -461,7 +546,8 @@
         "食卓",
         "休憩",
         "居眠り"
-      ]
+      ],
+      "text_ja": "zzz"
     },
     {
       "description": {
@@ -472,6 +558,9 @@
         "excitement"
       ],
       "id": "23946",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "腕を振って歩く"
       },
@@ -500,6 +589,10 @@
         "gratitude"
       ],
       "id": "23947",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "二人で食べ比べ"
       },
@@ -527,6 +620,9 @@
         "calm"
       ],
       "id": "23948",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ひとこと話す"
       },
@@ -555,6 +651,10 @@
         "surprise"
       ],
       "id": "23949",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "車で急いで向かう"
       },
@@ -581,6 +681,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "23950",
       "intent": [
         "farewell"
@@ -602,7 +703,8 @@
         "ハチ",
         "BYE BEE",
         "手を振る"
-      ]
+      ],
+      "text_ja": "BYE BEE"
     },
     {
       "description": {
@@ -612,6 +714,9 @@
         "surprise"
       ],
       "id": "23951",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "驚いて振り返る"
       },
@@ -640,6 +745,10 @@
         "joy"
       ],
       "id": "23952",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "花束を贈る"
       },
@@ -668,6 +777,9 @@
         "joy"
       ],
       "id": "23953",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "温泉でほっこり"
       },
@@ -681,6 +793,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "温泉",
         "三人",
@@ -696,6 +811,9 @@
         "calm"
       ],
       "id": "23954",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "三人で並ぶ"
       },
@@ -709,6 +827,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "三人",
         "並ぶ",
@@ -723,9 +844,13 @@
         "confusion",
         "surprise"
       ],
+      "has_text": true,
       "id": "23955",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "どういうこと？"
@@ -744,7 +869,8 @@
         "疑問",
         "吹き出し",
         "困り顔"
-      ]
+      ],
+      "text_ja": "!?"
     },
     {
       "description": {
@@ -755,6 +881,10 @@
         "excitement"
       ],
       "id": "23956",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "二人で音楽を楽しむ"
       },
@@ -783,6 +913,10 @@
         "excitement"
       ],
       "id": "23957",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "自転車で疾走"
       },
@@ -811,6 +945,9 @@
         "excitement"
       ],
       "id": "23958",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "運動で汗を流す"
       },
@@ -839,6 +976,9 @@
         "calm"
       ],
       "id": "23959",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "充電してひと休み"
       },
@@ -867,6 +1007,10 @@
         "calm"
       ],
       "id": "23960",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "テレビを見てくつろぐ"
       },
@@ -898,6 +1042,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "手を合わせてお願い"
       },
@@ -926,6 +1073,9 @@
         "calm"
       ],
       "id": "23962",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "正装で案内する"
       },
@@ -954,6 +1104,9 @@
         "calm"
       ],
       "id": "23963",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "和装でにっこり"
       },
@@ -982,6 +1135,9 @@
         "surprise"
       ],
       "id": "23964",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "大きな衣装で登場"
       },
@@ -1010,6 +1166,9 @@
         "excitement"
       ],
       "id": "23965",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "軽やかにポーズ"
       },
@@ -1038,6 +1197,11 @@
         "excitement"
       ],
       "id": "23966",
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "花飾りで踊る"
       },
@@ -1066,6 +1230,9 @@
         "excitement"
       ],
       "id": "23967",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "乗り物で出発"
       },
@@ -1094,6 +1261,10 @@
         "surprise"
       ],
       "id": "23968",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "雪だるまに変身"
       },
@@ -1122,6 +1293,9 @@
         "excitement"
       ],
       "id": "23969",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "カニの着ぐるみで笑う"
       },

@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "family"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・慰め・気遣い・返答などのやり取りに使えるフォーマルな敬語表現のスタンプセット（全40種）。"
+    },
+    "tone": "formal"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +21,10 @@
       "id": "319088206",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ニワトリ姿でおはようございます"
@@ -24,6 +39,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白クマ",
         "ニワトリ",
@@ -45,6 +63,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "おにぎりを持ってこんにちは"
       },
@@ -58,6 +80,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白クマ",
         "猫",
@@ -77,6 +102,9 @@
       "id": "319088208",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "懐中電灯でこんばんは"
@@ -113,6 +141,10 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "羊と眠っておやすみなさい"
       },
@@ -126,6 +158,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "白クマ",
         "羊",
@@ -148,6 +183,10 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "緑茶を差し出しおつかれさまです"
       },
@@ -161,6 +200,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白クマ",
         "お茶",
@@ -183,6 +225,9 @@
         "comfort",
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "肩もみされておつかれさまでした"
       },
@@ -196,6 +241,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白クマ",
         "猫",
@@ -217,6 +265,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハートを抱えてありがとうございます"
       },
@@ -230,6 +282,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "白クマ",
         "ハート",
@@ -250,6 +306,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "猫と並んでありがとうございました"
       },
@@ -263,6 +322,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白クマ",
         "猫",
@@ -286,6 +348,9 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "手を挙げてはいっ"
       },
@@ -299,6 +364,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白クマ",
         "挙手",
@@ -316,10 +384,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "319088215",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "敬礼ポーズで了解です"
@@ -334,13 +407,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白クマ",
         "敬礼",
         "了解",
         "承諾",
         "敬語"
-      ]
+      ],
+      "text_ja": "了解です。"
     },
     {
       "description": {
@@ -353,6 +430,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "蝶ネクタイでかしこまりました"
@@ -367,6 +447,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白クマ",
         "蝶ネクタイ",
@@ -389,6 +472,9 @@
         "comfort",
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "両手で丸を作りだいじょうぶです"
       },
@@ -402,6 +488,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白クマ",
         "丸",
@@ -422,6 +511,10 @@
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "パンダに乗って行ってきます"
@@ -457,6 +550,9 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "窓から見送りいってらっしゃい"
       },
@@ -491,6 +587,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ドアを開けてただいま帰りました"
       },
@@ -504,6 +604,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白クマ",
         "ドア",
@@ -525,6 +628,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "メイド姿でおかえりなさい"
       },
@@ -538,6 +644,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白クマ",
         "メイド",
@@ -554,10 +663,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "319088222",
       "intent": [
         "request",
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "お辞儀してよろしくおねがいします"
@@ -572,6 +685,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白クマ",
         "お辞儀",
@@ -579,7 +695,8 @@
         "挨拶",
         "依頼",
         "敬語"
-      ]
+      ],
+      "text_ja": "よろしくおねがいします"
     },
     {
       "description": {
@@ -595,6 +712,9 @@
         "thanks",
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "頭を下げてペこり"
       },
@@ -608,6 +728,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白クマ",
         "お辞儀",
@@ -629,6 +752,9 @@
         "apology",
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "後ろ姿で土下座このとおりです"
       },
@@ -642,6 +768,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白クマ",
         "土下座",
@@ -663,6 +792,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "サムズアップでお安いごようです"
       },
@@ -676,6 +808,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白クマ",
         "親指",
@@ -697,6 +832,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "手を合わせてたすかります"
       },
@@ -710,6 +848,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白クマ",
         "合掌",
@@ -731,6 +872,9 @@
         "celebrate",
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "扇子で褒めるさすがです"
       },
@@ -744,6 +888,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白クマ",
         "猫",
@@ -766,6 +913,9 @@
         "thanks",
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "頭に猫を乗せてこちらこそです"
       },
@@ -779,6 +929,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白クマ",
         "猫",
@@ -801,6 +954,9 @@
         "farewell",
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "赤い電話でまた連絡します"
       },
@@ -814,6 +970,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro"
+      ],
       "tags": [
         "白クマ",
         "電話",
@@ -829,10 +989,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "319088230",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "キラキラと親指立てていいと思います"
@@ -847,13 +1012,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "白クマ",
         "いいね",
         "賛成",
         "親指",
         "敬語"
-      ]
+      ],
+      "text_ja": "いいと思います！"
     },
     {
       "description": {
@@ -866,6 +1036,10 @@
       "id": "319088231",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "花に囲まれてうれしいです"
@@ -880,6 +1054,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "白クマ",
         "花",
@@ -899,6 +1077,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "書類を差し出しご確認おねがいします"
       },
@@ -912,6 +1093,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白クマ",
         "書類",
@@ -934,6 +1118,9 @@
         "ok",
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "赤いハンコ風の確認しました"
       },
@@ -947,6 +1134,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白クマ",
         "ハンコ",
@@ -968,6 +1158,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "メガホンでがんばってください"
       },
@@ -981,6 +1174,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白クマ",
         "メガホン",
@@ -997,9 +1193,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "319088235",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "旗と太鼓で応援してます"
@@ -1014,6 +1214,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白クマ",
         "猫",
@@ -1021,7 +1224,8 @@
         "太鼓",
         "応援",
         "敬語"
-      ]
+      ],
+      "text_ja": "応援してます"
     },
     {
       "description": {
@@ -1034,6 +1238,9 @@
       "id": "319088236",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "拳を握ってがんばります"
@@ -1048,6 +1255,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白クマ",
         "ガッツポーズ",
@@ -1068,6 +1278,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "紙吹雪と胴上げでおめでとうございます"
       },
@@ -1081,6 +1295,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白クマ",
         "猫",
@@ -1103,6 +1320,10 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "キラキラ笑顔で楽しみにしています"
       },
@@ -1116,6 +1337,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "白クマ",
         "楽しみ",
@@ -1136,6 +1361,9 @@
         "comfort",
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "亀に乗ってのんびりいきましょう"
       },
@@ -1149,6 +1377,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白クマ",
         "亀",
@@ -1165,10 +1396,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "319088240",
       "intent": [
         "farewell",
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "安全のお守りでお気をつけて"
@@ -1183,6 +1418,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白クマ",
         "お守り",
@@ -1190,7 +1428,8 @@
         "お気をつけて",
         "気遣い",
         "敬語"
-      ]
+      ],
+      "text_ja": "安全"
     },
     {
       "description": {
@@ -1203,6 +1442,10 @@
       "id": "319088241",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "四つ葉のクローバーでごムリなさらず"
@@ -1217,6 +1460,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白クマ",
         "クローバー",
@@ -1239,6 +1485,9 @@
         "question",
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "心配そうに大丈夫ですか"
       },
@@ -1252,6 +1501,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白クマ",
         "猫",
@@ -1272,6 +1524,9 @@
       "id": "319088243",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "包帯ぐるぐるでダイジョウブデス"
@@ -1305,6 +1560,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "飛び上がって驚く！？！？！？"
       },
@@ -1337,6 +1595,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ナース姿でお大事になさってください"
       },
@@ -1350,6 +1611,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "白クマ",
         "猫",

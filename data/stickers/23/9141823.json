@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、応援・同意・別れ・おやすみなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,9 @@
       "id": "234728278",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "仮面でガッツポーズのハムスター少女"
@@ -25,6 +39,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "アメコミ",
         "ハムスター",
@@ -45,6 +62,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ITTE KIMA~SU!!と手を振るヒーロー"
       },
@@ -58,6 +78,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "アメコミ",
         "ハムスター",
@@ -73,9 +96,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "234728280",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ITTE RASSYA~I!!と見送る少女"
@@ -90,13 +117,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "アメコミ",
         "ハムスター",
         "いってらっしゃい",
         "見送り",
         "手を振る"
-      ]
+      ],
+      "text_ja": "ITTE RASSYA~I!!"
     },
     {
       "description": {
@@ -108,6 +139,9 @@
       "id": "234728281",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "NAN DATTE!?と驚くハムスター"
@@ -122,6 +156,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "アメコミ",
         "ハムスター",
@@ -138,7 +175,11 @@
         "surprise",
         "sadness"
       ],
+      "has_text": true,
       "id": "234728282",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "OH!と頭を抱えるハムスター少女"
       },
@@ -152,13 +193,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "アメコミ",
         "ハムスター",
         "ショック",
         "頭を抱える",
         "矢印"
-      ]
+      ],
+      "text_ja": "OH!"
     },
     {
       "description": {
@@ -171,6 +216,9 @@
       "id": "234728283",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "OTSU KARE!と缶を差し出すハムスター"
@@ -185,6 +233,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "アメコミ",
         "ハムスター",
@@ -202,6 +254,10 @@
         "tired"
       ],
       "id": "234728284",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "OUCHと倒れて目を回すハムスター"
       },
@@ -215,6 +271,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "アメコミ",
         "ハムスター",
@@ -235,6 +294,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "YAHHŌ!と飛び出すヒーロー"
       },
@@ -248,6 +311,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "アメコミ",
         "ハムスター",
@@ -263,11 +329,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "234728286",
       "intent": [
         "agree",
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "YESと明るく答えるハムスター少女"
@@ -282,13 +352,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "アメコミ",
         "ハムスター",
         "YES",
         "笑顔",
         "了解"
-      ]
+      ],
+      "text_ja": "YES"
     },
     {
       "description": {
@@ -297,9 +371,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "234728287",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "GOMENと潤んだ目で謝る少女"
@@ -314,13 +392,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "アメコミ",
         "ハムスター",
         "ごめん",
         "謝罪",
         "うるうる"
-      ]
+      ],
+      "text_ja": "GOMEN"
     },
     {
       "description": {
@@ -329,10 +411,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "234728288",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "IINE!と親指を立てる少女"
@@ -347,13 +433,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "アメコミ",
         "ハムスター",
         "いいね",
         "サムズアップ",
         "チア"
-      ]
+      ],
+      "text_ja": "IINE!"
     },
     {
       "description": {
@@ -363,6 +453,10 @@
         "excitement"
       ],
       "id": "234728289",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ZOOOM!!!と空を飛ぶヒーロー"
       },
@@ -376,6 +470,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "アメコミ",
         "ハムスター",
@@ -392,9 +489,14 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "234728290",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ARIGATOUと投げキッスする少女"
@@ -409,13 +511,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "アメコミ",
         "ハムスター",
         "ありがとう",
         "キス",
         "ハート"
-      ]
+      ],
+      "text_ja": "CHU"
     },
     {
       "description": {
@@ -425,9 +531,14 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "234728291",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "大きなハートでARIGATOUの2匹"
@@ -442,13 +553,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "アメコミ",
         "ハムスター",
         "ハート",
         "ありがとう",
         "感謝"
-      ]
+      ],
+      "text_ja": "ARIGATOU"
     },
     {
       "description": {
@@ -461,6 +577,9 @@
       "id": "234728292",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "GANBATTE!と応援するチア少女"
@@ -475,6 +594,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "アメコミ",
         "ハムスター",
@@ -491,9 +613,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "234728293",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "YEAH!とバンザイする2匹"
@@ -508,13 +634,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "アメコミ",
         "ハムスター",
         "バンザイ",
         "喜び",
         "イェーイ"
-      ]
+      ],
+      "text_ja": "YEAH!"
     },
     {
       "description": {
@@ -524,10 +654,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "234728294",
       "intent": [
         "greeting",
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "PEKORIとお辞儀する2匹"
@@ -542,13 +676,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "アメコミ",
         "ハムスター",
         "お辞儀",
         "ぺこり",
         "礼儀"
-      ]
+      ],
+      "text_ja": "PEKORI"
     },
     {
       "description": {
@@ -561,6 +700,11 @@
       "id": "234728295",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "OYASUMI NASAI…と眠るハムスター"
@@ -575,6 +719,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "アメコミ",
         "ハムスター",
@@ -591,6 +738,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "234728296",
       "intent": [
         "ok",
@@ -609,12 +757,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "アメコミ",
         "フクロウ",
         "了解",
         "敬礼"
-      ]
+      ],
+      "text_ja": "RYOUKAI!"
     },
     {
       "description": {
@@ -625,6 +777,10 @@
         "anger"
       ],
       "id": "234728297",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "POW!!とパンチを放つヒーロー"
       },
@@ -638,6 +794,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "アメコミ",
         "ハムスター",
@@ -654,6 +813,7 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "234728298",
       "intent": [
         "question"
@@ -671,12 +831,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "アメコミ",
         "フクロウ",
         "驚き",
         "疑問"
-      ]
+      ],
+      "text_ja": "!?"
     },
     {
       "description": {
@@ -686,10 +850,14 @@
         "anger",
         "calm"
       ],
+      "has_text": true,
       "id": "234728299",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "NO!と制止するヒーロー"
@@ -704,13 +872,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "アメコミ",
         "ハムスター",
         "ヒーロー",
         "NO",
         "拒否"
-      ]
+      ],
+      "text_ja": "NO!"
     },
     {
       "description": {
@@ -723,6 +895,9 @@
       "id": "234728300",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "SORE NA!!と指差すハムスター"
@@ -737,6 +912,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "アメコミ",
         "ハムスター",
@@ -753,6 +931,9 @@
         "surprise"
       ],
       "id": "234728301",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "!と驚くハムスター少女"
       },
@@ -766,6 +947,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "アメコミ",
         "ハムスター",
@@ -782,6 +966,10 @@
         "tired"
       ],
       "id": "234728302",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "雲の上でくつろぐ2匹"
       },
@@ -795,6 +983,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "アメコミ",
         "ハムスター",
@@ -810,7 +1002,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "234728303",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "yum-yumとバーベキューする2匹"
       },
@@ -824,13 +1020,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "アメコミ",
         "ハムスター",
         "食事",
         "バーベキュー",
         "美味しい"
-      ]
+      ],
+      "text_ja": "yum-yum"
     },
     {
       "description": {
@@ -857,6 +1057,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "アメコミ",
         "悪役",
@@ -877,6 +1080,9 @@
         "greeting",
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "GENKI!?と声をかけるハムスター"
       },
@@ -890,6 +1096,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "アメコミ",
         "ハムスター",
@@ -907,6 +1116,10 @@
         "excitement"
       ],
       "id": "234728306",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "楽しく歌う3匹"
       },
@@ -920,6 +1133,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "アメコミ",
         "ハムスター",
@@ -937,6 +1153,9 @@
         "joy"
       ],
       "id": "234728307",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートを飛ばして喜ぶフクロウ"
       },
@@ -950,6 +1169,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "アメコミ",
         "フクロウ",
@@ -966,7 +1189,11 @@
         "fear",
         "surprise"
       ],
+      "has_text": true,
       "id": "234728308",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "GIKUと焦るハムスター少女"
       },
@@ -980,13 +1207,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "アメコミ",
         "ハムスター",
         "ギクッ",
         "焦り",
         "汗"
-      ]
+      ],
+      "text_ja": "GIKU"
     },
     {
       "description": {
@@ -995,9 +1226,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "234728309",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "MATA NE!!と手を振る仮面少女"
@@ -1012,13 +1247,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "アメコミ",
         "ハムスター",
         "またね",
         "別れ",
         "仮面"
-      ]
+      ],
+      "text_ja": "MATA NE!!"
     },
     {
       "description": {
@@ -1028,6 +1267,9 @@
         "sadness"
       ],
       "id": "234728310",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "GAAAAN!!と落ち込むヒーロー"
       },
@@ -1041,6 +1283,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal",
+        "pop"
+      ],
       "tags": [
         "アメコミ",
         "ハムスター",
@@ -1057,6 +1303,9 @@
         "sadness"
       ],
       "id": "234728311",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "一粒の涙を流すハムスター"
       },
@@ -1070,6 +1319,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "アメコミ",
         "ハムスター",
@@ -1090,6 +1342,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "GENKI 300%チャージ完了ヒーロー"
       },
@@ -1103,6 +1358,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "アメコミ",
         "ハムスター",
@@ -1122,6 +1380,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "TASUKETE!と縛られたハムスター"
       },
@@ -1135,6 +1396,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "アメコミ",
         "ハムスター",
@@ -1155,6 +1419,9 @@
         "answer",
         "ok"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "IMA SUGU!と駆けつける少女"
       },
@@ -1168,6 +1435,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "アメコミ",
         "ハムスター",
@@ -1185,6 +1455,9 @@
         "calm"
       ],
       "id": "234728315",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "BAAAAN!!と堂々登場するヒーロー"
       },
@@ -1198,6 +1471,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "アメコミ",
         "ハムスター",
@@ -1214,9 +1491,14 @@
         "excitement",
         "anger"
       ],
+      "has_text": true,
       "id": "234728316",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "MAKE NAIZO!と対決するヒーロー"
@@ -1231,13 +1513,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "アメコミ",
         "ハムスター",
         "ヒーロー",
         "対決",
         "負けない"
-      ]
+      ],
+      "text_ja": "MAKE NAIZO!"
     },
     {
       "description": {
@@ -1247,6 +1533,9 @@
         "anger"
       ],
       "id": "234728317",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "炎を背に激怒する仮面少女"
       },
@@ -1260,6 +1549,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "アメコミ",
         "ハムスター",

@@ -1,4 +1,16 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "partner",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、お願い・質問・返答などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +20,7 @@
         "surprise",
         "fear"
       ],
+      "has_text": true,
       "id": "223534894",
       "name": {
         "ja": "黒背景の白文字で休刊日にヘリがたくさん飛んでる"
@@ -28,7 +41,8 @@
         "カメラマン",
         "休刊日",
         "ニュース"
-      ]
+      ],
+      "text_ja": "休刊日にヘリがたくさん飛んでる"
     },
     {
       "description": {
@@ -38,6 +52,7 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "223534895",
       "intent": [
         "answer",
@@ -62,7 +77,8 @@
         "返答",
         "報道",
         "仕事"
-      ]
+      ],
+      "text_ja": "ないですね.."
     },
     {
       "description": {
@@ -72,6 +88,7 @@
         "fear",
         "surprise"
       ],
+      "has_text": true,
       "id": "223534896",
       "name": {
         "ja": "黒背景の白文字でちゃ、着信が10件....."
@@ -92,7 +109,8 @@
         "焦り",
         "緊急",
         "仕事"
-      ]
+      ],
+      "text_ja": "ちゃ、着信が10件....."
     },
     {
       "description": {
@@ -102,6 +120,7 @@
         "anger",
         "confusion"
       ],
+      "has_text": true,
       "id": "223534897",
       "intent": [
         "question"
@@ -125,7 +144,8 @@
         "質問",
         "詰め寄り",
         "仕事"
-      ]
+      ],
+      "text_ja": "どうしてないの?"
     },
     {
       "description": {
@@ -136,6 +156,9 @@
         "calm"
       ],
       "id": "223534898",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "黒背景の白文字で噴水、からの陽炎、からのプール、からのミスト、からの"
       },
@@ -149,6 +172,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "文字スタンプ",
         "写真",
@@ -165,6 +191,7 @@
         "fear",
         "sadness"
       ],
+      "has_text": true,
       "id": "223534899",
       "name": {
         "ja": "黒背景の白文字でヨソみんな撮れてる…"
@@ -185,7 +212,8 @@
         "報道",
         "他社",
         "焦り"
-      ]
+      ],
+      "text_ja": "ヨソみんな撮れてる…"
     },
     {
       "description": {
@@ -195,6 +223,7 @@
         "calm",
         "anger"
       ],
+      "has_text": true,
       "id": "223534900",
       "intent": [
         "request"
@@ -218,7 +247,8 @@
         "呼び出し",
         "緊急",
         "仕事"
-      ]
+      ],
+      "text_ja": "今から出て来て"
     },
     {
       "description": {
@@ -228,6 +258,7 @@
         "calm",
         "anger"
       ],
+      "has_text": true,
       "id": "223534901",
       "intent": [
         "request"
@@ -251,7 +282,8 @@
         "指示",
         "仕事",
         "報道"
-      ]
+      ],
+      "text_ja": "今から探して"
     },
     {
       "description": {
@@ -260,6 +292,7 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "223534902",
       "name": {
         "ja": "黒背景の白文字で毎年同じ写真撮るな"
@@ -274,13 +307,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "文字スタンプ",
         "写真",
         "カメラマン",
         "ダメ出し",
         "報道"
-      ]
+      ],
+      "text_ja": "毎年同じ写真撮るな"
     },
     {
       "description": {
@@ -290,6 +327,7 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "223534903",
       "intent": [
         "question",
@@ -308,13 +346,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "文字スタンプ",
         "写真",
         "カメラマン",
         "質問",
         "定番"
-      ]
+      ],
+      "text_ja": "いつもの写真ないの?"
     },
     {
       "description": {
@@ -324,6 +366,7 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "223534904",
       "intent": [
         "answer"
@@ -341,13 +384,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "文字スタンプ",
         "返答",
         "曖昧",
         "写真",
         "仕事"
-      ]
+      ],
+      "text_ja": "ない、わけでなく。ある、といえばある。"
     },
     {
       "description": {
@@ -356,6 +403,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "223534905",
       "intent": [
         "request"
@@ -373,13 +421,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "文字スタンプ",
         "写真",
         "カメラマン",
         "依頼",
         "雰囲気"
-      ]
+      ],
+      "text_ja": "雰囲気のある写真"
     },
     {
       "description": {
@@ -388,6 +440,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "223534906",
       "name": {
         "ja": "黒背景の白文字でとりあえず他社見合いで"
@@ -408,7 +461,8 @@
         "他社見合い",
         "仕事",
         "連絡"
-      ]
+      ],
+      "text_ja": "とりあえず他社見合いで"
     },
     {
       "description": {
@@ -418,6 +472,7 @@
         "confusion",
         "tired"
       ],
+      "has_text": true,
       "id": "223534907",
       "intent": [
         "question",
@@ -442,7 +497,8 @@
         "質問",
         "催促",
         "仕事"
-      ]
+      ],
+      "text_ja": "なにかないの"
     },
     {
       "description": {
@@ -452,6 +508,7 @@
         "fear",
         "tired"
       ],
+      "has_text": true,
       "id": "223534908",
       "intent": [
         "request"
@@ -475,7 +532,8 @@
         "お願い",
         "無茶振り",
         "仕事"
-      ]
+      ],
+      "text_ja": "なんとかして"
     },
     {
       "description": {
@@ -485,6 +543,7 @@
         "calm",
         "disgust"
       ],
+      "has_text": true,
       "id": "223534909",
       "name": {
         "ja": "黒背景の白文字で傾いてる"
@@ -499,13 +558,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "文字スタンプ",
         "傾いてる",
         "写真",
         "カメラ",
         "指摘"
-      ]
+      ],
+      "text_ja": "傾いてる"
     },
     {
       "description": {
@@ -529,6 +592,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "文字スタンプ",
         "トリミング",
@@ -545,7 +611,11 @@
         "fear",
         "sadness"
       ],
+      "has_text": true,
       "id": "223534911",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "黒背景の白文字でストロボ、電池切れ"
       },
@@ -565,7 +635,8 @@
         "電池切れ",
         "カメラ",
         "トラブル"
-      ]
+      ],
+      "text_ja": "ストロボ、電池切れ"
     },
     {
       "description": {
@@ -575,7 +646,11 @@
         "calm",
         "surprise"
       ],
+      "has_text": true,
       "id": "223534912",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "黒背景の白文字で思ったよりゆるい"
       },
@@ -595,7 +670,8 @@
         "感想",
         "報告",
         "仕事"
-      ]
+      ],
+      "text_ja": "思ったよりゆるい"
     },
     {
       "description": {
@@ -605,6 +681,7 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "223534913",
       "intent": [
         "answer"
@@ -622,13 +699,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "文字スタンプ",
         "カメラマン",
         "写真",
         "スポーツ",
         "報告"
-      ]
+      ],
+      "text_ja": "背中の喜びならあります"
     },
     {
       "description": {
@@ -638,7 +719,11 @@
         "surprise",
         "tired"
       ],
+      "has_text": true,
       "id": "223534914",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "黒背景の白文字で本塁打の音で起床"
       },
@@ -658,7 +743,8 @@
         "野球",
         "カメラマン",
         "寝落ち"
-      ]
+      ],
+      "text_ja": "本塁打の音で起床"
     },
     {
       "description": {
@@ -668,6 +754,7 @@
         "calm",
         "fear"
       ],
+      "has_text": true,
       "id": "223534915",
       "name": {
         "ja": "黒背景の白文字でそっと、アンシャープを強めに"
@@ -682,13 +769,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "文字スタンプ",
         "アンシャープ",
         "写真",
         "現像",
         "カメラ"
-      ]
+      ],
+      "text_ja": "そっと、アンシャープを強めに"
     },
     {
       "description": {
@@ -698,6 +789,7 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "223534916",
       "intent": [
         "answer"
@@ -721,7 +813,8 @@
         "取材",
         "驚き",
         "報告"
-      ]
+      ],
+      "text_ja": "え?ウチだけです"
     },
     {
       "description": {
@@ -731,6 +824,7 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "223534917",
       "intent": [
         "answer"
@@ -754,7 +848,8 @@
         "張り込み",
         "取材",
         "報告"
-      ]
+      ],
+      "text_ja": "裏から出たみたいです"
     },
     {
       "description": {
@@ -763,6 +858,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "223534918",
       "name": {
         "ja": "黒背景の白文字でヨソ、引き揚げました。"
@@ -783,7 +879,8 @@
         "撤収",
         "取材",
         "連絡"
-      ]
+      ],
+      "text_ja": "ヨソ、引き揚げました。"
     },
     {
       "description": {
@@ -793,6 +890,7 @@
         "anger",
         "surprise"
       ],
+      "has_text": true,
       "id": "223534919",
       "name": {
         "ja": "黒背景の白文字でヨソにこんなん載ってるけど"
@@ -813,7 +911,8 @@
         "新聞",
         "他社",
         "確認"
-      ]
+      ],
+      "text_ja": "ヨソにこんなん載ってるけど"
     },
     {
       "description": {
@@ -822,6 +921,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "223534920",
       "intent": [
         "request"
@@ -839,13 +939,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "文字スタンプ",
         "朝刊",
         "新聞",
         "報道",
         "依頼"
-      ]
+      ],
+      "text_ja": "今日の朝刊、何か出して"
     },
     {
       "description": {
@@ -855,6 +959,7 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "223534921",
       "intent": [
         "request"
@@ -878,7 +983,8 @@
         "出張",
         "帰社",
         "仕事"
-      ]
+      ],
+      "text_ja": "明日始発で帰ってきて"
     },
     {
       "description": {
@@ -888,6 +994,7 @@
         "calm",
         "fear"
       ],
+      "has_text": true,
       "id": "223534922",
       "intent": [
         "question"
@@ -911,7 +1018,8 @@
         "終電",
         "帰宅",
         "確認"
-      ]
+      ],
+      "text_ja": "最終で帰れるよね?"
     },
     {
       "description": {
@@ -920,6 +1028,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "223534923",
       "intent": [
         "question",
@@ -938,13 +1047,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "文字スタンプ",
         "写真",
         "カメラマン",
         "カット",
         "要求"
-      ]
+      ],
+      "text_ja": "もっと顔見えてるのない?"
     },
     {
       "description": {
@@ -954,6 +1067,7 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "223534924",
       "intent": [
         "request"
@@ -977,7 +1091,8 @@
         "新聞",
         "締切",
         "待機"
-      ]
+      ],
+      "text_ja": "とりあえず早版までいて"
     },
     {
       "description": {
@@ -987,6 +1102,7 @@
         "excitement",
         "fear"
       ],
+      "has_text": true,
       "id": "223534925",
       "intent": [
         "request"
@@ -1010,7 +1126,8 @@
         "新聞",
         "プレッシャー",
         "報道"
-      ]
+      ],
+      "text_ja": "一面あけて待ってるから"
     },
     {
       "description": {
@@ -1020,6 +1137,7 @@
         "anger",
         "calm"
       ],
+      "has_text": true,
       "id": "223534926",
       "intent": [
         "question"
@@ -1043,7 +1161,8 @@
         "新聞",
         "報道",
         "確認"
-      ]
+      ],
+      "text_ja": "交換紙みたか"
     },
     {
       "description": {
@@ -1053,6 +1172,7 @@
         "anger",
         "calm"
       ],
+      "has_text": true,
       "id": "223534927",
       "intent": [
         "question",
@@ -1071,13 +1191,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "文字スタンプ",
         "写真まだ",
         "催促",
         "写真",
         "カメラマン"
-      ]
+      ],
+      "text_ja": "写真まだ?"
     },
     {
       "description": {
@@ -1086,9 +1210,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "223534928",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "黒背景の白文字でノートリで送って"
@@ -1103,13 +1231,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "文字スタンプ",
         "ノートリ",
         "写真",
         "カメラ",
         "依頼"
-      ]
+      ],
+      "text_ja": "ノートリで送って"
     },
     {
       "description": {
@@ -1119,6 +1251,7 @@
         "surprise",
         "calm"
       ],
+      "has_text": true,
       "id": "223534929",
       "intent": [
         "question"
@@ -1142,7 +1275,8 @@
         "残業",
         "仕事",
         "確認"
-      ]
+      ],
+      "text_ja": "あれ、まだいたの?"
     },
     {
       "description": {
@@ -1151,9 +1285,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "223534930",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "黒背景の白文字で噴水、見てきて"
@@ -1174,7 +1312,8 @@
         "取材",
         "カメラマン",
         "依頼"
-      ]
+      ],
+      "text_ja": "噴水、見てきて"
     },
     {
       "description": {
@@ -1183,6 +1322,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "223534931",
       "intent": [
         "request"
@@ -1206,7 +1346,8 @@
         "確認",
         "取材",
         "依頼"
-      ]
+      ],
+      "text_ja": "様子、見てきて"
     },
     {
       "description": {
@@ -1215,6 +1356,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "223534932",
       "intent": [
         "request"
@@ -1232,13 +1374,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "文字スタンプ",
         "コマ",
         "連写",
         "写真",
         "カメラマン"
-      ]
+      ],
+      "text_ja": "この次のコマ送って"
     },
     {
       "description": {
@@ -1248,6 +1394,7 @@
         "confusion",
         "surprise"
       ],
+      "has_text": true,
       "id": "223534933",
       "name": {
         "ja": "黒背景の白文字でレンズ解像度を巡るカメラマンの「は?」"
@@ -1268,7 +1415,8 @@
         "レンズ",
         "解像度",
         "カメラマン"
-      ]
+      ],
+      "text_ja": "70-200より100-400の方が解像度が高い"
     }
   ],
   "license": "CC0-1.0",

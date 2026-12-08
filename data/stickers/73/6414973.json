@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、質問・応援・慰め・気遣いなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -168,6 +179,10 @@
         "anger"
       ],
       "id": "145679971",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "成長したいという言葉だけの奴"
       },
@@ -197,6 +212,10 @@
         "anger"
       ],
       "id": "145679972",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "変わりたいという言葉だけの奴"
       },
@@ -242,6 +261,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "夢",
         "将来",
@@ -260,6 +282,9 @@
       "id": "145679974",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "お金稼いでそれで?"
@@ -323,6 +348,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "1ヶ月後のビジョンは?"
       },
@@ -336,6 +364,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ビジョン",
         "目標",
@@ -417,6 +448,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "人生のビジョンは?"
       },
@@ -449,6 +483,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "死ぬまでにやりたいことは?"
       },
@@ -480,6 +517,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "今、幸せですか?"
       },
@@ -493,6 +533,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "幸せ",
         "問いかけ",
@@ -511,6 +554,9 @@
       "id": "145679982",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "君にとって幸せって?"
@@ -544,6 +590,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "誰を幸せにしたいの?"
       },
@@ -576,6 +626,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "今日は何回人を笑顔にした?"
       },
@@ -606,6 +659,9 @@
       "id": "145679985",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "どういう人でありたいの?"
@@ -639,6 +695,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "もう一度同じ人生を歩みたい?"
       },
@@ -670,6 +729,9 @@
       "id": "145679987",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "君がいなくなったら何が残る?"
@@ -730,7 +792,11 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "145679989",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "人生は重い"
       },
@@ -749,7 +815,8 @@
         "重い",
         "ニヒリズム",
         "文字"
-      ]
+      ],
+      "text_ja": "人生は重い"
     },
     {
       "description": {
@@ -759,7 +826,11 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "145679990",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "人生に意味はない"
       },
@@ -778,7 +849,8 @@
         "意味はない",
         "ニヒリズム",
         "文字"
-      ]
+      ],
+      "text_ja": "人生に意味はない"
     },
     {
       "description": {
@@ -791,6 +863,9 @@
       "id": "145679991",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "一度全てを諦めろ"
@@ -836,6 +911,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "謙虚",
         "気づき",
@@ -854,6 +932,10 @@
       "id": "145679993",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "一度諦めてからがスタートだ"
@@ -887,6 +969,10 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "自分の人生を生きる覚悟を決めろ"
       },
@@ -919,6 +1005,10 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "人生は1つの芸術作品だ"
       },
@@ -932,6 +1022,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "芸術",
         "人生",
@@ -950,6 +1043,10 @@
       "id": "145679996",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "自分の唯一性を実感せよ"
@@ -984,6 +1081,10 @@
         "comfort",
         "encourage"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "ひたすらに自分を愛せよ"
       },
@@ -997,6 +1098,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "自己愛",
         "本",
@@ -1015,6 +1119,9 @@
       "id": "145679998",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "やりたいことに身を捧げよ"
@@ -1047,6 +1154,9 @@
       "id": "145679999",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "理想とする生き方を「今」実現せよ"
@@ -1221,6 +1331,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "今この瞬間",
         "羅針盤",
@@ -1237,6 +1350,10 @@
         "calm"
       ],
       "id": "145680005",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "人生は想い"
       },

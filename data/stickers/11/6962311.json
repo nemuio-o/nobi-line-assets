@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "食べ物・グルメモチーフを中心に、同意・了解・OK・お礼などのやり取りに使えるフォーマルな敬語表現のスタンプセット（全40種）。"
+    },
+    "tone": "formal"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +18,13 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "164180126",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "カフェラテ「ありがとうございます」"
@@ -25,13 +39,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "カフェラテ",
         "ラテアート",
         "ありがとうございます",
         "感謝",
         "敬語"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -41,10 +59,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "164180127",
       "intent": [
         "apology",
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "カフェラテ「お手数おかけします」"
@@ -59,13 +81,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "カフェラテ",
         "ラテアート",
         "お手数おかけします",
         "お詫び",
         "敬語"
-      ]
+      ],
+      "text_ja": "お手数おかけします"
     },
     {
       "description": {
@@ -75,10 +101,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "164180128",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "カフェラテ「よろしくお願いします」"
@@ -93,13 +123,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "カフェラテ",
         "ラテアート",
         "よろしくお願いします",
         "挨拶",
         "敬語"
-      ]
+      ],
+      "text_ja": "よろしくお願いします"
     },
     {
       "description": {
@@ -109,9 +144,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "164180129",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "カフェラテ「おはようございます」"
@@ -126,13 +165,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "カフェラテ",
         "おはようございます",
         "朝",
         "挨拶",
         "敬語"
-      ]
+      ],
+      "text_ja": "おはようございます"
     },
     {
       "description": {
@@ -142,9 +186,13 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "164180130",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "カフェラテ「ごちそう様でした」"
@@ -159,13 +207,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "カフェラテ",
         "ごちそう様でした",
         "食事",
         "感謝",
         "敬語"
-      ]
+      ],
+      "text_ja": "ごちそう様でした"
     },
     {
       "description": {
@@ -174,9 +227,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "164180131",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "カフェラテ「お先に失礼します」"
@@ -191,13 +248,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "カフェラテ",
         "お先に失礼します",
         "退勤",
         "挨拶",
         "敬語"
-      ]
+      ],
+      "text_ja": "お先に失礼します"
     },
     {
       "description": {
@@ -207,10 +269,15 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "164180132",
       "intent": [
         "comfort",
         "thanks"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "カフェラテ「お疲れさまでした」"
@@ -225,12 +292,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "カフェラテ",
         "お疲れさまでした",
         "労い",
         "敬語"
-      ]
+      ],
+      "text_ja": "お疲れさまでした"
     },
     {
       "description": {
@@ -240,10 +312,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "164180133",
       "intent": [
         "greeting",
         "comfort"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "カフェラテ「お疲れさまです」"
@@ -258,13 +334,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "カフェラテ",
         "お疲れさまです",
         "挨拶",
         "労い",
         "敬語"
-      ]
+      ],
+      "text_ja": "お疲れさまです"
     },
     {
       "description": {
@@ -277,6 +358,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "カフェラテ「承知しました」"
@@ -291,6 +375,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "カフェラテ",
         "承知しました",
@@ -306,9 +394,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "164180135",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "カフェラテ「後ほどご連絡します」"
@@ -323,12 +415,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "カフェラテ",
         "後ほどご連絡します",
         "連絡",
         "敬語"
-      ]
+      ],
+      "text_ja": "後ほどご連絡します"
     },
     {
       "description": {
@@ -338,7 +435,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "164180136",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "カフェラテ「楽しみです」"
       },
@@ -352,13 +453,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "カフェラテ",
         "楽しみです",
         "期待",
         "ワクワク",
         "敬語"
-      ]
+      ],
+      "text_ja": "楽しみです"
     },
     {
       "description": {
@@ -367,7 +473,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "164180137",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "カフェラテ「嬉しいです」"
       },
@@ -381,12 +492,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "カフェラテ",
         "嬉しいです",
         "喜び",
         "敬語"
-      ]
+      ],
+      "text_ja": "嬉しいです"
     },
     {
       "description": {
@@ -396,9 +512,13 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "164180138",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "カフェラテ「お大事にして下さい」"
@@ -413,13 +533,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "カフェラテ",
         "お大事にして下さい",
         "気遣い",
         "お見舞い",
         "敬語"
-      ]
+      ],
+      "text_ja": "お大事にして下さい"
     },
     {
       "description": {
@@ -434,6 +559,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "カフェラテ「OKです」"
       },
@@ -447,6 +575,11 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal",
+        "realistic"
+      ],
       "tags": [
         "カフェラテ",
         "OKです",
@@ -462,10 +595,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "164180140",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "カフェラテ「大丈夫です」"
@@ -480,13 +617,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "カフェラテ",
         "大丈夫です",
         "返事",
         "安心",
         "敬語"
-      ]
+      ],
+      "text_ja": "大丈夫です"
     },
     {
       "description": {
@@ -495,10 +637,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "164180141",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "カフェラテ「かしこまりました」"
@@ -513,13 +660,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "カフェラテ",
         "かしこまりました",
         "了解",
         "敬語",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "かしこまりました"
     },
     {
       "description": {
@@ -528,10 +680,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "164180142",
       "intent": [
         "request",
         "answer"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "カフェラテ「少々お待ちください」"
@@ -546,13 +703,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "カフェラテ",
         "少々お待ちください",
         "待機",
         "お願い",
         "敬語"
-      ]
+      ],
+      "text_ja": "少々お待ちください"
     },
     {
       "description": {
@@ -562,7 +724,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "164180143",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "カフェラテ「わーい」"
       },
@@ -576,12 +742,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "カフェラテ",
         "わーい",
         "喜び",
         "嬉しい"
-      ]
+      ],
+      "text_ja": "わーい"
     },
     {
       "description": {
@@ -591,9 +761,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "164180144",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "カフェラテ「バンザーイ」"
@@ -608,12 +782,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "カフェラテ",
         "バンザーイ",
         "喜び",
         "お祝い"
-      ]
+      ],
+      "text_ja": "バンザーイ"
     },
     {
       "description": {
@@ -623,9 +801,13 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "164180145",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "カフェラテ「ありがとうございました」"
@@ -640,13 +822,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "カフェラテ",
         "ありがとうございました",
         "感謝",
         "お礼",
         "敬語"
-      ]
+      ],
+      "text_ja": "ありがとうございました"
     },
     {
       "description": {
@@ -656,9 +843,13 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "164180146",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "カフェラテ「いつもお世話になります」"
@@ -673,13 +864,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "カフェラテ",
         "いつもお世話になります",
         "挨拶",
         "ビジネス",
         "敬語"
-      ]
+      ],
+      "text_ja": "いつもお世話になります"
     },
     {
       "description": {
@@ -688,9 +884,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "164180147",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "カフェラテ「おやすみなさい」"
@@ -705,13 +905,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "カフェラテ",
         "おやすみなさい",
         "就寝",
         "挨拶",
         "敬語"
-      ]
+      ],
+      "text_ja": "おやすみなさい"
     },
     {
       "description": {
@@ -720,10 +925,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "164180148",
       "intent": [
         "apology",
         "greeting"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "カフェラテ「お待たせしました」"
@@ -738,12 +947,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "カフェラテ",
         "お待たせしました",
         "連絡",
         "敬語"
-      ]
+      ],
+      "text_ja": "お待たせしました"
     },
     {
       "description": {
@@ -758,6 +972,10 @@
         "apology",
         "farewell"
       ],
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "カフェラテ「失礼いたしました」"
       },
@@ -771,6 +989,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "カフェラテ",
         "失礼いたしました",
@@ -786,9 +1008,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "164180150",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "カフェラテ「おめでとうございます」"
@@ -803,12 +1030,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "カフェラテ",
         "おめでとうございます",
         "お祝い",
         "敬語"
-      ]
+      ],
+      "text_ja": "おめでとうございます"
     },
     {
       "description": {
@@ -817,10 +1049,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "164180151",
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "カフェラテ「はい」"
@@ -835,12 +1071,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal",
+        "realistic"
+      ],
       "tags": [
         "カフェラテ",
         "はい",
         "返事",
         "敬語"
-      ]
+      ],
+      "text_ja": "はい"
     },
     {
       "description": {
@@ -849,7 +1091,11 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "164180152",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "カフェラテ「びっくりです」"
       },
@@ -863,12 +1109,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "カフェラテ",
         "びっくりです",
         "驚き",
         "丁寧語"
-      ]
+      ],
+      "text_ja": "びっくりです"
     },
     {
       "description": {
@@ -877,10 +1128,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "164180153",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "カフェラテ「了解しました」"
@@ -895,12 +1150,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "カフェラテ",
         "了解しました",
         "承諾",
         "敬語"
-      ]
+      ],
+      "text_ja": "了解しました"
     },
     {
       "description": {
@@ -910,7 +1170,11 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "164180154",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "カフェラテ「(^ ^)」"
       },
@@ -924,12 +1188,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "カフェラテ",
         "笑顔",
         "顔文字",
         "ほっこり"
-      ]
+      ],
+      "text_ja": "(^ ^)"
     },
     {
       "description": {
@@ -939,7 +1208,11 @@
         "surprise",
         "excitement"
       ],
+      "has_text": true,
       "id": "164180155",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "カフェラテ「!!」"
       },
@@ -953,12 +1226,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "カフェラテ",
         "びっくり",
         "感嘆",
         "リアクション"
-      ]
+      ],
+      "text_ja": "!!"
     },
     {
       "description": {
@@ -971,6 +1248,9 @@
       "intent": [
         "question",
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "カフェラテ「いかがでしょうか」"
@@ -985,6 +1265,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "カフェラテ",
         "いかがでしょうか",
@@ -1000,9 +1284,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "164180157",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "カフェラテ「ご連絡お待ちしております」"
@@ -1017,12 +1305,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "カフェラテ",
         "ご連絡お待ちしております",
         "連絡",
         "敬語"
-      ]
+      ],
+      "text_ja": "ご連絡お待ちしております"
     },
     {
       "description": {
@@ -1032,9 +1325,13 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "164180158",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "カフェラテ「感謝です」"
@@ -1049,12 +1346,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "minimal",
+        "realistic"
+      ],
       "tags": [
         "カフェラテ",
         "感謝です",
         "お礼",
         "丁寧語"
-      ]
+      ],
+      "text_ja": "感謝です"
     },
     {
       "description": {
@@ -1067,6 +1370,9 @@
       "id": "164180159",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "カフェラテ「いつもありがとうございます」"
@@ -1081,6 +1387,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "カフェラテ",
         "いつもありがとうございます",
@@ -1096,9 +1406,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "164180160",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "カフェラテ「素敵です」"
@@ -1113,13 +1428,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "カフェラテ",
         "素敵です",
         "称賛",
         "褒める",
         "丁寧語"
-      ]
+      ],
+      "text_ja": "素敵です"
     },
     {
       "description": {
@@ -1129,9 +1449,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "164180161",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "カフェラテ「いいですね」"
@@ -1146,13 +1470,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "カフェラテ",
         "いいですね",
         "賛成",
         "同意",
         "丁寧語"
-      ]
+      ],
+      "text_ja": "いいですね"
     },
     {
       "description": {
@@ -1162,7 +1491,12 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "164180162",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "カフェラテ「にこにこ」"
       },
@@ -1176,12 +1510,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "カフェラテ",
         "にこにこ",
         "笑顔",
         "ほっこり"
-      ]
+      ],
+      "text_ja": "にこにこ"
     },
     {
       "description": {
@@ -1193,6 +1532,9 @@
       "id": "164180163",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "カフェラテ「只今、移動中です」"
@@ -1207,6 +1549,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "カフェラテ",
         "移動中です",
@@ -1223,7 +1569,11 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "164180164",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "カフェラテ「幸せです」"
       },
@@ -1237,13 +1587,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "カフェラテ",
         "幸せです",
         "幸福",
         "喜び",
         "丁寧語"
-      ]
+      ],
+      "text_ja": "幸せです"
     },
     {
       "description": {
@@ -1253,7 +1608,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "164180165",
+      "motif": [
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "カフェラテ「♡」"
       },
@@ -1267,12 +1627,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "カフェラテ",
         "ハート",
         "好き",
         "ラテアート"
-      ]
+      ],
+      "text_ja": "♡"
     }
   ],
   "license": "CC0-1.0",

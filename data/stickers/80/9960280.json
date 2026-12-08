@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、慰め・気遣い・応援・同意などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +21,9 @@
       "id": "261020398",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "おはよーと元気に挨拶する三毛猫"
@@ -45,6 +58,10 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "お茶を差し出し労う三毛猫"
       },
@@ -73,9 +90,13 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "261020400",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "今日も一日おつかれと看板を持つ三毛猫"
@@ -95,7 +116,8 @@
         "看板",
         "労い",
         "三毛猫"
-      ]
+      ],
+      "text_ja": "今日も一日おつかれ♡"
     },
     {
       "description": {
@@ -108,6 +130,10 @@
       "id": "261020401",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "布団に入りおやすみと言う三毛猫"
@@ -141,6 +167,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "今日もがんばろと手を上げる三毛猫"
       },
@@ -173,6 +202,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "夜空の前で遅くまでおつかれと言う三毛猫"
       },
@@ -204,6 +237,9 @@
       "id": "261020404",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "寝そべってゆっくり休んでねと言う三毛猫"
@@ -238,6 +274,9 @@
         "comfort",
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "涙目でよくがんばったねと褒める三毛猫"
       },
@@ -271,6 +310,9 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "よろしくですと丁寧に挨拶する三毛猫"
       },
@@ -284,6 +326,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "よろしく",
         "挨拶",
@@ -302,6 +347,9 @@
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "はーいと元気に手を上げる三毛猫"
@@ -336,6 +384,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "敬礼して了解しましたと言う三毛猫"
       },
@@ -369,6 +420,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "親指を立ててOKですよと答える三毛猫"
       },
@@ -401,6 +455,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハート付きでありがとーと言う三毛猫"
       },
@@ -414,6 +472,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ありがとう",
         "感謝",
@@ -433,6 +494,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "いつもありがとうと微笑む三毛猫"
       },
@@ -446,6 +511,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ありがとう",
         "感謝",
@@ -462,6 +530,10 @@
         "joy"
       ],
       "id": "261020412",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハートを抱えてすきだよと言う三毛猫"
       },
@@ -475,6 +547,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "すき",
         "ハート",
@@ -495,6 +570,9 @@
         "thanks",
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぺこぺことお辞儀する三毛猫"
       },
@@ -508,6 +586,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ぺこぺこ",
         "お辞儀",
@@ -526,6 +607,9 @@
       "id": "261020414",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "がんばるべと張り切る三毛猫"
@@ -559,6 +643,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ポンポンを振って応援する三毛猫"
       },
@@ -591,6 +678,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "えいえいおーと拳を上げる三毛猫"
       },
@@ -622,6 +712,9 @@
       "id": "261020417",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ポンポンを持ちファイトーと叫ぶ三毛猫"
@@ -656,6 +749,9 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぜひっと嬉しそうに賛成する三毛猫"
       },
@@ -689,6 +785,9 @@
         "agree",
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "うんうんと優しく頷く三毛猫"
       },
@@ -720,6 +819,9 @@
       "id": "261020420",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "すごーいと感心して褒める三毛猫"
@@ -754,6 +856,9 @@
         "celebrate",
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "よかったねと微笑む三毛猫"
       },
@@ -786,6 +891,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "涙目でびくびく謝る三毛猫"
       },
@@ -799,6 +907,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ごめんね",
         "謝罪",
@@ -817,6 +928,9 @@
       "id": "261020423",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ごろ寝で心配ないさと言う三毛猫"
@@ -850,6 +964,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "そんな時もあるさと慰める三毛猫"
       },
@@ -881,6 +998,9 @@
       "id": "261020425",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "大丈夫だよと寄り添う三毛猫"
@@ -914,6 +1034,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "がんばってねと応援する三毛猫"
       },
@@ -946,6 +1069,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "がんばるっと意気込む三毛猫"
       },
@@ -976,6 +1102,9 @@
       "id": "261020428",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "気合だーと鼓舞する三毛猫"
@@ -1010,6 +1139,9 @@
         "comfort",
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "なんとかなるなると励ます三毛猫"
       },
@@ -1041,6 +1173,9 @@
       "id": "261020430",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "壁から覗いてムリしないでと言う三毛猫"
@@ -1075,6 +1210,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "いつでもいいよと待つ三毛猫"
       },
@@ -1106,6 +1244,9 @@
       "id": "261020432",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "うまくいきますよーにと祈る三毛猫"
@@ -1139,6 +1280,10 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "花を持ちいいことありますよーにと願う三毛猫"
       },
@@ -1170,6 +1315,9 @@
       "id": "261020434",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "お仕事がんばってねと手を振る三毛猫"
@@ -1204,6 +1352,9 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "鞄を背負っていってきますと言う三毛猫"
       },
@@ -1237,6 +1388,9 @@
         "farewell",
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "気をつけてねと見送る三毛猫"
       },
@@ -1268,6 +1422,9 @@
       "id": "261020437",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "壁から手を振りまたねと言う三毛猫"

@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、同意・別れ・おやすみ・了解・OKなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +19,7 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "224505494",
       "intent": [
         "thanks"
@@ -31,7 +43,8 @@
         "ありがとう",
         "学校",
         "チョーク"
-      ]
+      ],
+      "text_ja": "THANK YOU"
     },
     {
       "description": {
@@ -41,6 +54,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "224505495",
       "intent": [
         "ok",
@@ -65,7 +79,8 @@
         "OK",
         "グッド",
         "学校"
-      ]
+      ],
+      "text_ja": "ALL OK"
     },
     {
       "description": {
@@ -91,6 +106,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "黒板",
         "GOODBYE",
@@ -109,6 +127,9 @@
       "id": "224505497",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "太陽マーク付きの黒板GOOD MORNING"
@@ -143,6 +164,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "流れ星付きの黒板GOOD NIGHT"
       },
@@ -175,6 +199,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "音符が舞う黒板のHELLO"
       },
@@ -204,6 +231,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "224505500",
       "intent": [
         "ok",
@@ -228,7 +256,8 @@
         "はい",
         "ピース",
         "承諾"
-      ]
+      ],
+      "text_ja": "YES"
     },
     {
       "description": {
@@ -238,6 +267,7 @@
         "sadness",
         "disgust"
       ],
+      "has_text": true,
       "id": "224505501",
       "intent": [
         "no",
@@ -262,7 +292,8 @@
         "いいえ",
         "断る",
         "縦線"
-      ]
+      ],
+      "text_ja": "NO"
     },
     {
       "description": {
@@ -289,6 +320,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "黒板",
         "SORRY",
@@ -305,6 +339,7 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "224505503",
       "intent": [
         "question"
@@ -328,7 +363,8 @@
         "えっ",
         "驚き",
         "疑問"
-      ]
+      ],
+      "text_ja": "WHAT"
     },
     {
       "description": {
@@ -338,10 +374,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "224505504",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ピンクのハート付きの黒板OK"
@@ -356,13 +396,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "黒板",
         "OK",
         "了解",
         "ハート",
         "学校"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -372,6 +416,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "224505505",
       "intent": [
         "request"
@@ -394,7 +439,8 @@
         "COME ON",
         "集中線",
         "お誘い"
-      ]
+      ],
+      "text_ja": "COME ON"
     },
     {
       "description": {
@@ -403,7 +449,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "224505506",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ピンクの花が咲く黒板HAPPY"
       },
@@ -417,13 +467,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "黒板",
         "HAPPY",
         "幸せ",
         "花",
         "嬉しい"
-      ]
+      ],
+      "text_ja": "HAPPY"
     },
     {
       "description": {
@@ -436,6 +490,9 @@
       "id": "224505507",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ガーランドと紙吹雪の黒板誕生日祝い"
@@ -466,7 +523,12 @@
         "tired",
         "excitement"
       ],
+      "has_text": true,
       "id": "224505508",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "ビールジョッキ付きの黒板I'M HUNGRY"
       },
@@ -485,7 +547,8 @@
         "空腹",
         "お腹すいた",
         "ビール"
-      ]
+      ],
+      "text_ja": "I'M HUNGRY"
     },
     {
       "description": {
@@ -498,6 +561,9 @@
       "id": "224505509",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "小花に囲まれた黒板CALL ME"
@@ -512,6 +578,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "黒板",
         "CALL ME",
@@ -528,6 +597,7 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "224505510",
       "intent": [
         "answer"
@@ -550,7 +620,8 @@
         "SOON",
         "もうすぐ",
         "急ぐ"
-      ]
+      ],
+      "text_ja": "SOON"
     },
     {
       "description": {
@@ -560,9 +631,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "224505511",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "黄色い星が輝く黒板BYE-BYE"
@@ -583,7 +658,8 @@
         "バイバイ",
         "星",
         "挨拶"
-      ]
+      ],
+      "text_ja": "BYE-BYE"
     },
     {
       "description": {
@@ -592,7 +668,11 @@
       "emotion": [
         "love"
       ],
+      "has_text": true,
       "id": "224505512",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ピンクのハート付きの黒板KISS"
       },
@@ -606,13 +686,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "黒板",
         "KISS",
         "キス",
         "ハート",
         "愛情"
-      ]
+      ],
+      "text_ja": "KISS"
     },
     {
       "description": {
@@ -622,7 +706,11 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "224505513",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "赤いハート付きの黒板LOVE"
       },
@@ -642,7 +730,8 @@
         "愛",
         "ハート",
         "好き"
-      ]
+      ],
+      "text_ja": "LOVE"
     },
     {
       "description": {
@@ -652,9 +741,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "224505514",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ピンクのリボン付きの黒板THANKS"
@@ -669,13 +762,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "黒板",
         "THANKS",
         "ありがとう",
         "リボン",
         "感謝"
-      ]
+      ],
+      "text_ja": "THANKS"
     },
     {
       "description": {
@@ -684,6 +781,7 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "224505515",
       "intent": [
         "question"
@@ -707,7 +805,8 @@
         "なぜ",
         "疑問",
         "質問"
-      ]
+      ],
+      "text_ja": "WHY?"
     },
     {
       "description": {
@@ -716,6 +815,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "224505516",
       "name": {
         "ja": "笑いマーク付きの黒板HA HA HA"
@@ -736,7 +836,8 @@
         "笑い",
         "爆笑",
         "楽しい"
-      ]
+      ],
+      "text_ja": "HA HA HA"
     },
     {
       "description": {
@@ -746,6 +847,7 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "224505517",
       "intent": [
         "farewell"
@@ -769,7 +871,8 @@
         "睡眠",
         "眠い",
         "居眠り"
-      ]
+      ],
+      "text_ja": "Zzz"
     },
     {
       "description": {
@@ -779,7 +882,11 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "224505518",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "小さなハートが舞う黒板KAWAII"
       },
@@ -793,13 +900,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "黒板",
         "KAWAII",
         "かわいい",
         "ハート",
         "褒める"
-      ]
+      ],
+      "text_ja": "KAWAII"
     },
     {
       "description": {
@@ -809,7 +920,11 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "224505519",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "大きな星付きの黒板MAX"
       },
@@ -829,7 +944,8 @@
         "最高",
         "星",
         "テンション"
-      ]
+      ],
+      "text_ja": "MAX"
     },
     {
       "description": {
@@ -839,7 +955,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "224505520",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "水色の星が輝く黒板DELICIOUS"
       },
@@ -859,7 +979,8 @@
         "おいしい",
         "星",
         "食事"
-      ]
+      ],
+      "text_ja": "DELICIOUS"
     },
     {
       "description": {
@@ -868,6 +989,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "224505521",
       "name": {
         "ja": "ナイフとフォーク付きの黒板YUMMY"
@@ -888,7 +1010,8 @@
         "おいしい",
         "食事",
         "ナイフ"
-      ]
+      ],
+      "text_ja": "YUMMY"
     },
     {
       "description": {
@@ -898,6 +1021,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "224505522",
       "name": {
         "ja": "金色の王冠付きの黒板KING"
@@ -918,7 +1042,8 @@
         "王様",
         "王冠",
         "学校"
-      ]
+      ],
+      "text_ja": "KING"
     },
     {
       "description": {
@@ -928,6 +1053,7 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "224505523",
       "name": {
         "ja": "王冠付きの黒板PRINCE"
@@ -947,7 +1073,8 @@
         "PRINCE",
         "王子",
         "王冠"
-      ]
+      ],
+      "text_ja": "PRINCE"
     },
     {
       "description": {
@@ -957,6 +1084,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "224505524",
       "name": {
         "ja": "光の玉が輝く黒板QUEEN"
@@ -971,12 +1099,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "黒板",
         "QUEEN",
         "女王",
         "キラキラ"
-      ]
+      ],
+      "text_ja": "QUEEN"
     },
     {
       "description": {
@@ -986,6 +1118,7 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "224505525",
       "name": {
         "ja": "光の玉が輝く黒板PRINCESS"
@@ -1000,12 +1133,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "黒板",
         "PRINCESS",
         "お姫様",
         "キラキラ"
-      ]
+      ],
+      "text_ja": "PRINCESS"
     },
     {
       "description": {
@@ -1015,6 +1152,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "224505526",
       "intent": [
         "ok",
@@ -1039,7 +1177,8 @@
         "いいね",
         "ひげ",
         "学校"
-      ]
+      ],
+      "text_ja": "GOOD"
     },
     {
       "description": {
@@ -1049,7 +1188,11 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "224505527",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "2つの星が輝く黒板BEAUTIFUL"
       },
@@ -1069,7 +1212,8 @@
         "美しい",
         "星",
         "褒める"
-      ]
+      ],
+      "text_ja": "BEAUTIFUL"
     },
     {
       "description": {
@@ -1078,6 +1222,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "224505528",
       "intent": [
         "answer"
@@ -1100,7 +1245,8 @@
         "ME",
         "私",
         "チョーク"
-      ]
+      ],
+      "text_ja": "ME"
     },
     {
       "description": {
@@ -1109,6 +1255,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "224505529",
       "name": {
         "ja": "チョーク太文字の黒板YOU"
@@ -1128,7 +1275,8 @@
         "YOU",
         "あなた",
         "チョーク"
-      ]
+      ],
+      "text_ja": "YOU"
     },
     {
       "description": {
@@ -1138,6 +1286,7 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "224505530",
       "name": {
         "ja": "白い太文字の黒板SWEET"
@@ -1157,7 +1306,8 @@
         "SWEET",
         "甘い",
         "優しい"
-      ]
+      ],
+      "text_ja": "SWEET"
     },
     {
       "description": {
@@ -1167,6 +1317,7 @@
         "calm",
         "excitement"
       ],
+      "has_text": true,
       "id": "224505531",
       "name": {
         "ja": "白い太文字の黒板DREAM"
@@ -1186,7 +1337,8 @@
         "DREAM",
         "夢",
         "学校"
-      ]
+      ],
+      "text_ja": "DREAM"
     },
     {
       "description": {
@@ -1196,7 +1348,11 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "224505532",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ピンクのハート付きの黒板HONEY"
       },
@@ -1210,12 +1366,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "黒板",
         "HONEY",
         "ハート",
         "愛情"
-      ]
+      ],
+      "text_ja": "HONEY"
     },
     {
       "description": {
@@ -1225,7 +1385,11 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "224505533",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ピンクのハート付きの黒板DARLING"
       },
@@ -1239,12 +1403,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "黒板",
         "DARLING",
         "ハート",
         "愛情"
-      ]
+      ],
+      "text_ja": "DARLING"
     }
   ],
   "license": "CC0-1.0",

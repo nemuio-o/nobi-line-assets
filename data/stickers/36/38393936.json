@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、お祝い・応援・お礼などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -7,9 +18,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "942034113",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "花アーチの下で文化祭です"
@@ -24,13 +39,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "文化祭",
         "学園祭",
         "花アーチ",
         "無表情",
         "ゆるい"
-      ]
+      ],
+      "text_ja": "文化祭です"
     },
     {
       "description": {
@@ -39,7 +58,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "942034114",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "屋台に立つ模擬店です"
       },
@@ -53,13 +76,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "文化祭",
         "模擬店",
         "屋台",
         "店番",
         "無表情"
-      ]
+      ],
+      "text_ja": "模擬店です"
     },
     {
       "description": {
@@ -68,7 +95,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "942034115",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "たこ焼き屋さん"
       },
@@ -88,7 +119,8 @@
         "模擬店",
         "屋台",
         "食べ物"
-      ]
+      ],
+      "text_ja": "たこ焼き屋さん"
     },
     {
       "description": {
@@ -97,7 +129,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "942034116",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "鉄板を炒める焼きそば屋さん"
       },
@@ -117,7 +153,8 @@
         "模擬店",
         "鉄板",
         "料理"
-      ]
+      ],
+      "text_ja": "焼きそば屋さん"
     },
     {
       "description": {
@@ -127,7 +164,11 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "942034117",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "空の鉄板で焼きそば完売"
       },
@@ -141,13 +182,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "文化祭",
         "焼きそば",
         "完売",
         "売り切れ",
         "模擬店"
-      ]
+      ],
+      "text_ja": "焼きそば完売"
     },
     {
       "description": {
@@ -156,7 +201,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "942034118",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "串を掲げるフランクフルト屋さん"
       },
@@ -176,7 +225,8 @@
         "模擬店",
         "屋台",
         "食べ物"
-      ]
+      ],
+      "text_ja": "フランクフルト屋さん"
     },
     {
       "description": {
@@ -185,7 +235,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "942034119",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "ポップコーン屋さん"
       },
@@ -199,13 +255,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "文化祭",
         "ポップコーン",
         "模擬店",
         "お菓子",
         "屋台"
-      ]
+      ],
+      "text_ja": "ポップコーン屋さん"
     },
     {
       "description": {
@@ -214,6 +274,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "942034120",
       "name": {
         "ja": "プラカードで呼び込み中"
@@ -234,7 +295,8 @@
         "プラカード",
         "客寄せ",
         "模擬店"
-      ]
+      ],
+      "text_ja": "呼び込み中"
     },
     {
       "description": {
@@ -244,6 +306,7 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "942034121",
       "name": {
         "ja": "真っ白なまま看板作りました"
@@ -258,13 +321,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "文化祭",
         "看板",
         "準備",
         "美術",
         "シュール"
-      ]
+      ],
+      "text_ja": "看板作りました"
     },
     {
       "description": {
@@ -273,6 +340,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "942034122",
       "name": {
         "ja": "青いクラスTシャツ"
@@ -287,13 +355,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "文化祭",
         "クラスTシャツ",
         "お揃い",
         "学校",
         "無表情"
-      ]
+      ],
+      "text_ja": "クラスTシャツ"
     },
     {
       "description": {
@@ -303,7 +375,12 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "942034123",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "スポットライトの下でダンス発表"
       },
@@ -323,7 +400,8 @@
         "発表",
         "ステージ",
         "音楽"
-      ]
+      ],
+      "text_ja": "ダンス発表"
     },
     {
       "description": {
@@ -332,6 +410,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "942034124",
       "name": {
         "ja": "王冠とマントで劇です"
@@ -352,7 +431,8 @@
         "演劇",
         "王冠",
         "マント"
-      ]
+      ],
+      "text_ja": "劇です"
     },
     {
       "description": {
@@ -362,7 +442,11 @@
         "fear",
         "confusion"
       ],
+      "has_text": true,
       "id": "942034125",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "冷や汗をかく劇、セリフ忘れました"
       },
@@ -382,7 +466,8 @@
         "セリフ忘れ",
         "失敗",
         "冷や汗"
-      ]
+      ],
+      "text_ja": "劇、セリフ忘れました"
     },
     {
       "description": {
@@ -391,6 +476,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "942034126",
       "name": {
         "ja": "エレキギターでバンドです"
@@ -411,7 +497,8 @@
         "ギター",
         "軽音",
         "ライブ"
-      ]
+      ],
+      "text_ja": "バンドです"
     },
     {
       "description": {
@@ -420,6 +507,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "942034127",
       "name": {
         "ja": "スタンドマイクで歌います"
@@ -440,7 +528,8 @@
         "マイク",
         "ライブ",
         "ステージ"
-      ]
+      ],
+      "text_ja": "歌います"
     },
     {
       "description": {
@@ -449,7 +538,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "942034128",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "シーツをかぶるお化け屋敷（中の人）"
       },
@@ -469,7 +562,8 @@
         "お化け",
         "仮装",
         "スタッフ"
-      ]
+      ],
+      "text_ja": "お化け屋敷（中の人）"
     },
     {
       "description": {
@@ -478,6 +572,7 @@
       "emotion": [
         "fear"
       ],
+      "has_text": true,
       "id": "942034129",
       "name": {
         "ja": "懐中電灯でお化け屋敷（怖い）"
@@ -498,7 +593,8 @@
         "怖い",
         "懐中電灯",
         "ホラー"
-      ]
+      ],
+      "text_ja": "お化け屋敷（怖い）"
     },
     {
       "description": {
@@ -507,7 +603,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "942034130",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "エプロン姿の喫茶店です"
       },
@@ -527,7 +627,8 @@
         "カフェ",
         "コーヒー",
         "模擬店"
-      ]
+      ],
+      "text_ja": "喫茶店です"
     },
     {
       "description": {
@@ -536,6 +637,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "942034131",
       "name": {
         "ja": "水晶玉とフードの占い屋さん"
@@ -550,13 +652,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "文化祭",
         "占い",
         "水晶玉",
         "出し物",
         "シュール"
-      ]
+      ],
+      "text_ja": "占い屋さん"
     },
     {
       "description": {
@@ -566,6 +672,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "942034132",
       "name": {
         "ja": "段ボール城の展示作りました"
@@ -586,7 +693,8 @@
         "段ボール",
         "工作",
         "お城"
-      ]
+      ],
+      "text_ja": "展示作りました"
     },
     {
       "description": {
@@ -595,6 +703,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "942034133",
       "name": {
         "ja": "踏み台に乗ってポスター貼りました"
@@ -609,13 +718,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "文化祭",
         "ポスター",
         "準備",
         "広報",
         "シュール"
-      ]
+      ],
+      "text_ja": "ポスター貼りました"
     },
     {
       "description": {
@@ -624,6 +737,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "942034134",
       "name": {
         "ja": "机に座る受付です"
@@ -644,7 +758,8 @@
         "案内",
         "スタッフ",
         "待機"
-      ]
+      ],
+      "text_ja": "受付です"
     },
     {
       "description": {
@@ -654,6 +769,7 @@
         "calm",
         "excitement"
       ],
+      "has_text": true,
       "id": "942034135",
       "name": {
         "ja": "照明の下で体育館ライブ"
@@ -668,13 +784,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "文化祭",
         "体育館ライブ",
         "ライブ",
         "ステージ",
         "マイク"
-      ]
+      ],
+      "text_ja": "体育館ライブ"
     },
     {
       "description": {
@@ -684,6 +804,7 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "942034136",
       "name": {
         "ja": "ほうきとゴミ袋で片付け中"
@@ -704,7 +825,8 @@
         "掃除",
         "ほうき",
         "ゴミ袋"
-      ]
+      ],
+      "text_ja": "片付け中"
     },
     {
       "description": {
@@ -714,7 +836,11 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "942034137",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "段ボールに埋もれる片付け（現実）"
       },
@@ -734,7 +860,8 @@
         "現実",
         "段ボール",
         "疲労"
-      ]
+      ],
+      "text_ja": "片付け（現実）"
     },
     {
       "description": {
@@ -744,6 +871,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "942034138",
       "intent": [
         "celebrate"
@@ -767,7 +895,8 @@
         "乾杯",
         "ジュース",
         "お祝い"
-      ]
+      ],
+      "text_ja": "打ち上げ（ジュースで）"
     },
     {
       "description": {
@@ -777,6 +906,7 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "942034139",
       "intent": [
         "thanks"
@@ -794,13 +924,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "文化祭",
         "完売御礼",
         "完売",
         "お礼",
         "お辞儀"
-      ]
+      ],
+      "text_ja": "完売御礼"
     },
     {
       "description": {
@@ -810,7 +944,11 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "942034140",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "山積みのパックで売れ残りました"
       },
@@ -830,7 +968,8 @@
         "模擬店",
         "失敗",
         "落ち込み"
-      ]
+      ],
+      "text_ja": "売れ残りました"
     },
     {
       "description": {
@@ -840,6 +979,7 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "942034141",
       "intent": [
         "apology"
@@ -863,7 +1003,8 @@
         "謝罪",
         "落ち込み",
         "汗"
-      ]
+      ],
+      "text_ja": "騒ぎすぎて反省"
     },
     {
       "description": {
@@ -873,7 +1014,12 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "942034142",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "おにぎりを食べる休憩中"
       },
@@ -893,7 +1039,8 @@
         "おにぎり",
         "一息",
         "ご飯"
-      ]
+      ],
+      "text_ja": "休憩中"
     },
     {
       "description": {
@@ -903,7 +1050,11 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "942034143",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "青い着ぐるみ担当です"
       },
@@ -923,7 +1074,8 @@
         "担当",
         "仮装",
         "スタッフ"
-      ]
+      ],
+      "text_ja": "着ぐるみ担当です"
     },
     {
       "description": {
@@ -932,6 +1084,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "942034144",
       "name": {
         "ja": "ロール券を持つチケット係"
@@ -952,7 +1105,8 @@
         "チケット",
         "係",
         "受付"
-      ]
+      ],
+      "text_ja": "チケット係"
     },
     {
       "description": {
@@ -961,9 +1115,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "942034145",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "空のロールでチケット売り切れ"
@@ -984,7 +1142,8 @@
         "売り切れ",
         "完売",
         "案内"
-      ]
+      ],
+      "text_ja": "チケット売り切れ"
     },
     {
       "description": {
@@ -993,7 +1152,12 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "942034146",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "浴衣の顔はめパネル"
       },
@@ -1007,13 +1171,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "realistic"
+      ],
       "tags": [
         "文化祭",
         "顔はめパネル",
         "浴衣",
         "写真",
         "出し物"
-      ]
+      ],
+      "text_ja": "顔はめパネル"
     },
     {
       "description": {
@@ -1023,6 +1192,7 @@
         "calm",
         "fear"
       ],
+      "has_text": true,
       "id": "942034147",
       "name": {
         "ja": "赤い幕からステージ袖で待機"
@@ -1043,7 +1213,8 @@
         "待機",
         "舞台",
         "出番"
-      ]
+      ],
+      "text_ja": "ステージ袖で待機"
     },
     {
       "description": {
@@ -1052,7 +1223,11 @@
       "emotion": [
         "fear"
       ],
+      "has_text": true,
       "id": "942034148",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "震えながら緊張してます"
       },
@@ -1072,7 +1247,8 @@
         "震える",
         "本番",
         "発表"
-      ]
+      ],
+      "text_ja": "緊張してます"
     },
     {
       "description": {
@@ -1082,10 +1258,14 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "942034149",
       "intent": [
         "celebrate",
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "花吹雪の中で成功しました"
@@ -1100,13 +1280,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "文化祭",
         "成功",
         "花吹雪",
         "お辞儀",
         "達成"
-      ]
+      ],
+      "text_ja": "成功しました"
     },
     {
       "description": {
@@ -1116,6 +1301,7 @@
         "calm",
         "sadness"
       ],
+      "has_text": true,
       "id": "942034150",
       "intent": [
         "comfort",
@@ -1140,7 +1326,8 @@
         "経験",
         "励まし",
         "前向き"
-      ]
+      ],
+      "text_ja": "失敗も経験です"
     },
     {
       "description": {
@@ -1150,6 +1337,7 @@
         "calm",
         "excitement"
       ],
+      "has_text": true,
       "id": "942034151",
       "intent": [
         "encourage"
@@ -1173,7 +1361,8 @@
         "目標",
         "看板",
         "意欲"
-      ]
+      ],
+      "text_ja": "来年はもっと大きく"
     },
     {
       "description": {
@@ -1183,9 +1372,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "942034152",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "花飾りの下でまた来年"
@@ -1206,7 +1399,8 @@
         "別れ",
         "挨拶",
         "花飾り"
-      ]
+      ],
+      "text_ja": "また来年"
     }
   ],
   "license": "CC0-1.0",

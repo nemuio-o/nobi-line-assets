@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・お願い・同意などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +18,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "472656574",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "すっと立つアマガエル「お久しぶり」"
@@ -31,7 +46,8 @@
         "お久しぶり",
         "挨拶",
         "ゆるい"
-      ]
+      ],
+      "text_ja": "お久しぶり"
     },
     {
       "description": {
@@ -41,10 +57,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "472656575",
       "intent": [
         "greeting",
         "question"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "葉っぱの陰から覗くカエル「お元気ですか」"
@@ -65,7 +86,8 @@
         "お元気ですか",
         "挨拶",
         "ひょっこり"
-      ]
+      ],
+      "text_ja": "お元気ですか"
     },
     {
       "description": {
@@ -78,6 +100,10 @@
       "id": "472656576",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "切り株でお茶を飲むカエル「茶でもしばこう」"
@@ -92,6 +118,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "カエル",
         "お茶",
@@ -112,6 +141,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "紙を掲げる2匹のカエル「OK」"
@@ -142,9 +174,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "472656578",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "横断幕を広げる2匹のカエル「感謝」"
@@ -165,7 +201,8 @@
         "きのこ",
         "お礼",
         "横断幕"
-      ]
+      ],
+      "text_ja": "感謝"
     },
     {
       "description": {
@@ -178,6 +215,9 @@
       "id": "472656579",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "目を閉じて手を合わせるカエル「ありがたや〜」"
@@ -192,6 +232,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "カエル",
         "ありがたや",
@@ -212,6 +255,9 @@
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "両手を広げて挨拶する2匹のカエル「よろしくお願いします」"
@@ -247,6 +293,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "親指を立てて輝くカエル「了解」"
       },
@@ -260,6 +309,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "カエル",
         "了解",
@@ -277,6 +329,10 @@
         "sadness"
       ],
       "id": "472656582",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "通帳を見つめるカエル「無限に金が欲しい」"
       },
@@ -290,6 +346,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "カエル",
         "お金",
@@ -306,9 +365,13 @@
         "confusion",
         "disgust"
       ],
+      "has_text": true,
       "id": "472656583",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "冷めた目で見つめるカエル「何を言っているんだ」"
@@ -323,13 +386,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "カエル",
         "ツッコミ",
         "真顔",
         "呆れ",
         "疑問"
-      ]
+      ],
+      "text_ja": "何を言っているんだ"
     },
     {
       "description": {
@@ -342,6 +409,9 @@
       "id": "472656584",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "扇子を持ってくつろぐカエル「よきにはからえ」"
@@ -372,9 +442,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "472656585",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "ちょんまげで正座する侍カエル「かたじけない」"
@@ -395,7 +470,8 @@
         "侍",
         "正座",
         "感謝"
-      ]
+      ],
+      "text_ja": "かたじけない"
     },
     {
       "description": {
@@ -408,6 +484,9 @@
       "id": "472656586",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "頭を抱えてしゃがみ込むカエル「しくじった」"
@@ -438,7 +517,11 @@
         "anger",
         "disgust"
       ],
+      "has_text": false,
       "id": "472656587",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "不穏な影を背に睨む茶色いカエル"
       },
@@ -468,7 +551,11 @@
         "surprise",
         "fear"
       ],
+      "has_text": true,
       "id": "472656588",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "激しくビビって飛び上がる2匹のカエル「ビビビ」"
       },
@@ -488,7 +575,8 @@
         "驚き",
         "びっくり",
         "2匹"
-      ]
+      ],
+      "text_ja": "ビビビ"
     },
     {
       "description": {
@@ -499,6 +587,9 @@
         "tired"
       ],
       "id": "472656589",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "へたり込んで口を押さえるカエル"
       },
@@ -528,10 +619,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "472656590",
       "intent": [
         "greeting",
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "並んでお辞儀する2匹のカエル「お疲れ様です」"
@@ -546,13 +641,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "カエル",
         "お疲れ様です",
         "2匹",
         "労い",
         "挨拶"
-      ]
+      ],
+      "text_ja": "お疲れ様です"
     },
     {
       "description": {
@@ -565,6 +664,9 @@
       "id": "472656591",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "背中に仲間を乗せて頭を下げるカエル「なにとぞ」"
@@ -579,6 +681,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "カエル",
         "なにとぞ",
@@ -595,10 +700,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "472656592",
       "intent": [
         "agree",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "メモを取りながら歩くカエル「なるほどです」"
@@ -613,13 +722,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "カエル",
         "なるほど",
         "メモ",
         "納得",
         "仕事"
-      ]
+      ],
+      "text_ja": "なるほどです"
     },
     {
       "description": {
@@ -629,9 +742,13 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "472656593",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "小さなカエルの頭を撫でるカエル「よしよし」"
@@ -652,7 +769,8 @@
         "なでなで",
         "慰め",
         "2匹"
-      ]
+      ],
+      "text_ja": "よしよし"
     },
     {
       "description": {
@@ -663,6 +781,9 @@
         "joy"
       ],
       "id": "472656594",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ピンクの光の中で頬を包むカエル"
       },
@@ -676,6 +797,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "カエル",
         "ときめき",
@@ -692,9 +816,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "472656595",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "キラキラ笑顔で拍手するカエル「パチパチ」"
@@ -709,13 +837,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "カエル",
         "拍手",
         "パチパチ",
         "称賛",
         "お祝い"
-      ]
+      ],
+      "text_ja": "パチパチ"
     },
     {
       "description": {
@@ -725,9 +857,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "472656596",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "集中線の中で満面の笑みのカエル「いいですね」"
@@ -748,7 +884,8 @@
         "笑顔",
         "集中線",
         "賛成"
-      ]
+      ],
+      "text_ja": "いいですね"
     },
     {
       "description": {
@@ -759,6 +896,9 @@
         "joy"
       ],
       "id": "472656597",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "マラカスを振って踊るカエル「楽しみです」"
       },
@@ -790,6 +930,9 @@
       "id": "472656598",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ニワトリとヒヨコを抱えるカエル「おはようございます」"
@@ -824,6 +967,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "布の隙間から手を振るカエル「こんにちは」"
       },
@@ -852,9 +998,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "472656600",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "フクロウを頭に乗せたカエル「こんばんは」"
@@ -875,7 +1025,8 @@
         "フクロウ",
         "夜",
         "挨拶"
-      ]
+      ],
+      "text_ja": "こんばんは"
     },
     {
       "description": {
@@ -888,6 +1039,10 @@
       "id": "472656601",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "三日月のハンモックで眠るカエル「おやすみなさい」"
@@ -917,10 +1072,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "472656602",
       "intent": [
         "greeting",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "木札を掲げるカエル「ご連絡」"
@@ -935,13 +1095,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "カエル",
         "ご連絡",
         "看板",
         "連絡",
         "お知らせ"
-      ]
+      ],
+      "text_ja": "ご連絡"
     },
     {
       "description": {
@@ -951,9 +1115,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "472656603",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "カフェテーブルでくつろぐ2匹のカエル「お茶してます」"
@@ -974,7 +1143,8 @@
         "カフェ",
         "休憩",
         "2匹"
-      ]
+      ],
+      "text_ja": "お茶してます"
     },
     {
       "description": {
@@ -987,6 +1157,9 @@
       "id": "472656604",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "湯呑みを手に寛ぐカエル「ゆっくりでいいよ」"
@@ -1017,6 +1190,9 @@
         "tired"
       ],
       "id": "472656605",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "息を切らして走るカエル「運動不足」"
       },
@@ -1049,6 +1225,9 @@
       "id": "472656606",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "手を振って見送る2匹のカエル「行ってらっしゃい」"
@@ -1084,6 +1263,9 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "リュックを背負って出かけるカエル「行ってきます」"
       },
@@ -1113,9 +1295,13 @@
         "fear",
         "sadness"
       ],
+      "has_text": true,
       "id": "472656608",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "頭をかいて謝るカエル「遅れます ゴメンね」"
@@ -1136,7 +1322,8 @@
         "遅刻",
         "謝罪",
         "連絡"
-      ]
+      ],
+      "text_ja": "ゴメンね"
     },
     {
       "description": {
@@ -1150,6 +1337,9 @@
       "intent": [
         "farewell",
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "火打ち石を打って見送るカエル「気を付けて」"
@@ -1181,6 +1371,10 @@
         "excitement"
       ],
       "id": "472656610",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "焼き鳥と生ビールに歓喜するカエル"
       },
@@ -1211,6 +1405,9 @@
         "tired"
       ],
       "id": "472656611",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "満腹のお腹をさするカエル「ゲフ」"
       },
@@ -1244,6 +1441,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ポシェットを提げて頼むカエル「迎えに来ておくれ」"
       },
@@ -1276,6 +1476,10 @@
       "id": "472656613",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "青空と雲の上で手を振るカエル「待ってます」"

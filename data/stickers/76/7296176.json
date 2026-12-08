@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "東北弁",
+    "summary": {
+      "ja": "人物キャラクターを中心に、同意・了解・OK・あいさつなどのやり取りに使える親しみやすい日常表現（東北弁）のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +19,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "174852350",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "黄色い服のおかっぱ女性の おはいがす〜"
@@ -25,13 +40,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "宮城弁",
         "東北弁",
         "方言",
         "おはよう",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おはいがす〜"
     },
     {
       "description": {
@@ -41,9 +60,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "174852351",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "ピンクの服のおかっぱ女性のこんぬずわ"
@@ -58,13 +82,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "dialect"
+      ],
       "tags": [
         "宮城弁",
         "東北弁",
         "方言",
         "こんにちは",
         "挨拶"
-      ]
+      ],
+      "text_ja": "こんぬずわ"
     },
     {
       "description": {
@@ -74,9 +103,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "174852352",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "緑の服のおかっぱ女性のおばんです〜"
@@ -91,13 +126,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "宮城弁",
         "東北弁",
         "方言",
         "こんばんは",
         "夜"
-      ]
+      ],
+      "text_ja": "おばんです〜"
     },
     {
       "description": {
@@ -112,6 +151,10 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ハートを浮かべるおかっぱ女性のGOOD GOODよ"
       },
@@ -125,6 +168,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "dialect"
+      ],
       "tags": [
         "宮城弁",
         "東北弁",
@@ -145,6 +192,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "水色の服のおかっぱ女性のんでまず。"
       },
@@ -158,6 +208,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "宮城弁",
         "東北弁",
@@ -174,10 +227,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "174852355",
       "intent": [
         "thanks",
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "頭を下げるおかっぱ女性のまんずどうもね〜"
@@ -192,13 +249,19 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite",
+        "dialect"
+      ],
       "tags": [
         "宮城弁",
         "東北弁",
         "方言",
         "どうも",
         "感謝"
-      ]
+      ],
+      "text_ja": "まんずどうもね〜"
     },
     {
       "description": {
@@ -207,9 +270,13 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "174852356",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "首を傾げて聞くおかっぱ女性のなして?"
@@ -224,13 +291,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "宮城弁",
         "東北弁",
         "方言",
         "どうして",
         "質問"
-      ]
+      ],
+      "text_ja": "なして?"
     },
     {
       "description": {
@@ -240,9 +311,13 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "174852357",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "黄緑の服のおかっぱ女性のなんだべ〜"
@@ -257,13 +332,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "宮城弁",
         "東北弁",
         "方言",
         "なんだろう",
         "疑問"
-      ]
+      ],
+      "text_ja": "なんだべ〜"
     },
     {
       "description": {
@@ -272,9 +351,13 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "174852358",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "考え込むおかっぱ女性のなんだべ"
@@ -289,13 +372,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "宮城弁",
         "東北弁",
         "方言",
         "なんだろう",
         "悩み"
-      ]
+      ],
+      "text_ja": "なんだべ"
     },
     {
       "description": {
@@ -305,7 +392,11 @@
         "confusion",
         "fear"
       ],
+      "has_text": true,
       "id": "174852359",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "電撃を受けるおかっぱ女性のあたまさくっこだ"
       },
@@ -319,13 +410,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "宮城弁",
         "東北弁",
         "方言",
         "混乱",
         "パニック"
-      ]
+      ],
+      "text_ja": "あたまさくっこだ"
     },
     {
       "description": {
@@ -334,10 +429,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "174852360",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "静かに頷くおかっぱ女性のんだ。"
@@ -352,13 +451,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "宮城弁",
         "東北弁",
         "方言",
         "そうだ",
         "同意"
-      ]
+      ],
+      "text_ja": "ん"
     },
     {
       "description": {
@@ -368,9 +471,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "174852361",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "うなずきを繰り返すおかっぱ女性のんだんだ"
@@ -385,13 +492,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "dialect"
+      ],
       "tags": [
         "宮城弁",
         "東北弁",
         "方言",
         "そうそう",
         "共感"
-      ]
+      ],
+      "text_ja": "んだ"
     },
     {
       "description": {
@@ -401,7 +513,13 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "174852362",
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "花冠を着けて照れるおかっぱ女性のやんだごと〜"
       },
@@ -415,13 +533,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "宮城弁",
         "東北弁",
         "方言",
         "照れる",
         "ハート"
-      ]
+      ],
+      "text_ja": "やんだごと〜"
     },
     {
       "description": {
@@ -431,7 +553,11 @@
         "fear",
         "confusion"
       ],
+      "has_text": true,
       "id": "174852363",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "青ざめて汗をかくおかっぱ女性のどうすっぺ…"
       },
@@ -445,13 +571,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "宮城弁",
         "東北弁",
         "方言",
         "どうしよう",
         "焦り"
-      ]
+      ],
+      "text_ja": "どうすっぺ…"
     },
     {
       "description": {
@@ -461,10 +591,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "174852364",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "丸印の札を掲げるおかっぱ女性のいがす。"
@@ -479,13 +613,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "宮城弁",
         "東北弁",
         "方言",
         "いいよ",
         "OK"
-      ]
+      ],
+      "text_ja": "いがす。"
     },
     {
       "description": {
@@ -495,10 +633,14 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "174852365",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "手を振るおかっぱ女性のんでねぐ"
@@ -513,13 +655,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "宮城弁",
         "東北弁",
         "方言",
         "そうじゃなくて",
         "否定"
-      ]
+      ],
+      "text_ja": "んでねぐ"
     },
     {
       "description": {
@@ -529,10 +675,14 @@
         "confusion",
         "disgust"
       ],
+      "has_text": true,
       "id": "174852366",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "首を横に振るおかっぱ女性のんでねぐ"
@@ -547,13 +697,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "宮城弁",
         "東北弁",
         "方言",
         "違う",
         "否定"
-      ]
+      ],
+      "text_ja": "んでねぐ"
     },
     {
       "description": {
@@ -562,7 +716,11 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "174852367",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "両手を広げてぐったりするおかっぱ女性のつかれだ〜"
       },
@@ -576,13 +734,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "宮城弁",
         "東北弁",
         "方言",
         "疲れた",
         "脱力"
-      ]
+      ],
+      "text_ja": "つかれだ〜"
     },
     {
       "description": {
@@ -591,7 +753,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "174852368",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "目を閉じて笑うおかっぱ女性のおもしぇ"
       },
@@ -605,13 +771,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "dialect"
+      ],
       "tags": [
         "宮城弁",
         "東北弁",
         "方言",
         "面白い",
         "笑い"
-      ]
+      ],
+      "text_ja": "おもしぇ"
     },
     {
       "description": {
@@ -622,6 +793,11 @@
         "joy"
       ],
       "id": "174852369",
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "花とハートに囲まれて照れるおかっぱ女性"
       },
@@ -635,6 +811,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おばば",
         "ハート",
@@ -651,9 +830,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "174852370",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "急いで走るおかっぱ女性のいま、いぐよー"
@@ -668,13 +851,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "宮城弁",
         "東北弁",
         "方言",
         "今行くよ",
         "走る"
-      ]
+      ],
+      "text_ja": "いま、いぐよー"
     },
     {
       "description": {
@@ -684,7 +871,11 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "174852371",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "両手を広げて褒めるおかっぱ女性のめんこい"
       },
@@ -698,13 +889,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "dialect"
+      ],
       "tags": [
         "宮城弁",
         "東北弁",
         "方言",
         "かわいい",
         "めんこい"
-      ]
+      ],
+      "text_ja": "めんこい♥"
     },
     {
       "description": {
@@ -714,7 +910,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "174852372",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "バンザイして跳ねるおかっぱ女性のキャピッ"
       },
@@ -734,7 +934,8 @@
         "ジャンプ",
         "嬉しい",
         "元気"
-      ]
+      ],
+      "text_ja": "キャピッ"
     },
     {
       "description": {
@@ -743,10 +944,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "174852373",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "OK札を両手に持つおかっぱ女性のオッケーよ"
@@ -767,7 +972,8 @@
         "了解",
         "返事",
         "笑顔"
-      ]
+      ],
+      "text_ja": "オッケーよ"
     },
     {
       "description": {
@@ -777,10 +983,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "174852374",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "吹き出しを出すおかっぱ女性の了解です"
@@ -795,13 +1005,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "おばば",
         "了解です",
         "敬語",
         "丁寧",
         "返事"
-      ]
+      ],
+      "text_ja": "了解です"
     },
     {
       "description": {
@@ -811,9 +1026,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "174852375",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "飛び跳ねて喜ぶおかっぱ女性のいえーい"
@@ -834,7 +1053,8 @@
         "喜び",
         "ジャンプ",
         "盛り上がり"
-      ]
+      ],
+      "text_ja": "いえーい"
     },
     {
       "description": {
@@ -844,9 +1064,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "174852376",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "拳を上げて応援するおかっぱ女性のがんばっぺー!!"
@@ -861,13 +1085,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "宮城弁",
         "東北弁",
         "方言",
         "頑張ろう",
         "応援"
-      ]
+      ],
+      "text_ja": "がんばっぺー!!"
     },
     {
       "description": {
@@ -877,9 +1105,14 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "174852377",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "花に囲まれてお礼するおかっぱ女性のありがとうね"
@@ -894,13 +1127,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おばば",
         "ありがとう",
         "感謝",
         "花",
         "優しい"
-      ]
+      ],
+      "text_ja": "ありがとうね♡"
     },
     {
       "description": {
@@ -909,7 +1146,11 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "174852378",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "口に手を当てて驚くおかっぱ女性のっわ〜"
       },
@@ -929,7 +1170,8 @@
         "びっくり",
         "感動",
         "反応"
-      ]
+      ],
+      "text_ja": "っわ〜"
     },
     {
       "description": {
@@ -940,6 +1182,9 @@
         "fear"
       ],
       "id": "174852379",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "大口を開けて衝撃を受けるおかっぱ女性"
       },
@@ -970,6 +1215,9 @@
         "fear"
       ],
       "id": "174852380",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "慌てて駆け出すピンクの服のおかっぱ女性"
       },
@@ -983,6 +1231,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おばば",
         "走る",
@@ -1000,6 +1251,10 @@
         "calm"
       ],
       "id": "174852381",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "頭上にハートを浮かべて微笑むおかっぱ女性"
       },
@@ -1029,7 +1284,11 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "174852382",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "悶絶して身を捩るおかっぱ女性のん〜ん〜"
       },
@@ -1043,13 +1302,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おばば",
         "照れる",
         "悶絶",
         "嬉しい",
         "かわいい"
-      ]
+      ],
+      "text_ja": "ん〜"
     },
     {
       "description": {
@@ -1060,6 +1323,9 @@
         "excitement"
       ],
       "id": "174852383",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "パッと明るく両手を広げる黄色い服のおかっぱ女性"
       },
@@ -1073,6 +1339,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "おばば",
         "キラキラ",
@@ -1088,7 +1357,11 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "174852384",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "驚いてのけぞるおかっぱ女性のあら〜"
       },
@@ -1108,7 +1381,8 @@
         "驚き",
         "リアクション",
         "会話"
-      ]
+      ],
+      "text_ja": "あら〜"
     },
     {
       "description": {
@@ -1119,6 +1393,9 @@
         "tired"
       ],
       "id": "174852385",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "体育座りをして虫を眺めるおかっぱ女性"
       },
@@ -1148,7 +1425,11 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "174852386",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "突進してくるおかっぱ女性のそれっ"
       },
@@ -1168,7 +1449,8 @@
         "走る",
         "勢い",
         "元気"
-      ]
+      ],
+      "text_ja": "それっ"
     },
     {
       "description": {
@@ -1178,10 +1460,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "174852387",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "吹き出しで応じるおかっぱ女性のわかった!!"
@@ -1202,7 +1488,8 @@
         "了解",
         "返事",
         "納得"
-      ]
+      ],
+      "text_ja": "わかった!!"
     },
     {
       "description": {
@@ -1212,7 +1499,12 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "174852388",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "踊って期待するおかっぱ女性のワクワク"
       },
@@ -1232,7 +1524,8 @@
         "楽しみ",
         "ダンス",
         "ご機嫌"
-      ]
+      ],
+      "text_ja": "ワクワク"
     },
     {
       "description": {
@@ -1242,7 +1535,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "174852389",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "大笑いして震えるおかっぱ女性のウゲる"
       },
@@ -1262,7 +1559,8 @@
         "爆笑",
         "面白い",
         "笑い"
-      ]
+      ],
+      "text_ja": "ウゲる〜"
     }
   ],
   "license": "CC0-1.0",

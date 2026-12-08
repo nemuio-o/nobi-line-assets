@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、お祝い・質問・同意などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +19,9 @@
         "love"
       ],
       "id": "23850",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートを抱えてうっとり"
       },
@@ -96,9 +110,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "23853",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "花を添えてありがとう"
@@ -117,7 +135,8 @@
         "ありがとう",
         "花",
         "文字"
-      ]
+      ],
+      "text_ja": "Thank You"
     },
     {
       "description": {
@@ -126,6 +145,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "23854",
       "intent": [
         "apology"
@@ -147,7 +167,8 @@
         "ごめんね",
         "涙",
         "SORRY"
-      ]
+      ],
+      "text_ja": "SORRY…"
     },
     {
       "description": {
@@ -157,6 +178,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "23855",
       "intent": [
         "encourage"
@@ -174,11 +196,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "応援",
         "ポンポン",
         "GO"
-      ]
+      ],
+      "text_ja": "GO! GO!"
     },
     {
       "description": {
@@ -236,6 +262,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "吹き出し",
         "横たわる",
@@ -278,6 +307,9 @@
         "excitement"
       ],
       "id": "23859",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "花柄スカートで踊る"
       },
@@ -291,6 +323,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ダンス",
         "スカート",
@@ -306,6 +341,10 @@
         "joy"
       ],
       "id": "23860",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "魚を追いかける"
       },
@@ -392,6 +431,9 @@
         "love"
       ],
       "id": "23863",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "白いキャラクターに押される"
       },
@@ -502,6 +544,7 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "23867",
       "name": {
         "ja": "眠って夢を見る"
@@ -520,7 +563,8 @@
         "睡眠",
         "横たわる",
         "Zzz"
-      ]
+      ],
+      "text_ja": "Z Z Z"
     },
     {
       "description": {
@@ -642,6 +686,9 @@
         "excitement"
       ],
       "id": "23872",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "息を吹きかける"
       },
@@ -697,6 +744,9 @@
         "excitement"
       ],
       "id": "23874",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ギターを弾いて歌う"
       },
@@ -724,6 +774,7 @@
         "surprise",
         "excitement"
       ],
+      "has_text": true,
       "id": "23875",
       "name": {
         "ja": "叩かれて飛び上がる"
@@ -742,7 +793,8 @@
         "Pow",
         "叩く",
         "飛び上がる"
-      ]
+      ],
+      "text_ja": "Pow!"
     },
     {
       "description": {
@@ -753,6 +805,9 @@
         "tired"
       ],
       "id": "23876",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "水の中で休む"
       },
@@ -781,6 +836,9 @@
         "tired"
       ],
       "id": "23877",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "雨に打たれて横たわる"
       },
@@ -840,6 +898,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "帽子をかぶって祝う"
       },
@@ -868,6 +929,10 @@
         "joy"
       ],
       "id": "23880",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "抱き合って喜ぶ"
       },
@@ -952,6 +1017,9 @@
         "excitement"
       ],
       "id": "23883",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "後ろから蹴り出す"
       },
@@ -980,6 +1048,9 @@
         "excitement"
       ],
       "id": "23884",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "フライパンで料理する"
       },
@@ -1007,6 +1078,9 @@
         "excitement"
       ],
       "id": "23885",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "青い布を広げて構える"
       },
@@ -1089,6 +1163,9 @@
         "excitement"
       ],
       "id": "23888",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "カメラで撮影する"
       },
@@ -1119,6 +1196,9 @@
       "id": "23889",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ライトの中でポーズを取る"

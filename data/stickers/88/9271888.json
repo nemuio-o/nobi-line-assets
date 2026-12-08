@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、返答・あいさつ・質問などのやり取りに使えるフォーマルな敬語表現のスタンプセット（全40種）。"
+    },
+    "tone": "formal"
+  },
   "items": [
     {
       "description": {
@@ -8,10 +18,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "238657342",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human",
+        "text_only"
       ],
       "name": {
         "ja": "OK"
@@ -32,7 +47,8 @@
         "看護師",
         "ナース",
         "笑顔"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -42,10 +58,14 @@
         "disgust",
         "anger"
       ],
+      "has_text": true,
       "id": "238657343",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "NO"
@@ -66,7 +86,8 @@
         "拒否",
         "看護師",
         "ナース"
-      ]
+      ],
+      "text_ja": "NO"
     },
     {
       "description": {
@@ -80,6 +101,9 @@
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "はーい"
@@ -113,6 +137,9 @@
       "intent": [
         "agree",
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "うんうん"
@@ -148,6 +175,9 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "出勤（いってきま）"
       },
@@ -182,6 +212,9 @@
         "celebrate",
         "farewell"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "退勤（おわったー）"
       },
@@ -214,6 +247,9 @@
       "id": "238657348",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "もう帰りたい"
@@ -248,6 +284,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "今日の勤務は？"
       },
@@ -280,6 +319,10 @@
       "id": "238657350",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "日勤"
@@ -314,6 +357,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "早番"
       },
@@ -345,6 +391,9 @@
       "id": "238657352",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "遅番"
@@ -379,6 +428,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "準夜"
       },
@@ -410,6 +462,9 @@
       "id": "238657354",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "深夜入り"
@@ -444,6 +499,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "明け"
       },
@@ -476,6 +534,9 @@
       "id": "238657356",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "休憩中"
@@ -510,6 +571,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "休み"
       },
@@ -542,6 +607,9 @@
       "intent": [
         "question",
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "話しかけてもいいですか？"
@@ -577,6 +645,9 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "よろしくお願いします"
       },
@@ -590,6 +661,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "よろしくお願いします",
         "挨拶",
@@ -609,6 +683,9 @@
       "id": "238657360",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "おめでとうございます"
@@ -643,6 +720,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "ありがとうございます"
       },
@@ -656,6 +737,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ありがとうございます",
         "感謝",
@@ -676,6 +760,9 @@
       "intent": [
         "question",
         "comfort"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "どうしました？"
@@ -711,6 +798,9 @@
         "question",
         "refuse"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "きこえません"
       },
@@ -743,6 +833,9 @@
       "id": "238657364",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ドキドキ"
@@ -777,6 +870,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "つらたん"
       },
@@ -810,6 +906,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "おはよう"
       },
@@ -823,6 +923,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おはよう",
         "朝",
@@ -843,6 +946,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "おやすみ"
       },
@@ -856,6 +963,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おやすみ",
         "ベッド",
@@ -876,6 +986,9 @@
       "intent": [
         "celebrate",
         "thanks"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ぱぁぁ"
@@ -908,6 +1021,9 @@
       "id": "238657369",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ぷんぷん"
@@ -943,6 +1059,9 @@
         "greeting",
         "farewell"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "笑顔で手を振る"
       },
@@ -975,6 +1094,9 @@
       "id": "238657371",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "んー"
@@ -1010,6 +1132,10 @@
         "answer",
         "agree"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "電球が光ってひらめく"
       },
@@ -1041,6 +1167,10 @@
       "id": "238657373",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "てへぺろ"
@@ -1076,6 +1206,9 @@
         "question",
         "apology"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "インシデント!?"
       },
@@ -1089,6 +1222,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro",
+        "minimal"
+      ],
       "tags": [
         "インシデント",
         "焦り",
@@ -1108,6 +1245,10 @@
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "カンファレンス始めます"
@@ -1143,6 +1284,9 @@
         "request",
         "greeting"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "つんつん（注射器）"
       },
@@ -1175,6 +1319,9 @@
       "id": "238657377",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "がんばれ!!"
@@ -1210,6 +1357,9 @@
         "answer",
         "ok"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "看護師ですから"
       },
@@ -1223,6 +1373,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "看護師ですから",
         "プロ",
@@ -1244,6 +1397,10 @@
         "comfort",
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "お疲れさま（もみもみ）"
       },
@@ -1257,6 +1414,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お疲れ様",
         "マッサージ",
@@ -1273,9 +1433,13 @@
         "tired",
         "fear"
       ],
+      "has_text": true,
       "id": "238657380",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "超勤"
@@ -1296,7 +1460,8 @@
         "忙しい",
         "看護師",
         "ナース"
-      ]
+      ],
+      "text_ja": "超勤"
     },
     {
       "description": {
@@ -1310,6 +1475,9 @@
       "intent": [
         "greeting",
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ドアップで見つめる"

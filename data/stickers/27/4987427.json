@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、お願い・同意・謝罪などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -7,9 +17,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "94950278",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "登録を案内するお団子頭の女性"
@@ -30,7 +44,8 @@
         "登録",
         "案内",
         "お願い"
-      ]
+      ],
+      "text_ja": "こちらから登録おねがいしまーす"
     },
     {
       "description": {
@@ -40,9 +55,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "94950279",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "良の札を掲げておすすめする女性"
@@ -63,7 +82,8 @@
         "良",
         "紹介",
         "笑顔"
-      ]
+      ],
+      "text_ja": "オススメです"
     },
     {
       "description": {
@@ -73,9 +93,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "94950280",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "ハートに囲まれて感謝する女性"
@@ -90,13 +115,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "女性",
         "ありがとう",
         "感謝",
         "ハート",
         "敬語"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -106,9 +136,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "94950281",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "両手を広げて感謝を伝える女性"
@@ -129,7 +163,8 @@
         "感謝",
         "笑顔",
         "嬉しい"
-      ]
+      ],
+      "text_ja": "ありがとう！"
     },
     {
       "description": {
@@ -139,9 +174,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "94950282",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "ペコリとお辞儀して頼む女性"
@@ -156,13 +196,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "女性",
         "お願いします",
         "ペコリ",
         "お辞儀",
         "敬語"
-      ]
+      ],
+      "text_ja": "おねがいします"
     },
     {
       "description": {
@@ -171,7 +215,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "94950283",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "両手を振って待機する女性"
       },
@@ -191,7 +239,8 @@
         "笑顔",
         "手を振る",
         "歓迎"
-      ]
+      ],
+      "text_ja": "待ってまーす"
     },
     {
       "description": {
@@ -200,7 +249,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "94950284",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "スマホでタダポチを楽しむ女性"
       },
@@ -220,7 +274,8 @@
         "タダポチ",
         "ポイ活",
         "お得"
-      ]
+      ],
+      "text_ja": "タダポチ"
     },
     {
       "description": {
@@ -230,7 +285,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "94950285",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "星に囲まれて両手を上げ喜ぶ女性"
       },
@@ -250,7 +310,8 @@
         "喜び",
         "星",
         "笑顔"
-      ]
+      ],
+      "text_ja": "わーい"
     },
     {
       "description": {
@@ -260,9 +321,13 @@
         "surprise",
         "sadness"
       ],
+      "has_text": true,
       "id": "94950286",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "頭を押さえて失敗を嘆く女性"
@@ -283,7 +348,8 @@
         "やっちゃった",
         "うっかり",
         "焦る"
-      ]
+      ],
+      "text_ja": "やっちゃった"
     },
     {
       "description": {
@@ -292,10 +358,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "94950287",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "ウインクして親指を立てる女性"
@@ -310,13 +381,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女性",
         "OK",
         "了解",
         "ウインク",
         "サムズアップ"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -326,7 +401,12 @@
         "sadness",
         "surprise"
       ],
+      "has_text": true,
       "id": "94950288",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "割れたハートとともにショックを受ける女性"
       },
@@ -346,7 +426,8 @@
         "ショック",
         "涙",
         "落ち込む"
-      ]
+      ],
+      "text_ja": "ガーン"
     },
     {
       "description": {
@@ -356,10 +437,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "94950289",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "深く頭を下げて挨拶する女性"
@@ -374,13 +459,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "女性",
         "よろしくお願いします",
         "お辞儀",
         "挨拶",
         "敬語"
-      ]
+      ],
+      "text_ja": "よろしくおねがいします"
     },
     {
       "description": {
@@ -390,9 +479,13 @@
         "fear",
         "excitement"
       ],
+      "has_text": true,
       "id": "94950290",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "両手を合わせて必死に頼み込む女性"
@@ -413,7 +506,8 @@
         "必死",
         "頼む",
         "祈る"
-      ]
+      ],
+      "text_ja": "おねがいっ"
     },
     {
       "description": {
@@ -423,9 +517,13 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "94950291",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "お腹に手を添えて優しく返す女性"
@@ -440,13 +538,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "女性",
         "どういたしまして",
         "丁寧",
         "笑顔",
         "敬語"
-      ]
+      ],
+      "text_ja": "どういたしまして"
     },
     {
       "description": {
@@ -456,10 +558,14 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "94950292",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "苦笑いで手を振って否定する女性"
@@ -480,7 +586,8 @@
         "ないない",
         "謙遜",
         "苦笑い"
-      ]
+      ],
+      "text_ja": "ないない"
     },
     {
       "description": {
@@ -489,7 +596,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "94950293",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "硬貨が入るピンクのブタの貯金箱"
       },
@@ -503,13 +614,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "貯金箱",
         "ブタ",
         "お小遣い",
         "節約",
         "ポイ活"
-      ]
+      ],
+      "text_ja": "お小遣い付き"
     },
     {
       "description": {
@@ -519,7 +634,11 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "94950294",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "両拳を握ってお得な祭りに沸く女性"
       },
@@ -539,7 +658,8 @@
         "お得",
         "興奮",
         "セール"
-      ]
+      ],
+      "text_ja": "祭だー！"
     },
     {
       "description": {
@@ -549,7 +669,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "94950295",
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "ポイントの山に囲まれて微笑む女性"
       },
@@ -569,7 +695,8 @@
         "ポイント",
         "貯金",
         "節約"
-      ]
+      ],
+      "text_ja": "ちりつも"
     },
     {
       "description": {
@@ -579,7 +706,11 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "94950296",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "机に突っ伏してポイ活に疲れる女性"
       },
@@ -599,7 +730,8 @@
         "疲労",
         "ずーん",
         "ぐったり"
-      ]
+      ],
+      "text_ja": "ポイ活疲れ"
     },
     {
       "description": {
@@ -609,10 +741,14 @@
         "fear",
         "calm"
       ],
+      "has_text": true,
       "id": "94950297",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "両腕でバツを作り拡散禁止を伝える女性"
@@ -633,7 +769,8 @@
         "禁止",
         "バツ",
         "注意"
-      ]
+      ],
+      "text_ja": "拡散NGですっ"
     },
     {
       "description": {
@@ -642,7 +779,12 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "94950298",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "無心でスマホを連打し続ける女性"
       },
@@ -662,7 +804,8 @@
         "ポチポチ",
         "操作",
         "集中"
-      ]
+      ],
+      "text_ja": "ポチポチ"
     },
     {
       "description": {
@@ -673,6 +816,10 @@
         "tired"
       ],
       "id": "94950299",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ノートパソコンを猛烈に打つ女性"
       },
@@ -701,9 +848,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "94950300",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "条件の紙を掲げて注意を促す女性"
@@ -724,7 +875,8 @@
         "確認",
         "注意",
         "案内"
-      ]
+      ],
+      "text_ja": "よく読んでね！"
     },
     {
       "description": {
@@ -734,9 +886,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "94950301",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "安心と書かれたハートを抱く女性"
@@ -751,13 +908,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女性",
         "安心",
         "ハート",
         "ほっとする",
         "笑顔"
-      ]
+      ],
+      "text_ja": "安心"
     },
     {
       "description": {
@@ -767,7 +928,12 @@
         "love",
         "excitement"
       ],
+      "has_text": true,
       "id": "94950302",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "目をハートにして神案件にときめく女性"
       },
@@ -781,13 +947,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女性",
         "神案件",
         "ハート目",
         "お得",
         "興奮"
-      ]
+      ],
+      "text_ja": "神案件"
     },
     {
       "description": {
@@ -797,7 +967,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "94950303",
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "目を輝かせて高還元を喜ぶ女性"
       },
@@ -811,13 +987,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "女性",
         "高還元",
         "ポイント",
         "キラキラ",
         "お得"
-      ]
+      ],
+      "text_ja": "高還元"
     },
     {
       "description": {
@@ -827,7 +1007,11 @@
         "fear",
         "excitement"
       ],
+      "has_text": true,
       "id": "94950304",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "締切に間に合うよう全力疾走する女性"
       },
@@ -847,7 +1031,8 @@
         "急ぐ",
         "ダッシュ",
         "焦る"
-      ]
+      ],
+      "text_ja": "〆切"
     },
     {
       "description": {
@@ -856,7 +1041,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "94950305",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ダメの旗を持って無効に泣く女性"
       },
@@ -876,7 +1065,8 @@
         "失敗",
         "号泣",
         "ショック"
-      ]
+      ],
+      "text_ja": "無効"
     },
     {
       "description": {
@@ -885,9 +1075,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "94950306",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "机に頬杖をついて感心する女性"
@@ -908,7 +1102,8 @@
         "納得",
         "聞く",
         "感心"
-      ]
+      ],
+      "text_ja": "ふむふむ"
     },
     {
       "description": {
@@ -918,7 +1113,11 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "94950307",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "壁の陰からチラッと覗き見る女性"
       },
@@ -938,7 +1137,8 @@
         "覗く",
         "様子見",
         "ひょっこり"
-      ]
+      ],
+      "text_ja": "チラッ"
     },
     {
       "description": {
@@ -947,7 +1147,11 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "94950308",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "腕を組んで首を傾げ悩む女性"
       },
@@ -967,7 +1171,8 @@
         "悩む",
         "考える",
         "迷う"
-      ]
+      ],
+      "text_ja": "うーん"
     },
     {
       "description": {
@@ -977,7 +1182,12 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "94950309",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "ケーキを前に嬉しそうにする女性"
       },
@@ -997,7 +1207,8 @@
         "ケーキ",
         "休憩",
         "甘いもの"
-      ]
+      ],
+      "text_ja": "おやつタイム"
     },
     {
       "description": {
@@ -1006,9 +1217,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "94950310",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "涙を浮かべて申し訳なさそうに謝る女性"
@@ -1023,13 +1238,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "女性",
         "ごめんなさい",
         "謝罪",
         "涙",
         "敬語"
-      ]
+      ],
+      "text_ja": "ごめんなさい"
     },
     {
       "description": {
@@ -1039,9 +1258,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "94950311",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "首を傾げて知っているか尋ねる女性"
@@ -1062,7 +1285,8 @@
         "知ってますか",
         "紹介",
         "笑顔"
-      ]
+      ],
+      "text_ja": "知ってますか？"
     },
     {
       "description": {
@@ -1071,7 +1295,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "94950312",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "一押しの札を掲げるおすすめ上手な女性"
       },
@@ -1091,7 +1319,8 @@
         "一押し",
         "案件",
         "紹介"
-      ]
+      ],
+      "text_ja": "オススメ案件"
     },
     {
       "description": {
@@ -1100,7 +1329,12 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "94950313",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "空の財布を逆さにして赤字を嘆く女性"
       },
@@ -1120,7 +1354,8 @@
         "財布",
         "金欠",
         "節約"
-      ]
+      ],
+      "text_ja": "赤字です…"
     },
     {
       "description": {
@@ -1129,7 +1364,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "94950314",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "節約の巻物を広げて決意する女性"
       },
@@ -1149,7 +1388,8 @@
         "巻物",
         "家計",
         "決意"
-      ]
+      ],
+      "text_ja": "節約"
     },
     {
       "description": {
@@ -1159,7 +1399,12 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "94950315",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ノートパソコンでブログを書く女性"
       },
@@ -1179,7 +1424,8 @@
         "パソコン",
         "発信",
         "笑顔"
-      ]
+      ],
+      "text_ja": "ブログやってます"
     },
     {
       "description": {
@@ -1190,6 +1436,9 @@
         "excitement"
       ],
       "id": "94950316",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "100%還元に目を細めて喜ぶ女性"
       },
@@ -1219,7 +1468,11 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "94950317",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "カタツムリ姿でのんびり進む女性"
       },
@@ -1239,7 +1492,8 @@
         "カタツムリ",
         "のんびり",
         "リラックス"
-      ]
+      ],
+      "text_ja": "マイペースにやってます"
     }
   ],
   "license": "CC0-1.0",

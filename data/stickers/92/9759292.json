@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、質問・別れ・おやすみ・返答などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,10 @@
       "id": "254597478",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "紙吹雪の中でありがとう！と跳ねる黒猫シェフ"
@@ -44,6 +59,9 @@
       "id": "254597479",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ミントストライプ背景のCLOSED看板"
@@ -79,6 +97,9 @@
         "question",
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "大丈夫？と気遣う黒猫シェフ"
       },
@@ -111,6 +132,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "誰？と怪訝そうに尋ねる黒猫シェフ"
       },
@@ -124,6 +148,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "黒猫",
         "シェフ",
@@ -153,6 +180,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "どーせ",
         "いじける",
@@ -170,6 +200,9 @@
         "confusion"
       ],
       "id": "254597483",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "両手を上げてどうしよう！？と焦る白猫コック"
       },
@@ -203,6 +236,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "赤い旗を振ってファイト！と応援する黒猫シェフ"
       },
@@ -231,9 +267,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "254597485",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "コック帽を外して土下座でごめんと言う黒猫シェフ"
@@ -254,7 +294,8 @@
         "ごめん",
         "土下座",
         "謝罪"
-      ]
+      ],
+      "text_ja": "ごめん"
     },
     {
       "description": {
@@ -264,9 +305,13 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "254597486",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "土鍋を抱えてご自愛くださいと気遣う黒猫シェフ"
@@ -287,7 +332,8 @@
         "ご自愛ください",
         "鍋",
         "気遣い"
-      ]
+      ],
+      "text_ja": "ご自愛"
     },
     {
       "description": {
@@ -298,6 +344,9 @@
         "sadness"
       ],
       "id": "254597487",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "コック帽を落としてはぁぁぁぁと項垂れる黒猫シェフ"
       },
@@ -328,6 +377,10 @@
         "surprise"
       ],
       "id": "254597488",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "大きな電球が灯りひらめいた！と喜ぶ黒猫シェフ"
       },
@@ -358,6 +411,10 @@
         "joy"
       ],
       "id": "254597489",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "目玉焼きのフライパンとおなかすいたーのイラスト"
       },
@@ -371,6 +428,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "フライパン",
         "目玉焼き",
@@ -391,6 +451,9 @@
       "intent": [
         "question",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "赤ワインを差し出していかがかな？と尋ねる猫"
@@ -423,6 +486,10 @@
       "id": "254597491",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "スマホを耳に当て今どこ？と尋ねる黒猫シェフ"
@@ -457,6 +524,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "親指を立てていってらっしゃーいと見送る白猫コック"
       },
@@ -487,6 +557,9 @@
         "gratitude"
       ],
       "id": "254597493",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "胸の前で手を握り感激！と喜ぶ白猫コック"
       },
@@ -500,6 +573,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "白猫",
         "シェフ",
@@ -516,7 +592,13 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "254597494",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "大きなハートとシャンパンのLOVE猫"
       },
@@ -530,13 +612,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "LOVE",
         "ハート",
         "シャンパン",
         "愛情"
-      ]
+      ],
+      "text_ja": "LOVE"
     },
     {
       "description": {
@@ -549,6 +635,9 @@
       "id": "254597495",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "横になってまだぁ？と待ちくたびれる黒猫シェフ"
@@ -581,6 +670,9 @@
       "id": "254597496",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "驚いてマジ？！と聞き返す黒猫シェフ"
@@ -615,6 +707,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "手を上げてまたねーと見送る白猫コック"
       },
@@ -647,6 +742,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "背中を向けて…泣いていい？と落ち込む黒猫シェフ"
       },
@@ -675,10 +773,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "254597499",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "花に囲まれてOK!のボードを掲げる黒猫シェフ"
@@ -693,13 +796,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "黒猫",
         "シェフ",
         "OK",
         "花",
         "了解"
-      ]
+      ],
+      "text_ja": "OK!"
     },
     {
       "description": {
@@ -709,10 +816,14 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "254597500",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "しずくに囲まれてNG!のボードを掲げる白猫コック"
@@ -727,13 +838,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "白猫",
         "シェフ",
         "NG",
         "拒否",
         "ダメ"
-      ]
+      ],
+      "text_ja": "NG!"
     },
     {
       "description": {
@@ -746,6 +861,9 @@
       "id": "254597501",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "パジャマとナイトキャップでスヤァ…と眠る黒猫"
@@ -780,6 +898,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "布団をたたいておきろ！と起こす黒猫シェフ"
       },
@@ -813,6 +935,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "オムライスを運んでおはようございますの黒猫シェフ"
       },
@@ -826,6 +951,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "黒猫",
         "シェフ",
@@ -841,9 +969,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "254597504",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "メニュー帳を抱えて少々お待ち下さいと言う黒猫シェフ"
@@ -858,13 +990,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "黒猫",
         "シェフ",
         "少々お待ち下さい",
         "メニュー",
         "敬語"
-      ]
+      ],
+      "text_ja": "menu"
     },
     {
       "description": {
@@ -878,6 +1014,10 @@
       "intent": [
         "answer",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "銀のクローシュを運んでお待たせいたしましたの黒猫シェフ"
@@ -912,6 +1052,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ガーランドとクラッカーでおめでとうと祝う猫"
       },
@@ -941,7 +1084,11 @@
         "sadness",
         "disgust"
       ],
+      "has_text": true,
       "id": "254597507",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ネコお断りの看板を見て世知辛い…と嘆く黒猫シェフ"
       },
@@ -955,13 +1102,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "黒猫",
         "シェフ",
         "世知辛い",
         "看板",
         "シュール"
-      ]
+      ],
+      "text_ja": "ネコお断り"
     },
     {
       "description": {
@@ -974,6 +1125,9 @@
       "id": "254597508",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "コック帽が浮くほどすごい！と驚く黒猫シェフ"
@@ -1009,6 +1163,9 @@
         "agree",
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "オレンジ背景で素敵だと思いますと褒める猫"
       },
@@ -1022,6 +1179,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "猫",
         "素敵だと思います",
@@ -1039,6 +1200,9 @@
         "love"
       ],
       "id": "254597510",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ピンク背景で照れますと頬を押さえる猫"
       },
@@ -1052,6 +1216,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "照れます",
@@ -1067,7 +1234,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "254597511",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "洋式トイレにジャーと流すイラスト"
       },
@@ -1081,13 +1252,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "トイレ",
         "ジャー",
         "水に流す",
         "シュール",
         "ネタ"
-      ]
+      ],
+      "text_ja": "ジャー"
     },
     {
       "description": {
@@ -1097,9 +1272,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "254597512",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "公園の時計の前で着いたよと手を振る黒猫シェフ"
@@ -1120,7 +1301,8 @@
         "着いたよ",
         "到着",
         "待ち合わせ"
-      ]
+      ],
+      "text_ja": "着いたよ"
     },
     {
       "description": {
@@ -1131,6 +1313,10 @@
         "anger"
       ],
       "id": "254597513",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "白いシーツを被ってうらめしゃーとお化けになる黒猫"
       },
@@ -1159,7 +1345,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "254597514",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "花に囲まれてうれしいにゃと微笑む白猫コック"
       },
@@ -1173,13 +1364,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "白猫",
         "シェフ",
         "うれしいにゃ",
         "花",
         "喜び"
-      ]
+      ],
+      "text_ja": "うれしいにゃ"
     },
     {
       "description": {
@@ -1191,6 +1386,9 @@
       "id": "254597515",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "堂々と正面を向き私だ。と名乗る黒猫シェフ"
@@ -1220,9 +1418,13 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "254597516",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "両手を広げてWhy?と首を傾げる黒猫シェフ"
@@ -1243,7 +1445,8 @@
         "Why",
         "疑問",
         "なぜ"
-      ]
+      ],
+      "text_ja": "Why?"
     },
     {
       "description": {
@@ -1253,9 +1456,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "254597517",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ハートを飛ばしてやったぁ！と跳ねる白猫コック"
@@ -1270,13 +1478,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "白猫",
         "シェフ",
         "やったぁ",
         "ハート",
         "歓喜"
-      ]
+      ],
+      "text_ja": "やったぁ！"
     }
   ],
   "license": "CC0-1.0",

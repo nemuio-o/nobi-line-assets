@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "partner",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、同意・否定・NG・了解・OKなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +19,9 @@
         "love"
       ],
       "id": "18703",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートに囲まれて祈る"
       },
@@ -33,6 +47,9 @@
         "love"
       ],
       "id": "18704",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートを抱えてうっとりする"
       },
@@ -58,6 +75,9 @@
         "love"
       ],
       "id": "18705",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "投げキスをする"
       },
@@ -133,6 +153,9 @@
         "sadness"
       ],
       "id": "18708",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートを割って泣く"
       },
@@ -146,6 +169,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "涙"
       ]
@@ -196,6 +222,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おじぎ"
       ]
@@ -508,6 +537,9 @@
         "joy"
       ],
       "id": "18723",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ウインクして喜ぶ"
       },
@@ -533,6 +565,9 @@
         "joy"
       ],
       "id": "18724",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "花を添えて笑う"
       },
@@ -582,6 +617,7 @@
       "emotion": [
         "gratitude"
       ],
+      "has_text": true,
       "id": "18726",
       "intent": [
         "thanks"
@@ -601,7 +637,8 @@
       },
       "tags": [
         "感謝"
-      ]
+      ],
+      "text_ja": "Thank you!"
     },
     {
       "description": {
@@ -786,6 +823,9 @@
         "joy"
       ],
       "id": "18734",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "音符とともに口ずさむ"
       },
@@ -799,6 +839,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "音符"
       ]
@@ -836,6 +879,10 @@
         "love"
       ],
       "id": "18736",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "紫色の仲間と寄り添う"
       },
@@ -849,6 +896,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "寄り添う"
       ]
@@ -874,6 +924,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "くつろぐ"
       ]
@@ -886,6 +939,9 @@
         "tired"
       ],
       "id": "18738",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ベッドで眠る"
       },
@@ -899,6 +955,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "眠る"
       ]
@@ -910,6 +969,7 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "18739",
       "intent": [
         "no",
@@ -930,7 +990,8 @@
       },
       "tags": [
         "拒否"
-      ]
+      ],
+      "text_ja": "NO!!!"
     },
     {
       "description": {
@@ -939,6 +1000,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "18740",
       "intent": [
         "ok",
@@ -959,7 +1021,8 @@
       },
       "tags": [
         "返事"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -969,6 +1032,9 @@
         "love"
       ],
       "id": "18741",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートを背負って笑う"
       },
@@ -982,6 +1048,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハート"
       ]

@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "family",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "食べ物・グルメモチーフを中心に、返答・質問・慰め・気遣いなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +19,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "946210409",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "food",
+        "object"
       ],
       "name": {
         "ja": "お椀キャラの食事確認「ごはん食べた？」"
@@ -31,7 +47,8 @@
         "食事連絡",
         "家族",
         "質問"
-      ]
+      ],
+      "text_ja": "ごはん食べた？"
     },
     {
       "description": {
@@ -40,9 +57,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "946210410",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "笑顔のお椀キャラ「ごはん食べたよ」"
@@ -63,7 +85,8 @@
         "報告",
         "笑顔",
         "食事"
-      ]
+      ],
+      "text_ja": "ごはん食べたよ"
     },
     {
       "description": {
@@ -73,10 +96,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "946210411",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "チェック印のお椀キャラ「朝ごはんOK」"
@@ -97,7 +125,8 @@
         "OK",
         "報告",
         "朝食"
-      ]
+      ],
+      "text_ja": "朝ごはんOK"
     },
     {
       "description": {
@@ -106,10 +135,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "946210412",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "びっくり印のお椀キャラ「昼ごはんOK」"
@@ -130,7 +163,8 @@
         "OK",
         "ランチ",
         "報告"
-      ]
+      ],
+      "text_ja": "昼ごはんOK"
     },
     {
       "description": {
@@ -139,10 +173,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "946210413",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "穏やかなお椀キャラ「夜ごはんOK」"
@@ -163,7 +201,8 @@
         "OK",
         "夕食",
         "報告"
-      ]
+      ],
+      "text_ja": "夜ごはんOK"
     },
     {
       "description": {
@@ -173,9 +212,13 @@
         "calm",
         "excitement"
       ],
+      "has_text": true,
       "id": "946210414",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "汗を浮かべるお椀キャラ「今から作るよ」"
@@ -196,7 +239,8 @@
         "料理",
         "今から作るよ",
         "連絡"
-      ]
+      ],
+      "text_ja": "今から作るよ"
     },
     {
       "description": {
@@ -206,6 +250,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "946210415",
       "intent": [
         "answer"
@@ -229,7 +274,8 @@
         "報告",
         "食事",
         "連絡"
-      ]
+      ],
+      "text_ja": "外食してきた"
     },
     {
       "description": {
@@ -239,9 +285,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "946210416",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "目がハートのお椀キャラ「お腹いっぱい」"
@@ -256,13 +307,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "お椀",
         "お腹いっぱい",
         "満腹",
         "満足",
         "花"
-      ]
+      ],
+      "text_ja": "お腹いっぱい"
     },
     {
       "description": {
@@ -272,6 +327,7 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "946210417",
       "intent": [
         "thanks"
@@ -289,13 +345,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "お椀",
         "おいしかった",
         "感想",
         "キラキラ",
         "食事"
-      ]
+      ],
+      "text_ja": "おいしかった"
     },
     {
       "description": {
@@ -305,9 +365,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "946210418",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "スマホを掲げるお椀キャラ「野菜も食べたよ」"
@@ -328,7 +392,8 @@
         "健康",
         "食事報告",
         "連絡"
-      ]
+      ],
+      "text_ja": "野菜も食べたよ"
     },
     {
       "description": {
@@ -338,6 +403,7 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "946210419",
       "intent": [
         "question",
@@ -362,7 +428,8 @@
         "気遣い",
         "健康",
         "質問"
-      ]
+      ],
+      "text_ja": "水分とった？"
     },
     {
       "description": {
@@ -372,9 +439,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "946210420",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "にっこり答えるお椀キャラ「お茶飲んだよ」"
@@ -395,7 +466,8 @@
         "水分補給",
         "報告",
         "笑顔"
-      ]
+      ],
+      "text_ja": "お茶飲んだよ"
     },
     {
       "description": {
@@ -406,6 +478,9 @@
         "confusion"
       ],
       "id": "946210421",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "少し照れるお椀キャラ「おやつ食べすぎた」"
       },
@@ -436,6 +511,9 @@
         "tired"
       ],
       "id": "946210422",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "困り顔のお椀キャラ「冷蔵庫に何もない」"
       },
@@ -464,10 +542,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "946210423",
       "intent": [
         "farewell",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "出かけるお椀キャラ「買い物行ってくる」"
@@ -488,7 +570,8 @@
         "外出",
         "連絡",
         "スーパー"
-      ]
+      ],
+      "text_ja": "買い物行ってくる"
     },
     {
       "description": {
@@ -498,6 +581,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "946210424",
       "intent": [
         "answer"
@@ -521,7 +605,8 @@
         "報告",
         "連絡",
         "食料品"
-      ]
+      ],
+      "text_ja": "買い物したよ"
     },
     {
       "description": {
@@ -531,6 +616,7 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "946210425",
       "intent": [
         "thanks",
@@ -555,7 +641,8 @@
         "ありがとう",
         "荷物",
         "感謝"
-      ]
+      ],
+      "text_ja": "届いたよ、ありがとう"
     },
     {
       "description": {
@@ -565,9 +652,13 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "946210426",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "目がハートのお椀キャラ「送ったもの届いた？」"
@@ -588,7 +679,8 @@
         "確認",
         "荷物",
         "家族"
-      ]
+      ],
+      "text_ja": "送ったもの届いた？"
     },
     {
       "description": {
@@ -598,6 +690,7 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "946210427",
       "intent": [
         "thanks"
@@ -621,7 +714,8 @@
         "ありがとう",
         "家族",
         "感謝"
-      ]
+      ],
+      "text_ja": "仕送りありがとう"
     },
     {
       "description": {
@@ -631,9 +725,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "946210428",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "花を添えたお椀キャラ「煮物作ったよ」"
@@ -648,13 +747,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "お椀",
         "煮物",
         "料理",
         "自炊",
         "報告"
-      ]
+      ],
+      "text_ja": "煮物作ったよ"
     },
     {
       "description": {
@@ -664,9 +767,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "946210429",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "キラキラのお椀キャラ「味噌汁作ったよ」"
@@ -681,13 +788,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "お椀",
         "味噌汁",
         "料理",
         "自炊",
         "報告"
-      ]
+      ],
+      "text_ja": "味噌汁作ったよ"
     },
     {
       "description": {
@@ -701,6 +812,10 @@
       "intent": [
         "request",
         "question"
+      ],
+      "motif": [
+        "food",
+        "object"
       ],
       "name": {
         "ja": "スマホを持つ笑顔のお椀キャラ「レシピ教えて」"
@@ -735,6 +850,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "尋ねるお椀キャラ「味付けどうするの？」"
       },
@@ -764,6 +882,7 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "946210432",
       "intent": [
         "request"
@@ -787,7 +906,8 @@
         "約束",
         "誘い",
         "食事"
-      ]
+      ],
+      "text_ja": "今度一緒に食べよう"
     },
     {
       "description": {
@@ -797,9 +917,13 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "946210433",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ハートを添えるお椀キャラ「帰省するね」"
@@ -814,13 +938,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "お椀",
         "帰省",
         "家族",
         "連絡",
         "実家"
-      ]
+      ],
+      "text_ja": "帰省するね"
     },
     {
       "description": {
@@ -830,10 +958,14 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "946210434",
       "intent": [
         "comfort",
         "request"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "星を添えて迎えるお椀キャラ「帰っておいで」"
@@ -854,7 +986,8 @@
         "実家",
         "家族",
         "歓迎"
-      ]
+      ],
+      "text_ja": "帰っておいで"
     },
     {
       "description": {
@@ -864,6 +997,7 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "946210435",
       "intent": [
         "answer"
@@ -887,7 +1021,8 @@
         "仕送り",
         "家族",
         "連絡"
-      ]
+      ],
+      "text_ja": "野菜送ったよ"
     },
     {
       "description": {
@@ -897,9 +1032,13 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "946210436",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "目がハートのお椀キャラ「米送ったよ」"
@@ -920,7 +1059,8 @@
         "仕送り",
         "家族",
         "連絡"
-      ]
+      ],
+      "text_ja": "米送ったよ"
     },
     {
       "description": {
@@ -930,6 +1070,7 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "946210437",
       "intent": [
         "question"
@@ -953,7 +1094,8 @@
         "買い物",
         "仕送り",
         "質問"
-      ]
+      ],
+      "text_ja": "足りないものある？"
     },
     {
       "description": {
@@ -963,6 +1105,7 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "946210438",
       "intent": [
         "greeting",
@@ -987,7 +1130,8 @@
         "安否確認",
         "家族",
         "挨拶"
-      ]
+      ],
+      "text_ja": "元気でやってる？"
     },
     {
       "description": {
@@ -997,10 +1141,14 @@
         "love",
         "sadness"
       ],
+      "has_text": true,
       "id": "946210439",
       "intent": [
         "question",
         "comfort"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "寄り添うお椀キャラ「寂しくない？」"
@@ -1021,7 +1169,8 @@
         "気遣い",
         "家族",
         "一人暮らし"
-      ]
+      ],
+      "text_ja": "寂しくない？"
     },
     {
       "description": {
@@ -1030,9 +1179,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "946210440",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "花と笑顔のお椀キャラ「友達と食べたよ」"
@@ -1047,13 +1200,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "お椀",
         "友達",
         "食事報告",
         "笑顔",
         "花"
-      ]
+      ],
+      "text_ja": "友達と食べたよ"
     },
     {
       "description": {
@@ -1063,6 +1220,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "946210441",
       "intent": [
         "answer"
@@ -1080,13 +1238,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "お椀",
         "鍋",
         "夕食",
         "献立",
         "報告"
-      ]
+      ],
+      "text_ja": "今日は鍋にした"
     },
     {
       "description": {
@@ -1096,9 +1258,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "946210442",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "food",
+        "object"
       ],
       "name": {
         "ja": "スマホ印のお椀キャラ「今日はカレー」"
@@ -1119,7 +1286,8 @@
         "夕食",
         "献立",
         "報告"
-      ]
+      ],
+      "text_ja": "今日はカレー"
     },
     {
       "description": {
@@ -1128,9 +1296,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "946210443",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ほっとするお椀キャラ「今日は麺にした」"
@@ -1151,7 +1323,8 @@
         "ごはん",
         "献立",
         "報告"
-      ]
+      ],
+      "text_ja": "今日は麺にした"
     },
     {
       "description": {
@@ -1161,6 +1334,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "946210444",
       "intent": [
         "answer"
@@ -1184,7 +1358,8 @@
         "残さず食べたよ",
         "食事報告",
         "健康"
-      ]
+      ],
+      "text_ja": "残さず食べたよ"
     },
     {
       "description": {
@@ -1194,9 +1369,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "946210445",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ハートとウインクのお椀キャラ「ごちそうさま」"
@@ -1211,13 +1390,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "お椀",
         "ごちそうさま",
         "食後",
         "感謝",
         "挨拶"
-      ]
+      ],
+      "text_ja": "ごちそうさま"
     },
     {
       "description": {
@@ -1227,9 +1410,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "946210446",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "目がハートで喜ぶお椀キャラ「いただきます」"
@@ -1250,7 +1438,8 @@
         "食事",
         "挨拶",
         "ハート目"
-      ]
+      ],
+      "text_ja": "いただきます"
     },
     {
       "description": {
@@ -1260,10 +1449,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "946210447",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "チェック印のお椀キャラ「明日もちゃんと食べるね」"
@@ -1284,7 +1477,8 @@
         "健康",
         "食事",
         "家族"
-      ]
+      ],
+      "text_ja": "明日もちゃんと食べるね"
     },
     {
       "description": {
@@ -1294,6 +1488,7 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "946210448",
       "intent": [
         "comfort",
@@ -1318,7 +1513,8 @@
         "労い",
         "健康",
         "励まし"
-      ]
+      ],
+      "text_ja": "食べて寝るのが一番"
     }
   ],
   "license": "CC0-1.0",

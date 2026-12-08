@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "大きな文字表現を中心に、同意・返答・了解・OKなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -7,9 +17,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "166062110",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "筆文字「おはようございます！！」"
@@ -24,12 +38,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "おはよう",
         "敬語",
         "気合"
-      ]
+      ],
+      "text_ja": "おはようございます！！"
     },
     {
       "description": {
@@ -38,9 +57,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "166062111",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "筆文字「お世話になっております！！」"
@@ -55,11 +78,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "お世話になっております",
         "敬語"
-      ]
+      ],
+      "text_ja": "お世話になっております！！"
     },
     {
       "description": {
@@ -68,10 +96,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "166062112",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "筆文字「はい！！」"
@@ -86,11 +118,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "はい",
         "返事"
-      ]
+      ],
+      "text_ja": "はい！！"
     },
     {
       "description": {
@@ -99,10 +135,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "166062113",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "筆文字「いいえ！！」"
@@ -117,11 +157,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "いいえ",
         "否定"
-      ]
+      ],
+      "text_ja": "いいえ！！"
     },
     {
       "description": {
@@ -130,10 +174,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "166062114",
       "intent": [
         "agree",
         "answer"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "筆文字「そうですね！！」"
@@ -148,11 +196,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "そうですね",
         "同意"
-      ]
+      ],
+      "text_ja": "そうですね！！"
     },
     {
       "description": {
@@ -161,10 +213,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "166062115",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "筆文字「承知しました！！」"
@@ -179,11 +235,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "承知しました",
         "敬語"
-      ]
+      ],
+      "text_ja": "承知しました！！"
     },
     {
       "description": {
@@ -192,10 +253,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "166062116",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "筆文字「了解です！！」"
@@ -210,11 +275,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "了解です",
         "敬語"
-      ]
+      ],
+      "text_ja": "了解です！！"
     },
     {
       "description": {
@@ -223,10 +293,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "166062117",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "筆文字「是非！！」"
@@ -241,11 +315,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "是非",
         "承諾"
-      ]
+      ],
+      "text_ja": "是非！！"
     },
     {
       "description": {
@@ -255,7 +333,11 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "166062118",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "筆文字「尊敬します！！」"
       },
@@ -269,11 +351,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "尊敬",
         "敬語"
-      ]
+      ],
+      "text_ja": "尊敬します！！"
     },
     {
       "description": {
@@ -283,7 +370,11 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "166062119",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "筆文字「感激です！！」"
       },
@@ -297,11 +388,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "感激",
         "敬語"
-      ]
+      ],
+      "text_ja": "感激です！！"
     },
     {
       "description": {
@@ -311,9 +407,13 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "166062120",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "筆文字「勉強になります！！」"
@@ -328,11 +428,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "勉強になります",
         "敬語"
-      ]
+      ],
+      "text_ja": "勉強になります！！"
     },
     {
       "description": {
@@ -341,9 +446,13 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "166062121",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "筆文字「知りませんでした！！」"
@@ -358,11 +467,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "知りませんでした",
         "驚き"
-      ]
+      ],
+      "text_ja": "知りませんでした！！"
     },
     {
       "description": {
@@ -371,7 +484,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "166062122",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "筆文字「嬉しいです！！」"
       },
@@ -385,11 +502,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "嬉しいです",
         "喜び"
-      ]
+      ],
+      "text_ja": "嬉しいです！！"
     },
     {
       "description": {
@@ -398,10 +519,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "166062123",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "筆文字「喜んで！！」"
@@ -416,11 +541,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "喜んで",
         "承諾"
-      ]
+      ],
+      "text_ja": "喜んで！！"
     },
     {
       "description": {
@@ -429,9 +558,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "166062124",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "筆文字「最高です！！」"
@@ -446,11 +579,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "最高です",
         "敬語"
-      ]
+      ],
+      "text_ja": "最高です！！"
     },
     {
       "description": {
@@ -459,9 +597,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "166062125",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "筆文字「いいと思います！！」"
@@ -476,11 +618,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "賛成",
         "敬語"
-      ]
+      ],
+      "text_ja": "いいと思います！！"
     },
     {
       "description": {
@@ -489,7 +636,11 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "166062126",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "筆文字「あっ！！」"
       },
@@ -503,11 +654,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "あっ",
         "驚き"
-      ]
+      ],
+      "text_ja": "あっ！！"
     },
     {
       "description": {
@@ -516,9 +671,13 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "166062127",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "筆文字「えっ？！」"
@@ -533,11 +692,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "えっ",
         "驚き"
-      ]
+      ],
+      "text_ja": "えっ？！"
     },
     {
       "description": {
@@ -547,7 +710,11 @@
         "surprise",
         "sadness"
       ],
+      "has_text": true,
       "id": "166062128",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "筆文字「しまった！！」"
       },
@@ -561,11 +728,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "しまった",
         "失敗"
-      ]
+      ],
+      "text_ja": "しまった！！"
     },
     {
       "description": {
@@ -575,9 +746,13 @@
         "sadness",
         "surprise"
       ],
+      "has_text": true,
       "id": "166062129",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "筆文字「やらかしました！！」"
@@ -592,11 +767,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "やらかした",
         "謝罪"
-      ]
+      ],
+      "text_ja": "やらかしました！！"
     },
     {
       "description": {
@@ -605,9 +784,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "166062130",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "筆文字「すみませんでした！！」"
@@ -622,11 +805,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "すみませんでした",
         "謝罪"
-      ]
+      ],
+      "text_ja": "すみませんでした！！"
     },
     {
       "description": {
@@ -636,10 +823,14 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "166062131",
       "intent": [
         "apology",
         "request"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "筆文字「勘弁して下さい！！」"
@@ -654,11 +845,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "勘弁",
         "お願い"
-      ]
+      ],
+      "text_ja": "勘弁して下さい！！"
     },
     {
       "description": {
@@ -667,9 +862,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "166062132",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "筆文字「厳しいです！！」"
@@ -684,11 +883,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "厳しい",
         "拒否"
-      ]
+      ],
+      "text_ja": "厳しいです！！"
     },
     {
       "description": {
@@ -697,9 +900,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "166062133",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "筆文字「都合悪いです！！」"
@@ -714,11 +921,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "都合悪い",
         "断り"
-      ]
+      ],
+      "text_ja": "都合悪いです！！"
     },
     {
       "description": {
@@ -727,7 +938,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "166062134",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "筆文字「残念です！！」"
       },
@@ -741,11 +956,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "残念",
         "敬語"
-      ]
+      ],
+      "text_ja": "残念です！！"
     },
     {
       "description": {
@@ -755,10 +975,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "166062135",
       "intent": [
         "comfort",
         "encourage"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "筆文字「ドンマイです！！」"
@@ -773,11 +997,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "ドンマイ",
         "励まし"
-      ]
+      ],
+      "text_ja": "ドンマイです！！"
     },
     {
       "description": {
@@ -786,9 +1014,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "166062136",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "筆文字「誰も悪くないです！！」"
@@ -803,11 +1035,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "慰め",
         "敬語"
-      ]
+      ],
+      "text_ja": "誰も悪くないです！！"
     },
     {
       "description": {
@@ -816,9 +1053,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "166062137",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "筆文字「気のせいです！！」"
@@ -833,11 +1074,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "気のせい",
         "返事"
-      ]
+      ],
+      "text_ja": "気のせいです！！"
     },
     {
       "description": {
@@ -847,10 +1092,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "166062138",
       "intent": [
         "request",
         "thanks"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "筆文字「お手数おかけします！！」"
@@ -865,11 +1114,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "お手数",
         "敬語"
-      ]
+      ],
+      "text_ja": "お手数おかけします！！"
     },
     {
       "description": {
@@ -878,9 +1132,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "166062139",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "筆文字「お願いします！！」"
@@ -895,11 +1153,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "お願いします",
         "依頼"
-      ]
+      ],
+      "text_ja": "お願いします！！"
     },
     {
       "description": {
@@ -908,9 +1170,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "166062140",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "筆文字「いかがですか？！」"
@@ -925,11 +1191,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "いかがですか",
         "質問"
-      ]
+      ],
+      "text_ja": "いかがですか？！"
     },
     {
       "description": {
@@ -938,10 +1208,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "166062141",
       "intent": [
         "answer",
         "agree"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "筆文字「当然です！！」"
@@ -956,11 +1230,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "当然",
         "敬語"
-      ]
+      ],
+      "text_ja": "当然です！！"
     },
     {
       "description": {
@@ -970,9 +1249,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "166062142",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "筆文字「お任せください！！」"
@@ -987,11 +1270,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "お任せください",
         "気合"
-      ]
+      ],
+      "text_ja": "お任せください！！"
     },
     {
       "description": {
@@ -1000,9 +1287,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "166062143",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "筆文字「風邪です！！」"
@@ -1017,11 +1308,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "風邪",
         "体調"
-      ]
+      ],
+      "text_ja": "風邪です！！"
     },
     {
       "description": {
@@ -1030,9 +1325,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "166062144",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "筆文字「お腹痛いです！！」"
@@ -1047,11 +1346,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "腹痛",
         "体調"
-      ]
+      ],
+      "text_ja": "お腹痛いです！！"
     },
     {
       "description": {
@@ -1060,9 +1363,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "166062145",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "筆文字「お大事に！！」"
@@ -1077,11 +1384,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "お大事に",
         "気遣い"
-      ]
+      ],
+      "text_ja": "お大事に！！"
     },
     {
       "description": {
@@ -1090,9 +1401,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "166062146",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "筆文字「わかりません！！」"
@@ -1107,11 +1422,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "わかりません",
         "返事"
-      ]
+      ],
+      "text_ja": "わかりません！！"
     },
     {
       "description": {
@@ -1120,9 +1439,14 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "166062147",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "text_only",
+        "object"
       ],
       "name": {
         "ja": "筆文字「本当ですか？！」"
@@ -1137,11 +1461,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "本当ですか",
         "質問"
-      ]
+      ],
+      "text_ja": "本当ですか？！"
     },
     {
       "description": {
@@ -1150,7 +1478,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "166062148",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "筆文字「ウケます！！」"
       },
@@ -1164,11 +1496,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "ウケます",
         "笑い"
-      ]
+      ],
+      "text_ja": "ウケます！！"
     },
     {
       "description": {
@@ -1177,9 +1513,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "166062149",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "筆文字「では、失礼します！！」"
@@ -1194,11 +1534,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "失礼します",
         "挨拶"
-      ]
+      ],
+      "text_ja": "では、失礼します！！"
     }
   ],
   "license": "CC0-1.0",

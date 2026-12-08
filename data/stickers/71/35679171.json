@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、あいさつ・質問・別れ・おやすみなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +20,10 @@
       "id": "879310793",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "おはよーと朝食を持つ女性"
@@ -45,6 +59,10 @@
         "question",
         "greeting"
       ],
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "寝坊してないか呼びかける女性"
       },
@@ -76,6 +94,10 @@
       "id": "879310795",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "今日も元気にがんばってねとお弁当を持つ女性"
@@ -110,6 +132,9 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "いってらっしゃいと窓から手を振る女性"
       },
@@ -143,6 +168,11 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "human",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "おつかれさまとカフェカップを持つ女性"
       },
@@ -170,10 +200,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "879310798",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "OKと両手を上げる女性"
@@ -193,7 +227,8 @@
         "承諾",
         "女性",
         "返事"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -206,6 +241,9 @@
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "はーいと笑顔で返事する女性"
@@ -240,6 +278,9 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "まかせてと拳を握る女性"
       },
@@ -253,6 +294,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "まかせて",
         "ガッツポーズ",
@@ -271,6 +315,9 @@
       "id": "879310801",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ありがとうと嬉し涙を流す女性"
@@ -305,6 +352,10 @@
         "thanks",
         "greeting"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "ペコーとお辞儀する女性"
       },
@@ -318,6 +369,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ペコ",
         "お辞儀",
@@ -336,6 +390,10 @@
       "id": "879310803",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "よろしくお願いしますと正座する女性"
@@ -365,10 +423,14 @@
         "gratitude",
         "excitement"
       ],
+      "has_text": true,
       "id": "879310804",
       "intent": [
         "thanks",
         "celebrate"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "神と称賛する女性"
@@ -388,7 +450,8 @@
         "感動",
         "感謝",
         "女性"
-      ]
+      ],
+      "text_ja": "神"
     },
     {
       "description": {
@@ -401,6 +464,10 @@
       "id": "879310805",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "出かけてくると歩く女性"
@@ -432,6 +499,10 @@
       "id": "879310806",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "今どこーとスマホから覗く女性"
@@ -465,6 +536,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "何時になるか時計と尋ねる女性"
       },
@@ -496,6 +571,9 @@
       "id": "879310808",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "いま手が離せないと掃除する女性"
@@ -529,6 +607,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "何かいるものあるか尋ねる女性"
       },
@@ -558,6 +639,10 @@
         "love"
       ],
       "id": "879310810",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "まってまーすと料理する女性"
       },
@@ -587,6 +672,9 @@
         "calm"
       ],
       "id": "879310811",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "家についたよと報告する女性"
       },
@@ -619,6 +707,11 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "遅くなりますと夜道で連絡する女性"
       },
@@ -632,6 +725,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "遅くなります",
         "夜",
@@ -650,6 +746,9 @@
       "id": "879310813",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "おーいとドアから呼ぶ女性"
@@ -682,6 +781,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "連絡くださいとスマホを持つ女性"
       },
@@ -713,6 +816,9 @@
       "id": "879310815",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "どーだったか壁から覗く女性"
@@ -747,6 +853,9 @@
         "farewell",
         "comfort"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "気をつけてねと手を振る女性"
       },
@@ -779,6 +888,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "よくできましたと拍手する女性"
       },
@@ -808,6 +921,11 @@
         "love"
       ],
       "id": "879310818",
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "ハートに囲まれて喜ぶ女性"
       },
@@ -840,6 +958,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "がんばってねーと応援する女性"
       },
@@ -869,6 +990,10 @@
         "joy"
       ],
       "id": "879310820",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "目を輝かせる女性"
       },
@@ -882,6 +1007,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "キラキラ",
         "期待",
@@ -900,6 +1028,9 @@
       "id": "879310821",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ごめんなさいと正座して謝る女性"
@@ -930,6 +1061,9 @@
         "sadness"
       ],
       "id": "879310822",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "疲れたとぐったりする女性"
       },
@@ -961,6 +1095,11 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "human",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "無理は禁物だよとお茶を持つ女性"
       },
@@ -990,6 +1129,9 @@
         "confusion"
       ],
       "id": "879310824",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ズコーッとずっこける女性"
       },
@@ -1003,6 +1145,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ズコー",
         "ずっこけ",
@@ -1019,6 +1164,9 @@
         "joy"
       ],
       "id": "879310825",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "荷物届いたよと箱を抱える女性"
       },
@@ -1048,6 +1196,9 @@
         "joy"
       ],
       "id": "879310826",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "送金しましたと報告する女性"
       },
@@ -1079,6 +1230,10 @@
       "id": "879310827",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "大至急とスマホで呼ぶ女性"
@@ -1112,6 +1267,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "忘れてたと落ち込む女性"
       },
@@ -1139,9 +1297,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "879310829",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "明日の予定はとメモから覗く女性"
@@ -1161,7 +1323,8 @@
         "スケジュール",
         "女性",
         "質問"
-      ]
+      ],
+      "text_ja": "明日の予定は？"
     },
     {
       "description": {
@@ -1174,6 +1337,9 @@
       "id": "879310830",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "とりあえずまた後でと手を振る女性"
@@ -1207,6 +1373,10 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "おやすみなさいとあくびする女性"
       },
@@ -1236,6 +1406,11 @@
         "tired"
       ],
       "id": "879310832",
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "ぐっすり眠る女性"
       },

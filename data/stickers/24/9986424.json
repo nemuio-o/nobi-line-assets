@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、了解・OK・同意・あいさつなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +20,10 @@
       "id": "261858502",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "窓を開けてオハヨーと両手を広げるポニーテールの女の子"
@@ -42,6 +56,10 @@
       "id": "261858503",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "花に囲まれておはようございますと微笑む二人の女の子"
@@ -76,6 +94,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "三日月の下でパジャマ姿のこんばんはと手を振る女の子"
       },
@@ -89,6 +111,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "こんばんは",
@@ -108,6 +133,10 @@
       "id": "261858505",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "夜の窓辺で眠そうにこんばんはと言う女の子"
@@ -142,6 +171,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "草原でおつかれさまでしたと頭を下げる二人の女の子"
       },
@@ -155,6 +188,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "女の子",
         "おつかれさまでした",
@@ -175,6 +211,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "紅茶を注いでおつかれさまーと労う二人の女の子"
       },
@@ -188,6 +228,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "おつかれさま",
@@ -204,10 +247,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "261858508",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "花咲く丘の上でハーイと両手を挙げる二人の女の子"
@@ -228,7 +276,8 @@
         "丘",
         "花",
         "名前入り"
-      ]
+      ],
+      "text_ja": "名雪"
     },
     {
       "description": {
@@ -242,6 +291,10 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "リュックを背負って敬礼しリョーカイですと答える二人"
@@ -271,10 +324,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "261858510",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "OKサインを出して明るく承諾する二人の女の子"
@@ -295,7 +353,8 @@
         "承諾",
         "二人組",
         "名前入り"
-      ]
+      ],
+      "text_ja": "OK!!"
     },
     {
       "description": {
@@ -308,6 +367,11 @@
       "id": "261858511",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "パジャマで寝転びなんのご用ですかと尋ねる二人の女の子"
@@ -322,6 +386,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "なんのご用ですか",
@@ -342,6 +409,10 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "手をつないでGoodですと喜ぶ二人の女の子"
       },
@@ -355,6 +426,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "Good",
@@ -374,6 +448,10 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "チューリップの絵を見せてバッチリですと確認する二人"
@@ -408,6 +486,11 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "四段アイスを持ってやったーと喜ぶ女の子"
       },
@@ -421,6 +504,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "女の子",
         "やったー",
@@ -440,6 +526,10 @@
       "id": "261858515",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "両手を上げてすごくいいですねと盛り上がる二人の女の子"
@@ -475,6 +565,11 @@
         "encourage",
         "ok"
       ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "鉢巻を締めて机でがんばりますと拳を上げる女の子"
       },
@@ -507,6 +602,10 @@
       "id": "261858517",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "応援旗と紙吹雪でおうえんしてますとエールを送る二人"
@@ -541,6 +640,11 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "お花畑の中で両手を広げてありがとうと喜ぶ女の子"
       },
@@ -554,6 +658,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "ありがとう",
@@ -573,6 +680,10 @@
       "id": "261858519",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "星に囲まれて手を合わせ感謝ですと伝える女の子"
@@ -603,6 +714,10 @@
         "confusion"
       ],
       "id": "261858520",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "分かれ道の前で悩むと立ち止まる女の子"
       },
@@ -636,6 +751,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "晴れ着姿で正座しありがとうございましたと挨拶する二人"
       },
@@ -649,6 +768,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "女の子",
         "ありがとうございました",
@@ -666,6 +789,11 @@
         "love"
       ],
       "id": "261858522",
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "うっとり頬に手を当てステキーと目を輝かせる二人"
       },
@@ -679,6 +807,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "女の子",
         "ステキ",
@@ -696,6 +827,11 @@
         "excitement"
       ],
       "id": "261858523",
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "着物姿でルンルンと手を取り合って踊る二人の女の子"
       },
@@ -709,6 +845,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "ルンルン",
@@ -728,6 +867,10 @@
       "id": "261858524",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "玉乗りを披露してまかせてと胸を張る女の子たち"
@@ -759,6 +902,10 @@
         "sadness"
       ],
       "id": "261858525",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "雷マークと縦線でガーンとショックを受ける女の子"
       },
@@ -789,6 +936,11 @@
         "confusion"
       ],
       "id": "261858526",
+      "motif": [
+        "human",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "テーブルで無言のまま考え込む二人の女の子"
       },
@@ -821,6 +973,10 @@
       "id": "261858527",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "困り顔で…ですよねと同意する女の子"
@@ -856,6 +1012,10 @@
         "apology",
         "request"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "書類を抱えてお忙しいところスイマセンと謝る二人"
       },
@@ -890,6 +1050,10 @@
         "thanks",
         "answer"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "親指を立ててこちらこそですと微笑む女の子"
       },
@@ -921,6 +1085,10 @@
       "id": "261858530",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "青い雲の中ではてなを浮かべて首を傾げる二人"
@@ -956,6 +1124,10 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "花に囲まれてお揃いの服でよろしくおねがいしますと並ぶ二人"
       },
@@ -988,6 +1160,10 @@
       "id": "261858532",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "笑顔で手を振ってではまたと別れの挨拶をする女の子"
@@ -1022,6 +1198,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "キックボードで走り去りながらまたねと手を振る女の子"
       },
@@ -1035,6 +1215,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "またね",
@@ -1052,6 +1235,11 @@
         "joy"
       ],
       "id": "261858534",
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "ハートを浮かべてかわいすぎますと褒める二人の女の子"
       },
@@ -1065,6 +1253,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "かわいすぎます",
@@ -1082,6 +1273,10 @@
         "gratitude"
       ],
       "id": "261858535",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "虹の下で涙ぐみホントうれしいですと感動する二人"
       },
@@ -1112,6 +1307,10 @@
         "excitement"
       ],
       "id": "261858536",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "緑の枠の中でwwwと仲良く大笑いする二人の女の子"
       },
@@ -1140,7 +1339,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "261858537",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "口元を押さえてぷっ!!と吹き出す女の子"
       },
@@ -1154,13 +1358,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "ぷっ",
         "吹き出す",
         "くすくす",
         "名前入り"
-      ]
+      ],
+      "text_ja": "←名雪"
     },
     {
       "description": {
@@ -1171,6 +1379,10 @@
         "love"
       ],
       "id": "261858538",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "頭をかいてそれほどでも…と照れる女の子"
       },
@@ -1200,7 +1412,12 @@
         "fear",
         "surprise"
       ],
+      "has_text": true,
       "id": "261858539",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "頬に手を当ててひ〜っと青ざめる女の子"
       },
@@ -1220,7 +1437,8 @@
         "青ざめる",
         "驚き",
         "名前入り"
-      ]
+      ],
+      "text_ja": "名雪"
     },
     {
       "description": {
@@ -1233,6 +1451,11 @@
       "id": "261858540",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "クリスマスツリーの前で靴下を持つMerry Xmasの二人"
@@ -1267,6 +1490,10 @@
       "intent": [
         "greeting",
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "振り袖姿で書き初めしあけましておめでとうございますと祝う二人"

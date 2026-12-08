@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、同意・返答・了解・OKなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +21,9 @@
       "id": "934018081",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "太陽の横で手を振る朝のロケット"
@@ -43,6 +57,9 @@
       "id": "934018082",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "三日月とZZZを浮かべて眠るロケット"
@@ -90,6 +107,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ロケット",
         "宇宙",
@@ -123,6 +143,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ロケット",
         "宇宙",
@@ -190,6 +213,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ロケット",
         "宇宙",
@@ -209,6 +235,9 @@
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "目を細めて親指を立てるロケット"
@@ -310,6 +339,9 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートを浮かべて手を振るロケット"
       },
@@ -409,6 +441,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "音符を浮かべて手を振るロケット"
       },
@@ -437,6 +472,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "934018094",
       "intent": [
         "agree",
@@ -461,7 +497,8 @@
         "なるほど",
         "納得",
         "考える"
-      ]
+      ],
+      "text_ja": "なるほど"
     },
     {
       "description": {
@@ -504,6 +541,9 @@
         "love"
       ],
       "id": "934018096",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "両目をハートにして喜ぶロケット"
       },
@@ -517,6 +557,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ロケット",
         "宇宙",
@@ -625,6 +668,9 @@
         "joy"
       ],
       "id": "934018100",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "大きな赤いハートを抱えるロケット"
       },
@@ -655,6 +701,9 @@
         "sadness"
       ],
       "id": "934018101",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "半目でよだれを垂らしてお腹を空かせるロケット"
       },
@@ -714,6 +763,9 @@
         "tired"
       ],
       "id": "934018103",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "音符を浮かべて斜めに揺れるロケット"
       },
@@ -746,6 +798,9 @@
       "id": "934018104",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "クラッカーを鳴らしてお祝いするロケット"
@@ -793,6 +848,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ロケット",
         "宇宙",
@@ -813,6 +871,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "両目を星にして称賛するロケット"
       },
@@ -826,6 +887,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ロケット",
         "宇宙",
@@ -845,6 +909,9 @@
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "音符を浮かべて手を挙げるロケット"
@@ -892,6 +959,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ロケット",
         "宇宙",
@@ -1004,6 +1074,9 @@
         "joy"
       ],
       "id": "934018112",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "電球を光らせてひらめくロケット"
       },
@@ -1037,6 +1110,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "赤いハートを浮かべて甘えるロケット"
       },
@@ -1050,6 +1126,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ロケット",
         "宇宙",
@@ -1067,6 +1146,9 @@
         "tired"
       ],
       "id": "934018114",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "雪の結晶の中で震えるロケット"
       },
@@ -1097,6 +1179,9 @@
         "joy"
       ],
       "id": "934018115",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "温かい飲み物でホカホカするロケット"
       },
@@ -1189,6 +1274,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "炎を伸ばして勢いよく飛んでいくロケット"
       },
@@ -1219,6 +1307,9 @@
         "joy"
       ],
       "id": "934018119",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "目をキラキラさせて期待するロケット"
       },
@@ -1232,6 +1323,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ロケット",
         "宇宙",
@@ -1265,6 +1359,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ロケット",
         "宇宙",

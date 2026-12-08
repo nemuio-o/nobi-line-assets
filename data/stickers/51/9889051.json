@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、お祝い・同意・あいさつなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,10 +19,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "258814078",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ふわふわ白猫「了解です」"
@@ -26,12 +41,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "白猫",
         "了解です",
         "ふわふわ"
-      ]
+      ],
+      "text_ja": "了解です"
     },
     {
       "description": {
@@ -41,9 +60,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "258814079",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ふわふわ白猫「ありがとう」"
@@ -58,12 +81,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "白猫",
         "ありがとう",
         "感謝"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -72,9 +99,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "258814080",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ふわふわ白猫「おはよう」"
@@ -89,12 +121,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "白猫",
         "おはよう",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おはよう"
     },
     {
       "description": {
@@ -106,6 +142,10 @@
       "id": "258814081",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ふわふわ白猫「おやすみ」"
@@ -120,6 +160,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "白猫",
@@ -139,6 +182,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ふわふわ白猫「OK」"
       },
@@ -152,6 +198,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "猫",
         "白猫",
@@ -166,10 +216,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "258814083",
       "intent": [
         "greeting",
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ふわふわ白猫「ペコリ」"
@@ -184,12 +238,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "猫",
         "白猫",
         "ペコリ",
         "お辞儀"
-      ]
+      ],
+      "text_ja": "ペコリ"
     },
     {
       "description": {
@@ -202,6 +261,9 @@
       "id": "258814084",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ふわふわ白猫「おつかれさまです」"
@@ -216,6 +278,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "白猫",
@@ -230,9 +295,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "258814085",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ふわふわ白猫「またね」"
@@ -247,12 +316,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "白猫",
         "またね",
         "箱"
-      ]
+      ],
+      "text_ja": "またね"
     },
     {
       "description": {
@@ -264,6 +337,9 @@
       "id": "258814086",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ふわふわ白猫「？」"
@@ -278,6 +354,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "白猫",
@@ -293,6 +372,9 @@
         "surprise"
       ],
       "id": "258814087",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ふわふわ白猫「！」"
       },
@@ -306,6 +388,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "白猫",
@@ -322,6 +407,9 @@
         "surprise"
       ],
       "id": "258814088",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ふわふわ白猫（キラキラ目）"
       },
@@ -335,6 +423,11 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal",
+        "pop"
+      ],
       "tags": [
         "猫",
         "白猫",
@@ -350,6 +443,9 @@
         "calm"
       ],
       "id": "258814089",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ふわふわ白猫（ジト目）"
       },
@@ -363,6 +459,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "白猫",
@@ -381,6 +480,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ふわふわ白猫「やったー！」"
       },
@@ -394,6 +496,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "猫",
         "白猫",
@@ -408,7 +514,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "258814091",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ふわふわ白猫「うれしい…」"
       },
@@ -422,12 +533,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "白猫",
         "嬉しい",
         "花"
-      ]
+      ],
+      "text_ja": "うれしい…"
     },
     {
       "description": {
@@ -436,9 +551,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "258814092",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ふわふわ白猫「イエーイ」"
@@ -453,12 +572,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "白猫",
         "イエーイ",
         "ジャンプ"
-      ]
+      ],
+      "text_ja": "イエーイ"
     },
     {
       "description": {
@@ -468,6 +591,9 @@
         "joy"
       ],
       "id": "258814093",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ふわふわ白猫（輝き笑顔）"
       },
@@ -481,6 +607,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "猫",
         "白猫",
@@ -495,9 +625,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "258814094",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ふわふわ白猫「祝」"
@@ -512,12 +646,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "白猫",
         "祝",
         "お祝い"
-      ]
+      ],
+      "text_ja": "祝"
     },
     {
       "description": {
@@ -527,6 +665,9 @@
         "joy"
       ],
       "id": "258814095",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ふわふわ白猫「ふふ…」"
       },
@@ -540,6 +681,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "白猫",
@@ -558,6 +702,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ふわふわ白猫「すごいっ！！パチパチ」"
       },
@@ -571,6 +718,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "白猫",
@@ -585,9 +735,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "258814097",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ふわふわ白猫「わかる」"
@@ -602,12 +756,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "白猫",
         "わかる",
         "共感"
-      ]
+      ],
+      "text_ja": "わかる"
     },
     {
       "description": {
@@ -620,6 +778,9 @@
       "id": "258814098",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ふわふわ白猫「おねがいします」"
@@ -634,6 +795,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "猫",
         "白猫",
@@ -652,6 +817,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ふわふわ白猫「がんばって！！」"
       },
@@ -665,6 +833,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "白猫",
@@ -685,6 +856,9 @@
         "comfort",
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ふわふわ白猫「元気だして」"
       },
@@ -698,6 +872,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "白猫",
@@ -713,6 +890,10 @@
         "love"
       ],
       "id": "258814101",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ふわふわ白猫「すき」"
       },
@@ -726,6 +907,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "白猫",
@@ -741,6 +925,9 @@
         "calm"
       ],
       "id": "258814102",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ふわふわ白猫（ぼんやり）"
       },
@@ -754,6 +941,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "白猫",
@@ -769,6 +959,9 @@
         "sadness"
       ],
       "id": "258814103",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ふわふわ白猫「つかれちゃった」"
       },
@@ -782,6 +975,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "白猫",
@@ -797,6 +993,9 @@
         "calm"
       ],
       "id": "258814104",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ふわふわ白猫（窓から覗く）"
       },
@@ -810,6 +1009,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "白猫",
@@ -825,6 +1027,9 @@
         "joy"
       ],
       "id": "258814105",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ふわふわ白猫（ドヤ顔）"
       },
@@ -838,6 +1043,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "猫",
         "白猫",
@@ -854,6 +1063,9 @@
         "sadness"
       ],
       "id": "258814106",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ふわふわ白猫「え〜〜〜〜」"
       },
@@ -867,6 +1079,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "白猫",
@@ -885,6 +1100,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ふわふわ白猫「いやいや…」"
       },
@@ -898,6 +1116,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "白猫",
@@ -913,6 +1134,9 @@
         "sadness"
       ],
       "id": "258814108",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ふわふわ白猫（大泣き）"
       },
@@ -926,6 +1150,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "白猫",
@@ -942,6 +1169,9 @@
         "surprise"
       ],
       "id": "258814109",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ふわふわ白猫（冷や汗）"
       },
@@ -955,6 +1185,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "白猫",
@@ -969,9 +1202,13 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "258814110",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ふわふわ白猫「シャーッ！！」"
@@ -986,12 +1223,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "白猫",
         "威嚇",
         "怒り"
-      ]
+      ],
+      "text_ja": "シャーッ！！"
     },
     {
       "description": {
@@ -1002,6 +1243,9 @@
         "sadness"
       ],
       "id": "258814111",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ふわふわ白猫（青ざめ）"
       },
@@ -1015,6 +1259,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "白猫",
@@ -1030,6 +1277,10 @@
         "joy"
       ],
       "id": "258814112",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ふわふわ白猫（ウインナー狙い）"
       },
@@ -1043,6 +1294,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "白猫",
@@ -1058,6 +1312,9 @@
         "joy"
       ],
       "id": "258814113",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ふわふわ白猫（ねずみと遊ぶ）"
       },
@@ -1071,6 +1328,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "白猫",
@@ -1086,6 +1346,9 @@
         "calm"
       ],
       "id": "258814114",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ふわふわ白猫（へそ天）"
       },
@@ -1099,6 +1362,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "白猫",
@@ -1114,6 +1380,9 @@
         "calm"
       ],
       "id": "258814115",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ふわふわ白猫（後ろ姿）"
       },
@@ -1127,6 +1396,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "白猫",
@@ -1141,9 +1413,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "258814116",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ふわふわ白猫「ニャ」"
@@ -1158,12 +1434,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "白猫",
         "ニャ",
         "鳴き声"
-      ]
+      ],
+      "text_ja": "ニャ"
     },
     {
       "description": {
@@ -1173,6 +1453,9 @@
         "calm"
       ],
       "id": "258814117",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ふわふわ白猫（机から覗く）"
       },
@@ -1186,6 +1469,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "白猫",

@@ -1,4 +1,16 @@
 {
+  "context": {
+    "audience": [
+      "partner",
+      "family",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、お祝い・あいさつ・同意などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +23,10 @@
       "id": "228477398",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "えいとでーす"
@@ -25,6 +41,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "えいと",
         "赤ちゃん",
@@ -44,6 +63,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "えいとでーす!"
       },
@@ -57,6 +79,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "えいと",
         "赤ちゃん",
@@ -75,6 +100,11 @@
       "id": "228477400",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "おはよー えいとだよ"
@@ -107,6 +137,11 @@
       "id": "228477401",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "おやすみなさい えいと"
@@ -141,6 +176,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "えいと OK!"
       },
@@ -154,6 +193,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "OK",
         "えいと",
@@ -173,6 +215,9 @@
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "えいと NO"
@@ -203,6 +248,9 @@
         "love"
       ],
       "id": "228477404",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "えいと 天使"
       },
@@ -216,6 +264,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "天使",
         "えいと",
@@ -232,6 +284,9 @@
         "joy"
       ],
       "id": "228477405",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "えいと 悪だくみモード"
       },
@@ -265,6 +320,10 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "えいと ぐっ"
       },
@@ -297,6 +356,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ありがとう えいと"
       },
@@ -310,6 +373,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ありがとう",
         "えいと",
@@ -328,6 +394,10 @@
       "id": "228477408",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "ありがとう（プレゼント）"
@@ -361,6 +431,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ごめんね…"
       },
@@ -390,6 +463,10 @@
         "joy"
       ],
       "id": "228477410",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "パパ大スキ"
       },
@@ -403,6 +480,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パパ大好き",
         "家族",
@@ -419,6 +499,10 @@
         "joy"
       ],
       "id": "228477411",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ママ大スキ"
       },
@@ -448,6 +532,10 @@
         "joy"
       ],
       "id": "228477412",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "えいと ちゅき"
       },
@@ -480,6 +568,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "えいと かまって ギンギン"
       },
@@ -509,6 +601,9 @@
         "love"
       ],
       "id": "228477414",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "えいと おっぱいタイム"
       },
@@ -538,6 +633,9 @@
         "joy"
       ],
       "id": "228477415",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "えいと ミルクタイム"
       },
@@ -567,6 +665,9 @@
         "calm"
       ],
       "id": "228477416",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "えいと 離乳食"
       },
@@ -628,6 +729,9 @@
         "calm"
       ],
       "id": "228477418",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "えいと ごろーん"
       },
@@ -657,6 +761,9 @@
         "joy"
       ],
       "id": "228477419",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "タッタッタッタッ"
       },
@@ -686,6 +793,9 @@
         "excitement"
       ],
       "id": "228477420",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "えいと（立った）"
       },
@@ -715,6 +825,10 @@
         "calm"
       ],
       "id": "228477421",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "よちよち えいと"
       },
@@ -747,6 +861,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "えいとが進化した!!"
       },
@@ -776,6 +893,9 @@
         "excitement"
       ],
       "id": "228477423",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ドヤッ"
       },
@@ -807,6 +927,10 @@
       "id": "228477424",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "えいと 喜びの舞"
@@ -840,6 +964,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "えいととママからのエール!!"
       },
@@ -869,6 +996,9 @@
         "excitement"
       ],
       "id": "228477426",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "えいと ウケる"
       },
@@ -898,6 +1028,10 @@
         "love"
       ],
       "id": "228477427",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "EITO（キラキラ）"
       },
@@ -911,6 +1045,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "花",
         "キラキラ",
@@ -929,6 +1066,9 @@
       "id": "228477428",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "おめでとう"
@@ -959,6 +1099,9 @@
         "calm"
       ],
       "id": "228477429",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "えいと 爆睡"
       },
@@ -987,6 +1130,9 @@
         "surprise"
       ],
       "id": "228477430",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "えーっ!!"
       },
@@ -1016,6 +1162,9 @@
         "anger"
       ],
       "id": "228477431",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "うええん びええ えいと"
       },
@@ -1045,6 +1194,9 @@
         "excitement"
       ],
       "id": "228477432",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "えいと怪獣 あらわる"
       },
@@ -1074,6 +1226,9 @@
         "sadness"
       ],
       "id": "228477433",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ママの魂がぬけちゃってる〜!"
       },
@@ -1103,6 +1258,9 @@
         "sadness"
       ],
       "id": "228477434",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "パパの魂がぬけちゃってる〜!"
       },
@@ -1134,6 +1292,9 @@
       "id": "228477435",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "しょーがないじゃん 赤ちゃんなんだから"
@@ -1198,6 +1359,10 @@
       "id": "228477437",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "えいと 令和Baby"

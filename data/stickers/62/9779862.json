@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、質問・お願い・返答などのやり取りに使えるユーモア・ノリの良い表現のスタンプセット（全40種）。"
+    },
+    "tone": "playful"
+  },
   "items": [
     {
       "description": {
@@ -9,6 +20,9 @@
         "surprise"
       ],
       "id": "255297710",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "高速で飛び去る白い犬"
       },
@@ -22,6 +36,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "犬",
         "ゆるかわ",
@@ -38,9 +56,13 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "255297711",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "砂になってさよならする犬"
@@ -55,13 +77,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "犬",
         "さよなら",
         "消滅",
         "ゆるかわ",
         "別れ"
-      ]
+      ],
+      "text_ja": "さよなら"
     },
     {
       "description": {
@@ -71,7 +98,11 @@
         "fear",
         "confusion"
       ],
+      "has_text": true,
       "id": "255297712",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "あああああに埋もれて震える犬"
       },
@@ -91,7 +122,8 @@
         "パニック",
         "震える",
         "叫び"
-      ]
+      ],
+      "text_ja": "あ"
     },
     {
       "description": {
@@ -101,7 +133,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "255297713",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ちゅきとハートを飛ばす犬"
       },
@@ -115,13 +152,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "ちゅき",
         "好き",
         "ハート",
         "甘え"
-      ]
+      ],
+      "text_ja": "ちゅき"
     },
     {
       "description": {
@@ -132,6 +173,10 @@
         "tired"
       ],
       "id": "255297714",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "布団でいっぱいねたと言う犬"
       },
@@ -145,6 +190,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "睡眠",
@@ -162,6 +210,11 @@
         "calm"
       ],
       "id": "255297715",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "まいにちひきこもりたいと布団にくるまる犬"
       },
@@ -175,6 +228,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "引きこもり",
@@ -195,6 +251,9 @@
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "集中線の中でいまいくと急ぐ犬"
@@ -229,6 +288,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "集中線の中でついたと報告する犬"
       },
@@ -258,7 +320,12 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "255297718",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "しょんぼりおなかすいたと言う犬"
       },
@@ -272,13 +339,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "おなかすいた",
         "空腹",
         "しょんぼり",
         "ゆるかわ"
-      ]
+      ],
+      "text_ja": "おなかすいた"
     },
     {
       "description": {
@@ -287,9 +358,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "255297719",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "きょうのよていはと聞く犬"
@@ -304,13 +379,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "予定",
         "質問",
         "お誘い",
         "ゆるかわ"
-      ]
+      ],
+      "text_ja": "きょうのよていは？"
     },
     {
       "description": {
@@ -323,6 +402,9 @@
       "id": "255297720",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ねーねーあそぼーと誘う犬"
@@ -353,6 +435,9 @@
         "sadness"
       ],
       "id": "255297721",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "涙を流していじわると言う犬"
       },
@@ -382,6 +467,9 @@
         "sadness"
       ],
       "id": "255297722",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "うるうる目でないてないけどと強がる犬"
       },
@@ -412,6 +500,9 @@
         "sadness"
       ],
       "id": "255297723",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "色収差でバグるうるうる目の犬"
       },
@@ -441,7 +532,11 @@
         "fear",
         "surprise"
       ],
+      "has_text": true,
       "id": "255297724",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ああああと歪んで吸い込まれる犬"
       },
@@ -455,13 +550,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "犬",
         "ああああ",
         "歪み",
         "パニック",
         "シュール"
-      ]
+      ],
+      "text_ja": "ああああ"
     },
     {
       "description": {
@@ -474,6 +573,10 @@
       "id": "255297725",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "キラキラ目でねえねえと呼ぶ犬"
@@ -488,6 +591,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "犬",
         "ねえねえ",
@@ -504,9 +610,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "255297726",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "100まんちょだいとねだる犬"
@@ -521,13 +632,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "犬",
         "100まんちょだい",
         "おねだり",
         "お金",
         "キラキラ目"
-      ]
+      ],
+      "text_ja": "100"
     },
     {
       "description": {
@@ -540,6 +655,10 @@
       "id": "255297727",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ハートに囲まれておねがいする犬"
@@ -554,6 +673,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "犬",
         "おねがい",
@@ -570,7 +692,11 @@
         "disgust",
         "joy"
       ],
+      "has_text": true,
       "id": "255297728",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "笑顔でくそだねえと言う犬"
       },
@@ -584,13 +710,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "くそだねえ",
         "毒舌",
         "笑顔",
         "ゆるかわ"
-      ]
+      ],
+      "text_ja": "くそだねえ"
     },
     {
       "description": {
@@ -601,6 +731,9 @@
         "excitement"
       ],
       "id": "255297729",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "うぇーいと陽気に手を広げる犬"
       },
@@ -614,6 +747,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "うぇーい",
@@ -631,6 +767,9 @@
         "surprise"
       ],
       "id": "255297730",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "集中線でぱりぴこわいと言う犬"
       },
@@ -664,6 +803,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハートを添えてよいちょまると言う犬"
       },
@@ -677,6 +820,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "よいちょまる",
@@ -694,6 +840,9 @@
         "excitement"
       ],
       "id": "255297732",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "砂嵐の中でわっああああすっごおおおおいと驚く犬"
       },
@@ -707,6 +856,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "犬",
         "すごい",
@@ -724,6 +876,10 @@
         "joy"
       ],
       "id": "255297733",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハートを散らしてだいちゅきと言う犬"
       },
@@ -737,6 +893,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "だいちゅき",
@@ -753,7 +912,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "255297734",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "音符を浮かべてるんるん踊る犬"
       },
@@ -773,7 +937,8 @@
         "音符",
         "ご機嫌",
         "ダンス"
-      ]
+      ],
+      "text_ja": "るんるん"
     },
     {
       "description": {
@@ -786,6 +951,9 @@
       "id": "255297735",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "集中線でよっしゃあああと喜ぶ犬"
@@ -800,6 +968,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "犬",
         "よっしゃ",
@@ -820,6 +991,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "きょうもがんばっていきると微笑む犬"
       },
@@ -833,6 +1007,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "がんばっていきる",
@@ -853,6 +1030,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "え？と聞き返す犬"
       },
@@ -866,6 +1046,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "え？",
@@ -885,6 +1068,10 @@
       "id": "255297738",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "クマ人形とありがとねと言う犬"
@@ -916,6 +1103,9 @@
         "surprise"
       ],
       "id": "255297739",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "うるうる目でえ、つら！と言う犬"
       },
@@ -949,6 +1139,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "砂嵐の中でろぐあうとする犬"
       },
@@ -962,6 +1155,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "犬",
         "ろぐあうと",
@@ -979,6 +1175,9 @@
         "calm"
       ],
       "id": "255297741",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "子犬を連れてわんわんおと言う犬"
       },
@@ -992,6 +1191,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "犬",
         "わんわんお",
@@ -1011,6 +1213,10 @@
       "id": "255297742",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "赤いハートに囲まれてうれちかたと言う犬"
@@ -1045,6 +1251,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "残像を出しながらなにしてるのーと聞く犬"
       },
@@ -1075,6 +1284,9 @@
         "surprise"
       ],
       "id": "255297744",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "集中線ででた！！！と叫ぶ犬"
       },
@@ -1104,6 +1316,9 @@
         "joy"
       ],
       "id": "255297745",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "んふふと含み笑いする犬"
       },
@@ -1117,6 +1332,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "んふふ",
@@ -1135,6 +1353,9 @@
       "id": "255297746",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "クマのぬいぐるみを持ってたのちいと聞く犬"
@@ -1165,6 +1386,9 @@
         "surprise"
       ],
       "id": "255297747",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "集中線でちょっ！！とツッコむ犬"
       },
@@ -1178,6 +1402,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "犬",
         "ちょっ",
@@ -1195,6 +1422,10 @@
         "excitement"
       ],
       "id": "255297748",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ぴょんぴょん跳ねてたのちかたと言う犬"
       },
@@ -1208,6 +1439,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "たのちかた",
@@ -1226,6 +1460,9 @@
         "gratitude"
       ],
       "id": "255297749",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "集中線でうるうるしながらうれしいいいと言う犬"
       },
@@ -1239,6 +1476,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "犬",
         "うれしい",

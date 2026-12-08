@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "partner",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "食べ物・グルメモチーフを中心に、お願いなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,10 @@
       "id": "103240326",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "「朴葉みそ焼きで飲みたい。」の和柄枠テキスト"
@@ -42,9 +57,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "103240327",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「鮭とばで飲みたい。」の和柄枠テキスト"
@@ -66,7 +85,8 @@
         "珍味",
         "おつまみ",
         "テキスト"
-      ]
+      ],
+      "text_ja": "鮭とばで飲みたい。"
     },
     {
       "description": {
@@ -76,9 +96,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "103240328",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "「ごまさばで飲みたい。」の和柄枠テキスト"
@@ -100,7 +125,8 @@
         "魚料理",
         "おつまみ",
         "テキスト"
-      ]
+      ],
+      "text_ja": "ごまさばで飲みたい。"
     },
     {
       "description": {
@@ -113,6 +139,11 @@
       "id": "103240329",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "「白身魚のお刺身で飲みたい。」の和柄枠テキスト"
@@ -148,6 +179,11 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "「魚介類のカルパッチョで飲みたい。」の和柄枠テキスト"
       },
@@ -181,6 +217,9 @@
       "id": "103240331",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「生シラスポン酢で飲みたい。」の和柄枠テキスト"
@@ -216,6 +255,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「鰻の蒲焼で飲みたい。」の和柄枠テキスト"
       },
@@ -250,6 +292,11 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "food",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "「あんきもで飲みたい。」の和柄枠テキスト"
       },
@@ -279,9 +326,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "103240334",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「煮つけで飲みたい。」の和柄枠テキスト"
@@ -296,6 +347,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "煮つけ",
         "飲みたい",
@@ -303,7 +357,8 @@
         "和食",
         "おつまみ",
         "テキスト"
-      ]
+      ],
+      "text_ja": "煮つけ"
     },
     {
       "description": {
@@ -316,6 +371,9 @@
       "id": "103240335",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「サバの味噌煮で飲みたい。」の和柄枠テキスト"
@@ -351,6 +409,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "「アジのなめろうで飲みたい。」の和柄枠テキスト"
       },
@@ -384,6 +446,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「蛸と胡瓜の酢の物で飲みたい。」の和柄枠テキスト"
       },
@@ -414,9 +479,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "103240338",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「鯛の昆布じめで飲みたい。」の和柄枠テキスト"
@@ -438,7 +507,8 @@
         "お酒",
         "和食",
         "テキスト"
-      ]
+      ],
+      "text_ja": "鯛の昆布じめ"
     },
     {
       "description": {
@@ -448,9 +518,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "103240339",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "「白子の天ぷらで飲みたい。」の和柄枠テキスト"
@@ -472,7 +547,8 @@
         "お酒",
         "居酒屋",
         "テキスト"
-      ]
+      ],
+      "text_ja": "白子の天ぷら"
     },
     {
       "description": {
@@ -484,6 +560,9 @@
       "id": "103240340",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「いか大根で飲みたい。」の和柄枠テキスト"
@@ -515,9 +594,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "103240341",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「ぶり大根で飲みたい。」の和柄枠テキスト"
@@ -539,7 +622,8 @@
         "お酒",
         "和食",
         "テキスト"
-      ]
+      ],
+      "text_ja": "ぶり大根"
     },
     {
       "description": {
@@ -552,6 +636,10 @@
       "id": "103240342",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "「ホッケで飲みたい。」の和柄枠テキスト"
@@ -582,9 +670,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "103240343",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food",
+        "object"
       ],
       "name": {
         "ja": "「塩辛で飲みたい。」の和柄枠テキスト"
@@ -606,7 +699,8 @@
         "お酒",
         "日本酒",
         "テキスト"
-      ]
+      ],
+      "text_ja": "塩辛"
     },
     {
       "description": {
@@ -619,6 +713,9 @@
       "id": "103240344",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「炙り明太子で飲みたい。」の和柄枠テキスト"
@@ -652,6 +749,10 @@
       "id": "103240345",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "「山菜のおひたしで飲みたい。」の緑枠テキスト"
@@ -687,6 +788,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "「生春巻きで飲みたい。」の緑枠テキスト"
       },
@@ -720,6 +825,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「冷ややっこで飲みたい。」の緑枠テキスト"
       },
@@ -750,9 +858,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "103240348",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「グラタンで飲みたい。」の緑枠テキスト"
@@ -774,7 +886,8 @@
         "お酒",
         "おつまみ",
         "テキスト"
-      ]
+      ],
+      "text_ja": "グラタン"
     },
     {
       "description": {
@@ -787,6 +900,9 @@
       "id": "103240349",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「かに玉で飲みたい。」の緑枠テキスト"
@@ -818,9 +934,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "103240350",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food",
+        "object"
       ],
       "name": {
         "ja": "「クリームチーズで飲みたい。」の緑枠テキスト"
@@ -842,7 +963,8 @@
         "お酒",
         "ワイン",
         "テキスト"
-      ]
+      ],
+      "text_ja": "クリームチーズ"
     },
     {
       "description": {
@@ -855,6 +977,9 @@
       "id": "103240351",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「クリームシチューで飲みたい。」の緑枠テキスト"
@@ -869,6 +994,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "クリームシチュー",
         "シチュー",
@@ -889,6 +1017,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「缶詰で飲みたい。」の緑枠テキスト"
       },
@@ -902,6 +1033,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "缶詰",
         "宅飲み",
@@ -922,6 +1056,10 @@
       "id": "103240353",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "「豚の角煮で飲みたい。」の青枠テキスト"
@@ -957,6 +1095,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「フォアグラで飲みたい。」の青枠テキスト"
       },
@@ -991,6 +1132,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「すき焼きで飲みたい。」の青枠テキスト"
       },
@@ -1021,9 +1165,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "103240356",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「鴨のローストで飲みたい。」の青枠テキスト"
@@ -1045,7 +1193,8 @@
         "お酒",
         "肉料理",
         "テキスト"
-      ]
+      ],
+      "text_ja": "鴨のロースト"
     },
     {
       "description": {
@@ -1058,6 +1207,9 @@
       "id": "103240357",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「砂肝の黒胡椒焼きで飲みたい。」の青枠テキスト"
@@ -1089,9 +1241,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "103240358",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「どて煮で飲みたい。」の青枠テキスト"
@@ -1113,7 +1269,8 @@
         "お酒",
         "居酒屋",
         "テキスト"
-      ]
+      ],
+      "text_ja": "どて煮"
     },
     {
       "description": {
@@ -1126,6 +1283,10 @@
       "id": "103240359",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "「ロールキャベツで飲みたい。」の紺花柄枠テキスト"
@@ -1161,6 +1322,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "「新じゃがの素揚げで飲みたい。」の紺花柄枠テキスト"
       },
@@ -1191,9 +1356,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "103240361",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "「揚げ茄子のみぞれがけで飲みたい。」の紺花柄枠テキスト"
@@ -1215,7 +1385,8 @@
         "お酒",
         "和食",
         "テキスト"
-      ]
+      ],
+      "text_ja": "揚げ茄子のみぞれがけ"
     },
     {
       "description": {
@@ -1227,6 +1398,10 @@
       "id": "103240362",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "「たけのこの土佐煮で飲みたい。」の紺花柄枠テキスト"
@@ -1258,9 +1433,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "103240363",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "「生姜の天ぷらで飲みたい。」の紺花柄枠テキスト"
@@ -1282,7 +1462,8 @@
         "お酒",
         "居酒屋",
         "テキスト"
-      ]
+      ],
+      "text_ja": "生姜の天ぷら"
     },
     {
       "description": {
@@ -1295,6 +1476,9 @@
       "id": "103240364",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「シメは焼きおにぎり」のチェック枠テキスト"
@@ -1329,6 +1513,9 @@
       "id": "103240365",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「シメは冷やし鶏だし茶漬け」のチェック枠テキスト"

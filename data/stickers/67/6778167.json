@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、了解・OK・お祝い・別れ・おやすみなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -7,9 +18,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "158238542",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "OK 黒グレー格子柄ハート"
@@ -36,7 +51,8 @@
         "チェック柄",
         "ロック",
         "承諾"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -45,9 +61,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "158238543",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "YES 赤い無地ハート"
@@ -74,7 +94,8 @@
         "赤",
         "ロック",
         "賛成"
-      ]
+      ],
+      "text_ja": "YES"
     },
     {
       "description": {
@@ -83,9 +104,13 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "158238544",
       "intent": [
         "no"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "NO 黒い無地ハート"
@@ -112,7 +137,8 @@
         "黒",
         "拒否",
         "ロック"
-      ]
+      ],
+      "text_ja": "NO"
     },
     {
       "description": {
@@ -121,9 +147,14 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "158238545",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "SORRY… グレー斜線ストライプハート"
@@ -150,7 +181,8 @@
         "ハート",
         "ストライプ",
         "ごめん"
-      ]
+      ],
+      "text_ja": "SORRY…"
     },
     {
       "description": {
@@ -159,9 +191,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "158238546",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "GOOD MORNING 紺色ハート柄ハート"
@@ -188,7 +224,8 @@
         "ハート",
         "朝",
         "挨拶"
-      ]
+      ],
+      "text_ja": "GOOD MORNING"
     },
     {
       "description": {
@@ -197,9 +234,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "158238547",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "HELLO 黒い無地ハート"
@@ -226,7 +267,8 @@
         "ハート",
         "黒",
         "挨拶"
-      ]
+      ],
+      "text_ja": "HELLO"
     },
     {
       "description": {
@@ -235,9 +277,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "158238548",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "GOOD EVENING 赤い無地ハート"
@@ -264,7 +310,8 @@
         "ハート",
         "赤",
         "挨拶"
-      ]
+      ],
+      "text_ja": "GOOD EVENING"
     },
     {
       "description": {
@@ -273,9 +320,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "158238549",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "GOOD NIGHT 黒方眼柄ハート"
@@ -302,7 +353,8 @@
         "ハート",
         "夜",
         "挨拶"
-      ]
+      ],
+      "text_ja": "GOOD NIGHT"
     },
     {
       "description": {
@@ -311,9 +363,14 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "158238550",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "WHAT'S UP? 黒斜線ストライプハート"
@@ -340,7 +397,8 @@
         "ハート",
         "挨拶",
         "質問"
-      ]
+      ],
+      "text_ja": "WHAT'S UP?"
     },
     {
       "description": {
@@ -349,9 +407,13 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "158238551",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "SERIOUSLY? 紫黒チェック柄ハート"
@@ -378,7 +440,8 @@
         "ハート",
         "紫",
         "驚き"
-      ]
+      ],
+      "text_ja": "SERIOUSLY?"
     },
     {
       "description": {
@@ -387,9 +450,13 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "158238552",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "WHY? 黒い無地ハート"
@@ -416,7 +483,8 @@
         "ハート",
         "黒",
         "疑問"
-      ]
+      ],
+      "text_ja": "WHY?"
     },
     {
       "description": {
@@ -425,9 +493,13 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "158238553",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "WHAT? 赤い無地ハート"
@@ -454,7 +526,8 @@
         "ハート",
         "赤",
         "驚き"
-      ]
+      ],
+      "text_ja": "WHAT?"
     },
     {
       "description": {
@@ -463,7 +536,11 @@
       "emotion": [
         "love"
       ],
+      "has_text": true,
       "id": "158238554",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "I LOVE YOU 赤い無地ハート"
       },
@@ -489,7 +566,8 @@
         "ハート",
         "赤",
         "愛情"
-      ]
+      ],
+      "text_ja": "I LOVE YOU"
     },
     {
       "description": {
@@ -498,7 +576,11 @@
       "emotion": [
         "love"
       ],
+      "has_text": true,
       "id": "158238555",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "I MISS YOU 黒い無地ハート"
       },
@@ -524,7 +606,8 @@
         "ハート",
         "黒",
         "恋しい"
-      ]
+      ],
+      "text_ja": "I MISS YOU"
     },
     {
       "description": {
@@ -533,7 +616,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "158238556",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "I PROMISE YOU 青方眼柄ハート"
       },
@@ -559,7 +646,8 @@
         "ハート",
         "青",
         "信頼"
-      ]
+      ],
+      "text_ja": "I PROMISE YOU"
     },
     {
       "description": {
@@ -568,9 +656,13 @@
       "emotion": [
         "love"
       ],
+      "has_text": true,
       "id": "158238557",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "I LOVE IT 黒小ハート柄ハート"
@@ -597,7 +689,8 @@
         "ハート",
         "黒",
         "称賛"
-      ]
+      ],
+      "text_ja": "I LOVE IT"
     },
     {
       "description": {
@@ -606,9 +699,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "158238558",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "LET'S GO! グレー方眼柄ハート"
@@ -635,7 +732,8 @@
         "ハート",
         "出発",
         "誘い"
-      ]
+      ],
+      "text_ja": "LET'S GO!"
     },
     {
       "description": {
@@ -644,9 +742,13 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "158238559",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "I GOT THIS 赤い無地ハート"
@@ -673,7 +775,8 @@
         "ハート",
         "赤",
         "自信"
-      ]
+      ],
+      "text_ja": "I GOT THIS"
     },
     {
       "description": {
@@ -682,9 +785,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "158238560",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "PEACE OUT 黒グレー格子柄ハート"
@@ -711,7 +818,8 @@
         "ハート",
         "別れ",
         "挨拶"
-      ]
+      ],
+      "text_ja": "PEACE OUT"
     },
     {
       "description": {
@@ -720,9 +828,14 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "158238561",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "SEE YOU SOON 白グレー斜線ハート"
@@ -749,7 +862,8 @@
         "ハート",
         "別れ",
         "挨拶"
-      ]
+      ],
+      "text_ja": "SEE YOU SOON"
     },
     {
       "description": {
@@ -758,9 +872,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "158238562",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "HAVE FUN 紺小ハート柄ハート"
@@ -787,7 +905,8 @@
         "ハート",
         "紺",
         "挨拶"
-      ]
+      ],
+      "text_ja": "HAVE FUN"
     },
     {
       "description": {
@@ -796,9 +915,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "158238563",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "GOOD LUCK 黒斜線ストライプハート"
@@ -825,7 +949,8 @@
         "ハート",
         "応援",
         "エール"
-      ]
+      ],
+      "text_ja": "GOOD LUCK"
     },
     {
       "description": {
@@ -834,9 +959,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "158238564",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "NO WORRIES 赤い無地ハート"
@@ -863,7 +992,8 @@
         "ハート",
         "赤",
         "安心"
-      ]
+      ],
+      "text_ja": "NO WORRIES"
     },
     {
       "description": {
@@ -872,9 +1002,13 @@
       "emotion": [
         "love"
       ],
+      "has_text": true,
       "id": "158238565",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "TAKE CARE 黒い無地ハート"
@@ -901,7 +1035,8 @@
         "気をつけて",
         "ハート",
         "黒"
-      ]
+      ],
+      "text_ja": "TAKE CARE"
     },
     {
       "description": {
@@ -910,7 +1045,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "158238566",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "HAPPY 黒グレー格子柄ハート"
       },
@@ -936,7 +1075,8 @@
         "ハート",
         "チェック柄",
         "喜び"
-      ]
+      ],
+      "text_ja": "HAPPY"
     },
     {
       "description": {
@@ -945,9 +1085,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "158238567",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ALRIGHT 青方眼柄ハート"
@@ -974,7 +1118,8 @@
         "ハート",
         "青",
         "承諾"
-      ]
+      ],
+      "text_ja": "ALRIGHT"
     },
     {
       "description": {
@@ -983,9 +1128,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "158238568",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "AWESOME グレー方眼柄ハート"
@@ -1012,7 +1161,8 @@
         "すごい",
         "ハート",
         "称賛"
-      ]
+      ],
+      "text_ja": "AWESOME"
     },
     {
       "description": {
@@ -1021,9 +1171,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "158238569",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "AGREE 赤い無地ハート"
@@ -1050,7 +1204,8 @@
         "同意",
         "ハート",
         "赤"
-      ]
+      ],
+      "text_ja": "AGREE"
     },
     {
       "description": {
@@ -1059,9 +1214,13 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "158238570",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "WOW 赤い無地ハート"
@@ -1088,7 +1247,8 @@
         "驚き",
         "ハート",
         "赤"
-      ]
+      ],
+      "text_ja": "WOW"
     },
     {
       "description": {
@@ -1097,7 +1257,11 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "158238571",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "EXCITED 黒い無地ハート"
       },
@@ -1123,7 +1287,8 @@
         "興奮",
         "ハート",
         "黒"
-      ]
+      ],
+      "text_ja": "EXCITED"
     },
     {
       "description": {
@@ -1132,9 +1297,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "158238572",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "SO HOT 紫黒チェック柄ハート"
@@ -1155,13 +1324,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "SO HOT",
         "熱い",
         "かっこいい",
         "ハート",
         "紫"
-      ]
+      ],
+      "text_ja": "SO HOT"
     },
     {
       "description": {
@@ -1170,7 +1343,11 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "158238573",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "OH MY GOD 黒小ハート柄ハート"
       },
@@ -1196,7 +1373,8 @@
         "驚き",
         "ハート",
         "黒"
-      ]
+      ],
+      "text_ja": "OH MY GOD"
     },
     {
       "description": {
@@ -1205,9 +1383,13 @@
       "emotion": [
         "gratitude"
       ],
+      "has_text": true,
       "id": "158238574",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "THANK YOU 深緑方眼柄ハート"
@@ -1234,7 +1416,8 @@
         "感謝",
         "ハート",
         "緑"
-      ]
+      ],
+      "text_ja": "THANK YOU"
     },
     {
       "description": {
@@ -1243,7 +1426,11 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "158238575",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "SECRET 赤い無地ハート"
       },
@@ -1269,7 +1456,8 @@
         "内緒",
         "ハート",
         "赤"
-      ]
+      ],
+      "text_ja": "SECRET"
     },
     {
       "description": {
@@ -1278,7 +1466,11 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "158238576",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "SLEEPY 黒い無地ハート"
       },
@@ -1304,7 +1496,8 @@
         "睡眠",
         "ハート",
         "黒"
-      ]
+      ],
+      "text_ja": "SLEEPY"
     },
     {
       "description": {
@@ -1313,9 +1506,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "158238577",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ME TOO 白グレー斜線ハート"
@@ -1342,7 +1540,8 @@
         "共感",
         "ハート",
         "同調"
-      ]
+      ],
+      "text_ja": "ME TOO"
     },
     {
       "description": {
@@ -1351,9 +1550,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "158238578",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "CONGRATS 黒小ハート柄ハート"
@@ -1380,7 +1583,8 @@
         "お祝い",
         "ハート",
         "黒"
-      ]
+      ],
+      "text_ja": "CONGRATS"
     },
     {
       "description": {
@@ -1389,9 +1593,14 @@
       "emotion": [
         "gratitude"
       ],
+      "has_text": true,
       "id": "158238579",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "THX 黒斜線ストライプハート"
@@ -1418,7 +1627,8 @@
         "感謝",
         "ハート",
         "略語"
-      ]
+      ],
+      "text_ja": "THX"
     },
     {
       "description": {
@@ -1427,7 +1637,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "158238581",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "LOL 赤い無地ハート"
       },
@@ -1453,7 +1668,8 @@
         "爆笑",
         "ハート",
         "赤"
-      ]
+      ],
+      "text_ja": "LOL"
     },
     {
       "description": {
@@ -1462,9 +1678,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "158238583",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "TTYL 黒い無地ハート"
@@ -1491,7 +1711,8 @@
         "挨拶",
         "ハート",
         "黒"
-      ]
+      ],
+      "text_ja": "TTYL"
     }
   ],
   "license": "CC0-1.0",

@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、お祝い・質問・謝罪などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +21,9 @@
       "id": "6319",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "驚いて指を立てる"
@@ -41,6 +55,9 @@
       "id": "6320",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ハートに囲まれて笑う"
@@ -142,6 +159,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "笑顔",
         "きらめき",
@@ -155,6 +175,7 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "6324",
       "intent": [
         "no",
@@ -177,7 +198,8 @@
         "首振り",
         "否定",
         "動き線"
-      ]
+      ],
+      "text_ja": "Non Non"
     },
     {
       "description": {
@@ -187,9 +209,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "6325",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "おめでとうの旗"
@@ -208,7 +234,8 @@
         "おめでとう",
         "旗",
         "紙吹雪"
-      ]
+      ],
+      "text_ja": "おめでとう"
     },
     {
       "description": {
@@ -239,6 +266,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "6327",
       "name": {
         "ja": "交通安全の標識"
@@ -257,7 +285,8 @@
         "交通安全",
         "標識",
         "道路"
-      ]
+      ],
+      "text_ja": "交通安全"
     },
     {
       "description": {
@@ -400,6 +429,9 @@
         "excitement"
       ],
       "id": "6333",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "帽子で料理する"
       },
@@ -413,6 +445,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "帽子",
         "料理",
@@ -513,6 +548,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "6337",
       "intent": [
         "apology"
@@ -534,7 +570,8 @@
         "工事帽",
         "看板",
         "謝罪"
-      ]
+      ],
+      "text_ja": "ご迷惑をおかけします"
     },
     {
       "description": {
@@ -545,6 +582,9 @@
         "joy"
       ],
       "id": "6338",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートに囲まれる"
       },
@@ -558,6 +598,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハート",
         "頬杖",
@@ -647,6 +690,9 @@
         "calm"
       ],
       "id": "6342",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "雲を浮かべて考える"
       },
@@ -683,6 +729,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "サングラス",
         "決め顔",
@@ -757,6 +806,9 @@
         "tired"
       ],
       "id": "6346",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "落ち葉の中で伏せる"
       },
@@ -785,6 +837,9 @@
         "tired"
       ],
       "id": "6347",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "紫色に腫れてうずくまる"
       },
@@ -835,6 +890,9 @@
         "sadness"
       ],
       "id": "6349",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "涙を流して座る"
       },
@@ -886,6 +944,9 @@
         "joy"
       ],
       "id": "6351",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "月夜に浮かぶ"
       },
@@ -914,6 +975,9 @@
         "calm"
       ],
       "id": "6352",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "枕で眠る"
       },
@@ -970,6 +1034,9 @@
         "excitement"
       ],
       "id": "6354",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "煙の乗り物に乗る"
       },
@@ -997,6 +1064,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "6355",
       "intent": [
         "celebrate"
@@ -1018,7 +1086,8 @@
         "福袋",
         "笑顔",
         "赤い帽子"
-      ]
+      ],
+      "text_ja": "福"
     },
     {
       "description": {

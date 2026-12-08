@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・同意・返答などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +18,15 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "934803801",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "text_only",
+        "object"
       ],
       "name": {
         "ja": "ありがとうございますと微笑む柴犬"
@@ -25,13 +41,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "柴犬",
         "感謝",
         "デカ文字",
         "ハート",
         "敬語"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -41,9 +62,15 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "934803802",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "text_only",
+        "object"
       ],
       "name": {
         "ja": "ありがとうと座る柴犬"
@@ -58,12 +85,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "柴犬",
         "感謝",
         "デカ文字",
         "ハート"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -76,6 +107,10 @@
       "id": "934803803",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "おはようございますとあくびする柴犬"
@@ -90,6 +125,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "柴犬",
         "朝",
@@ -108,6 +146,10 @@
       "id": "934803804",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "おはようと手を上げる柴犬"
@@ -142,6 +184,11 @@
         "greeting",
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "text_only"
+      ],
       "name": {
         "ja": "お疲れさまですとお茶を添える柴犬"
       },
@@ -155,6 +202,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "柴犬",
         "ねぎらい",
@@ -175,6 +225,10 @@
       "intent": [
         "greeting",
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "お疲れさまと顔を出す柴犬"
@@ -209,6 +263,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal",
+        "text_only"
+      ],
       "name": {
         "ja": "了解ですと前足を上げる柴犬"
       },
@@ -222,6 +280,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "柴犬",
         "了解",
@@ -241,6 +302,10 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "了解と片手を上げる柴犬"
@@ -274,6 +339,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal",
+        "text_only"
+      ],
       "name": {
         "ja": "OKですと微笑む柴犬"
       },
@@ -287,6 +356,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "柴犬",
         "オーケー",
@@ -302,10 +375,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "934803810",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "OKと目を細める柴犬"
@@ -325,7 +403,8 @@
         "オーケー",
         "承諾",
         "デカ文字"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -338,6 +417,10 @@
       "id": "934803811",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "お願いしますと丁寧にお座りする柴犬"
@@ -352,6 +435,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "柴犬",
         "お願い",
@@ -371,6 +457,10 @@
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "よろしくと前足を振る柴犬"
@@ -403,6 +493,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "text_only"
+      ],
       "name": {
         "ja": "こんにちはと手を振る柴犬"
       },
@@ -416,6 +510,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "柴犬",
         "昼",
@@ -433,6 +530,11 @@
       "id": "934803814",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "text_only"
       ],
       "name": {
         "ja": "こんばんはと三日月の下の柴犬"
@@ -467,6 +569,11 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "text_only"
+      ],
       "name": {
         "ja": "おやすみなさいと目を閉じる柴犬"
       },
@@ -480,6 +587,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "柴犬",
         "おやすみ",
@@ -499,6 +609,11 @@
       "id": "934803816",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "text_only"
       ],
       "name": {
         "ja": "おやすみと丸くなって眠る柴犬"
@@ -534,6 +649,10 @@
         "answer",
         "agree"
       ],
+      "motif": [
+        "animal",
+        "text_only"
+      ],
       "name": {
         "ja": "はい！と元気に挙手する柴犬"
       },
@@ -561,10 +680,16 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "934803818",
       "intent": [
         "answer",
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "text_only"
       ],
       "name": {
         "ja": "大丈夫ですと安心させる柴犬"
@@ -579,13 +704,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "柴犬",
         "大丈夫",
         "安心",
         "デカ文字",
         "敬語"
-      ]
+      ],
+      "text_ja": "大丈夫です"
     },
     {
       "description": {
@@ -598,6 +727,10 @@
       "id": "934803819",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "いいですねと賛同する柴犬"
@@ -612,6 +745,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "柴犬",
         "賛成",
@@ -633,6 +770,11 @@
         "celebrate",
         "encourage"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "text_only"
+      ],
       "name": {
         "ja": "すごいですねと感心する柴犬"
       },
@@ -646,6 +788,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "柴犬",
         "称賛",
@@ -667,6 +812,11 @@
         "thanks",
         "answer"
       ],
+      "motif": [
+        "animal",
+        "text_only",
+        "object"
+      ],
       "name": {
         "ja": "こちらこそと返す柴犬"
       },
@@ -680,6 +830,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "柴犬",
         "お礼",
@@ -700,6 +853,10 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal",
+        "text_only"
+      ],
       "name": {
         "ja": "すみませんと恐縮する柴犬"
       },
@@ -713,6 +870,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "柴犬",
         "謝罪",
@@ -732,6 +892,10 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal",
+        "text_only"
+      ],
       "name": {
         "ja": "ごめんなさいと頭を下げる柴犬"
       },
@@ -745,6 +909,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "柴犬",
         "謝罪",
@@ -763,6 +930,10 @@
       "id": "934803824",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "ごめんねと謝る柴犬"
@@ -792,9 +963,15 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "934803825",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "text_only",
+        "object"
       ],
       "name": {
         "ja": "お大事にと気遣う柴犬"
@@ -809,13 +986,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "柴犬",
         "気遣い",
         "お見舞い",
         "ハート",
         "デカ文字"
-      ]
+      ],
+      "text_ja": "お大事に"
     },
     {
       "description": {
@@ -828,6 +1009,10 @@
       "id": "934803826",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "がんばってと応援する柴犬"
@@ -861,6 +1046,10 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal",
+        "text_only"
+      ],
       "name": {
         "ja": "応援してますと両手を上げる柴犬"
       },
@@ -874,6 +1063,11 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite",
+        "pop"
+      ],
       "tags": [
         "柴犬",
         "応援",
@@ -891,6 +1085,11 @@
         "joy"
       ],
       "id": "934803828",
+      "motif": [
+        "animal",
+        "nature",
+        "text_only"
+      ],
       "name": {
         "ja": "楽しみですとわくわくする柴犬"
       },
@@ -904,6 +1103,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "柴犬",
         "楽しみ",
@@ -924,6 +1126,11 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "text_only"
+      ],
       "name": {
         "ja": "おめでとうと祝福する柴犬"
       },
@@ -937,6 +1144,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "柴犬",
         "お祝い",
@@ -956,6 +1167,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "text_only"
+      ],
       "name": {
         "ja": "お待ちくださいと手を上げる柴犬"
       },
@@ -969,6 +1184,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "柴犬",
         "待機",
@@ -987,6 +1205,10 @@
       "id": "934803831",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "いってきますと手を振る柴犬"
@@ -1015,9 +1237,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "934803832",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "text_only"
       ],
       "name": {
         "ja": "いってらっしゃいと見送る柴犬"
@@ -1037,7 +1265,8 @@
         "見送り",
         "挨拶",
         "デカ文字"
-      ]
+      ],
+      "text_ja": "いってらっしゃい"
     },
     {
       "description": {
@@ -1051,6 +1280,10 @@
       "intent": [
         "agree",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "なるほどと納得する柴犬"
@@ -1085,6 +1318,10 @@
         "greeting",
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "text_only"
+      ],
       "name": {
         "ja": "ぺこりとお辞儀する柴犬"
       },
@@ -1098,6 +1335,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "柴犬",
         "お辞儀",
@@ -1112,7 +1352,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "934803835",
+      "motif": [
+        "animal",
+        "nature",
+        "text_only"
+      ],
       "name": {
         "ja": "にっこりと微笑む柴犬"
       },
@@ -1131,7 +1377,8 @@
         "笑顔",
         "にっこり",
         "デカ文字"
-      ]
+      ],
+      "text_ja": "にっこり"
     },
     {
       "description": {
@@ -1142,6 +1389,10 @@
         "excitement"
       ],
       "id": "934803836",
+      "motif": [
+        "animal",
+        "text_only"
+      ],
       "name": {
         "ja": "わーいとバンザイする柴犬"
       },
@@ -1155,6 +1406,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "柴犬",
         "喜び",
@@ -1170,6 +1424,10 @@
         "sadness"
       ],
       "id": "934803837",
+      "motif": [
+        "animal",
+        "text_only"
+      ],
       "name": {
         "ja": "しょんぼりと落ち込む柴犬"
       },
@@ -1199,6 +1457,11 @@
         "love"
       ],
       "id": "934803838",
+      "motif": [
+        "animal",
+        "text_only",
+        "object"
+      ],
       "name": {
         "ja": "どきどきと胸に手を当てる柴犬"
       },
@@ -1212,6 +1475,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "柴犬",
         "どきどき",
@@ -1229,6 +1495,10 @@
         "tired"
       ],
       "id": "934803839",
+      "motif": [
+        "animal",
+        "text_only"
+      ],
       "name": {
         "ja": "ほっと一息つく柴犬"
       },
@@ -1258,6 +1528,10 @@
         "confusion"
       ],
       "id": "934803840",
+      "motif": [
+        "animal",
+        "text_only"
+      ],
       "name": {
         "ja": "じーっと見つめる柴犬"
       },

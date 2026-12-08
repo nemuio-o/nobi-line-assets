@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、同意・謝罪・お祝いなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +19,10 @@
         "joy"
       ],
       "id": "27042",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "花飾りで音楽を聴く"
       },
@@ -21,6 +36,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "花飾り",
         "音符",
@@ -63,6 +81,9 @@
         "love"
       ],
       "id": "27044",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "耳を広げてにっこり"
       },
@@ -76,6 +97,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ピンク",
         "長い耳",
@@ -90,6 +114,9 @@
         "surprise"
       ],
       "id": "27045",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "小さなものを抱えて驚く"
       },
@@ -103,6 +130,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "水色",
         "抱える",
@@ -131,6 +161,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "両手",
         "舌",
@@ -158,6 +191,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "青色",
         "縞模様",
@@ -173,6 +209,10 @@
         "sadness"
       ],
       "id": "27048",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "三人で困り顔"
       },
@@ -228,6 +268,9 @@
         "joy"
       ],
       "id": "27050",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートに囲まれて喜ぶ"
       },
@@ -241,6 +284,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハート",
         "紫色",
@@ -282,6 +328,9 @@
         "sadness"
       ],
       "id": "27052",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "水たまりで泣く"
       },
@@ -295,6 +344,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "涙",
         "リボン",
@@ -477,6 +529,9 @@
         "joy"
       ],
       "id": "27059",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートを浮かべて寄り添う"
       },
@@ -490,6 +545,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "二つ",
         "ハート",
@@ -504,9 +562,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "27060",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ありがとうを伝える"
@@ -521,11 +583,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "THANK YOU",
         "感謝",
         "星"
-      ]
+      ],
+      "text_ja": "THANK YOU"
     },
     {
       "description": {
@@ -534,6 +600,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "27061",
       "intent": [
         "apology"
@@ -551,11 +618,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "SORRY",
         "謝罪",
         "身を低くする"
-      ]
+      ],
+      "text_ja": "SORRY"
     },
     {
       "description": {
@@ -565,6 +636,9 @@
         "sadness"
       ],
       "id": "27062",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "花飾りで泣く"
       },
@@ -578,6 +652,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "花飾り",
         "涙",
@@ -648,6 +725,9 @@
         "surprise"
       ],
       "id": "27065",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "リボンで慌てる"
       },
@@ -661,6 +741,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "リボン",
         "慌てる",
@@ -703,6 +786,9 @@
         "love"
       ],
       "id": "27067",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "割れたハートに泣く"
       },
@@ -716,6 +802,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "涙",
         "割れたハート",
@@ -731,6 +820,9 @@
         "joy"
       ],
       "id": "27068",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートを抱えて照れる"
       },
@@ -744,6 +836,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハート",
         "照れ",
@@ -758,6 +853,9 @@
         "joy"
       ],
       "id": "27069",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "並んで喜ぶ"
       },
@@ -771,6 +869,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "二人",
         "笑顔",
@@ -785,6 +886,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "27070",
       "intent": [
         "agree"
@@ -802,11 +904,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "YES",
         "同意",
         "きらめき"
-      ]
+      ],
+      "text_ja": "YES!"
     },
     {
       "description": {
@@ -821,6 +927,9 @@
         "no",
         "refuse"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ノーと拒む"
       },
@@ -834,6 +943,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "NO",
         "拒否",
@@ -972,6 +1084,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "カップ",
         "湯気",
@@ -1017,6 +1132,9 @@
       "id": "27078",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "みんなで飾りつけを祝う"
@@ -1074,6 +1192,9 @@
         "calm"
       ],
       "id": "27080",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "夜に机へ向かう"
       },
@@ -1102,6 +1223,10 @@
         "calm"
       ],
       "id": "27081",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "月夜に鍵盤を弾く"
       },

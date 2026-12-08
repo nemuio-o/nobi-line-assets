@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、お祝い・了解・OK・別れ・おやすみなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -7,6 +18,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": false,
       "id": "248638518",
       "name": {
         "ja": "真顔で正面を見つめる黄緑の河童"
@@ -27,6 +39,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "河童",
         "真顔",
@@ -65,6 +80,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "ありがとう",
         "河童",
@@ -121,6 +139,9 @@
       "id": "248638521",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "おめでとう 花束を抱える河童"
@@ -232,9 +253,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "248638524",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "YES 指を立てる河童"
@@ -261,7 +286,8 @@
         "OK",
         "河童",
         "日常"
-      ]
+      ],
+      "text_ja": "YES"
     },
     {
       "description": {
@@ -270,6 +296,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "248638525",
       "intent": [
         "no"
@@ -299,7 +326,8 @@
         "お断り",
         "河童",
         "日常"
-      ]
+      ],
+      "text_ja": "NO"
     },
     {
       "description": {
@@ -349,6 +377,9 @@
       "id": "248638527",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "おつかれ 湯呑みを掲げる河童"
@@ -463,6 +494,9 @@
       "id": "248638530",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "いってきます カバンを持って走る河童"
@@ -648,6 +682,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "おやすみ 布団で眠る河童"
       },
@@ -686,6 +723,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "HAPPY BIRTHDAY ケーキときゅうり河童"
       },
@@ -720,6 +761,7 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": false,
       "id": "248638537",
       "name": {
         "ja": "キラキラに囲まれて手を合わせる河童"
@@ -740,6 +782,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "キラキラ",
         "期待",
@@ -778,6 +823,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ペコリ",
         "お辞儀",
@@ -832,6 +880,9 @@
         "surprise"
       ],
       "id": "248638540",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "！！ 驚く河童"
       },
@@ -959,6 +1010,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "どや",
         "ドヤ顔",
@@ -1009,9 +1063,13 @@
       "emotion": [
         "love"
       ],
+      "has_text": false,
       "id": "248638545",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "グッドサインで赤いハートを飛ばす河童"
@@ -1085,6 +1143,7 @@
       "emotion": [
         "tired"
       ],
+      "has_text": false,
       "id": "248638547",
       "name": {
         "ja": "ぐったり溶けて床に倒れる河童"
@@ -1120,6 +1179,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": false,
       "id": "248638548",
       "name": {
         "ja": "ホースで頭のお皿に水をかける河童"
@@ -1190,6 +1250,7 @@
       "emotion": [
         "anger"
       ],
+      "has_text": false,
       "id": "248638550",
       "name": {
         "ja": "赤い炎の中で黒く燃え尽きる河童"
@@ -1225,6 +1286,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": false,
       "id": "248638551",
       "name": {
         "ja": "天を仰いで白い涙を流す河童"
@@ -1295,6 +1357,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": false,
       "id": "248638553",
       "name": {
         "ja": "黒い影の中で体育座りする河童"
@@ -1330,6 +1393,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": false,
       "id": "248638554",
       "name": {
         "ja": "きゅうりを両手いっぱいに抱える河童"
@@ -1365,7 +1429,12 @@
       "emotion": [
         "calm"
       ],
+      "has_text": false,
       "id": "248638555",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "水面から葉っぱを傘にして覗く河童"
       },
@@ -1400,7 +1469,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": false,
       "id": "248638556",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "セーラー服姿でペットボトルを持つ河童"
       },
@@ -1420,6 +1493,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "セーラー服",
         "ペットボトル",
@@ -1435,7 +1511,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": false,
       "id": "248638557",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "緑の葉を傘にしてカエルと雨宿りする河童"
       },

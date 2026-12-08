@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、返答・別れ・おやすみ・同意などのやり取りに使えるフォーマルな敬語表現のスタンプセット（全40種）。"
+    },
+    "tone": "formal"
+  },
   "items": [
     {
       "description": {
@@ -40,9 +50,13 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "238747623",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "布団で眠るサメのおやすみ"
@@ -63,7 +77,8 @@
         "睡眠",
         "布団",
         "夜"
-      ]
+      ],
+      "text_ja": "おやすみ"
     },
     {
       "description": {
@@ -76,6 +91,9 @@
       "id": "238747624",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "トレイを運ぶエイのおつかれさま"
@@ -124,6 +142,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "サメ",
         "よろしくお願いします",
@@ -205,9 +226,13 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "238747628",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "滑空するマンタのもうすぐ到着"
@@ -228,7 +253,8 @@
         "もうすぐ到着",
         "待ち合わせ",
         "連絡"
-      ]
+      ],
+      "text_ja": "もうすぐ到着"
     },
     {
       "description": {
@@ -238,6 +264,7 @@
         "excitement",
         "fear"
       ],
+      "has_text": true,
       "id": "238747629",
       "intent": [
         "answer",
@@ -262,7 +289,8 @@
         "急ぐ",
         "待ち合わせ",
         "移動中"
-      ]
+      ],
+      "text_ja": "いま行く!"
     },
     {
       "description": {
@@ -272,6 +300,7 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "238747630",
       "name": {
         "ja": "追い詰められるエイのもはやこれまで"
@@ -292,7 +321,8 @@
         "絶望",
         "ピンチ",
         "限界"
-      ]
+      ],
+      "text_ja": "もはやこれまで"
     },
     {
       "description": {
@@ -335,7 +365,11 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "238747632",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "甘えるネコザメのにゃ〜ん"
       },
@@ -355,7 +389,8 @@
         "にゃーん",
         "甘え",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "にゃ〜ん"
     },
     {
       "description": {
@@ -365,6 +400,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "238747633",
       "intent": [
         "agree"
@@ -388,7 +424,8 @@
         "称賛",
         "賛成",
         "明るい"
-      ]
+      ],
+      "text_ja": "いいね!"
     },
     {
       "description": {
@@ -398,6 +435,7 @@
         "excitement",
         "surprise"
       ],
+      "has_text": true,
       "id": "238747634",
       "name": {
         "ja": "じっと見つめるこれにはサメも興味津々"
@@ -412,13 +450,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "サメ",
         "興味津々",
         "注目",
         "好奇心",
         "ネタ"
-      ]
+      ],
+      "text_ja": "これにはサメも興味津々"
     },
     {
       "description": {
@@ -428,6 +470,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "238747635",
       "intent": [
         "celebrate"
@@ -451,7 +494,8 @@
         "盛り上がり",
         "3匹",
         "お祝い"
-      ]
+      ],
+      "text_ja": "イエ〜イ"
     },
     {
       "description": {
@@ -460,6 +504,7 @@
       "emotion": [
         "fear"
       ],
+      "has_text": true,
       "id": "238747636",
       "name": {
         "ja": "まな板の上で絶体絶命のエイ"
@@ -474,13 +519,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "エイ",
         "絶体絶命",
         "ピンチ",
         "まな板",
         "シュール"
-      ]
+      ],
+      "text_ja": "絶体絶命"
     },
     {
       "description": {
@@ -491,6 +540,10 @@
         "joy"
       ],
       "id": "238747637",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "ハートを浮かべて微笑む深海ザメ"
       },
@@ -504,6 +557,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "サメ",
         "ハート",
@@ -520,6 +576,9 @@
         "joy"
       ],
       "id": "238747638",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "魚にかぶりつくこれはウマイ"
       },
@@ -548,7 +607,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "238747639",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "サザエを抱えるおみやげあるよ"
       },
@@ -568,7 +631,8 @@
         "おみやげ",
         "サザエ",
         "贈り物"
-      ]
+      ],
+      "text_ja": "おみやげ♪"
     },
     {
       "description": {
@@ -577,6 +641,7 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "238747640",
       "name": {
         "ja": "枕を抱えるくそネムイ"
@@ -597,7 +662,8 @@
         "睡眠",
         "枕",
         "寝不足"
-      ]
+      ],
+      "text_ja": "くそネムイ"
     },
     {
       "description": {
@@ -606,7 +672,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "238747641",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "舟盛りの上でナマモノです"
       },
@@ -620,13 +690,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "サメ",
         "ナマモノ",
         "刺身",
         "シュール",
         "魚"
-      ]
+      ],
+      "text_ja": "ナマモノです"
     },
     {
       "description": {
@@ -636,6 +710,7 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "238747642",
       "intent": [
         "refuse",
@@ -660,7 +735,8 @@
         "遠慮",
         "気持ちだけで十分",
         "断る"
-      ]
+      ],
+      "text_ja": "気持ちだけで十分"
     },
     {
       "description": {
@@ -669,6 +745,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "238747643",
       "intent": [
         "apology"
@@ -692,7 +769,8 @@
         "謝罪",
         "ダジャレ",
         "落ち込み"
-      ]
+      ],
+      "text_ja": "フカく反省...."
     },
     {
       "description": {
@@ -701,7 +779,11 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "238747644",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "貝を持ってそりゃまたフカカイな…"
       },
@@ -721,7 +803,8 @@
         "不可解",
         "疑問",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "そりゃまた"
     },
     {
       "description": {
@@ -736,6 +819,9 @@
         "farewell",
         "thanks"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "フカヒレの姿煮で今までありがとう…"
       },
@@ -749,6 +835,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "サメ",
         "フカヒレ",
@@ -765,6 +854,7 @@
         "fear",
         "sadness"
       ],
+      "has_text": true,
       "id": "238747646",
       "intent": [
         "apology"
@@ -788,7 +878,8 @@
         "土下座",
         "謝罪",
         "必死"
-      ]
+      ],
+      "text_ja": "お許しください"
     },
     {
       "description": {
@@ -814,6 +905,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "サメ",
         "ジンベエザメ",
@@ -830,6 +924,7 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "238747648",
       "name": {
         "ja": "鞄を提げて明日も仕事だよぉ…"
@@ -844,13 +939,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "サメ",
         "仕事",
         "疲労",
         "社畜",
         "ため息"
-      ]
+      ],
+      "text_ja": "明日も"
     },
     {
       "description": {
@@ -860,7 +959,11 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "238747649",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ノートPCの前で家でも仕事です"
       },
@@ -880,7 +983,8 @@
         "リモートワーク",
         "残業",
         "疲れ"
-      ]
+      ],
+      "text_ja": "家でも仕事です"
     },
     {
       "description": {
@@ -890,7 +994,12 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "238747650",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "サメの卵からかえりたい…"
       },
@@ -910,7 +1019,8 @@
         "卵",
         "帰宅願望",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "かえりたい…"
     },
     {
       "description": {
@@ -920,9 +1030,13 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "238747651",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ビールを差し出すのんで忘れな"
@@ -943,7 +1057,8 @@
         "ビール",
         "慰め",
         "飲み会"
-      ]
+      ],
+      "text_ja": "のんで忘れな"
     },
     {
       "description": {
@@ -953,6 +1068,7 @@
         "fear",
         "sadness"
       ],
+      "has_text": true,
       "id": "238747652",
       "intent": [
         "request"
@@ -976,7 +1092,8 @@
         "助けて",
         "ピンチ",
         "砂浜"
-      ]
+      ],
+      "text_ja": "SOS"
     },
     {
       "description": {
@@ -986,6 +1103,7 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "238747653",
       "intent": [
         "refuse",
@@ -1004,13 +1122,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "エイ",
         "ムリです",
         "無理",
         "拒否",
         "断る"
-      ]
+      ],
+      "text_ja": "ムリです"
     },
     {
       "description": {
@@ -1050,7 +1172,11 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "238747655",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "テレビを見ながらあとでやる"
       },
@@ -1070,7 +1196,8 @@
         "先延ばし",
         "ダラダラ",
         "休日"
-      ]
+      ],
+      "text_ja": "あとでやる"
     },
     {
       "description": {
@@ -1080,6 +1207,7 @@
         "fear",
         "confusion"
       ],
+      "has_text": true,
       "id": "238747656",
       "intent": [
         "answer",
@@ -1104,7 +1232,8 @@
         "知らんなぁ",
         "とぼける",
         "言い訳"
-      ]
+      ],
+      "text_ja": "し…知らんなぁ"
     },
     {
       "description": {
@@ -1174,6 +1303,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "238747659",
       "name": {
         "ja": "ポーズを決めるドヤッのサメ"
@@ -1188,13 +1318,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "サメ",
         "ドヤッ",
         "ドヤ顔",
         "自慢",
         "キラキラ"
-      ]
+      ],
+      "text_ja": "ドヤッ"
     },
     {
       "description": {
@@ -1204,6 +1338,7 @@
         "calm",
         "excitement"
       ],
+      "has_text": true,
       "id": "238747660",
       "intent": [
         "question",
@@ -1228,7 +1363,8 @@
         "登場",
         "返事",
         "3匹"
-      ]
+      ],
+      "text_ja": "よんだ?"
     },
     {
       "description": {
@@ -1238,6 +1374,7 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "238747661",
       "name": {
         "ja": "かまぼこになってあまりにも無力"
@@ -1252,13 +1389,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "サメ",
         "かまぼこ",
         "無力",
         "シュール",
         "脱力"
-      ]
+      ],
+      "text_ja": "あまりにも無力"
     }
   ],
   "license": "CC0-1.0",

@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、同意・了解・OK・お願いなどのやり取りに使えるくだけたネット・若者風表現のスタンプセット（全40種）。"
+    },
+    "tone": "slang"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +19,13 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "193204470",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "赤いハートを飛ばすようこそ"
@@ -25,13 +40,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "推し活",
         "ようこそ",
         "歓迎",
         "沼",
         "ハート"
-      ]
+      ],
+      "text_ja": "ようこそ"
     },
     {
       "description": {
@@ -41,6 +60,7 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "193204471",
       "intent": [
         "agree"
@@ -58,13 +78,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "推し活",
         "同士よ",
         "仲間",
         "共感",
         "オタク"
-      ]
+      ],
+      "text_ja": "同士よ"
     },
     {
       "description": {
@@ -74,9 +98,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "193204472",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "音符を浮かべてすばらしい〜♪"
@@ -97,7 +125,8 @@
         "称賛",
         "褒める",
         "喜び"
-      ]
+      ],
+      "text_ja": "すばらしい〜♪"
     },
     {
       "description": {
@@ -107,6 +136,7 @@
         "anger",
         "disgust"
       ],
+      "has_text": true,
       "id": "193204473",
       "intent": [
         "refuse",
@@ -125,13 +155,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "推し活",
         "同担拒否",
         "オタク",
         "推し",
         "拒否"
-      ]
+      ],
+      "text_ja": "同担拒否"
     },
     {
       "description": {
@@ -140,6 +174,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "193204474",
       "intent": [
         "agree",
@@ -164,7 +199,8 @@
         "いいね",
         "称賛",
         "満足"
-      ]
+      ],
+      "text_ja": "よき"
     },
     {
       "description": {
@@ -174,6 +210,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "193204475",
       "intent": [
         "agree"
@@ -191,13 +228,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "推し活",
         "わかりみ",
         "共感",
         "同意",
         "うんうん"
-      ]
+      ],
+      "text_ja": "わかりみ"
     },
     {
       "description": {
@@ -207,6 +248,7 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "193204476",
       "name": {
         "ja": "落ち込むつら"
@@ -227,7 +269,8 @@
         "つらい",
         "落ち込み",
         "悲しい"
-      ]
+      ],
+      "text_ja": "つら"
     },
     {
       "description": {
@@ -237,6 +280,7 @@
         "tired",
         "excitement"
       ],
+      "has_text": true,
       "id": "193204477",
       "name": {
         "ja": "呆然とするしんど"
@@ -257,7 +301,8 @@
         "しんどい",
         "尊い",
         "限界"
-      ]
+      ],
+      "text_ja": "しんど"
     },
     {
       "description": {
@@ -267,6 +312,7 @@
         "surprise",
         "joy"
       ],
+      "has_text": true,
       "id": "193204478",
       "name": {
         "ja": "光を手で遮るまぶしい"
@@ -281,13 +327,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "推し活",
         "まぶしい",
         "尊い",
         "推しが尊い",
         "キラキラ"
-      ]
+      ],
+      "text_ja": "まぶしい"
     },
     {
       "description": {
@@ -297,6 +347,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "193204479",
       "intent": [
         "agree"
@@ -320,7 +371,8 @@
         "称賛",
         "褒める",
         "すごい"
-      ]
+      ],
+      "text_ja": "天才"
     },
     {
       "description": {
@@ -330,6 +382,7 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "193204480",
       "name": {
         "ja": "悟り顔のお布施"
@@ -344,13 +397,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "推し活",
         "お布施",
         "課金",
         "グッズ",
         "オタク"
-      ]
+      ],
+      "text_ja": "お布施"
     },
     {
       "description": {
@@ -360,6 +417,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "193204481",
       "intent": [
         "celebrate"
@@ -383,7 +441,8 @@
         "大喜び",
         "嬉しい",
         "お祝い"
-      ]
+      ],
+      "text_ja": "歓喜"
     },
     {
       "description": {
@@ -392,6 +451,7 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "193204482",
       "name": {
         "ja": "気合を入れる参戦"
@@ -412,7 +472,8 @@
         "ライブ",
         "イベント",
         "気合"
-      ]
+      ],
+      "text_ja": "参戦"
     },
     {
       "description": {
@@ -421,6 +482,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "193204483",
       "name": {
         "ja": "じっと待つ公式まち"
@@ -435,13 +497,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "推し活",
         "公式まち",
         "待機",
         "発表待ち",
         "オタク"
-      ]
+      ],
+      "text_ja": "公式まち"
     },
     {
       "description": {
@@ -451,6 +517,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "193204484",
       "intent": [
         "ok"
@@ -468,13 +535,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "推し活",
         "予約済",
         "グッズ",
         "予約",
         "完了"
-      ]
+      ],
+      "text_ja": "予約済"
     },
     {
       "description": {
@@ -484,6 +555,7 @@
         "disgust",
         "fear"
       ],
+      "has_text": true,
       "id": "193204485",
       "name": {
         "ja": "重い文字に潰される地雷"
@@ -504,7 +576,8 @@
         "苦手",
         "オタク",
         "ショック"
-      ]
+      ],
+      "text_ja": "地雷"
     },
     {
       "description": {
@@ -513,7 +586,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "193204486",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "爆笑するもはや森"
       },
@@ -533,7 +610,8 @@
         "草",
         "爆笑",
         "ネットスラング"
-      ]
+      ],
+      "text_ja": "もはや森"
     },
     {
       "description": {
@@ -543,6 +621,7 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "193204487",
       "name": {
         "ja": "しょんぼりする塩すぎ"
@@ -563,7 +642,8 @@
         "塩対応",
         "冷たい",
         "落ち込み"
-      ]
+      ],
+      "text_ja": "塩すぎ"
     },
     {
       "description": {
@@ -573,6 +653,7 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "193204488",
       "name": {
         "ja": "うっとりする天使すぎ"
@@ -587,13 +668,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "推し活",
         "天使すぎ",
         "天使",
         "尊い",
         "推し"
-      ]
+      ],
+      "text_ja": "天使すぎ"
     },
     {
       "description": {
@@ -603,6 +689,7 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "193204489",
       "name": {
         "ja": "嬉しそうなごほうび"
@@ -617,13 +704,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "推し活",
         "ごほうび",
         "嬉しい",
         "尊い",
         "幸せ"
-      ]
+      ],
+      "text_ja": "ごほうび"
     },
     {
       "description": {
@@ -632,6 +723,7 @@
       "emotion": [
         "love"
       ],
+      "has_text": true,
       "id": "193204490",
       "name": {
         "ja": "頬を染める愛し…"
@@ -646,13 +738,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "推し活",
         "愛しい",
         "推し",
         "愛情",
         "尊い"
-      ]
+      ],
+      "text_ja": "愛し…"
     },
     {
       "description": {
@@ -662,6 +758,7 @@
         "love",
         "excitement"
       ],
+      "has_text": true,
       "id": "193204491",
       "name": {
         "ja": "悶えるかわいいぃあぁ.."
@@ -676,13 +773,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "推し活",
         "かわいい",
         "尊い",
         "推し",
         "歓喜"
-      ]
+      ],
+      "text_ja": "かわいいぃ"
     },
     {
       "description": {
@@ -692,6 +793,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "193204492",
       "intent": [
         "agree"
@@ -715,7 +817,8 @@
         "共感",
         "同意",
         "納得"
-      ]
+      ],
+      "text_ja": "わかる!"
     },
     {
       "description": {
@@ -725,6 +828,7 @@
         "excitement",
         "anger"
       ],
+      "has_text": true,
       "id": "193204493",
       "name": {
         "ja": "闘志を燃やすコレは戦"
@@ -745,7 +849,8 @@
         "チケット戦争",
         "覚悟",
         "気合"
-      ]
+      ],
+      "text_ja": "戦"
     },
     {
       "description": {
@@ -755,6 +860,7 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "193204494",
       "name": {
         "ja": "白文字の終了。"
@@ -775,7 +881,8 @@
         "終わり",
         "脱力",
         "絶望"
-      ]
+      ],
+      "text_ja": "終了。"
     },
     {
       "description": {
@@ -784,6 +891,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "193204495",
       "name": {
         "ja": "しょんぼり残念なお知らせ"
@@ -804,7 +912,8 @@
         "悲報",
         "落選",
         "報告"
-      ]
+      ],
+      "text_ja": "残念なお知らせ"
     },
     {
       "description": {
@@ -814,9 +923,13 @@
         "excitement",
         "love"
       ],
+      "has_text": true,
       "id": "193204496",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ハートを飛ばして語ろう"
@@ -831,13 +944,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "推し活",
         "語ろう",
         "推し語り",
         "誘い",
         "ハート"
-      ]
+      ],
+      "text_ja": "語ろう"
     },
     {
       "description": {
@@ -847,6 +964,7 @@
         "tired",
         "excitement"
       ],
+      "has_text": true,
       "id": "193204497",
       "name": {
         "ja": "目が冴える寝れんし"
@@ -867,7 +985,8 @@
         "眠れない",
         "夜更かし",
         "興奮"
-      ]
+      ],
+      "text_ja": "寝れんし"
     },
     {
       "description": {
@@ -876,6 +995,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "193204498",
       "intent": [
         "request"
@@ -893,13 +1013,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "推し活",
         "寝ろ",
         "おやすみ",
         "夜更かし",
         "ツッコミ"
-      ]
+      ],
+      "text_ja": "寝ろ"
     },
     {
       "description": {
@@ -909,7 +1033,11 @@
         "calm",
         "surprise"
       ],
+      "has_text": true,
       "id": "193204499",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "真剣な顔のガチ"
       },
@@ -923,13 +1051,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "推し活",
         "ガチ",
         "本気",
         "真剣",
         "オタク"
-      ]
+      ],
+      "text_ja": "ガチ"
     },
     {
       "description": {
@@ -938,7 +1070,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "193204500",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "直立不動の待機中"
       },
@@ -958,7 +1094,8 @@
         "全裸待機",
         "配信待ち",
         "待機"
-      ]
+      ],
+      "text_ja": "待機中"
     },
     {
       "description": {
@@ -968,7 +1105,11 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "193204501",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "頬を染めてうっとりイケボ"
       },
@@ -982,13 +1123,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "推し活",
         "イケボ",
         "声優",
         "声",
         "うっとり"
-      ]
+      ],
+      "text_ja": "イケボ"
     },
     {
       "description": {
@@ -998,6 +1143,7 @@
         "love",
         "excitement"
       ],
+      "has_text": true,
       "id": "193204502",
       "name": {
         "ja": "うっとりする運命（神のさだめ）"
@@ -1018,7 +1164,8 @@
         "神のさだめ",
         "出会い",
         "推し"
-      ]
+      ],
+      "text_ja": "運命"
     },
     {
       "description": {
@@ -1027,6 +1174,7 @@
       "emotion": [
         "gratitude"
       ],
+      "has_text": true,
       "id": "193204503",
       "intent": [
         "thanks"
@@ -1044,13 +1192,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "推し活",
         "感謝",
         "ありがとう",
         "お辞儀",
         "礼"
-      ]
+      ],
+      "text_ja": "感謝"
     },
     {
       "description": {
@@ -1060,10 +1212,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "193204504",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "音符を浮かべて同意"
@@ -1084,7 +1240,8 @@
         "賛成",
         "共感",
         "わかる"
-      ]
+      ],
+      "text_ja": "同意"
     },
     {
       "description": {
@@ -1093,7 +1250,11 @@
       "emotion": [
         "love"
       ],
+      "has_text": true,
       "id": "193204505",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "とろける表情で惚れる"
       },
@@ -1107,13 +1268,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "推し活",
         "惚れる",
         "推し",
         "好き",
         "ハート"
-      ]
+      ],
+      "text_ja": "惚れる"
     },
     {
       "description": {
@@ -1122,6 +1287,7 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "193204506",
       "name": {
         "ja": "じっと睨むおこ…"
@@ -1142,7 +1308,8 @@
         "怒り",
         "不機嫌",
         "睨む"
-      ]
+      ],
+      "text_ja": "おこ"
     },
     {
       "description": {
@@ -1151,7 +1318,11 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "193204507",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "げっそりするダイエット中"
       },
@@ -1165,13 +1336,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "推し活",
         "ダイエット中",
         "自分磨き",
         "現場前",
         "疲れ"
-      ]
+      ],
+      "text_ja": "ダイエット中"
     },
     {
       "description": {
@@ -1180,6 +1355,7 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "193204508",
       "name": {
         "ja": "ため息をつく労働中"
@@ -1200,7 +1376,8 @@
         "仕事",
         "バイト",
         "疲れ"
-      ]
+      ],
+      "text_ja": "労働中"
     },
     {
       "description": {
@@ -1210,6 +1387,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "193204509",
       "name": {
         "ja": "ほっと一息つく休憩中"
@@ -1230,7 +1408,8 @@
         "一息",
         "リラックス",
         "仕事"
-      ]
+      ],
+      "text_ja": "休憩中"
     }
   ],
   "license": "CC0-1.0",

@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "family",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、同意・了解・OK・返答などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -24,6 +35,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "戦国",
         "武将",
@@ -136,6 +150,7 @@
         "calm",
         "surprise"
       ],
+      "has_text": true,
       "id": "109919898",
       "intent": [
         "answer"
@@ -159,7 +174,8 @@
         "兜",
         "感心",
         "なるほど"
-      ]
+      ],
+      "text_ja": "ほう"
     },
     {
       "description": {
@@ -186,6 +202,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "戦国",
         "武将",
@@ -270,6 +289,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "またなと手を振る武将"
       },
@@ -301,6 +323,9 @@
       "id": "109919903",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "すまぬと落ち込む武将"
@@ -364,6 +389,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "今いくよーっと走る忍者"
       },
@@ -394,6 +422,9 @@
         "excitement"
       ],
       "id": "109919906",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "シュタッと着地する忍者"
       },
@@ -424,6 +455,9 @@
       "id": "109919907",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "それでは！と煙に消える忍者"
@@ -458,6 +492,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "行こう！と指差す忍者"
       },
@@ -490,6 +527,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "出番かっ!?と張り切る坊主頭の侍"
       },
@@ -519,7 +559,11 @@
         "fear",
         "confusion"
       ],
+      "has_text": true,
       "id": "109919910",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "あわわわと慌てる坊主頭の侍"
       },
@@ -539,7 +583,8 @@
         "焦り",
         "汗",
         "慌てる"
-      ]
+      ],
+      "text_ja": "あわわわ"
     },
     {
       "description": {
@@ -553,6 +598,9 @@
       "intent": [
         "refuse",
         "no"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "それはちょっとと断る坊主頭の侍"
@@ -583,6 +631,9 @@
         "sadness"
       ],
       "id": "109919912",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ええー…と青ざめる坊主頭の侍"
       },
@@ -615,6 +666,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "お願いの儀がございますと正座する侍"
       },
@@ -628,6 +682,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "戦国",
         "侍",
@@ -643,9 +700,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "109919914",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "勉強しますと机に向かう侍"
@@ -666,7 +728,8 @@
         "勉強",
         "筆",
         "文机"
-      ]
+      ],
+      "text_ja": "勉強します"
     },
     {
       "description": {
@@ -680,6 +743,9 @@
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "だめですとバツを作る侍"
@@ -710,6 +776,9 @@
         "anger"
       ],
       "id": "109919916",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "紫のオーラで激怒する侍"
       },
@@ -742,6 +811,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "いいよとOKサインする茶髪の侍"
@@ -776,6 +848,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "がんばれーと応援する茶髪の侍"
       },
@@ -806,6 +881,9 @@
         "calm"
       ],
       "id": "109919919",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "やれやれと肩をすくめる侍"
       },
@@ -840,6 +918,9 @@
         "agree",
         "answer"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "なるほどと納得する侍"
       },
@@ -873,6 +954,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "おまかせあれと胸を叩く侍"
       },
@@ -903,6 +987,9 @@
       "id": "109919922",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "グッと拳を握る侍"
@@ -937,6 +1024,9 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "コクリとうなずく黒髪侍"
       },
@@ -967,6 +1057,10 @@
         "joy"
       ],
       "id": "109919924",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "目を輝かせる黒髪侍"
       },
@@ -980,6 +1074,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "戦国",
         "侍",
@@ -1092,6 +1189,9 @@
         "love"
       ],
       "id": "109919928",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "えへへ〜と照れる着物姿の子ども"
       },
@@ -1105,6 +1205,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "戦国",
         "子ども",
@@ -1120,7 +1223,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "109919929",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "うううと泣く着物姿の子ども"
       },
@@ -1140,7 +1247,8 @@
         "着物",
         "泣く",
         "涙"
-      ]
+      ],
+      "text_ja": "ううう"
     },
     {
       "description": {
@@ -1150,9 +1258,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "109919930",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ばんざ〜いと喜ぶ子ども"
@@ -1173,7 +1285,8 @@
         "バンザイ",
         "喜び",
         "笑顔"
-      ]
+      ],
+      "text_ja": "ばんざ〜い"
     },
     {
       "description": {
@@ -1184,6 +1297,9 @@
         "joy"
       ],
       "id": "109919931",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "フフ…と不敵に笑う忍者"
       },
@@ -1212,9 +1328,14 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "109919932",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "おやすみなさいと布団で眠る忍者"
@@ -1235,7 +1356,8 @@
         "布団",
         "おやすみ",
         "睡眠"
-      ]
+      ],
+      "text_ja": "おやすみなさい"
     },
     {
       "description": {

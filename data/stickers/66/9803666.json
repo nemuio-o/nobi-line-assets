@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "partner",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、了解・OK・慰め・気遣い・同意などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +21,10 @@
       "id": "256062798",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "太陽に肘をつくおはよう"
@@ -44,6 +59,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "三日月かぶり物でおやすみなさい"
       },
@@ -77,6 +96,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "雨の中で両手を挙げる感謝!!!"
       },
@@ -106,9 +129,13 @@
         "fear",
         "sadness"
       ],
+      "has_text": true,
       "id": "256062801",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "土下座してごめんなさい…"
@@ -129,7 +156,8 @@
         "土下座",
         "謝罪",
         "必死"
-      ]
+      ],
+      "text_ja": "ごめんなさい…。"
     },
     {
       "description": {
@@ -140,6 +168,9 @@
         "excitement"
       ],
       "id": "256062802",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "にやりと笑う計画通り!!!"
       },
@@ -170,6 +201,9 @@
         "surprise"
       ],
       "id": "256062803",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ヘビの口へ落ちるあ〜れ〜"
       },
@@ -199,9 +233,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "256062804",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "陽気に踊る喜びの舞"
@@ -222,7 +260,8 @@
         "ダンス",
         "大喜び",
         "お祝い"
-      ]
+      ],
+      "text_ja": "喜びの舞"
     },
     {
       "description": {
@@ -231,7 +270,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "256062805",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "涙をなびかせる悲しみの舞"
       },
@@ -245,13 +288,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "カエル",
         "悲しみの舞",
         "泣く",
         "悲しい",
         "シュール"
-      ]
+      ],
+      "text_ja": "悲しみの舞"
     },
     {
       "description": {
@@ -261,10 +308,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "256062806",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "頭上で丸を作るOK!!!"
@@ -285,7 +337,8 @@
         "了解",
         "マル",
         "明るい"
-      ]
+      ],
+      "text_ja": "OK!!!"
     },
     {
       "description": {
@@ -299,6 +352,9 @@
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "腕をクロスしてNOです…。"
@@ -329,9 +385,13 @@
         "excitement",
         "gratitude"
       ],
+      "has_text": true,
       "id": "256062808",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "猛ダッシュで駆け込むおつかれさま!!"
@@ -352,7 +412,8 @@
         "労い",
         "全力",
         "元気"
-      ]
+      ],
+      "text_ja": "おつかれさま!!"
     },
     {
       "description": {
@@ -366,6 +427,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "勢いよく敬礼する了解!!!"
@@ -397,6 +461,10 @@
         "anger"
       ],
       "id": "256062810",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ネクタイを外すここからが本気だ。"
       },
@@ -426,6 +494,9 @@
         "sadness"
       ],
       "id": "256062811",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "石ころを蹴る残念…"
       },
@@ -455,9 +526,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "256062812",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "激しく跳ねて全力の応援!"
@@ -478,7 +553,8 @@
         "応援",
         "エール",
         "全力"
-      ]
+      ],
+      "text_ja": "全力の応援!"
     },
     {
       "description": {
@@ -491,6 +567,10 @@
       "id": "256062813",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "積み石の上でバランスを取る全力でがんばる!!!"
@@ -521,7 +601,11 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "256062814",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "頬を赤らめて照。"
       },
@@ -541,7 +625,8 @@
         "照れ",
         "でへへ",
         "恥ずかしい"
-      ]
+      ],
+      "text_ja": "照。"
     },
     {
       "description": {
@@ -551,7 +636,12 @@
         "excitement",
         "love"
       ],
+      "has_text": true,
       "id": "256062815",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "心臓が飛び出すほどドキドキするカエル"
       },
@@ -571,7 +661,8 @@
         "ハート",
         "緊張",
         "ときめき"
-      ]
+      ],
+      "text_ja": "ドキドキ"
     },
     {
       "description": {
@@ -582,6 +673,10 @@
         "joy"
       ],
       "id": "256062816",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "指差し棒を掲げてひらめくカエル"
       },
@@ -611,7 +706,11 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "256062817",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "指示棒でつんつん突くカエル"
       },
@@ -631,7 +730,8 @@
         "かまって",
         "指示棒",
         "いたずら"
-      ]
+      ],
+      "text_ja": "つんつん"
     },
     {
       "description": {
@@ -641,7 +741,11 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "256062818",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おしゃぶりをくわえたオタマジャクシの赤子ですので。"
       },
@@ -655,13 +759,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "オタマジャクシ",
         "カエル",
         "赤子",
         "甘え",
         "かわいい"
-      ]
+      ],
+      "text_ja": "赤子ですので。"
     },
     {
       "description": {
@@ -671,7 +779,11 @@
         "tired",
         "disgust"
       ],
+      "has_text": true,
       "id": "256062819",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "長い舌をだらんと垂らしてぐぎゅ"
       },
@@ -691,7 +803,8 @@
         "ぐったり",
         "疲れ",
         "脱力"
-      ]
+      ],
+      "text_ja": "ぐぎゅ"
     },
     {
       "description": {
@@ -702,6 +815,10 @@
         "joy"
       ],
       "id": "256062820",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "目を輝かせてエサッ!!!"
       },
@@ -715,6 +832,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "カエル",
         "エサ",
@@ -731,7 +851,12 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "256062821",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "満腹で転がるもう動けないよ。"
       },
@@ -751,7 +876,8 @@
         "もう動けない",
         "食べすぎ",
         "ゴロゴロ"
-      ]
+      ],
+      "text_ja": "もう動けないよ。"
     },
     {
       "description": {
@@ -762,6 +888,9 @@
         "tired"
       ],
       "id": "256062822",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "お腹を抱えておなか痛い…。"
       },
@@ -794,6 +923,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "正座してうつむく…反省。"
       },
@@ -823,10 +955,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "256062824",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "宇宙を飛ぶマッハで行きます!!"
@@ -847,7 +983,8 @@
         "急ぐ",
         "全力",
         "向かいます"
-      ]
+      ],
+      "text_ja": "ひゅーん"
     },
     {
       "description": {
@@ -860,6 +997,10 @@
       "id": "256062825",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ヘビを抱きしめるぎゅーっ!!"
@@ -890,7 +1031,12 @@
         "love",
         "surprise"
       ],
+      "has_text": true,
       "id": "256062826",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ヘビに頬へキスされるちゅ"
       },
@@ -910,7 +1056,8 @@
         "ちゅ",
         "キス",
         "照れ"
-      ]
+      ],
+      "text_ja": "ちゅ"
     },
     {
       "description": {
@@ -921,6 +1068,10 @@
         "tired"
       ],
       "id": "256062827",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ヘビを背中に乗せてZzzと眠るカエル"
       },
@@ -950,9 +1101,14 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "256062828",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ヘビの頭を撫でるよしよし"
@@ -973,7 +1129,8 @@
         "よしよし",
         "慰め",
         "優しい"
-      ]
+      ],
+      "text_ja": "よしよし"
     },
     {
       "description": {
@@ -982,7 +1139,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "256062829",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "水面から目だけ出すちらりんぬ"
       },
@@ -1002,7 +1163,8 @@
         "覗く",
         "水辺",
         "様子見"
-      ]
+      ],
+      "text_ja": "ちらりんぬ"
     },
     {
       "description": {
@@ -1011,9 +1173,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "256062830",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "竹筒で水中に隠れる居ませぬ。"
@@ -1034,7 +1201,8 @@
         "隠れる",
         "不在",
         "忍者"
-      ]
+      ],
+      "text_ja": "居ませぬ。"
     },
     {
       "description": {
@@ -1046,6 +1214,9 @@
       "id": "256062831",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "赤い「?」を浮かべて首を傾げるカエル"
@@ -1076,10 +1247,14 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "256062832",
       "intent": [
         "request",
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "腕を広げてくる?ココ"
@@ -1100,7 +1275,8 @@
         "おいで",
         "ハグ",
         "甘え"
-      ]
+      ],
+      "text_ja": "くる?"
     },
     {
       "description": {
@@ -1111,6 +1287,9 @@
         "calm"
       ],
       "id": "256062833",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "机に手を組んでニヤリ。"
       },
@@ -1141,6 +1320,10 @@
         "calm"
       ],
       "id": "256062834",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "泡だらけでお風呂に入るカエル"
       },
@@ -1174,6 +1357,10 @@
         "ok",
         "answer"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "眼鏡をかけて本を調べる確認します!!"
       },
@@ -1203,7 +1390,11 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "256062836",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "鼻水で文字を描く風邪"
       },
@@ -1217,13 +1408,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "カエル",
         "風邪",
         "鼻水",
         "体調不良",
         "シュール"
-      ]
+      ],
+      "text_ja": "風邪"
     },
     {
       "description": {
@@ -1233,6 +1428,9 @@
         "surprise"
       ],
       "id": "256062837",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "目が飛び出るどしぇーっ!!?"
       },

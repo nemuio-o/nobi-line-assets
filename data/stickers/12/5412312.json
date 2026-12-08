@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、お願い・質問・あいさつなどのやり取りに使えるフォーマルな敬語表現のスタンプセット（全40種）。"
+    },
+    "tone": "formal"
+  },
   "items": [
     {
       "description": {
@@ -9,6 +19,10 @@
         "excitement"
       ],
       "id": "109894486",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "！！と驚いて両手を上げる赤いネクタイの男性"
       },
@@ -39,6 +53,9 @@
         "joy"
       ],
       "id": "109894487",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "もじもじと頬を染めて照れる赤いネクタイの男性"
       },
@@ -69,6 +86,10 @@
         "joy"
       ],
       "id": "109894488",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ピンクのハートを抱えてスキと伝える男性"
       },
@@ -82,6 +103,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "男性",
         "好き",
@@ -101,6 +125,10 @@
       "id": "109894489",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "のれんの陰から覗いて空いてる？と尋ねる男性"
@@ -132,6 +160,11 @@
         "calm"
       ],
       "id": "109894490",
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "カエルの乗った葉を傘にして雨…と空を見上げる男性"
       },
@@ -163,6 +196,9 @@
       "id": "109894491",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "？を浮かべて首を傾げる赤いネクタイの男性"
@@ -197,6 +233,11 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "human",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "枕元に日本酒を置いてZZZと眠る男性"
       },
@@ -230,6 +271,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "布団からむくっと起き上がる寝ぼけ顔の男性"
       },
@@ -260,6 +305,10 @@
         "excitement"
       ],
       "id": "109894494",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "ニワトリの着ぐるみで酉の市だよと笑顔の男性"
       },
@@ -290,6 +339,11 @@
         "tired"
       ],
       "id": "109894495",
+      "motif": [
+        "human",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "木箱にお酒を詰めて準備中と作業する男性"
       },
@@ -303,6 +357,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "男性",
         "準備中",
@@ -322,6 +379,11 @@
       "id": "109894496",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "一升瓶を並べて営業してます！！と笑顔の男性"
@@ -352,7 +414,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "109894497",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "カウンターがお客で賑わう満席ですのイラスト"
       },
@@ -372,7 +439,8 @@
         "居酒屋",
         "カウンター",
         "賑わい"
-      ]
+      ],
+      "text_ja": "＼満席です／"
     },
     {
       "description": {
@@ -384,6 +452,11 @@
       "id": "109894498",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "一升瓶を抱えお待ちくださいと手を差し出す男性"
@@ -398,6 +471,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "男性",
         "お待ちください",
@@ -414,7 +490,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "109894499",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "花を飛ばして照と頭をかくスーツの男性"
       },
@@ -428,13 +509,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "男性",
         "照れる",
         "スーツ",
         "花",
         "笑顔"
-      ]
+      ],
+      "text_ja": "照"
     },
     {
       "description": {
@@ -445,6 +530,9 @@
         "tired"
       ],
       "id": "109894500",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "青い縦線が入って魂が抜けそうに落ち込む男性"
       },
@@ -478,6 +566,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "お椀の中に隠れて出たくない…と拗ねる男性"
       },
@@ -507,6 +598,9 @@
         "anger"
       ],
       "id": "109894502",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "怒りマークを浮かべて両拳を握る男性"
       },
@@ -535,7 +629,11 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "109894503",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "真っ白に燃え尽きてツカレタ…と抜ける男性"
       },
@@ -555,7 +653,8 @@
         "燃え尽き",
         "脱力",
         "仕事"
-      ]
+      ],
+      "text_ja": "ツカレタ…"
     },
     {
       "description": {
@@ -564,9 +663,13 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "109894504",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "目を丸くしてマジで？と驚く男性"
@@ -587,7 +690,8 @@
         "驚き",
         "びっくり",
         "質問"
-      ]
+      ],
+      "text_ja": "マジ"
     },
     {
       "description": {
@@ -601,6 +705,9 @@
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "頭を激しく振ってちがうちがうと否定する男性"
@@ -634,6 +741,10 @@
       "id": "109894506",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "杉玉と新酒の看板の横でできた！！と喜ぶ男性"
@@ -669,6 +780,9 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "スーツ姿でお辞儀してよろしくおねがいしますの男性"
       },
@@ -682,6 +796,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "男性",
         "よろしくおねがいします",
@@ -697,9 +814,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "109894508",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "クール酒の箱を持って送る？と尋ねる男性"
@@ -720,7 +842,8 @@
         "クール便",
         "お酒",
         "配送"
-      ]
+      ],
+      "text_ja": "クール酒"
     },
     {
       "description": {
@@ -734,6 +857,11 @@
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "food"
       ],
       "name": {
         "ja": "お酒のケースを抱えて持っていきますっの男性"
@@ -769,6 +897,9 @@
         "question",
         "comfort"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "柱の陰から覗いてだいじょうぶ？と心配する男性"
       },
@@ -798,7 +929,11 @@
         "calm",
         "excitement"
       ],
+      "has_text": true,
       "id": "109894511",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "スーツの袖を握りシゴトですと気合を入れる男性"
       },
@@ -812,13 +947,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "男性",
         "仕事",
         "スーツ",
         "気合",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "シゴトです"
     },
     {
       "description": {
@@ -829,6 +968,10 @@
         "tired"
       ],
       "id": "109894512",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "涙と鼻水を拭いて花粉症や風邪でつらい男性"
       },
@@ -859,6 +1002,10 @@
         "joy"
       ],
       "id": "109894513",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "太陽の下でくつろぎ天気イイよと微笑む男性"
       },
@@ -892,6 +1039,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "駅舎と電車の前で駅集合！と手を振る男性"
       },
@@ -922,6 +1073,10 @@
         "sadness"
       ],
       "id": "109894515",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "目の前で電車のドアがプシューと閉まり焦る男性"
       },
@@ -951,9 +1106,15 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "109894516",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "一升瓶を布で包みあったかくしてねと抱く男性"
@@ -974,7 +1135,8 @@
         "日本酒",
         "気遣い",
         "冬"
-      ]
+      ],
+      "text_ja": "あったかくしてね"
     },
     {
       "description": {
@@ -986,6 +1148,11 @@
       "id": "109894517",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "箱の中で一升瓶を冷やしよーく冷やして！の男性"
@@ -1000,6 +1167,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "男性",
         "冷やして",
@@ -1019,6 +1189,11 @@
       "id": "109894518",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "一升瓶を抱きしめて買って？とお願いする男性"
@@ -1048,10 +1223,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "109894519",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "サムズアップしてOKですと笑顔で答える男性"
@@ -1072,7 +1251,8 @@
         "サムズアップ",
         "承諾",
         "笑顔"
-      ]
+      ],
+      "text_ja": "OKです"
     },
     {
       "description": {
@@ -1083,6 +1263,10 @@
         "tired"
       ],
       "id": "109894520",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "ニット帽とマスク姿で寒さに震える男性"
       },
@@ -1112,9 +1296,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "109894521",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "巨大なケーキの上でおめでとう！！と祝う男性"
@@ -1135,7 +1324,8 @@
         "ケーキ",
         "お祝い",
         "誕生日"
-      ]
+      ],
+      "text_ja": "おめでとう！！"
     },
     {
       "description": {
@@ -1148,6 +1338,11 @@
       "id": "109894522",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "紅白幕の試飲台の前でイベントあるよと誘う男性"
@@ -1178,10 +1373,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "109894523",
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "両手を広げてはい！と元気に返事する男性"
@@ -1202,7 +1401,8 @@
         "返事",
         "元気",
         "スーツ"
-      ]
+      ],
+      "text_ja": "はい！"
     },
     {
       "description": {
@@ -1216,6 +1416,9 @@
       "intent": [
         "greeting",
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "にっこり微笑みながら大きく手を振る男性"
@@ -1250,6 +1453,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "両手を合わせてありがとうございますと感謝する男性"
       },
@@ -1263,6 +1469,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "男性",
         "ありがとうございます",

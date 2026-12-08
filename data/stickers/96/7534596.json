@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、質問・お願い・謝罪などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -7,10 +17,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "182585318",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "バンザイして了解しました！の実写猫"
@@ -25,12 +39,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "実写",
         "了解",
         "OK"
-      ]
+      ],
+      "text_ja": "了解しました！"
     },
     {
       "description": {
@@ -40,10 +58,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "182585319",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "頭を下げてよろしくお願いしますの実写猫"
@@ -58,12 +80,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "猫",
         "実写",
         "よろしくお願いします",
         "お辞儀"
-      ]
+      ],
+      "text_ja": "よろしくお願いします"
     },
     {
       "description": {
@@ -73,9 +100,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "182585320",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "両手を伸ばしてありがとうございます！の実写猫"
@@ -90,12 +121,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "猫",
         "実写",
         "ありがとう",
         "感謝"
-      ]
+      ],
+      "text_ja": "ありがとうございます！"
     },
     {
       "description": {
@@ -105,9 +141,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "182585321",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "集中線の中で祝福するおめでとうございます！！の実写猫"
@@ -122,12 +162,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop",
+        "realistic"
+      ],
       "tags": [
         "猫",
         "実写",
         "おめでとう",
         "お祝い"
-      ]
+      ],
+      "text_ja": "おめでとうございます！！"
     },
     {
       "description": {
@@ -136,9 +181,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "182585322",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "うつむいてごめんなさいの実写猫"
@@ -153,12 +202,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "実写",
         "ごめんなさい",
         "謝罪"
-      ]
+      ],
+      "text_ja": "ごめんなさい"
     },
     {
       "description": {
@@ -168,10 +221,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "182585323",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "振り向いてお疲れ様です！の実写猫"
@@ -186,12 +243,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "猫",
         "実写",
         "お疲れ様",
         "労い"
-      ]
+      ],
+      "text_ja": "お疲れ様です！"
     },
     {
       "description": {
@@ -200,10 +262,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "182585324",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "丸まってOKの実写猫"
@@ -218,12 +284,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "猫",
         "実写",
         "OK",
         "了解"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -233,10 +304,14 @@
         "disgust",
         "sadness"
       ],
+      "has_text": true,
       "id": "182585325",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "顔を隠してNGの実写猫"
@@ -251,12 +326,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "実写",
         "NG",
         "お断り"
-      ]
+      ],
+      "text_ja": "NG"
     },
     {
       "description": {
@@ -265,9 +344,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "182585326",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "仰向けでおはようございますの実写猫"
@@ -282,12 +365,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "実写",
         "おはよう",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おはようございます"
     },
     {
       "description": {
@@ -297,9 +384,13 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "182585327",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "白目で眠るおやすみなさいの実写猫"
@@ -314,12 +405,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "実写",
         "おやすみ",
         "白目"
-      ]
+      ],
+      "text_ja": "おやすみなさい ※白目"
     },
     {
       "description": {
@@ -329,7 +424,11 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "182585328",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "物陰からチラッと覗く実写猫"
       },
@@ -343,12 +442,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "実写",
         "チラッ",
         "覗く"
-      ]
+      ],
+      "text_ja": "チラッ"
     },
     {
       "description": {
@@ -358,9 +461,13 @@
         "sadness",
         "love"
       ],
+      "has_text": true,
       "id": "182585329",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "カラーを着けて迎えに来ませんか？の実写猫"
@@ -375,12 +482,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "実写",
         "お迎え",
         "お願い"
-      ]
+      ],
+      "text_ja": "迎えに来ませんか？"
     },
     {
       "description": {
@@ -389,9 +500,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "182585330",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "お座りして待ってますの実写猫"
@@ -406,12 +521,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "実写",
         "待ってます",
         "お座り"
-      ]
+      ],
+      "text_ja": "待ってます"
     },
     {
       "description": {
@@ -420,9 +539,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "182585331",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "しっぽを立てて今向かってますの実写猫"
@@ -437,12 +560,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "実写",
         "向かってます",
         "移動"
-      ]
+      ],
+      "text_ja": "今向かってます"
     },
     {
       "description": {
@@ -452,9 +579,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "182585332",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "片手を上げて頑張ってくださいの実写猫"
@@ -469,12 +600,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "実写",
         "頑張ってください",
         "応援"
-      ]
+      ],
+      "text_ja": "頑張ってください"
     },
     {
       "description": {
@@ -484,9 +619,13 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "182585333",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "寝ぼけて寝坊しました…の実写猫"
@@ -501,12 +640,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "実写",
         "寝坊",
         "謝罪"
-      ]
+      ],
+      "text_ja": "寝坊しました…"
     },
     {
       "description": {
@@ -515,9 +658,13 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "182585334",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "首を傾げて？を浮かべる実写子猫"
@@ -532,12 +679,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "子猫",
         "実写",
         "疑問"
-      ]
+      ],
+      "text_ja": "？"
     },
     {
       "description": {
@@ -547,7 +698,11 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "182585335",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "逆さに見上げてすきと伝える実写猫"
       },
@@ -561,12 +716,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "猫",
         "実写",
         "好き",
         "愛情"
-      ]
+      ],
+      "text_ja": "すき"
     },
     {
       "description": {
@@ -575,7 +735,11 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "182585336",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "赤いバンダナでキリッとする実写猫"
       },
@@ -589,12 +753,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "茶トラ",
         "実写",
         "キリッ"
-      ]
+      ],
+      "text_ja": "キリッ"
     },
     {
       "description": {
@@ -604,9 +772,14 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "182585337",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "スマホを持って何か用ですか？の実写猫"
@@ -621,12 +794,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "実写",
         "スマホ",
         "質問"
-      ]
+      ],
+      "text_ja": "何か用ですか？"
     },
     {
       "description": {
@@ -636,9 +813,13 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "182585338",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "お腹を見せてかまってくださ〜いの実写子猫"
@@ -653,12 +834,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "子猫",
         "実写",
         "かまって"
-      ]
+      ],
+      "text_ja": "かまってくださ〜い"
     },
     {
       "description": {
@@ -668,9 +853,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "182585339",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "つぶらな瞳でとても良きの実写猫"
@@ -685,12 +874,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "realistic"
+      ],
       "tags": [
         "猫",
         "実写",
         "良き",
         "褒める"
-      ]
+      ],
+      "text_ja": "とても良き"
     },
     {
       "description": {
@@ -701,6 +895,9 @@
         "surprise"
       ],
       "id": "182585340",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぷるぷる震えて驚く実写猫"
       },
@@ -714,6 +911,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "実写",
@@ -729,9 +929,13 @@
         "anger",
         "disgust"
       ],
+      "has_text": true,
       "id": "182585341",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "真顔で圧をかけては？と聞く実写猫"
@@ -746,12 +950,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "realistic"
+      ],
       "tags": [
         "猫",
         "実写",
         "は？",
         "威圧"
-      ]
+      ],
+      "text_ja": "は？"
     },
     {
       "description": {
@@ -760,7 +969,11 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "182585342",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "大きな口を開けて怒ってますの実写猫"
       },
@@ -774,12 +987,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "実写",
         "怒ってます",
         "威嚇"
-      ]
+      ],
+      "text_ja": "怒ってます"
     },
     {
       "description": {
@@ -789,7 +1006,11 @@
         "fear",
         "calm"
       ],
+      "has_text": true,
       "id": "182585343",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "暗がりから私は見ているぞと覗く実写猫"
       },
@@ -803,12 +1024,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "realistic"
+      ],
       "tags": [
         "猫",
         "実写",
         "監視",
         "シュール"
-      ]
+      ],
+      "text_ja": "私は見ているぞ"
     },
     {
       "description": {
@@ -818,7 +1044,11 @@
         "sadness",
         "surprise"
       ],
+      "has_text": true,
       "id": "182585344",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "横たわってガーンと落ち込む実写猫"
       },
@@ -832,12 +1062,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "実写",
         "ガーン",
         "ショック"
-      ]
+      ],
+      "text_ja": "ガーン"
     },
     {
       "description": {
@@ -850,6 +1084,9 @@
       "id": "182585345",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "仰向けでジタバタ暴れる実写猫"
@@ -864,6 +1101,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "実写",
@@ -879,10 +1119,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "182585346",
       "intent": [
         "request",
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "受話器を当てて電話してもいい？の実写猫"
@@ -897,12 +1141,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "実写",
         "電話",
         "お願い"
-      ]
+      ],
+      "text_ja": "電話してもいい？"
     },
     {
       "description": {
@@ -912,9 +1160,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "182585347",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "舌を出しててへぺろする実写子猫"
@@ -929,12 +1182,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "猫",
         "子猫",
         "実写",
         "てへぺろ"
-      ]
+      ],
+      "text_ja": "てへぺろ"
     },
     {
       "description": {
@@ -944,7 +1202,11 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "182585348",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "目を閉じて楽しみ〜とわくわくする実写猫"
       },
@@ -958,12 +1220,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "実写",
         "楽しみ",
         "わくわく"
-      ]
+      ],
+      "text_ja": "わくわく"
     },
     {
       "description": {
@@ -972,7 +1238,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "182585349",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "お腹を見て傷が痛むぜ…と呟く実写猫"
       },
@@ -986,12 +1256,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "実写",
         "ネタ",
         "悲しみ"
-      ]
+      ],
+      "text_ja": "傷が痛むぜ・・・"
     },
     {
       "description": {
@@ -1000,7 +1274,11 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "182585350",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "立ち上がって運動せねばと構える実写猫"
       },
@@ -1014,12 +1292,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "実写",
         "運動",
         "ダイエット"
-      ]
+      ],
+      "text_ja": "運動せねば"
     },
     {
       "description": {
@@ -1028,7 +1310,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "182585351",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ウインクして舌を出す実写猫"
       },
@@ -1042,12 +1328,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "実写",
         "ウインク",
         "ネタ"
-      ]
+      ],
+      "text_ja": "スタッフが美味しく頂きました"
     },
     {
       "description": {
@@ -1056,10 +1346,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "182585352",
       "intent": [
         "request",
         "question"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "舌をぺろっと出してご飯行きませんか？の実写猫"
@@ -1074,12 +1369,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "実写",
         "ご飯",
         "お誘い"
-      ]
+      ],
+      "text_ja": "ご飯行きませんか？"
     },
     {
       "description": {
@@ -1089,10 +1388,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "182585353",
       "intent": [
         "request",
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ハーネスを着けて遊びに行きませんか？の実写猫"
@@ -1107,12 +1410,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "実写",
         "お出かけ",
         "お誘い"
-      ]
+      ],
+      "text_ja": "遊びに行きませんか？"
     },
     {
       "description": {
@@ -1122,9 +1429,13 @@
         "confusion",
         "disgust"
       ],
+      "has_text": true,
       "id": "182585354",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "片足を上げて頭大丈夫？と心配する実写猫"
@@ -1139,12 +1450,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "realistic"
+      ],
       "tags": [
         "猫",
         "実写",
         "ツッコミ",
         "疑問"
-      ]
+      ],
+      "text_ja": "頭大丈夫？"
     },
     {
       "description": {
@@ -1154,9 +1470,13 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "182585355",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "背中を向けてほっといてくれ…の実写猫"
@@ -1171,12 +1491,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "実写",
         "ほっといて",
         "落ち込む"
-      ]
+      ],
+      "text_ja": "ほっといてくれ…"
     },
     {
       "description": {
@@ -1186,7 +1510,11 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "182585356",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "青く包まれて捕まりました…と泣く実写猫"
       },
@@ -1200,12 +1528,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "実写",
         "涙",
         "ネタ"
-      ]
+      ],
+      "text_ja": "捕まりました…"
     },
     {
       "description": {
@@ -1215,9 +1547,13 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "182585357",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "おごるから許して…と媚びる実写猫"
@@ -1232,12 +1568,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "猫",
         "実写",
         "おごる",
         "謝罪"
-      ]
+      ],
+      "text_ja": "おごるから許して…"
     }
   ],
   "license": "CC0-1.0",

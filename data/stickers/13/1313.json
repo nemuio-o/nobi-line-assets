@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、お祝い・応援・同意などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,10 @@
       "id": "23418",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "拳を突き出して応援"
@@ -40,6 +55,10 @@
         "joy"
       ],
       "id": "23419",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ハートを添えて寄り添う"
       },
@@ -53,6 +72,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハート",
         "赤い服",
@@ -68,6 +90,9 @@
         "excitement"
       ],
       "id": "23420",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "胸を張って笑う"
       },
@@ -96,6 +121,10 @@
         "joy"
       ],
       "id": "23421",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "頭上でハートを作る"
       },
@@ -127,6 +156,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "きらめいて手を振る"
       },
@@ -154,6 +186,9 @@
         "sadness"
       ],
       "id": "23423",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "涙をぬぐって落ち込む"
       },
@@ -181,7 +216,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "23424",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "腕を上げて笑い声"
       },
@@ -199,7 +238,8 @@
         "腕を上げる",
         "笑い",
         "文字"
-      ]
+      ],
+      "text_ja": "FOFOFO"
     },
     {
       "description": {
@@ -210,6 +250,10 @@
         "excitement"
       ],
       "id": "23425",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "食卓でごちそうを楽しむ"
       },
@@ -238,6 +282,10 @@
         "sadness"
       ],
       "id": "23426",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "机で頭を抱える"
       },
@@ -265,7 +313,12 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "23427",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "雲の上でひと休み"
       },
@@ -283,7 +336,8 @@
         "眠る",
         "雲",
         "Z文字"
-      ]
+      ],
+      "text_ja": "Z"
     },
     {
       "description": {
@@ -294,6 +348,9 @@
         "excitement"
       ],
       "id": "23428",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "怒りで震える"
       },
@@ -322,6 +379,10 @@
         "joy"
       ],
       "id": "23429",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "ひらめいて指を立てる"
       },
@@ -350,6 +411,9 @@
         "sadness"
       ],
       "id": "23430",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "窓辺で静かに座る"
       },
@@ -381,6 +445,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "きらめきの中で大喜び"
       },
@@ -408,6 +476,9 @@
         "excitement"
       ],
       "id": "23432",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "勢いよく駆け出す"
       },
@@ -439,6 +510,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "拳を握って気合"
       },
@@ -466,6 +540,9 @@
         "excitement"
       ],
       "id": "23434",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "炎を蹴って突進"
       },
@@ -494,6 +571,10 @@
         "calm"
       ],
       "id": "23435",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "緑の相手と並ぶ"
       },
@@ -578,6 +659,10 @@
         "excitement"
       ],
       "id": "23438",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "買い物袋を抱えて喜ぶ"
       },
@@ -606,6 +691,10 @@
         "excitement"
       ],
       "id": "23439",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "二人で踊る"
       },
@@ -633,9 +722,13 @@
         "anger",
         "surprise"
       ],
+      "has_text": true,
       "id": "23440",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "手を広げてストップ"
@@ -654,7 +747,8 @@
         "手のひら",
         "STOP",
         "拒否"
-      ]
+      ],
+      "text_ja": "STOP!"
     },
     {
       "description": {
@@ -665,6 +759,9 @@
         "surprise"
       ],
       "id": "23441",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "オレンジ色の景色を見つめる"
       },
@@ -693,6 +790,9 @@
         "excitement"
       ],
       "id": "23442",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "飲み物を掲げる"
       },
@@ -721,6 +821,10 @@
         "excitement"
       ],
       "id": "23443",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "金貨の山で喜ぶ"
       },
@@ -749,6 +853,10 @@
         "surprise"
       ],
       "id": "23444",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "草地でコインを思う"
       },
@@ -779,6 +887,9 @@
       "id": "23445",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "二人で乾杯する"
@@ -839,6 +950,11 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "食べ物を持って祝う"
       },
@@ -867,6 +983,9 @@
         "joy"
       ],
       "id": "23448",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "洗濯物を干す"
       },
@@ -898,6 +1017,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "机を囲んで相談する"
       },
@@ -926,6 +1048,9 @@
         "calm"
       ],
       "id": "23450",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "きらめいて立つ"
       },
@@ -982,6 +1107,10 @@
         "joy"
       ],
       "id": "23452",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "雪の中で寄り添う"
       },
@@ -995,6 +1124,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "二人",
         "雪",
@@ -1012,6 +1144,9 @@
       "id": "23453",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "運動器具でひと頑張り"
@@ -1041,6 +1176,10 @@
         "joy"
       ],
       "id": "23454",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "ボールを蹴る"
       },
@@ -1054,6 +1193,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "サッカー",
         "ボール",
@@ -1069,6 +1211,11 @@
         "joy"
       ],
       "id": "23455",
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "雪の斜面を滑る"
       },
@@ -1097,6 +1244,9 @@
         "joy"
       ],
       "id": "23456",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "並んだ顔をのぞく"
       },
@@ -1127,6 +1277,9 @@
       "id": "23457",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "笑顔で握手する"

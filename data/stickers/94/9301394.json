@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "食べ物・グルメモチーフを中心に、あいさつ・慰め・気遣い・別れ・おやすみなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +18,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "239610854",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "コーヒーとクロワッサンのおはよう"
@@ -30,7 +45,8 @@
         "コーヒー",
         "クロワッサン",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おはよう"
     },
     {
       "description": {
@@ -43,6 +59,9 @@
       "id": "239610855",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "洗濯物と丁寧なおはようございます"
@@ -57,6 +76,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おはようございます",
         "洗濯物",
@@ -72,6 +94,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "239610856",
       "intent": [
         "greeting"
@@ -94,7 +117,8 @@
         "アップルパイ",
         "リンゴ",
         "挨拶"
-      ]
+      ],
+      "text_ja": "こんにちは"
     },
     {
       "description": {
@@ -107,6 +131,9 @@
       "id": "239610857",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "紅茶とケーキのお久しぶり"
@@ -140,6 +167,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "シュークリームのありがとう"
       },
@@ -153,6 +183,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ありがとう",
         "シュークリーム",
@@ -172,6 +205,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "クッキーたちのありがとうございます"
       },
@@ -185,6 +222,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ありがとうございます",
         "クッキー",
@@ -205,6 +245,9 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "マフィンとキャンディのお疲れ様です"
       },
@@ -218,6 +261,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お疲れ様です",
         "マフィン",
@@ -238,6 +284,9 @@
         "comfort",
         "farewell"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "温かいマグカップのお疲れ様でした"
       },
@@ -251,6 +300,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お疲れ様でした",
         "マグカップ",
@@ -270,6 +322,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ドーナツたちのOKです"
@@ -304,6 +359,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "マカロンたちの了解です"
       },
@@ -317,6 +375,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "了解",
         "マカロン",
@@ -337,6 +398,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ぶどうの承知しました"
       },
@@ -350,6 +414,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "承知しました",
         "ぶどう",
@@ -368,6 +435,9 @@
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ミトン手袋のはーい"
@@ -402,6 +472,9 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "ボウルと泡立て器のよろしくお願いします"
       },
@@ -415,6 +488,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "よろしくお願いします",
         "お菓子作り",
@@ -435,6 +511,9 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "エクレアのよろしくお願いします"
       },
@@ -448,6 +527,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "よろしくお願いします",
         "エクレア",
@@ -480,6 +562,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "助かります",
         "ミルク",
@@ -513,6 +598,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "こちらこそ",
         "ジャム",
@@ -531,6 +619,9 @@
       "id": "239610870",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "シチュー鍋とスプーンのこんばんは"
@@ -592,9 +683,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "239610872",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "ワインとシャンパンのGood Night"
@@ -614,7 +710,8 @@
         "ワイン",
         "夜",
         "goodnight"
-      ]
+      ],
+      "text_ja": "Good Night"
     },
     {
       "description": {
@@ -627,6 +724,9 @@
       "id": "239610873",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "モンブランとフォークのまたね"
@@ -641,6 +741,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "またね",
         "モンブラン",
@@ -691,6 +794,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "コーヒーサーバーのすみません"
       },
@@ -722,6 +828,9 @@
       "intent": [
         "question",
         "comfort"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "カップケーキと栗の大丈夫ですか"
@@ -790,6 +899,9 @@
         "farewell",
         "comfort"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "紅茶とロールケーキのお気をつけて"
       },
@@ -822,6 +934,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "花束のお大事に"
       },
@@ -835,6 +951,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "お大事に",
         "花束",
@@ -887,6 +1006,9 @@
         "question",
         "greeting"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "しおりと積み本のお元気ですか"
       },
@@ -919,6 +1041,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "パンケーキとミツバチの少々お待ちください"
       },
@@ -932,6 +1057,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "少々お待ちください",
         "パンケーキ",
@@ -951,6 +1079,9 @@
       "intent": [
         "greeting",
         "apology"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ティーポットのお待たせしました"
@@ -984,6 +1115,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "ミルとスプーンのお待ちしてます"
       },
@@ -1016,6 +1150,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ガーランドと紙吹雪のおめでとう"
       },
@@ -1029,6 +1166,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "おめでとう",
         "ガーランド",
@@ -1044,7 +1184,12 @@
         "sadness",
         "confusion"
       ],
+      "has_text": true,
       "id": "239610886",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "背を向けて黙り込むたぬき"
       },
@@ -1063,7 +1208,8 @@
         "無言",
         "落ち込み",
         "動物"
-      ]
+      ],
+      "text_ja": "…"
     },
     {
       "description": {
@@ -1075,6 +1221,9 @@
       "id": "239610887",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "はてなマークに囲まれて悩む白うさぎ"
@@ -1089,6 +1238,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "疑問",
@@ -1105,6 +1257,9 @@
         "excitement"
       ],
       "id": "239610888",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "キラキラを見つめるハリネズミ"
       },
@@ -1118,6 +1273,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ハリネズミ",
         "キラキラ",
@@ -1137,6 +1295,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "花に囲まれて両手を広げるクマ"
       },
@@ -1150,6 +1312,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "クマ",
         "花",
@@ -1166,6 +1331,10 @@
         "joy"
       ],
       "id": "239610890",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "どんぐりを抱えてときめくリス"
       },
@@ -1195,6 +1364,9 @@
         "fear"
       ],
       "id": "239610891",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "毛を逆立てて驚くキツネ"
       },
@@ -1224,6 +1396,9 @@
         "confusion"
       ],
       "id": "239610892",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "汗を流して驚くフクロウ"
       },
@@ -1237,6 +1412,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "フクロウ",
         "驚き",
@@ -1253,6 +1431,10 @@
         "excitement"
       ],
       "id": "239610893",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "音符を飛ばして歌う小鳥"
       },

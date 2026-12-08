@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、あいさつ・断り・否定・NGなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,9 @@
       "id": "77230758",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "自分を指差してウチ？と尋ねるインターホンボタン"
@@ -25,6 +39,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "インターホン",
         "チャイム",
@@ -41,6 +58,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "77230759",
       "intent": [
         "question",
@@ -59,13 +77,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "インターホン",
         "チャイム",
         "ご用",
         "来客",
         "実写"
-      ]
+      ],
+      "text_ja": "ご用？"
     },
     {
       "description": {
@@ -75,6 +97,7 @@
         "calm",
         "anger"
       ],
+      "has_text": true,
       "id": "77230760",
       "intent": [
         "question"
@@ -92,13 +115,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "インターホン",
         "チャイム",
         "用がないのね",
         "ジト目",
         "実写"
-      ]
+      ],
+      "text_ja": "用がないのね？"
     },
     {
       "description": {
@@ -124,6 +151,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "インターホン",
         "チャイム",
@@ -157,6 +187,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "インターホン",
         "チャイム",
@@ -190,6 +223,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "インターホン",
         "チャイム",
@@ -206,6 +242,7 @@
         "anger",
         "calm"
       ],
+      "has_text": true,
       "id": "77230764",
       "intent": [
         "refuse",
@@ -224,13 +261,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "インターホン",
         "チャイム",
         "訪問NG",
         "拒否",
         "実写"
-      ]
+      ],
+      "text_ja": "訪問NG"
     },
     {
       "description": {
@@ -242,6 +284,9 @@
       "id": "77230765",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "口元に指を当ててしーっ！と静かにさせるチャイムボタン"
@@ -256,6 +301,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "インターホン",
         "チャイム",
@@ -286,6 +334,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "インターホン",
         "チャイム",
@@ -301,6 +352,7 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "77230767",
       "intent": [
         "refuse",
@@ -319,13 +371,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "インターホン",
         "チャイム",
         "出禁",
         "怒り",
         "実写"
-      ]
+      ],
+      "text_ja": "You 出禁"
     },
     {
       "description": {
@@ -352,6 +409,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "インターホン",
         "チャイム",
@@ -384,6 +444,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "インターホン",
         "チャイム",
@@ -417,6 +480,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "インターホン",
         "チャイム",
@@ -438,6 +504,9 @@
         "no",
         "refuse"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "涙を浮かべてウチじゃないよ！と訴えるチャイムボタン"
       },
@@ -451,6 +520,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "インターホン",
         "チャイム",
@@ -483,6 +555,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "インターホン",
         "チャイム",
@@ -516,6 +591,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "インターホン",
         "チャイム",
@@ -549,6 +627,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "realistic"
+      ],
       "tags": [
         "インターホン",
         "チャイム",
@@ -582,6 +664,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "インターホン",
         "チャイム",
@@ -598,6 +683,9 @@
         "joy"
       ],
       "id": "77230776",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "てへぺろ顔で鳴らないよん！ととぼけるチャイム"
       },
@@ -611,6 +699,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "インターホン",
         "チャイム",
@@ -645,6 +736,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "インターホン",
         "チャイム",
@@ -677,6 +771,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "インターホン",
         "チャイム",
@@ -693,6 +790,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "77230779",
       "intent": [
         "greeting"
@@ -710,13 +808,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "インターホン",
         "チャイム",
         "おはようございます",
         "挨拶",
         "実写"
-      ]
+      ],
+      "text_ja": "おはようございます。"
     },
     {
       "description": {
@@ -725,6 +828,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "77230780",
       "intent": [
         "greeting",
@@ -743,13 +847,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "インターホン",
         "チャイム",
         "どうも",
         "挨拶",
         "実写"
-      ]
+      ],
+      "text_ja": "どうも！"
     },
     {
       "description": {
@@ -776,6 +884,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "インターホン",
         "チャイム",
@@ -806,6 +917,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "realistic"
+      ],
       "tags": [
         "インターホン",
         "チャイム",
@@ -826,6 +941,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "笑顔で押すときはルールを守って！と伝えるチャイム"
       },
@@ -839,6 +957,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "インターホン",
         "チャイム",
@@ -858,6 +979,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハート風の手でこんにちは！と挨拶するチャイム"
       },
@@ -871,6 +995,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "インターホン",
         "チャイム",
@@ -890,6 +1017,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "緑のリボンをつけてハローと挨拶するチャイムボタン"
       },
@@ -903,6 +1033,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "インターホン",
         "チャイム",
@@ -918,9 +1051,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "77230786",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "猫耳と蝶ネクタイでいらっしゃいませーのチャイム"
@@ -935,13 +1072,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "インターホン",
         "チャイム",
         "いらっしゃいませ",
         "猫耳",
         "実写"
-      ]
+      ],
+      "text_ja": "いらっしゃいませー"
     },
     {
       "description": {
@@ -951,6 +1093,7 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "77230787",
       "intent": [
         "greeting"
@@ -968,13 +1111,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "インターホン",
         "チャイム",
         "お世話になってます",
         "挨拶",
         "実写"
-      ]
+      ],
+      "text_ja": "お世話になってます！"
     },
     {
       "description": {
@@ -998,6 +1145,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "インターホン",
         "チャイム",
@@ -1013,6 +1163,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "77230789",
       "intent": [
         "refuse",
@@ -1031,13 +1182,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "realistic"
+      ],
       "tags": [
         "インターホン",
         "チャイム",
         "話せません",
         "真顔",
         "実写"
-      ]
+      ],
+      "text_ja": "話せません。"
     },
     {
       "description": {
@@ -1060,6 +1216,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal",
+        "realistic"
+      ],
       "tags": [
         "インターホン",
         "チャイム",
@@ -1076,6 +1236,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "77230791",
       "name": {
         "ja": "笑顔で古いんで！とアピールする旧式チャイムボタン"
@@ -1090,13 +1251,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "インターホン",
         "チャイム",
         "古い",
         "ネタ",
         "実写"
-      ]
+      ],
+      "text_ja": "古いんで！"
     },
     {
       "description": {
@@ -1124,6 +1289,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "インターホン",
         "チャイム",
@@ -1154,6 +1322,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "インターホン",
         "チャイム",
@@ -1184,6 +1355,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "インターホン",
         "チャイム",
@@ -1200,6 +1374,7 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "77230795",
       "name": {
         "ja": "手持ち無沙汰にヒマだ。と呟くチャイムボタン"
@@ -1214,13 +1389,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "インターホン",
         "チャイム",
         "ヒマだ",
         "退屈",
         "実写"
-      ]
+      ],
+      "text_ja": "ヒマだ。"
     },
     {
       "description": {
@@ -1244,6 +1423,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "インターホン",
         "チャイム",
@@ -1261,6 +1443,9 @@
         "surprise"
       ],
       "id": "77230797",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "円マークを浮かべあやしいやっちゃ！と笑うチャイム"
       },
@@ -1274,6 +1459,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "インターホン",
         "チャイム",

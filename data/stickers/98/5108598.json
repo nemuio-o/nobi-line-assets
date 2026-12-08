@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "family",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "食べ物・グルメモチーフを中心に、返答・お願い・謝罪などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -7,10 +18,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "99168974",
       "intent": [
         "answer",
         "farewell"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "今日ごはんたべてからかえるね"
@@ -25,13 +40,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "ご飯",
         "外食",
         "帰宅",
         "連絡",
         "手書き"
-      ]
+      ],
+      "text_ja": "今日ごはん たべてから かえるね"
     },
     {
       "description": {
@@ -40,10 +59,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "99168975",
       "intent": [
         "question",
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ごはんたべてかえってもいい？"
@@ -58,13 +81,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "ご飯",
         "外食",
         "確認",
         "連絡",
         "手書き"
-      ]
+      ],
+      "text_ja": "ごはんたべて かえっても いい？"
     },
     {
       "description": {
@@ -73,9 +100,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "99168976",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ごはんある？？"
@@ -90,13 +121,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "ご飯ある",
         "夕食",
         "家族連絡",
         "同棲",
         "手書き"
-      ]
+      ],
+      "text_ja": "ごはん ある？？"
     },
     {
       "description": {
@@ -105,9 +140,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "99168977",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ごはんかってかえるね"
@@ -122,13 +161,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "ご飯",
         "買って帰る",
         "帰宅",
         "連絡",
         "手書き"
-      ]
+      ],
+      "text_ja": "ごはんかって かえるね"
     },
     {
       "description": {
@@ -137,6 +180,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "99168978",
       "intent": [
         "answer"
@@ -154,13 +198,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "飯",
         "外食",
         "帰宅",
         "連絡",
         "手書き"
-      ]
+      ],
+      "text_ja": "めしくってから かえる"
     },
     {
       "description": {
@@ -169,6 +217,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "99168979",
       "intent": [
         "question",
@@ -187,13 +236,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "飯",
         "外食",
         "確認",
         "連絡",
         "手書き"
-      ]
+      ],
+      "text_ja": "めしくってから かえっても いい？"
     },
     {
       "description": {
@@ -202,9 +255,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "99168980",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "めしある？"
@@ -219,13 +276,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "飯ある",
         "ご飯",
         "家族連絡",
         "夫婦",
         "手書き"
-      ]
+      ],
+      "text_ja": "めしある？"
     },
     {
       "description": {
@@ -234,6 +295,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "99168981",
       "intent": [
         "answer"
@@ -251,13 +313,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "飯",
         "買って帰る",
         "夕食",
         "連絡",
         "手書き"
-      ]
+      ],
+      "text_ja": "めしかって かえる"
     },
     {
       "description": {
@@ -267,9 +333,14 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "99168982",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "おなかすいたー"
@@ -284,13 +355,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "お腹すいた",
         "空腹",
         "ご飯",
         "連絡",
         "手書き"
-      ]
+      ],
+      "text_ja": "おなか すいたー"
     },
     {
       "description": {
@@ -300,9 +375,13 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "99168983",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "おなかすきすぎてヤバイ…"
@@ -317,13 +396,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "お腹すいた",
         "空腹",
         "限界",
         "食事",
         "手書き"
-      ]
+      ],
+      "text_ja": "おなか すきすぎて ヤバイ…"
     },
     {
       "description": {
@@ -333,9 +416,14 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "99168984",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "はらぺこ"
@@ -350,13 +438,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "はらぺこ",
         "空腹",
         "ご飯",
         "かわいい",
         "手書き"
-      ]
+      ],
+      "text_ja": "はらぺこ"
     },
     {
       "description": {
@@ -366,9 +459,14 @@
         "tired",
         "joy"
       ],
+      "has_text": true,
       "id": "99168985",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "おなかペコペコだよー"
@@ -383,13 +481,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "お腹ペコペコ",
         "空腹",
         "ご飯",
         "連絡",
         "手書き"
-      ]
+      ],
+      "text_ja": "おなか ペコペコ だよー"
     },
     {
       "description": {
@@ -399,9 +501,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "99168986",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ごはんー"
@@ -416,13 +522,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "ご飯",
         "食事",
         "呼びかけ",
         "家族連絡",
         "手書き"
-      ]
+      ],
+      "text_ja": "ごはんー"
     },
     {
       "description": {
@@ -431,9 +542,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "99168987",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "めしー"
@@ -448,13 +563,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "飯",
         "ご飯",
         "食事",
         "家族連絡",
         "手書き"
-      ]
+      ],
+      "text_ja": "めしー"
     },
     {
       "description": {
@@ -464,9 +584,14 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "99168988",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "はらへったー"
@@ -481,13 +606,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "腹減った",
         "空腹",
         "ご飯",
         "連絡",
         "手書き"
-      ]
+      ],
+      "text_ja": "はらへったー"
     },
     {
       "description": {
@@ -497,9 +626,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "99168989",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "はやくたべたい"
@@ -514,13 +647,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "早く食べたい",
         "食事",
         "楽しみ",
         "ご飯",
         "手書き"
-      ]
+      ],
+      "text_ja": "はやく たべたい"
     },
     {
       "description": {
@@ -533,6 +670,9 @@
       "id": "99168990",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "今日のごはんなにかなー"
@@ -547,6 +687,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "今日のご飯",
         "夕食",
@@ -581,6 +724,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "自分でやる",
         "大丈夫",
@@ -597,6 +743,7 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "99168992",
       "intent": [
         "answer"
@@ -614,13 +761,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "食べる時間ない",
         "忙しい",
         "仕事",
         "食事",
         "手書き"
-      ]
+      ],
+      "text_ja": "たべるじかん なかったー"
     },
     {
       "description": {
@@ -635,6 +786,9 @@
         "request",
         "answer"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "もうすぐつくのでごはんおねがい"
       },
@@ -648,6 +802,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "もうすぐ着く",
         "ご飯お願い",
@@ -664,10 +821,14 @@
         "confusion",
         "sadness"
       ],
+      "has_text": true,
       "id": "99168994",
       "intent": [
         "apology",
         "answer"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ごはんさそわれちゃった…"
@@ -682,13 +843,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "ご飯誘われた",
         "外食",
         "連絡",
         "夫婦",
         "手書き"
-      ]
+      ],
+      "text_ja": "ごはん さそわれ ちゃった…"
     },
     {
       "description": {
@@ -716,6 +881,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "食べに行く",
         "ごめんね",
@@ -732,6 +900,7 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "99168996",
       "intent": [
         "apology",
@@ -750,13 +919,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "飲み会",
         "急な予定",
         "連絡",
         "夫婦",
         "手書き"
-      ]
+      ],
+      "text_ja": "のみ会 入っちゃった"
     },
     {
       "description": {
@@ -766,6 +939,7 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "99168997",
       "intent": [
         "apology"
@@ -783,13 +957,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "飲み会",
         "忘れた",
         "ごめん",
         "連絡",
         "手書き"
-      ]
+      ],
+      "text_ja": "ごめん 飲み会だったの 忘れてた"
     },
     {
       "description": {
@@ -799,9 +977,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "99168998",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "たくさんたべたい"
@@ -816,13 +998,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "たくさん食べたい",
         "大盛り",
         "食事",
         "ご飯",
         "手書き"
-      ]
+      ],
+      "text_ja": "たくさん たべたい"
     },
     {
       "description": {
@@ -831,9 +1017,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "99168999",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "すこしだけたべたい"
@@ -848,13 +1038,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "少しだけ",
         "少なめ",
         "食事",
         "ご飯",
         "手書き"
-      ]
+      ],
+      "text_ja": "すこしだけ たべたい"
     },
     {
       "description": {
@@ -863,9 +1057,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "99169000",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ごはんつくった？"
@@ -880,13 +1078,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "ご飯作った",
         "確認",
         "夕食",
         "夫婦",
         "手書き"
-      ]
+      ],
+      "text_ja": "ごはん つくった？"
     },
     {
       "description": {
@@ -896,6 +1098,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "99169001",
       "intent": [
         "request"
@@ -913,13 +1116,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "食べに行かない",
         "外食",
         "お誘い",
         "デート",
         "手書き"
-      ]
+      ],
+      "text_ja": "たべに いかない？"
     },
     {
       "description": {
@@ -929,10 +1136,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "99169002",
       "intent": [
         "agree",
         "answer"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "いるー"
@@ -947,13 +1158,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "いる",
         "ご飯いる",
         "返事",
         "連絡",
         "手書き"
-      ]
+      ],
+      "text_ja": "いるー"
     },
     {
       "description": {
@@ -962,10 +1178,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "99169003",
       "intent": [
         "refuse",
         "answer"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "いらないー"
@@ -980,13 +1200,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "いらない",
         "ご飯いらない",
         "返事",
         "連絡",
         "手書き"
-      ]
+      ],
+      "text_ja": "いらないー"
     },
     {
       "description": {
@@ -996,6 +1221,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "99169004",
       "intent": [
         "answer"
@@ -1013,13 +1239,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "食べた",
         "食事済み",
         "報告",
         "連絡",
         "手書き"
-      ]
+      ],
+      "text_ja": "たべたー"
     },
     {
       "description": {
@@ -1028,6 +1258,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "99169005",
       "intent": [
         "answer"
@@ -1045,13 +1276,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "食べてない",
         "まだ",
         "食事",
         "連絡",
         "手書き"
-      ]
+      ],
+      "text_ja": "たべてないー"
     },
     {
       "description": {
@@ -1060,6 +1295,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "99169006",
       "intent": [
         "answer"
@@ -1077,13 +1313,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "お腹すいてない",
         "少食",
         "食事",
         "連絡",
         "手書き"
-      ]
+      ],
+      "text_ja": "あんまり おなか すいてない"
     },
     {
       "description": {
@@ -1093,6 +1333,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "99169007",
       "intent": [
         "apology",
@@ -1111,13 +1352,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "食べちゃった",
         "おやつ",
         "食事",
         "報告",
         "手書き"
-      ]
+      ],
+      "text_ja": "おなかすいて たべちゃった"
     },
     {
       "description": {
@@ -1130,6 +1375,9 @@
       "id": "99169008",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "せっかくつくってくれたのにごめんね"
@@ -1144,6 +1392,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "handdrawn"
+      ],
       "tags": [
         "ごめんね",
         "謝罪",
@@ -1159,9 +1411,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "99169009",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "たべたかったー"
@@ -1176,13 +1432,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "食べたかった",
         "残念",
         "食事",
         "ご飯",
         "手書き"
-      ]
+      ],
+      "text_ja": "たべたかったー"
     },
     {
       "description": {
@@ -1192,6 +1452,7 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "99169010",
       "intent": [
         "request",
@@ -1210,13 +1471,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "先に食べてて",
         "気遣い",
         "夕食",
         "夫婦",
         "手書き"
-      ]
+      ],
+      "text_ja": "さきに たべててね"
     },
     {
       "description": {
@@ -1226,10 +1491,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "99169011",
       "intent": [
         "celebrate",
         "thanks"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "おいしそー"
@@ -1244,13 +1513,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "美味しそう",
         "料理",
         "褒める",
         "食事",
         "手書き"
-      ]
+      ],
+      "text_ja": "おいしそー"
     },
     {
       "description": {
@@ -1260,6 +1533,7 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "99169012",
       "intent": [
         "request"
@@ -1277,13 +1551,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "handdrawn"
+      ],
       "tags": [
         "お願いします",
         "依頼",
         "敬語",
         "連絡",
         "手書き"
-      ]
+      ],
+      "text_ja": "おねがい します"
     },
     {
       "description": {
@@ -1309,6 +1588,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "適当に食べる",
         "外食",

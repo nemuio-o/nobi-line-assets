@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "大きな文字表現を中心に、同意・謝罪・了解・OKなどのやり取りに使えるユーモア・ノリの良い表現のスタンプセット（全40種）。"
+    },
+    "tone": "playful"
+  },
   "items": [
     {
       "description": {
@@ -8,10 +19,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "260930238",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "江戸っ子筆文字と赤印「あったりめぇよ!!」"
@@ -26,13 +41,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "江戸っ子",
         "船戸",
         "当たり前",
         "和風"
-      ]
+      ],
+      "text_ja": "あったりめぇよ!!"
     },
     {
       "description": {
@@ -42,9 +61,13 @@
         "surprise",
         "anger"
       ],
+      "has_text": true,
       "id": "260930239",
       "intent": [
         "no"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "江戸っ子筆文字と赤印「そんなこたぁ聞いてねぇ」"
@@ -59,13 +82,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "江戸っ子",
         "船戸",
         "聞いてない",
         "ツッコミ"
-      ]
+      ],
+      "text_ja": "船戸"
     },
     {
       "description": {
@@ -75,9 +103,13 @@
         "surprise",
         "excitement"
       ],
+      "has_text": true,
       "id": "260930240",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "江戸っ子筆文字と赤印「あんたただもんじゃねぇな！」"
@@ -92,13 +124,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "江戸っ子",
         "船戸",
         "称賛",
         "褒める"
-      ]
+      ],
+      "text_ja": "あんたただもんじゃねぇな！"
     },
     {
       "description": {
@@ -108,9 +144,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "260930241",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "江戸っ子筆文字と赤印「こりゃ傑作だ！」"
@@ -125,13 +165,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "江戸っ子",
         "船戸",
         "傑作",
         "爆笑"
-      ]
+      ],
+      "text_ja": "こりゃ傑作だ！"
     },
     {
       "description": {
@@ -141,9 +185,13 @@
         "anger",
         "disgust"
       ],
+      "has_text": true,
       "id": "260930242",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "江戸っ子筆文字と赤印「味噌汁で顔洗って出なおしてこい」"
@@ -158,13 +206,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "江戸っ子",
         "船戸",
         "叱咤",
         "和風"
-      ]
+      ],
+      "text_ja": "味噌汁で顔洗って出なおしてこい"
     },
     {
       "description": {
@@ -173,7 +225,11 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "260930243",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "江戸っ子筆文字と赤印「そいつは聞き捨てならねぇ」"
       },
@@ -187,13 +243,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "江戸っ子",
         "船戸",
         "聞き捨てならねえ",
         "怒り"
-      ]
+      ],
+      "text_ja": "そいつは聞き捨てならねぇ"
     },
     {
       "description": {
@@ -203,7 +263,11 @@
         "anger",
         "disgust"
       ],
+      "has_text": true,
       "id": "260930244",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "江戸っ子筆文字と赤印「ふてぇ野郎だぜ」"
       },
@@ -217,13 +281,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "江戸っ子",
         "船戸",
         "ツッコミ",
         "和風"
-      ]
+      ],
+      "text_ja": "ふてぇ野郎だぜ"
     },
     {
       "description": {
@@ -233,7 +302,11 @@
         "love",
         "excitement"
       ],
+      "has_text": true,
       "id": "260930245",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "江戸っ子筆文字と赤印「ぞっこんだぜ！」"
       },
@@ -247,13 +320,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "江戸っ子",
         "船戸",
         "ぞっこん",
         "好き"
-      ]
+      ],
+      "text_ja": "ぞっこん"
     },
     {
       "description": {
@@ -263,9 +340,13 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "260930246",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "江戸っ子筆文字と赤印「申しわけねぇ…」"
@@ -280,13 +361,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "江戸っ子",
         "船戸",
         "謝罪",
         "申しわけねえ"
-      ]
+      ],
+      "text_ja": "申しわけねぇ…"
     },
     {
       "description": {
@@ -296,9 +381,13 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "260930247",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "江戸っ子筆文字と赤印「すまねぇな」"
@@ -313,13 +402,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "江戸っ子",
         "船戸",
         "すまねえ",
         "謝罪"
-      ]
+      ],
+      "text_ja": "すまねぇな"
     },
     {
       "description": {
@@ -329,9 +422,13 @@
         "disgust",
         "tired"
       ],
+      "has_text": true,
       "id": "260930248",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "江戸っ子筆文字と赤印「間尺に合わねぇ」"
@@ -346,13 +443,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "江戸っ子",
         "船戸",
         "割に合わない",
         "不満"
-      ]
+      ],
+      "text_ja": "間尺に合わねぇ"
     },
     {
       "description": {
@@ -361,7 +462,11 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "260930249",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "江戸っ子筆文字と赤印「ばっきゃろう！」"
       },
@@ -375,13 +480,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "江戸っ子",
         "船戸",
         "ばかやろう",
         "ツッコミ"
-      ]
+      ],
+      "text_ja": "ばっきゃろう！"
     },
     {
       "description": {
@@ -391,9 +501,13 @@
         "anger",
         "disgust"
       ],
+      "has_text": true,
       "id": "260930250",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "江戸っ子筆文字と赤印「おととい来やがれ」"
@@ -408,13 +522,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "江戸っ子",
         "船戸",
         "おととい来やがれ",
         "拒否"
-      ]
+      ],
+      "text_ja": "おととい来やがれ"
     },
     {
       "description": {
@@ -424,10 +542,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "260930251",
       "intent": [
         "comfort",
         "ok"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "江戸っ子筆文字と赤印「いいってことよ!!」"
@@ -442,13 +564,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "江戸っ子",
         "船戸",
         "いいってことよ",
         "気前がいい"
-      ]
+      ],
+      "text_ja": "いいってことよ!!"
     },
     {
       "description": {
@@ -458,9 +584,13 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "260930252",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "江戸っ子筆文字と赤印「いっけねぇ」"
@@ -475,13 +605,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "江戸っ子",
         "船戸",
         "いけねえ",
         "うっかり"
-      ]
+      ],
+      "text_ja": "いっけねぇ"
     },
     {
       "description": {
@@ -491,10 +625,14 @@
         "excitement",
         "fear"
       ],
+      "has_text": true,
       "id": "260930253",
       "intent": [
         "request",
         "farewell"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "江戸っ子筆文字と赤印「はやいとこずらかろうぜ」"
@@ -509,13 +647,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "江戸っ子",
         "船戸",
         "退散",
         "誘い"
-      ]
+      ],
+      "text_ja": "はやいとこずらかろうぜ"
     },
     {
       "description": {
@@ -525,10 +667,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "260930254",
       "intent": [
         "question",
         "request"
+      ],
+      "motif": [
+        "food",
+        "text_only"
       ],
       "name": {
         "ja": "江戸っ子筆文字と赤印「あんた飲める口かい？」"
@@ -543,13 +690,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "江戸っ子",
         "船戸",
         "飲み会",
         "お酒"
-      ]
+      ],
+      "text_ja": "あんた飲める口かい？"
     },
     {
       "description": {
@@ -559,7 +710,11 @@
         "fear",
         "tired"
       ],
+      "has_text": true,
       "id": "260930255",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "江戸っ子筆文字と赤印「のっぴきならねぇ」"
       },
@@ -573,13 +728,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "江戸っ子",
         "船戸",
         "ピンチ",
         "緊急"
-      ]
+      ],
+      "text_ja": "のっぴきならねぇ"
     },
     {
       "description": {
@@ -589,7 +748,11 @@
         "excitement",
         "fear"
       ],
+      "has_text": true,
       "id": "260930256",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "江戸っ子筆文字と赤印「こうしちゃいらんねぇ」"
       },
@@ -603,13 +766,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "江戸っ子",
         "船戸",
         "急ぎ",
         "行動"
-      ]
+      ],
+      "text_ja": "こうしちゃいらんねぇ"
     },
     {
       "description": {
@@ -619,9 +786,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "260930257",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "江戸っ子筆文字と赤印「こいつぁめでてぇ」"
@@ -636,13 +807,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "江戸っ子",
         "船戸",
         "めでたい",
         "お祝い"
-      ]
+      ],
+      "text_ja": "こいつぁめでてぇ"
     },
     {
       "description": {
@@ -651,9 +826,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "260930258",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "江戸っ子筆文字と赤印「よぉ!!」"
@@ -668,13 +847,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "江戸っ子",
         "船戸",
         "よお",
         "挨拶"
-      ]
+      ],
+      "text_ja": "よぉ!!"
     },
     {
       "description": {
@@ -684,10 +867,14 @@
         "calm",
         "excitement"
       ],
+      "has_text": true,
       "id": "260930259",
       "intent": [
         "greeting",
         "apology"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "江戸っ子筆文字と赤印「待たせたな」"
@@ -702,13 +889,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "江戸っ子",
         "船戸",
         "待たせたな",
         "到着"
-      ]
+      ],
+      "text_ja": "待たせたな"
     },
     {
       "description": {
@@ -717,9 +908,13 @@
       "emotion": [
         "gratitude"
       ],
+      "has_text": true,
       "id": "260930260",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "江戸っ子筆文字と赤印「かたじけねぇ」"
@@ -734,13 +929,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "江戸っ子",
         "船戸",
         "かたじけねえ",
         "感謝"
-      ]
+      ],
+      "text_ja": "かたじけねぇ"
     },
     {
       "description": {
@@ -750,10 +949,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "260930261",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "江戸っ子筆文字と赤印「ガッテンでぃ!!」"
@@ -768,13 +971,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "江戸っ子",
         "船戸",
         "ガッテン",
         "了解"
-      ]
+      ],
+      "text_ja": "ガッテンでぃ!!"
     },
     {
       "description": {
@@ -784,10 +991,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "260930262",
       "intent": [
         "thanks",
         "apology"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "江戸っ子筆文字と赤印「痛みいりやした」"
@@ -802,13 +1013,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "江戸っ子",
         "船戸",
         "痛み入ります",
         "感謝"
-      ]
+      ],
+      "text_ja": "痛みいりやした"
     },
     {
       "description": {
@@ -818,7 +1034,11 @@
         "disgust",
         "joy"
       ],
+      "has_text": true,
       "id": "260930263",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "江戸っ子筆文字と赤印「へっぽこ」"
       },
@@ -832,13 +1052,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "江戸っ子",
         "船戸",
         "へっぽこ",
         "ツッコミ"
-      ]
+      ],
+      "text_ja": "へっぽこ"
     },
     {
       "description": {
@@ -848,7 +1073,11 @@
         "disgust",
         "anger"
       ],
+      "has_text": true,
       "id": "260930264",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "江戸っ子筆文字と赤印「みっともねぇなあ」"
       },
@@ -862,13 +1091,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "江戸っ子",
         "船戸",
         "呆れ",
         "ツッコミ"
-      ]
+      ],
+      "text_ja": "みっともねぇなあ"
     },
     {
       "description": {
@@ -878,7 +1112,11 @@
         "anger",
         "disgust"
       ],
+      "has_text": true,
       "id": "260930265",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "江戸っ子筆文字と赤印「うるせぇなあ」"
       },
@@ -892,13 +1130,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "江戸っ子",
         "船戸",
         "うるさい",
         "不機嫌"
-      ]
+      ],
+      "text_ja": "うるせぇなあ"
     },
     {
       "description": {
@@ -908,7 +1150,11 @@
         "anger",
         "joy"
       ],
+      "has_text": true,
       "id": "260930266",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "江戸っ子筆文字と赤印「このすっとこどっこい！」"
       },
@@ -922,13 +1168,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "江戸っ子",
         "船戸",
         "すっとこどっこい",
         "ツッコミ"
-      ]
+      ],
+      "text_ja": "このすっとこどっこい！"
     },
     {
       "description": {
@@ -938,9 +1189,13 @@
         "anger",
         "confusion"
       ],
+      "has_text": true,
       "id": "260930267",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "江戸っ子筆文字と赤印「何言ってやんでぃ」"
@@ -955,13 +1210,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "江戸っ子",
         "船戸",
         "ツッコミ",
         "疑問"
-      ]
+      ],
+      "text_ja": "何言ってやんでぃ"
     },
     {
       "description": {
@@ -971,7 +1231,12 @@
         "anger",
         "excitement"
       ],
+      "has_text": true,
       "id": "260930268",
+      "motif": [
+        "nature",
+        "text_only"
+      ],
       "name": {
         "ja": "江戸っ子筆文字と赤印「てやんでぃ」"
       },
@@ -985,13 +1250,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "江戸っ子",
         "船戸",
         "てやんでい",
         "粋"
-      ]
+      ],
+      "text_ja": "てやんでぃ"
     },
     {
       "description": {
@@ -1001,10 +1270,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "260930269",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "江戸っ子筆文字と赤印「あたぼうよ」"
@@ -1019,13 +1292,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "江戸っ子",
         "船戸",
         "あたぼうよ",
         "当たり前"
-      ]
+      ],
+      "text_ja": "あたぼうよ"
     },
     {
       "description": {
@@ -1035,7 +1312,11 @@
         "joy",
         "disgust"
       ],
+      "has_text": true,
       "id": "260930270",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "江戸っ子筆文字と赤印「見えっぱりだねぇ」"
       },
@@ -1049,13 +1330,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "江戸っ子",
         "船戸",
         "見栄っ張り",
         "からかい"
-      ]
+      ],
+      "text_ja": "見えっぱりだねぇ"
     },
     {
       "description": {
@@ -1065,10 +1350,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "260930271",
       "intent": [
         "agree",
         "answer"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "江戸っ子筆文字と赤印「そうかいそうかい」"
@@ -1083,13 +1372,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "江戸っ子",
         "船戸",
         "そうかい",
         "相づち"
-      ]
+      ],
+      "text_ja": "そうかいそうかい"
     },
     {
       "description": {
@@ -1099,7 +1392,11 @@
         "surprise",
         "fear"
       ],
+      "has_text": true,
       "id": "260930272",
+      "motif": [
+        "text_only"
+      ],
       "name": {
         "ja": "江戸っ子筆文字と赤印「てぇへんだてぇへんだ」"
       },
@@ -1113,13 +1410,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "江戸っ子",
         "船戸",
         "大変だ",
         "緊急"
-      ]
+      ],
+      "text_ja": "てぇへんだてぇへんだ"
     },
     {
       "description": {
@@ -1129,9 +1430,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "260930273",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "nature",
+        "text_only"
       ],
       "name": {
         "ja": "江戸っ子筆文字と赤印「いなせだねぇ」"
@@ -1146,13 +1452,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "江戸っ子",
         "船戸",
         "いなせ",
         "褒める"
-      ]
+      ],
+      "text_ja": "いなせだねぇ"
     },
     {
       "description": {
@@ -1162,9 +1472,13 @@
         "disgust",
         "anger"
       ],
+      "has_text": true,
       "id": "260930274",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "江戸っ子筆文字と赤印「聞いてらんねぇ！」"
@@ -1179,13 +1493,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "江戸っ子",
         "船戸",
         "呆れ",
         "拒否"
-      ]
+      ],
+      "text_ja": "聞いてらんねぇ！"
     },
     {
       "description": {
@@ -1195,9 +1513,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "260930275",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "江戸っ子筆文字と赤印「そいつぁちげぇねぇ！」"
@@ -1212,13 +1534,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "江戸っ子",
         "船戸",
         "間違いない",
         "同意"
-      ]
+      ],
+      "text_ja": "そいつぁちげぇねぇ！"
     },
     {
       "description": {
@@ -1228,9 +1554,13 @@
         "calm",
         "excitement"
       ],
+      "has_text": true,
       "id": "260930276",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "江戸っ子筆文字と赤印「あばよ！」"
@@ -1245,13 +1575,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "江戸っ子",
         "船戸",
         "あばよ",
         "別れ"
-      ]
+      ],
+      "text_ja": "あばよ！"
     },
     {
       "description": {
@@ -1260,9 +1594,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "260930277",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "江戸っ子筆文字と赤印「あっしはこのへんで」"
@@ -1277,13 +1615,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "筆文字",
         "江戸っ子",
         "船戸",
         "お先に失礼",
         "別れ"
-      ]
+      ],
+      "text_ja": "あっしはこのへんで"
     }
   ],
   "license": "CC0-1.0",

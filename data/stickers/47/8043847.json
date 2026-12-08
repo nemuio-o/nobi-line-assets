@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、お願い・慰め・気遣い・返答などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,7 +19,11 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "198897326",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "冷えピタを貼って体調不良を訴える猫"
       },
@@ -28,7 +43,8 @@
         "冷却シート",
         "風邪",
         "具合悪い"
-      ]
+      ],
+      "text_ja": "具合悪いです。"
     },
     {
       "description": {
@@ -38,10 +54,14 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "198897327",
       "intent": [
         "apology",
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "汗を浮かべて休む連絡をする猫"
@@ -56,13 +76,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "猫",
         "お休み",
         "欠席",
         "連絡",
         "敬語"
-      ]
+      ],
+      "text_ja": "おやすみします"
     },
     {
       "description": {
@@ -72,10 +96,14 @@
         "fear",
         "calm"
       ],
+      "has_text": true,
       "id": "198897328",
       "intent": [
         "question",
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "心配そうに体調を尋ねる猫"
@@ -96,7 +124,8 @@
         "心配",
         "気遣い",
         "看病"
-      ]
+      ],
+      "text_ja": "だいじょうぶ？"
     },
     {
       "description": {
@@ -106,10 +135,14 @@
         "gratitude",
         "sadness"
       ],
+      "has_text": true,
       "id": "198897329",
       "intent": [
         "apology",
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "両手を合わせて心配を詫びる猫"
@@ -124,13 +157,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "猫",
         "ご心配おかけしました",
         "謝罪",
         "報告",
         "敬語"
-      ]
+      ],
+      "text_ja": "ご心配おかけしました"
     },
     {
       "description": {
@@ -140,7 +177,11 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "198897330",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "熱で顔を赤らめてふらつく猫"
       },
@@ -160,7 +201,8 @@
         "発熱",
         "ふらふら",
         "体調不良"
-      ]
+      ],
+      "text_ja": "風邪ひきました"
     },
     {
       "description": {
@@ -170,7 +212,11 @@
         "fear",
         "tired"
       ],
+      "has_text": true,
       "id": "198897331",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "悪寒でガタガタ震える猫"
       },
@@ -190,7 +236,8 @@
         "悪寒",
         "震える",
         "風邪"
-      ]
+      ],
+      "text_ja": "さむい"
     },
     {
       "description": {
@@ -201,6 +248,9 @@
         "sadness"
       ],
       "id": "198897332",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "氷嚢と体温計で高熱に苦しむ猫"
       },
@@ -229,7 +279,11 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "198897333",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "喉を押さえて咳き込む猫"
       },
@@ -249,7 +303,8 @@
         "風邪",
         "喉",
         "体調不良"
-      ]
+      ],
+      "text_ja": "ゴホッ"
     },
     {
       "description": {
@@ -259,6 +314,10 @@
         "tired"
       ],
       "id": "198897334",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ティッシュ箱の前で激しく鼻をかむ猫"
       },
@@ -288,7 +347,11 @@
         "tired",
         "confusion"
       ],
+      "has_text": true,
       "id": "198897335",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "めまいでフラフラ倒れそうになる猫"
       },
@@ -308,7 +371,8 @@
         "ふらふら",
         "貧血",
         "体調不良"
-      ]
+      ],
+      "text_ja": "フラァ"
     },
     {
       "description": {
@@ -318,7 +382,12 @@
         "disgust",
         "tired"
       ],
+      "has_text": true,
       "id": "198897336",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "虹色に吐き気をもよおす猫"
       },
@@ -338,7 +407,8 @@
         "胃腸炎",
         "虹",
         "体調不良"
-      ]
+      ],
+      "text_ja": "おろろろr"
     },
     {
       "description": {
@@ -348,10 +418,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "198897337",
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "回復して元気をアピールする猫"
@@ -372,7 +446,8 @@
         "回復",
         "全快",
         "報告"
-      ]
+      ],
+      "text_ja": "元気!!"
     },
     {
       "description": {
@@ -381,10 +456,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "198897338",
       "intent": [
         "question",
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "薬と水を手に買い物を申し出る猫"
@@ -405,7 +484,8 @@
         "看病",
         "差し入れ",
         "気遣い"
-      ]
+      ],
+      "text_ja": "何か買ってく？"
     },
     {
       "description": {
@@ -414,9 +494,14 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "198897339",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "倒れ込んで飲み物をねだる猫"
@@ -437,7 +522,8 @@
         "水分補給",
         "お願い",
         "看病"
-      ]
+      ],
+      "text_ja": "のみものください。"
     },
     {
       "description": {
@@ -446,9 +532,15 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "198897340",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "お腹を鳴らして食べ物をねだる猫"
@@ -469,7 +561,8 @@
         "空腹",
         "お願い",
         "ご飯"
-      ]
+      ],
+      "text_ja": "たべものください。"
     },
     {
       "description": {
@@ -479,9 +572,13 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "198897341",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "薬袋を持って処方を頼む猫"
@@ -496,13 +593,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "猫",
         "薬",
         "病院",
         "お願い",
         "敬語"
-      ]
+      ],
+      "text_ja": "おくすりお願いします。"
     },
     {
       "description": {
@@ -512,9 +613,14 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "198897342",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "アイスや桃を思い浮かべる猫"
@@ -535,7 +641,8 @@
         "アイス",
         "桃",
         "食べ物"
-      ]
+      ],
+      "text_ja": "サッパリしたものたべたい"
     },
     {
       "description": {
@@ -545,9 +652,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "198897343",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "肉やオムライスを欲しがる猫"
@@ -568,7 +679,8 @@
         "食事",
         "回復",
         "食欲"
-      ]
+      ],
+      "text_ja": "しっかりしたものたべたい"
     },
     {
       "description": {
@@ -578,7 +690,12 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "198897344",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "げっそりして食欲皆無の猫"
       },
@@ -598,7 +715,8 @@
         "げっそり",
         "夏バテ",
         "体調不良"
-      ]
+      ],
+      "text_ja": "食欲皆無"
     },
     {
       "description": {
@@ -609,6 +727,9 @@
         "disgust"
       ],
       "id": "198897345",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "お腹を抱えてもじもじする猫"
       },
@@ -637,9 +758,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "198897346",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "トイレの扉の向こうから返事する猫"
@@ -660,7 +785,8 @@
         "使用中",
         "返事",
         "日常"
-      ]
+      ],
+      "text_ja": "はいってます。"
     },
     {
       "description": {
@@ -670,7 +796,11 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "198897347",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "稲妻マークとともに頭痛に耐える猫"
       },
@@ -690,7 +820,8 @@
         "ズキズキ",
         "痛い",
         "体調不良"
-      ]
+      ],
+      "text_ja": "ズキ"
     },
     {
       "description": {
@@ -699,10 +830,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "198897348",
       "intent": [
         "comfort",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "薬の袋を差し出して服用を促す猫"
@@ -723,7 +858,8 @@
         "看病",
         "気遣い",
         "健康"
-      ]
+      ],
+      "text_ja": "おくすりのむのよ"
     },
     {
       "description": {
@@ -732,10 +868,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "198897349",
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "大きなカプセルに乗って服薬報告する猫"
@@ -756,7 +896,8 @@
         "カプセル",
         "服薬",
         "報告"
-      ]
+      ],
+      "text_ja": "おくすりのんだ"
     },
     {
       "description": {
@@ -766,9 +907,13 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "198897350",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "病院のベンチで迎えを待つ猫"
@@ -789,7 +934,8 @@
         "迎え",
         "ベンチ",
         "お願い"
-      ]
+      ],
+      "text_ja": "おむかえおねがいします"
     },
     {
       "description": {
@@ -799,10 +945,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "198897351",
       "intent": [
         "ok",
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "軽やかに歩いて迎えに行く猫"
@@ -823,7 +973,8 @@
         "お迎え",
         "移動",
         "優しい"
-      ]
+      ],
+      "text_ja": "おむかえいくよ！"
     },
     {
       "description": {
@@ -833,7 +984,11 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "198897352",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "片目に眼帯をして不調を訴える猫"
       },
@@ -853,7 +1008,8 @@
         "目",
         "眼科",
         "不調"
-      ]
+      ],
+      "text_ja": "めが…"
     },
     {
       "description": {
@@ -863,6 +1019,7 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "198897353",
       "name": {
         "ja": "虫歯菌に歯をかじられる場面"
@@ -883,7 +1040,8 @@
         "歯医者",
         "痛い",
         "病院"
-      ]
+      ],
+      "text_ja": "歯が…"
     },
     {
       "description": {
@@ -892,7 +1050,12 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "198897354",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "割れたハートを胸に涙を流す猫"
       },
@@ -912,7 +1075,8 @@
         "ショック",
         "涙",
         "傷心"
-      ]
+      ],
+      "text_ja": "心が…"
     },
     {
       "description": {
@@ -922,7 +1086,11 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "198897355",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "涙を一粒浮かべて痛みを訴える猫"
       },
@@ -942,7 +1110,8 @@
         "涙",
         "ケガ",
         "体調不良"
-      ]
+      ],
+      "text_ja": "痛い…"
     },
     {
       "description": {
@@ -952,7 +1121,11 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "198897356",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "四つん這いでしんどさを訴える猫"
       },
@@ -972,7 +1145,8 @@
         "疲労",
         "辛い",
         "ぐったり"
-      ]
+      ],
+      "text_ja": "しんどい"
     },
     {
       "description": {
@@ -983,6 +1157,10 @@
         "sadness"
       ],
       "id": "198897357",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ピンクの布団に完全に籠もる猫"
       },
@@ -996,6 +1174,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "布団",
@@ -1011,7 +1192,12 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "198897358",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "やつれた顔で疲れを訴える猫"
       },
@@ -1031,7 +1217,8 @@
         "疲労",
         "やつれる",
         "限界"
-      ]
+      ],
+      "text_ja": "つかれた…"
     },
     {
       "description": {
@@ -1041,7 +1228,11 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "198897359",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "全身包帯と絆創膏でボロボロの猫"
       },
@@ -1061,7 +1252,8 @@
         "包帯",
         "満身創痍",
         "疲労"
-      ]
+      ],
+      "text_ja": "ボロ…"
     },
     {
       "description": {
@@ -1071,7 +1263,11 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "198897360",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "腰に手を当てて気持ちよく伸びをする猫"
       },
@@ -1091,7 +1287,8 @@
         "ストレッチ",
         "休憩",
         "リラックス"
-      ]
+      ],
+      "text_ja": "のびーっ"
     },
     {
       "description": {
@@ -1102,6 +1299,9 @@
         "joy"
       ],
       "id": "198897361",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ゲーム機を操作しつつ体調不良を主張する猫"
       },
@@ -1130,10 +1330,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "198897362",
       "intent": [
         "refuse",
         "no"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "手帳を片手に予定を断る猫"
@@ -1148,13 +1352,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "断る",
         "予定",
         "仮病",
         "手帳"
-      ]
+      ],
+      "text_ja": "その日は具合悪くなる予定なので"
     },
     {
       "description": {
@@ -1165,6 +1373,9 @@
         "tired"
       ],
       "id": "198897363",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "青い抱き枕にしがみついて眠る猫"
       },
@@ -1194,10 +1405,14 @@
         "anger",
         "calm"
       ],
+      "has_text": true,
       "id": "198897364",
       "intent": [
         "no",
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "真剣な顔で無理を制止する猫"
@@ -1218,7 +1433,8 @@
         "禁止",
         "気遣い",
         "注意"
-      ]
+      ],
+      "text_ja": "無理だめ"
     },
     {
       "description": {
@@ -1228,9 +1444,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "198897365",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "みかんと桃とりんごで労る猫"
@@ -1251,7 +1472,8 @@
         "お見舞い",
         "果物",
         "看病"
-      ]
+      ],
+      "text_ja": "おだいじに"
     }
   ],
   "license": "CC0-1.0",

@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、別れ・おやすみ・あいさつ・お礼などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -70,6 +80,10 @@
         "joy"
       ],
       "id": "939099915",
+      "motif": [
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "マグカップを持って「本日も在宅」と寛ぐヤドカリ"
       },
@@ -134,6 +148,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "花を持って「お誘い感謝」と礼を言うヤドカリ"
       },
@@ -147,6 +164,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ヤドカリ",
         "感謝",
@@ -340,6 +360,9 @@
         "calm"
       ],
       "id": "939099924",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "料理を受け取って「出前なら歓迎」と喜ぶヤドカリ"
       },
@@ -368,6 +391,9 @@
         "calm"
       ],
       "id": "939099925",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "カバンを横に置いて「準備はした」と待つヤドカリ"
       },
@@ -396,6 +422,10 @@
         "calm"
       ],
       "id": "939099926",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "屋根に傘をさして「雨でも在宅」と過ごすヤドカリ"
       },
@@ -425,6 +455,9 @@
         "joy"
       ],
       "id": "939099927",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "太陽の下で「晴れても在宅」と窓から覗くヤドカリ"
       },
@@ -585,6 +618,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ヤドカリ",
         "失礼",
@@ -649,6 +685,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ヤドカリ",
         "了解",
@@ -681,6 +720,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ヤドカリ",
         "お疲れ様",
@@ -696,9 +738,13 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "939099936",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "花を持って頭を下げ「ありがとうございます」と感謝するヤドカリ"
@@ -713,12 +759,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ヤドカリ",
         "ありがとう",
         "感謝",
         "花"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -731,6 +781,9 @@
       "id": "939099937",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "プレゼント箱を持って「よろしくどうぞ」と挨拶するヤドカリ"
@@ -764,6 +817,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートを抱えて「助かりました」と感謝するヤドカリ"
       },
@@ -777,6 +833,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ヤドカリ",
         "助かりました",
@@ -808,6 +867,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ヤドカリ",
         "確認します",
@@ -868,6 +930,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ヤドカリ",
         "相談",
@@ -900,6 +965,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ヤドカリ",
         "いいね",
@@ -1022,6 +1090,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ヤドカリ",
         "お先にどうぞ",
@@ -1040,6 +1111,9 @@
       "id": "939099947",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "窓辺に2つの湯呑みを並べて「お茶にしましょう」と誘うヤドカリ"
@@ -1070,6 +1144,9 @@
         "calm"
       ],
       "id": "939099948",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "お皿のご飯を前に「ごはんはここで」と食べるヤドカリ"
       },
@@ -1115,6 +1192,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ヤドカリ",
         "終了",
@@ -1197,6 +1277,9 @@
       "id": "939099952",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "布団をかぶって「おやすみです」と眠るヤドカリ"

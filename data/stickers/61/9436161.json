@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、返答・別れ・おやすみ・同意などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -44,6 +55,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ホホジロザメ「こんにちは」"
       },
@@ -72,9 +86,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "244003696",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ジンベエザメ「こんばんは」"
@@ -95,7 +113,8 @@
         "こんばんは",
         "挨拶",
         "夜"
-      ]
+      ],
+      "text_ja": "こんばんは"
     },
     {
       "description": {
@@ -109,6 +128,9 @@
       "intent": [
         "comfort",
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ホホジロザメ「おつかれさまです」"
@@ -188,6 +210,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "サメ",
         "メンダコ",
@@ -204,6 +229,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "244003700",
       "intent": [
         "farewell"
@@ -227,7 +253,8 @@
         "いってきます",
         "出発",
         "挨拶"
-      ]
+      ],
+      "text_ja": "いってきます"
     },
     {
       "description": {
@@ -241,6 +268,9 @@
       "intent": [
         "farewell",
         "encourage"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "見送るホホジロザメ「いってらっしゃい」"
@@ -307,6 +337,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "眠るトラフザメ「おやすみなさい」"
       },
@@ -341,6 +374,9 @@
         "farewell",
         "comfort"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "布団にくるまるサメ「よいゆめを…」"
       },
@@ -370,6 +406,9 @@
         "tired"
       ],
       "id": "244003705",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "眠るネコザメ「Zzz」"
       },
@@ -403,6 +442,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ホホジロザメ「ありがとう」"
       },
@@ -416,6 +458,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "サメ",
         "ホホジロザメ",
@@ -480,6 +525,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "サメ",
         "ジンベエザメ",
@@ -500,6 +548,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "しま模様のサメ「イイネ！」"
       },
@@ -513,6 +564,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "minimal"
+      ],
       "tags": [
         "サメ",
         "イイネ",
@@ -575,6 +630,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "サメ",
         "じーっ",
@@ -623,10 +681,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "244003713",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ノコギリザメとネコザメ「OK」"
@@ -641,13 +703,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "サメ",
         "ノコギリザメ",
         "ネコザメ",
         "OK",
         "了解"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -694,6 +760,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "3匹のホホジロザメ「わーい！」"
       },
@@ -707,6 +776,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "サメ",
         "ホホジロザメ",
@@ -854,6 +926,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "トラフザメ「今から行きます」"
       },
@@ -913,6 +988,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "244003722",
       "name": {
         "ja": "笑うオナガザメ「にたり」"
@@ -933,7 +1009,8 @@
         "にたり",
         "ニヤリ",
         "企み"
-      ]
+      ],
+      "text_ja": "にたり"
     },
     {
       "description": {
@@ -944,6 +1021,9 @@
         "joy"
       ],
       "id": "244003723",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "目を輝かせるネコザメ「わくわく」"
       },
@@ -957,6 +1037,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "サメ",
         "ネコザメ",
@@ -1020,6 +1103,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "サメ",
         "ジンベエザメ",
@@ -1039,6 +1125,9 @@
       "id": "244003726",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "頭をポンッとするホホジロザメ"
@@ -1082,6 +1171,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "サメ",
         "オオセ",
@@ -1102,6 +1194,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "花に囲まれるジンベエザメ「おめでとう」"
       },
@@ -1115,6 +1210,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "サメ",
         "ジンベエザメ",
@@ -1131,6 +1229,9 @@
         "calm"
       ],
       "id": "244003729",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "マグカップで一息つくサメ"
       },
@@ -1161,6 +1262,9 @@
         "sadness"
       ],
       "id": "244003730",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "驚くラブカ「ショック…」"
       },
@@ -1221,6 +1325,10 @@
         "joy"
       ],
       "id": "244003732",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハートを浮かべるトラフザメ"
       },
@@ -1250,6 +1358,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "244003733",
       "intent": [
         "answer"
@@ -1273,7 +1382,8 @@
         "完了",
         "終了",
         "報告"
-      ]
+      ],
+      "text_ja": "おわったよー"
     }
   ],
   "license": "CC0-1.0",

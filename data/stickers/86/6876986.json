@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、お願い・謝罪・お祝いなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -7,6 +17,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "161464334",
       "intent": [
         "greeting"
@@ -24,12 +35,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "店長",
         "ホワイトボード",
         "おはようございます",
         "敬語"
-      ]
+      ],
+      "text_ja": "おはようございます"
     },
     {
       "description": {
@@ -55,6 +70,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "店長",
         "ホワイトボード",
@@ -88,6 +106,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "店長",
         "ホワイトボード",
@@ -306,6 +327,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "店長",
         "ホワイトボード",
@@ -591,6 +615,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "店長",
         "ホワイトボード",
@@ -667,6 +694,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "161464355",
       "intent": [
         "greeting",
@@ -685,12 +713,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "店長",
         "ホワイトボード",
         "よろしく",
         "方言"
-      ]
+      ],
+      "text_ja": "よろしゅ〜たのんます"
     },
     {
       "description": {
@@ -731,6 +763,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "161464357",
       "intent": [
         "ok",
@@ -754,7 +787,8 @@
         "ホワイトボード",
         "りょ",
         "了解"
-      ]
+      ],
+      "text_ja": "りょでございます！"
     },
     {
       "description": {
@@ -933,6 +967,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "店長",
         "ホワイトボード",
@@ -962,6 +999,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "店長",
         "ホワイトボード",
@@ -1137,6 +1177,9 @@
       "id": "161464370",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "店長のホワイトボード 本気でか！？"

@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "family"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "食べ物・グルメモチーフを中心に、あいさつ・お願い・別れ・おやすみなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -7,9 +18,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "945591121",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "両手を上げる赤いフライパンのごはんできたよ"
@@ -30,7 +46,8 @@
         "ごはんできたよ",
         "おうちごはん",
         "家族"
-      ]
+      ],
+      "text_ja": "ごはんできたよ"
     },
     {
       "description": {
@@ -40,9 +57,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "945591122",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "片手を挙げる赤いフライパンのいま作ってるよ"
@@ -63,7 +84,8 @@
         "自炊",
         "おうちごはん",
         "連絡"
-      ]
+      ],
+      "text_ja": "いま作ってるよ"
     },
     {
       "description": {
@@ -73,9 +95,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "945591123",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "小首を傾げる赤いフライパンの何食べたい?"
@@ -96,7 +122,8 @@
         "質問",
         "おうちごはん",
         "料理"
-      ]
+      ],
+      "text_ja": "何食べたい?"
     },
     {
       "description": {
@@ -106,9 +133,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "945591124",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "口元に手を当てる赤いフライパンの今日は何にする?"
@@ -129,7 +160,8 @@
         "相談",
         "夕食",
         "連絡"
-      ]
+      ],
+      "text_ja": "今日は何にする?"
     },
     {
       "description": {
@@ -139,9 +171,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "945591125",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "手を振る赤いフライパンのもうすぐできるよ"
@@ -162,7 +198,8 @@
         "もうすぐ",
         "連絡",
         "おうちごはん"
-      ]
+      ],
+      "text_ja": "もうすぐできるよ"
     },
     {
       "description": {
@@ -172,9 +209,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "945591126",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "片手を差し出す赤いフライパンの味見してみて"
@@ -195,7 +236,8 @@
         "料理",
         "クッキング",
         "キッチン"
-      ]
+      ],
+      "text_ja": "味見してみて"
     },
     {
       "description": {
@@ -205,9 +247,13 @@
         "surprise",
         "joy"
       ],
+      "has_text": true,
       "id": "945591127",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "汗をかく赤いフライパンの作りすぎちゃった"
@@ -228,7 +274,8 @@
         "料理",
         "自炊",
         "照れ"
-      ]
+      ],
+      "text_ja": "作りすぎちゃった"
     },
     {
       "description": {
@@ -238,10 +285,14 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "945591128",
       "intent": [
         "comfort",
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "両手を合わせる赤いフライパンの温めて食べてね"
@@ -262,7 +313,8 @@
         "食事",
         "おうちごはん",
         "家族"
-      ]
+      ],
+      "text_ja": "温めて食べてね"
     },
     {
       "description": {
@@ -272,9 +324,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "945591129",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "横を指差す赤いフライパンの今日は外で食べよう"
@@ -295,7 +351,8 @@
         "誘い",
         "食事",
         "夕食"
-      ]
+      ],
+      "text_ja": "今日は外で食べよう"
     },
     {
       "description": {
@@ -305,10 +362,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "945591130",
       "intent": [
         "answer",
         "farewell"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "歩いて帰る赤いフライパンの買い物して帰るね"
@@ -329,7 +390,8 @@
         "帰宅",
         "連絡",
         "スーパー"
-      ]
+      ],
+      "text_ja": "買い物して帰るね"
     },
     {
       "description": {
@@ -339,10 +401,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "945591131",
       "intent": [
         "thanks",
         "greeting"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "手を合わせる赤いフライパンのいただきます"
@@ -363,7 +429,8 @@
         "食事",
         "挨拶",
         "感謝"
-      ]
+      ],
+      "text_ja": "いただきます"
     },
     {
       "description": {
@@ -373,9 +440,13 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "945591132",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "目を閉じて感謝する赤いフライパンのごちそうさま"
@@ -396,7 +467,8 @@
         "食事",
         "感謝",
         "満足"
-      ]
+      ],
+      "text_ja": "ごちそうさま"
     },
     {
       "description": {
@@ -406,7 +478,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "945591133",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "目を輝かせる赤いフライパンのおいしい!"
       },
@@ -420,13 +497,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "フライパン",
         "美味しい",
         "食事",
         "感動",
         "キラキラ"
-      ]
+      ],
+      "text_ja": "おいしい!"
     },
     {
       "description": {
@@ -436,7 +517,12 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "945591134",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "お腹を抱える赤いフライパンのおなかすいた"
       },
@@ -456,7 +542,8 @@
         "空腹",
         "食事",
         "連絡"
-      ]
+      ],
+      "text_ja": "おなかすいた"
     },
     {
       "description": {
@@ -466,7 +553,11 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "945591135",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "満足そうに微笑む赤いフライパンのおなかいっぱい"
       },
@@ -486,7 +577,8 @@
         "おなかいっぱい",
         "満足",
         "食事"
-      ]
+      ],
+      "text_ja": "おなかいっぱい"
     },
     {
       "description": {
@@ -496,10 +588,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "945591136",
       "intent": [
         "question",
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "片手を挙げて聞く赤いフライパンのおかわりある?"
@@ -520,7 +616,8 @@
         "食事",
         "質問",
         "おうちごはん"
-      ]
+      ],
+      "text_ja": "おかわりある?"
     },
     {
       "description": {
@@ -530,9 +627,13 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "945591137",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "お辞儀する赤いフライパンの作ってくれてありがとう"
@@ -547,13 +648,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "フライパン",
         "ありがとう",
         "感謝",
         "料理",
         "家族"
-      ]
+      ],
+      "text_ja": "作ってくれてありがとう"
     },
     {
       "description": {
@@ -563,10 +668,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "945591138",
       "intent": [
         "ok",
         "encourage"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "頼もしく頷く赤いフライパンの片付けはまかせて"
@@ -587,7 +696,8 @@
         "家事",
         "任せて",
         "キッチン"
-      ]
+      ],
+      "text_ja": "片付けはまかせて"
     },
     {
       "description": {
@@ -597,9 +707,13 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "945591139",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "両手を広げる赤いフライパンの一緒に食べよう"
@@ -620,7 +734,8 @@
         "食事",
         "誘い",
         "家族"
-      ]
+      ],
+      "text_ja": "一緒に食べよう"
     },
     {
       "description": {
@@ -630,9 +745,13 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "945591140",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "優しく手を振る赤いフライパンのまた作るね"
@@ -653,7 +772,8 @@
         "料理",
         "約束",
         "笑顔"
-      ]
+      ],
+      "text_ja": "また作るね"
     },
     {
       "description": {
@@ -662,10 +782,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "945591141",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "敬礼する赤いフライパンの了解!"
@@ -686,7 +810,8 @@
         "敬礼",
         "返事",
         "OK"
-      ]
+      ],
+      "text_ja": "了解!"
     },
     {
       "description": {
@@ -695,10 +820,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "945591142",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "OKサインを作る赤いフライパンのOK!"
@@ -719,7 +848,8 @@
         "了解",
         "返事",
         "笑顔"
-      ]
+      ],
+      "text_ja": "OK!"
     },
     {
       "description": {
@@ -729,9 +859,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "945591143",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "感激して手を合わせる赤いフライパンのありがとう"
@@ -752,7 +886,8 @@
         "感謝",
         "笑顔",
         "嬉しい"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -762,9 +897,13 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "945591144",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "冷や汗をかいて謝る赤いフライパンのごめんね"
@@ -779,13 +918,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "フライパン",
         "ごめんね",
         "謝罪",
         "冷や汗",
         "焦り"
-      ]
+      ],
+      "text_ja": "ごめんね"
     },
     {
       "description": {
@@ -794,10 +937,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "945591145",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "親指を立てる赤いフライパンのいいね!"
@@ -818,7 +965,8 @@
         "サムズアップ",
         "賛成",
         "笑顔"
-      ]
+      ],
+      "text_ja": "いいね!"
     },
     {
       "description": {
@@ -828,7 +976,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "945591146",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "目を輝かせて両手を上げる赤いフライパンのうれしい!"
       },
@@ -842,13 +995,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "フライパン",
         "嬉しい",
         "喜び",
         "キラキラ",
         "笑顔"
-      ]
+      ],
+      "text_ja": "うれしい!"
     },
     {
       "description": {
@@ -858,9 +1015,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "945591147",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "頷いて納得する赤いフライパンのなるほど"
@@ -881,7 +1042,8 @@
         "納得",
         "相槌",
         "会話"
-      ]
+      ],
+      "text_ja": "なるほど"
     },
     {
       "description": {
@@ -891,7 +1053,11 @@
         "surprise",
         "joy"
       ],
+      "has_text": true,
       "id": "945591148",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "感心して目を輝かせる赤いフライパンのすごい!"
       },
@@ -905,13 +1071,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "フライパン",
         "すごい",
         "感心",
         "称賛",
         "キラキラ"
-      ]
+      ],
+      "text_ja": "すごい!"
     },
     {
       "description": {
@@ -920,10 +1090,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "945591149",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "にっこり頷く赤いフライパンのうん!"
@@ -944,7 +1118,8 @@
         "返事",
         "頷く",
         "賛成"
-      ]
+      ],
+      "text_ja": "うん!"
     },
     {
       "description": {
@@ -954,9 +1129,13 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "945591150",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "お辞儀して頼む赤いフライパンのお願いします"
@@ -971,13 +1150,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "フライパン",
         "お願いします",
         "依頼",
         "お辞儀",
         "丁寧"
-      ]
+      ],
+      "text_ja": "お願いします"
     },
     {
       "description": {
@@ -986,9 +1169,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "945591151",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "両手を広げて迎える赤いフライパンのおはよう"
@@ -1009,7 +1196,8 @@
         "朝",
         "挨拶",
         "笑顔"
-      ]
+      ],
+      "text_ja": "おはよう"
     },
     {
       "description": {
@@ -1019,10 +1207,14 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "945591152",
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "伏せて目を閉じる赤いフライパンのおやすみ"
@@ -1043,7 +1235,8 @@
         "睡眠",
         "夜",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おやすみ"
     },
     {
       "description": {
@@ -1052,9 +1245,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "945591153",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "手を振って帰ってくる赤いフライパンのただいま"
@@ -1075,7 +1272,8 @@
         "帰宅",
         "挨拶",
         "笑顔"
-      ]
+      ],
+      "text_ja": "ただいま"
     },
     {
       "description": {
@@ -1085,9 +1283,13 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "945591154",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "両手を広げて迎える赤いフライパンのおかえり"
@@ -1108,7 +1310,8 @@
         "出迎え",
         "家族",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おかえり"
     },
     {
       "description": {
@@ -1117,10 +1320,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "945591155",
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "元気に歩き出す赤いフライパンのいってきます"
@@ -1141,7 +1348,8 @@
         "出発",
         "お出かけ",
         "挨拶"
-      ]
+      ],
+      "text_ja": "いってきます"
     },
     {
       "description": {
@@ -1151,10 +1359,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "945591156",
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "手を振って見送る赤いフライパンのいってらっしゃい"
@@ -1175,7 +1387,8 @@
         "見送り",
         "家族",
         "挨拶"
-      ]
+      ],
+      "text_ja": "いってらっしゃい"
     },
     {
       "description": {
@@ -1185,10 +1398,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "945591157",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "手を振る赤いフライパンのおつかれさま"
@@ -1203,13 +1420,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "フライパン",
         "お疲れ様",
         "労い",
         "挨拶",
         "優しい"
-      ]
+      ],
+      "text_ja": "おつかれさま"
     },
     {
       "description": {
@@ -1219,9 +1440,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "945591158",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "手を振って別れる赤いフライパンのまたね"
@@ -1242,7 +1467,8 @@
         "別れ",
         "バイバイ",
         "挨拶"
-      ]
+      ],
+      "text_ja": "またね"
     },
     {
       "description": {
@@ -1252,10 +1478,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "945591159",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "首を傾げて手を振る赤いフライパンのよろしくね"
@@ -1270,13 +1500,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "フライパン",
         "よろしくね",
         "挨拶",
         "笑顔",
         "かわいい"
-      ]
+      ],
+      "text_ja": "よろしくね"
     },
     {
       "description": {
@@ -1286,9 +1520,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "945591160",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "両手を振って見送る赤いフライパンのまた明日"
@@ -1309,7 +1547,8 @@
         "別れ",
         "挨拶",
         "夜"
-      ]
+      ],
+      "text_ja": "また明日"
     }
   ],
   "license": "CC0-1.0",

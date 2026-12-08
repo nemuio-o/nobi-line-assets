@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、了解・OK・あいさつ・返答などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -7,9 +17,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "177055206",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「おはよう」と微笑む黒い蝶ネクタイの白犬"
@@ -30,7 +44,8 @@
         "おはよう",
         "挨拶",
         "朝"
-      ]
+      ],
+      "text_ja": "おはよう"
     },
     {
       "description": {
@@ -40,9 +55,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "177055207",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「おはようございます」と丁寧に挨拶する蝶ネクタイの白犬"
@@ -57,13 +76,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "蝶ネクタイ",
         "おはようございます",
         "挨拶",
         "敬語"
-      ]
+      ],
+      "text_ja": "おはようございます"
     },
     {
       "description": {
@@ -72,9 +95,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "177055208",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "青い文字で「こんにちは」と挨拶する蝶ネクタイの白犬"
@@ -95,7 +122,8 @@
         "こんにちは",
         "挨拶",
         "昼"
-      ]
+      ],
+      "text_ja": "こんにちは"
     },
     {
       "description": {
@@ -108,6 +136,9 @@
       "id": "177055209",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "オレンジ文字で「こんばんは」と挨拶する蝶ネクタイの白犬"
@@ -137,9 +168,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "177055210",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "手を振って「またね〜」と見送る蝶ネクタイの白犬"
@@ -160,7 +195,8 @@
         "またね",
         "手を振る",
         "別れ"
-      ]
+      ],
+      "text_ja": "またね〜"
     },
     {
       "description": {
@@ -170,9 +206,13 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "177055211",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "目を閉じて「おやすみなさい」と伝える蝶ネクタイの白犬"
@@ -193,7 +233,8 @@
         "おやすみなさい",
         "夜",
         "睡眠"
-      ]
+      ],
+      "text_ja": "おやすみなさい"
     },
     {
       "description": {
@@ -203,9 +244,14 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "177055212",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "片耳を立てて「起きてる？」と尋ねる蝶ネクタイの白犬"
@@ -226,7 +272,8 @@
         "起きてる",
         "質問",
         "夜"
-      ]
+      ],
+      "text_ja": "起きてる？"
     },
     {
       "description": {
@@ -236,9 +283,13 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "177055213",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ぺこりとお辞儀して「夜遅くにすみません」と謝る蝶ネクタイの白犬"
@@ -253,13 +304,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "蝶ネクタイ",
         "夜遅くにすみません",
         "謝罪",
         "敬語"
-      ]
+      ],
+      "text_ja": "夜遅くにすみません"
     },
     {
       "description": {
@@ -268,9 +323,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "177055214",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ウインクと親指サインで「いいね」と賛同する蝶ネクタイの白犬"
@@ -291,7 +351,8 @@
         "いいね",
         "ウインク",
         "賛成"
-      ]
+      ],
+      "text_ja": "いいね"
     },
     {
       "description": {
@@ -300,9 +361,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "177055215",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ウインクして「いいですね！」と称賛する蝶ネクタイの白犬"
@@ -317,13 +382,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "蝶ネクタイ",
         "いいですね",
         "ウインク",
         "敬語"
-      ]
+      ],
+      "text_ja": "いいですね！"
     },
     {
       "description": {
@@ -333,9 +402,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "177055216",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "嬉し涙で両手を広げて「ありがとう」と伝える蝶ネクタイの白犬"
@@ -356,7 +429,8 @@
         "ありがとう",
         "感謝",
         "嬉し涙"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -366,9 +440,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "177055217",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "感激の表情で「ありがとうございます」と感謝する蝶ネクタイの白犬"
@@ -383,13 +461,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "蝶ネクタイ",
         "ありがとうございます",
         "感謝",
         "敬語"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -399,10 +481,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "177055218",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "キラリとウインクして「OKです」と承諾する蝶ネクタイの白犬"
@@ -417,13 +503,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "蝶ネクタイ",
         "OKです",
         "了解",
         "敬語"
-      ]
+      ],
+      "text_ja": "OKです"
     },
     {
       "description": {
@@ -432,10 +522,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "177055219",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "礼儀正しくお辞儀して「承知いたしました」と応じる蝶ネクタイの白犬"
@@ -450,13 +544,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "蝶ネクタイ",
         "承知いたしました",
         "了解",
         "敬語"
-      ]
+      ],
+      "text_ja": "承知いたしました"
     },
     {
       "description": {
@@ -465,9 +563,14 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "177055220",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "涙を浮かべ手を合わせて「ごめんなさい」と謝る蝶ネクタイの白犬"
@@ -488,7 +591,8 @@
         "ごめんなさい",
         "謝罪",
         "涙"
-      ]
+      ],
+      "text_ja": "ごめんなさい"
     },
     {
       "description": {
@@ -498,9 +602,14 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "177055221",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "深く頭を下げて「失礼致しました」と詫びる蝶ネクタイの白犬"
@@ -515,13 +624,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "蝶ネクタイ",
         "失礼致しました",
         "謝罪",
         "敬語"
-      ]
+      ],
+      "text_ja": "失礼致しました"
     },
     {
       "description": {
@@ -531,9 +644,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "177055222",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "両手を上げて「おめでとう」と祝う蝶ネクタイの白犬"
@@ -554,7 +671,8 @@
         "おめでとう",
         "お祝い",
         "祝福"
-      ]
+      ],
+      "text_ja": "おめでとう"
     },
     {
       "description": {
@@ -564,9 +682,13 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "177055223",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "両手を広げて「おめでとうございます」と祝う蝶ネクタイの白犬"
@@ -581,13 +703,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "蝶ネクタイ",
         "おめでとうございます",
         "お祝い",
         "敬語"
-      ]
+      ],
+      "text_ja": "おめでとうございます"
     },
     {
       "description": {
@@ -597,9 +723,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "177055224",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "ビールジョッキを持って「飲もう！」と誘う蝶ネクタイの白犬"
@@ -620,7 +751,8 @@
         "飲もう",
         "ビール",
         "お酒"
-      ]
+      ],
+      "text_ja": "飲もう！"
     },
     {
       "description": {
@@ -629,9 +761,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "177055225",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "ビールジョッキを掲げて「飲みましょう」と誘う蝶ネクタイの白犬"
@@ -646,13 +783,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "蝶ネクタイ",
         "飲みましょう",
         "ビール",
         "敬語"
-      ]
+      ],
+      "text_ja": "飲みましょう"
     },
     {
       "description": {
@@ -662,10 +803,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "177055226",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "赤茶色の文字で「よろしく」と微笑む蝶ネクタイの白犬"
@@ -686,7 +831,8 @@
         "よろしく",
         "挨拶",
         "お願い"
-      ]
+      ],
+      "text_ja": "よろしく"
     },
     {
       "description": {
@@ -696,10 +842,14 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "177055227",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "赤茶色の文字で「よろしくお願いします」と伝える蝶ネクタイの白犬"
@@ -714,13 +864,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "蝶ネクタイ",
         "よろしくお願いします",
         "敬語",
         "挨拶"
-      ]
+      ],
+      "text_ja": "よろしくお願いします"
     },
     {
       "description": {
@@ -730,10 +884,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "177055228",
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "黄緑文字で「送ります」と伝える蝶ネクタイの白犬"
@@ -754,7 +912,8 @@
         "送ります",
         "送信",
         "連絡"
-      ]
+      ],
+      "text_ja": "送ります"
     },
     {
       "description": {
@@ -763,10 +922,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "177055229",
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "黄緑文字で「送付します」と丁寧に伝える蝶ネクタイの白犬"
@@ -781,13 +944,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "蝶ネクタイ",
         "送付します",
         "敬語",
         "ビジネス"
-      ]
+      ],
+      "text_ja": "送付します"
     },
     {
       "description": {
@@ -797,9 +964,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "177055230",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "青い文字で「どお？」と尋ねる蝶ネクタイの白犬"
@@ -820,7 +991,8 @@
         "どお",
         "質問",
         "確認"
-      ]
+      ],
+      "text_ja": "どお？"
     },
     {
       "description": {
@@ -830,9 +1002,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "177055231",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "青い文字で「いかがですか？」と尋ねる蝶ネクタイの白犬"
@@ -847,13 +1023,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "蝶ネクタイ",
         "いかがですか",
         "質問",
         "敬語"
-      ]
+      ],
+      "text_ja": "いかがですか？"
     },
     {
       "description": {
@@ -862,9 +1042,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "177055232",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "オレンジ文字で「がんばれ」と応援する蝶ネクタイの白犬"
@@ -885,7 +1069,8 @@
         "がんばれ",
         "応援",
         "励まし"
-      ]
+      ],
+      "text_ja": "がんばれ"
     },
     {
       "description": {
@@ -895,9 +1080,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "177055233",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "オレンジ文字で「がんばってください」と励ます蝶ネクタイの白犬"
@@ -912,13 +1101,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "蝶ネクタイ",
         "がんばってください",
         "応援",
         "敬語"
-      ]
+      ],
+      "text_ja": "がんばってください"
     },
     {
       "description": {
@@ -928,9 +1121,13 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "177055234",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "薄紫文字で「無理しないでね！」と気遣う蝶ネクタイの白犬"
@@ -951,7 +1148,8 @@
         "無理しないでね",
         "気遣い",
         "労り"
-      ]
+      ],
+      "text_ja": "無理しないでね！"
     },
     {
       "description": {
@@ -961,9 +1159,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "177055235",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "薄紫文字で「無理しないで下さい」と労わる蝶ネクタイの白犬"
@@ -978,13 +1181,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "蝶ネクタイ",
         "無理しないで下さい",
         "気遣い",
         "敬語"
-      ]
+      ],
+      "text_ja": "無理しないで下さい"
     },
     {
       "description": {
@@ -994,9 +1201,13 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "177055236",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "黄緑文字で「お大事に！」と見舞う蝶ネクタイの白犬"
@@ -1017,7 +1228,8 @@
         "お大事に",
         "体調",
         "気遣い"
-      ]
+      ],
+      "text_ja": "お大事に！"
     },
     {
       "description": {
@@ -1027,9 +1239,13 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "177055237",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "黄緑文字で「ゆっくり休んで下さい」と伝える蝶ネクタイの白犬"
@@ -1044,13 +1260,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "蝶ネクタイ",
         "ゆっくり休んで下さい",
         "休憩",
         "敬語"
-      ]
+      ],
+      "text_ja": "ゆっくり休んで下さい"
     },
     {
       "description": {
@@ -1060,10 +1280,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "177055238",
       "intent": [
         "encourage",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "赤い「Go!」の文字と笑顔の蝶ネクタイの白犬"
@@ -1084,7 +1308,8 @@
         "Go",
         "出発",
         "応援"
-      ]
+      ],
+      "text_ja": "Go!"
     },
     {
       "description": {
@@ -1094,10 +1319,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "177055239",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "青い文字で「準備OKです」と伝える蝶ネクタイの白犬"
@@ -1112,13 +1341,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "蝶ネクタイ",
         "準備OKです",
         "準備完了",
         "敬語"
-      ]
+      ],
+      "text_ja": "準備OKです"
     },
     {
       "description": {
@@ -1128,9 +1361,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "177055240",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "黄色文字で「お待ちしております」と迎える蝶ネクタイの白犬"
@@ -1145,13 +1382,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "蝶ネクタイ",
         "お待ちしております",
         "待ち合わせ",
         "敬語"
-      ]
+      ],
+      "text_ja": "お待ちしております"
     },
     {
       "description": {
@@ -1161,10 +1402,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "177055241",
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "黄色文字で「お伺いします」と知らせる蝶ネクタイの白犬"
@@ -1179,13 +1424,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "蝶ネクタイ",
         "お伺いします",
         "訪問",
         "敬語"
-      ]
+      ],
+      "text_ja": "お伺いします"
     },
     {
       "description": {
@@ -1195,10 +1444,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "177055242",
       "intent": [
         "greeting",
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "オレンジ文字で「お疲れさまでした」と労う蝶ネクタイの白犬"
@@ -1213,13 +1466,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "蝶ネクタイ",
         "お疲れさまでした",
         "労い",
         "敬語"
-      ]
+      ],
+      "text_ja": "お疲れさまでした"
     },
     {
       "description": {
@@ -1229,10 +1486,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "177055243",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "青い文字で「がんばります」と意気込む蝶ネクタイの白犬"
@@ -1247,13 +1508,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "蝶ネクタイ",
         "がんばります",
         "意気込み",
         "敬語"
-      ]
+      ],
+      "text_ja": "がんばります"
     },
     {
       "description": {
@@ -1269,6 +1534,9 @@
         "answer",
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "黄緑文字で「大丈夫です」と応じる蝶ネクタイの白犬"
       },
@@ -1282,6 +1550,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "蝶ネクタイ",
@@ -1297,10 +1568,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "177055245",
       "intent": [
         "farewell",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "お辞儀して「また後で連絡します」と伝える蝶ネクタイの白犬"
@@ -1315,13 +1590,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "蝶ネクタイ",
         "また後で連絡します",
         "連絡",
         "敬語"
-      ]
+      ],
+      "text_ja": "また後で連絡します"
     }
   ],
   "license": "CC0-1.0",

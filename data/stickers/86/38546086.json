@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・慰め・気遣い・別れ・おやすみなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +19,15 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "945905721",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "食パン布団でおやすみする柴犬"
@@ -31,7 +48,8 @@
         "おやすみ",
         "睡眠",
         "パン"
-      ]
+      ],
+      "text_ja": "おやすみ"
     },
     {
       "description": {
@@ -40,9 +58,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "945905722",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "メロンパンでおはようする柴犬"
@@ -63,7 +86,8 @@
         "おはよう",
         "挨拶",
         "パン"
-      ]
+      ],
+      "text_ja": "おはよう"
     },
     {
       "description": {
@@ -73,7 +97,12 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "945905723",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "クロワッサンに包まれる柴犬"
       },
@@ -92,7 +121,8 @@
         "クロワッサン",
         "あったかい",
         "パン"
-      ]
+      ],
+      "text_ja": "あったかいね"
     },
     {
       "description": {
@@ -102,7 +132,12 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "945905724",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "サンドイッチにはさまれる柴犬"
       },
@@ -121,7 +156,8 @@
         "サンドイッチ",
         "はさまれた",
         "パン"
-      ]
+      ],
+      "text_ja": "はさまれた"
     },
     {
       "description": {
@@ -131,7 +167,12 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "945905725",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ホットドッグで眠い柴犬"
       },
@@ -150,7 +191,8 @@
         "ホットドッグ",
         "ねむい",
         "パン"
-      ]
+      ],
+      "text_ja": "ねむい"
     },
     {
       "description": {
@@ -159,7 +201,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "945905726",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ドーナツから顔を出す柴犬"
       },
@@ -178,7 +225,8 @@
         "ドーナツ",
         "まるい",
         "お菓子"
-      ]
+      ],
+      "text_ja": "まるいね"
     },
     {
       "description": {
@@ -188,7 +236,12 @@
         "excitement",
         "surprise"
       ],
+      "has_text": true,
       "id": "945905727",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "トーストから飛び出す柴犬"
       },
@@ -207,7 +260,8 @@
         "トースト",
         "食パン",
         "飛び出す"
-      ]
+      ],
+      "text_ja": "とびだした!"
     },
     {
       "description": {
@@ -217,7 +271,12 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "945905728",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ロールパンに巻かれる柴犬"
       },
@@ -236,7 +295,8 @@
         "ロールパン",
         "くるくる",
         "パン"
-      ]
+      ],
+      "text_ja": "くるくる"
     },
     {
       "description": {
@@ -245,9 +305,14 @@
       "emotion": [
         "gratitude"
       ],
+      "has_text": true,
       "id": "945905729",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "あんパンでありがとうする柴犬"
@@ -267,7 +332,8 @@
         "あんパン",
         "ありがとう",
         "感謝"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -277,7 +343,12 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "945905730",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "フランスパンのように伸びる柴犬"
       },
@@ -296,7 +367,8 @@
         "フランスパン",
         "のびーる",
         "パン"
-      ]
+      ],
+      "text_ja": "のびーる"
     },
     {
       "description": {
@@ -306,7 +378,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "945905731",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "カレーパンでおいしいと喜ぶ柴犬"
       },
@@ -325,7 +402,8 @@
         "カレーパン",
         "おいしい",
         "パン"
-      ]
+      ],
+      "text_ja": "おいしい!"
     },
     {
       "description": {
@@ -335,7 +413,12 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "945905732",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "クリームパンから顔を出す柴犬"
       },
@@ -354,7 +437,8 @@
         "クリームパン",
         "あまい",
         "パン"
-      ]
+      ],
+      "text_ja": "あまいね"
     },
     {
       "description": {
@@ -363,7 +447,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "945905733",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ピザトーストでとろける柴犬"
       },
@@ -382,7 +471,8 @@
         "ピザトースト",
         "チーズ",
         "パン"
-      ]
+      ],
+      "text_ja": "とろーり"
     },
     {
       "description": {
@@ -392,7 +482,12 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "945905734",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ふわふわパンケーキの柴犬"
       },
@@ -406,12 +501,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "柴犬",
         "パンケーキ",
         "ふわふわ",
         "バター"
-      ]
+      ],
+      "text_ja": "ふわふわ"
     },
     {
       "description": {
@@ -420,7 +519,12 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "945905735",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "シナモンロールで眠る柴犬"
       },
@@ -439,7 +543,8 @@
         "シナモンロール",
         "いい香り",
         "パン"
-      ]
+      ],
+      "text_ja": "いいかおり"
     },
     {
       "description": {
@@ -449,7 +554,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "945905736",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "プレッツェルを抱く柴犬"
       },
@@ -468,7 +578,8 @@
         "プレッツェル",
         "だいすき",
         "パン"
-      ]
+      ],
+      "text_ja": "だいすき"
     },
     {
       "description": {
@@ -478,9 +589,14 @@
         "love",
         "confusion"
       ],
+      "has_text": true,
       "id": "945905737",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "ごまパンからおねがいする柴犬"
@@ -500,7 +616,8 @@
         "ベーグル",
         "おねがい",
         "パン"
-      ]
+      ],
+      "text_ja": "おねがい"
     },
     {
       "description": {
@@ -510,7 +627,12 @@
         "excitement",
         "surprise"
       ],
+      "has_text": true,
       "id": "945905738",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ワッフルの上で目を輝かせる柴犬"
       },
@@ -529,7 +651,8 @@
         "ワッフル",
         "すごい",
         "スイーツ"
-      ]
+      ],
+      "text_ja": "すごい!"
     },
     {
       "description": {
@@ -539,7 +662,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "945905739",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "フルーツパンケーキに乗る柴犬"
       },
@@ -558,7 +686,8 @@
         "パンケーキ",
         "もりもり",
         "フルーツ"
-      ]
+      ],
+      "text_ja": "もりもり"
     },
     {
       "description": {
@@ -567,7 +696,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "945905740",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ラスクをかじる柴犬"
       },
@@ -586,7 +720,8 @@
         "ラスク",
         "サクサク",
         "パン"
-      ]
+      ],
+      "text_ja": "サクサク"
     },
     {
       "description": {
@@ -596,9 +731,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "945905741",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "コッペパンで応援する柴犬"
@@ -618,7 +758,8 @@
         "コッペパン",
         "がんばれ",
         "応援"
-      ]
+      ],
+      "text_ja": "がんばれ!"
     },
     {
       "description": {
@@ -628,9 +769,14 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "945905742",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "焼きそばパンでおつかれさまの柴犬"
@@ -650,7 +796,8 @@
         "焼きそばパン",
         "おつかれさま",
         "パン"
-      ]
+      ],
+      "text_ja": "おつかれさま"
     },
     {
       "description": {
@@ -660,7 +807,12 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "945905743",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "溶けたバターに埋もれる柴犬"
       },
@@ -679,7 +831,8 @@
         "パンケーキ",
         "とろける",
         "バター"
-      ]
+      ],
+      "text_ja": "とろける"
     },
     {
       "description": {
@@ -688,7 +841,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "945905744",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "いちごドーナツで嬉しい柴犬"
       },
@@ -707,7 +865,8 @@
         "ドーナツ",
         "うれしい",
         "いちご"
-      ]
+      ],
+      "text_ja": "うれしい"
     },
     {
       "description": {
@@ -717,9 +876,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "945905745",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "チョココロネでバンザイする柴犬"
@@ -739,7 +903,8 @@
         "チョココロネ",
         "わーい",
         "パン"
-      ]
+      ],
+      "text_ja": "わーい"
     },
     {
       "description": {
@@ -749,9 +914,14 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "945905746",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "食パンをいただきますする柴犬"
@@ -771,7 +941,8 @@
         "食パン",
         "いただきます",
         "パン"
-      ]
+      ],
+      "text_ja": "いただきます"
     },
     {
       "description": {
@@ -781,7 +952,12 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "945905747",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "フルーツサンドに埋もれる柴犬"
       },
@@ -800,7 +976,8 @@
         "フルーツサンド",
         "ごほうび",
         "パン"
-      ]
+      ],
+      "text_ja": "ごほうび"
     },
     {
       "description": {
@@ -809,7 +986,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "945905748",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "明太子フランスパンを抱える柴犬"
       },
@@ -828,7 +1010,8 @@
         "明太子フランス",
         "フランスパン",
         "パン"
-      ]
+      ],
+      "text_ja": "ピリッと"
     },
     {
       "description": {
@@ -837,7 +1020,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "945905749",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "コーンパンに埋もれる柴犬"
       },
@@ -856,7 +1044,8 @@
         "コーンパン",
         "つぶつぶ",
         "パン"
-      ]
+      ],
+      "text_ja": "つぶつぶ"
     },
     {
       "description": {
@@ -865,9 +1054,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "945905750",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "片手を挙げてよろしくねする柴犬"
@@ -887,7 +1081,8 @@
         "よろしくね",
         "挨拶",
         "パン"
-      ]
+      ],
+      "text_ja": "よろしくね"
     },
     {
       "description": {
@@ -896,7 +1091,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "945905751",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "カリカリベーコンを抱える柴犬"
       },
@@ -915,7 +1114,8 @@
         "ベーコン",
         "パリパリ",
         "朝食"
-      ]
+      ],
+      "text_ja": "パリパリ"
     },
     {
       "description": {
@@ -925,9 +1125,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "945905752",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "ベーグルでごちそうさまの柴犬"
@@ -947,7 +1152,8 @@
         "ベーグル",
         "ごちそうさま",
         "パン"
-      ]
+      ],
+      "text_ja": "ごちそうさま"
     },
     {
       "description": {
@@ -957,7 +1163,13 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "945905753",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "ハートパンでしあわせな柴犬"
       },
@@ -976,7 +1188,8 @@
         "ハート",
         "しあわせ",
         "パン"
-      ]
+      ],
+      "text_ja": "しあわせ"
     },
     {
       "description": {
@@ -985,7 +1198,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "945905754",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "マルゲリータピザに乗る柴犬"
       },
@@ -1004,7 +1222,8 @@
         "ピザ",
         "マルゲリータ",
         "おしゃれ"
-      ]
+      ],
+      "text_ja": "おしゃれだね"
     },
     {
       "description": {
@@ -1013,7 +1232,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "945905755",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "あつあつパンをほおばる柴犬"
       },
@@ -1032,7 +1256,8 @@
         "焼きたてパン",
         "あつあつ",
         "パン"
-      ]
+      ],
+      "text_ja": "あつあつ"
     },
     {
       "description": {
@@ -1042,7 +1267,12 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "945905756",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "バタートーストで眠る柴犬"
       },
@@ -1061,7 +1291,8 @@
         "バタートースト",
         "こんがり",
         "パン"
-      ]
+      ],
+      "text_ja": "こんがり"
     },
     {
       "description": {
@@ -1071,7 +1302,12 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "945905757",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "もちもち白パンに挟まれる柴犬"
       },
@@ -1090,7 +1326,8 @@
         "白パン",
         "もちもち",
         "パン"
-      ]
+      ],
+      "text_ja": "もちもち"
     },
     {
       "description": {
@@ -1100,9 +1337,14 @@
         "tired",
         "joy"
       ],
+      "has_text": true,
       "id": "945905758",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "フランスパンを担ぐ柴犬"
@@ -1122,7 +1364,8 @@
         "フランスパン",
         "がんばったね",
         "パン"
-      ]
+      ],
+      "text_ja": "がんばったね"
     },
     {
       "description": {
@@ -1131,9 +1374,14 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "945905759",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "黒焦げ食パンでごめんねする柴犬"
@@ -1153,7 +1401,8 @@
         "食パン",
         "ごめんね",
         "謝罪"
-      ]
+      ],
+      "text_ja": "ごめんね"
     },
     {
       "description": {
@@ -1162,9 +1411,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "945905760",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "パンのバスケットから手を振る柴犬"
@@ -1184,7 +1438,8 @@
         "パン",
         "またあした",
         "バスケット"
-      ]
+      ],
+      "text_ja": "またあした"
     }
   ],
   "license": "CC0-1.0",

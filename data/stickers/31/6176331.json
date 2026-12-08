@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "partner"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・返答・慰め・気遣いなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +19,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "137172766",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "うさぎ「おつかれさま」"
@@ -30,7 +46,8 @@
         "おつかれさま",
         "デカ文字",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おつかれさま"
     },
     {
       "description": {
@@ -40,9 +57,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "137172767",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "うさぎ「おつかれさまです」"
@@ -57,12 +79,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "うさぎ",
         "おつかれさま",
         "敬語",
         "デカ文字"
-      ]
+      ],
+      "text_ja": "おつかれさまです"
     },
     {
       "description": {
@@ -71,9 +97,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "137172768",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "うさぎ「よろしく」"
@@ -93,7 +124,8 @@
         "よろしく",
         "挨拶",
         "デカ文字"
-      ]
+      ],
+      "text_ja": "よろしく"
     },
     {
       "description": {
@@ -103,9 +135,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "137172769",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "うさぎ「よろしくお願いします」"
@@ -120,12 +156,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "うさぎ",
         "よろしくお願いします",
         "敬語",
         "挨拶"
-      ]
+      ],
+      "text_ja": "よろしくお願いします"
     },
     {
       "description": {
@@ -134,10 +174,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "137172770",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "うさぎ「了解」"
@@ -157,7 +202,8 @@
         "了解",
         "デカ文字",
         "OK"
-      ]
+      ],
+      "text_ja": "了解"
     },
     {
       "description": {
@@ -166,10 +212,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "137172771",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "うさぎ「はい」"
@@ -184,12 +235,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "はい",
         "返事",
         "デカ文字"
-      ]
+      ],
+      "text_ja": "はい"
     },
     {
       "description": {
@@ -198,10 +253,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "137172772",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "うさぎ「OK」"
@@ -220,7 +280,8 @@
         "うさぎ",
         "OK",
         "デカ文字"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -229,9 +290,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "137172773",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "うさぎ「いいね」"
@@ -251,7 +317,8 @@
         "いいね",
         "賛成",
         "デカ文字"
-      ]
+      ],
+      "text_ja": "いいね"
     },
     {
       "description": {
@@ -261,9 +328,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "137172774",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "うさぎ「ありがとうございます」"
@@ -278,12 +349,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "うさぎ",
         "ありがとう",
         "敬語",
         "感謝"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -293,9 +368,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "137172775",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "うさぎ「ありがとう」"
@@ -310,12 +390,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "ありがとう",
         "感謝",
         "ハート"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -325,9 +409,13 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "137172776",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "うさぎ「こちらこそ」"
@@ -346,7 +434,8 @@
         "うさぎ",
         "こちらこそ",
         "返事"
-      ]
+      ],
+      "text_ja": "こちらこそ"
     },
     {
       "description": {
@@ -361,6 +450,9 @@
         "greeting",
         "thanks"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "うさぎ（ぺこりお辞儀）"
       },
@@ -374,6 +466,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "うさぎ",
         "お辞儀",
@@ -387,9 +482,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "137172778",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "うさぎ「おはよう」"
@@ -404,12 +503,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "おはよう",
         "朝",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おはよう"
     },
     {
       "description": {
@@ -418,9 +521,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "137172779",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "うさぎ「おはようございます」"
@@ -435,12 +542,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "うさぎ",
         "おはようございます",
         "敬語",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おはようございます"
     },
     {
       "description": {
@@ -449,9 +561,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "137172780",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "うさぎ「こんにちは」"
@@ -470,7 +586,8 @@
         "うさぎ",
         "こんにちは",
         "挨拶"
-      ]
+      ],
+      "text_ja": "こんにちは"
     },
     {
       "description": {
@@ -480,9 +597,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "137172781",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "うさぎ「こんばんは」"
@@ -502,7 +623,8 @@
         "こんばんは",
         "夜",
         "挨拶"
-      ]
+      ],
+      "text_ja": "こんばんは"
     },
     {
       "description": {
@@ -511,7 +633,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "137172782",
+      "motif": [
+        "animal",
+        "text_only"
+      ],
       "name": {
         "ja": "うさぎ「笑」"
       },
@@ -530,7 +657,8 @@
         "笑",
         "笑い",
         "デカ文字"
-      ]
+      ],
+      "text_ja": "笑"
     },
     {
       "description": {
@@ -539,7 +667,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "137172783",
+      "motif": [
+        "animal",
+        "text_only",
+        "object"
+      ],
       "name": {
         "ja": "うさぎ「楽しみ」"
       },
@@ -558,7 +692,8 @@
         "楽しみ",
         "音符",
         "デカ文字"
-      ]
+      ],
+      "text_ja": "楽しみ"
     },
     {
       "description": {
@@ -567,7 +702,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "137172784",
+      "motif": [
+        "animal",
+        "text_only"
+      ],
       "name": {
         "ja": "うさぎ「うれしいです」"
       },
@@ -581,12 +721,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "うさぎ",
         "嬉しい",
         "敬語",
         "デカ文字"
-      ]
+      ],
+      "text_ja": "うれしいです"
     },
     {
       "description": {
@@ -595,9 +740,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "137172785",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "うさぎ「ワーイ ワーイ」"
@@ -617,7 +767,8 @@
         "ワーイ",
         "喜び",
         "デカ文字"
-      ]
+      ],
+      "text_ja": "ワーイ ワーイ"
     },
     {
       "description": {
@@ -627,7 +778,12 @@
         "surprise",
         "joy"
       ],
+      "has_text": true,
       "id": "137172786",
+      "motif": [
+        "animal",
+        "text_only"
+      ],
       "name": {
         "ja": "うさぎ「スゴイ」"
       },
@@ -646,7 +802,8 @@
         "すごい",
         "驚き",
         "デカ文字"
-      ]
+      ],
+      "text_ja": "スゴイ"
     },
     {
       "description": {
@@ -655,9 +812,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "137172787",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "うさぎ「応援してます」"
@@ -672,12 +834,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "うさぎ",
         "応援",
         "敬語",
         "デカ文字"
-      ]
+      ],
+      "text_ja": "応援してます"
     },
     {
       "description": {
@@ -686,9 +852,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "137172788",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "うさぎ「ファイト」"
@@ -708,7 +879,8 @@
         "ファイト",
         "応援",
         "デカ文字"
-      ]
+      ],
+      "text_ja": "ファイト"
     },
     {
       "description": {
@@ -717,9 +889,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "137172789",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "text_only"
       ],
       "name": {
         "ja": "うさぎ「がんばります」"
@@ -734,12 +911,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "がんばります",
         "やる気",
         "デカ文字"
-      ]
+      ],
+      "text_ja": "がんばります"
     },
     {
       "description": {
@@ -749,9 +930,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "137172790",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "うさぎ「いってらっしゃい」"
@@ -770,7 +955,8 @@
         "うさぎ",
         "いってらっしゃい",
         "見送り"
-      ]
+      ],
+      "text_ja": "いってらっしゃい"
     },
     {
       "description": {
@@ -780,9 +966,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "137172791",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "うさぎ「もうすぐ着きます」"
@@ -797,11 +987,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "うさぎ",
         "到着",
         "敬語"
-      ]
+      ],
+      "text_ja": "もうすぐ着きます"
     },
     {
       "description": {
@@ -811,9 +1005,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "137172792",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "うさぎ「おまちしてます」"
@@ -828,11 +1026,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "うさぎ",
         "お待ちしてます",
         "敬語"
-      ]
+      ],
+      "text_ja": "おまちしてます"
     },
     {
       "description": {
@@ -842,9 +1044,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "137172793",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "うさぎ「今から帰ります」"
@@ -859,11 +1065,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "うさぎ",
         "帰宅",
         "敬語"
-      ]
+      ],
+      "text_ja": "今から帰ります"
     },
     {
       "description": {
@@ -872,9 +1082,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "137172794",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "うさぎ「ごめんなさい」"
@@ -893,7 +1107,8 @@
         "うさぎ",
         "ごめんなさい",
         "謝罪"
-      ]
+      ],
+      "text_ja": "ごめんなさい"
     },
     {
       "description": {
@@ -903,9 +1118,13 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "137172795",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "うさぎ「すみません」"
@@ -920,12 +1139,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "うさぎ",
         "すみません",
         "謝罪",
         "敬語"
-      ]
+      ],
+      "text_ja": "すみません"
     },
     {
       "description": {
@@ -934,10 +1157,14 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "137172796",
       "intent": [
         "refuse",
         "no"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "うさぎ「ムリです」"
@@ -956,7 +1183,8 @@
         "うさぎ",
         "無理",
         "拒否"
-      ]
+      ],
+      "text_ja": "ムリです"
     },
     {
       "description": {
@@ -966,7 +1194,11 @@
         "sadness",
         "surprise"
       ],
+      "has_text": true,
       "id": "137172797",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "うさぎ「ちーん」"
       },
@@ -984,7 +1216,8 @@
         "うさぎ",
         "ちーん",
         "ショック"
-      ]
+      ],
+      "text_ja": "ちーん"
     },
     {
       "description": {
@@ -996,6 +1229,9 @@
       "id": "137172798",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "うさぎ「？？？」"
@@ -1024,6 +1260,9 @@
         "sadness"
       ],
       "id": "137172799",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "うさぎ（大泣き）"
       },
@@ -1050,10 +1289,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "137172800",
       "intent": [
         "question",
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "うさぎ「大丈夫？」"
@@ -1072,7 +1315,8 @@
         "うさぎ",
         "大丈夫",
         "心配"
-      ]
+      ],
+      "text_ja": "大丈夫？"
     },
     {
       "description": {
@@ -1082,10 +1326,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "137172801",
       "intent": [
         "comfort",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "うさぎ「大丈夫」"
@@ -1104,7 +1352,8 @@
         "うさぎ",
         "大丈夫",
         "安心"
-      ]
+      ],
+      "text_ja": "大丈夫"
     },
     {
       "description": {
@@ -1113,9 +1362,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "137172802",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "うさぎ「おめでとう」"
@@ -1135,7 +1388,8 @@
         "おめでとう",
         "お祝い",
         "クラッカー"
-      ]
+      ],
+      "text_ja": "おめでとう"
     },
     {
       "description": {
@@ -1145,7 +1399,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "137172803",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "うさぎ「大好き」"
       },
@@ -1159,11 +1418,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うさぎ",
         "大好き",
         "ハート"
-      ]
+      ],
+      "text_ja": "大好き"
     },
     {
       "description": {
@@ -1172,9 +1435,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "137172804",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "うさぎ「またね」"
@@ -1193,7 +1460,8 @@
         "うさぎ",
         "またね",
         "バイバイ"
-      ]
+      ],
+      "text_ja": "またね"
     },
     {
       "description": {
@@ -1202,9 +1470,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "137172805",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "うさぎ「おやすみ」"
@@ -1223,7 +1496,8 @@
         "うさぎ",
         "おやすみ",
         "睡眠"
-      ]
+      ],
+      "text_ja": "おやすみ"
     }
   ],
   "license": "CC0-1.0",

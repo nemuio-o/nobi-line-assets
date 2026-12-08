@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、お祝い・返答・謝罪などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +20,10 @@
       "id": "878896089",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "おはようございます 太陽と小ウサギ"
@@ -49,6 +63,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "おはよう 音符と小ウサギ"
       },
@@ -84,6 +102,10 @@
         "tired"
       ],
       "id": "878896091",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "Zzz… 立ち寝する小ウサギ"
       },
@@ -121,6 +143,10 @@
       "id": "878896092",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "おやすみなさい 三日月と小ウサギ"
@@ -160,6 +186,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "よろしくお願いします キラキラ小ウサギ"
       },
@@ -179,6 +209,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "よろしくお願いします",
         "挨拶",
@@ -197,6 +231,9 @@
       "id": "878896094",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "おねがいします 祈る小ウサギ"
@@ -217,6 +254,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "おねがいします",
         "お願い",
@@ -235,6 +275,10 @@
       "id": "878896095",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ペコリ ハート付き小ウサギ"
@@ -255,6 +299,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ペコリ",
         "お辞儀",
@@ -273,6 +320,9 @@
       "id": "878896096",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ペコリ 汗をかく小ウサギ"
@@ -293,6 +343,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ペコリ",
         "お辞儀",
@@ -308,9 +361,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "878896097",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "OKAY!! 旗を掲げる小ウサギ"
@@ -337,7 +394,8 @@
         "了解",
         "ウサギ",
         "小さい"
-      ]
+      ],
+      "text_ja": "OKAY!!"
     },
     {
       "description": {
@@ -349,6 +407,10 @@
       "id": "878896098",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "了解です ハートに囲まれた小ウサギ"
@@ -369,6 +431,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "了解です",
         "ハート",
@@ -387,6 +452,10 @@
       "id": "878896099",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "かしこまり♪ ハート小ウサギ"
@@ -407,6 +476,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "かしこまり",
         "敬礼",
@@ -425,6 +497,9 @@
       "id": "878896100",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "大丈夫です 赤丸札の小ウサギ"
@@ -464,6 +539,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ありがとうございます 号泣小ウサギ"
       },
@@ -483,6 +561,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "ありがとうございます",
         "感謝",
@@ -501,6 +583,10 @@
       "id": "878896102",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "いつもありがとうございます 両手ハート小ウサギ"
@@ -521,6 +607,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "いつもありがとうございます",
         "感謝",
@@ -539,6 +628,10 @@
       "id": "878896103",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "たすかります ハート小ウサギ"
@@ -559,6 +652,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "たすかります",
         "感謝",
@@ -575,6 +671,10 @@
         "excitement"
       ],
       "id": "878896104",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "キャアアアア 照れる小ウサギ"
       },
@@ -610,6 +710,10 @@
         "calm"
       ],
       "id": "878896105",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "よかったですぅ ハート小ウサギ"
       },
@@ -647,6 +751,9 @@
       "id": "878896106",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "YES!! 赤い矢印と小ウサギ"
@@ -686,6 +793,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "やったぁ 大きな赤いハートと小ウサギ"
       },
@@ -723,6 +834,10 @@
       "id": "878896108",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "イェ〜イ ピースする小ウサギ"
@@ -762,6 +877,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "おつかれさまです 一輪の花と小ウサギ"
       },
@@ -781,6 +900,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おつかれさまです",
         "花",
@@ -799,6 +921,10 @@
       "id": "878896110",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "おつかれさまでした ハート小ウサギ"
@@ -819,6 +945,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おつかれさまでした",
         "労い",
@@ -837,6 +966,11 @@
       "id": "878896111",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "おつかれー お茶碗・カップ小ウサギ"
@@ -873,6 +1007,10 @@
         "excitement"
       ],
       "id": "878896112",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "のむぞー ジョッキの小ウサギ"
       },
@@ -910,6 +1048,9 @@
       "id": "878896113",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "今日も一日がんばりましょー ガッツポーズ小ウサギ"
@@ -949,6 +1090,10 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ファイトですっ！！ 旗を振る小ウサギ"
       },
@@ -987,6 +1132,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "フレッフレッ メガホンの小ウサギ"
       },
@@ -1006,6 +1154,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "フレッフレッ",
         "応援",
@@ -1024,6 +1175,9 @@
       "id": "878896116",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "がんばりまーす ニンジンと小ウサギ"
@@ -1063,6 +1217,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "祝 紙吹雪とくす玉札の小ウサギ"
       },
@@ -1082,6 +1240,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "祝",
         "お祝い",
@@ -1097,9 +1258,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "878896118",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "おめでとうございます 投げキッス小ウサギ"
@@ -1120,13 +1286,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おめでとうございます",
         "お祝い",
         "敬語",
         "ウサギ",
         "小さい"
-      ]
+      ],
+      "text_ja": "おめでとうございます"
     },
     {
       "description": {
@@ -1138,6 +1308,10 @@
       "id": "878896119",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "さすがですぅ ニンジン2本と小ウサギ"
@@ -1158,6 +1332,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "さすがです",
         "褒める",
@@ -1176,6 +1353,10 @@
       "id": "878896120",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "完璧です 両手を広げる小ウサギ"
@@ -1215,6 +1396,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "とんでもない ハート小ウサギ"
       },
@@ -1252,6 +1437,10 @@
       "id": "878896122",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "いえいえ 手を振る小ウサギ"
@@ -1291,6 +1480,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "どういたしまして キラキラ小ウサギ"
       },
@@ -1310,6 +1503,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "どういたしまして",
         "笑顔",
@@ -1328,6 +1524,9 @@
       "id": "878896124",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "お手数おかけしてすみません ハンカチ小ウサギ"
@@ -1348,6 +1547,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "すみません",
         "謝罪",
@@ -1366,6 +1568,9 @@
       "id": "878896125",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "申し訳ないです。 汗をかく小ウサギ"
@@ -1386,6 +1591,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "申し訳ないです",
         "謝罪",
@@ -1404,6 +1612,9 @@
       "id": "878896126",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "すみません 冷や汗小ウサギ"
@@ -1440,6 +1651,9 @@
         "sadness"
       ],
       "id": "878896127",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "くすん… 泣きそうな小ウサギ"
       },
@@ -1475,6 +1689,9 @@
         "sadness"
       ],
       "id": "878896128",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "泣 滝涙で号泣する小ウサギ"
       },

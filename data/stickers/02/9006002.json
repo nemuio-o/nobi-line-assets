@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、同意・あいさつ・了解・OKなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -7,6 +17,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "230499462",
       "name": {
         "ja": "「西溪 PTA」と赤文字で書かれた黒い丸印"
@@ -21,13 +32,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "PTA",
         "西溪",
         "ロゴ",
         "連絡",
         "シルエット"
-      ]
+      ],
+      "text_ja": "西溪"
     },
     {
       "description": {
@@ -103,6 +118,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "230499465",
       "intent": [
         "agree",
@@ -127,7 +143,8 @@
         "肯定",
         "西溪",
         "返事"
-      ]
+      ],
+      "text_ja": "PTA"
     },
     {
       "description": {
@@ -140,6 +157,9 @@
       "id": "230499466",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "「Thank you」の背景で座るお団子頭のPTAキャラ"
@@ -154,6 +174,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "PTA",
         "ありがとう",
@@ -170,6 +193,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "230499467",
       "intent": [
         "greeting"
@@ -193,7 +217,8 @@
         "挨拶",
         "西溪",
         "朝"
-      ]
+      ],
+      "text_ja": "にしたに"
     },
     {
       "description": {
@@ -273,6 +298,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "「おつかれさまです」と片足立ちで踊るPTAキャラ"
       },
@@ -286,6 +314,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "PTA",
         "お疲れ様",
@@ -319,6 +350,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "PTA",
         "ありがとう",
@@ -353,6 +387,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "PTA",
         "よろしく",
@@ -368,6 +405,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "230499473",
       "intent": [
         "ok",
@@ -392,7 +430,8 @@
         "了解",
         "西溪",
         "返事"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -401,6 +440,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "230499474",
       "intent": [
         "ok",
@@ -425,7 +465,8 @@
         "了解",
         "西溪",
         "返事"
-      ]
+      ],
+      "text_ja": "りょ"
     },
     {
       "description": {
@@ -518,6 +559,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "PTA",
         "グッジョブ",
@@ -708,6 +752,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "PTA",
         "ペコ",
@@ -772,6 +819,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "PTA",
         "舌打ち",
@@ -788,10 +838,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "230499486",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "text_only"
       ],
       "name": {
         "ja": "「了かい」の大きな文字を背負うPTAシルエットキャラ"
@@ -806,13 +860,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "PTA",
         "了解",
         "西溪",
         "返事",
         "デカ文字"
-      ]
+      ],
+      "text_ja": "了かい"
     },
     {
       "description": {
@@ -838,6 +896,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "PTA",
         "連絡",
@@ -917,6 +978,9 @@
         "calm"
       ],
       "id": "230499490",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "音符を浮かべて口笛を吹くPTAシルエットキャラ"
       },
@@ -946,6 +1010,7 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "230499491",
       "intent": [
         "question"
@@ -969,7 +1034,8 @@
         "驚き",
         "疑問",
         "西溪"
-      ]
+      ],
+      "text_ja": "エッ"
     },
     {
       "description": {
@@ -1009,6 +1075,7 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "230499493",
       "intent": [
         "thanks"
@@ -1026,13 +1093,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "PTA",
         "ありがとうございました",
         "感謝",
         "敬語",
         "西溪"
-      ]
+      ],
+      "text_ja": "ありがとうございました"
     },
     {
       "description": {
@@ -1060,6 +1131,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "PTA",
         "よろしくお願いします",
@@ -1076,6 +1150,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "230499495",
       "intent": [
         "encourage"
@@ -1099,7 +1174,8 @@
         "旗",
         "応援",
         "西溪"
-      ]
+      ],
+      "text_ja": "ふぁいと"
     },
     {
       "description": {
@@ -1109,6 +1185,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "230499496",
       "intent": [
         "encourage"
@@ -1132,7 +1209,8 @@
         "旗",
         "応援",
         "西溪"
-      ]
+      ],
+      "text_ja": "ガンバ"
     },
     {
       "description": {
@@ -1142,6 +1220,7 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "230499497",
       "intent": [
         "comfort"
@@ -1159,13 +1238,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "PTA",
         "オツ",
         "お疲れ様",
         "旗",
         "西溪"
-      ]
+      ],
+      "text_ja": "オツ"
     },
     {
       "description": {
@@ -1174,6 +1257,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "230499498",
       "intent": [
         "greeting"
@@ -1197,7 +1281,8 @@
         "挨拶",
         "旗",
         "西溪"
-      ]
+      ],
+      "text_ja": "チッス"
     },
     {
       "description": {
@@ -1207,6 +1292,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "230499499",
       "intent": [
         "ok",
@@ -1231,7 +1317,8 @@
         "旗",
         "返事",
         "西溪"
-      ]
+      ],
+      "text_ja": "アかい（了解）"
     },
     {
       "description": {
@@ -1241,6 +1328,7 @@
         "calm",
         "anger"
       ],
+      "has_text": true,
       "id": "230499500",
       "intent": [
         "no",
@@ -1265,7 +1353,8 @@
         "拒否",
         "旗",
         "西溪"
-      ]
+      ],
+      "text_ja": "NO"
     },
     {
       "description": {
@@ -1275,6 +1364,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "230499501",
       "intent": [
         "ok",
@@ -1299,7 +1389,8 @@
         "了解",
         "旗",
         "西溪"
-      ]
+      ],
+      "text_ja": "OK"
     }
   ],
   "license": "CC0-1.0",

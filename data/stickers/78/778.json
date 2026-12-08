@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、同意・お祝い・別れ・おやすみなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +19,7 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "10231",
       "name": {
         "ja": "横になって休む"
@@ -26,7 +38,8 @@
         "横になる",
         "休む",
         "pu"
-      ]
+      ],
+      "text_ja": "pu"
     },
     {
       "description": {
@@ -37,6 +50,9 @@
         "calm"
       ],
       "id": "10232",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートを添えて横になる"
       },
@@ -50,6 +66,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハート",
         "横になる",
@@ -120,9 +139,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "10235",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "誕生日ケーキを持つ"
@@ -141,7 +164,8 @@
         "誕生日",
         "ケーキ",
         "HAPPY BIRTHDAY"
-      ]
+      ],
+      "text_ja": "HAPPY BIRTHDAY"
     },
     {
       "description": {
@@ -179,6 +203,9 @@
         "calm"
       ],
       "id": "10237",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "星と月を眺めて眠る"
       },
@@ -248,6 +275,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "笑顔",
         "きらめき",
@@ -263,6 +293,9 @@
         "tired"
       ],
       "id": "10240",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "青い姿でうずくまる"
       },
@@ -331,6 +364,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ピンク",
         "湯気",
@@ -346,6 +382,10 @@
         "tired"
       ],
       "id": "10243",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "雨に濡れてうずくまる"
       },
@@ -457,6 +497,9 @@
         "surprise"
       ],
       "id": "10247",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "器に入って手を振る"
       },
@@ -498,6 +541,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "風船",
         "浮く",
@@ -513,6 +559,9 @@
         "calm"
       ],
       "id": "10249",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "三人で寄り添う"
       },
@@ -526,6 +575,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "三人",
         "寄り添う",
@@ -541,6 +593,10 @@
         "excitement"
       ],
       "id": "10250",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "プレゼントの山"
       },
@@ -568,6 +624,9 @@
         "joy"
       ],
       "id": "10251",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "ケーキを思い浮かべる"
       },
@@ -595,7 +654,11 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "10252",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "緑のものを抱えて愛を示す"
       },
@@ -613,7 +676,8 @@
         "LOVE",
         "ハート",
         "抱える"
-      ]
+      ],
+      "text_ja": "LOVE"
     },
     {
       "description": {
@@ -623,6 +687,9 @@
         "joy"
       ],
       "id": "10253",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "アイスを思い浮かべる"
       },
@@ -679,6 +746,10 @@
         "calm"
       ],
       "id": "10255",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "寄り添ってハートを浮かべる"
       },
@@ -692,6 +763,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "二人",
         "寄り添う",
@@ -707,6 +781,9 @@
         "excitement"
       ],
       "id": "10256",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "音楽に合わせて踊る"
       },
@@ -735,6 +812,10 @@
         "joy"
       ],
       "id": "10257",
+      "motif": [
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "ハートといちごに囲まれる"
       },
@@ -762,6 +843,9 @@
         "calm"
       ],
       "id": "10258",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "鏡の前に座る"
       },
@@ -775,6 +859,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "鏡",
         "花",
@@ -789,6 +876,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "10259",
       "intent": [
         "agree"
@@ -810,7 +898,8 @@
         "YES",
         "同意",
         "返事"
-      ]
+      ],
+      "text_ja": "YES!"
     },
     {
       "description": {
@@ -820,6 +909,7 @@
         "anger",
         "calm"
       ],
+      "has_text": true,
       "id": "10260",
       "intent": [
         "refuse"
@@ -841,7 +931,8 @@
         "NO",
         "拒否",
         "返事"
-      ]
+      ],
+      "text_ja": "NO!"
     },
     {
       "description": {
@@ -851,6 +942,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "10261",
       "intent": [
         "ok"
@@ -868,11 +960,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "OK",
         "返事",
         "肯定"
-      ]
+      ],
+      "text_ja": "OK!"
     },
     {
       "description": {
@@ -913,6 +1009,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "10263",
       "intent": [
         "greeting"
@@ -934,7 +1031,8 @@
         "HELLO",
         "あいさつ",
         "吹き出し"
-      ]
+      ],
+      "text_ja": "HELLO"
     },
     {
       "description": {
@@ -1001,6 +1099,9 @@
         "confusion"
       ],
       "id": "10266",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "考えながら横になる"
       },
@@ -1028,6 +1129,7 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "10267",
       "intent": [
         "farewell"
@@ -1045,11 +1147,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "BYE",
         "別れ",
         "吹き出し"
-      ]
+      ],
+      "text_ja": "BYE"
     },
     {
       "description": {
@@ -1115,7 +1221,11 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "10270",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "車に乗って走る"
       },
@@ -1133,7 +1243,8 @@
         "車",
         "走る",
         "pu"
-      ]
+      ],
+      "text_ja": "pu"
     }
   ],
   "license": "CC0-1.0",

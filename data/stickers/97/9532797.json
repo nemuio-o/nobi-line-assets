@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、了解・OK・同意・慰め・気遣いなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,10 +18,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "247522454",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "3段に重なってOKを伝える錠剤わんこ"
@@ -26,13 +40,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "薬",
         "OK",
         "了解",
         "かわいい"
-      ]
+      ],
+      "text_ja": "O"
     },
     {
       "description": {
@@ -41,9 +59,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "247522455",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "目薬ボトルから顔を出して挨拶する犬"
@@ -64,7 +86,8 @@
         "目薬",
         "挨拶",
         "薬"
-      ]
+      ],
+      "text_ja": "こんにちは"
     },
     {
       "description": {
@@ -73,9 +96,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "247522456",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "軟膏の蓋を頭に乗せて謝る犬"
@@ -96,7 +123,8 @@
         "軟膏",
         "謝罪",
         "薬"
-      ]
+      ],
+      "text_ja": "すみません…"
     },
     {
       "description": {
@@ -106,9 +134,13 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "247522457",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "湿布を貼って労う白い犬"
@@ -123,13 +155,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "お疲れ様",
         "湿布",
         "労い",
         "薬"
-      ]
+      ],
+      "text_ja": "おつかれさま"
     },
     {
       "description": {
@@ -139,10 +175,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "247522458",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "計量カップに手をかけて挨拶する犬"
@@ -157,13 +197,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "よろしくお願いします",
         "計量カップ",
         "挨拶",
         "敬語"
-      ]
+      ],
+      "text_ja": "よろしくおねがいします"
     },
     {
       "description": {
@@ -172,10 +216,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "247522459",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "カプセル姿で飛び跳ねて了解する犬"
@@ -190,13 +238,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "了解",
         "カプセル",
         "薬",
         "かわいい"
-      ]
+      ],
+      "text_ja": "了解"
     },
     {
       "description": {
@@ -206,9 +258,13 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "247522460",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "3匹丸まって眠る綿球のような白い犬"
@@ -223,13 +279,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "おやすみ",
         "睡眠",
         "ふわふわ",
         "癒し"
-      ]
+      ],
+      "text_ja": "おやすみー"
     },
     {
       "description": {
@@ -239,10 +299,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "247522461",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "注射器を抱えてビシッと了解する犬"
@@ -257,13 +322,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "犬",
         "了解",
         "注射器",
         "医療",
         "敬語"
-      ]
+      ],
+      "text_ja": "了解しました"
     },
     {
       "description": {
@@ -273,9 +343,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "247522462",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "星を散らして手を振るふわふわの白い犬"
@@ -290,13 +365,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "またね",
         "バイバイ",
         "別れ",
         "かわいい"
-      ]
+      ],
+      "text_ja": "またねー"
     },
     {
       "description": {
@@ -306,9 +385,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "247522463",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "肉球を見せて笑顔で感謝する白い犬"
@@ -323,13 +406,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "ありがとう",
         "感謝",
         "肉球",
         "笑顔"
-      ]
+      ],
+      "text_ja": "ありがとう!!"
     },
     {
       "description": {
@@ -338,7 +425,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "247522464",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "軟膏の蓋の隙間からじっと見つめる犬"
       },
@@ -352,13 +443,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "犬",
         "じーっ",
         "観察",
         "軟膏",
         "薬"
-      ]
+      ],
+      "text_ja": "じーっ"
     },
     {
       "description": {
@@ -368,9 +463,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "247522465",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "カラフルな飾りとともに感謝する丸い犬"
@@ -385,13 +484,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "犬",
         "ありがとう",
         "感謝",
         "敬語",
         "笑顔"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -401,9 +505,13 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "247522466",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "青い玉を見つめて待ちわびるカプセル犬"
@@ -424,7 +532,8 @@
         "待つ",
         "カプセル",
         "薬"
-      ]
+      ],
+      "text_ja": "まだかな？"
     },
     {
       "description": {
@@ -433,9 +542,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "247522467",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "計量カップを背負って待機を頼む犬"
@@ -456,7 +569,8 @@
         "計量カップ",
         "待機",
         "薬"
-      ]
+      ],
+      "text_ja": "少々お待ちを"
     },
     {
       "description": {
@@ -466,7 +580,11 @@
         "anger",
         "disgust"
       ],
+      "has_text": true,
       "id": "247522468",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "そっぽを向いてすねる注射器犬"
       },
@@ -486,7 +604,8 @@
         "すねる",
         "後ろ姿",
         "注射器"
-      ]
+      ],
+      "text_ja": "ツーン"
     },
     {
       "description": {
@@ -496,9 +615,13 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "247522469",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "軟膏容器から優しく気遣う犬"
@@ -519,7 +642,8 @@
         "看病",
         "軟膏",
         "優しい"
-      ]
+      ],
+      "text_ja": "お大事に"
     },
     {
       "description": {
@@ -528,10 +652,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "247522470",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "開いた本の上で気楽に応じる2匹の犬"
@@ -552,7 +681,8 @@
         "返事",
         "カプセル",
         "のんびり"
-      ]
+      ],
+      "text_ja": "はいはい"
     },
     {
       "description": {
@@ -561,9 +691,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "247522471",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "もふもふの2匹が笑顔で賛成する姿"
@@ -578,13 +712,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "賛成",
         "同意",
         "ふわふわ",
         "笑顔"
-      ]
+      ],
+      "text_ja": "賛成"
     },
     {
       "description": {
@@ -594,7 +732,11 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "247522472",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "計量カップに潜ってだらだらする犬"
       },
@@ -614,7 +756,8 @@
         "ゴロゴロ",
         "休憩",
         "計量カップ"
-      ]
+      ],
+      "text_ja": "だらだら"
     },
     {
       "description": {
@@ -624,7 +767,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "247522473",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハートに囲まれて跳ね回る丸い犬2匹"
       },
@@ -638,13 +786,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "わーい",
         "喜び",
         "ハート",
         "かわいい"
-      ]
+      ],
+      "text_ja": "わーい"
     },
     {
       "description": {
@@ -653,10 +805,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "247522474",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "両手に湿布を掲げて返事する白い犬"
@@ -677,7 +833,8 @@
         "返事",
         "湿布",
         "元気"
-      ]
+      ],
+      "text_ja": "はーい"
     },
     {
       "description": {
@@ -686,10 +843,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "247522475",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ごろりと転がって挨拶する白い犬"
@@ -704,13 +865,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "よろしく",
         "挨拶",
         "ふわふわ",
         "かわいい"
-      ]
+      ],
+      "text_ja": "よろしく!!"
     },
     {
       "description": {
@@ -719,7 +884,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "247522476",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "湿布を剥がされて泣き叫ぶ白い犬"
       },
@@ -739,7 +908,8 @@
         "泣く",
         "湿布",
         "悲しい"
-      ]
+      ],
+      "text_ja": "えーん"
     },
     {
       "description": {
@@ -749,10 +919,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "247522477",
       "intent": [
         "thanks",
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "頭を傾げてペコリとお辞儀する注射器犬"
@@ -767,13 +941,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "犬",
         "ぺこり",
         "お辞儀",
         "注射器",
         "丁寧"
-      ]
+      ],
+      "text_ja": "ぺこり"
     },
     {
       "description": {
@@ -783,7 +961,11 @@
         "surprise",
         "sadness"
       ],
+      "has_text": true,
       "id": "247522478",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "Shockの容器で衝撃を受ける白い犬"
       },
@@ -803,7 +985,8 @@
         "ショック",
         "驚き",
         "薬"
-      ]
+      ],
+      "text_ja": "ガーン"
     },
     {
       "description": {
@@ -812,7 +995,11 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "247522479",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "湯気を立ててぷんすか怒る丸い犬"
       },
@@ -826,13 +1013,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "ぷんすか",
         "怒り",
         "不機嫌",
         "かわいい"
-      ]
+      ],
+      "text_ja": "ぷんすか"
     },
     {
       "description": {
@@ -841,7 +1032,11 @@
       "emotion": [
         "fear"
       ],
+      "has_text": true,
       "id": "247522480",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "身を寄せ合ってぶるぶる震える白い犬2匹"
       },
@@ -855,13 +1050,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "ぶるぶる",
         "震える",
         "怖い",
         "寒い"
-      ]
+      ],
+      "text_ja": "ぶるぶる"
     },
     {
       "description": {
@@ -871,7 +1070,11 @@
         "calm",
         "sadness"
       ],
+      "has_text": true,
       "id": "247522481",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ガーゼの上でしーんと静まり返る白い犬"
       },
@@ -891,7 +1094,8 @@
         "無言",
         "静か",
         "脱力"
-      ]
+      ],
+      "text_ja": "しーん"
     },
     {
       "description": {
@@ -900,7 +1104,11 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "247522482",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "軟膏の蓋に潰されてぐでーっとする犬"
       },
@@ -920,7 +1128,8 @@
         "疲労",
         "軟膏",
         "脱力"
-      ]
+      ],
+      "text_ja": "ぐでー"
     },
     {
       "description": {
@@ -930,7 +1139,12 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "247522483",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "鼻歌を歌いながら揺れる白い犬3匹"
       },
@@ -944,13 +1158,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "犬",
         "鼻歌",
         "ご機嫌",
         "音符",
         "楽しい"
-      ]
+      ],
+      "text_ja": "ふんふーん"
     },
     {
       "description": {
@@ -959,7 +1178,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "247522484",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "涙目でうるうる見つめるカプセル犬"
       },
@@ -979,7 +1202,8 @@
         "涙目",
         "カプセル",
         "お願い"
-      ]
+      ],
+      "text_ja": "うるうる"
     },
     {
       "description": {
@@ -988,7 +1212,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "247522485",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "計量カップからポヨーンと飛び出す犬"
       },
@@ -1002,13 +1230,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "ポヨーン",
         "飛び出す",
         "計量カップ",
         "かわいい"
-      ]
+      ],
+      "text_ja": "ポヨーン"
     },
     {
       "description": {
@@ -1018,7 +1250,11 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "247522486",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "お尻を向けて尻尾をふりふりする丸い犬"
       },
@@ -1032,13 +1268,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "ふりふり",
         "尻尾",
         "嬉しい",
         "かわいい"
-      ]
+      ],
+      "text_ja": "ふりふり"
     },
     {
       "description": {
@@ -1048,7 +1288,11 @@
         "excitement",
         "anger"
       ],
+      "has_text": true,
       "id": "247522487",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "光る注射針を構えてチクリとする犬"
       },
@@ -1062,13 +1306,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "犬",
         "注射",
         "チクリ",
         "医療",
         "ツッコミ"
-      ]
+      ],
+      "text_ja": "チクリ"
     },
     {
       "description": {
@@ -1077,7 +1325,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "247522488",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "肉球吹き出しとともにお手をする白い犬"
       },
@@ -1091,13 +1343,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "犬",
         "お手",
         "肉球",
         "かわいい",
         "芸"
-      ]
+      ],
+      "text_ja": "お手!!"
     },
     {
       "description": {
@@ -1107,7 +1363,12 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "247522489",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "軟膏ベラとハートに囲まれうふふと笑う犬"
       },
@@ -1127,7 +1388,8 @@
         "軟膏",
         "ハート",
         "笑顔"
-      ]
+      ],
+      "text_ja": "うふふ"
     },
     {
       "description": {
@@ -1136,7 +1398,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "247522490",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "Laughの容器で上品に笑う2匹の犬"
       },
@@ -1156,7 +1422,8 @@
         "笑い",
         "目薬",
         "楽しい"
-      ]
+      ],
+      "text_ja": "ホホホ"
     },
     {
       "description": {
@@ -1166,9 +1433,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "247522491",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "太陽の下でアッパレと称える湿布犬と軟膏犬"
@@ -1189,7 +1461,8 @@
         "称賛",
         "太陽",
         "お祝い"
-      ]
+      ],
+      "text_ja": "アッパレ"
     },
     {
       "description": {
@@ -1199,10 +1472,15 @@
         "calm",
         "sadness"
       ],
+      "has_text": true,
       "id": "247522492",
       "intent": [
         "comfort",
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "雨雲の下でドンマイと慰める2匹の犬"
@@ -1223,7 +1501,8 @@
         "励まし",
         "雨",
         "慰め"
-      ]
+      ],
+      "text_ja": "ドンマイ"
     },
     {
       "description": {
@@ -1233,7 +1512,12 @@
         "tired",
         "fear"
       ],
+      "has_text": true,
       "id": "247522493",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "人魂とともにドロドロに溶けかける白い犬"
       },
@@ -1253,7 +1537,8 @@
         "疲労",
         "人魂",
         "限界"
-      ]
+      ],
+      "text_ja": "ドロドロ"
     }
   ],
   "license": "CC0-1.0",

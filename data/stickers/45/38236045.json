@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、お願い・返答・別れ・おやすみなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +20,9 @@
       "id": "937987073",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "おはよ、掃こっか"
@@ -108,6 +121,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ここに集めて"
       },
@@ -137,6 +153,9 @@
         "surprise"
       ],
       "id": "937987077",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "落ち葉いっぱい"
       },
@@ -241,6 +260,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ちりとり",
         "すみっこ",
@@ -256,6 +278,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "937987081",
       "intent": [
         "request"
@@ -279,7 +302,8 @@
         "休憩",
         "ストップ",
         "合図"
-      ]
+      ],
+      "text_ja": "いったん止めよ"
     },
     {
       "description": {
@@ -290,6 +314,9 @@
         "tired"
       ],
       "id": "937987082",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "風で戻ってきた"
       },
@@ -319,6 +346,9 @@
         "calm"
       ],
       "id": "937987083",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "濡れ葉はあとで"
       },
@@ -423,6 +453,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ちりとり",
         "分別",
@@ -452,6 +485,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ちりとり",
         "完了",
@@ -502,6 +538,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "いっしょにやろ"
       },
@@ -535,6 +574,9 @@
       "intent": [
         "request",
         "question"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "手伝ってくれる？"
@@ -570,6 +612,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ここ任せて"
       },
@@ -603,6 +648,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ありがとう！"
       },
@@ -634,6 +682,9 @@
       "id": "937987093",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ひと息つこう"
@@ -733,6 +784,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ごめん遅れる"
       },
@@ -766,6 +820,9 @@
       "intent": [
         "question",
         "comfort"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "そっち大丈夫？"
@@ -801,6 +858,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "了解、待ってる"
       },
@@ -833,6 +894,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "もうちょい待って"
       },
@@ -862,6 +926,9 @@
         "calm"
       ],
       "id": "937987100",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "そろそろ撤収"
       },
@@ -934,6 +1001,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ちりとり",
         "タオル",
@@ -1013,6 +1083,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "片付けできた"
       },
@@ -1045,6 +1118,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "忘れ物ない？"
       },
@@ -1074,6 +1150,9 @@
         "calm"
       ],
       "id": "937987107",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "最後に見回るね"
       },
@@ -1087,6 +1166,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ちりとり",
         "虫眼鏡",
@@ -1140,6 +1222,9 @@
       "intent": [
         "thanks",
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "今日もおつかれ"
@@ -1203,6 +1288,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "また外で会おう"
       },
@@ -1231,9 +1319,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "937987112",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "それじゃ、また！"
@@ -1254,7 +1346,8 @@
         "バイバイ",
         "別れ",
         "ハート"
-      ]
+      ],
+      "text_ja": "それじゃ、また！"
     }
   ],
   "license": "CC0-1.0",

@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、返答・慰め・気遣い・別れ・おやすみなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +19,9 @@
         "joy"
       ],
       "id": "934040521",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "土星「見えた！」"
       },
@@ -35,10 +49,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "934040522",
       "intent": [
         "question",
         "request"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "星雲と星「今夜、星見ない？」"
@@ -58,7 +76,8 @@
         "星",
         "天体観測",
         "誘い"
-      ]
+      ],
+      "text_ja": "今夜、星見ない？"
     },
     {
       "description": {
@@ -67,9 +86,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "934040523",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "木星「何時に集合？」"
@@ -89,7 +113,8 @@
         "時計",
         "集合",
         "質問"
-      ]
+      ],
+      "text_ja": "何時に集合？"
     },
     {
       "description": {
@@ -98,6 +123,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "934040524",
       "intent": [
         "answer"
@@ -119,7 +145,8 @@
         "地球",
         "到着",
         "地図"
-      ]
+      ],
+      "text_ja": "現地に着いたよ"
     },
     {
       "description": {
@@ -162,6 +189,9 @@
       "intent": [
         "ok"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "月「準備OK！」"
       },
@@ -191,6 +221,9 @@
         "joy"
       ],
       "id": "934040527",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "惑星「晴れますように」"
       },
@@ -219,6 +252,9 @@
         "sadness"
       ],
       "id": "934040528",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "雲「雲が・・・」"
       },
@@ -245,9 +281,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "934040529",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "太陽と地球「せーの！」"
@@ -266,7 +306,8 @@
         "太陽",
         "地球",
         "宇宙"
-      ]
+      ],
+      "text_ja": "せーの！"
     },
     {
       "description": {
@@ -275,6 +316,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "934040530",
       "name": {
         "ja": "地球「ライトつけたよ」"
@@ -293,7 +335,8 @@
         "地球",
         "ライト",
         "天体観測"
-      ]
+      ],
+      "text_ja": "ライトつけたよ"
     },
     {
       "description": {
@@ -335,6 +378,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "地球と三日月「同じ空見てるよ」"
       },
@@ -364,6 +410,9 @@
         "surprise"
       ],
       "id": "934040533",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "流れ星「流れ星だ！」"
       },
@@ -392,7 +441,11 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "934040534",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "満月「月がきれい」"
       },
@@ -406,11 +459,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "満月",
         "月",
         "夜空"
-      ]
+      ],
+      "text_ja": "月がきれい"
     },
     {
       "description": {
@@ -422,6 +479,9 @@
       "id": "934040535",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "木星「あれ木星？」"
@@ -450,6 +510,10 @@
         "joy"
       ],
       "id": "934040536",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "人工衛星「衛星みっけ！」"
       },
@@ -476,6 +540,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "934040537",
       "intent": [
         "question"
@@ -497,7 +562,8 @@
         "地球",
         "コンパス",
         "質問"
-      ]
+      ],
+      "text_ja": "どのへん？"
     },
     {
       "description": {
@@ -510,6 +576,9 @@
       "id": "934040538",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "三日月「もうすぐ見えるよ」"
@@ -537,9 +606,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "934040539",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "木星「写真撮れた！」"
@@ -554,11 +627,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "木星",
         "カメラ",
         "写真"
-      ]
+      ],
+      "text_ja": "写真撮れた！"
     },
     {
       "description": {
@@ -570,6 +647,9 @@
       "id": "934040540",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "星「あとで写真送るね」"
@@ -584,6 +664,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "写真",
         "星",
@@ -599,6 +682,9 @@
         "calm"
       ],
       "id": "934040541",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "惑星「寒いね」"
       },
@@ -612,6 +698,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "惑星",
         "寒い",
@@ -629,6 +718,9 @@
       "id": "934040542",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "太陽「あったかくしてね」"
@@ -686,10 +778,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "934040544",
       "intent": [
         "farewell",
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "三日月「気をつけてね」"
@@ -708,7 +804,8 @@
         "三日月",
         "気をつけて",
         "見送り"
-      ]
+      ],
+      "text_ja": "気をつけてね"
     },
     {
       "description": {
@@ -717,9 +814,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "934040545",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "太陽「おはよう」"
@@ -739,7 +840,8 @@
         "朝日",
         "おはよう",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おはよう"
     },
     {
       "description": {
@@ -751,6 +853,9 @@
       "id": "934040546",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "三日月「こんばんは」"
@@ -781,6 +886,9 @@
       "id": "934040547",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "満月「おやすみ」"
@@ -813,6 +921,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "夕日「おつかれさま」"
       },
@@ -839,9 +950,14 @@
       "emotion": [
         "gratitude"
       ],
+      "has_text": true,
       "id": "934040549",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "満月「ありがとう」"
@@ -856,11 +972,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "満月",
         "ありがとう",
         "ハート"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -873,6 +993,11 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "人工衛星「了解です」"
@@ -904,6 +1029,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "星「いいね！」"
       },
@@ -930,9 +1058,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "934040552",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "雲「ごめんね」"
@@ -951,7 +1083,8 @@
         "雲",
         "ごめんね",
         "謝罪"
-      ]
+      ],
+      "text_ja": "ごめんね"
     },
     {
       "description": {
@@ -963,6 +1096,9 @@
       "id": "934040553",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "土星「おめでとう！」"
@@ -990,9 +1126,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "934040554",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "地球と星「よろしくね」"
@@ -1011,7 +1152,8 @@
         "地球",
         "星",
         "よろしくね"
-      ]
+      ],
+      "text_ja": "よろしくね"
     },
     {
       "description": {
@@ -1020,9 +1162,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "934040555",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "木星「ちょっと待って」"
@@ -1041,7 +1188,8 @@
         "木星",
         "砂時計",
         "待って"
-      ]
+      ],
+      "text_ja": "ちょっと待って"
     },
     {
       "description": {
@@ -1050,9 +1198,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "934040556",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "流れ星と三日月「またね」"
@@ -1071,7 +1223,8 @@
         "流れ星",
         "三日月",
         "またね"
-      ]
+      ],
+      "text_ja": "またね"
     },
     {
       "description": {
@@ -1080,7 +1233,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "934040557",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "星「わくわく」"
       },
@@ -1098,7 +1255,8 @@
         "星",
         "銀河",
         "わくわく"
-      ]
+      ],
+      "text_ja": "わくわく"
     },
     {
       "description": {
@@ -1107,6 +1265,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "934040558",
       "name": {
         "ja": "探査機と地球「宇宙に夢中！」"
@@ -1125,7 +1284,8 @@
         "宇宙",
         "探査機",
         "地球"
-      ]
+      ],
+      "text_ja": "宇宙に夢中！"
     },
     {
       "description": {
@@ -1137,6 +1297,9 @@
       "id": "934040559",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "星「ほし〜い！」"
@@ -1166,6 +1329,9 @@
         "joy"
       ],
       "id": "934040560",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "満月と星「いい夜だったね」"
       },

@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、慰め・気遣い・応援・同意などのやり取りに使えるくだけたネット・若者風表現のスタンプセット（全40種）。"
+    },
+    "tone": "slang"
+  },
   "items": [
     {
       "description": {
@@ -12,6 +23,10 @@
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "クリームソーダの上でハイ。と手を挙げる女の子"
@@ -43,7 +58,13 @@
         "excitement",
         "love"
       ],
+      "has_text": true,
       "id": "31260313",
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "黒猫を頭に乗せ最高のプラカードを掲げる女の子"
       },
@@ -63,7 +84,8 @@
         "最高",
         "ハート",
         "称賛"
-      ]
+      ],
+      "text_ja": "最高"
     },
     {
       "description": {
@@ -74,6 +96,10 @@
         "excitement"
       ],
       "id": "31260314",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "桜の花びらの中でぱあーっと両手を広げる女の子"
       },
@@ -87,6 +113,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "桜",
@@ -104,6 +133,10 @@
         "love"
       ],
       "id": "31260315",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "花のブランコに乗ってステキねーと笑う女の子"
       },
@@ -133,9 +166,15 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "31260316",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
       ],
       "name": {
         "ja": "クマと一緒に感謝のハート風船を持つ女の子"
@@ -150,13 +189,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "クマ",
         "感謝",
         "ハート",
         "ありがとう"
-      ]
+      ],
+      "text_ja": "感謝"
     },
     {
       "description": {
@@ -169,6 +212,10 @@
       "id": "31260317",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "クマと鼓笛隊でファイト！ファイト！と応援する女の子"
@@ -199,9 +246,14 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "31260318",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "花輪の中でいつもありがとうと微笑む女の子"
@@ -222,7 +274,8 @@
         "いつもありがとう",
         "感謝",
         "花"
-      ]
+      ],
+      "text_ja": "いつもありがとう"
     },
     {
       "description": {
@@ -235,6 +288,10 @@
       "id": "31260319",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "チューリップの被り物でどういたしましての女の子"
@@ -249,6 +306,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "チューリップ",
@@ -269,6 +329,10 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "盆栽の横で双葉を持っておまかせあーれの女の子"
@@ -300,6 +364,10 @@
         "love"
       ],
       "id": "31260321",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "泡立て器でクリームを作りかわいいねと褒める女の子"
       },
@@ -313,6 +381,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "パティシエ",
@@ -334,6 +405,10 @@
         "encourage",
         "comfort"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "葉っぱの上の妖精姿で元気になーれと願う女の子"
       },
@@ -347,6 +422,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "女の子",
         "妖精",
@@ -365,6 +443,10 @@
       "id": "31260323",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "四つ葉のクローバーの上ではい、深呼吸ー。の女の子"
@@ -397,6 +479,10 @@
       "id": "31260324",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "木の幹から顔を出して今、大丈夫？と尋ねる女の子"
@@ -432,6 +518,11 @@
         "comfort",
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "うさぎ着ぐるみ姿で気をつけてねと手を振る女の子"
       },
@@ -445,6 +536,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "うさぎ",
@@ -462,6 +556,10 @@
         "excitement"
       ],
       "id": "31260326",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "大きなさくらんぼに乗り楽しみと笑う女の子"
       },
@@ -496,6 +594,9 @@
         "agree",
         "comfort"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "膝を抱えてうんうんわかるーと共感する女の子"
       },
@@ -529,6 +630,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "黄色い洗面器を持ってお風呂入ってくるねの女の子"
       },
@@ -559,6 +664,11 @@
         "confusion"
       ],
       "id": "31260329",
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "たんぽぽの綿毛を持ってまだかなあと待つ女の子とクマ"
       },
@@ -592,6 +702,11 @@
       "intent": [
         "celebrate",
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
       ],
       "name": {
         "ja": "黒猫を撫でながらよかったねと喜ぶ女の子"
@@ -627,6 +742,9 @@
         "comfort",
         "encourage"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ガーランドの前でがんばったねうん、と労う女の子"
       },
@@ -640,6 +758,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "女の子",
         "がんばったね",
@@ -658,6 +779,9 @@
       "id": "31260332",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "カウンターでカクテルを前にそだねーと呟く女の子"
@@ -689,6 +813,10 @@
         "love"
       ],
       "id": "31260333",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "桜の前でハンカチを握りうれし泣きする女の子"
       },
@@ -702,6 +830,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "桜",
@@ -722,6 +853,10 @@
       "intent": [
         "encourage",
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "花かごを抱えて何とかなるよとスキップする女の子"
@@ -752,9 +887,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "31260335",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "メモ帳の黒猫とゆーっくり休んでねのメッセージ"
@@ -775,7 +915,8 @@
         "ゆっくり休んでね",
         "気遣い",
         "休息"
-      ]
+      ],
+      "text_ja": "ゆーっくり休んでね"
     },
     {
       "description": {
@@ -789,6 +930,10 @@
       "intent": [
         "comfort",
         "encourage"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "花にじょうろで水をあげ元気だしてと励ます女の子"
@@ -820,6 +965,9 @@
         "excitement"
       ],
       "id": "31260337",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "白い羽を生やして楽しみだねと飛び跳ねる女の子"
       },
@@ -854,6 +1002,9 @@
         "thanks",
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "水玉キノコの上でこちらこそと頬を染めるクマ"
       },
@@ -867,6 +1018,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "クマ",
         "キノコ",
@@ -887,6 +1042,9 @@
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "指でバツ印を作りダメダメと止める女の子"
@@ -921,6 +1079,11 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "すずらんのそばでだよねーと飛び跳ねる黒猫"
       },
@@ -952,6 +1115,10 @@
         "excitement"
       ],
       "id": "31260341",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "いちご畑の後ろですごーいと大喜びする女の子"
       },
@@ -986,6 +1153,10 @@
         "comfort",
         "encourage"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "花束を抱えて大丈夫！大丈夫！！と励ます女の子"
       },
@@ -999,6 +1170,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "女の子",
         "花束",
@@ -1016,6 +1190,11 @@
         "excitement"
       ],
       "id": "31260343",
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "満開の桜の木の下でクマと踊りながら歩く女の子"
       },
@@ -1029,6 +1208,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "クマ",
@@ -1046,6 +1228,9 @@
         "confusion"
       ],
       "id": "31260344",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "大きな緑の鉛筆を持ってあれまと驚く女の子"
       },
@@ -1059,6 +1244,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "女の子",
         "鉛筆",
@@ -1075,6 +1263,10 @@
         "joy"
       ],
       "id": "31260345",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "菜の花畑の上をパタパタ飛ぶミツバチ姿の女の子"
       },
@@ -1105,6 +1297,9 @@
         "calm"
       ],
       "id": "31260346",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "切り株に座ってうーんと考える女の子"
       },
@@ -1136,6 +1331,10 @@
       "id": "31260347",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "つる草と小鳥に囲まれごめんねと手を合わせる女の子"
@@ -1170,6 +1369,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "お日様の下で双葉を頭につけおはよっの女の子"
       },
@@ -1203,6 +1406,11 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "桜の下の和傘ベンチで三色団子を持ちそうなの？の女の子"
       },
@@ -1233,6 +1441,10 @@
         "tired"
       ],
       "id": "31260350",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "杉の木の前で花粉花粉とかゆがるマスク姿の女の子"
       },
@@ -1265,6 +1477,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "山積みマカロンの横でバイバイと手を振る女の子"
       },
@@ -1278,6 +1494,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "女の子",
         "マカロン",

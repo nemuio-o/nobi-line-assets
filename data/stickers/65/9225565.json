@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、断り・応援・否定・NGなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -12,6 +23,10 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "まかせてー"
@@ -43,6 +58,9 @@
         "calm"
       ],
       "id": "237267719",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "暇っす"
       },
@@ -73,6 +91,9 @@
         "sadness"
       ],
       "id": "237267720",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "あかーん"
       },
@@ -86,6 +107,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "三毛猫",
         "あかん",
@@ -103,6 +127,9 @@
         "tired"
       ],
       "id": "237267721",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "残念です"
       },
@@ -132,6 +159,9 @@
         "anger"
       ],
       "id": "237267722",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ばかー!!"
       },
@@ -164,6 +194,9 @@
       "id": "237267723",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "しりません"
@@ -198,6 +231,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "やめてー"
       },
@@ -228,6 +264,9 @@
         "excitement"
       ],
       "id": "237267725",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "まけるもんかぁ"
       },
@@ -262,6 +301,9 @@
         "refuse",
         "no"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "無理ーっ"
       },
@@ -290,9 +332,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "237267727",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ごめんなさい"
@@ -313,7 +359,8 @@
         "土下座",
         "ふかぶか",
         "謝罪"
-      ]
+      ],
+      "text_ja": "ふかぶか"
     },
     {
       "description": {
@@ -325,6 +372,9 @@
       "id": "237267728",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "頑張れ"
@@ -359,6 +409,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "れべるあっぷ！"
       },
@@ -388,6 +442,9 @@
         "anger"
       ],
       "id": "237267730",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "むかつくぅ"
       },
@@ -420,6 +477,9 @@
       "id": "237267731",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "今行く"
@@ -454,6 +514,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "まだか…"
       },
@@ -486,6 +549,9 @@
       "id": "237267733",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "おねがーい"
@@ -521,6 +587,9 @@
         "refuse",
         "no"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "いやっ!!"
       },
@@ -550,6 +619,9 @@
         "tired"
       ],
       "id": "237267735",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "たいくつー"
       },
@@ -580,6 +652,9 @@
         "fear"
       ],
       "id": "237267736",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "なんだこいつ"
       },
@@ -609,6 +684,9 @@
         "surprise"
       ],
       "id": "237267737",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "!!"
       },
@@ -642,6 +720,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "なに？"
       },
@@ -671,6 +752,9 @@
         "sadness"
       ],
       "id": "237267739",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "だーー"
       },
@@ -700,6 +784,11 @@
         "calm"
       ],
       "id": "237267740",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "多忙中"
       },
@@ -733,6 +822,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "寝るー"
       },
@@ -763,6 +855,9 @@
         "calm"
       ],
       "id": "237267742",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "寝たー"
       },
@@ -793,6 +888,9 @@
         "tired"
       ],
       "id": "237267743",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "いじいじ"
       },
@@ -824,6 +922,9 @@
       "id": "237267744",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "飯行こう"
@@ -858,6 +959,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "いやーん"
       },
@@ -888,6 +992,9 @@
         "surprise"
       ],
       "id": "237267746",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ひーー"
       },
@@ -918,6 +1025,9 @@
         "joy"
       ],
       "id": "237267747",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おっしゃあ"
       },
@@ -947,6 +1057,9 @@
         "calm"
       ],
       "id": "237267748",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "あながあったらかならずはいる！"
       },
@@ -980,6 +1093,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おらおら"
       },
@@ -1010,6 +1126,9 @@
         "sadness"
       ],
       "id": "237267750",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "あうっ！"
       },
@@ -1043,6 +1162,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "しっかりしろ"
       },
@@ -1072,7 +1194,11 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "237267752",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "仕事中"
       },
@@ -1092,7 +1218,8 @@
         "釣り",
         "サボり",
         "つれない"
-      ]
+      ],
+      "text_ja": "つれない…"
     },
     {
       "description": {
@@ -1105,6 +1232,10 @@
       "id": "237267753",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ほっといて"
@@ -1135,6 +1266,9 @@
         "sadness"
       ],
       "id": "237267754",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "うわあん"
       },
@@ -1164,7 +1298,11 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "237267755",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ふっ"
       },
@@ -1184,7 +1322,8 @@
         "ニヤリ",
         "横顔",
         "影"
-      ]
+      ],
+      "text_ja": "ニヤ"
     },
     {
       "description": {
@@ -1195,6 +1334,10 @@
         "sadness"
       ],
       "id": "237267756",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ひゅうううう"
       },
@@ -1225,6 +1368,9 @@
         "tired"
       ],
       "id": "237267757",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぼーぜん"
       },

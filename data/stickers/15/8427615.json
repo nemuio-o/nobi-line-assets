@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、同意・了解・OK・慰め・気遣いなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -12,6 +23,11 @@
       "intent": [
         "thanks",
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
       ],
       "name": {
         "ja": "おつかれさま"
@@ -42,9 +58,15 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "211254071",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "ありがとう。"
@@ -65,7 +87,8 @@
         "ありがとう",
         "お礼",
         "花"
-      ]
+      ],
+      "text_ja": "ありがとう。"
     },
     {
       "description": {
@@ -74,10 +97,16 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "211254072",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
       ],
       "name": {
         "ja": "いいよ"
@@ -92,13 +121,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫耳",
         "女の子",
         "いいよ",
         "音符",
         "手振り"
-      ]
+      ],
+      "text_ja": "いいよ♪"
     },
     {
       "description": {
@@ -112,6 +145,11 @@
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "よろしくね"
@@ -142,9 +180,14 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "211254074",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "おはよう。"
@@ -165,7 +208,8 @@
         "おはよう",
         "枕",
         "寝起き"
-      ]
+      ],
+      "text_ja": "おはよう。"
     },
     {
       "description": {
@@ -178,6 +222,11 @@
       "id": "211254075",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "おやすみ。"
@@ -212,6 +261,11 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "時間だよ"
       },
@@ -241,6 +295,10 @@
         "tired"
       ],
       "id": "211254077",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "ねむい…"
       },
@@ -269,10 +327,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "211254078",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "ぐっ！"
@@ -287,13 +350,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "猫耳",
         "女の子",
         "グッド",
         "ぐっ",
         "キラキラ"
-      ]
+      ],
+      "text_ja": "ぐっ！"
     },
     {
       "description": {
@@ -303,10 +370,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "211254079",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "了解です。"
@@ -327,7 +399,8 @@
         "了解です",
         "敬礼",
         "ウインク"
-      ]
+      ],
+      "text_ja": "了解です。"
     },
     {
       "description": {
@@ -340,6 +413,10 @@
       "intent": [
         "answer",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "はーい！"
@@ -373,6 +450,10 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "ごめんね！"
       },
@@ -402,6 +483,10 @@
         "surprise"
       ],
       "id": "211254082",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "えーっ！"
       },
@@ -431,7 +516,13 @@
         "surprise",
         "joy"
       ],
+      "has_text": false,
       "id": "211254083",
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "ほわわ驚き"
       },
@@ -445,6 +536,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫耳",
         "女の子",
@@ -461,7 +555,13 @@
         "joy",
         "love"
       ],
+      "has_text": false,
       "id": "211254084",
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "お花の髪飾り"
       },
@@ -475,6 +575,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "猫耳",
         "女の子",
@@ -493,6 +597,10 @@
       "id": "211254085",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "なるほど。"
@@ -523,7 +631,13 @@
         "love",
         "joy"
       ],
+      "has_text": false,
       "id": "211254086",
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "うっとりハート"
       },
@@ -537,6 +651,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫耳",
         "女の子",
@@ -552,7 +669,13 @@
       "emotion": [
         "love"
       ],
+      "has_text": true,
       "id": "211254087",
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "好きっ！"
       },
@@ -572,7 +695,8 @@
         "好き",
         "ハート",
         "告白"
-      ]
+      ],
+      "text_ja": "好きっ！"
     },
     {
       "description": {
@@ -582,7 +706,13 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "211254088",
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "Chu"
       },
@@ -596,13 +726,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫耳",
         "女の子",
         "キス",
         "ハート",
         "Chu"
-      ]
+      ],
+      "text_ja": "Chu♥"
     },
     {
       "description": {
@@ -613,6 +747,11 @@
         "joy"
       ],
       "id": "211254089",
+      "motif": [
+        "animal",
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "てれてれ"
       },
@@ -642,10 +781,16 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "211254090",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
       ],
       "name": {
         "ja": "マル札"
@@ -666,7 +811,8 @@
         "マル",
         "ハート",
         "正解"
-      ]
+      ],
+      "text_ja": "○"
     },
     {
       "description": {
@@ -676,10 +822,15 @@
         "sadness",
         "disgust"
       ],
+      "has_text": true,
       "id": "211254091",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "バツ札"
@@ -700,7 +851,8 @@
         "バツ",
         "汗",
         "拒否"
-      ]
+      ],
+      "text_ja": "×"
     },
     {
       "description": {
@@ -710,6 +862,10 @@
         "surprise"
       ],
       "id": "211254092",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "！"
       },
@@ -742,6 +898,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "？？？"
       },
@@ -771,6 +931,10 @@
         "calm"
       ],
       "id": "211254094",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "じーっ…"
       },
@@ -784,6 +948,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫耳",
         "女の子",
@@ -804,6 +971,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "すごーい！"
       },
@@ -817,6 +988,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "猫耳",
         "女の子",
@@ -833,9 +1007,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "211254096",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "天才っ！"
@@ -850,13 +1029,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "猫耳",
         "女の子",
         "天才",
         "横断幕",
         "称賛"
-      ]
+      ],
+      "text_ja": "天才"
     },
     {
       "description": {
@@ -866,6 +1049,10 @@
         "sadness"
       ],
       "id": "211254097",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "しょんぼり…"
       },
@@ -896,6 +1083,10 @@
         "surprise"
       ],
       "id": "211254098",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "はわわ"
       },
@@ -925,7 +1116,12 @@
         "sadness",
         "confusion"
       ],
+      "has_text": false,
       "id": "211254099",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "もやもやクマ抱っこ"
       },
@@ -955,6 +1151,10 @@
         "sadness"
       ],
       "id": "211254100",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "ぐすぐす"
       },
@@ -988,6 +1188,10 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "分かる！"
       },
@@ -1016,7 +1220,12 @@
       "emotion": [
         "calm"
       ],
+      "has_text": false,
       "id": "211254102",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "壁からちら見"
       },
@@ -1046,9 +1255,15 @@
         "joy",
         "love"
       ],
+      "has_text": false,
       "id": "211254103",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "object"
       ],
       "name": {
         "ja": "壁から笑顔で手振り"
@@ -1079,7 +1294,12 @@
         "sadness",
         "tired"
       ],
+      "has_text": false,
       "id": "211254104",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "うずくまる後ろ姿"
       },
@@ -1109,6 +1329,10 @@
         "anger"
       ],
       "id": "211254105",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "ぷんぷん"
       },
@@ -1138,7 +1362,12 @@
         "calm",
         "sadness"
       ],
+      "has_text": true,
       "id": "211254106",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "…。"
       },
@@ -1152,13 +1381,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫耳",
         "女の子",
         "ぬいぐるみ",
         "無言",
         "てんてん"
-      ]
+      ],
+      "text_ja": "…。"
     },
     {
       "description": {
@@ -1172,6 +1405,10 @@
       "intent": [
         "request",
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "休憩しよ"
@@ -1206,6 +1443,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "ゆっくり休んでね"
       },
@@ -1237,6 +1478,11 @@
       "id": "211254109",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "またね。"

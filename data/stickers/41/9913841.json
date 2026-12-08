@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、同意・返答・了解・OKなどのやり取りに使えるくだけたネット・若者風表現のスタンプセット（全40種）。"
+    },
+    "tone": "slang"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +19,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "259563886",
       "intent": [
         "ok",
@@ -26,12 +38,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ツチノコ",
         "OK",
         "了解",
         "承諾"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -41,6 +57,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "259563887",
       "intent": [
         "ok",
@@ -65,7 +82,8 @@
         "YES",
         "賛成",
         "了解"
-      ]
+      ],
+      "text_ja": "YES"
     },
     {
       "description": {
@@ -75,6 +93,7 @@
         "anger",
         "disgust"
       ],
+      "has_text": true,
       "id": "259563888",
       "intent": [
         "no",
@@ -98,7 +117,8 @@
         "NO",
         "拒否",
         "ダメ"
-      ]
+      ],
+      "text_ja": "NO!"
     },
     {
       "description": {
@@ -108,6 +128,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "259563889",
       "intent": [
         "ok",
@@ -131,7 +152,8 @@
         "了解です",
         "OK",
         "承諾"
-      ]
+      ],
+      "text_ja": "了解です。"
     },
     {
       "description": {
@@ -141,6 +163,7 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "259563890",
       "intent": [
         "thanks"
@@ -163,7 +186,8 @@
         "Thanks",
         "ありがとう",
         "感謝"
-      ]
+      ],
+      "text_ja": "Thanks!"
     },
     {
       "description": {
@@ -295,7 +319,11 @@
         "sadness",
         "confusion"
       ],
+      "has_text": true,
       "id": "259563895",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "星空の下のツチノコ「迷子」"
       },
@@ -314,7 +342,8 @@
         "迷子",
         "道に迷う",
         "不安"
-      ]
+      ],
+      "text_ja": "迷子"
     },
     {
       "description": {
@@ -324,6 +353,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "259563896",
       "intent": [
         "farewell"
@@ -346,7 +376,8 @@
         "またね",
         "バイバイ",
         "別れ"
-      ]
+      ],
+      "text_ja": "またね"
     },
     {
       "description": {
@@ -355,6 +386,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "259563897",
       "intent": [
         "answer"
@@ -378,7 +410,8 @@
         "テレビ",
         "CMのあと",
         "連絡"
-      ]
+      ],
+      "text_ja": "CMのあと！"
     },
     {
       "description": {
@@ -457,6 +490,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "鳥に運ばれるツチノコ「取り込み中。」"
       },
@@ -486,6 +523,9 @@
         "surprise"
       ],
       "id": "259563901",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハッとして驚くツチノコ"
       },
@@ -514,6 +554,7 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "259563902",
       "name": {
         "ja": "涙を流して感動するツチノコ「尊い…」"
@@ -534,7 +575,8 @@
         "感動",
         "涙",
         "推し"
-      ]
+      ],
+      "text_ja": "尊い…"
     },
     {
       "description": {
@@ -608,6 +650,7 @@
         "calm",
         "surprise"
       ],
+      "has_text": true,
       "id": "259563905",
       "name": {
         "ja": "「F」の札をくわえるツチノコ"
@@ -627,7 +670,8 @@
         "F",
         "札",
         "ゲーム"
-      ]
+      ],
+      "text_ja": "F"
     },
     {
       "description": {
@@ -654,6 +698,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ツチノコ",
         "ほんと？",
@@ -698,6 +745,7 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "259563908",
       "name": {
         "ja": "ため息をつくツチノコ「はぁ…」"
@@ -717,7 +765,8 @@
         "はぁ",
         "ため息",
         "疲労"
-      ]
+      ],
+      "text_ja": "はぁ…"
     },
     {
       "description": {
@@ -730,6 +779,9 @@
       "id": "259563909",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "プレゼントを背負うツチノコ"
@@ -744,6 +796,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ツチノコ",
         "プレゼント",
@@ -816,6 +871,9 @@
         "joy"
       ],
       "id": "259563912",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "照れるツチノコ「てれてれ…」"
       },
@@ -829,6 +887,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ツチノコ",
         "てれてれ",
@@ -907,6 +968,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "259563915",
       "name": {
         "ja": "翼の生えたツチノコ「神」"
@@ -927,7 +989,8 @@
         "称賛",
         "すごい",
         "天使"
-      ]
+      ],
+      "text_ja": "神"
     },
     {
       "description": {
@@ -996,6 +1059,9 @@
         "joy"
       ],
       "id": "259563918",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ピンクのハートを抱えるツチノコ"
       },
@@ -1009,6 +1075,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ツチノコ",
         "ハート",
@@ -1055,6 +1124,7 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "259563920",
       "name": {
         "ja": "アップで見つめるツチノコ「純粋な瞳」"
@@ -1069,12 +1139,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ツチノコ",
         "純粋な瞳",
         "見つめる",
         "おねだり"
-      ]
+      ],
+      "text_ja": "純粋な瞳"
     },
     {
       "description": {
@@ -1087,6 +1161,9 @@
       "id": "259563921",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "緑の龍「ヒトちがいです」"
@@ -1101,6 +1178,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "龍",
         "人違い",
@@ -1146,6 +1226,7 @@
         "excitement",
         "surprise"
       ],
+      "has_text": true,
       "id": "259563923",
       "name": {
         "ja": "ツチノコ「つちのこだぁああ!!」"
@@ -1165,7 +1246,8 @@
         "発見",
         "興奮",
         "びっくり"
-      ]
+      ],
+      "text_ja": "つちのこだぁああ!!"
     },
     {
       "description": {
@@ -1189,6 +1271,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "けだま",
         "ツチノコ",
@@ -1218,6 +1303,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ツチノコ",
         "けだま",

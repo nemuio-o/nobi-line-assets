@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "family"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、あいさつ・お祝い・お礼などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +18,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "243866646",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "桜添えクリームあんみつ「よろしくりーむあんみつ」"
@@ -25,12 +39,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "和菓子",
         "クリームあんみつ",
         "よろしく",
         "桜"
-      ]
+      ],
+      "text_ja": "よろしくりーむあんみつ"
     },
     {
       "description": {
@@ -54,6 +72,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "和菓子",
         "どら焼き",
@@ -69,9 +90,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "243866648",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "和菓子盛り合わせ「菓子こまりました」"
@@ -86,12 +111,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "handdrawn"
+      ],
       "tags": [
         "和菓子",
         "かしこまりました",
         "了承",
         "団子"
-      ]
+      ],
+      "text_ja": "菓子こまりました"
     },
     {
       "description": {
@@ -101,9 +131,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "243866649",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "芋羊羹「りょうかいもようかん」"
@@ -123,7 +158,8 @@
         "芋羊羹",
         "了解",
         "秋"
-      ]
+      ],
+      "text_ja": "りょうかいもようかん"
     },
     {
       "description": {
@@ -133,9 +169,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "243866650",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "もみじ饅頭「どういたしまんじゅう」"
@@ -155,7 +195,8 @@
         "もみじ饅頭",
         "どういたしまして",
         "紅葉"
-      ]
+      ],
+      "text_ja": "どういたしまんじゅう"
     },
     {
       "description": {
@@ -165,6 +206,7 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "243866651",
       "intent": [
         "thanks"
@@ -187,7 +229,8 @@
         "あんドーナツ",
         "ありがとう",
         "感謝"
-      ]
+      ],
+      "text_ja": "あんがドーナツ！"
     },
     {
       "description": {
@@ -197,9 +240,14 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "243866652",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "うさぎ饅頭「ありがとうさぎ」"
@@ -219,7 +267,8 @@
         "うさぎ饅頭",
         "ありがとう",
         "椿"
-      ]
+      ],
+      "text_ja": "ありがとうさぎ"
     },
     {
       "description": {
@@ -229,6 +278,7 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "243866653",
       "intent": [
         "thanks"
@@ -251,7 +301,8 @@
         "飴",
         "感謝",
         "感激"
-      ]
+      ],
+      "text_ja": "感謝 感激 あめ あられ"
     },
     {
       "description": {
@@ -261,9 +312,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "243866654",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "黒い羊羹「おはようかん」"
@@ -283,7 +339,8 @@
         "羊羹",
         "おはよう",
         "朝顔"
-      ]
+      ],
+      "text_ja": "おはようかん"
     },
     {
       "description": {
@@ -293,9 +350,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "243866655",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "青空背景の綿菓子「こんにちはわたあめ」"
@@ -315,7 +377,8 @@
         "綿菓子",
         "こんにちは",
         "青空"
-      ]
+      ],
+      "text_ja": "こんにちはわたあめ"
     },
     {
       "description": {
@@ -325,9 +388,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "243866656",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "夜空と金平糖「こんぺいとうばんは」"
@@ -347,7 +414,8 @@
         "金平糖",
         "こんばんは",
         "満月"
-      ]
+      ],
+      "text_ja": "こんぺいとうばんは"
     },
     {
       "description": {
@@ -357,9 +425,14 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "243866657",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "みたらし団子「おやすみたらしだんご」"
@@ -379,7 +452,8 @@
         "みたらし団子",
         "おやすみ",
         "夜"
-      ]
+      ],
+      "text_ja": "おやすみたらしだんご"
     },
     {
       "description": {
@@ -389,9 +463,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "243866658",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "練乳いちごかき氷「おつかれんにゅういちご」"
@@ -406,12 +485,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "かき氷",
         "いちご",
         "お疲れ様",
         "夏"
-      ]
+      ],
+      "text_ja": "おつかれんにゅういちご"
     },
     {
       "description": {
@@ -421,9 +504,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "243866659",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "抹茶パフェ「ごくろうサンデー」"
@@ -443,7 +531,8 @@
         "パフェ",
         "ご苦労様",
         "労い"
-      ]
+      ],
+      "text_ja": "ごくろうサンデー"
     },
     {
       "description": {
@@ -453,9 +542,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "243866660",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "抹茶碗と茶筅「ただいまっ茶」"
@@ -475,7 +568,8 @@
         "茶道",
         "ただいま",
         "帰宅"
-      ]
+      ],
+      "text_ja": "ただいまっ茶"
     },
     {
       "description": {
@@ -485,9 +579,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "243866661",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "food",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "りんご飴「おかえりんごあめ」"
@@ -507,7 +607,8 @@
         "お祭り",
         "おかえり",
         "花火"
-      ]
+      ],
+      "text_ja": "おかえりんごあめ"
     },
     {
       "description": {
@@ -517,9 +618,13 @@
         "anger",
         "surprise"
       ],
+      "has_text": true,
       "id": "243866662",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "海苔煎餅「ゆるせん！！べい」"
@@ -534,12 +639,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "和菓子",
         "煎餅",
         "許せん",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "ゆるせん！！べい"
     },
     {
       "description": {
@@ -549,7 +658,11 @@
         "sadness",
         "surprise"
       ],
+      "has_text": true,
       "id": "243866663",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "桜の落雁「らくガーン」"
       },
@@ -568,7 +681,8 @@
         "落雁",
         "ガーン",
         "ショック"
-      ]
+      ],
+      "text_ja": "らくガーン"
     },
     {
       "description": {
@@ -578,9 +692,13 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "243866664",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "うぐいす餅「うぐいすみません」"
@@ -600,7 +718,8 @@
         "うぐいす",
         "すみません",
         "謝罪"
-      ]
+      ],
+      "text_ja": "うぐいすみません"
     },
     {
       "description": {
@@ -610,7 +729,11 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "243866665",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "黒ごま団子「ゴマった…」"
       },
@@ -629,7 +752,8 @@
         "ごま団子",
         "困った",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "ゴマった…"
     },
     {
       "description": {
@@ -639,9 +763,13 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "243866666",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "桜餅「きっと、さくらさくよ」"
@@ -661,7 +789,8 @@
         "桜餅",
         "桜",
         "応援"
-      ]
+      ],
+      "text_ja": "きっと、さくらさくよ"
     },
     {
       "description": {
@@ -671,7 +800,11 @@
         "surprise",
         "joy"
       ],
+      "has_text": true,
       "id": "243866667",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "栗饅頭「びっくりまんじゅう」"
       },
@@ -690,7 +823,8 @@
         "栗饅頭",
         "びっくり",
         "秋"
-      ]
+      ],
+      "text_ja": "びっくりまんじゅう"
     },
     {
       "description": {
@@ -700,7 +834,11 @@
         "surprise",
         "fear"
       ],
+      "has_text": true,
       "id": "243866668",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "菊と練り切り「ギクっ」"
       },
@@ -719,7 +857,8 @@
         "練り切り",
         "菊",
         "ギクッ"
-      ]
+      ],
+      "text_ja": "ギクっ"
     },
     {
       "description": {
@@ -729,9 +868,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "243866669",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "白玉ぜんざい「ばんぜんざーい」"
@@ -751,7 +894,8 @@
         "ぜんざい",
         "万歳",
         "喜び"
-      ]
+      ],
+      "text_ja": "ばんぜんざーい"
     },
     {
       "description": {
@@ -761,7 +905,11 @@
         "joy",
         "surprise"
       ],
+      "has_text": true,
       "id": "243866670",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "和菓子いろいろ「おっかし〜」"
       },
@@ -780,7 +928,8 @@
         "お菓子",
         "おかしい",
         "笑い"
-      ]
+      ],
+      "text_ja": "おっかし〜"
     },
     {
       "description": {
@@ -790,7 +939,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "243866671",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "どら焼き「どラッキー」"
       },
@@ -809,7 +962,8 @@
         "どら焼き",
         "ラッキー",
         "幸運"
-      ]
+      ],
+      "text_ja": "どラッキー"
     },
     {
       "description": {
@@ -819,9 +973,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "243866672",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "抹茶ロールケーキ「がんばロールケーキ」"
@@ -841,7 +1000,8 @@
         "ロールケーキ",
         "頑張ろう",
         "応援"
-      ]
+      ],
+      "text_ja": "がんばロールケーキ"
     },
     {
       "description": {
@@ -850,9 +1010,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "243866673",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "柏餅「もちろん！！」"
@@ -872,7 +1036,8 @@
         "柏餅",
         "もちろん",
         "承諾"
-      ]
+      ],
+      "text_ja": "もちろん！！"
     },
     {
       "description": {
@@ -882,7 +1047,11 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "243866674",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "きな粉わらび餅「すてきなこ♡」"
       },
@@ -901,7 +1070,8 @@
         "わらび餅",
         "きな粉",
         "素敵"
-      ]
+      ],
+      "text_ja": "すてきなこ♡"
     },
     {
       "description": {
@@ -911,7 +1081,11 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "243866675",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "フルーツみつ豆「ひみつ豆」"
       },
@@ -930,7 +1104,8 @@
         "みつ豆",
         "秘密",
         "さくらんぼ"
-      ]
+      ],
+      "text_ja": "ひみつ豆"
     },
     {
       "description": {
@@ -940,7 +1115,13 @@
         "sadness",
         "surprise"
       ],
+      "has_text": true,
       "id": "243866676",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "夜祭りのチョコバナナ「そんなバナナ…」"
       },
@@ -959,7 +1140,8 @@
         "お祭り",
         "そんなバナナ",
         "ショック"
-      ]
+      ],
+      "text_ja": "そんなバナナ…"
     },
     {
       "description": {
@@ -969,7 +1151,11 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "243866677",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "2切れのカステラ「カスッテラ」"
       },
@@ -988,7 +1174,8 @@
         "カステラ",
         "笑い",
         "おやつ"
-      ]
+      ],
+      "text_ja": "カスッテラ"
     },
     {
       "description": {
@@ -998,7 +1185,12 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "243866678",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "急須と湯呑みの緑茶「ひと休み」"
       },
@@ -1017,7 +1209,8 @@
         "緑茶",
         "ひと休み",
         "休憩"
-      ]
+      ],
+      "text_ja": "ひと休み"
     },
     {
       "description": {
@@ -1027,7 +1220,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "243866679",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "いちご大福「ストロベリーたのしみ」"
       },
@@ -1046,7 +1244,8 @@
         "いちご大福",
         "楽しみ",
         "苺"
-      ]
+      ],
+      "text_ja": "ストロベリーたのしみ"
     },
     {
       "description": {
@@ -1056,9 +1255,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "243866680",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "桜添えたい焼き「めでたいやき」"
@@ -1078,7 +1281,8 @@
         "たい焼き",
         "めでたい",
         "お祝い"
-      ]
+      ],
+      "text_ja": "めでたいやき"
     },
     {
       "description": {
@@ -1087,7 +1291,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "243866681",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "大判焼き「大ばんやきぶるまい」"
       },
@@ -1106,7 +1314,8 @@
         "大判焼き",
         "大盤振る舞い",
         "あんこ"
-      ]
+      ],
+      "text_ja": "大ばんやきぶるまい"
     },
     {
       "description": {
@@ -1116,9 +1325,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "243866682",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "紅白祝饅頭「祝」"
@@ -1138,7 +1351,8 @@
         "紅白饅頭",
         "お祝い",
         "桜"
-      ]
+      ],
+      "text_ja": "祝"
     },
     {
       "description": {
@@ -1148,9 +1362,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "243866683",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "和風ケーキ「Congratulations」"
@@ -1170,7 +1389,8 @@
         "おめでとう",
         "お祝い",
         "花"
-      ]
+      ],
+      "text_ja": "Congratulations"
     },
     {
       "description": {
@@ -1180,9 +1400,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "243866684",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "柿の種とピーナッツ「まかきのたね」"
@@ -1202,7 +1427,8 @@
         "柿の種",
         "またね",
         "挨拶"
-      ]
+      ],
+      "text_ja": "まかきのたね"
     },
     {
       "description": {
@@ -1212,9 +1438,13 @@
         "calm",
         "sadness"
       ],
+      "has_text": true,
       "id": "243866685",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "夏の花と瓶ラムネ「さよなラムネ」"
@@ -1234,7 +1464,8 @@
         "さようなら",
         "夏",
         "ひまわり"
-      ]
+      ],
+      "text_ja": "さよなラムネ"
     }
   ],
   "license": "CC0-1.0",

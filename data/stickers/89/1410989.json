@@ -1,4 +1,17 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "partner",
+      "family",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "食べ物・グルメモチーフを中心に、お願い・返答・あいさつなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +21,7 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "15832746",
       "intent": [
         "greeting"
@@ -29,7 +43,8 @@
         "夫婦",
         "夫",
         "呼びかけ"
-      ]
+      ],
+      "text_ja": "夫"
     },
     {
       "description": {
@@ -39,6 +54,7 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "15832747",
       "intent": [
         "greeting"
@@ -60,7 +76,8 @@
         "夫婦",
         "妻",
         "呼びかけ"
-      ]
+      ],
+      "text_ja": "よめ"
     },
     {
       "description": {
@@ -70,6 +87,7 @@
         "fear",
         "sadness"
       ],
+      "has_text": true,
       "id": "15832748",
       "intent": [
         "apology",
@@ -92,7 +110,8 @@
         "夫婦",
         "夫",
         "謝罪"
-      ]
+      ],
+      "text_ja": "旦那"
     },
     {
       "description": {
@@ -102,6 +121,7 @@
         "anger",
         "calm"
       ],
+      "has_text": true,
       "id": "15832749",
       "intent": [
         "request"
@@ -119,11 +139,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "夫婦",
         "妻",
         "ツッコミ"
-      ]
+      ],
+      "text_ja": "妻"
     },
     {
       "description": {
@@ -133,6 +157,7 @@
         "fear",
         "confusion"
       ],
+      "has_text": true,
       "id": "15832750",
       "intent": [
         "question"
@@ -154,7 +179,8 @@
         "夫婦",
         "夫",
         "焦り"
-      ]
+      ],
+      "text_ja": "夫"
     },
     {
       "description": {
@@ -164,6 +190,7 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "15832751",
       "intent": [
         "request"
@@ -181,11 +208,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "夫婦",
         "妻",
         "お願い"
-      ]
+      ],
+      "text_ja": "つま"
     },
     {
       "description": {
@@ -195,6 +226,7 @@
         "calm",
         "excitement"
       ],
+      "has_text": true,
       "id": "15832752",
       "intent": [
         "request"
@@ -216,7 +248,8 @@
         "夫婦",
         "夫",
         "相談"
-      ]
+      ],
+      "text_ja": "夫"
     },
     {
       "description": {
@@ -226,9 +259,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "15832753",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "「あなたの稼いだお金を使ってる」と踊る妻"
@@ -247,7 +284,8 @@
         "夫婦",
         "妻",
         "買い物"
-      ]
+      ],
+      "text_ja": "よめ"
     },
     {
       "description": {
@@ -257,6 +295,7 @@
         "sadness",
         "excitement"
       ],
+      "has_text": true,
       "id": "15832754",
       "intent": [
         "request"
@@ -278,7 +317,8 @@
         "夫婦",
         "夫",
         "お小遣い"
-      ]
+      ],
+      "text_ja": "夫"
     },
     {
       "description": {
@@ -288,6 +328,7 @@
         "calm",
         "anger"
       ],
+      "has_text": true,
       "id": "15832755",
       "intent": [
         "refuse",
@@ -310,7 +351,8 @@
         "夫婦",
         "妻",
         "家事"
-      ]
+      ],
+      "text_ja": "よめ"
     },
     {
       "description": {
@@ -320,6 +362,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "15832756",
       "intent": [
         "farewell"
@@ -341,7 +384,8 @@
         "夫婦",
         "夫",
         "飲み会"
-      ]
+      ],
+      "text_ja": "旦那"
     },
     {
       "description": {
@@ -351,6 +395,7 @@
         "anger",
         "tired"
       ],
+      "has_text": true,
       "id": "15832757",
       "intent": [
         "question"
@@ -372,7 +417,8 @@
         "夫婦",
         "妻",
         "不満"
-      ]
+      ],
+      "text_ja": "つま"
     },
     {
       "description": {
@@ -382,9 +428,13 @@
         "excitement",
         "anger"
       ],
+      "has_text": true,
       "id": "15832758",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "「パパの言う事がぜったい」と威張る夫"
@@ -403,7 +453,8 @@
         "夫婦",
         "夫",
         "パパ"
-      ]
+      ],
+      "text_ja": "旦那"
     },
     {
       "description": {
@@ -413,6 +464,7 @@
         "anger",
         "disgust"
       ],
+      "has_text": true,
       "id": "15832759",
       "intent": [
         "refuse",
@@ -431,11 +483,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "夫婦",
         "妻",
         "一蹴"
-      ]
+      ],
+      "text_ja": "妻"
     },
     {
       "description": {
@@ -476,6 +532,7 @@
         "anger",
         "surprise"
       ],
+      "has_text": true,
       "id": "15832761",
       "intent": [
         "question"
@@ -493,11 +550,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "夫婦",
         "妻",
         "ツッコミ"
-      ]
+      ],
+      "text_ja": "よめ"
     },
     {
       "description": {
@@ -507,6 +568,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "15832762",
       "intent": [
         "answer"
@@ -528,7 +590,8 @@
         "夫婦",
         "夫",
         "帰宅"
-      ]
+      ],
+      "text_ja": "旦那"
     },
     {
       "description": {
@@ -538,6 +601,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "15832763",
       "intent": [
         "answer"
@@ -555,11 +619,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "夫婦",
         "妻",
         "ツッコミ"
-      ]
+      ],
+      "text_ja": "妻"
     },
     {
       "description": {
@@ -569,6 +637,7 @@
         "fear",
         "sadness"
       ],
+      "has_text": true,
       "id": "15832764",
       "intent": [
         "answer"
@@ -590,7 +659,8 @@
         "夫婦",
         "夫",
         "愚痴"
-      ]
+      ],
+      "text_ja": "旦那"
     },
     {
       "description": {
@@ -600,6 +670,7 @@
         "anger",
         "confusion"
       ],
+      "has_text": true,
       "id": "15832765",
       "intent": [
         "question"
@@ -621,7 +692,8 @@
         "夫婦",
         "妻",
         "疑い"
-      ]
+      ],
+      "text_ja": "妻"
     },
     {
       "description": {
@@ -631,6 +703,7 @@
         "excitement",
         "fear"
       ],
+      "has_text": true,
       "id": "15832766",
       "intent": [
         "request"
@@ -652,7 +725,8 @@
         "夫婦",
         "夫",
         "お願い"
-      ]
+      ],
+      "text_ja": "夫"
     },
     {
       "description": {
@@ -662,6 +736,7 @@
         "anger",
         "calm"
       ],
+      "has_text": true,
       "id": "15832767",
       "intent": [
         "request",
@@ -684,7 +759,8 @@
         "夫婦",
         "妻",
         "忠告"
-      ]
+      ],
+      "text_ja": "つま"
     },
     {
       "description": {
@@ -694,6 +770,7 @@
         "calm",
         "excitement"
       ],
+      "has_text": true,
       "id": "15832768",
       "intent": [
         "answer"
@@ -715,7 +792,8 @@
         "夫婦",
         "夫",
         "夜遊び"
-      ]
+      ],
+      "text_ja": "夫"
     },
     {
       "description": {
@@ -725,9 +803,13 @@
         "anger",
         "joy"
       ],
+      "has_text": true,
       "id": "15832769",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「パンチするよ？」と力こぶを作る妻"
@@ -746,7 +828,8 @@
         "夫婦",
         "妻",
         "パンチ"
-      ]
+      ],
+      "text_ja": "妻"
     },
     {
       "description": {
@@ -756,9 +839,13 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "15832770",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "「いま仕事中なので…」とお店で飲む夫"
@@ -777,7 +864,8 @@
         "夫婦",
         "夫",
         "言い訳"
-      ]
+      ],
+      "text_ja": "夫"
     },
     {
       "description": {
@@ -787,6 +875,7 @@
         "calm",
         "anger"
       ],
+      "has_text": true,
       "id": "15832771",
       "intent": [
         "question"
@@ -808,7 +897,8 @@
         "夫婦",
         "妻",
         "帰宅確認"
-      ]
+      ],
+      "text_ja": "よめ"
     },
     {
       "description": {
@@ -818,9 +908,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "15832772",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「ごきげん」と酔って歩く夫"
@@ -839,7 +933,8 @@
         "夫婦",
         "夫",
         "酔っ払い"
-      ]
+      ],
+      "text_ja": "旦那"
     },
     {
       "description": {
@@ -849,6 +944,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "15832773",
       "intent": [
         "apology"
@@ -870,7 +966,8 @@
         "夫婦",
         "妻",
         "ごめん"
-      ]
+      ],
+      "text_ja": "妻"
     },
     {
       "description": {
@@ -880,6 +977,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "15832774",
       "intent": [
         "ok",
@@ -902,7 +1000,8 @@
         "夫婦",
         "夫",
         "頼もしい"
-      ]
+      ],
+      "text_ja": "ダンナ"
     },
     {
       "description": {
@@ -912,9 +1011,13 @@
         "anger",
         "excitement"
       ],
+      "has_text": true,
       "id": "15832775",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "「主婦をなめるなぁっ くわっ」と吼える妻"
@@ -933,7 +1036,8 @@
         "夫婦",
         "妻",
         "主婦"
-      ]
+      ],
+      "text_ja": "つま"
     },
     {
       "description": {
@@ -943,6 +1047,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "15832776",
       "intent": [
         "request"
@@ -964,7 +1069,8 @@
         "夫婦",
         "夫",
         "贅沢"
-      ]
+      ],
+      "text_ja": "夫"
     },
     {
       "description": {
@@ -974,6 +1080,7 @@
         "anger",
         "excitement"
       ],
+      "has_text": true,
       "id": "15832777",
       "intent": [
         "no",
@@ -996,7 +1103,8 @@
         "夫婦",
         "妻",
         "節約"
-      ]
+      ],
+      "text_ja": "妻"
     },
     {
       "description": {
@@ -1006,6 +1114,7 @@
         "surprise",
         "love"
       ],
+      "has_text": true,
       "id": "15832778",
       "intent": [
         "greeting"
@@ -1027,7 +1136,8 @@
         "夫婦",
         "夫",
         "感動"
-      ]
+      ],
+      "text_ja": "旦那"
     },
     {
       "description": {
@@ -1037,6 +1147,7 @@
         "surprise",
         "love"
       ],
+      "has_text": true,
       "id": "15832779",
       "intent": [
         "greeting"
@@ -1058,7 +1169,8 @@
         "夫婦",
         "妻",
         "感動"
-      ]
+      ],
+      "text_ja": "妻"
     },
     {
       "description": {
@@ -1068,6 +1180,7 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "15832780",
       "intent": [
         "celebrate"
@@ -1089,7 +1202,8 @@
         "夫婦",
         "夫",
         "愛してる"
-      ]
+      ],
+      "text_ja": "夫"
     },
     {
       "description": {
@@ -1099,9 +1213,13 @@
         "anger",
         "excitement"
       ],
+      "has_text": true,
       "id": "15832781",
       "intent": [
         "no"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "「このように」と夫を殴り飛ばす妻"
@@ -1116,11 +1234,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "夫婦",
         "妻",
         "ツッコミ"
-      ]
+      ],
+      "text_ja": "妻"
     },
     {
       "description": {
@@ -1130,6 +1252,7 @@
         "fear",
         "confusion"
       ],
+      "has_text": true,
       "id": "15832782",
       "intent": [
         "apology"
@@ -1151,7 +1274,8 @@
         "夫婦",
         "夫",
         "焦り"
-      ]
+      ],
+      "text_ja": "旦那"
     },
     {
       "description": {
@@ -1161,6 +1285,7 @@
         "anger",
         "calm"
       ],
+      "has_text": true,
       "id": "15832783",
       "intent": [
         "answer"
@@ -1182,7 +1307,8 @@
         "夫婦",
         "妻",
         "ツンデレ"
-      ]
+      ],
+      "text_ja": "つま"
     },
     {
       "description": {
@@ -1192,6 +1318,7 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "15832784",
       "intent": [
         "celebrate"
@@ -1213,7 +1340,8 @@
         "夫婦",
         "夫",
         "愛妻家"
-      ]
+      ],
+      "text_ja": "旦那"
     },
     {
       "description": {
@@ -1223,6 +1351,7 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "15832785",
       "intent": [
         "celebrate",
@@ -1245,7 +1374,8 @@
         "夫婦",
         "妻",
         "褒める"
-      ]
+      ],
+      "text_ja": "妻"
     }
   ],
   "license": "CC0-1.0",

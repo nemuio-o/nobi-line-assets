@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、了解・OK・同意・返答などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -7,9 +18,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "885764465",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "山盛りご飯を持って朝の挨拶をするカエル"
@@ -30,7 +47,8 @@
         "朝ごはん",
         "鳥獣戯画風",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おはよう"
     },
     {
       "description": {
@@ -39,10 +57,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "885764466",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "柿を持って笑顔でOKを伝えるサル"
@@ -63,7 +85,8 @@
         "柿",
         "了解",
         "鳥獣戯画風"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -73,10 +96,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "885764467",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "桜餅を食べながら了解するウサギ"
@@ -91,13 +119,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ウサギ",
         "了解",
         "桜餅",
         "和菓子",
         "鳥獣戯画風"
-      ]
+      ],
+      "text_ja": "了解"
     },
     {
       "description": {
@@ -111,6 +143,9 @@
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "炎の尻尾を揺らして親指を立てるキツネ"
@@ -140,9 +175,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "885764469",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "花に囲まれていいねと喜ぶカエル"
@@ -157,13 +197,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "カエル",
         "いいね",
         "花",
         "笑顔",
         "鳥獣戯画風"
-      ]
+      ],
+      "text_ja": "いいね"
     },
     {
       "description": {
@@ -173,10 +217,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "885764470",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "おにぎりを分け合うカエルとネズミ"
@@ -197,7 +246,8 @@
         "はーい",
         "おにぎり",
         "返事"
-      ]
+      ],
+      "text_ja": "はーい"
     },
     {
       "description": {
@@ -207,9 +257,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "885764471",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "扇子を振ってあっぱれと舞うカエルと猫"
@@ -230,7 +284,8 @@
         "あっぱれ",
         "扇子",
         "称賛"
-      ]
+      ],
+      "text_ja": "あっぱれ！"
     },
     {
       "description": {
@@ -240,9 +295,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "885764472",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "イチゴケーキを掲げて喜ぶウサギ"
@@ -263,7 +323,8 @@
         "ケーキ",
         "喜び",
         "お祝い"
-      ]
+      ],
+      "text_ja": "やったー！"
     },
     {
       "description": {
@@ -273,9 +334,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "885764473",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "紙吹雪の中で祝福するカエルとサル"
@@ -296,7 +362,8 @@
         "おめでとう",
         "お祝い",
         "紙吹雪"
-      ]
+      ],
+      "text_ja": "おめでとう"
     },
     {
       "description": {
@@ -305,7 +372,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "885764474",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "イノシシを見せ合うウサギとカエル"
       },
@@ -325,7 +396,8 @@
         "イノシシ",
         "みてみて",
         "報告"
-      ]
+      ],
+      "text_ja": "みてみて"
     },
     {
       "description": {
@@ -335,9 +407,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "885764475",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "棒に荷物を吊るして運ぶカエルとウサギ"
@@ -358,7 +435,8 @@
         "向かってます",
         "移動",
         "連絡"
-      ]
+      ],
+      "text_ja": "向かってます"
     },
     {
       "description": {
@@ -367,9 +445,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "885764476",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "葉っぱの帽子で釣りをして待つカエル"
@@ -390,7 +473,8 @@
         "釣り",
         "のんびり",
         "鳥獣戯画風"
-      ]
+      ],
+      "text_ja": "待ってます"
     },
     {
       "description": {
@@ -400,9 +484,13 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "885764477",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ススキに捕まり汗だくで帰るカエル"
@@ -423,7 +511,8 @@
         "帰宅",
         "ダジャレ",
         "鳥獣戯画風"
-      ]
+      ],
+      "text_ja": "今からかえる"
     },
     {
       "description": {
@@ -433,7 +522,11 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "885764478",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "まわし姿で相撲を取るウサギとカエル"
       },
@@ -453,7 +546,8 @@
         "相撲",
         "どすこい",
         "鳥獣戯画風"
-      ]
+      ],
+      "text_ja": "どすこい"
     },
     {
       "description": {
@@ -462,9 +556,13 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "885764479",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "蝶を見送りながら寝そべる動けない猫"
@@ -485,7 +583,8 @@
         "ゴロゴロ",
         "脱力",
         "鳥獣戯画風"
-      ]
+      ],
+      "text_ja": "動けません"
     },
     {
       "description": {
@@ -495,9 +594,13 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "885764480",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "頭にタオルを乗せて温泉に入るウサギとサル"
@@ -512,13 +615,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ウサギ",
         "サル",
         "お疲れ様",
         "温泉",
         "リラックス"
-      ]
+      ],
+      "text_ja": "おつかれさま"
     },
     {
       "description": {
@@ -528,9 +635,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "885764481",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ポンポンとメガホンで応援する猫とカエル"
@@ -551,7 +662,8 @@
         "頑張れ",
         "応援",
         "エール"
-      ]
+      ],
+      "text_ja": "がんばれ"
     },
     {
       "description": {
@@ -561,9 +673,14 @@
         "calm",
         "excitement"
       ],
+      "has_text": true,
       "id": "885764482",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "蓮の葉の的へ弓を引く頼もしいウサギ"
@@ -584,7 +701,8 @@
         "弓道",
         "了解",
         "鳥獣戯画風"
-      ]
+      ],
+      "text_ja": "お任せあれ"
     },
     {
       "description": {
@@ -594,9 +712,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "885764483",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "きつねうどんをすすりながら尋ねるキツネ"
@@ -617,7 +739,8 @@
         "うどん",
         "食事",
         "質問"
-      ]
+      ],
+      "text_ja": "何食べる？"
     },
     {
       "description": {
@@ -627,7 +750,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "885764484",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "焼きおにぎりを頬張るウサギ"
       },
@@ -647,7 +776,8 @@
         "食事",
         "空腹",
         "鳥獣戯画風"
-      ]
+      ],
+      "text_ja": "腹が減っては戦はできぬ…"
     },
     {
       "description": {
@@ -657,7 +787,11 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "885764485",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "口から魂が抜け出る仰向けのカエル"
       },
@@ -677,7 +811,8 @@
         "魂が抜ける",
         "疲労",
         "脱力"
-      ]
+      ],
+      "text_ja": "もうダメだ〜"
     },
     {
       "description": {
@@ -687,7 +822,11 @@
         "fear",
         "surprise"
       ],
+      "has_text": true,
       "id": "885764486",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "頭上のリンゴに矢が刺さり怯えるウサギ"
       },
@@ -707,7 +846,8 @@
         "リンゴ",
         "矢",
         "不安"
-      ]
+      ],
+      "text_ja": "いやな予感…"
     },
     {
       "description": {
@@ -717,9 +857,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "885764487",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "object"
       ],
       "name": {
         "ja": "とっくりと団子で宴を楽しむサルとネズミ"
@@ -740,7 +886,8 @@
         "宴",
         "飲み会",
         "団子"
-      ]
+      ],
+      "text_ja": "宴じゃ〜"
     },
     {
       "description": {
@@ -750,7 +897,13 @@
         "surprise",
         "tired"
       ],
+      "has_text": true,
       "id": "885764488",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "おにぎりと間違えてウサギの頭をかじるカエル"
       },
@@ -764,13 +917,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "カエル",
         "ウサギ",
         "お腹減った",
         "空腹",
         "シュール"
-      ]
+      ],
+      "text_ja": "おなか減った"
     },
     {
       "description": {
@@ -780,7 +937,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "885764489",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "みかんと傘を持ってはしゃぐ2匹のネズミ"
       },
@@ -794,13 +956,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ネズミ",
         "わーい",
         "喜び",
         "かわいい",
         "鳥獣戯画風"
-      ]
+      ],
+      "text_ja": "わーいわーい"
     },
     {
       "description": {
@@ -810,9 +976,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "885764490",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "大きな魚をもらって感謝する茶トラ猫"
@@ -833,7 +1003,8 @@
         "感謝",
         "魚",
         "鳥獣戯画風"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -844,6 +1015,9 @@
         "fear"
       ],
       "id": "885764491",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "体重計に乗って冷や汗をかくカエル"
       },
@@ -873,9 +1047,13 @@
         "sadness",
         "confusion"
       ],
+      "has_text": true,
       "id": "885764492",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "耳を垂らして青ざめる納得いかないウサギ"
@@ -896,7 +1074,8 @@
         "なにゆえ",
         "ショック",
         "疑問"
-      ]
+      ],
+      "text_ja": "なにゆえ…"
     },
     {
       "description": {
@@ -905,7 +1084,11 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "885764493",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "息を切らして走る運動不足のウサギ"
       },
@@ -925,7 +1108,8 @@
         "ランニング",
         "疲労",
         "ダイエット"
-      ]
+      ],
+      "text_ja": "運動不足"
     },
     {
       "description": {
@@ -934,7 +1118,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "885764494",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "巻物を読んで補足するキツネ"
       },
@@ -954,7 +1142,8 @@
         "巻物",
         "豆知識",
         "鳥獣戯画風"
-      ]
+      ],
+      "text_ja": "※諸説あり"
     },
     {
       "description": {
@@ -964,10 +1153,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "885764495",
       "intent": [
         "question",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "笠をかぶって振り返るサル"
@@ -988,7 +1182,8 @@
         "返事",
         "笠",
         "鳥獣戯画風"
-      ]
+      ],
+      "text_ja": "なに〜"
     },
     {
       "description": {
@@ -997,7 +1192,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "885764496",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "月見団子をつまみ食いするカエル"
       },
@@ -1017,7 +1217,8 @@
         "美味しい",
         "おやつ",
         "鳥獣戯画風"
-      ]
+      ],
+      "text_ja": "うめうめ"
     },
     {
       "description": {
@@ -1027,9 +1228,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "885764497",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "虫取り網でトンボを追いかけるカエル"
@@ -1050,7 +1255,8 @@
         "虫取り",
         "トンボ",
         "誘い"
-      ]
+      ],
+      "text_ja": "あそぼ〜"
     },
     {
       "description": {
@@ -1059,7 +1265,11 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "885764498",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "イノシシの突進で吹き飛ぶウサギ"
       },
@@ -1079,7 +1289,8 @@
         "突進",
         "衝撃",
         "驚き"
-      ]
+      ],
+      "text_ja": "!?"
     },
     {
       "description": {
@@ -1089,7 +1300,11 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "885764499",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "焚き火で焼き芋を焼いてわくわくするウサギ"
       },
@@ -1109,7 +1324,8 @@
         "焼き芋",
         "焚き火",
         "楽しみ"
-      ]
+      ],
+      "text_ja": "わくわく"
     },
     {
       "description": {
@@ -1119,9 +1335,14 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "885764500",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "紫の座布団の上でぐっすり眠るウサギ"
@@ -1142,7 +1363,8 @@
         "昼寝",
         "座布団",
         "おやすみ"
-      ]
+      ],
+      "text_ja": "zzz…"
     },
     {
       "description": {
@@ -1152,7 +1374,11 @@
         "fear",
         "excitement"
       ],
+      "has_text": true,
       "id": "885764501",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "そわそわしながら待つネズミとウサギ"
       },
@@ -1172,7 +1398,8 @@
         "そわそわ",
         "緊張",
         "待つ"
-      ]
+      ],
+      "text_ja": "そわそわ"
     },
     {
       "description": {
@@ -1183,6 +1410,10 @@
         "disgust"
       ],
       "id": "885764502",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "木の枝から無言で冷たく見つめるフクロウ"
       },
@@ -1211,7 +1442,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "885764503",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "三色団子を掲げて最高と喜ぶカエル"
       },
@@ -1231,7 +1466,8 @@
         "三色団子",
         "幸せ",
         "リラックス"
-      ]
+      ],
+      "text_ja": "最高"
     },
     {
       "description": {
@@ -1241,6 +1477,11 @@
         "calm"
       ],
       "id": "885764504",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "蓮の葉を傘にして雨をしのぐカエルとネズミ"
       },

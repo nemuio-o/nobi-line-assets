@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、同意・了解・OK・お祝いなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -9,6 +19,10 @@
         "joy"
       ],
       "id": "212174718",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "オーラをまとって猛スピードで向かってますと飛ぶ白ウサギ"
       },
@@ -40,6 +54,10 @@
       "id": "212174719",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "窓を開けておはようと挨拶する白ウサギ"
@@ -74,6 +92,11 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "水玉布団で三匹並んでおやすみと眠る白ウサギ"
       },
@@ -103,10 +126,16 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "212174721",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "text_only"
       ],
       "name": {
         "ja": "ビシッと敬礼して了解と答える白ウサギ"
@@ -121,13 +150,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro",
+        "pop"
+      ],
       "tags": [
         "白ウサギ",
         "了解",
         "敬礼",
         "キラキラ",
         "苗字入り"
-      ]
+      ],
+      "text_ja": "村山"
     },
     {
       "description": {
@@ -137,9 +171,15 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "212174722",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "text_only"
       ],
       "name": {
         "ja": "真っ赤なバラの花束を抱えて感謝と伝える白ウサギ"
@@ -154,13 +194,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "白ウサギ",
         "感謝",
         "バラ",
         "花束",
         "苗字入り"
-      ]
+      ],
+      "text_ja": "by 村山"
     },
     {
       "description": {
@@ -173,6 +217,10 @@
       "id": "212174723",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ロケットのようにゴォォと飛び立つ行ってきます白ウサギ"
@@ -203,7 +251,13 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "212174724",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "ハートを飛ばしてI Love Youと投げキッスする白ウサギ"
       },
@@ -217,13 +271,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "白ウサギ",
         "I Love You",
         "投げキッス",
         "ハート",
         "苗字入り"
-      ]
+      ],
+      "text_ja": "by 村山"
     },
     {
       "description": {
@@ -234,6 +292,10 @@
         "excitement"
       ],
       "id": "212174725",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "お腹を抱えて笑wwwと大爆笑する白ウサギ"
       },
@@ -267,6 +329,11 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "温かいお茶をサッと差し出しお疲れ様と労う白ウサギ"
       },
@@ -280,6 +347,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白ウサギ",
         "お疲れ様",
@@ -299,6 +369,10 @@
       "id": "212174727",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "学ランと鉢巻で赤い旗を振りファイトと応援する白ウサギ"
@@ -334,6 +408,10 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "三匹並んで親指を立ていいねと絶賛する白ウサギ"
       },
@@ -366,6 +444,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "鯛を釣り上げてめでたいと祝う白ウサギ"
       },
@@ -395,7 +477,12 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "212174730",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "大量のニンジンの山に埋もれ最高かよと幸せに浸る白ウサギ"
       },
@@ -415,7 +502,8 @@
         "ニンジン",
         "幸せ",
         "苗字入り"
-      ]
+      ],
+      "text_ja": "村山"
     },
     {
       "description": {
@@ -424,10 +512,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "212174731",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "黄色いOK文字と指サインで快諾する白ウサギ"
@@ -442,13 +535,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "白ウサギ",
         "OK",
         "キラキラ",
         "承諾",
         "苗字入り"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -458,7 +555,12 @@
         "sadness",
         "surprise"
       ],
+      "has_text": true,
       "id": "212174732",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "灰色になって魂が抜けがぁーんとなる白ウサギ"
       },
@@ -478,7 +580,8 @@
         "ショック",
         "魂抜ける",
         "苗字入り"
-      ]
+      ],
+      "text_ja": "村山"
     },
     {
       "description": {
@@ -489,6 +592,10 @@
         "fear"
       ],
       "id": "212174733",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "黒い衝撃波の中で目を見開き驚愕する白ウサギ"
       },
@@ -517,9 +624,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "212174734",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "和傘の上で鞠を回してお見事と称える白ウサギ"
@@ -540,7 +653,8 @@
         "和傘",
         "曲芸",
         "苗字入り"
-      ]
+      ],
+      "text_ja": "村山"
     },
     {
       "description": {
@@ -552,6 +666,10 @@
       "id": "212174735",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "カラフルなはてなを三つ浮かべて首を傾げる白ウサギ"
@@ -566,6 +684,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "白ウサギ",
         "はてな",
@@ -585,6 +706,11 @@
       "id": "212174736",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "三段ケーキの上から顔を出しておめでとうと祝う白ウサギ"
@@ -615,10 +741,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "212174737",
       "intent": [
         "agree",
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "キラキラしながら手を合わせぜひ！と願う白ウサギ"
@@ -633,13 +764,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "白ウサギ",
         "ぜひ",
         "キラキラ",
         "合掌",
         "苗字入り"
-      ]
+      ],
+      "text_ja": "村山"
     },
     {
       "description": {
@@ -650,6 +785,10 @@
         "love"
       ],
       "id": "212174738",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "バラに囲まれて感涙し素敵ですと褒める白ウサギ"
       },
@@ -683,6 +822,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "くす玉を割って扇子で舞うお祝い白ウサギ"
       },
@@ -711,10 +854,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "212174740",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "大きな赤い輪をくぐってオッケーと跳ねる白ウサギ"
@@ -735,7 +883,8 @@
         "赤丸",
         "承諾",
         "苗字入り"
-      ]
+      ],
+      "text_ja": "村山"
     },
     {
       "description": {
@@ -748,6 +897,10 @@
       "id": "212174741",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ニンジンをどっさり抱えてありがとうと差し出す白ウサギ"
@@ -778,7 +931,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "212174742",
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "杖をついてフォッフォッフォッと笑う仙人風白ウサギ"
       },
@@ -798,7 +957,8 @@
         "笑い",
         "杖",
         "苗字入り"
-      ]
+      ],
+      "text_ja": "フォッフォッフォッ"
     },
     {
       "description": {
@@ -811,6 +971,10 @@
       "intent": [
         "ok",
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "重いバーベルを持ち上げて頑張りますと気合を入れる白ウサギ"
@@ -845,6 +1009,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "照れながらどう致しましてと応じる白ウサギ"
       },
@@ -858,6 +1026,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白ウサギ",
         "どう致しまして",
@@ -873,7 +1044,13 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "212174745",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "ちゃぶ台をひっくり返して村山おこと怒る白ウサギ"
       },
@@ -893,7 +1070,8 @@
         "ちゃぶ台返し",
         "怒る",
         "苗字入り"
-      ]
+      ],
+      "text_ja": "とりゃあ！"
     },
     {
       "description": {
@@ -902,9 +1080,14 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "212174746",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "涙のプールを作ってごめんなさいと号泣する白ウサギ"
@@ -925,7 +1108,8 @@
         "号泣",
         "涙",
         "苗字入り"
-      ]
+      ],
+      "text_ja": "by 村山"
     },
     {
       "description": {
@@ -935,7 +1119,13 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "212174747",
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "考える人のポーズで悩ましい…と思案する白ウサギ"
       },
@@ -955,7 +1145,8 @@
         "考える人",
         "思案",
         "苗字入り"
-      ]
+      ],
+      "text_ja": "考える人"
     },
     {
       "description": {
@@ -968,6 +1159,11 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "眼鏡を光らせて承知致しましたと応じる白ウサギ"
@@ -982,6 +1178,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "白ウサギ",
         "承知致しました",
@@ -998,6 +1197,10 @@
         "anger"
       ],
       "id": "212174749",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ゴゴゴと紫のオーラを放って怒りを抑える白ウサギ"
       },
@@ -1027,9 +1230,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "212174750",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "激しく頷いてうんうんうん分かる分かると共感する白ウサギ"
@@ -1050,7 +1258,8 @@
         "頷く",
         "共感",
         "苗字入り"
-      ]
+      ],
+      "text_ja": "村山"
     },
     {
       "description": {
@@ -1060,7 +1269,12 @@
         "love",
         "confusion"
       ],
+      "has_text": true,
       "id": "212174751",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ニンジンの着ぐるみでお恥ずかしい限りですと照れる白ウサギ"
       },
@@ -1080,7 +1294,8 @@
         "ニンジン",
         "照れる",
         "苗字入り"
-      ]
+      ],
+      "text_ja": "村山"
     },
     {
       "description": {
@@ -1093,6 +1308,10 @@
       "id": "212174752",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ニンジンを差し出してなにとぞお納め下さいと土下座する白ウサギ"
@@ -1123,7 +1342,12 @@
         "surprise",
         "fear"
       ],
+      "has_text": true,
       "id": "212174753",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ショックで石のように固まった白ウサギ"
       },
@@ -1143,7 +1367,8 @@
         "ショック",
         "びっくり",
         "苗字入り"
-      ]
+      ],
+      "text_ja": "!!!"
     },
     {
       "description": {
@@ -1156,6 +1381,10 @@
       "intent": [
         "celebrate",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "赤いハンコ風のすばらしい村山スタンプ"
@@ -1186,6 +1415,10 @@
         "calm"
       ],
       "id": "212174755",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "机からじーっとニンジンの横で覗く白ウサギ"
       },
@@ -1215,7 +1448,13 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "212174756",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "テレビの前で寝転び明日から本気出すと言う白ウサギ"
       },
@@ -1235,7 +1474,8 @@
         "テレビ",
         "だらける",
         "苗字入り"
-      ]
+      ],
+      "text_ja": "by 村山"
     },
     {
       "description": {
@@ -1246,6 +1486,10 @@
         "calm"
       ],
       "id": "212174757",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "夕焼けの街並みを見つめて黄昏れる白ウサギ"
       },

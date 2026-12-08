@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、応援・了解・OK・同意などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -7,9 +18,14 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "23810",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "拳を握ってファイト"
@@ -28,7 +44,8 @@
         "拳",
         "ファイト",
         "英字"
-      ]
+      ],
+      "text_ja": "Fight!"
     },
     {
       "description": {
@@ -40,6 +57,9 @@
       "id": "23811",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "敬礼してにっこり"
@@ -67,10 +87,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "23812",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "OKを掲げる"
@@ -89,7 +113,8 @@
         "OK",
         "笑顔",
         "掲示"
-      ]
+      ],
+      "text_ja": "O"
     },
     {
       "description": {
@@ -98,10 +123,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "23813",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "NOを示す"
@@ -120,7 +149,8 @@
         "NO",
         "札",
         "正面"
-      ]
+      ],
+      "text_ja": "No"
     },
     {
       "description": {
@@ -130,9 +160,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "23814",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ピースでGO"
@@ -151,7 +185,8 @@
         "ピース",
         "GO",
         "帽子"
-      ]
+      ],
+      "text_ja": "GO!"
     },
     {
       "description": {
@@ -161,6 +196,10 @@
         "joy"
       ],
       "id": "23815",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "ピースで輝く"
       },
@@ -188,6 +227,9 @@
         "calm"
       ],
       "id": "23816",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "静かに見つめる"
       },
@@ -216,6 +258,9 @@
         "tired"
       ],
       "id": "23817",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "顔を伏せて休む"
       },
@@ -229,6 +274,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うつ伏せ",
         "休む",
@@ -244,6 +292,9 @@
         "excitement"
       ],
       "id": "23818",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "手を上げて歌う"
       },
@@ -271,6 +322,9 @@
         "joy"
       ],
       "id": "23819",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ピースでにっこり"
       },
@@ -301,6 +355,9 @@
       "intent": [
         "ok"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "指先で丸を作る"
       },
@@ -328,6 +385,10 @@
         "joy"
       ],
       "id": "23821",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "帽子を上げてウインク"
       },
@@ -341,6 +402,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "帽子",
         "ウインク",
@@ -356,6 +420,10 @@
         "excitement"
       ],
       "id": "23822",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "音符とポーズ"
       },
@@ -384,6 +452,10 @@
         "calm"
       ],
       "id": "23823",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "マイクを手に微笑む"
       },
@@ -414,6 +486,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "拳を握って気合い"
       },
@@ -442,6 +517,9 @@
         "excitement"
       ],
       "id": "23825",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "両手を上げて大笑い"
       },
@@ -455,6 +533,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "両手",
         "大笑い",
@@ -469,6 +550,9 @@
         "joy"
       ],
       "id": "23826",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "目を閉じて笑う"
       },
@@ -497,6 +581,9 @@
         "surprise"
       ],
       "id": "23827",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "戸惑って見上げる"
       },
@@ -525,6 +612,9 @@
         "tired"
       ],
       "id": "23828",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "しゃがんで落ち込む"
       },
@@ -553,6 +643,9 @@
         "joy"
       ],
       "id": "23829",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "マイクで歌う"
       },
@@ -581,6 +674,9 @@
         "tired"
       ],
       "id": "23830",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "汗をかいて困る"
       },
@@ -609,6 +705,9 @@
         "fear"
       ],
       "id": "23831",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "汗だくで驚く"
       },
@@ -637,6 +736,9 @@
         "surprise"
       ],
       "id": "23832",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "みんなでひしめく"
       },
@@ -665,6 +767,9 @@
         "excitement"
       ],
       "id": "23833",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "勢ぞろいで驚く"
       },
@@ -693,6 +798,9 @@
         "sadness"
       ],
       "id": "23834",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "涙目で叫ぶ"
       },
@@ -721,6 +829,9 @@
         "confusion"
       ],
       "id": "23835",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "汗を飛ばして焦る"
       },
@@ -749,6 +860,9 @@
         "excitement"
       ],
       "id": "23836",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "炎を背負って叫ぶ"
       },
@@ -777,6 +891,10 @@
         "calm"
       ],
       "id": "23837",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "小さな仲間を見守る"
       },
@@ -805,6 +923,10 @@
         "excitement"
       ],
       "id": "23838",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "勢いよく転ぶ"
       },
@@ -833,6 +955,10 @@
         "calm"
       ],
       "id": "23839",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "赤い背景で微笑む"
       },
@@ -861,6 +987,9 @@
         "calm"
       ],
       "id": "23840",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "背中を向ける"
       },
@@ -889,6 +1018,10 @@
         "joy"
       ],
       "id": "23841",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "緑のフードで驚く"
       },
@@ -916,6 +1049,9 @@
         "calm"
       ],
       "id": "23842",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "帽子のつばを下げる"
       },
@@ -947,6 +1083,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "手を伸ばして叫ぶ"
       },
@@ -974,6 +1113,9 @@
         "anger"
       ],
       "id": "23844",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "厳しい目で見つめる"
       },
@@ -1002,6 +1144,10 @@
         "joy"
       ],
       "id": "23845",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "目を閉じてむせる"
       },
@@ -1033,6 +1179,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "拳を上げて喜ぶ"
       },
@@ -1060,6 +1209,9 @@
         "calm"
       ],
       "id": "23847",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "横顔で見つめる"
       },
@@ -1088,6 +1240,9 @@
         "excitement"
       ],
       "id": "23848",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "両手を広げて笑う"
       },
@@ -1115,6 +1270,9 @@
         "calm"
       ],
       "id": "23849",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "穏やかに目を伏せる"
       },

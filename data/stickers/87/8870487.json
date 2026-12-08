@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、謝罪・お礼・同意などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +18,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "226285134",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "花吹雪の中で感謝するパステル猫"
@@ -25,13 +40,19 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite",
+        "pop"
+      ],
       "tags": [
         "猫",
         "ありがとう",
         "感謝",
         "チョークアート",
         "敬語"
-      ]
+      ],
+      "text_ja": "ありがとうございます！"
     },
     {
       "description": {
@@ -41,10 +62,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "226285135",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "敬礼して了解を伝えるパステル猫"
@@ -59,13 +84,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "猫",
         "了解",
         "敬礼",
         "チョークアート",
         "敬語"
-      ]
+      ],
+      "text_ja": "了解です"
     },
     {
       "description": {
@@ -75,10 +105,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "226285136",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "優しく頭を下げて労うパステル猫"
@@ -93,13 +127,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "猫",
         "お疲れ様",
         "労い",
         "お辞儀",
         "敬語"
-      ]
+      ],
+      "text_ja": "おつかれさまです"
     },
     {
       "description": {
@@ -109,10 +148,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "226285137",
       "intent": [
         "thanks",
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ぺこっと丁寧にお辞儀するパステル猫"
@@ -127,13 +170,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "猫",
         "ぺこっ",
         "お辞儀",
         "丁寧",
         "挨拶"
-      ]
+      ],
+      "text_ja": "ぺこっ"
     },
     {
       "description": {
@@ -143,9 +191,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "226285138",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "感涙して深く感謝するパステル猫"
@@ -160,13 +212,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "猫",
         "ありがとう",
         "感涙",
         "感謝",
         "敬語"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -176,10 +233,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "226285139",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "オッケーですの吹き出しの下で頷く猫"
@@ -194,13 +255,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "猫",
         "OK",
         "了解",
         "承知",
         "敬語"
-      ]
+      ],
+      "text_ja": "オッケーです"
     },
     {
       "description": {
@@ -210,10 +275,15 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "226285140",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "花に囲まれお辞儀して挨拶する猫"
@@ -228,13 +298,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "猫",
         "よろしくお願いします",
         "お辞儀",
         "挨拶",
         "敬語"
-      ]
+      ],
+      "text_ja": "よろしくお願いします"
     },
     {
       "description": {
@@ -244,9 +318,13 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "226285141",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "大量の冷や汗を流して謝るパステル猫"
@@ -261,13 +339,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "猫",
         "すみません",
         "謝罪",
         "冷や汗",
         "敬語"
-      ]
+      ],
+      "text_ja": "すみません…"
     },
     {
       "description": {
@@ -277,9 +360,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "226285142",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "涙目で感謝して喜ぶパステル猫"
@@ -294,13 +381,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "猫",
         "助かります",
         "感謝",
         "ありがとう",
         "敬語"
-      ]
+      ],
+      "text_ja": "たすかります!!"
     },
     {
       "description": {
@@ -309,10 +401,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "226285143",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "両手で親指を立てるぐっのパステル猫"
@@ -327,13 +423,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "グッド",
         "サムズアップ",
         "いいね",
         "笑顔"
-      ]
+      ],
+      "text_ja": "ぐっ"
     },
     {
       "description": {
@@ -343,9 +443,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "226285144",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "片手をひらひら振って別れるパステル猫"
@@ -360,13 +464,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "またね",
         "バイバイ",
         "手を振る",
         "別れ"
-      ]
+      ],
+      "text_ja": "またね"
     },
     {
       "description": {
@@ -376,9 +484,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "226285145",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "花束を抱えてお見舞いするパステル猫"
@@ -393,13 +506,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "お大事に",
         "花束",
         "お見舞い",
         "優しい"
-      ]
+      ],
+      "text_ja": "お大事に"
     },
     {
       "description": {
@@ -409,9 +526,13 @@
         "fear",
         "tired"
       ],
+      "has_text": true,
       "id": "226285146",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "カメの背中に乗って急ぐ遅刻の猫"
@@ -432,7 +553,8 @@
         "遅くなります",
         "カメ",
         "急ぐ"
-      ]
+      ],
+      "text_ja": "遅くなります"
     },
     {
       "description": {
@@ -442,10 +564,15 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "226285147",
       "intent": [
         "comfort",
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "赤いリボンを結んで気遣うパステル猫"
@@ -460,13 +587,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "気をつけて",
         "リボン",
         "見送り",
         "気遣い"
-      ]
+      ],
+      "text_ja": "気をつけて"
     },
     {
       "description": {
@@ -476,7 +607,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "226285148",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "逆立ちで宙返りして楽しみにする猫"
       },
@@ -496,7 +631,8 @@
         "宙返り",
         "ワクワク",
         "ハイテンション"
-      ]
+      ],
+      "text_ja": "楽しみすぎる"
     },
     {
       "description": {
@@ -508,6 +644,9 @@
       "id": "226285149",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "目を閉じて嬉しそうに拍手する猫"
@@ -522,6 +661,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "笑顔",
@@ -538,9 +680,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "226285150",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "パステルカラーのポンポンで応援する猫"
@@ -555,13 +701,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "ファイト",
         "応援",
         "ポンポン",
         "エール"
-      ]
+      ],
+      "text_ja": "ファイト"
     },
     {
       "description": {
@@ -571,9 +721,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "226285151",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "ハートと星の棒を持って選ばせる猫"
@@ -594,7 +750,8 @@
         "質問",
         "選択",
         "相談"
-      ]
+      ],
+      "text_ja": "どっちがいい？"
     },
     {
       "description": {
@@ -605,6 +762,10 @@
         "joy"
       ],
       "id": "226285152",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "小さなハートを飛ばして大喜びする猫"
       },
@@ -618,6 +779,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "ハート",
@@ -634,7 +798,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "226285153",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "瞳を星のように輝かせるキラキラ猫"
       },
@@ -648,13 +817,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "猫",
         "キラキラ",
         "ときめき",
         "憧れ",
         "期待"
-      ]
+      ],
+      "text_ja": "キラキラ"
     },
     {
       "description": {
@@ -663,9 +836,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "226285154",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "舌を出して頭をかくお茶目な猫"
@@ -686,7 +865,8 @@
         "照れる",
         "お茶目",
         "うっかり"
-      ]
+      ],
+      "text_ja": "てへっ"
     },
     {
       "description": {
@@ -696,9 +876,13 @@
         "excitement",
         "fear"
       ],
+      "has_text": true,
       "id": "226285155",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "宙を跳ねるように追いかける猫"
@@ -719,7 +903,8 @@
         "急ぐ",
         "ジャンプ",
         "追いかける"
-      ]
+      ],
+      "text_ja": "まってて!!"
     },
     {
       "description": {
@@ -729,7 +914,11 @@
         "surprise",
         "fear"
       ],
+      "has_text": true,
       "id": "226285156",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "顔を青ざめさせて驚くパステル猫"
       },
@@ -743,13 +932,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "えっ",
         "驚き",
         "ショック",
         "青ざめる"
-      ]
+      ],
+      "text_ja": "えっ"
     },
     {
       "description": {
@@ -759,6 +952,10 @@
         "calm"
       ],
       "id": "226285157",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "水色のコーヒーカップにすっぽり入る猫"
       },
@@ -788,7 +985,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "226285158",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "定時の時計と電車で退勤を喜ぶ猫"
       },
@@ -808,7 +1010,8 @@
         "退勤",
         "時計",
         "電車"
-      ]
+      ],
+      "text_ja": "しごおわ！"
     },
     {
       "description": {
@@ -818,7 +1021,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "226285159",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "枝豆と生ビールを持って目を輝かせる猫"
       },
@@ -838,7 +1046,8 @@
         "枝豆",
         "晩酌",
         "お酒"
-      ]
+      ],
+      "text_ja": "キンキンに冷えたやつを"
     },
     {
       "description": {
@@ -848,9 +1057,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "226285160",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "紫の袴姿で扇子を持ち褒める殿様猫"
@@ -871,7 +1084,8 @@
         "褒める",
         "和装",
         "扇子"
-      ]
+      ],
+      "text_ja": "よくやった ほめてつかわそう"
     },
     {
       "description": {
@@ -881,7 +1095,12 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "226285161",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "黄色い花の上で顔を覆って照れる猫"
       },
@@ -901,7 +1120,8 @@
         "照れる",
         "花",
         "嬉しい"
-      ]
+      ],
+      "text_ja": "でへへ"
     },
     {
       "description": {
@@ -912,6 +1132,9 @@
         "anger"
       ],
       "id": "226285162",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "涙を流しながら駄々をこねて暴れる猫"
       },
@@ -925,6 +1148,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "駄々をこねる",
@@ -941,10 +1167,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "226285163",
       "intent": [
         "question",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "真っ黒な大きな瞳でおねだりする猫"
@@ -965,7 +1195,8 @@
         "お願い",
         "おねだり",
         "上目遣い"
-      ]
+      ],
+      "text_ja": "いいかな？"
     },
     {
       "description": {
@@ -976,6 +1207,9 @@
         "disgust"
       ],
       "id": "226285164",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "もやもやマークを浮かべて腕組みする猫"
       },
@@ -1006,6 +1240,9 @@
         "disgust"
       ],
       "id": "226285165",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "あっかんべーをしてからかうパステル猫"
       },
@@ -1019,6 +1256,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "あっかんべー",
@@ -1035,7 +1275,12 @@
         "calm",
         "surprise"
       ],
+      "has_text": true,
       "id": "226285166",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "石像のように固まって沈黙する猫"
       },
@@ -1049,13 +1294,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "無言",
         "石像",
         "固まる",
         "シュール"
-      ]
+      ],
+      "text_ja": "…。"
     },
     {
       "description": {
@@ -1064,7 +1313,11 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "226285167",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "悪魔の羽を生やしてふんっとすねる猫"
       },
@@ -1084,7 +1337,8 @@
         "悪魔",
         "すねる",
         "怒り"
-      ]
+      ],
+      "text_ja": "ふんっ"
     },
     {
       "description": {
@@ -1093,7 +1347,12 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "226285168",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "三叉槍を地面に突き立てて怒る悪魔猫"
       },
@@ -1113,7 +1372,8 @@
         "激怒",
         "悪魔",
         "怒り"
-      ]
+      ],
+      "text_ja": "もう許さん"
     },
     {
       "description": {
@@ -1123,9 +1383,13 @@
         "anger",
         "sadness"
       ],
+      "has_text": true,
       "id": "226285169",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "膝を抱えて恨めしそうに睨む猫"
@@ -1146,7 +1410,8 @@
         "すねる",
         "不機嫌",
         "体育座り"
-      ]
+      ],
+      "text_ja": "もうキライや"
     },
     {
       "description": {
@@ -1156,7 +1421,11 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "226285170",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "両手を広げて愛情を伝えるパステル猫"
       },
@@ -1170,13 +1439,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "好き",
         "愛情",
         "仲直り",
         "笑顔"
-      ]
+      ],
+      "text_ja": "やっぱすき!!"
     },
     {
       "description": {
@@ -1187,6 +1460,10 @@
         "love"
       ],
       "id": "226285171",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "天使の輪と翼で雲に乗るパステル猫"
       },
@@ -1200,6 +1477,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "天使",
@@ -1216,6 +1496,9 @@
         "joy"
       ],
       "id": "226285172",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "悪魔の羽を生やしてニヤリと企む猫"
       },
@@ -1245,9 +1528,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "226285173",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "令和の赤い印影の横に立つパステル猫"
@@ -1262,13 +1549,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "猫",
         "令和",
         "お祝い",
         "ハンコ",
         "元号"
-      ]
+      ],
+      "text_ja": "令和"
     }
   ],
   "license": "CC0-1.0",

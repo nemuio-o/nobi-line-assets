@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、お祝い・あいさつ・質問などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -37,6 +48,7 @@
       "emotion": [
         "gratitude"
       ],
+      "has_text": true,
       "id": "10640",
       "intent": [
         "thanks"
@@ -58,7 +70,8 @@
         "感謝",
         "帽子",
         "Thank you"
-      ]
+      ],
+      "text_ja": "Thank you."
     },
     {
       "description": {
@@ -67,6 +80,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "10641",
       "intent": [
         "ok"
@@ -88,7 +102,8 @@
         "OK",
         "手の合図",
         "笑顔"
-      ]
+      ],
+      "text_ja": "OK!"
     },
     {
       "description": {
@@ -97,6 +112,7 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "10642",
       "intent": [
         "request",
@@ -119,7 +135,8 @@
         "お願い",
         "質問",
         "Please"
-      ]
+      ],
+      "text_ja": "Please?"
     },
     {
       "description": {
@@ -129,6 +146,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "10643",
       "intent": [
         "agree"
@@ -150,7 +168,8 @@
         "YES",
         "ガッツポーズ",
         "喜び"
-      ]
+      ],
+      "text_ja": "YES!"
     },
     {
       "description": {
@@ -159,6 +178,7 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "10644",
       "intent": [
         "no",
@@ -181,7 +201,8 @@
         "No",
         "拒否",
         "腕組み"
-      ]
+      ],
+      "text_ja": "No."
     },
     {
       "description": {
@@ -191,6 +212,7 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "10645",
       "name": {
         "ja": "Oopsと困る"
@@ -209,7 +231,8 @@
         "Oops",
         "驚き",
         "座る"
-      ]
+      ],
+      "text_ja": "Oops..."
     },
     {
       "description": {
@@ -249,6 +272,9 @@
       "id": "10647",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "お祝いする"
@@ -306,6 +332,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "10649",
       "intent": [
         "farewell"
@@ -327,7 +354,8 @@
         "Bye",
         "別れ",
         "手を振る"
-      ]
+      ],
+      "text_ja": "Bye..."
     },
     {
       "description": {
@@ -363,9 +391,13 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "10651",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "AGAINと促す"
@@ -384,7 +416,8 @@
         "AGAIN",
         "白い服",
         "人物"
-      ]
+      ],
+      "text_ja": "AGAIN!"
     },
     {
       "description": {
@@ -395,6 +428,10 @@
         "excitement"
       ],
       "id": "10652",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "星を散らして喜ぶ"
       },
@@ -422,6 +459,9 @@
         "excitement"
       ],
       "id": "10653",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "蹴り上げる"
       },
@@ -452,6 +492,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "KATSUと気合いを入れる"
       },
@@ -480,6 +523,9 @@
         "joy"
       ],
       "id": "10655",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートを添えて書く"
       },
@@ -508,6 +554,11 @@
         "joy"
       ],
       "id": "10656",
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "手をつないで笑う"
       },
@@ -536,6 +587,11 @@
         "joy"
       ],
       "id": "10657",
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "ハートの贈り物を渡す"
       },
@@ -563,6 +619,10 @@
         "joy"
       ],
       "id": "10658",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "青いキャラクターと並ぶ"
       },
@@ -649,6 +709,9 @@
         "surprise"
       ],
       "id": "10661",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "目を回してふらつく"
       },
@@ -702,6 +765,7 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "10663",
       "name": {
         "ja": "DJブースに立つ"
@@ -720,7 +784,8 @@
         "DJ",
         "機材",
         "ゴーグル"
-      ]
+      ],
+      "text_ja": "PJ"
     },
     {
       "description": {
@@ -730,6 +795,9 @@
         "joy"
       ],
       "id": "10664",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ドーナツを食べる"
       },
@@ -758,6 +826,9 @@
         "calm"
       ],
       "id": "10665",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "眠るクマ"
       },
@@ -785,6 +856,9 @@
         "tired"
       ],
       "id": "10666",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "荷物を抱えるクマ"
       },
@@ -843,6 +917,10 @@
         "calm"
       ],
       "id": "10668",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "台の後ろで並ぶ"
       },
@@ -897,6 +975,7 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "10670",
       "name": {
         "ja": "無言で見つめる"
@@ -915,7 +994,8 @@
         "吹き出し",
         "三点リーダー",
         "顔"
-      ]
+      ],
+      "text_ja": "..."
     },
     {
       "description": {
@@ -953,6 +1033,9 @@
         "excitement"
       ],
       "id": "10672",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "クマを持ち上げる"
       },
@@ -1010,6 +1093,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "指を一本立てる"
       },
@@ -1038,6 +1125,11 @@
         "excitement"
       ],
       "id": "10675",
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "仲間と並んで進む"
       },
@@ -1122,6 +1214,9 @@
         "joy"
       ],
       "id": "10678",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "クマと歩く"
       },

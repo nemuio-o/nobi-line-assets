@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、応援・別れ・おやすみ・あいさつなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +21,10 @@
       "id": "262147942",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "ありがとう（着物のおかっぱ少女）"
@@ -25,6 +39,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "着物",
         "おかっぱ",
@@ -45,6 +62,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "おはようございます（丁寧にお辞儀する着物少女）"
       },
@@ -58,6 +78,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "着物",
         "おかっぱ",
@@ -73,6 +96,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "262147944",
       "intent": [
         "agree"
@@ -96,7 +120,8 @@
         "和風",
         "同意",
         "ウインク"
-      ]
+      ],
+      "text_ja": "だね"
     },
     {
       "description": {
@@ -138,6 +163,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "262147946",
       "name": {
         "ja": "あははは（涙を流して笑う着物少女）"
@@ -158,7 +184,8 @@
         "和風",
         "大笑い",
         "爆笑"
-      ]
+      ],
+      "text_ja": "あははは"
     },
     {
       "description": {
@@ -171,6 +198,9 @@
       "id": "262147947",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "お疲れ様です（ビールを運ぶ着物少女）"
@@ -185,6 +215,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "着物",
         "割烹着",
@@ -200,7 +233,11 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "262147948",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "あつい…（畳でぐったりする着物少女）"
       },
@@ -220,7 +257,8 @@
         "夏",
         "暑い",
         "うちわ"
-      ]
+      ],
+      "text_ja": "あつい…"
     },
     {
       "description": {
@@ -259,6 +297,7 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "262147950",
       "intent": [
         "request",
@@ -277,13 +316,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "着物",
         "正座",
         "よろしく",
         "和風",
         "敬語"
-      ]
+      ],
+      "text_ja": "よろしくお願いします"
     },
     {
       "description": {
@@ -293,6 +336,7 @@
         "anger",
         "disgust"
       ],
+      "has_text": true,
       "id": "262147951",
       "name": {
         "ja": "ぐぬぬ…（悔しがる着物少女）"
@@ -313,7 +357,8 @@
         "悔しい",
         "腕組み",
         "和風"
-      ]
+      ],
+      "text_ja": "ぐぬぬ…"
     },
     {
       "description": {
@@ -323,9 +368,13 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "262147952",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "おやすみ…（布団でスヤスヤ眠る少女）"
@@ -346,7 +395,8 @@
         "おやすみ",
         "睡眠",
         "スヤスヤ"
-      ]
+      ],
+      "text_ja": "スヤスヤ"
     },
     {
       "description": {
@@ -356,6 +406,7 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "262147953",
       "name": {
         "ja": "あら（頬に手を当てて微笑む着物少女）"
@@ -370,13 +421,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "着物",
         "おかっぱ",
         "和風",
         "微笑み",
         "あら"
-      ]
+      ],
+      "text_ja": "あら"
     },
     {
       "description": {
@@ -390,6 +445,9 @@
       "intent": [
         "comfort",
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "気をつけてね（心配そうに見つめる着物少女）"
@@ -421,6 +479,9 @@
         "joy"
       ],
       "id": "262147955",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "大きな赤いハートを抱える着物少女"
       },
@@ -434,6 +495,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "着物",
         "おかっぱ",
@@ -453,6 +517,9 @@
       "id": "262147956",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "やるねー（ニヤリと微笑む着物少女）"
@@ -482,6 +549,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "262147957",
       "intent": [
         "greeting",
@@ -500,13 +568,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "着物",
         "和室",
         "襖",
         "お辞儀",
         "失礼します"
-      ]
+      ],
+      "text_ja": "失礼します"
     },
     {
       "description": {
@@ -516,9 +588,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "262147958",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "頑張れ（旗を振るハチマキ着物少女）"
@@ -539,7 +615,8 @@
         "旗",
         "応援",
         "頑張れ"
-      ]
+      ],
+      "text_ja": "頑張れ"
     },
     {
       "description": {
@@ -593,6 +670,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "着物",
         "おかっぱ",
@@ -609,6 +689,7 @@
         "anger",
         "fear"
       ],
+      "has_text": true,
       "id": "262147961",
       "intent": [
         "question"
@@ -632,7 +713,8 @@
         "ホラー",
         "怒り",
         "赤い目"
-      ]
+      ],
+      "text_ja": "は？"
     },
     {
       "description": {
@@ -672,6 +754,10 @@
         "calm"
       ],
       "id": "262147963",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "へー（猫を抱いて聞き流す着物少女）"
       },
@@ -733,9 +819,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "262147965",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ほうほう（じっと話を聞く着物少女）"
@@ -756,7 +846,8 @@
         "ジト目",
         "なるほど",
         "和風"
-      ]
+      ],
+      "text_ja": "ほうほう"
     },
     {
       "description": {
@@ -766,10 +857,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "262147966",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "了解しまーた（掛け軸を示す着物少女と白猫）"
@@ -790,7 +885,8 @@
         "猫",
         "了解",
         "和風"
-      ]
+      ],
+      "text_ja": "了解しまーた"
     },
     {
       "description": {
@@ -800,6 +896,7 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "262147967",
       "name": {
         "ja": "チラッ（横目で覗く着物少女）"
@@ -820,7 +917,8 @@
         "チラッ",
         "覗く",
         "和風"
-      ]
+      ],
+      "text_ja": "チラッ"
     },
     {
       "description": {
@@ -830,6 +928,7 @@
         "fear",
         "confusion"
       ],
+      "has_text": true,
       "id": "262147968",
       "name": {
         "ja": "あわわ…（汗を飛ばして焦る着物少女）"
@@ -850,7 +949,8 @@
         "焦り",
         "汗",
         "あわわ"
-      ]
+      ],
+      "text_ja": "あわわ…"
     },
     {
       "description": {
@@ -892,6 +992,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "262147970",
       "name": {
         "ja": "ぐすん（涙を浮かべる着物少女）"
@@ -912,7 +1013,8 @@
         "涙",
         "泣く",
         "悲しい"
-      ]
+      ],
+      "text_ja": "ぐすん"
     },
     {
       "description": {
@@ -973,6 +1075,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "着物",
         "おかっぱ",
@@ -989,6 +1094,10 @@
         "calm"
       ],
       "id": "262147973",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "満月を眺める着物少女と白猫"
       },
@@ -1018,6 +1127,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "262147974",
       "name": {
         "ja": "にこっ（穏やかに微笑む着物少女）"
@@ -1038,7 +1148,8 @@
         "笑顔",
         "にこっ",
         "和風"
-      ]
+      ],
+      "text_ja": "にこっ"
     },
     {
       "description": {
@@ -1113,6 +1224,9 @@
         "sadness"
       ],
       "id": "262147977",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "困った（スマホを見て悩む着物少女）"
       },
@@ -1142,6 +1256,7 @@
         "anger",
         "disgust"
       ],
+      "has_text": true,
       "id": "262147978",
       "name": {
         "ja": "ぎろり（鋭く睨む目元のアップ）"
@@ -1162,7 +1277,8 @@
         "ぎろり",
         "目元",
         "和風"
-      ]
+      ],
+      "text_ja": "ぎろり"
     },
     {
       "description": {
@@ -1236,6 +1352,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "暑中お見舞い申し上げます（着物少女）"
       },
@@ -1249,6 +1368,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "着物",
         "おかっぱ",

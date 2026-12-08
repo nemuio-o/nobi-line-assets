@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "family",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・別れ・おやすみ・質問などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,10 +19,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "690134897",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "OKと丸札を持つ白い犬"
@@ -26,12 +41,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "OK",
         "犬",
         "承諾",
         "丸"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -46,6 +65,9 @@
         "no",
         "refuse"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "だめかもとバツ札を持つ白い犬"
       },
@@ -59,6 +81,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "だめかも",
         "バツ",
@@ -78,6 +103,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ありがとうとハートを抱く白い犬"
       },
@@ -91,6 +120,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ありがとう",
         "感謝",
@@ -110,6 +142,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ごめんねと汗をかく白い犬"
       },
@@ -123,6 +158,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ごめんね",
         "謝罪",
@@ -141,6 +179,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おねがいしますと手を合わせる犬"
       },
@@ -154,6 +195,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おねがいします",
         "お願い",
@@ -173,6 +217,9 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "よろしくですと伏せる薄茶色の犬"
       },
@@ -186,6 +233,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "よろしくです",
         "挨拶",
@@ -204,6 +254,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "がんばってねと応援する白い犬"
       },
@@ -217,6 +270,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "がんばってね",
         "応援",
@@ -236,6 +292,9 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おつかれさまと寝そべる白い犬"
       },
@@ -249,6 +308,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おつかれさま",
         "労い",
@@ -268,6 +330,9 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "いってらっしゃいと手を振る白い犬"
       },
@@ -281,6 +346,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "いってらっしゃい",
         "見送り",
@@ -300,6 +368,9 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "いってきますと帽子をかぶる犬"
       },
@@ -313,6 +384,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "いってきます",
         "出発",
@@ -331,6 +405,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ただいまと駆け寄る黒い犬"
       },
@@ -344,6 +421,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ただいま",
         "帰宅",
@@ -362,6 +442,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おかえりと出迎える白い犬"
       },
@@ -375,6 +458,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おかえり",
         "出迎え",
@@ -390,6 +476,10 @@
         "calm"
       ],
       "id": "690134909",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "帰りますと歩く白い犬"
       },
@@ -403,6 +493,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "帰ります",
         "帰宅",
@@ -419,6 +512,9 @@
         "joy"
       ],
       "id": "690134910",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "今出ましたとドアから出る犬"
       },
@@ -432,6 +528,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "今出ました",
         "出発",
@@ -452,6 +551,9 @@
         "comfort",
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "気をつけてねと鍋をかぶる白い犬"
       },
@@ -465,6 +567,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "気をつけてね",
         "気遣い",
@@ -483,6 +588,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "遅くなりそうと連絡する白い犬"
       },
@@ -496,6 +604,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "遅くなりそう",
         "遅延",
@@ -515,6 +626,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "むかえいるかと尋ねる犬"
       },
@@ -528,6 +642,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "むかえ",
         "送迎",
@@ -544,6 +661,10 @@
         "excitement"
       ],
       "id": "690134914",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "むかえいくと車を運転する白い犬"
       },
@@ -557,6 +678,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "むかえいく",
         "車",
@@ -576,6 +700,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おむかえ頼みますとバッグから覗く白い犬"
       },
@@ -589,6 +716,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おむかえ",
         "お願い",
@@ -608,6 +738,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "いまどこと地図を見る白い犬"
       },
@@ -621,6 +754,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "いまどこ",
         "地図",
@@ -637,6 +773,9 @@
         "calm"
       ],
       "id": "690134917",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "もうすぐつくと旗を持つ白い犬"
       },
@@ -650,6 +789,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "もうすぐつく",
         "到着",
@@ -666,6 +808,9 @@
         "excitement"
       ],
       "id": "690134918",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ついたとゴールテープを切る犬"
       },
@@ -679,6 +824,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ついた",
         "到着",
@@ -695,6 +843,9 @@
         "love"
       ],
       "id": "690134919",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "待ってますと微笑む白い犬"
       },
@@ -708,6 +859,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "待ってます",
         "待機",
@@ -723,6 +877,9 @@
         "joy"
       ],
       "id": "690134920",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "待っててねと伏せる犬"
       },
@@ -736,6 +893,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "待っててね",
         "待機",
@@ -752,6 +912,9 @@
         "joy"
       ],
       "id": "690134921",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "買い物とかごを持つ白い犬"
       },
@@ -765,6 +928,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "買い物",
         "ネギ",
@@ -783,6 +949,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "買うものあるかと尋ねる白い犬"
       },
@@ -796,6 +965,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "買うものある",
         "買い物",
@@ -815,6 +987,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ごはんどうすると尋ねる白い犬"
       },
@@ -828,6 +1004,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ごはん",
         "食事",
@@ -847,6 +1026,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "なに食べたいとメニューを見る白い犬"
       },
@@ -860,6 +1042,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "なに食べたい",
         "メニュー",
@@ -876,6 +1061,9 @@
         "joy"
       ],
       "id": "690134925",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おふろはいると泡に包まれる犬"
       },
@@ -889,6 +1077,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おふろ",
         "お風呂",
@@ -905,6 +1096,9 @@
         "love"
       ],
       "id": "690134926",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おふろ入ってねとシャワーを持つ白い犬"
       },
@@ -918,6 +1112,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おふろ",
         "シャワー",
@@ -937,6 +1134,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "写真送ってと写る白い犬"
       },
@@ -950,6 +1150,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "写真送って",
         "写真",
@@ -969,6 +1173,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ねるとナイトキャップをかぶる白い犬"
       },
@@ -982,6 +1190,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ねる",
         "就寝",
@@ -1001,6 +1212,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ごはん食べてねとハンバーグを持つ白い犬"
       },
@@ -1014,6 +1229,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ごはん食べてね",
         "ハンバーグ",
@@ -1030,6 +1248,10 @@
         "calm"
       ],
       "id": "690134930",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "食べて帰るねとラーメンを食べる白い犬"
       },
@@ -1043,6 +1265,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "食べて帰るね",
         "ラーメン",
@@ -1062,6 +1287,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "先寝てねと丸まる犬"
       },
@@ -1075,6 +1303,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "先寝てね",
         "就寝",
@@ -1091,6 +1322,10 @@
         "excitement"
       ],
       "id": "690134932",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "寄り道しますと光る黒い犬"
       },
@@ -1104,6 +1339,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "寄り道",
         "連絡",
@@ -1119,6 +1358,9 @@
         "tired"
       ],
       "id": "690134933",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ねたと眠る白い犬"
       },
@@ -1132,6 +1374,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ねた",
         "寝かしつけ",
@@ -1148,6 +1393,9 @@
         "calm"
       ],
       "id": "690134934",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おきたとガラガラを持つ白い犬"
       },
@@ -1161,6 +1409,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おきた",
         "起床",
@@ -1177,6 +1428,10 @@
         "calm"
       ],
       "id": "690134935",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ごはん食べたと食べる白い犬"
       },
@@ -1190,6 +1445,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ごはん食べた",
         "食事",
@@ -1206,6 +1464,9 @@
         "fear"
       ],
       "id": "690134936",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "吐いたと知らせる白い犬"
       },
@@ -1219,6 +1480,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "吐いた",
         "体調",

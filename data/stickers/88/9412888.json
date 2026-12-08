@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、返答・同意・お願いなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +20,9 @@
       "id": "243103110",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "何時にカエル？"
@@ -24,6 +37,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "何時に帰る",
         "帰宅",
@@ -43,6 +59,9 @@
       "id": "243103111",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "今ドコ？"
@@ -78,6 +97,9 @@
         "answer",
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "今からカエルよー"
       },
@@ -110,6 +132,9 @@
       "id": "243103113",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "まってろよー"
@@ -145,6 +170,9 @@
         "apology",
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おそくなりマス"
       },
@@ -158,6 +186,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "遅くなります",
         "謝罪",
@@ -179,6 +210,10 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "おつかれサマ"
       },
@@ -192,6 +227,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お疲れ様",
         "労い",
@@ -211,6 +249,9 @@
       "intent": [
         "farewell",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "オフロいってきます"
@@ -245,6 +286,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "コレおねがい"
       },
@@ -278,6 +322,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おねがいしマス"
       },
@@ -291,6 +338,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "お願いします",
         "合掌",
@@ -312,6 +362,9 @@
         "thanks",
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "丁寧にお辞儀"
       },
@@ -325,6 +378,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "お辞儀",
         "ペコリ",
@@ -346,6 +403,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "りょうかいデス"
       },
@@ -359,6 +419,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "了解",
         "オッケー",
@@ -378,6 +441,10 @@
       "id": "243103121",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ありがとう"
@@ -413,6 +480,9 @@
         "answer",
         "thanks"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "どういたしまして"
       },
@@ -446,6 +516,9 @@
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "イイネ"
@@ -481,6 +554,9 @@
         "thanks",
         "celebrate"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ウレシイ"
       },
@@ -513,6 +589,9 @@
       "id": "243103125",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "わくわく"
@@ -547,6 +626,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ご機嫌に振り返る"
       },
@@ -560,6 +642,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ご機嫌",
         "ルンルン",
@@ -580,6 +665,9 @@
       "intent": [
         "request",
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "つんつん"
@@ -615,6 +703,10 @@
         "thanks",
         "agree"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハートを飛ばす"
       },
@@ -647,6 +739,9 @@
       "id": "243103129",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "キャッ（照れ）"
@@ -682,6 +777,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ウインクで星を飛ばす"
       },
@@ -695,6 +794,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ウインク",
         "キラッ",
@@ -715,6 +817,9 @@
       "intent": [
         "question",
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "えーっ"
@@ -749,6 +854,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "冷や汗タラタラ"
       },
@@ -781,6 +889,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ごめんネ"
       },
@@ -794,6 +905,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ごめんね",
         "謝罪",
@@ -813,6 +928,9 @@
       "id": "243103134",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "魂が抜ける"
@@ -845,6 +963,9 @@
       "id": "243103135",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "うつむいて大粒の涙"
@@ -880,6 +1001,9 @@
         "question",
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "だいじょうぶ？"
       },
@@ -914,6 +1038,9 @@
         "request",
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "さみしいナー"
       },
@@ -946,6 +1073,11 @@
       "id": "243103138",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "オナカすいた…"
@@ -980,6 +1112,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "よだれを垂らしてじーっ"
       },
@@ -1012,6 +1148,9 @@
       "id": "243103140",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "おさきデス"
@@ -1046,6 +1185,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぶー ぶー"
       },
@@ -1077,6 +1219,9 @@
       "id": "243103142",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ムッと怒る顔"
@@ -1110,6 +1255,9 @@
       "id": "243103143",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ホー"
@@ -1145,6 +1293,9 @@
         "answer",
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ホッ"
       },
@@ -1178,6 +1329,9 @@
       "intent": [
         "celebrate",
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "パチ パチ"
@@ -1213,6 +1367,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "OK"
       },
@@ -1247,6 +1404,9 @@
         "no",
         "refuse"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "NO"
       },
@@ -1260,6 +1420,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "NO",
         "ダメ",
@@ -1279,6 +1442,9 @@
       "id": "243103148",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "オハヨー"
@@ -1312,6 +1478,9 @@
       "id": "243103149",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "おやすみナサイ"

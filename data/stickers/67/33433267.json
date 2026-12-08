@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、別れ・おやすみ・返答・お礼などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -7,9 +17,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "830135161",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "human",
+        "text_only",
+        "object"
       ],
       "name": {
         "ja": "了解です 敬礼おばあちゃん"
@@ -36,7 +52,8 @@
         "敬礼",
         "デカ文字",
         "日常"
-      ]
+      ],
+      "text_ja": "了解です"
     },
     {
       "description": {
@@ -48,6 +65,10 @@
       "id": "830135162",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "text_only"
       ],
       "name": {
         "ja": "はーい 手を挙げるおばあちゃん"
@@ -87,6 +108,10 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "human",
+        "text_only"
+      ],
       "name": {
         "ja": "大丈夫 グッドサインのおばあちゃん"
       },
@@ -125,6 +150,11 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "human",
+        "food",
+        "text_only"
+      ],
       "name": {
         "ja": "おつかれさま お茶を持つおばあちゃん"
       },
@@ -144,6 +174,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おつかれさま",
         "おばあちゃん",
@@ -162,6 +195,9 @@
       "id": "830135165",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "おはようございます 両手を揃えるおばあちゃん"
@@ -182,6 +218,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おはようございます",
         "おばあちゃん",
@@ -200,6 +239,10 @@
       "id": "830135166",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "text_only"
       ],
       "name": {
         "ja": "こんにちは 手を振るおばあちゃん"
@@ -239,6 +282,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human",
+        "text_only"
+      ],
       "name": {
         "ja": "ありがとうございます 合掌おばあちゃん"
       },
@@ -258,6 +305,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ありがとうございます",
         "おばあちゃん",
@@ -276,6 +326,9 @@
       "id": "830135168",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ありがとね お辞儀おばあちゃん"
@@ -296,6 +349,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ありがとね",
         "おばあちゃん",
@@ -314,6 +370,10 @@
       "id": "830135169",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "text_only"
       ],
       "name": {
         "ja": "助かりました 手を合わせるおばあちゃん"
@@ -334,6 +394,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "助かりました",
         "おばあちゃん",
@@ -352,6 +415,10 @@
       "id": "830135170",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human",
+        "text_only"
       ],
       "name": {
         "ja": "えらいね 拍手するおばあちゃん"
@@ -391,6 +458,11 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "human",
+        "nature",
+        "text_only"
+      ],
       "name": {
         "ja": "いいね 花丸ボードのおばあちゃん"
       },
@@ -429,6 +501,11 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "human",
+        "nature",
+        "text_only"
+      ],
       "name": {
         "ja": "元気よ キラキラ親指おばあちゃん"
       },
@@ -448,6 +525,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "元気よ",
         "おばあちゃん",
@@ -466,6 +546,10 @@
       "id": "830135173",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human",
+        "text_only"
       ],
       "name": {
         "ja": "行ってきます バッグを持つおばあちゃん"
@@ -505,6 +589,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "human",
+        "text_only"
+      ],
       "name": {
         "ja": "行ってらっしゃい 手を振るおばあちゃん"
       },
@@ -540,6 +628,10 @@
         "calm"
       ],
       "id": "830135175",
+      "motif": [
+        "human",
+        "text_only"
+      ],
       "name": {
         "ja": "出かけています えんじ服のおばあちゃん"
       },
@@ -575,6 +667,9 @@
         "calm"
       ],
       "id": "830135176",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "病院の日です 待合室のおばあちゃん"
       },
@@ -612,6 +707,10 @@
       "id": "830135177",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "text_only"
       ],
       "name": {
         "ja": "よろしくね 手を上げるおばあちゃん"
@@ -651,6 +750,10 @@
       "intent": [
         "ok"
       ],
+      "motif": [
+        "human",
+        "text_only"
+      ],
       "name": {
         "ja": "わかりました キラッと手を開くおばあちゃん"
       },
@@ -670,6 +773,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "わかりました",
         "おばあちゃん",
@@ -688,6 +795,10 @@
       "id": "830135179",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "text_only"
       ],
       "name": {
         "ja": "お願いします 手を合わせるおばあちゃん"
@@ -708,6 +819,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お願いします",
         "おばあちゃん",
@@ -726,6 +840,10 @@
       "id": "830135180",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "human",
+        "text_only"
       ],
       "name": {
         "ja": "お任せします 両手を広げるおばあちゃん"
@@ -746,6 +864,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お任せします",
         "おばあちゃん",
@@ -764,6 +885,11 @@
       "id": "830135181",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "food",
+        "text_only"
       ],
       "name": {
         "ja": "無理しないでね ロッキングチェアのおばあちゃん"
@@ -803,6 +929,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "human",
+        "text_only"
+      ],
       "name": {
         "ja": "気をつけて 両手を広げるおばあちゃん"
       },
@@ -841,6 +971,10 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "human",
+        "text_only"
+      ],
       "name": {
         "ja": "がんばってください 両手を上げるおばあちゃん"
       },
@@ -860,6 +994,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "がんばってください",
         "おばあちゃん",
@@ -878,6 +1015,10 @@
       "id": "830135184",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "text_only"
       ],
       "name": {
         "ja": "がんばります ガッツポーズのおばあちゃん"
@@ -898,6 +1039,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "がんばります",
         "おばあちゃん",
@@ -914,6 +1058,11 @@
         "calm"
       ],
       "id": "830135185",
+      "motif": [
+        "human",
+        "food",
+        "text_only"
+      ],
       "name": {
         "ja": "待ってます お茶を待つおばあちゃん"
       },
@@ -949,6 +1098,11 @@
         "calm"
       ],
       "id": "830135186",
+      "motif": [
+        "human",
+        "text_only",
+        "object"
+      ],
       "name": {
         "ja": "待っててね 電話するおばあちゃん"
       },
@@ -984,6 +1138,10 @@
         "tired"
       ],
       "id": "830135187",
+      "motif": [
+        "human",
+        "text_only"
+      ],
       "name": {
         "ja": "つかれたー 汗を拭くおばあちゃん"
       },
@@ -1021,6 +1179,10 @@
       "id": "830135188",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "text_only"
       ],
       "name": {
         "ja": "お大事にね 枕とタオルのおばあちゃん"
@@ -1060,6 +1222,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "家にいます 窓から手を振るおばあちゃん"
       },
@@ -1097,6 +1263,9 @@
       "id": "830135190",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "今から行きます ドアから出るおばあちゃん"
@@ -1136,6 +1305,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "迎えに行くね 黄色い車のおばあちゃん"
       },
@@ -1155,6 +1328,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "retro"
+      ],
       "tags": [
         "迎えに行くね",
         "おばあちゃん",
@@ -1173,6 +1349,10 @@
       "id": "830135192",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human",
+        "text_only"
       ],
       "name": {
         "ja": "すみません 頭を下げるおばあちゃん"
@@ -1193,6 +1373,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "すみません",
         "おばあちゃん",
@@ -1211,6 +1394,10 @@
       "id": "830135193",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "連絡ありがとう スマホを見るおばあちゃん"
@@ -1250,6 +1437,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "また連絡します スマホを掲げるおばあちゃん"
       },
@@ -1269,6 +1460,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "また連絡します",
         "おばあちゃん",
@@ -1287,6 +1481,10 @@
       "id": "830135195",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "おやすみなさい 布団で眠るおばあちゃん"
@@ -1307,6 +1505,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "おやすみなさい",
         "おばあちゃん",
@@ -1325,6 +1526,10 @@
       "id": "830135196",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human",
+        "text_only"
       ],
       "name": {
         "ja": "ではでは 壁から手を振るおばあちゃん"
@@ -1364,6 +1569,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "ありがとう嬉しいわ 花束のおばあちゃん"
       },
@@ -1399,6 +1608,10 @@
         "love"
       ],
       "id": "830135198",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "嬉しいわ ハートに囲まれたおばあちゃん"
       },
@@ -1418,6 +1631,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "嬉しいわ",
         "ハート",
@@ -1436,6 +1652,11 @@
       "id": "830135199",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "text_only"
       ],
       "name": {
         "ja": "おめでとう 花束を持つおばあちゃん"
@@ -1456,6 +1677,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おめでとう",
         "花束",
@@ -1474,6 +1698,10 @@
       "id": "830135200",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "おめでとうございます ケーキのおばあちゃん"

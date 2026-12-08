@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、お祝い・あいさつ・お礼などのやり取りに使えるフォーマルな敬語表現のスタンプセット（全40種）。"
+    },
+    "tone": "formal"
+  },
   "items": [
     {
       "description": {
@@ -12,6 +22,9 @@
       "intent": [
         "celebrate",
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "門松と富士山のあけましておめでとうございます"
@@ -47,6 +60,9 @@
         "celebrate",
         "greeting"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "梅の花と寿の扇子が彩る謹賀新年"
       },
@@ -75,10 +91,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "254868072",
       "intent": [
         "celebrate",
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "市松模様と桜に囲まれた新春あけましておめでとう"
@@ -99,7 +119,8 @@
         "あけましておめでとう",
         "市松模様",
         "年賀"
-      ]
+      ],
+      "text_ja": "新春"
     },
     {
       "description": {
@@ -114,6 +135,9 @@
         "celebrate",
         "greeting"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "夜空の花火と鏡餅のHAPPY NEW YEAR"
       },
@@ -127,6 +151,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "お正月",
         "HAPPYNEWYEAR",
@@ -143,10 +170,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "254868074",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "ウグイスと富士山が並ぶ本年もよろしくお願いします"
@@ -167,7 +199,8 @@
         "富士山",
         "門松",
         "年賀"
-      ]
+      ],
+      "text_ja": "本年もよろしくお願いします"
     },
     {
       "description": {
@@ -182,6 +215,10 @@
         "thanks",
         "greeting"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "紅白格子枠の昨年はお世話になりました"
       },
@@ -195,6 +232,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お正月",
         "昨年はお世話になりました",
@@ -216,6 +256,9 @@
         "thanks",
         "greeting"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "市松枠と門松の昨年はありがとうございました"
       },
@@ -229,6 +272,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お正月",
         "ありがとうございました",
@@ -245,9 +291,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "254868077",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "花火背景の今年もよろしくー新春スタンプ"
@@ -262,13 +312,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "お正月",
         "今年もよろしく",
         "花火",
         "新春",
         "年賀"
-      ]
+      ],
+      "text_ja": "今年もよろしくー"
     },
     {
       "description": {
@@ -282,6 +336,9 @@
       "intent": [
         "celebrate",
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "だるまとクラッカーに囲まれたあけおめ"
@@ -311,10 +368,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "254868079",
       "intent": [
         "celebrate",
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ピンクの桜背景のあけましておめでとう"
@@ -329,13 +390,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "お正月",
         "あけましておめでとう",
         "桜",
         "ピンク",
         "年賀"
-      ]
+      ],
+      "text_ja": "あけましておめでとう"
     },
     {
       "description": {
@@ -345,9 +410,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "254868080",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "桜が舞うピンク背景の昨年はありがとー"
@@ -362,13 +431,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "お正月",
         "ありがとう",
         "桜",
         "ピンク",
         "お礼"
-      ]
+      ],
+      "text_ja": "昨年はありがとー"
     },
     {
       "description": {
@@ -378,9 +451,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "254868081",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "お年玉袋のイラストと期待してるっの文字"
@@ -401,7 +479,8 @@
         "期待してる",
         "ポチ袋",
         "おねだり"
-      ]
+      ],
+      "text_ja": "お年玉"
     },
     {
       "description": {
@@ -414,6 +493,9 @@
       "id": "254868082",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "絵馬と鏡餅に囲まれたことよろの文字"
@@ -444,9 +526,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "254868083",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "桜模様のピンク背景に今年もよろしくー"
@@ -461,13 +547,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "お正月",
         "今年もよろしく",
         "桜",
         "ピンク",
         "挨拶"
-      ]
+      ],
+      "text_ja": "今年もよろしくー"
     },
     {
       "description": {
@@ -477,10 +567,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "254868084",
       "intent": [
         "celebrate",
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "青い集中線と門松のあけおめことよろ"
@@ -501,7 +595,8 @@
         "ことよろ",
         "門松",
         "年賀"
-      ]
+      ],
+      "text_ja": "あけおめ ことよろ"
     },
     {
       "description": {
@@ -511,7 +606,11 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "254868085",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "壱万円札の束とじゃじゃ〜ん！のイラスト"
       },
@@ -525,13 +624,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "お年玉",
         "一万円札",
         "じゃじゃーん",
         "お金",
         "ネタ"
-      ]
+      ],
+      "text_ja": "じゃじゃ〜ん"
     },
     {
       "description": {
@@ -544,6 +647,9 @@
       "id": "254868086",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "雪だるまがお辞儀する今年はお世話になりました"
@@ -558,6 +664,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "年末",
         "雪だるま",
@@ -578,6 +687,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "町並み背景の雪だるまと今年もありがとうございました"
       },
@@ -591,6 +703,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "年末",
         "雪だるま",
@@ -610,6 +725,9 @@
       "id": "254868088",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "雪の窓辺の門松と来年もよろしくお願いします"
@@ -644,6 +762,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "色とりどりの花とハートの今年はありがとう"
       },
@@ -657,6 +779,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "年末",
         "今年はありがとう",
@@ -676,6 +802,10 @@
       "id": "254868090",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "お歳暮の熨斗袋と感謝・今年もありがとう"
@@ -706,9 +836,13 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "254868091",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "大きなピンクハートと門松の来年もよろしく"
@@ -723,13 +857,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "年末",
         "来年もよろしく",
         "ハート",
         "門松",
         "挨拶"
-      ]
+      ],
+      "text_ja": "来年もよろしく"
     },
     {
       "description": {
@@ -740,6 +878,9 @@
         "sadness"
       ],
       "id": "254868092",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "大晦日の除夜の鐘と今年も終わりだねーゴ〜ン"
       },
@@ -774,6 +915,9 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "こたつと年越しそばのあるよいお年をー"
       },
@@ -804,6 +948,9 @@
         "tired"
       ],
       "id": "254868094",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "雪の中で泣く雪だるまと年末年始仕事…です…"
       },
@@ -834,6 +981,9 @@
         "tired"
       ],
       "id": "254868095",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "滝涙の雪だるまと仕事いきたくない…のスタンプ"
       },
@@ -864,6 +1014,9 @@
         "tired"
       ],
       "id": "254868096",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ぎゅっと目をつぶり泣く雪だるまの明日も仕事…"
       },
@@ -894,6 +1047,9 @@
         "sadness"
       ],
       "id": "254868097",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "口を開けて青ざめる雪だるまの明日から仕事だ…"
       },
@@ -923,9 +1079,14 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "254868098",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "food",
+        "object"
       ],
       "name": {
         "ja": "ハート型チョコのHappy Valentineちゅっ"
@@ -946,7 +1107,8 @@
         "ハート",
         "HappyValentine",
         "イベント"
-      ]
+      ],
+      "text_ja": "Happy Valentine"
     },
     {
       "description": {
@@ -956,10 +1118,14 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "254868099",
       "intent": [
         "celebrate",
         "thanks"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "白いハート型クッキーのHappy White day"
@@ -980,7 +1146,8 @@
         "お返し",
         "HappyWhiteday",
         "イベント"
-      ]
+      ],
+      "text_ja": "Happy White day"
     },
     {
       "description": {
@@ -993,6 +1160,9 @@
       "id": "254868100",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "満月とカボチャお化けのHappy Halloween"
@@ -1027,6 +1197,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "雪空を駆けるサンタとトナカイのMerry Christmas"
       },
@@ -1059,6 +1233,10 @@
       "id": "254868102",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "卒業証書と桜の祝・卒業おめでとうスタンプ"
@@ -1093,6 +1271,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "桜型バッジと名札の祝・卒園おめでとう"
       },
@@ -1106,6 +1288,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "卒園",
         "卒園おめでとう",
@@ -1126,6 +1311,11 @@
       "id": "254868104",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "food",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "乾杯グラスと風船のHappy Weddingおめでとう"
@@ -1160,6 +1350,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "おくるみの赤ちゃんとヒヨコの出産おめでとう♪"
       },
@@ -1192,6 +1386,9 @@
       "id": "254868106",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "桜の合格スタンプ印とおめでとう"
@@ -1226,6 +1423,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "割れたくす玉と紙吹雪のやったねっ"
       },
@@ -1259,6 +1459,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "輝く赤いハートとありがとうのスタンプ"
       },
@@ -1272,6 +1475,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "ありがとう",
         "感謝",
@@ -1292,6 +1499,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "クラッカーとピンクハートの祝・おめでとう"
       },
@@ -1305,6 +1516,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おめでとう",
         "祝",

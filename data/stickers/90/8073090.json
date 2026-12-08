@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "family",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・断り・同意などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -99,6 +110,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "キリンの角がついたOKの文字"
       },
@@ -128,6 +142,9 @@
         "calm"
       ],
       "id": "199809034",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "大きくため息をつくピンクのブタ"
       },
@@ -141,6 +158,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ブタ",
         "ため息",
@@ -156,7 +176,11 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "199809035",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "鼻息荒く爆睡するブタ"
       },
@@ -170,12 +194,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ブタ",
         "ぐー",
         "睡眠",
         "爆睡"
-      ]
+      ],
+      "text_ja": "ぐー"
     },
     {
       "description": {
@@ -184,10 +212,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "199809036",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "目を閉じて簡潔に了解するブタ"
@@ -202,12 +234,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ブタ",
         "りょ",
         "了解",
         "OK"
-      ]
+      ],
+      "text_ja": "りょ"
     },
     {
       "description": {
@@ -218,6 +254,9 @@
         "calm"
       ],
       "id": "199809037",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "大口を開けて退屈するブタ"
       },
@@ -231,6 +270,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ブタ",
         "ひま",
@@ -291,6 +333,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "キリン",
         "ごめん",
@@ -355,6 +400,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "キリン",
         "ありがとう",
@@ -370,9 +418,13 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "199809042",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "目を丸くして聞き返すブタ"
@@ -392,7 +444,8 @@
         "え",
         "驚き",
         "聞き返す"
-      ]
+      ],
+      "text_ja": "え"
     },
     {
       "description": {
@@ -403,6 +456,9 @@
         "confusion"
       ],
       "id": "199809043",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ジト目でじっと睨むブタ"
       },
@@ -416,6 +472,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ブタ",
         "じとー",
@@ -433,6 +492,9 @@
         "fear"
       ],
       "id": "199809044",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "汗をかいて言い淀むピンクのブタ"
       },
@@ -446,6 +508,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ブタ",
         "えーっと",
@@ -466,6 +531,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ひづめで急ブレーキをかけるブタ"
       },
@@ -479,6 +548,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ブタ",
         "ちょっとまって",
@@ -527,6 +599,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "眼鏡をかけて考え込むキリン"
       },
@@ -557,6 +632,9 @@
         "excitement"
       ],
       "id": "199809048",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "目をキラキラさせて喜ぶキリン"
       },
@@ -570,6 +648,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "キリン",
         "わっほい",
@@ -616,6 +697,10 @@
         "joy"
       ],
       "id": "199809050",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "目をハートにして好意を伝えるブタ"
       },
@@ -629,6 +714,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ブタ",
         "すき",
@@ -644,9 +732,14 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "199809051",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "目をバツにして限界を訴えるブタ"
@@ -666,7 +759,8 @@
         "もうムリ",
         "限界",
         "疲れ"
-      ]
+      ],
+      "text_ja": "もうムリ"
     },
     {
       "description": {
@@ -678,6 +772,9 @@
       "id": "199809052",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "赤いハテナを浮かべて疑問を持つブタ"
@@ -692,6 +789,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ブタ",
         "ハテナ",
@@ -712,6 +812,9 @@
         "no",
         "refuse"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "バツの形に交差したブタ鼻の不正解"
       },
@@ -725,6 +828,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ブタ",
         "ブッブー",
@@ -740,6 +846,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "199809054",
       "name": {
         "ja": "含み笑いをする黄色いキリン"
@@ -759,7 +866,8 @@
         "フフフ",
         "笑い",
         "含み笑い"
-      ]
+      ],
+      "text_ja": "フフフフ"
     },
     {
       "description": {
@@ -862,6 +970,9 @@
         "joy"
       ],
       "id": "199809058",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "だらしない顔で笑うピンクのブタ"
       },
@@ -875,6 +986,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ブタ",
         "ぐへへ",
@@ -894,6 +1008,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "目を細めて小さく驚くブタ"
       },
@@ -907,6 +1024,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ブタ",
         "おっ",
@@ -922,6 +1042,9 @@
         "surprise"
       ],
       "id": "199809060",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "赤いビックリマークで大きく驚くブタ"
       },
@@ -935,6 +1058,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ブタ",
         "ビックリ",
@@ -951,6 +1077,10 @@
         "calm"
       ],
       "id": "199809061",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "キラキラを浮かべてうっとりするブタ"
       },
@@ -964,6 +1094,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "ブタ",
         "キラキラ",
@@ -1012,9 +1146,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "199809063",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "青いシルエットで勢いよく帰宅するブタ"
@@ -1034,7 +1172,8 @@
         "ただいま",
         "帰宅",
         "挨拶"
-      ]
+      ],
+      "text_ja": "ただいま"
     },
     {
       "description": {
@@ -1076,6 +1215,7 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "199809065",
       "name": {
         "ja": "無言の吹き出しを出す横顔のキリン"
@@ -1095,7 +1235,8 @@
         "無言",
         "吹き出し",
         "沈黙"
-      ]
+      ],
+      "text_ja": "・・・・"
     },
     {
       "description": {
@@ -1105,9 +1246,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "199809066",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "羽を生やして空を飛びながら祝うブタ"
@@ -1122,13 +1268,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ブタ",
         "おめでとう",
         "天使",
         "お祝い",
         "羽"
-      ]
+      ],
+      "text_ja": "おめでと"
     },
     {
       "description": {
@@ -1139,6 +1289,10 @@
         "love"
       ],
       "id": "199809067",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "羽を生やしてキラキラ昇天するブタ"
       },
@@ -1152,6 +1306,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "ブタ",
         "羽",
@@ -1169,6 +1327,9 @@
         "sadness"
       ],
       "id": "199809068",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "下から顔を出して魂が抜けるブタ"
       },
@@ -1182,6 +1343,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ブタ",
         "魂",
@@ -1202,6 +1366,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "下から顔を出して意気込むブタ"
       },
@@ -1215,6 +1382,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ブタ",
         "がんばる",

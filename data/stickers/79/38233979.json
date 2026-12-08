@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "関西弁",
+    "summary": {
+      "ja": "動物キャラクターを中心に、同意・返答・質問などのやり取りに使えるくだけたネット・若者風表現（関西弁）のスタンプセット（全40種）。"
+    },
+    "tone": "slang"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +21,11 @@
       "id": "937924849",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "おはよ！と翼を上げるインコ"
@@ -24,6 +40,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "インコ",
         "鳥",
@@ -40,10 +59,15 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "937924850",
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "おやすみとうつ伏せで眠るインコ"
@@ -63,7 +87,8 @@
         "鳥",
         "おやすみ",
         "睡眠"
-      ]
+      ],
+      "text_ja": "Zzz"
     },
     {
       "description": {
@@ -78,6 +103,9 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おつかれ！とため息をつくインコ"
       },
@@ -91,6 +119,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "インコ",
         "鳥",
@@ -109,6 +140,11 @@
       "id": "937924852",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "ありがとー！と跳ねて喜ぶインコ"
@@ -142,6 +178,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ごめん！と冷や汗で伏せるインコ"
       },
@@ -174,6 +213,9 @@
         "request",
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "よろしく！と翼を振るインコ"
       },
@@ -187,6 +229,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "インコ",
         "鳥",
@@ -207,6 +252,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "了解！と敬礼するインコ"
       },
@@ -220,6 +268,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "インコ",
         "鳥",
@@ -238,6 +289,9 @@
       "id": "937924856",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "またねーと手を振るインコ"
@@ -271,6 +325,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "はーい！と両翼を広げて跳ねるインコ"
       },
@@ -303,6 +360,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ちょい待ち！と汗をかいて止めるインコ"
       },
@@ -333,6 +393,9 @@
       "id": "937924859",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "それなとジト目で同意するインコ"
@@ -365,6 +428,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "わかるわ〜と胸に手を当てるインコ"
       },
@@ -392,9 +458,13 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "937924861",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "マジで？と目を見開いて驚くインコ"
@@ -414,7 +484,8 @@
         "鳥",
         "驚き",
         "マジで"
-      ]
+      ],
+      "text_ja": "マジで？"
     },
     {
       "description": {
@@ -427,6 +498,9 @@
       "id": "937924862",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "えっ？と首を伸ばして聞き返すインコ"
@@ -460,6 +534,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "たしかに！と腕組みして納得するインコ"
       },
@@ -473,6 +550,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "インコ",
         "鳥",
@@ -492,6 +572,10 @@
       "intent": [
         "agree",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "なるほどねと電球を灯すインコ"
@@ -523,6 +607,9 @@
       "id": "937924865",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "そーなんだとぽかんと聞くインコ"
@@ -556,6 +643,10 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "いいじゃん！と星を指すインコ"
       },
@@ -584,7 +675,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "937924867",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "草と仰向けで笑い転げるインコ"
       },
@@ -603,7 +698,8 @@
         "鳥",
         "草",
         "爆笑"
-      ]
+      ],
+      "text_ja": "草"
     },
     {
       "description": {
@@ -616,6 +712,9 @@
       "id": "937924868",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "それで？とジト目で続きを促すインコ"
@@ -649,6 +748,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ほんとかよ？と疑うインコ"
       },
@@ -680,6 +782,9 @@
       "id": "937924870",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "はいはいと適当にあしらうインコ"
@@ -713,6 +818,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "やったー!!と星に囲まれて跳ねるインコ"
       },
@@ -745,6 +854,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "最高!!と両翼を突き上げるインコ"
       },
@@ -773,6 +886,9 @@
         "excitement"
       ],
       "id": "937924873",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "うおお！と叫んで暴れるインコ"
       },
@@ -806,6 +922,9 @@
         "refuse",
         "no"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "むりぃぃとぺたんこに潰れるインコ"
       },
@@ -834,6 +953,9 @@
         "sadness"
       ],
       "id": "937924875",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "しょぼん…と涙をこぼすインコ"
       },
@@ -863,9 +985,13 @@
         "surprise",
         "anger"
       ],
+      "has_text": true,
       "id": "937924876",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "なんでやねん！と鋭くツッコむインコ"
@@ -880,12 +1006,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "dialect"
+      ],
       "tags": [
         "インコ",
         "鳥",
         "なんでやねん",
         "ツッコミ"
-      ]
+      ],
+      "text_ja": "なんでやねん！"
     },
     {
       "description": {
@@ -896,6 +1027,9 @@
         "sadness"
       ],
       "id": "937924877",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "しんどいとため息で伏せるインコ"
       },
@@ -928,6 +1062,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "すごすぎ！と目を輝かせるインコ"
       },
@@ -941,6 +1078,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "インコ",
         "鳥",
@@ -956,6 +1096,9 @@
         "anger"
       ],
       "id": "937924879",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぐぬぬ…と怒りで震えるインコ"
       },
@@ -986,6 +1129,9 @@
         "excitement"
       ],
       "id": "937924880",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "わっはっは！とひっくり返って笑うインコ"
       },
@@ -1014,6 +1160,9 @@
         "calm"
       ],
       "id": "937924881",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "知らんけどとそっぽ向くインコ"
       },
@@ -1027,6 +1176,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "dialect"
+      ],
       "tags": [
         "インコ",
         "鳥",
@@ -1043,6 +1195,9 @@
         "excitement"
       ],
       "id": "937924882",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "どやぁと胸を張るインコ"
       },
@@ -1056,6 +1211,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "インコ",
         "鳥",
@@ -1071,6 +1229,9 @@
         "tired"
       ],
       "id": "937924883",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "やる気ゼロと溶けて床に広がるインコ"
       },
@@ -1099,6 +1260,9 @@
         "tired"
       ],
       "id": "937924884",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "だるすぎとため息をついて寝転ぶインコ"
       },
@@ -1130,6 +1294,9 @@
       "id": "937924885",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "お、おう…と冷や汗でたじろぐインコ"
@@ -1163,6 +1330,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "どしたん？と気だるげに尋ねるインコ"
       },
@@ -1195,6 +1365,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "天才か？と頭に翼を当てて驚くインコ"
       },
@@ -1226,6 +1400,9 @@
       "id": "937924888",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "なんもしてないと冷や汗でとぼけるインコ"

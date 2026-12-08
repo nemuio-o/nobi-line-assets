@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、お願い・了解・OK・返答などのやり取りに使えるユーモア・ノリの良い表現のスタンプセット（全40種）。"
+    },
+    "tone": "playful"
+  },
   "items": [
     {
       "description": {
@@ -40,6 +51,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "255950527",
       "intent": [
         "ok",
@@ -64,7 +76,8 @@
         "返事",
         "承諾",
         "元気"
-      ]
+      ],
+      "text_ja": "はいな!!"
     },
     {
       "description": {
@@ -155,6 +168,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ロボット",
         "ちがう",
@@ -171,6 +187,7 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "255950531",
       "intent": [
         "thanks"
@@ -188,13 +205,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ロボット",
         "ありがとう",
         "感謝",
         "バンザイ",
         "お礼"
-      ]
+      ],
+      "text_ja": "ありがちょ!!"
     },
     {
       "description": {
@@ -205,6 +226,9 @@
         "excitement"
       ],
       "id": "255950532",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "尻尾のプラグから火花を散らすロボット"
       },
@@ -218,6 +242,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ロボット",
         "コンセント",
@@ -297,6 +324,7 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": false,
       "id": "255950535",
       "name": {
         "ja": "ハッとして振り返る白いロボット"
@@ -344,6 +372,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ロボット",
         "乾電池",
@@ -422,6 +453,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": false,
       "id": "255950539",
       "name": {
         "ja": "ちょこんと座って見つめる白いロボット"
@@ -436,6 +468,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ロボット",
         "お座り",
@@ -482,6 +517,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "255950541",
       "intent": [
         "encourage",
@@ -506,7 +542,8 @@
         "気合",
         "意気込み",
         "元気"
-      ]
+      ],
+      "text_ja": "がんばるだ!!"
     },
     {
       "description": {
@@ -549,6 +586,7 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "255950543",
       "intent": [
         "apology"
@@ -572,7 +610,8 @@
         "土下座",
         "謝罪",
         "反省"
-      ]
+      ],
+      "text_ja": "ごめんなさい"
     },
     {
       "description": {
@@ -642,6 +681,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "255950546",
       "intent": [
         "request"
@@ -665,7 +705,8 @@
         "おねだり",
         "笑顔",
         "お願い"
-      ]
+      ],
+      "text_ja": "ちょうだい"
     },
     {
       "description": {
@@ -675,6 +716,7 @@
         "calm",
         "surprise"
       ],
+      "has_text": false,
       "id": "255950547",
       "name": {
         "ja": "口元に両手を添えておすましするロボット"
@@ -689,6 +731,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ロボット",
         "おすまし",
@@ -705,6 +750,7 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "255950548",
       "name": {
         "ja": "頭をかいて照れるロボット「てれてれ」"
@@ -719,13 +765,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ロボット",
         "てれ",
         "照れ",
         "えへへ",
         "笑顔"
-      ]
+      ],
+      "text_ja": "てれ"
     },
     {
       "description": {
@@ -735,6 +785,7 @@
         "excitement",
         "confusion"
       ],
+      "has_text": true,
       "id": "255950549",
       "intent": [
         "question"
@@ -758,7 +809,8 @@
         "興味津々",
         "質問",
         "聞き耳"
-      ]
+      ],
+      "text_ja": "なに？なに？"
     },
     {
       "description": {
@@ -798,6 +850,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "255950551",
       "name": {
         "ja": "横目で企むロボット「ニヤリ」"
@@ -818,7 +871,8 @@
         "企み",
         "いたずら",
         "横目"
-      ]
+      ],
+      "text_ja": "ニヤリ"
     },
     {
       "description": {
@@ -860,6 +914,7 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "255950553",
       "intent": [
         "question"
@@ -883,7 +938,8 @@
         "疑問",
         "首かしげ",
         "質問"
-      ]
+      ],
+      "text_ja": "ん？"
     },
     {
       "description": {
@@ -983,6 +1039,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": false,
       "id": "255950557",
       "name": {
         "ja": "軽快に踊るご機嫌な白いロボット"
@@ -1014,6 +1071,9 @@
         "calm"
       ],
       "id": "255950558",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "音符を浮かべて歩くロボット「てくてく」"
       },
@@ -1043,6 +1103,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "255950559",
       "intent": [
         "ok",
@@ -1067,7 +1128,8 @@
         "敬礼",
         "承諾",
         "返事"
-      ]
+      ],
+      "text_ja": "了解!!なのです"
     },
     {
       "description": {
@@ -1106,7 +1168,11 @@
         "love",
         "joy"
       ],
+      "has_text": false,
       "id": "255950561",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "赤いハートに囲まれて浮かぶロボット"
       },
@@ -1180,6 +1246,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ロボット",
         "こまった",
@@ -1196,7 +1265,11 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "255950564",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "目を輝かせて喜ぶロボット「キラキラ」"
       },
@@ -1210,13 +1283,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ロボット",
         "キラキラ",
         "期待",
         "嬉しい",
         "笑顔"
-      ]
+      ],
+      "text_ja": "キラキラ"
     },
     {
       "description": {
@@ -1239,6 +1316,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ロボット",
         "ドアップ",

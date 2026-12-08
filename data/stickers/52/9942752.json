@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、応援・別れ・おやすみ・あいさつなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +21,11 @@
       "id": "260452470",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "ハートに囲まれてありがとうと微笑む浴衣の女の子"
@@ -25,6 +40,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "浴衣",
         "和装",
@@ -45,6 +63,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "お茶碗を持っておはようございますと挨拶する浴衣の女の子"
       },
@@ -58,6 +80,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "浴衣",
         "和装",
@@ -76,6 +102,9 @@
       "id": "260452472",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ウインクしてだねと同意する浴衣の女の子"
@@ -110,6 +139,9 @@
         "answer",
         "ok"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "片手を上げてはーいと返事する浴衣の女の子"
       },
@@ -139,7 +171,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "260452474",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "涙を浮かべてあはははと大笑いする浴衣の女の子"
       },
@@ -159,7 +195,8 @@
         "あははは",
         "爆笑",
         "笑顔"
-      ]
+      ],
+      "text_ja": "あははは"
     },
     {
       "description": {
@@ -172,6 +209,10 @@
       "id": "260452475",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "ビールジョッキを両手に持ちお疲れ様ですと言う女の子"
@@ -186,6 +227,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "和装",
         "ビール",
@@ -202,6 +246,10 @@
         "tired"
       ],
       "id": "260452476",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "畳の上でうちわに扇がれあついと言う女の子"
       },
@@ -231,6 +279,9 @@
         "anger"
       ],
       "id": "260452477",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "目をぎゅっと閉じてもう！と怒る浴衣の女の子"
       },
@@ -264,6 +315,9 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "正座してよろしくお願いしますと挨拶する女の子"
       },
@@ -277,6 +331,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "浴衣",
         "和装",
@@ -294,6 +351,9 @@
         "disgust"
       ],
       "id": "260452479",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "腕組みしてぐぬぬ…と悔しがる浴衣の女の子"
       },
@@ -323,9 +383,14 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "260452480",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "布団でスヤスヤ眠りおやすみと言う女の子"
@@ -346,7 +411,8 @@
         "睡眠",
         "スヤスヤ",
         "就寝"
-      ]
+      ],
+      "text_ja": "スヤスヤ"
     },
     {
       "description": {
@@ -356,7 +422,11 @@
         "joy",
         "surprise"
       ],
+      "has_text": true,
       "id": "260452481",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "頬に手を当ててあらと微笑む浴衣の女の子"
       },
@@ -370,13 +440,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "浴衣",
         "和装",
         "あら",
         "微笑み",
         "うっとり"
-      ]
+      ],
+      "text_ja": "あら"
     },
     {
       "description": {
@@ -390,6 +464,9 @@
       "intent": [
         "farewell",
         "comfort"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "心配そうな顔で気をつけてねと送る女の子"
@@ -421,6 +498,10 @@
         "joy"
       ],
       "id": "260452483",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "大きな赤いハートを抱える浴衣の女の子"
       },
@@ -434,6 +515,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "浴衣",
         "和装",
@@ -452,6 +536,9 @@
       "id": "260452484",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "にやりと笑ってやるねーと褒める浴衣の女の子"
@@ -481,10 +568,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "260452485",
       "intent": [
         "greeting",
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "襖の前で正座し失礼しますとお辞儀する女の子"
@@ -499,13 +590,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "浴衣",
         "和室",
         "失礼します",
         "正座",
         "お辞儀"
-      ]
+      ],
+      "text_ja": "失礼します"
     },
     {
       "description": {
@@ -515,9 +610,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "260452486",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "鉢巻と旗で頑張れと応援する浴衣の女の子"
@@ -532,6 +632,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "浴衣",
         "和装",
@@ -539,7 +642,8 @@
         "応援",
         "旗",
         "鉢巻"
-      ]
+      ],
+      "text_ja": "頑張れ"
     },
     {
       "description": {
@@ -550,6 +654,9 @@
         "disgust"
       ],
       "id": "260452487",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "半目でじーっと見つめる浴衣の女の子"
       },
@@ -580,6 +687,9 @@
         "anger"
       ],
       "id": "260452488",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "暗闇に沈んで無表情で見つめる女の子"
       },
@@ -593,6 +703,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "和装",
         "闇",
@@ -612,6 +725,9 @@
       "id": "260452489",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "目を赤く光らせては？と凄む女の子"
@@ -643,6 +759,9 @@
         "confusion"
       ],
       "id": "260452490",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "汗をかいてえへへと照れ笑いする女の子"
       },
@@ -673,6 +792,10 @@
         "surprise"
       ],
       "id": "260452491",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "横向きでへーと感心する浴衣の女の子"
       },
@@ -686,6 +809,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "浴衣",
         "和装",
@@ -705,6 +831,9 @@
       "id": "260452492",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ほうきを持って行ってらっしゃいと見送る女の子"
@@ -735,6 +864,9 @@
         "calm"
       ],
       "id": "260452493",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ジト目でほうほうと聞き入る女の子"
       },
@@ -764,10 +896,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "260452494",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "白い猫と了解しましたの看板を示す女の子"
@@ -788,7 +925,8 @@
         "猫",
         "看板",
         "承諾"
-      ]
+      ],
+      "text_ja": "了解しました"
     },
     {
       "description": {
@@ -797,7 +935,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "260452495",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "横目でチラッと様子を伺う女の子"
       },
@@ -817,7 +959,8 @@
         "チラッ",
         "横目",
         "様子見"
-      ]
+      ],
+      "text_ja": "チラッ"
     },
     {
       "description": {
@@ -828,6 +971,9 @@
         "surprise"
       ],
       "id": "260452496",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "汗を飛ばしてあわわ…と焦る浴衣の女の子"
       },
@@ -861,6 +1007,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "微笑みながら何してる？と尋ねる女の子"
       },
@@ -890,6 +1039,9 @@
         "sadness"
       ],
       "id": "260452498",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "涙目でぐすんと鼻をすする女の子"
       },
@@ -922,6 +1074,9 @@
       "id": "260452499",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "手をぽんっと叩いてなるほどと納得する女の子"
@@ -956,6 +1111,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "拳を握ってよしっグッと気合いを入れる女の子"
       },
@@ -969,6 +1127,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "浴衣",
         "和装",
@@ -985,6 +1146,11 @@
         "calm"
       ],
       "id": "260452501",
+      "motif": [
+        "animal",
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "瓦屋根の上で猫と満月を眺める後ろ姿の女の子"
       },
@@ -1015,7 +1181,11 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "260452502",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "目を閉じてにこっと優しく微笑む女の子"
       },
@@ -1029,13 +1199,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "浴衣",
         "和装",
         "にこっ",
         "笑顔",
         "ほっこり"
-      ]
+      ],
+      "text_ja": "にこっ"
     },
     {
       "description": {
@@ -1046,6 +1220,9 @@
         "surprise"
       ],
       "id": "260452503",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "青ざめてぎゃーと絶叫する浴衣の女の子"
       },
@@ -1074,10 +1251,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "260452504",
       "intent": [
         "celebrate",
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "笑顔でパチパチと拍手する浴衣の女の子"
@@ -1092,13 +1273,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "浴衣",
         "和装",
         "パチパチ",
         "拍手",
         "称賛"
-      ]
+      ],
+      "text_ja": "パチパチ"
     },
     {
       "description": {
@@ -1109,6 +1294,10 @@
         "sadness"
       ],
       "id": "260452505",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "スマホを見つめて困ったと悩む浴衣の女の子"
       },
@@ -1138,6 +1327,9 @@
         "anger"
       ],
       "id": "260452506",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "アップの鋭い目つきでぎろりと睨む女の子"
       },
@@ -1168,6 +1360,9 @@
         "fear"
       ],
       "id": "260452507",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "般若の面をつけて脅かす女の子"
       },
@@ -1197,6 +1392,11 @@
         "joy"
       ],
       "id": "260452508",
+      "motif": [
+        "human",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "般若の面を外してにっこり微笑む女の子"
       },
@@ -1210,6 +1410,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "和装",
         "般若",
@@ -1230,6 +1433,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "贈り物を掲げて暑中お見舞い申し上げますの女の子"
       },
@@ -1243,6 +1450,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "浴衣",
         "和装",

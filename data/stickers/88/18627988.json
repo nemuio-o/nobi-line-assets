@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、同意・了解・OK・別れ・おやすみなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +21,10 @@
       "id": "480522302",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "とさかをつけておはようございますと鳴く桜文鳥"
@@ -45,6 +60,11 @@
         "farewell",
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "ショートケーキを差し出しおつかれさまですと労う桜文鳥"
       },
@@ -58,6 +78,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "文鳥",
         "桜文鳥",
@@ -77,6 +100,10 @@
       "id": "480522304",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "もちっと座ってこんにちはーと挨拶する桜文鳥"
@@ -111,6 +138,11 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "ハートを浮かべてありがとと甘える桜文鳥"
       },
@@ -143,6 +175,10 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "汗を浮かべて深く頭を下げごめんなさいと謝る桜文鳥"
       },
@@ -156,6 +192,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "文鳥",
         "桜文鳥",
@@ -176,6 +215,10 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "止まり木で片足を上げて了解ですと敬礼する桜文鳥"
@@ -211,6 +254,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "丸く膨らんでモチろんっ!!と快諾する桜文鳥"
       },
@@ -245,6 +292,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "大股で歩き出し分かりましたと応じる桜文鳥"
       },
@@ -258,6 +309,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "文鳥",
         "桜文鳥",
@@ -277,6 +331,10 @@
       "id": "480522310",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "敬礼しながら大股で帰りますと歩く桜文鳥"
@@ -310,6 +368,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "翼を大きく振っていってらっしゃーいと見送る桜文鳥"
       },
@@ -338,10 +400,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "480522312",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "お尻にOKと書いて振り向く桜文鳥"
@@ -362,7 +429,8 @@
         "OK",
         "お尻",
         "承諾"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -375,6 +443,10 @@
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "フンを落としてNGと拒否する桜文鳥"
@@ -407,6 +479,10 @@
       "id": "480522314",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "お尻を向けてトコトコ去りではまた〜と別れる桜文鳥"
@@ -441,6 +517,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "振り返ってえ？とキョトンとする桜文鳥"
       },
@@ -474,6 +554,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "白文鳥と2羽並んでえ？と固まる桜文鳥"
       },
@@ -506,6 +590,11 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "頭を真横に倒してどういうコト？と首を傾げる桜文鳥"
       },
@@ -536,6 +625,10 @@
         "confusion"
       ],
       "id": "480522318",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "腕組みして上を向きう〜む…と考え込む桜文鳥"
       },
@@ -568,6 +661,10 @@
       "id": "480522319",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "止まり木で白文鳥とうんうんと頷く桜文鳥"
@@ -602,6 +699,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "飛び上がってやった〜!!と大喜びする桜文鳥"
       },
@@ -632,6 +733,10 @@
         "anger"
       ],
       "id": "480522321",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "眉を吊り上げてナヌッと睨む桜文鳥"
       },
@@ -662,6 +767,10 @@
         "joy"
       ],
       "id": "480522322",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ちょんまげ姿で脇息に寄りかかり申してみよと構える桜文鳥"
       },
@@ -694,6 +803,10 @@
       "id": "480522323",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "背中に顔を埋めてグーグー眠る桜文鳥"
@@ -728,6 +841,10 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "キラキラと親指を立ててグッドサインする桜文鳥"
       },
@@ -741,6 +858,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "文鳥",
         "桜文鳥",
@@ -758,6 +878,9 @@
         "joy"
       ],
       "id": "480522325",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "卵の殻からチラッと顔を覗かせる文鳥のヒナ"
       },
@@ -788,6 +911,10 @@
         "surprise"
       ],
       "id": "480522326",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "額を青くしてガタガタ震え恐怖する桜文鳥"
       },
@@ -817,6 +944,9 @@
         "surprise"
       ],
       "id": "480522327",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "目をまん丸に見開いてフリーズする文鳥のヒナ"
       },
@@ -847,6 +977,10 @@
         "confusion"
       ],
       "id": "480522328",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "冷や汗を垂らして気まずそうに目を逸らす桜文鳥"
       },
@@ -877,6 +1011,10 @@
         "surprise"
       ],
       "id": "480522329",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "冷や汗だくで見たなと焦る桜文鳥"
       },
@@ -910,6 +1048,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "うるうるの瞳であそぼ〜と両翼を広げるヒナ"
       },
@@ -923,6 +1064,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "文鳥",
         "ヒナ",
@@ -943,6 +1087,10 @@
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "両翼を高く広げて行きまーすと張り切る桜文鳥"
@@ -976,6 +1124,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "翼を羽ばたかせて今向かってますと飛ぶ桜文鳥"
       },
@@ -1006,6 +1158,10 @@
         "joy"
       ],
       "id": "480522333",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "濡れ羽にタオルを乗せておフロでましたと報告する桜文鳥"
       },
@@ -1036,6 +1192,11 @@
         "tired"
       ],
       "id": "480522334",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "じっと見つめておなかすいたと訴える桜文鳥"
       },
@@ -1049,6 +1210,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "文鳥",
         "桜文鳥",
@@ -1068,6 +1232,10 @@
       "id": "480522335",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "白文鳥と一緒になってがんばってー!!と応援する桜文鳥"
@@ -1103,6 +1271,10 @@
         "agree",
         "encourage"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "片翼を突き上げておーっと気合を入れる桜文鳥"
       },
@@ -1136,6 +1308,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "紙吹雪の中で両翼を上げえらいっと褒める桜文鳥"
       },
@@ -1166,6 +1342,11 @@
         "joy"
       ],
       "id": "480522338",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "赤いハートに囲まれ手を合わせてうっとりする桜文鳥"
       },
@@ -1196,6 +1377,10 @@
         "love"
       ],
       "id": "480522339",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "少女漫画風に目をキラキラ輝かせる桜文鳥"
       },
@@ -1209,6 +1394,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "文鳥",
         "桜文鳥",
@@ -1226,6 +1414,11 @@
         "love"
       ],
       "id": "480522340",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "頬を染めてえへへと照れ笑いする桜文鳥"
       },
@@ -1239,6 +1432,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "文鳥",
         "桜文鳥",
@@ -1256,6 +1452,10 @@
         "calm"
       ],
       "id": "480522341",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "うつ伏せで足をばたばたさせフンフフーンとご機嫌な桜文鳥"
       },

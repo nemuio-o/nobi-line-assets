@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "partner"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、同意・返答・あいさつなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +21,10 @@
       "id": "261061990",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "ありさですと挨拶するピンクドレスの女の子"
@@ -24,6 +39,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ありさ",
         "女の子",
@@ -39,9 +57,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "261061991",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "窓を開けておはよーありさだよと挨拶する女の子"
@@ -56,13 +78,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ありさ",
         "おはよう",
         "窓",
         "朝の挨拶",
         "女の子"
-      ]
+      ],
+      "text_ja": "おはよー ありさだよ"
     },
     {
       "description": {
@@ -72,9 +98,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "261061992",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "ARISAハートを抱えてHello.と挨拶する女の子"
@@ -89,13 +120,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ありさ",
         "Hello",
         "ハート",
         "挨拶",
         "女の子"
-      ]
+      ],
+      "text_ja": "ARISA"
     },
     {
       "description": {
@@ -105,9 +140,14 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "261061993",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "クマのぬいぐるみを抱いておやすみと言う女の子"
@@ -128,7 +168,8 @@
         "ぬいぐるみ",
         "就寝",
         "女の子"
-      ]
+      ],
+      "text_ja": "おやすみ"
     },
     {
       "description": {
@@ -138,9 +179,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "261061994",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "封筒から手を振ってまた連絡するねと言う女の子"
@@ -161,7 +207,8 @@
         "封筒",
         "手紙",
         "女の子"
-      ]
+      ],
+      "text_ja": "ありさより"
     },
     {
       "description": {
@@ -170,9 +217,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261061995",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "頭を下げておねがいしますと頼む女の子"
@@ -187,13 +239,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ありさ",
         "おねがいします",
         "お辞儀",
         "お願い",
         "女の子"
-      ]
+      ],
+      "text_ja": "おねがいします"
     },
     {
       "description": {
@@ -204,9 +260,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "261061996",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "ジャンプしてありがとうと感謝する女の子"
@@ -221,13 +282,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ありさ",
         "ありがとう",
         "感謝",
         "ジャンプ",
         "ハート"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -239,6 +304,9 @@
       "id": "261061997",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "しょんぼりごめんなさいと謝る女の子"
@@ -272,6 +340,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ウインクとOKサインでありさOK!!と言う女の子"
@@ -307,6 +378,9 @@
         "no",
         "refuse"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "汗をかいてありさNGですと断る女の子"
       },
@@ -320,6 +394,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ありさ",
         "NG",
@@ -335,10 +412,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "261062000",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "手を挙げて了解でーすと答える女の子"
@@ -359,7 +441,8 @@
         "返事",
         "笑顔",
         "女の子"
-      ]
+      ],
+      "text_ja": "了解でーす"
     },
     {
       "description": {
@@ -372,6 +455,10 @@
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "両手を上げてはーいと答える女の子"
@@ -402,9 +489,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "261062002",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "リボン屋根の家と今から出るよの煙"
@@ -425,7 +516,8 @@
         "家",
         "お出かけ",
         "待ち合わせ"
-      ]
+      ],
+      "text_ja": "ありさ"
     },
     {
       "description": {
@@ -437,6 +529,9 @@
       "id": "261062003",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "手を挙げて向かってまーすと伝える女の子"
@@ -471,6 +566,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "困り顔でありさ遅れますごめんなさいと謝る女の子"
       },
@@ -499,9 +597,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "261062005",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "スカートを押さえてありさ到着と伝える女の子"
@@ -516,13 +619,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ありさ",
         "到着",
         "待ち合わせ",
         "笑顔",
         "女の子"
-      ]
+      ],
+      "text_ja": "ありさ到着"
     },
     {
       "description": {
@@ -532,9 +639,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "261062006",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "頬杖をついていいねと微笑む女の子"
@@ -549,13 +661,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ありさ",
         "いいね",
         "ハート",
         "笑顔",
         "称賛"
-      ]
+      ],
+      "text_ja": "いいね"
     },
     {
       "description": {
@@ -565,9 +681,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "261062007",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "fightの旗を振ってがんばってねと応援する女の子"
@@ -588,7 +708,8 @@
         "応援",
         "旗",
         "fight"
-      ]
+      ],
+      "text_ja": "fight"
     },
     {
       "description": {
@@ -601,6 +722,9 @@
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "穏やかにうんと頷く女の子"
@@ -615,6 +739,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "ありさ",
         "うん",
@@ -632,6 +759,9 @@
         "confusion"
       ],
       "id": "261062009",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "真顔で・・・と黙り込む女の子"
       },
@@ -645,6 +775,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ありさ",
         "無言",
@@ -661,9 +794,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "261062010",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "カップを持っておつかれさまと労う女の子"
@@ -684,7 +822,8 @@
         "カップ",
         "労い",
         "女の子"
-      ]
+      ],
+      "text_ja": "おつかれさま"
     },
     {
       "description": {
@@ -694,10 +833,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "261062011",
       "intent": [
         "greeting",
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "斜め向きでペコリとお辞儀する女の子"
@@ -712,13 +855,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "ありさ",
         "ペコリ",
         "お辞儀",
         "挨拶",
         "女の子"
-      ]
+      ],
+      "text_ja": "ペコリ"
     },
     {
       "description": {
@@ -728,7 +876,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "261062012",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "座ってarisaハートをぎゅっと抱きしめる女の子"
       },
@@ -742,13 +895,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ありさ",
         "ハート",
         "愛情",
         "かわいい",
         "女の子"
-      ]
+      ],
+      "text_ja": "arisa"
     },
     {
       "description": {
@@ -758,7 +915,11 @@
         "sadness",
         "surprise"
       ],
+      "has_text": true,
       "id": "261062013",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "白黒になってガーンとショックを受ける女の子"
       },
@@ -772,13 +933,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "ありさ",
         "ガーン",
         "ショック",
         "モノクロ",
         "落ち込み"
-      ]
+      ],
+      "text_ja": "ガーン"
     },
     {
       "description": {
@@ -789,6 +954,10 @@
         "joy"
       ],
       "id": "261062014",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "瞳を輝かせてキラキラと感動する女の子"
       },
@@ -802,6 +971,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ありさ",
         "キラキラ",
@@ -818,6 +990,9 @@
         "sadness"
       ],
       "id": "261062015",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "涙をぬぐって泣く女の子"
       },
@@ -847,7 +1022,11 @@
         "sadness",
         "disgust"
       ],
+      "has_text": true,
       "id": "261062016",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "真顔でありさちゃん、すごくショックと落ち込む女の子"
       },
@@ -861,13 +1040,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ありさ",
         "ショック",
         "落ち込み",
         "真顔",
         "女の子"
-      ]
+      ],
+      "text_ja": "ありさちゃん、すごくショック。"
     },
     {
       "description": {
@@ -877,7 +1060,11 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "261062017",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "投げキッスでCHU♡と送る女の子"
       },
@@ -891,13 +1078,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ありさ",
         "CHU",
         "投げキッス",
         "キスマーク",
         "愛情"
-      ]
+      ],
+      "text_ja": "CHU♡"
     },
     {
       "description": {
@@ -906,7 +1097,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261062018",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ピンクの壁からじーっと見つめる女の子"
       },
@@ -920,13 +1115,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ありさ",
         "じー",
         "覗き見",
         "監視",
         "壁"
-      ]
+      ],
+      "text_ja": "ありさが見ている"
     },
     {
       "description": {
@@ -950,6 +1149,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "さっ",
         "隠れる",
@@ -967,6 +1169,9 @@
         "sadness"
       ],
       "id": "261062020",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "机に頬杖をついてはぁーっとため息をつく女の子"
       },
@@ -980,6 +1185,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ありさ",
         "ため息",
@@ -998,6 +1206,10 @@
         "excitement"
       ],
       "id": "261062021",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ハートに囲まれてだぁーいすきっ！と喜ぶ女の子"
       },
@@ -1011,6 +1223,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ありさ",
         "だぁいすき",
@@ -1030,6 +1245,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "口元に指を当てて？と疑問に思う女の子"
       },
@@ -1043,6 +1261,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ありさ",
         "ハテナ",
@@ -1059,6 +1280,9 @@
         "surprise"
       ],
       "id": "261062023",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "両手を広げて！！とびっくりする女の子"
       },
@@ -1088,9 +1312,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "261062024",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "両手を広げておめでとうと祝う女の子"
@@ -1105,13 +1334,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "ありさ",
         "おめでとう",
         "お祝い",
         "ハート",
         "女の子"
-      ]
+      ],
+      "text_ja": "＼おめでとう／"
     },
     {
       "description": {
@@ -1125,6 +1359,10 @@
       "id": "261062025",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "目をハートにしてありさのために！？と喜ぶ女の子"
@@ -1156,6 +1394,10 @@
         "joy"
       ],
       "id": "261062026",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "両手を上げてありさたのしみとワクワクする女の子"
       },
@@ -1185,9 +1427,14 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "261062027",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "両手を広げてありさたのしかったー♪と喜ぶ女の子"
@@ -1202,13 +1449,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ありさ",
         "たのしかった",
         "ハート",
         "余韻",
         "笑顔"
-      ]
+      ],
+      "text_ja": "ありさたのしかったー♪"
     },
     {
       "description": {
@@ -1219,6 +1470,10 @@
         "joy"
       ],
       "id": "261062028",
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "ピンクのバスタブで泡風呂に入る女の子"
       },
@@ -1232,6 +1487,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ありさ",
         "お風呂",
@@ -1252,6 +1510,10 @@
       "id": "261062029",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human",
+        "food"
       ],
       "name": {
         "ja": "ケーキを前にHappy Birthdayと祝う女の子"

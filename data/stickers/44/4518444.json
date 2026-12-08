@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、同意・あいさつ・質問などのやり取りに使えるくだけたネット・若者風表現のスタンプセット（全40種）。"
+    },
+    "tone": "slang"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,9 @@
       "id": "78285614",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「自宅待機中」と犬小屋から顔を出すティラノサウルススタンプ"
@@ -69,6 +83,9 @@
         "calm"
       ],
       "id": "78285616",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "「次、本気出すから…」と仰向けで寝転がる恐竜スタンプ"
       },
@@ -126,6 +143,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "78285618",
       "intent": [
         "agree"
@@ -147,7 +165,8 @@
         "恐竜",
         "了解",
         "返事"
-      ]
+      ],
+      "text_ja": "了解っす"
     },
     {
       "description": {
@@ -247,6 +266,9 @@
         "anger"
       ],
       "id": "78285622",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "「本気やで！！」と睨み合うティラノサウルスとトリケラトプススタンプ"
       },
@@ -371,6 +393,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「それだ！！」と指をさして閃く角竜スタンプ"
       },
@@ -398,6 +423,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "78285627",
       "intent": [
         "agree"
@@ -415,11 +441,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "恐竜",
         "はい",
         "返事"
-      ]
+      ],
+      "text_ja": "はいっ"
     },
     {
       "description": {
@@ -611,6 +641,9 @@
         "confusion"
       ],
       "id": "78285634",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "「見てますよー」と空から見下ろすプテラノドンスタンプ"
       },
@@ -726,6 +759,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「マジで！？」と驚く緑のパラサウロロフススタンプ"
       },
@@ -756,6 +792,9 @@
       "id": "78285639",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "「なんで？」と首をかしげるパキケファロサウルススタンプ"
@@ -789,6 +828,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "「おはよう」と朝日を浴びるアンキロサウルススタンプ"
       },
@@ -819,6 +861,9 @@
       "id": "78285641",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "「おやすみ」と夜空の下で眠るステゴサウルススタンプ"
@@ -852,6 +897,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "「ありがと〜」と飛び跳ねるモササウルススタンプ"
       },
@@ -883,6 +931,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "「ごくろうさまです」と声をかけるダンクルオステウススタンプ"
       },
@@ -896,6 +948,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ダンクルオステウス",
         "古代魚",
@@ -913,6 +968,9 @@
       "id": "78285644",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「それな！！」と共感する魚竜イクチオサウルススタンプ"
@@ -972,6 +1030,7 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "78285646",
       "intent": [
         "refuse"
@@ -993,7 +1052,8 @@
         "プレシオサウルス",
         "NO",
         "拒否"
-      ]
+      ],
+      "text_ja": "NO!!"
     },
     {
       "description": {
@@ -1020,6 +1080,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "恐竜",
         "竜脚類",
@@ -1079,6 +1142,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "恐竜",
         "ヴェロキラプトル",
@@ -1096,6 +1162,9 @@
       "id": "78285650",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "「準備おっけー！！」と軽トラに乗る恐竜スタンプ"
@@ -1125,6 +1194,9 @@
         "excitement"
       ],
       "id": "78285651",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "「たのしみだよー」とトラックの荷台で喜ぶ2匹の恐竜スタンプ"
       },

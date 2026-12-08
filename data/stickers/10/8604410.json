@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、断り・同意・返答などのやり取りに使えるユーモア・ノリの良い表現のスタンプセット（全40種）。"
+    },
+    "tone": "playful"
+  },
   "items": [
     {
       "description": {
@@ -9,6 +20,10 @@
         "tired"
       ],
       "id": "217233438",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "玉乗りしながら絶望する猫"
       },
@@ -22,6 +37,11 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "猫",
         "マンチカン",
@@ -43,6 +63,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "無表情で振り返る猫"
       },
@@ -56,6 +79,11 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "handdrawn",
+        "minimal"
+      ],
       "tags": [
         "猫",
         "マンチカン",
@@ -73,9 +101,13 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "217233440",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "お風呂に浸かって曖昧に答える猫"
@@ -97,7 +129,8 @@
         "お風呂",
         "温泉",
         "返事"
-      ]
+      ],
+      "text_ja": "ゆ"
     },
     {
       "description": {
@@ -112,6 +145,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "小さな旗を持って承諾する猫"
       },
@@ -125,6 +161,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "猫",
         "マンチカン",
@@ -142,6 +181,9 @@
         "calm"
       ],
       "id": "217233442",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "カップに入ってくつろぐ猫"
       },
@@ -155,6 +197,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "猫",
         "マンチカン",
@@ -175,6 +220,9 @@
       "id": "217233443",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "寝そべって諦める猫"
@@ -206,6 +254,9 @@
         "calm"
       ],
       "id": "217233444",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ヨーヨーを垂らして無言になる猫"
       },
@@ -219,6 +270,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "マンチカン",
@@ -239,6 +293,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "両手を合わせてお願いする猫"
       },
@@ -252,6 +309,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "猫",
         "マンチカン",
@@ -273,6 +333,10 @@
         "refuse",
         "no"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "傘をさして拒否する猫"
       },
@@ -286,6 +350,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "マンチカン",
@@ -308,6 +375,9 @@
         "refuse",
         "no"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "浮き輪をつけて止める猫"
       },
@@ -321,6 +391,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "マンチカン",
@@ -338,10 +411,14 @@
         "calm",
         "disgust"
       ],
+      "has_text": true,
       "id": "217233448",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "腕でバツを作って断る猫"
@@ -356,6 +433,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "マンチカン",
@@ -363,7 +443,8 @@
         "NG",
         "不可",
         "断る"
-      ]
+      ],
+      "text_ja": "×"
     },
     {
       "description": {
@@ -373,7 +454,11 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "217233449",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "口元に手を当てて笑う猫"
       },
@@ -387,13 +472,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "マンチカン",
         "うける",
         "笑い",
         "シュール"
-      ]
+      ],
+      "text_ja": "うける"
     },
     {
       "description": {
@@ -404,6 +493,9 @@
         "excitement"
       ],
       "id": "217233450",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "片手を挙げてポーズを決める猫"
       },
@@ -417,6 +509,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "マンチカン",
@@ -433,10 +528,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "217233451",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "両頬に手を当ててOKする猫"
@@ -457,7 +556,8 @@
         "OK",
         "了解",
         "承諾"
-      ]
+      ],
+      "text_ja": "OKOK"
     },
     {
       "description": {
@@ -470,6 +570,9 @@
       "intent": [
         "comfort",
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "頬杖をついて寝そべり励ます猫"
@@ -505,6 +608,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "両手に扇子を持って祝う猫"
       },
@@ -538,6 +644,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "丸い敷物の上で動かない猫"
       },
@@ -568,6 +677,9 @@
         "disgust"
       ],
       "id": "217233455",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "舌を出してあっかんべーする猫"
       },
@@ -597,7 +709,11 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "217233456",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "しゃがみ込んで心を病む猫"
       },
@@ -617,7 +733,8 @@
         "心が病む",
         "落ち込み",
         "悲しい"
-      ]
+      ],
+      "text_ja": "心が病む"
     },
     {
       "description": {
@@ -627,6 +744,9 @@
         "sadness"
       ],
       "id": "217233457",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "胸を押さえて痛がる猫"
       },
@@ -656,6 +776,11 @@
         "tired"
       ],
       "id": "217233458",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "星柄の布団に潜り込む猫"
       },
@@ -687,6 +812,9 @@
         "calm"
       ],
       "id": "217233459",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "扇風機の風を浴びて眠がる猫"
       },
@@ -717,6 +845,10 @@
         "calm"
       ],
       "id": "217233460",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "逆立ち気味にうつぶせて眠る猫"
       },
@@ -730,6 +862,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "マンチカン",
@@ -750,6 +885,9 @@
       "id": "217233461",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "手を振って別れを告げる猫"
@@ -781,6 +919,9 @@
         "disgust"
       ],
       "id": "217233462",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "寝転びながらクレームを考える猫"
       },
@@ -794,6 +935,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "マンチカン",
@@ -814,6 +958,10 @@
       "id": "217233463",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "花を見つめて会いたくないと言う猫"
@@ -845,7 +993,11 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "217233464",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "横に転がる猫"
       },
@@ -865,7 +1017,8 @@
         "ごろん",
         "くつろぎ",
         "寝転ぶ"
-      ]
+      ],
+      "text_ja": "ごろん"
     },
     {
       "description": {
@@ -875,6 +1028,9 @@
         "disgust"
       ],
       "id": "217233465",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "鼻をつまんで臭がる猫"
       },
@@ -888,6 +1044,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "マンチカン",
@@ -905,6 +1064,9 @@
         "confusion"
       ],
       "id": "217233466",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "サッカーボールの陰から覗く猫"
       },
@@ -935,6 +1097,9 @@
         "anger"
       ],
       "id": "217233467",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "画面端から見下ろすように言う猫"
       },
@@ -948,6 +1113,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "マンチカン",
@@ -967,6 +1135,9 @@
       "id": "217233468",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "飛行機にしがみついて移動する猫"
@@ -998,6 +1169,9 @@
         "sadness"
       ],
       "id": "217233469",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "敷物の上に倒れ込む猫"
       },
@@ -1027,7 +1201,11 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "217233470",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おならをして振り返る猫"
       },
@@ -1041,13 +1219,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "マンチカン",
         "おなら",
         "シュール",
         "ギャグ"
-      ]
+      ],
+      "text_ja": "プ〜"
     },
     {
       "description": {
@@ -1058,6 +1240,9 @@
         "confusion"
       ],
       "id": "217233471",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "立ち尽くしてぼーっとする猫"
       },
@@ -1088,6 +1273,9 @@
         "calm"
       ],
       "id": "217233472",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "無表情で笑い声を上げる猫"
       },
@@ -1101,6 +1289,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "マンチカン",
@@ -1119,6 +1310,10 @@
         "calm"
       ],
       "id": "217233473",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "キラキラに囲まれて佇む猫"
       },
@@ -1132,6 +1327,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "猫",
         "マンチカン",
@@ -1149,6 +1347,9 @@
         "tired"
       ],
       "id": "217233474",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "四つん這いでため息をつく猫"
       },
@@ -1183,6 +1384,9 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "猫じゃらしに手を伸ばして褒める猫"
       },
@@ -1213,6 +1417,9 @@
         "tired"
       ],
       "id": "217233476",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "箱の中に入って諦める猫"
       },
@@ -1246,6 +1453,10 @@
       "intent": [
         "refuse",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "頭にリボンをつけて忙しいと言う猫"

@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、同意・お祝い・あいさつなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +19,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "22122",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "親指を立ててグッド"
@@ -29,7 +44,8 @@
         "親指",
         "グッド",
         "赤と青"
-      ]
+      ],
+      "text_ja": "GOOD!"
     },
     {
       "description": {
@@ -39,6 +55,9 @@
         "excitement"
       ],
       "id": "22123",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ハンマーを掲げる"
       },
@@ -67,6 +86,9 @@
         "excitement"
       ],
       "id": "22124",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "歯を食いしばって力む"
       },
@@ -93,9 +115,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "22125",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "手を振ってハロー"
@@ -114,7 +140,8 @@
         "手を振る",
         "ハロー",
         "赤い髪"
-      ]
+      ],
+      "text_ja": "Hello!"
     },
     {
       "description": {
@@ -124,6 +151,9 @@
         "surprise"
       ],
       "id": "22126",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "カーテンの陰から顔を出す"
       },
@@ -153,6 +183,9 @@
       ],
       "id": "22127",
       "intent": [],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "片手を上げる"
       },
@@ -179,9 +212,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "22128",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "うつむいてソーリー"
@@ -200,7 +237,8 @@
         "謝罪",
         "うつむく",
         "赤い装甲"
-      ]
+      ],
+      "text_ja": "Sorry..."
     },
     {
       "description": {
@@ -211,6 +249,9 @@
         "excitement"
       ],
       "id": "22129",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "拳を突き出す"
       },
@@ -238,9 +279,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "22130",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "親指を立ててライク"
@@ -259,7 +304,8 @@
         "親指",
         "ライク",
         "ハンマー"
-      ]
+      ],
+      "text_ja": "LIKE!"
     },
     {
       "description": {
@@ -270,6 +316,9 @@
         "surprise"
       ],
       "id": "22131",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "盾で受け止める"
       },
@@ -298,6 +347,10 @@
         "joy"
       ],
       "id": "22132",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ハートでにっこり"
       },
@@ -311,6 +364,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハート",
         "笑顔",
@@ -325,6 +381,9 @@
         "anger"
       ],
       "id": "22133",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "悔しそうにうなる"
       },
@@ -353,6 +412,10 @@
         "calm"
       ],
       "id": "22134",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "腕を組んで考える"
       },
@@ -384,6 +447,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "みんなで食卓を囲む"
       },
@@ -411,7 +478,11 @@
         "excitement",
         "surprise"
       ],
+      "has_text": true,
       "id": "22136",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ハイパーに飛び出す"
       },
@@ -429,7 +500,8 @@
         "ハイパー",
         "飛ぶ",
         "青い光"
-      ]
+      ],
+      "text_ja": "HYPER"
     },
     {
       "description": {
@@ -439,9 +511,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "22137",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "こぶしでイエス"
@@ -460,7 +536,8 @@
         "こぶし",
         "イエス",
         "喜び"
-      ]
+      ],
+      "text_ja": "YES!"
     },
     {
       "description": {
@@ -473,6 +550,9 @@
       "id": "22138",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "電話で呼びかける"
@@ -501,6 +581,9 @@
         "anger"
       ],
       "id": "22139",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "拳を握って怒る"
       },
@@ -529,6 +612,9 @@
         "fear"
       ],
       "id": "22140",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "驚いて叫ぶ"
       },
@@ -557,6 +643,9 @@
         "excitement"
       ],
       "id": "22141",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "拳を握って身構える"
       },
@@ -588,6 +677,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "両手を広げて困る"
       },
@@ -615,6 +707,9 @@
         "calm"
       ],
       "id": "22143",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "背中合わせで立つ"
       },
@@ -643,6 +738,9 @@
         "surprise"
       ],
       "id": "22144",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "光を放って立つ"
       },
@@ -670,9 +768,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "22145",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "両手を上げてヤッター"
@@ -691,7 +793,8 @@
         "両手",
         "ヤッター",
         "喜び"
-      ]
+      ],
+      "text_ja": "YATTA!"
     },
     {
       "description": {
@@ -700,9 +803,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "22146",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "手を振ってバイバイ"
@@ -721,7 +828,8 @@
         "手を振る",
         "バイバイ",
         "飛び立つ"
-      ]
+      ],
+      "text_ja": "ByeBye"
     },
     {
       "description": {
@@ -731,7 +839,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "22147",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "声を張ってイエー"
       },
@@ -749,7 +861,8 @@
         "叫ぶ",
         "イエー",
         "青い服"
-      ]
+      ],
+      "text_ja": "Yeaah!"
     },
     {
       "description": {
@@ -759,7 +872,12 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "22148",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "お腹を空かせる"
       },
@@ -777,7 +895,8 @@
         "空腹",
         "緑色",
         "フォーク"
-      ]
+      ],
+      "text_ja": "HUNGRY"
     },
     {
       "description": {
@@ -788,6 +907,9 @@
         "calm"
       ],
       "id": "22149",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "考え込む"
       },
@@ -816,6 +938,10 @@
         "confusion"
       ],
       "id": "22150",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "腕を組んで見つめる"
       },
@@ -843,6 +969,9 @@
         "excitement"
       ],
       "id": "22151",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "勢いよく飛ぶ"
       },
@@ -870,6 +999,9 @@
         "anger"
       ],
       "id": "22152",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "振り返ってにらむ"
       },
@@ -897,9 +1029,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "22153",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "敬礼してグッドラック"
@@ -918,7 +1054,8 @@
         "敬礼",
         "幸運",
         "青い服"
-      ]
+      ],
+      "text_ja": "Good luck!"
     },
     {
       "description": {
@@ -927,7 +1064,11 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "22154",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "急いで駆ける"
       },
@@ -945,7 +1086,8 @@
         "急ぐ",
         "走る",
         "ハンマー"
-      ]
+      ],
+      "text_ja": "Hurry up!"
     },
     {
       "description": {
@@ -955,6 +1097,9 @@
         "excitement"
       ],
       "id": "22155",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "複数の人物が重なって前に出る"
       },
@@ -983,6 +1128,9 @@
         "excitement"
       ],
       "id": "22156",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "両拳を突き上げる"
       },
@@ -1011,6 +1159,9 @@
         "surprise"
       ],
       "id": "22157",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "両手から光を放つ"
       },
@@ -1038,9 +1189,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "22158",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "飛びながら現れる"
@@ -1059,7 +1214,8 @@
         "飛ぶ",
         "登場",
         "赤と金"
-      ]
+      ],
+      "text_ja": "Here I am"
     },
     {
       "description": {
@@ -1069,7 +1225,11 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "22159",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "腕を組んで眠る"
       },
@@ -1087,7 +1247,8 @@
         "眠る",
         "腕組み",
         "黒い服"
-      ]
+      ],
+      "text_ja": "Zzzz..."
     },
     {
       "description": {
@@ -1097,9 +1258,13 @@
         "anger",
         "surprise"
       ],
+      "has_text": true,
       "id": "22160",
       "intent": [
         "no"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "手のひらでストップ"
@@ -1118,7 +1283,8 @@
         "手のひら",
         "ストップ",
         "赤と金"
-      ]
+      ],
+      "text_ja": "STOP!"
     },
     {
       "description": {
@@ -1129,6 +1295,10 @@
         "calm"
       ],
       "id": "22161",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "弓を引いて狙う"
       },

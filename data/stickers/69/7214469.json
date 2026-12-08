@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、あいさつ・否定・NG・お願いなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -75,6 +85,9 @@
         "greeting",
         "thanks"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "缶コーヒーを持って「おつかれっす〜」と労う緑キャラ"
       },
@@ -88,6 +101,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お疲れ様",
         "労い",
@@ -220,6 +236,9 @@
         "greeting",
         "apology"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "布団から「今起きた…。」と起き上がる緑キャラ"
       },
@@ -233,6 +252,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "寝起き",
         "今起きた",
@@ -264,6 +286,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ペコリ",
         "お辞儀",
@@ -345,6 +370,10 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "「ぐうう…ぐうう…」と寝袋で熟睡する水色キャラ"
       },
@@ -420,6 +449,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "ありがとう",
         "感謝",
@@ -467,6 +500,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "「予定ガラ空きです…。」とレースゲームをする水色キャラ"
       },
@@ -511,6 +548,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "聞こえません",
         "ロボット",
@@ -593,6 +633,9 @@
         "greeting",
         "farewell"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "「いってらっしゃい」とハンカチを振る白いキャラ"
       },
@@ -624,6 +667,9 @@
         "question",
         "no"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "「ハァ？」と呆れて聞き返す白いキャラ"
       },
@@ -650,6 +696,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "172288195",
       "name": {
         "ja": "「ニヤリ」と不敵に笑う黒い「プロ」キャラ"
@@ -668,7 +715,8 @@
         "ニヤリ",
         "プロ",
         "ドヤ顔"
-      ]
+      ],
+      "text_ja": "プロ"
     },
     {
       "description": {
@@ -678,6 +726,7 @@
         "sadness",
         "surprise"
       ],
+      "has_text": true,
       "id": "172288196",
       "name": {
         "ja": "「ウオオオオオオオ！！」と大泣きする黒い「プロ」キャラ"
@@ -696,7 +745,8 @@
         "号泣",
         "プロ",
         "泣く"
-      ]
+      ],
+      "text_ja": "プロ"
     },
     {
       "description": {
@@ -766,9 +816,13 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "172288199",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "指ハートを送る金髪の「MOTE」キャラ"
@@ -786,7 +840,8 @@
       "tags": [
         "指ハート",
         "モテ"
-      ]
+      ],
+      "text_ja": "MOTE"
     },
     {
       "description": {
@@ -861,6 +916,10 @@
         "refuse",
         "request"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "「許しません！！」と怒るピンクの眼鏡女性キャラ"
       },
@@ -874,6 +933,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "許しません",
         "怒り"
@@ -887,9 +949,13 @@
         "excitement",
         "fear"
       ],
+      "has_text": true,
       "id": "172288203",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "「暗黒面」と不気味に囁く紫の老人キャラ"
@@ -907,7 +973,8 @@
       "tags": [
         "暗黒面",
         "誘惑"
-      ]
+      ],
+      "text_ja": "暗黒面"
     },
     {
       "description": {
@@ -951,6 +1018,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「早くなさい！！」と急かす紫のおばさんキャラ"
       },
@@ -980,6 +1050,9 @@
       "id": "172288206",
       "intent": [
         "no"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "「それってあなたの主観でしょ」と論破するスーツ男性"
@@ -1024,6 +1097,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "誰？",
         "質問"
@@ -1041,6 +1117,10 @@
       "intent": [
         "celebrate",
         "ok"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "段ボール車と赤い車で「やったあああー！！」と走る2人"
@@ -1101,6 +1181,9 @@
         "surprise"
       ],
       "id": "172288210",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「ガタガタ」と震える横断歩道の道路標識"
       },
@@ -1132,6 +1215,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「すみませんでした」と片膝をついて謝る男性"
       },
@@ -1159,6 +1245,9 @@
         "surprise"
       ],
       "id": "172288212",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「キャーーー！！」と悲鳴を上げる女性"
       },

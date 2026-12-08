@@ -1,4 +1,16 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "partner",
+      "family"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、お願い・質問・返答などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +23,9 @@
       "intent": [
         "greeting",
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "麦わら帽子で手を振りお母さん元気と尋ねる女性"
@@ -44,6 +59,9 @@
       "id": "932620914",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "両手を合わせてランチ行こうと誘う女性"
@@ -79,6 +97,10 @@
         "request",
         "question"
       ],
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "ティーカップを持ちカフェ行かない？と誘う女性"
       },
@@ -110,6 +132,9 @@
       "id": "932620916",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "トートバッグを掲げて買い物行こうと誘う女性"
@@ -145,6 +170,9 @@
         "request",
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "肩にタオルをかけて温泉どう？と提案する女性"
       },
@@ -158,6 +186,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "温泉",
         "旅行",
@@ -177,6 +208,9 @@
       "id": "932620918",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "飛び跳ねて旅行しようと誘う女性"
@@ -210,6 +244,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "human"
+      ],
       "name": {
         "ja": "ポップコーンを抱えて映画行こうと誘う女性"
       },
@@ -223,6 +261,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "映画",
         "ポップコーン",
@@ -238,9 +279,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "932620920",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "顎に指を当てて予定どう？と尋ねる女性"
@@ -261,7 +306,8 @@
         "質問",
         "確認",
         "お出かけ"
-      ]
+      ],
+      "text_ja": "予定どう？"
     },
     {
       "description": {
@@ -275,6 +321,9 @@
       "intent": [
         "question",
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "人差し指を立てて土曜はどう？と提案する女性"
@@ -310,6 +359,9 @@
         "ok",
         "answer"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "胸に手を当て私が予約すると引き受ける女性"
       },
@@ -344,6 +396,10 @@
         "ok",
         "answer"
       ],
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "スマホを操作してお店調べておくと伝える女性"
       },
@@ -357,6 +413,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "お店探し",
         "スマホ",
@@ -375,6 +434,9 @@
       "id": "932620924",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ウインクとOKサインで宿取ったよと報告する女性"
@@ -405,6 +467,11 @@
         "calm"
       ],
       "id": "932620925",
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "緑の傘を差して雨なら延期ねと伝える女性"
       },
@@ -436,6 +503,9 @@
       "id": "932620926",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "大きく手を振り駅の改札にいるねと知らせる女性"
@@ -470,6 +540,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "駆け寄りながら今着いた！と報告する女性"
       },
@@ -503,6 +576,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "汗をかいて頭を下げ少しおくれると謝る女性"
       },
@@ -516,6 +592,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "遅刻",
         "少し遅れる",
@@ -535,6 +614,10 @@
       "id": "932620929",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "ドアを指さしてお店の前にいると伝える女性"
@@ -565,7 +648,12 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "932620930",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "両手で頬を包んでここおいしい！と感激する女性"
       },
@@ -585,7 +673,8 @@
         "感動",
         "食事",
         "笑顔"
-      ]
+      ],
+      "text_ja": "ここおいしい！"
     },
     {
       "description": {
@@ -597,6 +686,9 @@
       "id": "932620931",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ピースサインで写真撮ろうと誘う女性"
@@ -611,6 +703,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "写真",
         "記念撮影",
@@ -629,6 +724,9 @@
       "id": "932620932",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "親指を立てて似合ってるよと褒める女性"
@@ -660,6 +758,9 @@
         "excitement"
       ],
       "id": "932620933",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "両手を広げて楽しかった！と喜ぶ女性"
       },
@@ -693,6 +794,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "小指を立てて次も行こうねと約束する女性"
       },
@@ -722,6 +826,10 @@
         "joy"
       ],
       "id": "932620935",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "スマホを見せて写真たくさんと嬉しそうな女性"
       },
@@ -735,6 +843,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "写真",
         "スマホ",
@@ -754,6 +865,9 @@
       "id": "932620936",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "指を口元に当て次はどこ行く？と考える女性"
@@ -787,6 +901,9 @@
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "親指を立てていいね！と賛成する女性"
@@ -822,6 +939,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "こくりと頷いて了解！と返事する女性"
       },
@@ -835,6 +955,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "了解",
         "頷く",
@@ -854,6 +977,9 @@
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "OKサインを作ってそれにしよと決める女性"
@@ -888,6 +1014,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "両手を合わせてごはんありがとうとお礼を言う女性"
       },
@@ -921,6 +1051,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "胸に手を添え誘ってくれてありがとと喜ぶ女性"
       },
@@ -953,6 +1086,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "丁寧にお辞儀して来てくれて感謝と伝える女性"
       },
@@ -966,6 +1102,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "感謝",
         "お辞儀",
@@ -985,6 +1124,9 @@
       "id": "932620943",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "手を振って帰り気をつけてと見送る女性"
@@ -1020,6 +1162,9 @@
         "question",
         "comfort"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "前かがみになって歩きすぎて疲れた？と気遣う女性"
       },
@@ -1052,6 +1197,9 @@
       "id": "932620945",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "優しく手を差し出し無理しないようにねと気遣う女性"
@@ -1087,6 +1235,10 @@
         "farewell",
         "thanks"
       ],
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "温かい飲み物を手に今日はおつかれと労う女性"
       },
@@ -1100,6 +1252,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "お疲れ様",
         "お茶",
@@ -1120,6 +1276,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "嬉しそうに今日もかわいかったと褒める女性"
       },
@@ -1133,6 +1292,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "かわいい",
         "褒める",
@@ -1150,6 +1312,10 @@
         "joy"
       ],
       "id": "932620948",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ハートを浮かべお母さん大好きと抱きしめる仕草の女性"
       },
@@ -1163,6 +1329,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "お母さん",
         "大好き",
@@ -1182,6 +1351,9 @@
       "id": "932620949",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "手を差し出して親孝行させてと微笑む女性"
@@ -1211,9 +1383,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "932620950",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "少し気にかけて家に着いた？と尋ねる女性"
@@ -1234,7 +1410,8 @@
         "気遣い",
         "質問",
         "連絡"
-      ]
+      ],
+      "text_ja": "家に着いた？"
     },
     {
       "description": {
@@ -1247,6 +1424,9 @@
       "id": "932620951",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "片手を上げて無事に帰宅と報告する女性"
@@ -1280,6 +1460,9 @@
       "id": "932620952",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "クッションを抱えておやすみと目を閉じる女性"

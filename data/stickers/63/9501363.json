@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、応援・同意・慰め・気遣いなどのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,10 @@
       "id": "246410846",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "やあ おはよう"
@@ -25,6 +40,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "おはよう",
         "渡部",
@@ -41,6 +59,9 @@
         "excitement"
       ],
       "id": "246410847",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ルンルン ランラン"
       },
@@ -73,6 +94,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "わーすごーい"
       },
@@ -86,6 +110,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "すごい",
         "渡部",
@@ -103,6 +130,9 @@
       "id": "246410849",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ま、いっか"
@@ -135,6 +165,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "それでそれで?"
       },
@@ -166,6 +199,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ふーん"
       },
@@ -195,6 +231,9 @@
         "calm"
       ],
       "id": "246410852",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ふわぁぁぁ"
       },
@@ -226,6 +265,10 @@
       "id": "246410853",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "スキです 渡部と付き合ってクダサイ"
@@ -259,6 +302,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "サンクユー"
       },
@@ -291,6 +337,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "渡部 了解"
       },
@@ -321,6 +370,10 @@
       "id": "246410856",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "渡部とどっか行く?"
@@ -354,6 +407,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "コラー"
       },
@@ -367,6 +423,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "こら",
         "ツッコミ",
@@ -386,6 +445,9 @@
       "intent": [
         "agree",
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "渡部がどうにかしよう"
@@ -415,6 +477,10 @@
         "excitement"
       ],
       "id": "246410859",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "音符を浮かべて踊る"
       },
@@ -446,6 +512,9 @@
       "id": "246410860",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "はーい はいはい ハーイ"
@@ -480,6 +549,9 @@
         "refuse",
         "no"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "渡部にはムリデス"
       },
@@ -493,6 +565,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "無理です",
         "断る",
@@ -512,6 +587,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "申し訳あrrrr"
       },
@@ -525,6 +603,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "申し訳ありません",
         "謝罪",
@@ -543,6 +624,9 @@
       "id": "246410863",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "反省してます"
@@ -573,6 +657,9 @@
         "joy"
       ],
       "id": "246410864",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "渡部だってできるもん"
       },
@@ -606,6 +693,9 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "…というわけでよろしく"
       },
@@ -634,6 +724,9 @@
         "anger"
       ],
       "id": "246410866",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "アイヤッ"
       },
@@ -665,6 +758,9 @@
       "id": "246410867",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "チョットそこまで"
@@ -698,6 +794,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "気合い入れていくぜぇ"
       },
@@ -729,6 +828,9 @@
       "id": "246410869",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ナニソレ"
@@ -762,6 +864,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "やっちまった"
       },
@@ -794,6 +899,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "バンザーイ バンザーイ"
       },
@@ -824,6 +932,9 @@
       "id": "246410872",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "とりあえず落ち着こう"
@@ -857,6 +968,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ナニコレ"
       },
@@ -889,6 +1003,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "お願いします"
       },
@@ -918,6 +1035,9 @@
         "calm"
       ],
       "id": "246410875",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "居眠りする渡部"
       },
@@ -949,6 +1069,9 @@
       "id": "246410876",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "渡部イケる気がする"
@@ -982,6 +1105,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "許してほしい?"
       },
@@ -1014,6 +1140,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "健康第一"
       },
@@ -1043,6 +1172,10 @@
         "confusion"
       ],
       "id": "246410879",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "考えてるフリしてます"
       },
@@ -1075,6 +1208,9 @@
         "encourage",
         "comfort"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "なんとかなるさ"
       },
@@ -1104,6 +1240,9 @@
         "joy"
       ],
       "id": "246410881",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "いいなぁ…"
       },
@@ -1137,6 +1276,9 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "おつかれさん"
       },
@@ -1167,6 +1309,10 @@
       "id": "246410883",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "渡部 行けたら行く"
@@ -1201,6 +1347,9 @@
         "agree",
         "ok"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "渡部も参加しまーす"
       },
@@ -1231,6 +1380,9 @@
       "id": "246410885",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "負けない事 投げださない事 逃げださない事だ"

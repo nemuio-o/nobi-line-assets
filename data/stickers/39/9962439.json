@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・返答・慰め・気遣いなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +18,14 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "261082054",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ありがとうございますのピンク吹き出しシマエナガ"
@@ -25,13 +40,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "シマエナガ",
         "鳥",
         "ありがとう",
         "敬語",
         "吹き出し"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -41,9 +61,14 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "261082055",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "感謝!!と3羽並んだシマエナガ"
@@ -58,12 +83,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シマエナガ",
         "鳥",
         "感謝",
         "ハート"
-      ]
+      ],
+      "text_ja": "感謝!!"
     },
     {
       "description": {
@@ -73,10 +102,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "261082056",
       "intent": [
         "request",
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "よろしくお願いしますの緑吹き出しシマエナガ"
@@ -91,12 +124,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "シマエナガ",
         "鳥",
         "よろしく",
         "敬語"
-      ]
+      ],
+      "text_ja": "よろしくお願いします"
     },
     {
       "description": {
@@ -106,7 +144,12 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "261082057",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "楽しみです！と音符を浮かべるシマエナガ"
       },
@@ -120,12 +163,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シマエナガ",
         "鳥",
         "楽しみ",
         "音符"
-      ]
+      ],
+      "text_ja": "楽しみです！"
     },
     {
       "description": {
@@ -135,10 +182,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "261082058",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "了解です！の黄緑吹き出しシマエナガ"
@@ -153,12 +204,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "シマエナガ",
         "鳥",
         "了解",
         "承諾"
-      ]
+      ],
+      "text_ja": "了解です！"
     },
     {
       "description": {
@@ -167,10 +222,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261082059",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "承知しましたの紫吹き出しシマエナガ"
@@ -185,12 +244,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "シマエナガ",
         "鳥",
         "承知しました",
         "敬語"
-      ]
+      ],
+      "text_ja": "承知しました"
     },
     {
       "description": {
@@ -200,9 +264,13 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "261082060",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "申し訳ございませんと枝の上で謝るシマエナガ"
@@ -217,12 +285,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シマエナガ",
         "鳥",
         "謝罪",
         "申し訳ございません"
-      ]
+      ],
+      "text_ja": "申し訳ございません"
     },
     {
       "description": {
@@ -231,9 +303,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "261082061",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "すみません…と汗をかくシマエナガ"
@@ -253,7 +329,8 @@
         "鳥",
         "すみません",
         "謝罪"
-      ]
+      ],
+      "text_ja": "すみません…"
     },
     {
       "description": {
@@ -263,10 +340,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "261082062",
       "intent": [
         "greeting",
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "お疲れ様ですの黄色吹き出しシマエナガ"
@@ -281,12 +362,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "シマエナガ",
         "鳥",
         "お疲れ様",
         "敬語"
-      ]
+      ],
+      "text_ja": "お疲れ様です"
     },
     {
       "description": {
@@ -296,10 +382,15 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "261082063",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "お疲れ様ですとお茶を添えるシマエナガ"
@@ -314,12 +405,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シマエナガ",
         "鳥",
         "お疲れ様",
         "お茶"
-      ]
+      ],
+      "text_ja": "お疲れ様です"
     },
     {
       "description": {
@@ -329,9 +424,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "261082064",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "ゆっくり休んでくださいねのシマエナガ"
@@ -351,7 +451,8 @@
         "鳥",
         "気遣い",
         "休息"
-      ]
+      ],
+      "text_ja": "ゆっくり休んでくださいね"
     },
     {
       "description": {
@@ -361,9 +462,13 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "261082065",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "お大事にしてくださいねの青吹き出しシマエナガ"
@@ -378,12 +483,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "シマエナガ",
         "鳥",
         "お大事に",
         "気遣い"
-      ]
+      ],
+      "text_ja": "お大事にしてくださいね"
     },
     {
       "description": {
@@ -393,9 +502,13 @@
         "calm",
         "fear"
       ],
+      "has_text": true,
       "id": "261082066",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "少々お待ちをと汗をかくシマエナガ"
@@ -410,12 +523,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シマエナガ",
         "鳥",
         "お待ちください",
         "敬語"
-      ]
+      ],
+      "text_ja": "少々お待ちを"
     },
     {
       "description": {
@@ -424,9 +541,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261082067",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "後ほどご連絡しますと振り返るシマエナガ"
@@ -441,12 +562,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シマエナガ",
         "鳥",
         "連絡",
         "敬語"
-      ]
+      ],
+      "text_ja": "後ほどご連絡します"
     },
     {
       "description": {
@@ -456,9 +581,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "261082068",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "嬉しいですとハートを添えるシマエナガ"
@@ -473,12 +603,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シマエナガ",
         "鳥",
         "嬉しい",
         "ハート"
-      ]
+      ],
+      "text_ja": "嬉しいです"
     },
     {
       "description": {
@@ -488,9 +622,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "261082069",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "応援してます！と3羽並んだシマエナガ"
@@ -505,12 +643,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "シマエナガ",
         "鳥",
         "応援",
         "キラキラ"
-      ]
+      ],
+      "text_ja": "応援してます！"
     },
     {
       "description": {
@@ -520,9 +662,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "261082070",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "お待ちしていますと枝に止まるシマエナガ"
@@ -537,12 +683,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "シマエナガ",
         "鳥",
         "お待ちしてます",
         "敬語"
-      ]
+      ],
+      "text_ja": "お待ちしています"
     },
     {
       "description": {
@@ -552,10 +703,15 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "261082071",
       "intent": [
         "farewell",
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "楽しんでくださいねと枝でさえずるシマエナガ"
@@ -570,12 +726,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シマエナガ",
         "鳥",
         "楽しんで",
         "音符"
-      ]
+      ],
+      "text_ja": "楽しんでくださいね"
     },
     {
       "description": {
@@ -585,9 +745,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "261082072",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "お久しぶりですの黄色吹き出しシマエナガ"
@@ -602,12 +766,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "シマエナガ",
         "鳥",
         "久しぶり",
         "挨拶"
-      ]
+      ],
+      "text_ja": "お久しぶりです"
     },
     {
       "description": {
@@ -616,9 +784,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "261082073",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "おはようございますと太陽のシマエナガ"
@@ -638,7 +811,8 @@
         "鳥",
         "おはよう",
         "太陽"
-      ]
+      ],
+      "text_ja": "おはようございます"
     },
     {
       "description": {
@@ -647,9 +821,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "261082074",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "こんにちは！と音符のシマエナガ"
@@ -669,7 +848,8 @@
         "鳥",
         "こんにちは",
         "挨拶"
-      ]
+      ],
+      "text_ja": "こんにちは！"
     },
     {
       "description": {
@@ -678,9 +858,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261082075",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "こんばんは！と三日月のシマエナガ"
@@ -700,7 +885,8 @@
         "鳥",
         "こんばんは",
         "三日月"
-      ]
+      ],
+      "text_ja": "こんばんは！"
     },
     {
       "description": {
@@ -710,10 +896,15 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "261082076",
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "おやすみなさいと夜空のシマエナガ"
@@ -733,7 +924,8 @@
         "鳥",
         "おやすみ",
         "月"
-      ]
+      ],
+      "text_ja": "おやすみなさい"
     },
     {
       "description": {
@@ -743,10 +935,15 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "261082077",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "お世話になりますのピンク吹き出しシマエナガ"
@@ -761,12 +958,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "シマエナガ",
         "鳥",
         "お世話になります",
         "敬語"
-      ]
+      ],
+      "text_ja": "お世話になります"
     },
     {
       "description": {
@@ -776,9 +978,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "261082078",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "頑張ります！と枝の上で張り切るシマエナガ"
@@ -793,12 +999,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "シマエナガ",
         "鳥",
         "頑張ります",
         "意気込み"
-      ]
+      ],
+      "text_ja": "頑張ります！"
     },
     {
       "description": {
@@ -808,9 +1019,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "261082079",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "おめでとうございます！と3羽で祝うシマエナガ"
@@ -825,12 +1040,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "シマエナガ",
         "鳥",
         "おめでとう",
         "お祝い"
-      ]
+      ],
+      "text_ja": "おめでとうございます！"
     },
     {
       "description": {
@@ -840,10 +1059,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "261082080",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "大丈夫です！のオレンジ吹き出しシマエナガ"
@@ -858,12 +1081,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "シマエナガ",
         "鳥",
         "大丈夫",
         "安心"
-      ]
+      ],
+      "text_ja": "大丈夫です！"
     },
     {
       "description": {
@@ -873,9 +1100,14 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "261082081",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "お気になさらずにのピンク吹き出しシマエナガ"
@@ -890,12 +1122,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シマエナガ",
         "鳥",
         "気遣い",
         "フォロー"
-      ]
+      ],
+      "text_ja": "お気になさらずに"
     },
     {
       "description": {
@@ -905,10 +1141,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "261082082",
       "intent": [
         "farewell",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "また後ほどと枝に止まるシマエナガ"
@@ -928,7 +1169,8 @@
         "鳥",
         "また後ほど",
         "音符"
-      ]
+      ],
+      "text_ja": "また後ほど"
     },
     {
       "description": {
@@ -937,9 +1179,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "261082083",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "返信はご不要ですの水色吹き出しシマエナガ"
@@ -954,12 +1201,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "シマエナガ",
         "鳥",
         "返信不要",
         "敬語"
-      ]
+      ],
+      "text_ja": "返信はご不要です"
     },
     {
       "description": {
@@ -969,9 +1221,13 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "261082084",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "助かります！とほっとするシマエナガ"
@@ -991,7 +1247,8 @@
         "鳥",
         "助かります",
         "感謝"
-      ]
+      ],
+      "text_ja": "助かります！"
     },
     {
       "description": {
@@ -1001,10 +1258,14 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "261082085",
       "intent": [
         "request",
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "お手数おかけしますと恐縮するシマエナガ"
@@ -1019,12 +1280,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シマエナガ",
         "鳥",
         "お手数",
         "敬語"
-      ]
+      ],
+      "text_ja": "お手数おかけします"
     },
     {
       "description": {
@@ -1034,9 +1299,13 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "261082086",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "恐れ入りますと枝の上で礼するシマエナガ"
@@ -1051,12 +1320,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "シマエナガ",
         "鳥",
         "恐れ入ります",
         "敬語"
-      ]
+      ],
+      "text_ja": "恐れ入ります"
     },
     {
       "description": {
@@ -1066,10 +1340,15 @@
         "gratitude",
         "love"
       ],
+      "has_text": true,
       "id": "261082087",
       "intent": [
         "thanks",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "こちらこそ！とハートを2つ浮かべるシマエナガ"
@@ -1084,12 +1363,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シマエナガ",
         "鳥",
         "こちらこそ",
         "ハート"
-      ]
+      ],
+      "text_ja": "こちらこそ！"
     },
     {
       "description": {
@@ -1099,10 +1382,15 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "261082088",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "いいですね！の紫吹き出しシマエナガ"
@@ -1117,12 +1405,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シマエナガ",
         "鳥",
         "いいね",
         "賛成"
-      ]
+      ],
+      "text_ja": "いいですね！"
     },
     {
       "description": {
@@ -1132,9 +1424,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "261082089",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "良かったですのミント吹き出しシマエナガ"
@@ -1154,7 +1451,8 @@
         "鳥",
         "よかった",
         "安堵"
-      ]
+      ],
+      "text_ja": "良かったです"
     },
     {
       "description": {
@@ -1164,10 +1462,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "261082090",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ぜひ!!とキラキラ輝くシマエナガ"
@@ -1182,12 +1484,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "シマエナガ",
         "鳥",
         "ぜひ",
         "承諾"
-      ]
+      ],
+      "text_ja": "ぜひ!!"
     },
     {
       "description": {
@@ -1197,10 +1504,14 @@
         "fear",
         "calm"
       ],
+      "has_text": true,
       "id": "261082091",
       "intent": [
         "apology",
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "お待たせしましたと急ぐシマエナガ"
@@ -1220,7 +1531,8 @@
         "鳥",
         "お待たせ",
         "謝罪"
-      ]
+      ],
+      "text_ja": "お待たせしました"
     },
     {
       "description": {
@@ -1230,9 +1542,13 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "261082092",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "いつもお世話になっておりますのシマエナガ"
@@ -1247,12 +1563,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "シマエナガ",
         "鳥",
         "お世話になっております",
         "敬語"
-      ]
+      ],
+      "text_ja": "いつもお世話になっております"
     },
     {
       "description": {
@@ -1262,9 +1583,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "261082093",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "お誕生日おめでとうございますと3羽のシマエナガ"
@@ -1279,12 +1605,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "シマエナガ",
         "鳥",
         "誕生日",
         "おめでとう"
-      ]
+      ],
+      "text_ja": "お誕生日おめでとうございます"
     }
   ],
   "license": "CC0-1.0",

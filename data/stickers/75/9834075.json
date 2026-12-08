@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、返答・お願い・質問などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,9 @@
       "id": "257060102",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "今から帰る"
@@ -44,6 +58,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "今日は遅いです"
       },
@@ -75,6 +92,9 @@
       "id": "257060104",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "出かけてます"
@@ -109,6 +129,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "いただきます"
       },
@@ -142,6 +166,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ほしい"
       },
@@ -173,6 +200,11 @@
       "id": "257060107",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "ご飯いりません"
@@ -206,6 +238,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "買い物します"
       },
@@ -238,6 +273,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ご飯つくる"
       },
@@ -251,6 +290,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "minimal"
+      ],
       "tags": [
         "ハチワレ猫",
         "料理",
@@ -270,6 +313,11 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "雨降ってるよ"
       },
@@ -283,6 +331,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハチワレ猫",
         "雨",
@@ -299,9 +350,13 @@
         "surprise",
         "fear"
       ],
+      "has_text": true,
       "id": "257060111",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "緊急事態"
@@ -322,7 +377,8 @@
         "赤文字",
         "慌てる",
         "2匹"
-      ]
+      ],
+      "text_ja": "緊急事態"
     },
     {
       "description": {
@@ -334,6 +390,10 @@
       "id": "257060112",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "先に食べてる"
@@ -369,6 +429,9 @@
         "greeting",
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "着いた"
       },
@@ -401,6 +464,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "何時に帰る？"
       },
@@ -432,6 +499,11 @@
       "id": "257060115",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "ご飯いる？"
@@ -466,6 +538,10 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ご飯ある？"
       },
@@ -497,6 +573,10 @@
       "id": "257060117",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "ご飯たく？"
@@ -530,6 +610,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "何か買うものある？"
       },
@@ -561,6 +644,9 @@
       "id": "257060119",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "今どこ？"
@@ -595,6 +681,9 @@
         "question",
         "answer"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "なに？"
       },
@@ -627,6 +716,9 @@
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "YES"
@@ -661,6 +753,9 @@
         "no",
         "refuse"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "NO"
       },
@@ -689,10 +784,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "257060123",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "了解"
@@ -713,7 +812,8 @@
         "伏せ",
         "くつろぎ",
         "返事"
-      ]
+      ],
+      "text_ja": "了解"
     },
     {
       "description": {
@@ -727,6 +827,9 @@
       "intent": [
         "refuse",
         "no"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "無理です"
@@ -760,6 +863,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ごめんなさい"
       },
@@ -788,10 +894,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "257060126",
       "intent": [
         "no",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ない"
@@ -812,7 +922,8 @@
         "丸まる",
         "背中",
         "返事"
-      ]
+      ],
+      "text_ja": "ない"
     },
     {
       "description": {
@@ -821,10 +932,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "257060127",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "よろしく"
@@ -845,7 +960,8 @@
         "吹き出し",
         "前足",
         "挨拶"
-      ]
+      ],
+      "text_ja": "よろしく"
     },
     {
       "description": {
@@ -859,6 +975,9 @@
       "intent": [
         "answer",
         "no"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "いません"
@@ -894,6 +1013,9 @@
         "refuse",
         "no"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "いやだ"
       },
@@ -927,6 +1049,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ありがとう"
       },
@@ -940,6 +1065,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ハチワレ猫",
         "ありがとう",
@@ -959,6 +1087,9 @@
       "id": "257060131",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "早く帰ってきて"
@@ -993,6 +1124,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ちょっと待ってて"
       },
@@ -1006,6 +1140,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "ハチワレ猫",
         "ちょっと待って",
@@ -1024,6 +1161,9 @@
       "id": "257060133",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "おふろ入ってね"
@@ -1059,6 +1199,9 @@
         "farewell",
         "encourage"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "気をつけてね"
       },
@@ -1090,6 +1233,10 @@
       "id": "257060135",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "洗濯して"
@@ -1124,6 +1271,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "お願いします"
       },
@@ -1155,6 +1305,9 @@
       "id": "257060137",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "戸締りよろしく"
@@ -1189,6 +1342,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "かぎあけて"
       },
@@ -1218,7 +1374,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": false,
       "id": "257060139",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "のびのびジャンプ"
       },
@@ -1248,7 +1409,11 @@
         "love",
         "calm"
       ],
+      "has_text": false,
       "id": "257060140",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "仲良し毛づくろい"
       },
@@ -1278,7 +1443,11 @@
         "love",
         "calm"
       ],
+      "has_text": false,
       "id": "257060141",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "寄り添い"
       },

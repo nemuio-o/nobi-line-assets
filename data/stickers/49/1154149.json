@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "partner",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、別れ・おやすみ・あいさつ・謝罪などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +21,11 @@
       "id": "6280808",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "おはようございますとニワトリの着ぐるみを着るペンギン"
@@ -45,6 +61,11 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "おやすみなさいと羊の布団で眠るペンギン"
       },
@@ -74,7 +95,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": false,
       "id": "6280810",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "音符とハートを浮かべて跳ねるペンギン"
       },
@@ -88,6 +114,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ペンギン",
         "鳥",
@@ -104,10 +133,16 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "6280811",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "おつかれさまですとお茶を飲むペンギン"
@@ -122,12 +157,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ペンギン",
         "鳥",
         "お疲れ様",
         "お茶"
-      ]
+      ],
+      "text_ja": "おつかれさまです"
     },
     {
       "description": {
@@ -136,10 +175,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "6280812",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "OKと両翼を上げて喜ぶペンギン"
@@ -159,7 +203,8 @@
         "鳥",
         "OK",
         "承諾"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -169,10 +214,15 @@
         "sadness",
         "calm"
       ],
+      "has_text": true,
       "id": "6280813",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "NO…と割れたハートで腕を組むペンギン"
@@ -192,7 +242,8 @@
         "鳥",
         "NO",
         "拒否"
-      ]
+      ],
+      "text_ja": "NO…"
     },
     {
       "description": {
@@ -205,6 +256,10 @@
       "id": "6280814",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ありがとうございますと親子でお辞儀するペンギン"
@@ -219,6 +274,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ペンギン",
         "鳥",
@@ -237,6 +295,9 @@
       "id": "6280815",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ごめんなさいと丸まって土下座するペンギン"
@@ -266,7 +327,11 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "6280816",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "んぐっと水色の服を着て踏ん張るペンギン"
       },
@@ -280,12 +345,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ペンギン",
         "鳥",
         "パーカー",
         "シュール"
-      ]
+      ],
+      "text_ja": "P"
     },
     {
       "description": {
@@ -294,7 +363,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": false,
       "id": "6280817",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "画面端から無言で見つめるペンギン"
       },
@@ -323,6 +396,9 @@
         "sadness"
       ],
       "id": "6280818",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぶっわと号泣して水たまりを作るペンギン"
       },
@@ -351,6 +427,9 @@
         "sadness"
       ],
       "id": "6280819",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "しょんぼり…と背中を丸めて落ち込むペンギン"
       },
@@ -380,6 +459,11 @@
         "joy"
       ],
       "id": "6280820",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "ちゅっと頬にキスする2羽のペンギン"
       },
@@ -393,6 +477,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ペンギン",
         "鳥",
@@ -409,9 +496,13 @@
         "joy",
         "fear"
       ],
+      "has_text": false,
       "id": "6280821",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "汗をかいて後頭部をかくペンギン"
@@ -442,6 +533,10 @@
         "excitement"
       ],
       "id": "6280822",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "キリッと輝きを放つペンギン"
       },
@@ -455,6 +550,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ペンギン",
         "鳥",
@@ -470,7 +568,12 @@
         "love",
         "joy"
       ],
+      "has_text": false,
       "id": "6280823",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "たくさんのハートに囲まれて喜ぶペンギン"
       },
@@ -484,6 +587,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ペンギン",
         "鳥",
@@ -500,6 +606,9 @@
         "calm"
       ],
       "id": "6280824",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "てくてくとクマぬいぐるみを背負って歩くペンギン"
       },
@@ -530,6 +639,11 @@
         "joy"
       ],
       "id": "6280825",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "クマぬいぐるみとお茶会を楽しむペンギン"
       },
@@ -560,6 +674,10 @@
         "excitement"
       ],
       "id": "6280826",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ルンルンと頭上にクマを乗せて踊るペンギン"
       },
@@ -590,6 +708,10 @@
         "joy"
       ],
       "id": "6280827",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "んぎゅ♡とクマのぬいぐるみを抱きしめるペンギン"
       },
@@ -619,7 +741,13 @@
         "sadness",
         "calm"
       ],
+      "has_text": false,
       "id": "6280828",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "緑の葉っぱを傘にして雨に打たれるペンギン"
       },
@@ -652,6 +780,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ねえねえと寝ている仲間を起こすペンギン"
       },
@@ -680,7 +811,11 @@
         "tired",
         "sadness"
       ],
+      "has_text": false,
       "id": "6280830",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "床にうつ伏せに倒れて動かないペンギン"
       },
@@ -709,6 +844,9 @@
         "sadness"
       ],
       "id": "6280831",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぐすん…と青い鼻水を垂らして泣くペンギン"
       },
@@ -737,6 +875,9 @@
         "anger"
       ],
       "id": "6280832",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ぷんぷんと湯気を出して怒るペンギン"
       },
@@ -766,6 +907,9 @@
         "surprise"
       ],
       "id": "6280833",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ポカーンと呆気にとられて立つペンギン"
       },
@@ -794,7 +938,11 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "6280834",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "じーっと秘密基地のドアから覗くペンギン"
       },
@@ -814,7 +962,8 @@
         "じーっ",
         "秘密基地",
         "覗く"
-      ]
+      ],
+      "text_ja": "ひみつきち"
     },
     {
       "description": {
@@ -825,6 +974,9 @@
         "fear"
       ],
       "id": "6280835",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "!!と汗をかいてびっくりするペンギン"
       },
@@ -854,6 +1006,10 @@
         "sadness"
       ],
       "id": "6280836",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "おなかすいた…とお腹を撫でるペンギン"
       },
@@ -883,6 +1039,10 @@
         "calm"
       ],
       "id": "6280837",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "んっまんっまとおにぎりを頬張るペンギン"
       },
@@ -912,7 +1072,11 @@
         "surprise",
         "fear"
       ],
+      "has_text": false,
       "id": "6280838",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "集中線の中で転げ落ちて慌てるペンギン"
       },
@@ -942,6 +1106,10 @@
         "calm"
       ],
       "id": "6280839",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "しゃくしゃくと桶の氷とラムネを楽しむペンギン"
       },
@@ -972,6 +1140,9 @@
         "joy"
       ],
       "id": "6280840",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "鏡の前で青い蝶ネクタイを合わせるペンギン"
       },
@@ -1003,6 +1174,9 @@
       "id": "6280841",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "？と首をかしげて不思議そうにするペンギン"
@@ -1036,6 +1210,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "スヤァ…と麦わら帽子の中で眠る2羽のペンギン"
       },
@@ -1065,6 +1242,10 @@
         "excitement"
       ],
       "id": "6280843",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ぺひゃひゃと笑い合って転がる2羽のペンギン"
       },
@@ -1097,6 +1278,10 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ピンクのポンポンを持って3羽で応援するペンギン"
       },
@@ -1110,6 +1295,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ペンギン",
         "鳥",
@@ -1126,6 +1314,9 @@
         "confusion"
       ],
       "id": "6280845",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "……と3羽並んで無言で見つめるペンギン"
       },
@@ -1139,6 +1330,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ペンギン",
         "鳥",
@@ -1157,6 +1351,10 @@
       "id": "6280846",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "ワーイワーイと3羽でバンザイして喜ぶペンギン"
@@ -1189,6 +1387,9 @@
       "id": "6280847",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "またねと片手を上げて別れるペンギン"

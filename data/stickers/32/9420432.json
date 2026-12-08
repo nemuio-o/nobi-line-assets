@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "family"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、あいさつ・お願い・同意などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,9 @@
       "id": "243392534",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "「おはよ」と布団から眠そうに起きるハリネズミ"
@@ -44,6 +58,9 @@
       "id": "243392535",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "「おやすみ」と布団でZzz…と眠るハリネズミ"
@@ -206,10 +223,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "243392540",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "「OK」の木の看板を掲げるハリネズミ"
@@ -230,7 +251,8 @@
         "了解",
         "看板",
         "返事"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -274,6 +296,9 @@
         "calm"
       ],
       "id": "243392542",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "オレンジ色の本を真剣に読むハリネズミ"
       },
@@ -304,6 +329,10 @@
         "tired"
       ],
       "id": "243392543",
+      "motif": [
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "パソコンで作業しながら「飯」を思うハリネズミ"
       },
@@ -334,6 +363,9 @@
         "calm"
       ],
       "id": "243392544",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "イヤホンで音楽を聴いてノリノリのハリネズミ"
       },
@@ -409,6 +441,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ハリネズミ",
         "すごい",
@@ -426,6 +461,9 @@
         "joy"
       ],
       "id": "243392547",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "赤いハートを飛ばして「すき！」と照れるハリネズミ"
       },
@@ -439,6 +477,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハリネズミ",
         "好き",
@@ -502,6 +543,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハリネズミ",
         "楽しみ",
@@ -554,6 +598,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "ビールを思い浮かべて「のみいこ！」と誘うハリネズミ"
       },
@@ -585,6 +632,9 @@
       "id": "243392552",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "スプーンとフォークを持って「ランチいに〜」と誘うハリネズミ"
@@ -618,6 +668,9 @@
       "id": "243392553",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "赤いスマホを持って「後でメッセする！」と伝えるハリネズミ"
@@ -747,6 +800,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "キラキラの瞳で「おねがい！」と頼み込むハリネズミ"
       },
@@ -760,6 +816,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "ハリネズミ",
         "お願い",
@@ -793,6 +853,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ハリネズミ",
         "ありがとう",
@@ -888,6 +951,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハリネズミ",
         "てへ",
@@ -941,6 +1007,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "「おつかれさま〜」とカップを持って労うハリネズミ"
       },
@@ -954,6 +1023,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ハリネズミ",
         "お疲れ様",
@@ -1005,6 +1077,9 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "「まかせて！」と胸を叩いて引き受けるハリネズミ"
       },
@@ -1034,6 +1109,7 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "243392566",
       "name": {
         "ja": "目をぎゅっと閉じてにっこり笑うハリネズミ"
@@ -1048,13 +1124,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハリネズミ",
         "笑顔",
         "嬉しい",
         "無言",
         "かわいい"
-      ]
+      ],
+      "text_ja": "＞ω＜"
     },
     {
       "description": {
@@ -1064,6 +1144,7 @@
         "surprise",
         "confusion"
       ],
+      "has_text": false,
       "id": "243392567",
       "name": {
         "ja": "口を小さく開けてぽかんと見つめるハリネズミ"
@@ -1078,6 +1159,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハリネズミ",
         "ぽかん",
@@ -1125,6 +1209,9 @@
         "joy"
       ],
       "id": "243392569",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "口笛を吹いてとぼける「〜♪」のハリネズミ"
       },
@@ -1170,6 +1257,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ハリネズミ",
         "ごめん",
@@ -1249,6 +1339,7 @@
         "calm",
         "surprise"
       ],
+      "has_text": true,
       "id": "243392573",
       "intent": [
         "no",
@@ -1267,13 +1358,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ハリネズミ",
         "ダメです",
         "拒否",
         "禁止",
         "敬語"
-      ]
+      ],
+      "text_ja": "ダメです"
     }
   ],
   "license": "CC0-1.0",

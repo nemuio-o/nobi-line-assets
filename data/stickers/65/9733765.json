@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、返答・お願い・同意などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -10,6 +21,9 @@
       "id": "253793702",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "向かってます"
@@ -68,6 +82,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "253793704",
       "intent": [
         "answer"
@@ -91,7 +106,8 @@
         "着いたよ",
         "リュック",
         "連絡"
-      ]
+      ],
+      "text_ja": "もちもち"
     },
     {
       "description": {
@@ -145,6 +161,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "エビ",
         "間に合わない",
@@ -258,6 +277,9 @@
         "joy"
       ],
       "id": "253793710",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "すいてる！"
       },
@@ -290,6 +312,10 @@
       "id": "253793711",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "アトラク乗りたい"
@@ -324,6 +350,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "食べたい!!"
       },
@@ -337,6 +366,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "エビ",
         "グルメ",
@@ -353,6 +385,7 @@
         "fear",
         "calm"
       ],
+      "has_text": true,
       "id": "253793713",
       "name": {
         "ja": "トイレ!!"
@@ -373,7 +406,8 @@
         "休憩",
         "お手洗い",
         "急ぎ"
-      ]
+      ],
+      "text_ja": "トイレ!!"
     },
     {
       "description": {
@@ -386,6 +420,9 @@
       "id": "253793714",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ショーが見たい！"
@@ -400,6 +437,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ショー",
         "パレード",
@@ -419,6 +459,9 @@
       "id": "253793715",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ポジってま〜す！"
@@ -479,6 +522,9 @@
         "calm"
       ],
       "id": "253793717",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "立ち見〜"
       },
@@ -508,9 +554,13 @@
         "excitement",
         "love"
       ],
+      "has_text": true,
       "id": "253793718",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "グリしたい！"
@@ -531,7 +581,8 @@
         "キャラグリ",
         "犬",
         "希望"
-      ]
+      ],
+      "text_ja": "グリしたい！"
     },
     {
       "description": {
@@ -544,6 +595,9 @@
       "id": "253793719",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "グリしてます"
@@ -574,7 +628,12 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "253793720",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "会えた!!"
       },
@@ -594,7 +653,8 @@
         "犬",
         "ハート",
         "感動"
-      ]
+      ],
+      "text_ja": "会えた!!"
     },
     {
       "description": {
@@ -604,6 +664,9 @@
         "sadness"
       ],
       "id": "253793721",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "会えなかった…"
       },
@@ -617,6 +680,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "エビ",
         "会えなかった",
@@ -634,6 +700,9 @@
         "joy"
       ],
       "id": "253793722",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "お天使ちゃん！"
       },
@@ -647,6 +716,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "エビ",
         "天使",
@@ -724,6 +796,9 @@
         "sadness"
       ],
       "id": "253793725",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ふつう…"
       },
@@ -753,6 +828,7 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "253793726",
       "intent": [
         "celebrate"
@@ -770,13 +846,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "エビ",
         "神",
         "キラキラ",
         "崇拝",
         "感動"
-      ]
+      ],
+      "text_ja": "神。"
     },
     {
       "description": {
@@ -819,6 +899,10 @@
       "id": "253793728",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "これほしい！"
@@ -866,6 +950,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "エビ",
         "抽選",
@@ -956,6 +1043,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "エビ",
         "風キャン",
@@ -972,6 +1062,10 @@
         "sadness"
       ],
       "id": "253793733",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "雨キャン"
       },
@@ -985,6 +1079,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "エビ",
         "雨キャン",
@@ -1014,6 +1111,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "エビ",
         "キャンセル",
@@ -1031,6 +1131,10 @@
         "confusion"
       ],
       "id": "253793735",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "シス調"
       },
@@ -1063,6 +1167,9 @@
       "id": "253793736",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ダメでした。"
@@ -1126,7 +1233,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "253793738",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "陸。"
       },
@@ -1146,7 +1257,8 @@
         "テーマパーク",
         "花",
         "陸"
-      ]
+      ],
+      "text_ja": "陸。"
     },
     {
       "description": {
@@ -1155,7 +1267,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "253793739",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "海。"
       },
@@ -1175,7 +1291,8 @@
         "海",
         "波",
         "テーマパーク"
-      ]
+      ],
+      "text_ja": "海。"
     },
     {
       "description": {
@@ -1188,6 +1305,10 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "food",
+        "object"
       ],
       "name": {
         "ja": "いいよ〜〜"
@@ -1202,6 +1323,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "エビ",
         "いいよ",
@@ -1232,6 +1356,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "エビ",
         "タピオカ",

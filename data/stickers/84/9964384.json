@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、あいさつ・別れ・おやすみ・お祝いなどのやり取りに使えるくだけたネット・若者風表現のスタンプセット（全40種）。"
+    },
+    "tone": "slang"
+  },
   "items": [
     {
       "description": {
@@ -7,9 +18,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "261147614",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "太陽の下でおはようと微笑む黄色い星キャラ"
@@ -24,13 +39,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "星キャラ",
         "おはよう",
         "太陽",
         "朝",
         "手描き"
-      ]
+      ],
+      "text_ja": "おはよう"
     },
     {
       "description": {
@@ -40,9 +59,14 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "261147615",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "ハートを浮かべてありがとうと笑う黄色い星キャラ"
@@ -63,7 +87,8 @@
         "感謝",
         "ハート",
         "笑顔"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -76,6 +101,9 @@
       "id": "261147616",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ZZZとすやすや眠る黄色い星キャラ"
@@ -90,6 +118,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "星キャラ",
         "睡眠",
@@ -106,7 +137,11 @@
         "sadness",
         "surprise"
       ],
+      "has_text": true,
       "id": "261147617",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "青い縦線でガーンとショックを受ける黄色い星キャラ"
       },
@@ -120,13 +155,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "星キャラ",
         "ガーン",
         "ショック",
         "青ざめる",
         "手描き"
-      ]
+      ],
+      "text_ja": "ガーン"
     },
     {
       "description": {
@@ -135,9 +174,13 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "261147618",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "涙を浮かべてごめんなさいと謝る黄色い星キャラ"
@@ -152,13 +195,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "星キャラ",
         "ごめんなさい",
         "謝罪",
         "涙",
         "手描き"
-      ]
+      ],
+      "text_ja": "ごめんなさい"
     },
     {
       "description": {
@@ -168,6 +215,9 @@
         "surprise"
       ],
       "id": "261147619",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "びっくりマークを出して目を見開く黄色い星キャラ"
       },
@@ -181,6 +231,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "星キャラ",
         "びっくり",
@@ -196,7 +249,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "261147620",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "舌を出してえへへと照れる黄色い星キャラ"
       },
@@ -210,13 +267,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "星キャラ",
         "えへへ",
         "てへぺろ",
         "照れる",
         "手描き"
-      ]
+      ],
+      "text_ja": "えへへ"
     },
     {
       "description": {
@@ -226,7 +287,11 @@
         "excitement",
         "fear"
       ],
+      "has_text": true,
       "id": "261147621",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "汗を飛ばして急いでますと走る黄色い星キャラ"
       },
@@ -240,13 +305,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "星キャラ",
         "急いでます",
         "ダッシュ",
         "汗",
         "手描き"
-      ]
+      ],
+      "text_ja": "急いでます。"
     },
     {
       "description": {
@@ -256,9 +325,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "261147622",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "ビールジョッキを添えて飲みにいこうと誘う黄色い星キャラ"
@@ -273,13 +347,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "星キャラ",
         "飲み会",
         "ビール",
         "誘い",
         "手描き"
-      ]
+      ],
+      "text_ja": "飲みに いこう。"
     },
     {
       "description": {
@@ -289,6 +367,9 @@
         "anger"
       ],
       "id": "261147623",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "赤い怒りマークを出してムッとする黄色い星キャラ"
       },
@@ -302,6 +383,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "星キャラ",
         "怒る",
@@ -318,7 +402,12 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "261147624",
+      "motif": [
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "ガーランドとビールで待ってるよーと笑う黄色い星キャラ"
       },
@@ -332,13 +421,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "pop"
+      ],
       "tags": [
         "星キャラ",
         "待ってるよ",
         "ビール",
         "ガーランド",
         "手描き"
-      ]
+      ],
+      "text_ja": "待ってるよー。"
     },
     {
       "description": {
@@ -350,6 +444,9 @@
       "id": "261147625",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "赤いはてなを浮かべて首を傾げる黄色い星キャラ"
@@ -364,6 +461,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "星キャラ",
         "はてな",
@@ -379,7 +479,11 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "261147626",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "垂れ目であくびをして眠いと訴える黄色い星キャラ"
       },
@@ -393,13 +497,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "星キャラ",
         "眠い",
         "あくび",
         "睡眠不足",
         "手描き"
-      ]
+      ],
+      "text_ja": "眠 い"
     },
     {
       "description": {
@@ -410,6 +518,9 @@
         "sadness"
       ],
       "id": "261147627",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "よだれを垂らしておなかすいたと訴える黄色い星キャラ"
       },
@@ -423,6 +534,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "星キャラ",
         "おなかすいた",
@@ -439,9 +553,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "261147628",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "口を大きく開けておーいと呼びかける黄色い星キャラ"
@@ -456,13 +574,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "星キャラ",
         "おーい",
         "呼びかけ",
         "元気",
         "手描き"
-      ]
+      ],
+      "text_ja": "おーい"
     },
     {
       "description": {
@@ -472,7 +594,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "261147629",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "HAHAHAと楽しそうに大笑いする黄色い星キャラ"
       },
@@ -486,13 +612,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "星キャラ",
         "爆笑",
         "HAHAHA",
         "笑顔",
         "手描き"
-      ]
+      ],
+      "text_ja": "HA HA HA"
     },
     {
       "description": {
@@ -502,7 +632,11 @@
         "tired",
         "sadness"
       ],
+      "has_text": true,
       "id": "261147630",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "額に氷嚢をのせて体調不良と訴える黄色い星キャラ"
       },
@@ -516,13 +650,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "星キャラ",
         "体調不良",
         "風邪",
         "発熱",
         "手描き"
-      ]
+      ],
+      "text_ja": "体調 不良"
     },
     {
       "description": {
@@ -532,10 +670,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "261147631",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "赤丸の札を出してOKと承諾する黄色い星キャラ"
@@ -550,13 +692,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "星キャラ",
         "OK",
         "マル",
         "承諾",
         "手描き"
-      ]
+      ],
+      "text_ja": "O K"
     },
     {
       "description": {
@@ -566,10 +712,14 @@
         "anger",
         "sadness"
       ],
+      "has_text": true,
       "id": "261147632",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "青いバツ札を出してNOと断る黄色い星キャラ"
@@ -584,13 +734,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "星キャラ",
         "NO",
         "バツ",
         "拒否",
         "手描き"
-      ]
+      ],
+      "text_ja": "N O"
     },
     {
       "description": {
@@ -600,7 +754,11 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "261147633",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "キラキラに囲まれて楽しみとワクワクする黄色い星キャラ"
       },
@@ -614,13 +772,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "pop"
+      ],
       "tags": [
         "星キャラ",
         "楽しみ",
         "キラキラ",
         "ワクワク",
         "手描き"
-      ]
+      ],
+      "text_ja": "楽しみ"
     },
     {
       "description": {
@@ -630,7 +793,11 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "261147634",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "退屈な顔でひまとぼやく黄色い星キャラ"
       },
@@ -644,13 +811,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "星キャラ",
         "ひま",
         "退屈",
         "ぽかん",
         "手描き"
-      ]
+      ],
+      "text_ja": "ひ ま"
     },
     {
       "description": {
@@ -659,9 +830,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "261147635",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "黒いカバンを持って行ってきますと笑う黄色い星キャラ"
@@ -676,13 +852,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "星キャラ",
         "行ってきます",
         "カバン",
         "外出",
         "手描き"
-      ]
+      ],
+      "text_ja": "行って きます"
     },
     {
       "description": {
@@ -692,7 +872,11 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "261147636",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "鼻ちょうちんを膨らませてスピ〜と寝る黄色い星キャラ"
       },
@@ -706,13 +890,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "星キャラ",
         "スピ〜",
         "鼻ちょうちん",
         "居眠り",
         "手描き"
-      ]
+      ],
+      "text_ja": "スピ〜"
     },
     {
       "description": {
@@ -725,6 +913,10 @@
       "id": "261147637",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "夜空の下でカバンを持ちただいまと帰る黄色い星キャラ"
@@ -759,6 +951,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "夕焼け空の下でまたねと微笑む黄色い星キャラ"
       },
@@ -772,6 +967,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "星キャラ",
         "またね",
@@ -791,6 +989,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "太陽の横でこんにちはと明るく挨拶する黄色い星キャラ"
       },
@@ -804,6 +1005,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "星キャラ",
         "こんにちは",
@@ -820,9 +1024,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "261147640",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "星空の青い背景でこんばんはと微笑む黄色い星キャラ"
@@ -837,13 +1045,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "星キャラ",
         "こんばんは",
         "星空",
         "夜",
         "手描き"
-      ]
+      ],
+      "text_ja": "こんばんは"
     },
     {
       "description": {
@@ -853,9 +1065,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "261147641",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "キリッとした眉でがんばるねと意気込む黄色い星キャラ"
@@ -870,13 +1086,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "星キャラ",
         "がんばるね",
         "やる気",
         "キリッ",
         "手描き"
-      ]
+      ],
+      "text_ja": "がんばるね"
     },
     {
       "description": {
@@ -886,9 +1106,14 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "261147642",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "ピンクのハートを浮かべてがんばってねと応援する星キャラ"
@@ -903,13 +1128,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "星キャラ",
         "がんばってね",
         "応援",
         "ハート",
         "手描き"
-      ]
+      ],
+      "text_ja": "がんばってね"
     },
     {
       "description": {
@@ -919,7 +1149,11 @@
         "fear",
         "surprise"
       ],
+      "has_text": true,
       "id": "261147643",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "冷や汗をかいてやばいと焦る黄色い星キャラ"
       },
@@ -933,13 +1167,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "星キャラ",
         "やばい",
         "焦り",
         "冷や汗",
         "手描き"
-      ]
+      ],
+      "text_ja": "やばい"
     },
     {
       "description": {
@@ -949,9 +1187,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "261147644",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "旗飾りと紙吹雪の中でおめでとうと祝う黄色い星キャラ"
@@ -966,13 +1208,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "pop"
+      ],
       "tags": [
         "星キャラ",
         "おめでとう",
         "お祝い",
         "紙吹雪",
         "手描き"
-      ]
+      ],
+      "text_ja": "おめでとう"
     },
     {
       "description": {
@@ -983,6 +1230,10 @@
         "joy"
       ],
       "id": "261147645",
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "赤いハートを二つ浮かべてデレデレ笑う黄色い星キャラ"
       },
@@ -996,6 +1247,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "星キャラ",
         "ハート",
@@ -1012,7 +1266,11 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "261147646",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "無表情に口をへの字にしてじーと見つめる黄色い星キャラ"
       },
@@ -1026,13 +1284,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "handdrawn"
+      ],
       "tags": [
         "星キャラ",
         "じー",
         "見つめる",
         "真顔",
         "手描き"
-      ]
+      ],
+      "text_ja": "じー"
     },
     {
       "description": {
@@ -1041,9 +1304,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "261147647",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "にっこり笑ってやぁと挨拶する黄色い星キャラ"
@@ -1058,13 +1325,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "星キャラ",
         "やぁ",
         "挨拶",
         "笑顔",
         "手描き"
-      ]
+      ],
+      "text_ja": "やぁ！"
     },
     {
       "description": {
@@ -1077,6 +1348,9 @@
       "id": "261147648",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "目を閉じて無邪気にあそぼーと誘う黄色い星キャラ"
@@ -1091,6 +1365,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "星キャラ",
         "あそぼー",
@@ -1106,7 +1383,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "261147649",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "垂れ目でしょんぼり落ち込む黄色い星キャラ"
       },
@@ -1120,13 +1401,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "星キャラ",
         "しょんぼり",
         "落ち込む",
         "悲しい",
         "手描き"
-      ]
+      ],
+      "text_ja": "しょんぼり"
     },
     {
       "description": {
@@ -1135,7 +1420,11 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "261147650",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "いたずらっぽくにやりと笑う黄色い星キャラ"
       },
@@ -1149,13 +1438,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "星キャラ",
         "にやり",
         "いたずら",
         "企み",
         "手描き"
-      ]
+      ],
+      "text_ja": "にやり"
     },
     {
       "description": {
@@ -1166,6 +1459,9 @@
         "excitement"
       ],
       "id": "261147651",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "花に囲まれてわーいと喜ぶ黄色い星キャラ"
       },
@@ -1179,6 +1475,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "handdrawn"
+      ],
       "tags": [
         "星キャラ",
         "わーい",
@@ -1195,10 +1495,15 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "261147652",
       "intent": [
         "comfort",
         "celebrate"
+      ],
+      "motif": [
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "紙吹雪とリボンの中でおつかれと労う黄色い星キャラ"
@@ -1213,13 +1518,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "pop"
+      ],
       "tags": [
         "星キャラ",
         "おつかれ",
         "紙吹雪",
         "労い",
         "手描き"
-      ]
+      ],
+      "text_ja": "おつかれ"
     },
     {
       "description": {
@@ -1229,6 +1539,9 @@
         "sadness"
       ],
       "id": "261147653",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "滝のように涙を流して悲しいと泣く黄色い星キャラ"
       },
@@ -1242,6 +1555,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "星キャラ",
         "悲しい",

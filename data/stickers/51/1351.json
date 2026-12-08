@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、了解・OK・同意・返答などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -35,6 +46,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "24267",
       "intent": [
         "ok"
@@ -56,7 +68,8 @@
         "笑顔",
         "OK",
         "手を上げる"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -66,6 +79,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "24268",
       "intent": [
         "agree",
@@ -88,7 +102,8 @@
         "YES",
         "返事",
         "両手"
-      ]
+      ],
+      "text_ja": "YES"
     },
     {
       "description": {
@@ -130,6 +145,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "24270",
       "intent": [
         "ok"
@@ -151,7 +167,8 @@
         "OK",
         "札",
         "手を上げる"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -161,6 +178,7 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "24271",
       "intent": [
         "thanks"
@@ -182,7 +200,8 @@
         "THANK YOU",
         "感謝",
         "旗"
-      ]
+      ],
+      "text_ja": "THANK YOU"
     },
     {
       "description": {
@@ -193,6 +212,9 @@
         "joy"
       ],
       "id": "24272",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートで愛を示す"
       },
@@ -220,6 +242,7 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "24273",
       "intent": [
         "apology"
@@ -237,11 +260,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "SORRY",
         "謝罪",
         "お辞儀"
-      ]
+      ],
+      "text_ja": "SORRY"
     },
     {
       "description": {
@@ -335,6 +362,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "24277",
       "name": {
         "ja": "NICEな登場"
@@ -353,7 +381,8 @@
         "NICE",
         "顔を出す",
         "枠"
-      ]
+      ],
+      "text_ja": "NICE"
     },
     {
       "description": {
@@ -363,9 +392,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "24278",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "みんなで喜ぶ"
@@ -384,7 +417,8 @@
         "複数人",
         "笑顔",
         "GOOD MORNING"
-      ]
+      ],
+      "text_ja": "GOOD MORNING"
     },
     {
       "description": {
@@ -425,6 +459,7 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "24280",
       "intent": [
         "encourage"
@@ -446,7 +481,8 @@
         "FOR YOU",
         "贈り物",
         "抱える"
-      ]
+      ],
+      "text_ja": "FOR YOU"
     },
     {
       "description": {
@@ -456,6 +492,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "24281",
       "name": {
         "ja": "SO GOODと喜ぶ"
@@ -474,7 +511,8 @@
         "SO GOOD",
         "喜び",
         "稲妻"
-      ]
+      ],
+      "text_ja": "SO GOOD!"
     },
     {
       "description": {
@@ -541,6 +579,9 @@
         "calm"
       ],
       "id": "24284",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "枕で眠る"
       },
@@ -735,6 +776,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "24291",
       "name": {
         "ja": "LIFEを楽しむ"
@@ -753,7 +795,8 @@
         "LIFE",
         "座る",
         "道具"
-      ]
+      ],
+      "text_ja": "LIFE"
     },
     {
       "description": {
@@ -764,6 +807,9 @@
         "excitement"
       ],
       "id": "24292",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "音楽に乗る"
       },
@@ -820,6 +866,9 @@
         "joy"
       ],
       "id": "24294",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "二人で顔を寄せる"
       },
@@ -903,6 +952,9 @@
         "excitement"
       ],
       "id": "24297",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "音楽でノリノリ"
       },
@@ -931,6 +983,10 @@
         "calm"
       ],
       "id": "24298",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ハートの中で寄り添う"
       },
@@ -959,6 +1015,9 @@
         "tired"
       ],
       "id": "24299",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "黒い姿で沈む"
       },
@@ -987,6 +1046,9 @@
         "fear"
       ],
       "id": "24300",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "矢を受けて驚く"
       },
@@ -1015,6 +1077,9 @@
         "excitement"
       ],
       "id": "24301",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "角をつけて構える"
       },
@@ -1042,9 +1107,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "24302",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "PARTYを楽しむ"
@@ -1063,7 +1132,8 @@
         "PARTY",
         "音符",
         "祝う"
-      ]
+      ],
+      "text_ja": "PARTY"
     },
     {
       "description": {
@@ -1102,6 +1172,9 @@
         "joy"
       ],
       "id": "24304",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートを抱えて踊る"
       },

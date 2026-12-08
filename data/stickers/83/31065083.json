@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・同意・返答などのやり取りに使えるくだけたネット・若者風表現のスタンプセット（全40種）。"
+    },
+    "tone": "slang"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +19,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "781136977",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "おはよウサギ"
@@ -32,7 +48,8 @@
         "朝",
         "太陽",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おはよウサギ"
     },
     {
       "description": {
@@ -41,9 +58,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "781136978",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "こんにチワワ"
@@ -64,7 +85,8 @@
         "ダジャレ",
         "こんにちは",
         "挨拶"
-      ]
+      ],
+      "text_ja": "こんにチワワ"
     },
     {
       "description": {
@@ -76,6 +98,10 @@
       "id": "781136979",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "こんばんにゃ"
@@ -105,10 +131,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "781136980",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "桶とOKハムスター"
@@ -129,7 +160,8 @@
         "OK",
         "ダジャレ",
         "了解"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -139,9 +171,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "781136981",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ありガチョウ"
@@ -156,13 +192,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ガチョウ",
         "ダジャレ",
         "ありがとう",
         "感謝",
         "ハート"
-      ]
+      ],
+      "text_ja": "ありガチョウ"
     },
     {
       "description": {
@@ -172,9 +212,13 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "781136982",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ゾウいたしまして"
@@ -194,7 +238,8 @@
         "ダジャレ",
         "どういたしまして",
         "ハート"
-      ]
+      ],
+      "text_ja": "ゾウいたしまして"
     },
     {
       "description": {
@@ -203,6 +248,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "781136983",
       "intent": [
         "ok",
@@ -226,7 +272,8 @@
         "貝",
         "ダジャレ",
         "了解"
-      ]
+      ],
+      "text_ja": "りょうカイ！"
     },
     {
       "description": {
@@ -236,10 +283,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "781136984",
       "intent": [
         "answer",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "はーいシマエナガ"
@@ -259,7 +310,8 @@
         "鳥",
         "はーい",
         "返事"
-      ]
+      ],
+      "text_ja": "はーい"
     },
     {
       "description": {
@@ -269,10 +321,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "781136985",
       "intent": [
         "request",
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "よろしくお願いしまエナガ"
@@ -287,13 +343,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "シマエナガ",
         "ダジャレ",
         "よろしく",
         "お辞儀",
         "クローバー"
-      ]
+      ],
+      "text_ja": "よろしくお願いしまエナガ"
     },
     {
       "description": {
@@ -336,10 +396,15 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "781136987",
       "intent": [
         "comfort",
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "おつかレッサーパンダ"
@@ -354,12 +419,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "レッサーパンダ",
         "ダジャレ",
         "お疲れ様",
         "お茶"
-      ]
+      ],
+      "text_ja": "おつかレッサーパンダ"
     },
     {
       "description": {
@@ -369,6 +438,7 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "781136988",
       "intent": [
         "apology"
@@ -392,7 +462,8 @@
         "ごめんなさい",
         "謝罪",
         "汗"
-      ]
+      ],
+      "text_ja": "ごめんなサイ…"
     },
     {
       "description": {
@@ -470,6 +541,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "いってきマス"
       },
@@ -498,9 +572,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "781136992",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "帰るカエル"
@@ -520,7 +598,8 @@
         "ダジャレ",
         "帰る",
         "帰宅"
-      ]
+      ],
+      "text_ja": "帰る"
     },
     {
       "description": {
@@ -530,7 +609,11 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "781136993",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ぽっハト"
       },
@@ -544,12 +627,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ハト",
         "ハート",
         "照れ",
         "恋"
-      ]
+      ],
+      "text_ja": "ぽっ"
     },
     {
       "description": {
@@ -559,7 +646,11 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "781136994",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "うほゴリラ"
       },
@@ -573,12 +664,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ゴリラ",
         "照れ",
         "ハート",
         "うほ"
-      ]
+      ],
+      "text_ja": "うほ"
     },
     {
       "description": {
@@ -588,7 +683,11 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "781136995",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "キリッとするキリン"
       },
@@ -608,7 +707,8 @@
         "キリッ",
         "バラ",
         "キメ顔"
-      ]
+      ],
+      "text_ja": "キリッ"
     },
     {
       "description": {
@@ -617,9 +717,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "781136996",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "居るか？（イルカ）"
@@ -639,7 +743,8 @@
         "ダジャレ",
         "質問",
         "確認"
-      ]
+      ],
+      "text_ja": "居るか？（イルカ）"
     },
     {
       "description": {
@@ -649,6 +754,7 @@
         "excitement",
         "surprise"
       ],
+      "has_text": true,
       "id": "781136997",
       "name": {
         "ja": "うヒョーーー!!!ヒョウ"
@@ -668,7 +774,8 @@
         "ダジャレ",
         "興奮",
         "叫び"
-      ]
+      ],
+      "text_ja": "うヒョーーー!!!"
     },
     {
       "description": {
@@ -678,7 +785,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "781136998",
+      "motif": [
+        "animal",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "うっきうっきサル"
       },
@@ -698,7 +811,8 @@
         "ダジャレ",
         "ウキウキ",
         "ダンス"
-      ]
+      ],
+      "text_ja": "うっきうっき"
     },
     {
       "description": {
@@ -708,7 +822,12 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "781136999",
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "パンダフル"
       },
@@ -722,12 +841,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "パンダ",
         "ダジャレ",
         "ワンダフル",
         "キラキラ"
-      ]
+      ],
+      "text_ja": "パンダフル"
     },
     {
       "description": {
@@ -740,6 +863,9 @@
       "id": "781137000",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "りすペクト！"
@@ -754,6 +880,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "リス",
         "ダジャレ",
@@ -769,6 +898,7 @@
         "sadness",
         "surprise"
       ],
+      "has_text": true,
       "id": "781137001",
       "name": {
         "ja": "ダチョーン"
@@ -788,7 +918,8 @@
         "ダジャレ",
         "ガーン",
         "ショック"
-      ]
+      ],
+      "text_ja": "ダチョーン"
     },
     {
       "description": {
@@ -799,6 +930,9 @@
         "confusion"
       ],
       "id": "781137002",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "クマった"
       },
@@ -826,7 +960,12 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "781137003",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "うれピーひよこ"
       },
@@ -840,12 +979,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ひよこ",
         "ダジャレ",
         "嬉しい",
         "ハート"
-      ]
+      ],
+      "text_ja": "うれピー"
     },
     {
       "description": {
@@ -854,7 +997,11 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": true,
       "id": "781137004",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "かなピーひよこ"
       },
@@ -873,7 +1020,8 @@
         "ダジャレ",
         "悲しい",
         "涙"
-      ]
+      ],
+      "text_ja": "かなピー…"
     },
     {
       "description": {
@@ -886,6 +1034,9 @@
       "id": "781137005",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "ほっほうフクロウ"
@@ -921,6 +1072,10 @@
         "agree",
         "answer"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "にゃるほど猫"
       },
@@ -949,6 +1104,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "781137007",
       "intent": [
         "agree"
@@ -971,7 +1127,8 @@
         "ダジャレ",
         "同意",
         "うなずく"
-      ]
+      ],
+      "text_ja": "うんうん"
     },
     {
       "description": {
@@ -983,6 +1140,9 @@
       "id": "781137008",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "うそ〜!!?カワウソ"
@@ -1012,6 +1172,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "781137009",
       "name": {
         "ja": "草wシマウマ"
@@ -1031,7 +1192,8 @@
         "草",
         "笑い",
         "ダジャレ"
-      ]
+      ],
+      "text_ja": "草w"
     },
     {
       "description": {
@@ -1041,7 +1203,11 @@
         "disgust",
         "joy"
       ],
+      "has_text": true,
       "id": "781137010",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "馬鹿（ウマとシカ）"
       },
@@ -1055,13 +1221,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "ウマ",
         "シカ",
         "馬鹿",
         "ダジャレ",
         "ツッコミ"
-      ]
+      ],
+      "text_ja": "馬鹿"
     },
     {
       "description": {
@@ -1070,6 +1241,7 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "781137011",
       "name": {
         "ja": "コアラッ！"
@@ -1089,7 +1261,8 @@
         "ダジャレ",
         "怒り",
         "集中線"
-      ]
+      ],
+      "text_ja": "コアラッ"
     },
     {
       "description": {
@@ -1098,7 +1271,11 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "781137012",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "シバく!!"
       },
@@ -1118,7 +1295,8 @@
         "ダジャレ",
         "怒り",
         "集中線"
-      ]
+      ],
+      "text_ja": "シバく!!"
     },
     {
       "description": {
@@ -1131,6 +1309,9 @@
       "id": "781137013",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "おめでトン"
@@ -1165,6 +1346,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "おめでタイガー"
       },
@@ -1198,6 +1383,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "おやすみニャさい"
       },
@@ -1227,9 +1415,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "781137016",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "さようなライオン"
@@ -1249,7 +1441,8 @@
         "ダジャレ",
         "さようなら",
         "別れ"
-      ]
+      ],
+      "text_ja": "さようなライオン"
     }
   ],
   "license": "CC0-1.0",

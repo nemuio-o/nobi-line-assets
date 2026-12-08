@@ -1,4 +1,16 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "partner",
+      "family"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・別れ・おやすみ・謝罪などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,10 +20,14 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "225080662",
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "目を閉じて丸くなるキジトラ猫のおやすみ"
@@ -26,13 +42,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "キジトラ",
         "おやすみ",
         "睡眠",
         "写真"
-      ]
+      ],
+      "text_ja": "おやすみ"
     },
     {
       "description": {
@@ -42,9 +62,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "225080663",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "観葉植物の横で仰向けに見上げるキジトラ猫のおはよう"
@@ -59,13 +84,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "キジトラ",
         "おはよう",
         "朝",
         "写真"
-      ]
+      ],
+      "text_ja": "おはよう"
     },
     {
       "description": {
@@ -75,9 +104,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "225080664",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "段ボールから顔を出すキジトラ猫のおはようございます"
@@ -92,13 +125,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "猫",
         "キジトラ",
         "おはようございます",
         "丁寧",
         "写真"
-      ]
+      ],
+      "text_ja": "おはようございます"
     },
     {
       "description": {
@@ -108,10 +146,14 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "225080665",
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ピンクの服で横になる茶白猫のおやすみなさい"
@@ -126,13 +168,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "猫",
         "茶白",
         "おやすみなさい",
         "服",
         "写真"
-      ]
+      ],
+      "text_ja": "おやすみなさい"
     },
     {
       "description": {
@@ -142,9 +189,13 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "225080666",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "じっと見つめるキジトラ猫のありがとうございます"
@@ -159,13 +210,19 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "猫",
         "キジトラ",
         "ありがとう",
         "感謝",
         "写真"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -175,10 +232,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "225080667",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "チェック柄の服を着た茶白猫の了解"
@@ -193,13 +254,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "猫",
         "茶白",
         "了解",
         "服",
         "写真"
-      ]
+      ],
+      "text_ja": "了解"
     },
     {
       "description": {
@@ -212,6 +278,9 @@
       "id": "225080668",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "汗を流して伏せるキジトラ猫のごめんなさい"
@@ -226,6 +295,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "猫",
         "キジトラ",
@@ -242,9 +315,14 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "225080669",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "紫の首輪で汗をかくキジトラ猫の申し訳ないです"
@@ -259,13 +337,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "猫",
         "キジトラ",
         "申し訳ない",
         "謝罪",
         "写真"
-      ]
+      ],
+      "text_ja": "申し訳ないです"
     },
     {
       "description": {
@@ -275,10 +358,15 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "225080670",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "寄り添って眠る2匹の猫のお疲れ様"
@@ -293,13 +381,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "猫",
         "2匹",
         "お疲れ様",
         "寄り添う",
         "写真"
-      ]
+      ],
+      "text_ja": "お疲れ様"
     },
     {
       "description": {
@@ -309,10 +402,14 @@
         "love",
         "gratitude"
       ],
+      "has_text": true,
       "id": "225080671",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "抱き合う2匹の猫のお疲れ様です"
@@ -327,13 +424,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "realistic"
+      ],
       "tags": [
         "猫",
         "2匹",
         "お疲れ様です",
         "ハグ",
         "写真"
-      ]
+      ],
+      "text_ja": "お疲れ様です"
     },
     {
       "description": {
@@ -343,10 +445,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "225080672",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "クマの帽子をかぶるキジトラ猫のよろしくお願いします"
@@ -361,13 +467,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "キジトラ",
         "よろしくお願いします",
         "被り物",
         "写真"
-      ]
+      ],
+      "text_ja": "よろしくお願いします"
     },
     {
       "description": {
@@ -377,10 +487,14 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "225080673",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "じゃれ合う2匹の猫のよろしく"
@@ -395,13 +509,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "2匹",
         "よろしく",
         "仲良し",
         "写真"
-      ]
+      ],
+      "text_ja": "よろしく"
     },
     {
       "description": {
@@ -411,9 +529,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "225080674",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "丸くなって見上げるキジトラ猫のがんばってください"
@@ -428,13 +550,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "キジトラ",
         "頑張って",
         "応援",
         "写真"
-      ]
+      ],
+      "text_ja": "がんばってください"
     },
     {
       "description": {
@@ -447,6 +573,9 @@
       "id": "225080675",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "王冠マークの白猫のがんばります"
@@ -461,6 +590,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "白猫",
@@ -481,6 +613,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "箱から顔を覗かせるキジトラ猫のおかえり"
       },
@@ -494,6 +629,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "キジトラ",
@@ -515,6 +653,10 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "キラキラに囲まれた白猫のいってきます"
       },
@@ -528,6 +670,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop",
+        "realistic"
+      ],
       "tags": [
         "猫",
         "白猫",
@@ -544,10 +690,14 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "225080678",
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ピンクの帽子をかぶる白猫のいってらっしゃい"
@@ -562,13 +712,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "猫",
         "白猫",
         "いってらっしゃい",
         "帽子",
         "写真"
-      ]
+      ],
+      "text_ja": "いってらっしゃい"
     },
     {
       "description": {
@@ -581,6 +736,9 @@
       "id": "225080679",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "前足を舐めて慌てる茶白猫のちょっとまって"
@@ -595,6 +753,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "茶白",
@@ -610,9 +771,13 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "225080680",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "横向きに上を見上げる茶白猫の今どこ?"
@@ -627,13 +792,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "猫",
         "茶白",
         "今どこ",
         "待ち合わせ",
         "写真"
-      ]
+      ],
+      "text_ja": "今どこ?"
     },
     {
       "description": {
@@ -642,9 +812,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "225080681",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "舌をぺろっと出す茶白猫のてへぺろ"
@@ -659,13 +833,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "猫",
         "茶白",
         "てへぺろ",
         "舌出し",
         "写真"
-      ]
+      ],
+      "text_ja": "てへぺろ"
     },
     {
       "description": {
@@ -675,6 +854,9 @@
         "tired"
       ],
       "id": "225080682",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "仰向けに転がる茶白猫の疲れた"
       },
@@ -688,6 +870,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "茶白",
@@ -704,10 +889,14 @@
         "calm",
         "confusion"
       ],
+      "has_text": true,
       "id": "225080683",
       "intent": [
         "question",
         "comfort"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "黄色の服で立つ茶白猫の大丈夫?"
@@ -722,13 +911,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "茶白",
         "大丈夫",
         "心配",
         "写真"
-      ]
+      ],
+      "text_ja": "大丈夫?"
     },
     {
       "description": {
@@ -741,6 +934,9 @@
       "id": "225080684",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ピンクの服で爆睡する茶白猫のごめん寝。"
@@ -755,6 +951,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "猫",
         "茶白",
@@ -771,7 +971,11 @@
         "sadness",
         "surprise"
       ],
+      "has_text": true,
       "id": "225080685",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "縦線の影が落ちる茶白猫のガーン"
       },
@@ -785,13 +989,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "茶白",
         "ガーン",
         "ショック",
         "写真"
-      ]
+      ],
+      "text_ja": "ガーン"
     },
     {
       "description": {
@@ -800,9 +1008,13 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "225080686",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "目を見開くキジトラ猫の嘘でしょ"
@@ -817,13 +1029,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "キジトラ",
         "嘘でしょ",
         "驚き",
         "写真"
-      ]
+      ],
+      "text_ja": "嘘でしょ"
     },
     {
       "description": {
@@ -833,7 +1049,11 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "225080687",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "目を閉じて腕を伸ばすキジトラ猫の考え中"
       },
@@ -847,13 +1067,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "キジトラ",
         "考え中",
         "悩み",
         "写真"
-      ]
+      ],
+      "text_ja": "考え中"
     },
     {
       "description": {
@@ -864,6 +1088,10 @@
         "calm"
       ],
       "id": "225080688",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "凛々しい目つきのキジトラ猫のキリッ"
       },
@@ -877,6 +1105,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop",
+        "realistic"
+      ],
       "tags": [
         "猫",
         "キジトラ",
@@ -898,6 +1130,9 @@
         "question",
         "comfort"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "振り返って気遣うキジトラ猫のどうしたの?"
       },
@@ -911,6 +1146,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "猫",
         "キジトラ",
@@ -931,6 +1170,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "段ボールから覗く王冠茶白猫のまたね"
       },
@@ -944,6 +1186,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "猫",
         "茶白",
@@ -960,6 +1206,9 @@
         "surprise"
       ],
       "id": "225080691",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "集中線とびっくりマークに囲まれる茶白猫"
       },
@@ -973,6 +1222,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn",
+        "realistic"
+      ],
       "tags": [
         "猫",
         "茶白",
@@ -993,6 +1246,10 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "上を向いて祈る茶白猫の神様〜"
       },
@@ -1006,6 +1263,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "猫",
         "茶白",
@@ -1021,7 +1282,11 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "225080693",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "大あくびする白猫のI'm sleepy."
       },
@@ -1035,13 +1300,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "白猫",
         "眠い",
         "あくび",
         "写真"
-      ]
+      ],
+      "text_ja": "I'm sleepy."
     },
     {
       "description": {
@@ -1051,10 +1320,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "225080694",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "カラフル水玉枠のキジトラ猫のGood"
@@ -1069,13 +1342,19 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop",
+        "realistic"
+      ],
       "tags": [
         "猫",
         "キジトラ",
         "Good",
         "いいね",
         "写真"
-      ]
+      ],
+      "text_ja": "Good"
     },
     {
       "description": {
@@ -1085,7 +1364,12 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "225080695",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハートに囲まれたキジトラ猫のI Love You"
       },
@@ -1099,13 +1383,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "猫",
         "キジトラ",
         "ハート",
         "大好き",
         "写真"
-      ]
+      ],
+      "text_ja": "I Love You"
     },
     {
       "description": {
@@ -1115,7 +1404,11 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "225080696",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "黄色いフードで目を細める白猫のI'M HAPPY!!"
       },
@@ -1129,13 +1422,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "白猫",
         "幸せ",
         "ハッピー",
         "写真"
-      ]
+      ],
+      "text_ja": "I'M HAPPY!!"
     },
     {
       "description": {
@@ -1145,9 +1442,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "225080697",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "三角帽子でお祝いする茶白猫のHAPPY BIRTHDAY"
@@ -1162,13 +1464,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "茶白",
         "誕生日",
         "お祝い",
         "写真"
-      ]
+      ],
+      "text_ja": "HAPPY BIRTHDAY"
     },
     {
       "description": {
@@ -1178,7 +1484,11 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "225080698",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "並んだ2匹の猫のせろ&ろい"
       },
@@ -1192,13 +1502,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "2匹",
         "仲良し",
         "ツーショット",
         "写真"
-      ]
+      ],
+      "text_ja": "せろ & ろい"
     },
     {
       "description": {
@@ -1209,6 +1523,10 @@
         "joy"
       ],
       "id": "225080699",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "鼻キスする2匹の猫とハート"
       },
@@ -1222,6 +1540,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "2匹",
@@ -1238,10 +1559,14 @@
         "calm",
         "disgust"
       ],
+      "has_text": true,
       "id": "225080700",
       "intent": [
         "no",
         "refuse"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "Oの中から覗くキジトラ猫のNO!"
@@ -1256,13 +1581,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "realistic"
+      ],
       "tags": [
         "猫",
         "キジトラ",
         "NO",
         "拒否",
         "写真"
-      ]
+      ],
+      "text_ja": "NO!"
     },
     {
       "description": {
@@ -1272,10 +1601,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "225080701",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "Oの中から覗く茶白猫のOK!"
@@ -1290,13 +1623,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "realistic"
+      ],
       "tags": [
         "猫",
         "茶白",
         "OK",
         "了解",
         "写真"
-      ]
+      ],
+      "text_ja": "OK!"
     }
   ],
   "license": "CC0-1.0",

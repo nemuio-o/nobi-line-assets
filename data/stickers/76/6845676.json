@@ -1,4 +1,16 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "partner",
+      "family"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、あいさつ・慰め・気遣い・了解・OKなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -7,6 +19,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "160456350",
       "intent": [
         "greeting"
@@ -30,7 +43,8 @@
         "おはよう",
         "挨拶",
         "朝"
-      ]
+      ],
+      "text_ja": "おはよう!!"
     },
     {
       "description": {
@@ -40,6 +54,7 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "160456352",
       "intent": [
         "farewell",
@@ -64,7 +79,8 @@
         "おやすみ",
         "睡眠",
         "リラックス"
-      ]
+      ],
+      "text_ja": "おやすみ"
     },
     {
       "description": {
@@ -74,6 +90,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "160456354",
       "intent": [
         "ok",
@@ -92,13 +109,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "天ぷら",
         "レンコン天",
         "OK",
         "了解",
         "手描き"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -108,6 +129,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "160456356",
       "intent": [
         "ok",
@@ -126,13 +148,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "天ぷら",
         "エビ天",
         "了解",
         "返事",
         "手描き"
-      ]
+      ],
+      "text_ja": "了解"
     },
     {
       "description": {
@@ -159,6 +185,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "天ぷら",
         "店主",
@@ -174,6 +203,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "160456363",
       "intent": [
         "ok",
@@ -198,7 +228,8 @@
         "エビ天",
         "会話",
         "カウンター"
-      ]
+      ],
+      "text_ja": "Yes"
     },
     {
       "description": {
@@ -208,6 +239,7 @@
         "confusion",
         "calm"
       ],
+      "has_text": true,
       "id": "160456365",
       "intent": [
         "no",
@@ -232,7 +264,8 @@
         "拒否",
         "会話",
         "カウンター"
-      ]
+      ],
+      "text_ja": "No"
     },
     {
       "description": {
@@ -242,6 +275,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "160456367",
       "intent": [
         "celebrate"
@@ -265,7 +299,8 @@
         "イェーイ",
         "盛り上がり",
         "お祝い"
-      ]
+      ],
+      "text_ja": "天丼"
     },
     {
       "description": {
@@ -309,6 +344,11 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "human",
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "湯呑みを持つおばあちゃんのお疲れさま"
       },
@@ -322,6 +362,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "天ぷら",
         "お疲れ様",
@@ -338,9 +381,13 @@
         "love",
         "calm"
       ],
+      "has_text": true,
       "id": "160456373",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "味噌汁を差し出す女性のお大事に"
@@ -361,7 +408,8 @@
         "味噌汁",
         "気遣い",
         "優しい"
-      ]
+      ],
+      "text_ja": "お大事に"
     },
     {
       "description": {
@@ -371,10 +419,14 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "160456375",
       "intent": [
         "greeting",
         "thanks"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "体を折り曲げて頭を下げるエビ天のペコリ"
@@ -389,13 +441,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "天ぷら",
         "エビ天",
         "ペコリ",
         "お辞儀",
         "挨拶"
-      ]
+      ],
+      "text_ja": "ペコリ"
     },
     {
       "description": {
@@ -407,6 +463,9 @@
       "id": "160456377",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "暖簾をくぐる女の子の久しぶり"
@@ -467,9 +526,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "160456381",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "手を繋いで歩く二人のランチ行こう"
@@ -490,7 +553,8 @@
         "誘い",
         "食事",
         "お出かけ"
-      ]
+      ],
+      "text_ja": "ランチ行こう"
     },
     {
       "description": {
@@ -499,9 +563,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "160456383",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "笑顔で駆け出す二人の今行くよ"
@@ -522,7 +590,8 @@
         "到着",
         "合流",
         "笑顔"
-      ]
+      ],
+      "text_ja": "今行くよ"
     },
     {
       "description": {
@@ -534,6 +603,9 @@
       "id": "160456385",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "はてなを浮かべる二人の疑問"
@@ -564,7 +636,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "160456387",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "スキップするエビ天のルンルン"
       },
@@ -578,13 +654,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "天ぷら",
         "エビ天",
         "ルンルン",
         "ご機嫌",
         "楽しい"
-      ]
+      ],
+      "text_ja": "ルン"
     },
     {
       "description": {
@@ -611,6 +691,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "天ぷら",
         "エビ天",
@@ -679,6 +762,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "天ぷら",
         "エビ天",
@@ -694,6 +780,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "160456395",
       "intent": [
         "answer"
@@ -717,7 +804,8 @@
         "仕事中",
         "揚げ鍋",
         "ユーモア"
-      ]
+      ],
+      "text_ja": "仕事中"
     },
     {
       "description": {
@@ -726,6 +814,7 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "160456397",
       "intent": [
         "answer"
@@ -749,7 +838,8 @@
         "残業中",
         "疲れ",
         "ユーモア"
-      ]
+      ],
+      "text_ja": "残業中"
     },
     {
       "description": {
@@ -759,6 +849,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "160456399",
       "intent": [
         "encourage"
@@ -782,7 +873,8 @@
         "頑張ろう",
         "応援",
         "やる気"
-      ]
+      ],
+      "text_ja": "がんばろう"
     },
     {
       "description": {
@@ -791,6 +883,7 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "160456401",
       "name": {
         "ja": "焦げ茶色で倒れるエビ天の疲れたぁ"
@@ -811,7 +904,8 @@
         "疲れた",
         "ぐったり",
         "脱力"
-      ]
+      ],
+      "text_ja": "疲れたぁ"
     },
     {
       "description": {
@@ -821,6 +915,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "160456403",
       "intent": [
         "comfort"
@@ -844,7 +939,8 @@
         "休息",
         "ゆっくり",
         "労い"
-      ]
+      ],
+      "text_ja": "ゆっくり休んでね"
     },
     {
       "description": {
@@ -868,6 +964,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "天ぷら",
         "エビ",
@@ -883,6 +982,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "160456407",
       "intent": [
         "farewell",
@@ -907,7 +1007,8 @@
         "行ってきます",
         "出発",
         "ユーモア"
-      ]
+      ],
+      "text_ja": "行ってきます"
     },
     {
       "description": {
@@ -916,6 +1017,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "160456409",
       "intent": [
         "farewell",
@@ -940,7 +1042,8 @@
         "行ってらっしゃい",
         "見送り",
         "ユーモア"
-      ]
+      ],
+      "text_ja": "行ってらっしゃい"
     },
     {
       "description": {
@@ -982,6 +1085,7 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "160456412",
       "intent": [
         "greeting"
@@ -1005,7 +1109,8 @@
         "おかえり",
         "歓迎",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おかえり"
     },
     {
       "description": {
@@ -1015,6 +1120,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "160456413",
       "intent": [
         "celebrate"
@@ -1038,7 +1144,8 @@
         "お祝い",
         "集合",
         "仲間"
-      ]
+      ],
+      "text_ja": "おめでとう"
     },
     {
       "description": {
@@ -1065,6 +1172,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "天ぷら",
         "エビ天",
@@ -1082,6 +1192,10 @@
         "joy"
       ],
       "id": "160456415",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "ダンベルを持って運動する女性の筋トレ"
       },
@@ -1095,6 +1209,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "天ぷら",
         "筋トレ",
@@ -1112,6 +1229,9 @@
         "gratitude"
       ],
       "id": "160456416",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートを添えて喜ぶエビ天の良かった"
       },
@@ -1159,6 +1279,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "天ぷら",
         "エビ天",
@@ -1205,6 +1328,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "160456419",
       "intent": [
         "ok",
@@ -1229,7 +1353,8 @@
         "任せて",
         "頼もしい",
         "引き受ける"
-      ]
+      ],
+      "text_ja": "仕方ないわね 私がなんとかするよ"
     },
     {
       "description": {
@@ -1238,6 +1363,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "160456420",
       "intent": [
         "agree"
@@ -1261,7 +1387,8 @@
         "いい感じ",
         "褒める",
         "上機嫌"
-      ]
+      ],
+      "text_ja": "あらまっ、ちょっとイイ感じ"
     },
     {
       "description": {
@@ -1271,10 +1398,14 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "160456421",
       "intent": [
         "encourage",
         "comfort"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "天丼を差し出すおばあちゃんの若いんだからいっぱい食べなさい"
@@ -1295,7 +1426,8 @@
         "食事",
         "優しい",
         "励まし"
-      ]
+      ],
+      "text_ja": "若いんだからいっぱい食べなさい"
     }
   ],
   "license": "CC0-1.0",

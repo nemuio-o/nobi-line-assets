@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "食べ物・グルメモチーフを中心に、応援・お願い・返答などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +19,7 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "221449246",
       "intent": [
         "thanks"
@@ -25,13 +37,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "handdrawn"
+      ],
       "tags": [
         "陸上",
         "スタート",
         "ありがとう",
         "スポーツ",
         "水彩"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -41,6 +57,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "221449247",
       "intent": [
         "agree",
@@ -65,7 +82,8 @@
         "いいよ",
         "承諾",
         "スポーツ"
-      ]
+      ],
+      "text_ja": "いいよ"
     },
     {
       "description": {
@@ -75,9 +93,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "221449248",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "イェーイと跳ねるスケート選手"
@@ -98,7 +120,8 @@
         "喜び",
         "ポーズ",
         "スポーツ"
-      ]
+      ],
+      "text_ja": "イェ～イ"
     },
     {
       "description": {
@@ -108,6 +131,7 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "221449249",
       "intent": [
         "question"
@@ -131,7 +155,8 @@
         "疑問",
         "驚き",
         "スポーツ"
-      ]
+      ],
+      "text_ja": "え？"
     },
     {
       "description": {
@@ -141,6 +166,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "221449250",
       "intent": [
         "request"
@@ -164,7 +190,8 @@
         "おいでよ",
         "誘い",
         "スポーツ"
-      ]
+      ],
+      "text_ja": "おいでよ"
     },
     {
       "description": {
@@ -174,6 +201,7 @@
         "confusion",
         "fear"
       ],
+      "has_text": true,
       "id": "221449251",
       "intent": [
         "apology"
@@ -197,7 +225,8 @@
         "遅れます",
         "遅刻",
         "スポーツ"
-      ]
+      ],
+      "text_ja": "遅れます"
     },
     {
       "description": {
@@ -207,6 +236,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "221449252",
       "intent": [
         "farewell"
@@ -230,7 +260,8 @@
         "お先に",
         "挨拶",
         "スポーツ"
-      ]
+      ],
+      "text_ja": "お先に"
     },
     {
       "description": {
@@ -240,6 +271,7 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "221449253",
       "intent": [
         "thanks",
@@ -264,7 +296,8 @@
         "お世話になりました",
         "感謝",
         "スポーツ"
-      ]
+      ],
+      "text_ja": "お世話になりました"
     },
     {
       "description": {
@@ -274,9 +307,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "221449254",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "励まし合う陸上選手たち"
@@ -297,7 +335,8 @@
         "頑張ろう",
         "応援",
         "スポーツ"
-      ]
+      ],
+      "text_ja": "お互い頑張ろう"
     },
     {
       "description": {
@@ -307,10 +346,14 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "221449255",
       "intent": [
         "request",
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ハイキックでお願いする空手選手"
@@ -331,7 +374,8 @@
         "蹴り",
         "お願いします",
         "スポーツ"
-      ]
+      ],
+      "text_ja": "お願いします"
     },
     {
       "description": {
@@ -341,6 +385,7 @@
         "excitement",
         "love"
       ],
+      "has_text": true,
       "id": "221449256",
       "intent": [
         "encourage"
@@ -364,7 +409,8 @@
         "団結",
         "応援",
         "スポーツ"
-      ]
+      ],
+      "text_ja": "想いは、ひとつ"
     },
     {
       "description": {
@@ -374,6 +420,7 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "221449257",
       "intent": [
         "farewell",
@@ -398,7 +445,8 @@
         "おやすみなさい",
         "挨拶",
         "スポーツ"
-      ]
+      ],
+      "text_ja": "おやすみなさい"
     },
     {
       "description": {
@@ -408,6 +456,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "221449258",
       "intent": [
         "answer"
@@ -431,7 +480,8 @@
         "終わりました",
         "報告",
         "スポーツ"
-      ]
+      ],
+      "text_ja": "終わりました"
     },
     {
       "description": {
@@ -440,6 +490,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "221449259",
       "intent": [
         "request"
@@ -463,7 +514,8 @@
         "集中",
         "お願い",
         "スポーツ"
-      ]
+      ],
+      "text_ja": "お静かに"
     },
     {
       "description": {
@@ -473,6 +525,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "221449260",
       "intent": [
         "encourage"
@@ -496,7 +549,8 @@
         "応援",
         "前向き",
         "スポーツ"
-      ]
+      ],
+      "text_ja": "希望"
     },
     {
       "description": {
@@ -506,6 +560,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "221449261",
       "intent": [
         "answer"
@@ -529,7 +584,8 @@
         "報告",
         "笑顔",
         "スポーツ"
-      ]
+      ],
+      "text_ja": "元気です"
     },
     {
       "description": {
@@ -538,6 +594,7 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "221449262",
       "name": {
         "ja": "バーベルを頭上に掲げるウエイトリフティング選手"
@@ -558,7 +615,8 @@
         "バーベル",
         "気合",
         "スポーツ"
-      ]
+      ],
+      "text_ja": "ジャーク！"
     },
     {
       "description": {
@@ -567,6 +625,7 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "221449263",
       "intent": [
         "encourage"
@@ -590,7 +649,8 @@
         "気合",
         "試合",
         "スポーツ"
-      ]
+      ],
+      "text_ja": "勝負！"
     },
     {
       "description": {
@@ -599,6 +659,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "221449264",
       "intent": [
         "request"
@@ -622,7 +683,8 @@
         "待機",
         "お願い",
         "スポーツ"
-      ]
+      ],
+      "text_ja": "少しお待ち下さい"
     },
     {
       "description": {
@@ -632,9 +694,13 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "221449265",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "捕球するキャッチャーと審判のストライク"
@@ -655,7 +721,8 @@
         "審判",
         "ストライク",
         "スポーツ"
-      ]
+      ],
+      "text_ja": "ストライク"
     },
     {
       "description": {
@@ -664,9 +731,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "221449266",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ゴールして帰宅を伝えるランナー"
@@ -687,7 +758,8 @@
         "ただいま",
         "帰宅",
         "スポーツ"
-      ]
+      ],
+      "text_ja": "ただいま"
     },
     {
       "description": {
@@ -697,9 +769,13 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "221449267",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "ハイタッチで楽しかったねと喜ぶ2人"
@@ -720,7 +796,8 @@
         "喜び",
         "仲間",
         "スポーツ"
-      ]
+      ],
+      "text_ja": "楽しかったね"
     },
     {
       "description": {
@@ -730,10 +807,14 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "221449268",
       "intent": [
         "request",
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "バトンを渡して託すリレー選手"
@@ -754,7 +835,8 @@
         "頼んだぜ",
         "陸上",
         "スポーツ"
-      ]
+      ],
+      "text_ja": "頼んだぜ"
     },
     {
       "description": {
@@ -764,9 +846,13 @@
         "calm",
         "excitement"
       ],
+      "has_text": true,
       "id": "221449269",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "一歩踏み出すランナーと小さな一歩"
@@ -787,7 +873,8 @@
         "挑戦",
         "前向き",
         "スポーツ"
-      ]
+      ],
+      "text_ja": "小さな一歩"
     },
     {
       "description": {
@@ -797,6 +884,7 @@
         "calm",
         "excitement"
       ],
+      "has_text": false,
       "id": "221449270",
       "name": {
         "ja": "剣を構えるフェンシング選手"
@@ -827,9 +915,13 @@
         "excitement",
         "calm"
       ],
+      "has_text": true,
       "id": "221449271",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "跳躍しながら大切なお知らせを伝える選手"
@@ -844,13 +936,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "体操",
         "バレエ",
         "お知らせ",
         "報告",
         "スポーツ"
-      ]
+      ],
+      "text_ja": "大切なお知らせ"
     },
     {
       "description": {
@@ -859,6 +955,7 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "221449272",
       "intent": [
         "encourage"
@@ -882,7 +979,8 @@
         "届け",
         "応援",
         "スポーツ"
-      ]
+      ],
+      "text_ja": "届けー"
     },
     {
       "description": {
@@ -892,9 +990,13 @@
         "calm",
         "excitement"
       ],
+      "has_text": true,
       "id": "221449273",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "息を合わせて漕ぐボート選手たち"
@@ -915,7 +1017,8 @@
         "共に",
         "団結",
         "スポーツ"
-      ]
+      ],
+      "text_ja": "共に"
     },
     {
       "description": {
@@ -925,6 +1028,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "221449274",
       "intent": [
         "celebrate"
@@ -948,7 +1052,8 @@
         "得点",
         "2点",
         "スポーツ"
-      ]
+      ],
+      "text_ja": "2点"
     },
     {
       "description": {
@@ -957,9 +1062,13 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "221449275",
       "intent": [
         "refuse"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "パンチを繰り出しバカヤローと怒るボクサー"
@@ -974,13 +1083,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ボクシング",
         "パンチ",
         "怒り",
         "ツッコミ",
         "スポーツ"
-      ]
+      ],
+      "text_ja": "バカヤロー"
     },
     {
       "description": {
@@ -989,6 +1102,7 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "221449276",
       "intent": [
         "request"
@@ -1012,7 +1126,8 @@
         "キック",
         "連携",
         "スポーツ"
-      ]
+      ],
+      "text_ja": "パス！"
     },
     {
       "description": {
@@ -1021,6 +1136,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "221449277",
       "intent": [
         "answer"
@@ -1044,7 +1160,8 @@
         "連絡",
         "気遣い",
         "スポーツ"
-      ]
+      ],
+      "text_ja": "返信不要"
     },
     {
       "description": {
@@ -1054,9 +1171,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "221449278",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "リボンを揺らして見てとアピールする選手"
@@ -1077,7 +1198,8 @@
         "見て",
         "アピール",
         "スポーツ"
-      ]
+      ],
+      "text_ja": "見て"
     },
     {
       "description": {
@@ -1087,6 +1209,7 @@
         "calm",
         "excitement"
       ],
+      "has_text": true,
       "id": "221449279",
       "intent": [
         "answer"
@@ -1110,7 +1233,8 @@
         "向かってます",
         "移動中",
         "スポーツ"
-      ]
+      ],
+      "text_ja": "向かってます"
     },
     {
       "description": {
@@ -1119,9 +1243,13 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "221449280",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "全力疾走で都大会を目指す選手"
@@ -1142,7 +1270,8 @@
         "都大会",
         "目標",
         "スポーツ"
-      ]
+      ],
+      "text_ja": "目指せ、都大会！"
     },
     {
       "description": {
@@ -1152,10 +1281,14 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "221449281",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "組み合ってよろしくと挨拶するレスリング選手"
@@ -1176,7 +1309,8 @@
         "挨拶",
         "勝負",
         "スポーツ"
-      ]
+      ],
+      "text_ja": "よろしく！"
     },
     {
       "description": {
@@ -1186,6 +1320,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "221449282",
       "intent": [
         "ok",
@@ -1210,7 +1345,8 @@
         "了解です",
         "返事",
         "スポーツ"
-      ]
+      ],
+      "text_ja": "了解です"
     },
     {
       "description": {
@@ -1220,6 +1356,7 @@
         "surprise",
         "excitement"
       ],
+      "has_text": true,
       "id": "221449283",
       "name": {
         "ja": "跳ねる馬に乗ってわーと驚く乗馬選手"
@@ -1240,7 +1377,8 @@
         "驚き",
         "わー",
         "スポーツ"
-      ]
+      ],
+      "text_ja": "わー"
     },
     {
       "description": {
@@ -1249,6 +1387,7 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "221449284",
       "intent": [
         "answer"
@@ -1272,7 +1411,8 @@
         "分かりません",
         "困惑",
         "スポーツ"
-      ]
+      ],
+      "text_ja": "分かりません"
     },
     {
       "description": {
@@ -1282,7 +1422,12 @@
         "excitement",
         "calm"
       ],
+      "has_text": false,
       "id": "221449285",
+      "motif": [
+        "food",
+        "object"
+      ],
       "name": {
         "ja": "前傾姿勢で自転車を漕ぐロードレーサー"
       },

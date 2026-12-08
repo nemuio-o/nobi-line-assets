@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・同意・了解・OKなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,9 +18,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "249138798",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "カメラを持っておはようにゃ〜と挨拶する茶トラ子猫"
@@ -25,13 +40,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "子猫",
         "猫",
         "カメラ",
         "おはよう",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おはようにゃ〜"
     },
     {
       "description": {
@@ -44,6 +63,10 @@
       "id": "249138799",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "布団から起きておはようございますと眠そうな白猫"
@@ -79,6 +102,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ハートを浮かべありがとにゃーと笑う茶トラ子猫"
       },
@@ -92,6 +119,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "子猫",
         "猫",
@@ -112,6 +142,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "花に囲まれありがとうございますと喜ぶ白猫"
       },
@@ -125,6 +159,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "子猫",
         "白猫",
@@ -140,10 +178,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "249138802",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "カラフルなOK文字の前でカメラを持つ茶トラ子猫"
@@ -158,13 +200,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "子猫",
         "猫",
         "カメラ",
         "OK",
         "了解"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -179,6 +225,10 @@
         "ok",
         "agree"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "カメラを構えて了解にゃと跳ねる白猫"
       },
@@ -192,6 +242,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "子猫",
         "白猫",
@@ -207,10 +260,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "249138804",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "サムズアップしてにゃーと答える茶トラ子猫"
@@ -231,7 +288,8 @@
         "カメラ",
         "にゃー",
         "いいね"
-      ]
+      ],
+      "text_ja": "にゃー"
     },
     {
       "description": {
@@ -241,10 +299,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "249138805",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "カメラを持って承知しましたにゃーと答える白猫"
@@ -259,13 +321,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "子猫",
         "白猫",
         "カメラ",
         "承知しました",
         "敬語"
-      ]
+      ],
+      "text_ja": "承知しましたにゃー"
     },
     {
       "description": {
@@ -280,6 +347,10 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "音符を飛ばしてよろしくにゃーと踊る茶トラ子猫"
       },
@@ -293,6 +364,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "子猫",
         "猫",
@@ -312,6 +386,10 @@
       "id": "249138807",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "頭にカメラを乗せお願いだにゃーと頼む白猫"
@@ -347,6 +425,9 @@
         "request",
         "greeting"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "カメラを置いて土下座でよろしくお願いしますの茶トラ猫"
       },
@@ -360,6 +441,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "子猫",
         "猫",
@@ -380,6 +464,9 @@
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "メロンソーダを飲みながらおつかれにゃーの白猫"
@@ -415,6 +502,10 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "緑茶の湯呑みを持っておつかれさまでしたの茶トラ猫"
       },
@@ -445,6 +536,9 @@
         "excitement"
       ],
       "id": "249138811",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "カメラが飛ぶほどひーっと転げ回って笑う白猫"
       },
@@ -478,6 +572,9 @@
       "intent": [
         "apology",
         "answer"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "汗を流してわかんないにゃごめんと困る茶トラ猫"
@@ -513,6 +610,9 @@
         "greeting",
         "thanks"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "カメラを脇に置いてペコリとお辞儀する白猫"
       },
@@ -526,6 +626,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "子猫",
         "白猫",
@@ -545,6 +648,9 @@
       "id": "249138814",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "激しく頭を振ってにゃーにゃー頷く茶トラ子猫"
@@ -575,6 +681,9 @@
         "surprise"
       ],
       "id": "249138815",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "カメラを頭に乗せてにゃー？！と仰天する白猫"
       },
@@ -609,6 +718,10 @@
         "comfort",
         "ok"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "星空の中でカメラを持ち大丈夫だにゃーの茶トラ猫"
       },
@@ -641,6 +754,9 @@
       "id": "249138817",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ポンポンを振ってファイトだにゃーと応援する白猫"
@@ -675,6 +791,10 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "電球が閃きにゃるほどと納得する茶トラ子猫"
       },
@@ -705,6 +825,9 @@
         "excitement"
       ],
       "id": "249138819",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "飛び跳ねて最高にゃーと喜ぶ白猫"
       },
@@ -737,6 +860,10 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "ウインクしてさすがだにゃと褒める茶トラ子猫"
       },
@@ -768,6 +895,10 @@
         "love"
       ],
       "id": "249138821",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "緑の枕でくつろぎしあわせだにゃーの白猫"
       },
@@ -798,6 +929,9 @@
         "joy"
       ],
       "id": "249138822",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "シャッターを切りながらにゃあああああと輝く茶トラ猫"
       },
@@ -811,6 +945,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "子猫",
         "猫",
@@ -830,6 +967,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "涙を浮かべてごめんだにゃーと謝る白猫"
       },
@@ -843,6 +983,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "子猫",
         "白猫",
@@ -863,6 +1006,9 @@
       "intent": [
         "apology",
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "冷や汗をかいてお手数おかけするにゃーの茶トラ猫"
@@ -894,6 +1040,9 @@
         "surprise"
       ],
       "id": "249138825",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "警告柄の背景の前でニャオ！と飛び出す白猫"
       },
@@ -926,6 +1075,10 @@
       "id": "249138826",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "くす玉のおめでとうから顔を出す茶トラ子猫"
@@ -960,6 +1113,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "花吹雪の中で感謝だにゃーと喜ぶ白猫"
       },
@@ -973,6 +1130,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "子猫",
         "白猫",
@@ -988,7 +1148,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "249138828",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "みかん箱からじーと様子をうかがう茶トラ子猫"
       },
@@ -1008,7 +1172,8 @@
         "みかん箱",
         "じー",
         "覗く"
-      ]
+      ],
+      "text_ja": "みかん"
     },
     {
       "description": {
@@ -1019,6 +1184,9 @@
         "joy"
       ],
       "id": "249138829",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "カメラを構えてチャンスだにゃーと狙う白猫"
       },
@@ -1048,6 +1216,9 @@
         "sadness"
       ],
       "id": "249138830",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "青い涙の川を作って号泣する茶トラ子猫"
       },
@@ -1078,6 +1249,9 @@
         "sadness"
       ],
       "id": "249138831",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "カメラを落としてショックで固まる白猫"
       },
@@ -1110,6 +1284,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "3色の？？？を浮かべて首を傾げる茶トラ子猫"
       },
@@ -1123,6 +1300,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "子猫",
         "猫",
@@ -1140,6 +1320,9 @@
         "calm"
       ],
       "id": "249138833",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "カメラを乗せて無言で背中を向ける白猫"
       },
@@ -1170,6 +1353,10 @@
         "excitement"
       ],
       "id": "249138834",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "カメラを構えてニヤリと笑う茶トラ子猫"
       },
@@ -1200,6 +1387,10 @@
         "sadness"
       ],
       "id": "249138835",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "お腹を鳴らしてハラへったにゃと転がる白猫"
       },
@@ -1229,6 +1420,9 @@
         "tired"
       ],
       "id": "249138836",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "カメラを乗せたまま突っ伏して疲れたにゃの茶トラ猫"
       },
@@ -1258,9 +1452,14 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "249138837",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "三日月の下で枕を抱いておやすみだにゃの白猫"
@@ -1281,7 +1480,8 @@
         "カメラ",
         "おやすみ",
         "睡眠"
-      ]
+      ],
+      "text_ja": "おやすみだにゃ"
     }
   ],
   "license": "CC0-1.0",

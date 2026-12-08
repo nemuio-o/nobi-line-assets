@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、同意・了解・OK・お願いなどのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +18,7 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "204465622",
       "intent": [
         "ok",
@@ -26,12 +37,16 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "監督",
         "部活",
         "敬語",
         "承知"
-      ]
+      ],
+      "text_ja": "承知いたしました！"
     },
     {
       "description": {
@@ -41,6 +56,7 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "204465623",
       "intent": [
         "greeting",
@@ -63,7 +79,8 @@
         "監督",
         "部活",
         "よろしく"
-      ]
+      ],
+      "text_ja": "よろしくお願い致します！"
     },
     {
       "description": {
@@ -73,6 +90,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "204465624",
       "intent": [
         "ok",
@@ -95,7 +113,8 @@
         "監督",
         "部活",
         "了解"
-      ]
+      ],
+      "text_ja": "了解しました！"
     },
     {
       "description": {
@@ -105,6 +124,7 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "204465625",
       "intent": [
         "request"
@@ -126,7 +146,8 @@
         "監督",
         "部活",
         "お願い"
-      ]
+      ],
+      "text_ja": "お願いします！"
     },
     {
       "description": {
@@ -136,6 +157,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "204465626",
       "intent": [
         "ok",
@@ -158,7 +180,8 @@
         "監督",
         "部活",
         "OK"
-      ]
+      ],
+      "text_ja": "OKです！！"
     },
     {
       "description": {
@@ -168,6 +191,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "204465627",
       "intent": [
         "agree",
@@ -190,7 +214,8 @@
         "監督",
         "部活",
         "YES"
-      ]
+      ],
+      "text_ja": "YES！！"
     },
     {
       "description": {
@@ -200,6 +225,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "204465628",
       "intent": [
         "ok",
@@ -222,7 +248,8 @@
         "監督",
         "部活",
         "了解"
-      ]
+      ],
+      "text_ja": "了解！"
     },
     {
       "description": {
@@ -231,6 +258,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "204465629",
       "intent": [
         "farewell"
@@ -252,7 +280,8 @@
         "監督",
         "部活",
         "挨拶"
-      ]
+      ],
+      "text_ja": "それでは！"
     },
     {
       "description": {
@@ -262,6 +291,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "204465630",
       "intent": [
         "encourage"
@@ -283,7 +313,8 @@
         "監督",
         "部活",
         "応援"
-      ]
+      ],
+      "text_ja": "頑張って！"
     },
     {
       "description": {
@@ -293,6 +324,7 @@
         "surprise",
         "calm"
       ],
+      "has_text": true,
       "id": "204465631",
       "intent": [
         "agree",
@@ -315,7 +347,8 @@
         "監督",
         "部活",
         "なるほど"
-      ]
+      ],
+      "text_ja": "なるほど！"
     },
     {
       "description": {
@@ -325,9 +358,13 @@
         "surprise",
         "confusion"
       ],
+      "has_text": true,
       "id": "204465632",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "金の監督「本当に？」"
@@ -346,7 +383,8 @@
         "監督",
         "部活",
         "質問"
-      ]
+      ],
+      "text_ja": "本当に？"
     },
     {
       "description": {
@@ -355,6 +393,7 @@
       "emotion": [
         "surprise"
       ],
+      "has_text": true,
       "id": "204465633",
       "intent": [
         "question"
@@ -376,7 +415,8 @@
         "監督",
         "部活",
         "驚き"
-      ]
+      ],
+      "text_ja": "まじで？"
     },
     {
       "description": {
@@ -386,6 +426,7 @@
         "surprise",
         "fear"
       ],
+      "has_text": true,
       "id": "204465634",
       "intent": [
         "answer"
@@ -407,7 +448,8 @@
         "監督",
         "部活",
         "やばい"
-      ]
+      ],
+      "text_ja": "やばい！"
     },
     {
       "description": {
@@ -417,6 +459,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "204465635",
       "intent": [
         "agree",
@@ -439,7 +482,8 @@
         "監督",
         "部活",
         "いいね"
-      ]
+      ],
+      "text_ja": "いいね！"
     },
     {
       "description": {
@@ -449,6 +493,7 @@
         "surprise",
         "joy"
       ],
+      "has_text": true,
       "id": "204465636",
       "intent": [
         "celebrate"
@@ -470,7 +515,8 @@
         "監督",
         "部活",
         "称賛"
-      ]
+      ],
+      "text_ja": "Amazing!"
     },
     {
       "description": {
@@ -480,6 +526,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "204465637",
       "intent": [
         "agree",
@@ -502,7 +549,8 @@
         "監督",
         "部活",
         "Good"
-      ]
+      ],
+      "text_ja": "Good!"
     },
     {
       "description": {
@@ -512,6 +560,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "204465638",
       "intent": [
         "ok",
@@ -534,7 +583,8 @@
         "監督",
         "部活",
         "出発"
-      ]
+      ],
+      "text_ja": "いきます！"
     },
     {
       "description": {
@@ -544,6 +594,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "204465639",
       "intent": [
         "agree",
@@ -566,7 +617,8 @@
         "監督",
         "部活",
         "参加"
-      ]
+      ],
+      "text_ja": "参加します！"
     },
     {
       "description": {
@@ -576,6 +628,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "204465640",
       "intent": [
         "encourage",
@@ -598,7 +651,8 @@
         "監督",
         "部活",
         "頑張る"
-      ]
+      ],
+      "text_ja": "頑張ります！"
     },
     {
       "description": {
@@ -608,6 +662,7 @@
         "surprise",
         "anger"
       ],
+      "has_text": true,
       "id": "204465641",
       "intent": [
         "no"
@@ -629,7 +684,8 @@
         "監督",
         "部活",
         "驚き"
-      ]
+      ],
+      "text_ja": "そんな馬鹿な！"
     },
     {
       "description": {
@@ -639,6 +695,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "204465642",
       "intent": [
         "encourage",
@@ -661,7 +718,8 @@
         "監督",
         "部活",
         "やる気"
-      ]
+      ],
+      "text_ja": "やりましょ〜う！"
     },
     {
       "description": {
@@ -671,6 +729,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "204465643",
       "intent": [
         "encourage",
@@ -693,7 +752,8 @@
         "監督",
         "部活",
         "出発"
-      ]
+      ],
+      "text_ja": "いきましょう！"
     },
     {
       "description": {
@@ -703,6 +763,7 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "204465644",
       "intent": [
         "celebrate"
@@ -724,7 +785,8 @@
         "監督",
         "部活",
         "称賛"
-      ]
+      ],
+      "text_ja": "さすがです！"
     },
     {
       "description": {
@@ -734,6 +796,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "204465645",
       "intent": [
         "celebrate"
@@ -755,7 +818,8 @@
         "監督",
         "部活",
         "勝利"
-      ]
+      ],
+      "text_ja": "完全勝利！"
     },
     {
       "description": {
@@ -765,6 +829,7 @@
         "sadness",
         "tired"
       ],
+      "has_text": true,
       "id": "204465646",
       "intent": [
         "answer"
@@ -786,7 +851,8 @@
         "監督",
         "部活",
         "敗北"
-      ]
+      ],
+      "text_ja": "完全敗北！"
     },
     {
       "description": {
@@ -796,6 +862,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "204465647",
       "intent": [
         "agree"
@@ -817,7 +884,8 @@
         "監督",
         "部活",
         "会議"
-      ]
+      ],
+      "text_ja": "異論は認める！"
     },
     {
       "description": {
@@ -827,9 +895,13 @@
         "tired",
         "joy"
       ],
+      "has_text": true,
       "id": "204465648",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "金の監督「おなかすいた！」"
@@ -848,7 +920,8 @@
         "監督",
         "部活",
         "空腹"
-      ]
+      ],
+      "text_ja": "おなかすいた！"
     },
     {
       "description": {
@@ -858,6 +931,7 @@
         "sadness",
         "surprise"
       ],
+      "has_text": true,
       "id": "204465649",
       "intent": [
         "answer"
@@ -879,7 +953,8 @@
         "監督",
         "部活",
         "敗北"
-      ]
+      ],
+      "text_ja": "完全にやられました！"
     },
     {
       "description": {
@@ -889,6 +964,7 @@
         "fear",
         "calm"
       ],
+      "has_text": true,
       "id": "204465650",
       "intent": [
         "request"
@@ -910,7 +986,8 @@
         "監督",
         "部活",
         "お願い"
-      ]
+      ],
+      "text_ja": "お願いです！"
     },
     {
       "description": {
@@ -920,6 +997,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "204465651",
       "intent": [
         "celebrate"
@@ -941,7 +1019,8 @@
         "監督",
         "部活",
         "おめでとう"
-      ]
+      ],
+      "text_ja": "おめでとう！"
     },
     {
       "description": {
@@ -951,6 +1030,7 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "204465652",
       "intent": [
         "celebrate"
@@ -968,11 +1048,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "監督",
         "部活",
         "敬語"
-      ]
+      ],
+      "text_ja": "おめでとうございます！"
     },
     {
       "description": {
@@ -981,6 +1065,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "204465653",
       "intent": [
         "request"
@@ -1002,7 +1087,8 @@
         "監督",
         "部活",
         "連絡"
-      ]
+      ],
+      "text_ja": "上記の件 確認よろしくお願いします"
     },
     {
       "description": {
@@ -1012,6 +1098,7 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "204465654",
       "intent": [
         "thanks"
@@ -1033,7 +1120,8 @@
         "監督",
         "部活",
         "ありがとう"
-      ]
+      ],
+      "text_ja": "ありがとう！"
     },
     {
       "description": {
@@ -1043,6 +1131,7 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "204465655",
       "intent": [
         "thanks"
@@ -1060,11 +1149,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "監督",
         "部活",
         "敬語"
-      ]
+      ],
+      "text_ja": "ありがとうございます！！"
     },
     {
       "description": {
@@ -1074,6 +1167,7 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "204465656",
       "intent": [
         "thanks"
@@ -1091,11 +1185,15 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "監督",
         "部活",
         "お礼"
-      ]
+      ],
+      "text_ja": "ありがとうございました！"
     },
     {
       "description": {
@@ -1105,6 +1203,7 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "204465657",
       "intent": [
         "farewell"
@@ -1126,7 +1225,8 @@
         "監督",
         "部活",
         "おやすみ"
-      ]
+      ],
+      "text_ja": "それではおやすみなさい"
     },
     {
       "description": {
@@ -1136,6 +1236,7 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "204465658",
       "intent": [
         "farewell",
@@ -1158,7 +1259,8 @@
         "監督",
         "部活",
         "挨拶"
-      ]
+      ],
+      "text_ja": "次回またよろしくお願いします"
     },
     {
       "description": {
@@ -1168,6 +1270,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "204465659",
       "intent": [
         "agree"
@@ -1189,7 +1292,8 @@
         "監督",
         "部活",
         "楽しみ"
-      ]
+      ],
+      "text_ja": "楽しみにしています！"
     },
     {
       "description": {
@@ -1198,6 +1302,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "204465660",
       "intent": [
         "answer"
@@ -1219,7 +1324,8 @@
         "監督",
         "部活",
         "連絡"
-      ]
+      ],
+      "text_ja": "いま返信できませんのであとで返信します…"
     },
     {
       "description": {

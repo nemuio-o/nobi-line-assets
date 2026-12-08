@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "人物キャラクターを中心に、別れ・おやすみ・了解・OK・質問などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +22,9 @@
       "id": "729997041",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "青いパジャマで「よろしく！」と微笑む赤髪の女の子"
@@ -44,6 +58,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "ピンクのパジャマで「了解！」と答えるピンク髪の女の子"
       },
@@ -57,6 +74,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "了解",
         "パジャマ",
@@ -76,6 +96,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「ありがとう」と優しく微笑む黒髪の女の子"
       },
@@ -89,6 +112,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ありがとう",
         "感謝",
@@ -108,6 +134,9 @@
       "intent": [
         "apology"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「ごめんね…」と手を差し出す水色髪の女の子"
       },
@@ -121,6 +150,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ごめんね",
         "謝罪",
@@ -139,6 +171,9 @@
       "id": "729997045",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "横を向いて「なんで？」と聞く黒髪の女の子"
@@ -172,6 +207,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "手を上げて「おはよう」と挨拶するピンク髪の女の子"
       },
@@ -185,6 +223,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おはよう",
         "朝",
@@ -204,6 +245,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "胸に手を当てて「おやすみ」と挨拶するピンク髪の女の子"
       },
@@ -217,6 +261,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おやすみ",
         "夜",
@@ -236,6 +283,9 @@
       "intent": [
         "ok"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「いいね！」と微笑む水色ロングヘアの女の子"
       },
@@ -249,6 +299,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "いいね",
         "賛成",
@@ -267,6 +320,9 @@
       "id": "729997049",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "「OK！」と頷く水色ショートヘアの女の子"
@@ -300,6 +356,9 @@
       "intent": [
         "refuse"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「むり！」と困った顔をするピンク髪の女の子"
       },
@@ -313,6 +372,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "無理",
         "断る",
@@ -332,6 +394,9 @@
       "intent": [
         "encourage"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「がんばって」と静かに応援する女の子"
       },
@@ -345,6 +410,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "頑張って",
         "応援",
@@ -364,6 +432,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "首を傾げて「え？」と聞き返す女の子"
       },
@@ -377,6 +448,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "え？",
         "疑問",
@@ -393,6 +467,9 @@
         "calm"
       ],
       "id": "729997053",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "青いパジャマで「今起きた」と報告する女の子"
       },
@@ -422,6 +499,9 @@
         "calm"
       ],
       "id": "729997054",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「わーい」と控えめに喜ぶピンク髪の女の子"
       },
@@ -435,6 +515,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "わーい",
         "喜び",
@@ -454,6 +537,9 @@
       "intent": [
         "ok"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「大丈夫！」と安心させるピンク髪の女の子"
       },
@@ -467,6 +553,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "大丈夫",
         "安心",
@@ -485,6 +574,9 @@
       "id": "729997056",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "「大丈夫？」と心配そうに尋ねる女の子"
@@ -514,6 +606,9 @@
         "surprise"
       ],
       "id": "729997057",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「！？」と目を見開いて驚く女の子"
       },
@@ -527,6 +622,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "！？",
         "驚き",
@@ -546,6 +644,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "腕を組んで「こんばんわ」と挨拶する女の子"
       },
@@ -559,6 +660,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "こんばんは",
         "夜",
@@ -575,6 +679,9 @@
         "surprise"
       ],
       "id": "729997059",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「おい！」と呼び止めるピンク髪の女の子"
       },
@@ -588,6 +695,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おい",
         "呼びかけ",
@@ -604,6 +714,9 @@
         "love"
       ],
       "id": "729997060",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "青いパジャマで「かわいい！」と微笑む赤髪の女の子"
       },
@@ -617,6 +730,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "かわいい",
         "褒める",
@@ -633,6 +749,9 @@
         "love"
       ],
       "id": "729997061",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「かっこいい」と微笑むピンク髪の女の子"
       },
@@ -646,6 +765,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "かっこいい",
         "褒める",
@@ -664,6 +786,9 @@
       "id": "729997062",
       "intent": [
         "ok"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "青いパジャマで「いいよー」と快諾する女の子"
@@ -697,6 +822,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「またね」と別れの挨拶をする黒髪の女の子"
       },
@@ -726,6 +854,9 @@
         "excitement"
       ],
       "id": "729997064",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "青いパジャマで「うれしい！」と喜ぶ黒髪の女の子"
       },
@@ -758,6 +889,9 @@
       "intent": [
         "no"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「NG」と断るピンク髪の女の子"
       },
@@ -771,6 +905,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "NG",
         "ダメ",
@@ -787,6 +925,9 @@
         "joy"
       ],
       "id": "729997066",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "青いパジャマで「今向かう」と伝える黒髪の女の子"
       },
@@ -815,6 +956,10 @@
         "calm"
       ],
       "id": "729997067",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "「いま電車」と移動中を知らせる女の子"
       },
@@ -828,6 +973,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "電車",
         "移動",
@@ -844,6 +992,9 @@
         "calm"
       ],
       "id": "729997068",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「おーい」と呼びかけるピンク髪の女の子"
       },
@@ -857,6 +1008,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おーい",
         "呼びかけ",
@@ -872,6 +1026,9 @@
         "anger"
       ],
       "id": "729997069",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「うるさい！」と眉をひそめる女の子"
       },
@@ -901,6 +1058,9 @@
         "calm"
       ],
       "id": "729997070",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "手を広げて「わからない」と首を振る金髪の女の子"
       },
@@ -930,6 +1090,10 @@
         "sadness"
       ],
       "id": "729997071",
+      "motif": [
+        "human",
+        "object"
+      ],
       "name": {
         "ja": "スマホを見ながら「疲れた…」と呟く女の子"
       },
@@ -962,6 +1126,9 @@
       "intent": [
         "farewell"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「また明日」と挨拶するピンク髪の女の子"
       },
@@ -975,6 +1142,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "また明日",
         "バイバイ",
@@ -991,6 +1161,9 @@
         "tired"
       ],
       "id": "729997073",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "横を向いて「取り込み中」と伝える女の子"
       },
@@ -1022,6 +1195,9 @@
       "id": "729997074",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "「今から寝る」と就寝を伝える女の子"
@@ -1055,6 +1231,9 @@
       "intent": [
         "comfort"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「おつかれー」と労う黒髪の女の子"
       },
@@ -1068,6 +1247,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お疲れ様",
         "労い",
@@ -1084,6 +1266,9 @@
         "love"
       ],
       "id": "729997076",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「えへへ」と照れ笑いするピンク髪の女の子"
       },
@@ -1097,6 +1282,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "えへへ",
         "照れる",
@@ -1116,6 +1304,11 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "human",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "本を持って「おめでとう」と祝う女の子"
       },
@@ -1129,6 +1322,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "おめでとう",
         "お祝い",
@@ -1148,6 +1344,9 @@
       "intent": [
         "agree"
       ],
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "「うん」と素直に頷くピンク髪の女の子"
       },
@@ -1161,6 +1360,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "うん",
         "同意",
@@ -1179,6 +1381,10 @@
       "id": "729997079",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human",
+        "object"
       ],
       "name": {
         "ja": "本を持って「それで？」と先を促す女の子"
@@ -1209,6 +1415,10 @@
         "excitement"
       ],
       "id": "729997080",
+      "motif": [
+        "human",
+        "food"
+      ],
       "name": {
         "ja": "「おいしそう」と興味津々に見つめる女の子"
       },

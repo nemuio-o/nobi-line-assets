@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、あいさつ・お礼・同意などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +21,11 @@
       "id": "246958094",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "太陽と小鳥の「おはようございます」スタンプ"
@@ -25,6 +40,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おはよう",
         "太陽",
@@ -45,6 +63,10 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "水色の花を抱えるクマとてんとう虫の「こんにちは」スタンプ"
       },
@@ -58,6 +80,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "こんにちは",
         "クマ",
@@ -76,6 +101,9 @@
       "id": "246958096",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "木の枝に止まるフクロウと三日月の「こんばんは」スタンプ"
@@ -111,6 +139,9 @@
         "farewell",
         "greeting"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "笑顔の三日月と青い星々の「おやすみなさい」スタンプ"
       },
@@ -144,6 +175,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "シロツメクサとクローバーのリース「ありがとうございます」スタンプ"
       },
@@ -157,6 +191,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ありがとうございます",
         "クローバー",
@@ -173,9 +210,15 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "246958099",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "水色のハートに寄り添うクマの「お願いします」スタンプ"
@@ -190,13 +233,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "お願いします",
         "クマ",
         "ハート",
         "依頼",
         "敬語"
-      ]
+      ],
+      "text_ja": "お願いします"
     },
     {
       "description": {
@@ -211,6 +258,9 @@
         "greeting",
         "request"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "花かごとミツバチの「よろしくです」スタンプ"
       },
@@ -224,6 +274,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "よろしくです",
         "花かご",
@@ -245,6 +299,10 @@
         "greeting",
         "thanks"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "お花畑で「ぺこっ」と丁寧にお辞儀するクマ"
       },
@@ -258,6 +316,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ぺこっ",
         "クマ",
@@ -292,6 +353,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "OKです",
         "香水瓶",
@@ -307,6 +372,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "246958103",
       "intent": [
         "ok",
@@ -325,13 +391,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "かしこまりました",
         "手芸",
         "ボタン",
         "了解",
         "敬語"
-      ]
+      ],
+      "text_ja": "かしこまりました"
     },
     {
       "description": {
@@ -341,10 +412,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "246958104",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "4つのドーナツが並ぶ「おまかせください」スタンプ"
@@ -359,13 +434,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "おまかせください",
         "ドーナツ",
         "スイーツ",
         "頼もしい",
         "敬語"
-      ]
+      ],
+      "text_ja": "おまかせください"
     },
     {
       "description": {
@@ -378,6 +457,10 @@
       "id": "246958105",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "大きなアイスクリームにしがみつくクマの「がんばります」スタンプ"
@@ -392,6 +475,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "がんばります",
         "クマ",
@@ -412,6 +498,9 @@
       "intent": [
         "farewell",
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "花かごとてんとう虫の「いってきます」スタンプ"
@@ -446,6 +535,9 @@
       "intent": [
         "greeting"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "洋梨とてんとう虫の「もどりました」スタンプ"
       },
@@ -474,10 +566,14 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "246958108",
       "intent": [
         "question",
         "request"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "紫のレトロ電話と「お電話いいですか？」スタンプ"
@@ -492,13 +588,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "retro"
+      ],
       "tags": [
         "お電話いいですか",
         "電話",
         "通話",
         "確認",
         "敬語"
-      ]
+      ],
+      "text_ja": "お電話いいですか？"
     },
     {
       "description": {
@@ -511,6 +612,11 @@
       "id": "246958109",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "プレゼント箱を頭に乗せて「いただきました」と喜ぶクマ"
@@ -525,6 +631,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "いただきました",
         "クマ",
@@ -571,6 +680,9 @@
         "tired"
       ],
       "id": "246958111",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "雨を降らせてしょんぼり泣く水色の雲スタンプ"
       },
@@ -600,6 +712,7 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "246958112",
       "intent": [
         "thanks"
@@ -617,13 +730,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ほんの気持ちです",
         "プリン",
         "贈り物",
         "お礼",
         "敬語"
-      ]
+      ],
+      "text_ja": "ほんの気持ちです"
     },
     {
       "description": {
@@ -637,6 +754,10 @@
       "intent": [
         "answer",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "木の枝で羽を上げて「はーい！」と返事する小鳥"
@@ -667,10 +788,14 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "246958114",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "笑顔で歩く赤いテントウムシの「いいですね」スタンプ"
@@ -685,13 +810,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "いいですね",
         "てんとう虫",
         "賛成",
         "肯定",
         "敬語"
-      ]
+      ],
+      "text_ja": "いいですね"
     },
     {
       "description": {
@@ -701,9 +830,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "246958115",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "もくもく吹き出しのイモムシ「どういたしまして」スタンプ"
@@ -718,13 +851,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "どういたしまして",
         "イモムシ",
         "吹き出し",
         "返事",
         "敬語"
-      ]
+      ],
+      "text_ja": "どういたしまして"
     },
     {
       "description": {
@@ -737,6 +874,10 @@
       "id": "246958116",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "青い小鳥を手にして「助かります」と感謝するクマ"
@@ -751,6 +892,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "助かります",
         "クマ",
@@ -770,6 +914,9 @@
       "id": "246958117",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "赤いりんごから顔を出すイモムシの「お大事に」スタンプ"
@@ -805,6 +952,9 @@
         "answer",
         "thanks"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "さくらんぼに寄り添う小鳥の「こちらこそ」スタンプ"
       },
@@ -818,6 +968,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "こちらこそ",
         "小鳥",
@@ -834,9 +987,13 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "246958119",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "青い花束のカード「ムリせずに」の気遣いスタンプ"
@@ -857,7 +1014,8 @@
         "気遣い",
         "労い",
         "優しい"
-      ]
+      ],
+      "text_ja": "ムリせずに"
     },
     {
       "description": {
@@ -906,6 +1064,10 @@
         "comfort",
         "request"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "コーヒーとカップケーキのクマ「ひと息入れましょう」スタンプ"
       },
@@ -934,7 +1096,11 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "246958122",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "フクロウと看板の「おしらせです」スタンプ"
       },
@@ -954,7 +1120,8 @@
         "看板",
         "案内",
         "報告"
-      ]
+      ],
+      "text_ja": "おしらせです"
     },
     {
       "description": {
@@ -965,6 +1132,9 @@
         "excitement"
       ],
       "id": "246958123",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "笑顔のハート型風船が浮かぶ「楽しみにしてます」スタンプ"
       },
@@ -978,6 +1148,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite",
+        "pop"
+      ],
       "tags": [
         "楽しみにしてます",
         "風船",
@@ -998,6 +1172,10 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "紫陽花の花とリボンの「感謝です」スタンプ"
       },
@@ -1011,6 +1189,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "感謝です",
         "花",
@@ -1029,6 +1211,11 @@
         "excitement"
       ],
       "id": "246958125",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "星とハートを散らして「おお〜！！」と感動するクマ"
       },
@@ -1042,6 +1229,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "おお",
         "クマ",
@@ -1061,6 +1251,9 @@
       "id": "246958126",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "赤い花の前で「なるほど！」とひらめくイモムシ"
@@ -1095,6 +1288,11 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "food",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "いちごケーキから紙吹雪が舞う「おめでとう！」スタンプ"
       },
@@ -1127,6 +1325,9 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "黄色い水玉の中で「ぱち ぱち ぱち」と拍手するクマ"
       },
@@ -1156,6 +1357,9 @@
         "joy"
       ],
       "id": "246958129",
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "舌を出して照れ笑いするテントウムシの「てへへっ」スタンプ"
       },
@@ -1187,6 +1391,9 @@
       "id": "246958130",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "頬に手を当てて「？」と首を傾げるクマ"
@@ -1247,6 +1454,11 @@
         "joy"
       ],
       "id": "246958132",
+      "motif": [
+        "animal",
+        "nature",
+        "object"
+      ],
       "name": {
         "ja": "手紙をくわえて飛ぶ青い小鳥の「返信不要です」スタンプ"
       },
@@ -1260,6 +1472,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "返信不要です",
         "小鳥",
@@ -1279,6 +1494,10 @@
       "id": "246958133",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "黄色い花瓶の横で手を振るクマの「のちほど」スタンプ"

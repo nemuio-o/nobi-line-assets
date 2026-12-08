@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、了解・OK・質問・断りなどのやり取りに使えるくだけたネット・若者風表現のスタンプセット（全40種）。"
+    },
+    "tone": "slang"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +19,7 @@
         "disgust",
         "anger"
       ],
+      "has_text": true,
       "id": "229114598",
       "intent": [
         "refuse",
@@ -32,7 +44,8 @@
         "断る",
         "拒否",
         "ゆるい"
-      ]
+      ],
+      "text_ja": "ナンパやめて"
     },
     {
       "description": {
@@ -42,7 +55,11 @@
         "love",
         "joy"
       ],
+      "has_text": true,
       "id": "229114599",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "スマホの推し画面を見て尊さに微笑む少年"
       },
@@ -62,7 +79,8 @@
         "スマホ",
         "推し",
         "オタク"
-      ]
+      ],
+      "text_ja": "尊い"
     },
     {
       "description": {
@@ -72,6 +90,7 @@
         "fear",
         "excitement"
       ],
+      "has_text": true,
       "id": "229114600",
       "intent": [
         "request"
@@ -95,7 +114,8 @@
         "呼び止め",
         "帽子",
         "お願い"
-      ]
+      ],
+      "text_ja": "まってー"
     },
     {
       "description": {
@@ -106,6 +126,9 @@
         "love"
       ],
       "id": "229114601",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハート柄の服で笑顔を見せるツインテールの少女"
       },
@@ -119,6 +142,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "少女",
         "ツインテール",
@@ -134,9 +160,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "229114602",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "冒険の書を持ってセーブを勧める白い生き物"
@@ -157,7 +187,8 @@
         "セーブ",
         "双葉",
         "ゲーム"
-      ]
+      ],
+      "text_ja": "セーブしよう"
     },
     {
       "description": {
@@ -167,6 +198,7 @@
         "disgust",
         "anger"
       ],
+      "has_text": true,
       "id": "229114603",
       "intent": [
         "refuse",
@@ -185,13 +217,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "少年",
         "無理",
         "ツッコミ",
         "挑発",
         "ゆるい"
-      ]
+      ],
+      "text_ja": "お前には無理"
     },
     {
       "description": {
@@ -201,6 +237,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "229114604",
       "name": {
         "ja": "モノクロで計画通りとニヤリとする少年"
@@ -215,13 +252,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "少年",
         "計画通り",
         "ニヤリ",
         "モノクロ",
         "ドヤ顔"
-      ]
+      ],
+      "text_ja": "計画通り"
     },
     {
       "description": {
@@ -231,6 +272,7 @@
         "confusion",
         "disgust"
       ],
+      "has_text": true,
       "id": "229114605",
       "intent": [
         "question"
@@ -248,13 +290,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal"
+      ],
       "tags": [
         "キャラクター",
         "は？",
         "疑問",
         "とぼける",
         "シュール"
-      ]
+      ],
+      "text_ja": "は？"
     },
     {
       "description": {
@@ -264,6 +311,7 @@
         "disgust",
         "calm"
       ],
+      "has_text": true,
       "id": "229114606",
       "intent": [
         "refuse"
@@ -281,13 +329,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "minimal"
+      ],
       "tags": [
         "キャラクター",
         "聞こえない",
         "無視",
         "寝そべる",
         "モノクロ"
-      ]
+      ],
+      "text_ja": "きこえない"
     },
     {
       "description": {
@@ -296,6 +348,7 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "229114607",
       "name": {
         "ja": "手からピンクのビームを放つ緑帽子の少年"
@@ -310,13 +363,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "少年",
         "ビーム",
         "攻撃",
         "必殺技",
         "RPG"
-      ]
+      ],
+      "text_ja": "にょんたんビーム"
     },
     {
       "description": {
@@ -326,10 +383,14 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "229114608",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "茶色の帽子で良いと評価するボス風キャラ"
@@ -350,7 +411,8 @@
         "褒める",
         "賛成",
         "ボス"
-      ]
+      ],
+      "text_ja": "良い"
     },
     {
       "description": {
@@ -360,7 +422,11 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "229114609",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "うつ伏せでノートPCを見る自宅警備中の少年"
       },
@@ -380,7 +446,8 @@
         "パソコン",
         "ゴロゴロ",
         "インドア"
-      ]
+      ],
+      "text_ja": "自宅警備中"
     },
     {
       "description": {
@@ -390,6 +457,7 @@
         "tired",
         "disgust"
       ],
+      "has_text": true,
       "id": "229114610",
       "name": {
         "ja": "頭の後ろで手を組んで飽きたと言う少年"
@@ -410,7 +478,8 @@
         "退屈",
         "暇",
         "ゆるい"
-      ]
+      ],
+      "text_ja": "飽きた"
     },
     {
       "description": {
@@ -420,7 +489,11 @@
         "surprise",
         "fear"
       ],
+      "has_text": true,
       "id": "229114611",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "赤い水玉服で抜け毛にショックを受ける女性"
       },
@@ -440,7 +513,8 @@
         "驚き",
         "ショック",
         "水玉"
-      ]
+      ],
+      "text_ja": "抜け毛!?"
     },
     {
       "description": {
@@ -449,6 +523,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "229114612",
       "name": {
         "ja": "ふわふわ浮いて自己紹介する白いおばけ"
@@ -463,13 +538,19 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal",
+        "minimal"
+      ],
       "tags": [
         "おばけ",
         "ゆるい",
         "ふわふわ",
         "自己紹介",
         "シュール"
-      ]
+      ],
+      "text_ja": "オレおばけ"
     },
     {
       "description": {
@@ -479,7 +560,11 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "229114613",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "赤いバケツをかぶった寒そうな雪だるま"
       },
@@ -499,7 +584,8 @@
         "冬",
         "バケツ",
         "ゆるい"
-      ]
+      ],
+      "text_ja": "cold"
     },
     {
       "description": {
@@ -508,7 +594,11 @@
       "emotion": [
         "tired"
       ],
+      "has_text": true,
       "id": "229114614",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "暑さで下半身が溶けかける緑帽子の少年"
       },
@@ -528,7 +618,8 @@
         "夏",
         "溶ける",
         "汗"
-      ]
+      ],
+      "text_ja": "暑い"
     },
     {
       "description": {
@@ -538,6 +629,7 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "229114615",
       "name": {
         "ja": "涙を浮かべて感動するツインテールの少女"
@@ -552,13 +644,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "少女",
         "感動",
         "涙",
         "ツインテール",
         "嬉しい"
-      ]
+      ],
+      "text_ja": "感動したわ！"
     },
     {
       "description": {
@@ -567,10 +663,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "229114616",
       "intent": [
         "farewell",
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "スーツ姿で電話しながら帰宅を伝える猫"
@@ -591,7 +692,8 @@
         "スーツ",
         "車",
         "電話"
-      ]
+      ],
+      "text_ja": "今から帰る"
     },
     {
       "description": {
@@ -601,6 +703,10 @@
         "joy"
       ],
       "id": "229114617",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "星の触角を光らせて立つ不思議な宇宙人"
       },
@@ -614,6 +720,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal",
+        "pop"
+      ],
       "tags": [
         "宇宙人",
         "星",
@@ -629,6 +739,7 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "229114618",
       "intent": [
         "encourage"
@@ -652,7 +763,8 @@
         "炎",
         "応援",
         "気合"
-      ]
+      ],
+      "text_ja": "熱くなれよ"
     },
     {
       "description": {
@@ -661,6 +773,7 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "229114619",
       "name": {
         "ja": "横を指さしてお前だろとツッコむ少年"
@@ -675,13 +788,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "少年",
         "お前だろ",
         "ツッコミ",
         "指さし",
         "怒り"
-      ]
+      ],
+      "text_ja": "お前だろ！"
     },
     {
       "description": {
@@ -691,7 +808,11 @@
         "surprise",
         "fear"
       ],
+      "has_text": true,
       "id": "229114620",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "眼鏡をバッテンにしてうわーと驚く白衣キャラ"
       },
@@ -711,7 +832,8 @@
         "驚き",
         "眼鏡",
         "白衣"
-      ]
+      ],
+      "text_ja": "うわー"
     },
     {
       "description": {
@@ -721,6 +843,9 @@
         "joy"
       ],
       "id": "229114621",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "虹色の輪郭でふわふわ揺れる謎の精霊"
       },
@@ -734,6 +859,11 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal",
+        "pop"
+      ],
       "tags": [
         "精霊",
         "カラフル",
@@ -750,6 +880,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "229114622",
       "intent": [
         "ok"
@@ -767,13 +898,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "少年",
         "許す",
         "寛大",
         "集中線",
         "OK"
-      ]
+      ],
+      "text_ja": "許"
     },
     {
       "description": {
@@ -782,6 +917,7 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "229114623",
       "name": {
         "ja": "困惑の吹き出しを浮かべる緑の丸キャラ2匹"
@@ -802,7 +938,8 @@
         "困る",
         "緑",
         "ゆるい"
-      ]
+      ],
+      "text_ja": "(困惑)"
     },
     {
       "description": {
@@ -813,6 +950,9 @@
         "surprise"
       ],
       "id": "229114624",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "羽の生えたお札を見送って呆然とする少年"
       },
@@ -841,7 +981,11 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "229114625",
+      "motif": [
+        "human"
+      ],
       "name": {
         "ja": "thinkの帽子をかぶって深く悩むキャラ"
       },
@@ -861,7 +1005,8 @@
         "考える",
         "悩む",
         "ボス"
-      ]
+      ],
+      "text_ja": "うーん…"
     },
     {
       "description": {
@@ -870,9 +1015,14 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "229114626",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "human",
+        "nature"
       ],
       "name": {
         "ja": "頭に花を咲かせて誰？と尋ねる棒人間"
@@ -887,13 +1037,19 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "surreal",
+        "minimal"
+      ],
       "tags": [
         "棒人間",
         "誰",
         "質問",
         "花",
         "シュール"
-      ]
+      ],
+      "text_ja": "誰？"
     },
     {
       "description": {
@@ -903,7 +1059,11 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "229114627",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "マイクを握って楽しそうに歌う少年"
       },
@@ -923,7 +1083,8 @@
         "カラオケ",
         "マイク",
         "音符"
-      ]
+      ],
+      "text_ja": "sing"
     },
     {
       "description": {
@@ -932,9 +1093,13 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "229114628",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "food"
       ],
       "name": {
         "ja": "ウインクして舌を出すてへぺろ少女"
@@ -949,13 +1114,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "少女",
         "てへぺろ",
         "ウインク",
         "ツインテール",
         "お茶目"
-      ]
+      ],
+      "text_ja": "てへぺろ♡"
     },
     {
       "description": {
@@ -965,6 +1134,10 @@
         "surprise"
       ],
       "id": "229114629",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "壁に車でドンとぶつかる猫ドライバー"
       },
@@ -978,6 +1151,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "猫",
         "車",
@@ -993,6 +1169,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "229114630",
       "intent": [
         "request"
@@ -1010,13 +1187,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "少年",
         "お願いします",
         "お願い",
         "丁寧",
         "敬語"
-      ]
+      ],
+      "text_ja": "お願いします！"
     },
     {
       "description": {
@@ -1027,6 +1208,10 @@
         "excitement"
       ],
       "id": "229114631",
+      "motif": [
+        "human",
+        "nature"
+      ],
       "name": {
         "ja": "両手を上げてぐるぐる回る宇宙人"
       },
@@ -1040,6 +1225,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "宇宙人",
         "踊る",
@@ -1055,10 +1243,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "229114632",
       "intent": [
         "ok",
         "answer"
+      ],
+      "motif": [
+        "human"
       ],
       "name": {
         "ja": "片手を挙げて明るく返事する茶髪の女の子"
@@ -1079,7 +1271,8 @@
         "返事",
         "挙手",
         "笑顔"
-      ]
+      ],
+      "text_ja": "はーい"
     },
     {
       "description": {
@@ -1088,9 +1281,13 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "229114633",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "両手を広げて落ち着きを促す双葉の生き物"
@@ -1111,7 +1308,8 @@
         "なだめる",
         "双葉",
         "ゆるい"
-      ]
+      ],
+      "text_ja": "おちつけ"
     },
     {
       "description": {
@@ -1120,6 +1318,7 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "229114634",
       "intent": [
         "question"
@@ -1143,7 +1342,8 @@
         "質問",
         "帽子",
         "返事"
-      ]
+      ],
+      "text_ja": "なに？"
     },
     {
       "description": {
@@ -1154,6 +1354,9 @@
         "joy"
       ],
       "id": "229114635",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "赤い風船につかまって宙に浮かぶ緑キャラ"
       },
@@ -1167,6 +1370,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "キャラクター",
         "風船",
@@ -1182,6 +1388,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "229114636",
       "intent": [
         "agree"
@@ -1199,13 +1406,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "少女",
         "そうね",
         "同意",
         "ウインク",
         "ツインテール"
-      ]
+      ],
+      "text_ja": "そうね！"
     },
     {
       "description": {
@@ -1214,6 +1425,7 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "229114637",
       "name": {
         "ja": "マントと剣で勇者を名乗る少年"
@@ -1234,7 +1446,8 @@
         "剣",
         "マント",
         "RPG"
-      ]
+      ],
+      "text_ja": "俺は勇者だ"
     }
   ],
   "license": "CC0-1.0",

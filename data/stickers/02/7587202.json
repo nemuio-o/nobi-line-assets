@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、返答・質問・お願いなどのやり取りに使えるフォーマルな敬語表現のスタンプセット（全40種）。"
+    },
+    "tone": "formal"
+  },
   "items": [
     {
       "description": {
@@ -11,6 +21,10 @@
       "id": "184267532",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "後光を背におはようと挨拶するフクロウ"
@@ -42,6 +56,10 @@
         "joy"
       ],
       "id": "184267534",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "雲の上で両翼を広げパァァァァァッと輝くフクロウ"
       },
@@ -72,6 +90,10 @@
         "tired"
       ],
       "id": "184267536",
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "草花の上で杖を握りしめて居眠りするフクロウ"
       },
@@ -85,6 +107,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "フクロウ",
         "鳥",
@@ -101,10 +126,15 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "184267537",
       "intent": [
         "comfort",
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food"
       ],
       "name": {
         "ja": "緑茶の湯呑みを持ってお疲れさまのフクロウ"
@@ -125,7 +155,8 @@
         "お疲れさま",
         "お茶",
         "労い"
-      ]
+      ],
+      "text_ja": "お疲れさま"
     },
     {
       "description": {
@@ -137,6 +168,10 @@
       "id": "184267538",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "虹色の？を浮かべて首を傾げるフクロウ"
@@ -172,6 +207,9 @@
         "refuse",
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "目を吊り上げ疑義があります！と異議を唱えるフクロウ"
       },
@@ -185,6 +223,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "フクロウ",
         "鳥",
@@ -201,10 +242,14 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "184267540",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "ウインクしてグッと親指を立てるフクロウ"
@@ -225,7 +270,8 @@
         "グッド",
         "サムズアップ",
         "賛成"
-      ]
+      ],
+      "text_ja": "グッ"
     },
     {
       "description": {
@@ -236,6 +282,10 @@
         "excitement"
       ],
       "id": "184267541",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "メガネを光らせてニヤリと企むフクロウ"
       },
@@ -266,6 +316,9 @@
         "tired"
       ],
       "id": "184267542",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "紫のオーラを放ちうなだれて絶望するフクロウ"
       },
@@ -296,6 +349,9 @@
         "fear"
       ],
       "id": "184267543",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "羽角を逆立ててビクッと驚くフクロウ"
       },
@@ -325,6 +381,10 @@
         "sadness"
       ],
       "id": "184267544",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "白いハンカチで涙を拭いて泣くフクロウ"
       },
@@ -355,6 +415,10 @@
         "excitement"
       ],
       "id": "184267545",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "五線譜と音符に囲まれノリノリで踊るフクロウ"
       },
@@ -385,6 +449,9 @@
         "tired"
       ],
       "id": "184267546",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "夕焼けの砂浜で黄昏れるシクシク…のフクロウ"
       },
@@ -414,6 +481,10 @@
         "calm"
       ],
       "id": "184267547",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "デスクで羽ペンとノートPCを使い執筆するフクロウ"
       },
@@ -443,6 +514,9 @@
         "calm"
       ],
       "id": "184267548",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "壁の陰からじーっと様子を覗き見るフクロウ"
       },
@@ -473,6 +547,10 @@
         "fear"
       ],
       "id": "184267549",
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "羽が抜けるほど冷や汗をかいて大慌てするフクロウ"
       },
@@ -502,9 +580,13 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "184267550",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "深々と土下座して平にご容赦を請うフクロウ"
@@ -525,7 +607,8 @@
         "土下座",
         "平にご容赦",
         "謝罪"
-      ]
+      ],
+      "text_ja": "平に"
     },
     {
       "description": {
@@ -536,6 +619,9 @@
         "sadness"
       ],
       "id": "184267551",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "氷嚢と体温計で高熱を出してぐったりするフクロウ"
       },
@@ -566,6 +652,9 @@
         "joy"
       ],
       "id": "184267552",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "椅子に座って雑誌とマグカップでくつろぐフクロウ"
       },
@@ -597,6 +686,9 @@
         "sadness"
       ],
       "id": "184267553",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "モヤモヤを浮かべて杖に寄りかかりため息をつくフクロウ"
       },
@@ -627,6 +719,9 @@
         "calm"
       ],
       "id": "184267554",
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ペンを構えてうーんと腕組みして考えるフクロウ"
       },
@@ -656,9 +751,13 @@
         "calm",
         "fear"
       ],
+      "has_text": true,
       "id": "184267555",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "両手を合わせてお願いします…と頼むフクロウ"
@@ -679,7 +778,8 @@
         "お願いします",
         "依頼",
         "懇願"
-      ]
+      ],
+      "text_ja": "お願いします…"
     },
     {
       "description": {
@@ -689,9 +789,13 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "184267556",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "目を閉じて深々と頭を下げ何卒と頼むフクロウ"
@@ -706,13 +810,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "フクロウ",
         "鳥",
         "何卒",
         "お願い",
         "お辞儀"
-      ]
+      ],
+      "text_ja": "何卒"
     },
     {
       "description": {
@@ -725,6 +833,9 @@
       "id": "184267557",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "片足を上げて軽やかに挨拶するフクロウ"
@@ -759,6 +870,10 @@
       "intent": [
         "celebrate"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "花束とくす玉でおめでとうと祝福するフクロウ"
       },
@@ -788,9 +903,15 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "184267559",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature",
+        "object"
       ],
       "name": {
         "ja": "ハンモックに揺られおやすみと眠るフクロウ"
@@ -811,7 +932,8 @@
         "おやすみ",
         "ハンモック",
         "睡眠"
-      ]
+      ],
+      "text_ja": "おやすみ"
     },
     {
       "description": {
@@ -821,9 +943,13 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "184267560",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "笑顔でお辞儀してありがとうと感謝するフクロウ"
@@ -838,13 +964,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "フクロウ",
         "鳥",
         "ありがとう",
         "感謝",
         "お辞儀"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -857,6 +987,10 @@
       "id": "184267561",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "nature"
       ],
       "name": {
         "ja": "木槌を構え公正な判断を！と裁判官風のフクロウ"
@@ -890,6 +1024,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "メガネを押し上げ検討しますと頷くフクロウ"
       },
@@ -903,6 +1041,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "フクロウ",
         "鳥",
@@ -923,6 +1064,9 @@
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "敬礼して了解です！とキリッと答えるフクロウ"
@@ -957,6 +1101,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
       "name": {
         "ja": "翼を広げて急降下し向かっています！のフクロウ"
       },
@@ -990,6 +1138,9 @@
       "intent": [
         "request"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "ナイフとフォークを持ち食事行きませんか？のフクロウ"
       },
@@ -1003,6 +1154,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "フクロウ",
         "鳥",
@@ -1022,6 +1176,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "資料を広げていかが致しますか？と尋ねるフクロウ"
       },
@@ -1035,6 +1192,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "フクロウ",
         "鳥",
@@ -1054,6 +1214,9 @@
       "intent": [
         "question"
       ],
+      "motif": [
+        "animal"
+      ],
       "name": {
         "ja": "マイクを持って質問よろしいでしょうか？と聞くフクロウ"
       },
@@ -1067,6 +1230,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "フクロウ",
         "鳥",
@@ -1086,6 +1252,10 @@
       "id": "184267568",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "時計とカレンダーを背にご都合いかがでしょう？のフクロウ"
@@ -1119,6 +1289,9 @@
       "id": "184267569",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal"
       ],
       "name": {
         "ja": "炎を背に杖を掲げ攻めていきましょう！と鼓舞するフクロウ"
@@ -1154,6 +1327,10 @@
         "farewell",
         "request"
       ],
+      "motif": [
+        "animal",
+        "food"
+      ],
       "name": {
         "ja": "ビールジョッキを掲げまた是非！と笑うフクロウ"
       },
@@ -1188,6 +1365,10 @@
         "ok",
         "answer"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "スマホを手に調整しますと連絡するフクロウ"
       },
@@ -1201,6 +1382,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "フクロウ",
         "鳥",
@@ -1219,6 +1403,10 @@
       "id": "184267572",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "object"
       ],
       "name": {
         "ja": "分厚い本を開いて調査中です…と調べるフクロウ"
@@ -1252,6 +1440,10 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "animal",
+        "object"
+      ],
       "name": {
         "ja": "ノートパソコンの前で面談中ですと知らせるフクロウ"
       },
@@ -1265,6 +1457,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "フクロウ",
         "鳥",

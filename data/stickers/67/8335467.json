@@ -1,4 +1,14 @@
 {
+  "context": {
+    "audience": [
+      "work"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "自然・季節モチーフを中心に、あいさつ・別れ・おやすみ・お礼などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -8,6 +18,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "208345734",
       "intent": [
         "greeting"
@@ -31,7 +42,8 @@
         "挨拶",
         "緑",
         "ゆるい"
-      ]
+      ],
+      "text_ja": "おはよー"
     },
     {
       "description": {
@@ -41,9 +53,13 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "208345735",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "両手を上げて挨拶する黄色いスライム"
@@ -64,7 +80,8 @@
         "挨拶",
         "黄色",
         "元気"
-      ]
+      ],
+      "text_ja": "こんちゃーっ"
     },
     {
       "description": {
@@ -74,9 +91,13 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "208345736",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "リボンをつけて上品に挨拶するピンクスライム"
@@ -91,13 +112,18 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "polite"
+      ],
       "tags": [
         "スライム",
         "ごきげんよう",
         "リボン",
         "上品",
         "挨拶"
-      ]
+      ],
+      "text_ja": "ごきげんよう"
     },
     {
       "description": {
@@ -106,6 +132,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "208345737",
       "intent": [
         "greeting"
@@ -129,7 +156,8 @@
         "挨拶",
         "ゆるい",
         "気楽"
-      ]
+      ],
+      "text_ja": "うぃっス"
     },
     {
       "description": {
@@ -138,6 +166,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "208345738",
       "intent": [
         "ok",
@@ -156,13 +185,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "スライム",
         "了解",
         "敬礼",
         "緑",
         "承知"
-      ]
+      ],
+      "text_ja": "りょーかいでーす"
     },
     {
       "description": {
@@ -172,6 +205,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "208345739",
       "intent": [
         "ok",
@@ -196,7 +230,8 @@
         "マル",
         "了解",
         "黄色"
-      ]
+      ],
+      "text_ja": "おっけーい"
     },
     {
       "description": {
@@ -205,6 +240,7 @@
       "emotion": [
         "excitement"
       ],
+      "has_text": true,
       "id": "208345740",
       "intent": [
         "ok",
@@ -229,7 +265,8 @@
         "了解",
         "大群",
         "集合"
-      ]
+      ],
+      "text_ja": "ラジャーっ"
     },
     {
       "description": {
@@ -238,6 +275,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "208345741",
       "intent": [
         "greeting",
@@ -262,7 +300,8 @@
         "赤",
         "挨拶",
         "笑顔"
-      ]
+      ],
+      "text_ja": "よろしくね〜"
     },
     {
       "description": {
@@ -272,6 +311,7 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "208345742",
       "intent": [
         "greeting",
@@ -290,13 +330,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "スライム",
         "よろしくお願いします",
         "ペコリ",
         "お辞儀",
         "敬語"
-      ]
+      ],
+      "text_ja": "よろしくおねがいします。"
     },
     {
       "description": {
@@ -306,6 +350,7 @@
         "calm",
         "sadness"
       ],
+      "has_text": true,
       "id": "208345743",
       "intent": [
         "request"
@@ -329,7 +374,8 @@
         "お願い",
         "土下座",
         "謙虚"
-      ]
+      ],
+      "text_ja": "なにとぞ…"
     },
     {
       "description": {
@@ -339,9 +385,14 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "208345744",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "human"
       ],
       "name": {
         "ja": "ナイトキャップとうさぎ人形を持つ黄色スライム"
@@ -362,7 +413,8 @@
         "ナイトキャップ",
         "ぬいぐるみ",
         "睡眠"
-      ]
+      ],
+      "text_ja": "おやすみー"
     },
     {
       "description": {
@@ -372,6 +424,7 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "208345745",
       "intent": [
         "farewell"
@@ -395,7 +448,8 @@
         "睡眠",
         "紫",
         "溶ける"
-      ]
+      ],
+      "text_ja": "おやすみなさ…zzz"
     },
     {
       "description": {
@@ -405,9 +459,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "208345746",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "星を飛ばしておやすみを言う赤いスライム"
@@ -428,7 +486,8 @@
         "グッナイ",
         "星",
         "挨拶"
-      ]
+      ],
+      "text_ja": "ぐっなーい"
     },
     {
       "description": {
@@ -438,6 +497,7 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "208345747",
       "intent": [
         "comfort",
@@ -462,7 +522,8 @@
         "帽子",
         "労い",
         "黄色"
-      ]
+      ],
+      "text_ja": "おつかれー"
     },
     {
       "description": {
@@ -472,6 +533,7 @@
         "gratitude",
         "tired"
       ],
+      "has_text": true,
       "id": "208345748",
       "intent": [
         "comfort",
@@ -490,13 +552,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "スライム",
         "お疲れ様です",
         "タオル",
         "汗",
         "敬語"
-      ]
+      ],
+      "text_ja": "お疲れさまですっ"
     },
     {
       "description": {
@@ -506,6 +572,7 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "208345749",
       "intent": [
         "comfort"
@@ -529,7 +596,8 @@
         "労い",
         "オレンジ",
         "挨拶"
-      ]
+      ],
+      "text_ja": "ご苦労さまー"
     },
     {
       "description": {
@@ -539,6 +607,7 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "208345750",
       "name": {
         "ja": "ため息をついてひと息つく緑スライム"
@@ -559,7 +628,8 @@
         "ひと息",
         "休憩",
         "安心"
-      ]
+      ],
+      "text_ja": "ふぅ…"
     },
     {
       "description": {
@@ -599,6 +669,7 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "208345752",
       "intent": [
         "thanks"
@@ -616,13 +687,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "スライム",
         "ありがとう",
         "感謝",
         "紫",
         "キラキラ"
-      ]
+      ],
+      "text_ja": "ありがとぉ〜っ！"
     },
     {
       "description": {
@@ -632,6 +707,7 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "208345753",
       "intent": [
         "thanks"
@@ -649,13 +725,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "スライム",
         "ありがとうございます",
         "感謝",
         "丁寧",
         "敬語"
-      ]
+      ],
+      "text_ja": "ありがとうございます"
     },
     {
       "description": {
@@ -665,6 +745,7 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "208345754",
       "intent": [
         "thanks"
@@ -688,7 +769,8 @@
         "ありがとう",
         "感謝",
         "赤"
-      ]
+      ],
+      "text_ja": "THANK YOU!!"
     },
     {
       "description": {
@@ -698,6 +780,7 @@
         "gratitude",
         "calm"
       ],
+      "has_text": true,
       "id": "208345755",
       "intent": [
         "thanks"
@@ -721,7 +804,8 @@
         "ありがとう",
         "感謝",
         "気楽"
-      ]
+      ],
+      "text_ja": "あざっス"
     },
     {
       "description": {
@@ -761,6 +845,7 @@
         "anger",
         "excitement"
       ],
+      "has_text": true,
       "id": "208345757",
       "name": {
         "ja": "ホイッスルを吹き鳴らす黄色いスライム"
@@ -781,7 +866,8 @@
         "ホイッスル",
         "注意",
         "合図"
-      ]
+      ],
+      "text_ja": "ピピーッ"
     },
     {
       "description": {
@@ -791,6 +877,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "208345758",
       "intent": [
         "farewell"
@@ -814,7 +901,8 @@
         "帰宅",
         "バッグ",
         "退勤"
-      ]
+      ],
+      "text_ja": "帰りまーす"
     },
     {
       "description": {
@@ -824,6 +912,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "208345759",
       "intent": [
         "farewell"
@@ -847,7 +936,8 @@
         "別れ",
         "手を振る",
         "紫"
-      ]
+      ],
+      "text_ja": "バイバーイ"
     },
     {
       "description": {
@@ -857,6 +947,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "208345760",
       "intent": [
         "farewell"
@@ -880,7 +971,8 @@
         "別れ",
         "挨拶",
         "緑"
-      ]
+      ],
+      "text_ja": "さようならー"
     },
     {
       "description": {
@@ -890,6 +982,7 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "208345761",
       "intent": [
         "farewell"
@@ -913,7 +1006,8 @@
         "別れ",
         "オレンジ",
         "挨拶"
-      ]
+      ],
+      "text_ja": "またねー"
     },
     {
       "description": {
@@ -923,6 +1017,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": true,
       "id": "208345762",
       "intent": [
         "encourage"
@@ -946,7 +1041,8 @@
         "応援",
         "ポンポン",
         "エール"
-      ]
+      ],
+      "text_ja": "ファイトー！"
     },
     {
       "description": {
@@ -956,6 +1052,7 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "208345763",
       "intent": [
         "encourage"
@@ -979,7 +1076,8 @@
         "旗",
         "エール",
         "青"
-      ]
+      ],
+      "text_ja": "応援してるよ〜"
     },
     {
       "description": {
@@ -1066,6 +1164,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "スライム",
         "無言",
@@ -1140,6 +1241,7 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "208345769",
       "name": {
         "ja": "思わず吹き出して笑う紫スライム"
@@ -1160,7 +1262,8 @@
         "笑い",
         "ぷすっ",
         "紫"
-      ]
+      ],
+      "text_ja": "ぷすーっ"
     },
     {
       "description": {
@@ -1169,6 +1272,7 @@
       "emotion": [
         "anger"
       ],
+      "has_text": true,
       "id": "208345770",
       "name": {
         "ja": "腰に手を当ててむっと怒るオレンジスライム"
@@ -1189,7 +1293,8 @@
         "不機嫌",
         "怒り",
         "すねる"
-      ]
+      ],
+      "text_ja": "むっ"
     },
     {
       "description": {
@@ -1200,6 +1305,9 @@
         "fear"
       ],
       "id": "208345771",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "冷や汗を浮かべて星が飛ぶ白いスライム"
       },
@@ -1274,6 +1382,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "スライム",
         "はてな",

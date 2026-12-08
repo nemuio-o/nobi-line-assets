@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、了解・OK・同意・質問などのやり取りに使える親しみやすい日常表現のスタンプセット（全40種）。"
+    },
+    "tone": "casual"
+  },
   "items": [
     {
       "description": {
@@ -22,6 +33,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "ミツバチ",
         "虫",
@@ -74,6 +89,9 @@
       "intent": [
         "thanks"
       ],
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ありがとう！とハートの中で跳ねて喜ぶミツバチ"
       },
@@ -87,6 +105,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ミツバチ",
         "虫",
@@ -107,6 +128,9 @@
         "comfort",
         "greeting"
       ],
+      "motif": [
+        "food"
+      ],
       "name": {
         "ja": "おつかれさまですとパンケーキの横で微笑むミツバチ"
       },
@@ -120,6 +144,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "ミツバチ",
         "虫",
@@ -172,6 +199,9 @@
       "intent": [
         "answer"
       ],
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "がんばる！と花畑から青空へ飛び立つミツバチ"
       },
@@ -214,6 +244,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ミツバチ",
         "虫",
@@ -261,6 +294,9 @@
         "fear"
       ],
       "id": "91857782",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "ギクッと暗い背景で動揺するミツバチ"
       },
@@ -289,7 +325,11 @@
         "love",
         "joy"
       ],
+      "has_text": false,
       "id": "91857783",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ハートに囲まれて2匹でぎゅっと寄り添うミツバチ"
       },
@@ -303,6 +343,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ミツバチ",
         "虫",
@@ -321,6 +364,9 @@
       "id": "91857784",
       "intent": [
         "celebrate"
+      ],
+      "motif": [
+        "object"
       ],
       "name": {
         "ja": "やったー♪と3匹で踊って喜ぶミツバチ"
@@ -484,6 +530,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ミツバチ",
         "虫",
@@ -499,7 +548,11 @@
         "calm",
         "tired"
       ],
+      "has_text": false,
       "id": "91857790",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "蜂の巣柄の布団で気持ちよさそうに眠るミツバチ"
       },
@@ -528,6 +581,7 @@
         "calm",
         "excitement"
       ],
+      "has_text": false,
       "id": "91857791",
       "name": {
         "ja": "滝に打たれて修行する真剣なミツバチ"
@@ -571,6 +625,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ミツバチ",
         "虫",
@@ -585,6 +642,7 @@
       "emotion": [
         "sadness"
       ],
+      "has_text": false,
       "id": "91857793",
       "name": {
         "ja": "両目から滝のように涙を流して泣くミツバチ"
@@ -712,6 +770,9 @@
         "tired"
       ],
       "id": "91857797",
+      "motif": [
+        "nature"
+      ],
       "name": {
         "ja": "つかれた〜〜と空中をふらふら飛ぶミツバチ"
       },
@@ -754,6 +815,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ミツバチ",
         "虫",
@@ -768,10 +832,14 @@
       "emotion": [
         "joy"
       ],
+      "has_text": false,
       "id": "91857799",
       "intent": [
         "agree",
         "ok"
+      ],
+      "motif": [
+        "nature"
       ],
       "name": {
         "ja": "ウィンクして親指を立てるミツバチ"
@@ -866,6 +934,7 @@
       "emotion": [
         "confusion"
       ],
+      "has_text": true,
       "id": "91857802",
       "intent": [
         "question"
@@ -888,7 +957,8 @@
         "虫",
         "疑問",
         "悩み"
-      ]
+      ],
+      "text_ja": "？"
     },
     {
       "description": {
@@ -898,7 +968,11 @@
         "love",
         "joy"
       ],
+      "has_text": false,
       "id": "91857803",
+      "motif": [
+        "object"
+      ],
       "name": {
         "ja": "ピンクのハートに囲まれて投げキッスするミツバチ"
       },
@@ -912,6 +986,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "ミツバチ",
         "虫",
@@ -927,6 +1004,7 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "91857804",
       "name": {
         "ja": "お腹を抱えて仰向けに爆笑するミツバチ"
@@ -946,7 +1024,8 @@
         "虫",
         "爆笑",
         "笑い"
-      ]
+      ],
+      "text_ja": "＞＜"
     },
     {
       "description": {
@@ -956,6 +1035,7 @@
         "calm",
         "confusion"
       ],
+      "has_text": false,
       "id": "91857805",
       "name": {
         "ja": "目を丸くして無言で座り込むミツバチ"
@@ -970,6 +1050,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "surreal"
+      ],
       "tags": [
         "ミツバチ",
         "虫",
@@ -985,6 +1068,7 @@
         "tired",
         "sadness"
       ],
+      "has_text": false,
       "id": "91857806",
       "name": {
         "ja": "杖をついて老け込みガタガタ震えるミツバチ"
@@ -1014,6 +1098,7 @@
         "excitement",
         "joy"
       ],
+      "has_text": false,
       "id": "91857807",
       "name": {
         "ja": "キラキラした瞳でよだれを垂らすミツバチ"
@@ -1028,6 +1113,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "pop"
+      ],
       "tags": [
         "ミツバチ",
         "虫",
@@ -1042,6 +1130,7 @@
       "emotion": [
         "calm"
       ],
+      "has_text": false,
       "id": "91857808",
       "name": {
         "ja": "真剣な顔でノートにペンで書き込むミツバチ"

@@ -1,4 +1,15 @@
 {
+  "context": {
+    "audience": [
+      "work",
+      "family"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、別れ・おやすみ・返答・質問などのやり取りに使える丁寧な表現のスタンプセット（全40種）。"
+    },
+    "tone": "polite"
+  },
   "items": [
     {
       "description": {
@@ -7,10 +18,16 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "239218198",
       "intent": [
         "answer",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "text_only"
       ],
       "name": {
         "ja": "スマホを持ってはーい"
@@ -25,6 +42,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パンダ",
         "大きな文字",
@@ -32,7 +52,8 @@
         "返事",
         "スマホ",
         "家族"
-      ]
+      ],
+      "text_ja": "はーい"
     },
     {
       "description": {
@@ -42,10 +63,16 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "239218199",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "観葉植物の横で了解"
@@ -66,7 +93,8 @@
         "了解",
         "OK",
         "家族"
-      ]
+      ],
+      "text_ja": "了解"
     },
     {
       "description": {
@@ -76,9 +104,15 @@
         "gratitude",
         "joy"
       ],
+      "has_text": true,
       "id": "239218200",
       "intent": [
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "花束を渡すありがとう"
@@ -99,7 +133,8 @@
         "ありがとう",
         "花束",
         "感謝"
-      ]
+      ],
+      "text_ja": "ありがとう"
     },
     {
       "description": {
@@ -109,10 +144,16 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "239218201",
       "intent": [
         "ok",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "human",
+        "food"
       ],
       "name": {
         "ja": "ソファに座ってOK"
@@ -133,7 +174,8 @@
         "OK",
         "了解",
         "ソファ"
-      ]
+      ],
+      "text_ja": "OK"
     },
     {
       "description": {
@@ -142,9 +184,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "239218202",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "text_only"
       ],
       "name": {
         "ja": "ベンチに座って今どこ?"
@@ -166,7 +214,8 @@
         "待ち合わせ",
         "家族",
         "連絡"
-      ]
+      ],
+      "text_ja": "今どこ?"
     },
     {
       "description": {
@@ -175,9 +224,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "239218203",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "text_only"
       ],
       "name": {
         "ja": "時計を持って何時頃帰れる?"
@@ -199,7 +254,8 @@
         "帰宅",
         "時計",
         "家族"
-      ]
+      ],
+      "text_ja": "何時頃帰れる?"
     },
     {
       "description": {
@@ -209,9 +265,15 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "239218204",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "text_only"
       ],
       "name": {
         "ja": "黄色い車で迎えにいこうか?"
@@ -233,7 +295,8 @@
         "車",
         "家族",
         "連絡"
-      ]
+      ],
+      "text_ja": "迎えにいこうか?"
     },
     {
       "description": {
@@ -242,9 +305,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "239218205",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "text_only"
       ],
       "name": {
         "ja": "帽子姿で迎えに来て"
@@ -266,7 +335,8 @@
         "お願い",
         "家族",
         "連絡"
-      ]
+      ],
+      "text_ja": "迎えに来て"
     },
     {
       "description": {
@@ -275,9 +345,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "239218206",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "text_only"
       ],
       "name": {
         "ja": "ポシェット姿で向かってます"
@@ -292,13 +368,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パンダ",
         "大きな文字",
         "向かってます",
         "移動中",
         "連絡"
-      ]
+      ],
+      "text_ja": "向かってます"
     },
     {
       "description": {
@@ -308,9 +388,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "239218207",
       "intent": [
         "answer"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "text_only"
       ],
       "name": {
         "ja": "駆け寄りながらもうすぐで着くよー"
@@ -325,13 +411,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パンダ",
         "大きな文字",
         "もうすぐ着く",
         "到着",
         "連絡"
-      ]
+      ],
+      "text_ja": "もうすぐで着くよー"
     },
     {
       "description": {
@@ -341,9 +431,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "239218208",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "帰り道で今から帰るねー"
@@ -365,7 +461,8 @@
         "帰宅",
         "家族",
         "連絡"
-      ]
+      ],
+      "text_ja": "今から帰るねー"
     },
     {
       "description": {
@@ -375,9 +472,15 @@
         "fear",
         "sadness"
       ],
+      "has_text": true,
       "id": "239218209",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "text_only"
       ],
       "name": {
         "ja": "青ざめて焦る遅くなります"
@@ -399,7 +502,8 @@
         "遅刻",
         "連絡",
         "謝罪"
-      ]
+      ],
+      "text_ja": "遅くなります"
     },
     {
       "description": {
@@ -409,10 +513,16 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "239218210",
       "intent": [
         "comfort",
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "text_only"
       ],
       "name": {
         "ja": "家と赤い車の上で気をつけてね"
@@ -433,7 +543,8 @@
         "気をつけてね",
         "見送り",
         "家族"
-      ]
+      ],
+      "text_ja": "気をつけてね"
     },
     {
       "description": {
@@ -443,9 +554,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "239218211",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "text_only"
       ],
       "name": {
         "ja": "カートを押して何か買う物ある?"
@@ -467,7 +584,8 @@
         "スーパー",
         "家族",
         "連絡"
-      ]
+      ],
+      "text_ja": "何か買う物ある?"
     },
     {
       "description": {
@@ -476,9 +594,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "239218212",
       "intent": [
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "月桂樹に囲まれていいね"
@@ -499,7 +623,8 @@
         "いいね",
         "サムズアップ",
         "称賛"
-      ]
+      ],
+      "text_ja": "いいね"
     },
     {
       "description": {
@@ -509,9 +634,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "239218213",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "text_only"
       ],
       "name": {
         "ja": "スマホを見てまた連絡するね"
@@ -526,13 +657,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パンダ",
         "大きな文字",
         "また連絡するね",
         "連絡",
         "スマホ"
-      ]
+      ],
+      "text_ja": "また連絡するね"
     },
     {
       "description": {
@@ -542,9 +677,15 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "239218214",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "text_only"
       ],
       "name": {
         "ja": "お玉とフライ返しでご飯いる?"
@@ -566,7 +707,8 @@
         "夕飯",
         "料理",
         "家族"
-      ]
+      ],
+      "text_ja": "ご飯いる?"
     },
     {
       "description": {
@@ -575,9 +717,15 @@
       "emotion": [
         "calm"
       ],
+      "has_text": true,
       "id": "239218215",
       "intent": [
         "question"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "text_only"
       ],
       "name": {
         "ja": "献立を聞く肉と魚どっちがいい?"
@@ -599,7 +747,8 @@
         "肉と魚",
         "夕飯",
         "家族"
-      ]
+      ],
+      "text_ja": "肉と魚どっちがいい?"
     },
     {
       "description": {
@@ -608,10 +757,16 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "239218216",
       "intent": [
         "answer",
         "agree"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "茶碗を前にご飯いります"
@@ -633,7 +788,8 @@
         "夕飯",
         "食事",
         "家族"
-      ]
+      ],
+      "text_ja": "ご飯いります"
     },
     {
       "description": {
@@ -643,10 +799,16 @@
         "calm",
         "sadness"
       ],
+      "has_text": true,
       "id": "239218217",
       "intent": [
         "answer",
         "refuse"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "text_only"
       ],
       "name": {
         "ja": "どんぶりに入って今日はご飯いりません"
@@ -661,6 +823,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "パンダ",
         "大きな文字",
@@ -668,7 +833,8 @@
         "夕飯",
         "連絡",
         "家族"
-      ]
+      ],
+      "text_ja": "今日はご飯いりません"
     },
     {
       "description": {
@@ -678,9 +844,15 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "239218218",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "text_only"
       ],
       "name": {
         "ja": "電子レンジの前で冷蔵庫の中チンして食べてね"
@@ -702,7 +874,8 @@
         "ご飯",
         "家族",
         "連絡"
-      ]
+      ],
+      "text_ja": "冷蔵庫の中チンして食べてね"
     },
     {
       "description": {
@@ -712,9 +885,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "239218219",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "text_only"
       ],
       "name": {
         "ja": "ご飯茶碗とご飯先に食べてね"
@@ -736,7 +915,8 @@
         "ご飯",
         "家族",
         "連絡"
-      ]
+      ],
+      "text_ja": "ご飯先に食べてね"
     },
     {
       "description": {
@@ -746,7 +926,13 @@
         "joy",
         "calm"
       ],
+      "has_text": true,
       "id": "239218220",
+      "motif": [
+        "animal",
+        "food",
+        "text_only"
+      ],
       "name": {
         "ja": "パンダ柄スプーンとフォークで先に食べてるね"
       },
@@ -760,6 +946,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パンダ",
         "大きな文字",
@@ -767,7 +956,8 @@
         "食事",
         "家族",
         "連絡"
-      ]
+      ],
+      "text_ja": "先に食べてるね"
     },
     {
       "description": {
@@ -776,10 +966,16 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "239218221",
       "intent": [
         "greeting",
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "text_only"
       ],
       "name": {
         "ja": "爽やかに微笑むよろしくねー"
@@ -794,13 +990,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パンダ",
         "大きな文字",
         "よろしく",
         "挨拶",
         "お願い"
-      ]
+      ],
+      "text_ja": "よろしくねー"
     },
     {
       "description": {
@@ -810,9 +1010,15 @@
         "calm",
         "joy"
       ],
+      "has_text": true,
       "id": "239218222",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "text_only"
       ],
       "name": {
         "ja": "片手を上げるお願いします"
@@ -827,13 +1033,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "パンダ",
         "大きな文字",
         "お願いします",
         "依頼",
         "敬語"
-      ]
+      ],
+      "text_ja": "お願いします"
     },
     {
       "description": {
@@ -843,10 +1053,16 @@
         "joy",
         "gratitude"
       ],
+      "has_text": true,
       "id": "239218223",
       "intent": [
         "answer",
         "thanks"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "text_only"
       ],
       "name": {
         "ja": "段ボール箱を抱えて受け取りました"
@@ -861,6 +1077,9 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パンダ",
         "大きな文字",
@@ -868,7 +1087,8 @@
         "宅配便",
         "荷物",
         "連絡"
-      ]
+      ],
+      "text_ja": "受け取りました"
     },
     {
       "description": {
@@ -877,9 +1097,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "239218224",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "text_only"
       ],
       "name": {
         "ja": "ベッドから起きるおはよう"
@@ -901,7 +1127,8 @@
         "朝",
         "ベッド",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おはよう"
     },
     {
       "description": {
@@ -911,10 +1138,16 @@
         "joy",
         "love"
       ],
+      "has_text": true,
       "id": "239218225",
       "intent": [
         "farewell",
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "text_only"
       ],
       "name": {
         "ja": "赤い橋の上で楽しんできてねー"
@@ -929,13 +1162,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute"
+      ],
       "tags": [
         "パンダ",
         "大きな文字",
         "楽しんできてね",
         "見送り",
         "旅行"
-      ]
+      ],
+      "text_ja": "楽しんできてねー"
     },
     {
       "description": {
@@ -945,10 +1182,16 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "239218226",
       "intent": [
         "comfort",
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "text_only"
       ],
       "name": {
         "ja": "持ち物チェックの鍵・財布・スマホ忘れずにね"
@@ -971,7 +1214,8 @@
         "財布",
         "スマホ",
         "家族"
-      ]
+      ],
+      "text_ja": "鍵 財布 スマホ 忘れずにね"
     },
     {
       "description": {
@@ -981,10 +1225,16 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "239218227",
       "intent": [
         "comfort",
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "黄色い傘を差し出す傘持ってね"
@@ -1006,7 +1256,8 @@
         "傘",
         "雨",
         "家族"
-      ]
+      ],
+      "text_ja": "傘持ってね"
     },
     {
       "description": {
@@ -1016,9 +1267,15 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "239218228",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "text_only"
       ],
       "name": {
         "ja": "鍋の後ろから火の元気を付けてね"
@@ -1040,7 +1297,8 @@
         "注意",
         "見守り",
         "家族"
-      ]
+      ],
+      "text_ja": "火の元気を付けてね"
     },
     {
       "description": {
@@ -1050,9 +1308,15 @@
         "calm",
         "love"
       ],
+      "has_text": true,
       "id": "239218229",
       "intent": [
         "request"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "text_only"
       ],
       "name": {
         "ja": "ドアの前で戸締り確認してね"
@@ -1074,7 +1338,8 @@
         "防犯",
         "見守り",
         "家族"
-      ]
+      ],
+      "text_ja": "戸締り確認してね"
     },
     {
       "description": {
@@ -1083,9 +1348,15 @@
       "emotion": [
         "joy"
       ],
+      "has_text": true,
       "id": "239218230",
       "intent": [
         "greeting"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "木の下で手を振る久しぶり〜"
@@ -1106,7 +1377,8 @@
         "久しぶり",
         "再会",
         "挨拶"
-      ]
+      ],
+      "text_ja": "久しぶり〜"
     },
     {
       "description": {
@@ -1117,6 +1389,11 @@
         "love"
       ],
       "id": "239218231",
+      "motif": [
+        "animal",
+        "food",
+        "nature"
+      ],
       "name": {
         "ja": "花に囲まれてスマホを見る笑顔のパンダ"
       },
@@ -1130,6 +1407,10 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "cute",
+        "pop"
+      ],
       "tags": [
         "パンダ",
         "スマホ",
@@ -1146,7 +1427,13 @@
         "surprise",
         "fear"
       ],
+      "has_text": true,
       "id": "239218232",
+      "motif": [
+        "animal",
+        "food",
+        "text_only"
+      ],
       "name": {
         "ja": "青ざめて驚くえーっ"
       },
@@ -1166,7 +1453,8 @@
         "えーっ",
         "驚き",
         "ショック"
-      ]
+      ],
+      "text_ja": "えーっ"
     },
     {
       "description": {
@@ -1176,9 +1464,15 @@
         "sadness",
         "fear"
       ],
+      "has_text": true,
       "id": "239218233",
       "intent": [
         "apology"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "text_only"
       ],
       "name": {
         "ja": "うつむいて謝るごめんねー"
@@ -1193,13 +1487,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "パンダ",
         "大きな文字",
         "ごめんね",
         "謝罪",
         "反省"
-      ]
+      ],
+      "text_ja": "ごめんねー"
     },
     {
       "description": {
@@ -1209,9 +1507,15 @@
         "calm",
         "gratitude"
       ],
+      "has_text": true,
       "id": "239218234",
       "intent": [
         "comfort"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "text_only"
       ],
       "name": {
         "ja": "ドリンク片手にソファでお疲れ様"
@@ -1226,13 +1530,17 @@
       "review": {
         "status": "draft"
       },
+      "style": [
+        "polite"
+      ],
       "tags": [
         "パンダ",
         "大きな文字",
         "お疲れ様",
         "労い",
         "休憩"
-      ]
+      ],
+      "text_ja": "お疲れ様"
     },
     {
       "description": {
@@ -1242,9 +1550,15 @@
         "joy",
         "excitement"
       ],
+      "has_text": true,
       "id": "239218235",
       "intent": [
         "encourage"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "text_only"
       ],
       "name": {
         "ja": "ドリンクとヒヨコと頑張ってね"
@@ -1265,7 +1579,8 @@
         "頑張ってね",
         "応援",
         "エール"
-      ]
+      ],
+      "text_ja": "頑張ってね"
     },
     {
       "description": {
@@ -1275,9 +1590,15 @@
         "tired",
         "calm"
       ],
+      "has_text": true,
       "id": "239218236",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "text_only"
       ],
       "name": {
         "ja": "ランプの横で先に寝るね"
@@ -1299,7 +1620,8 @@
         "おやすみ",
         "夜",
         "家族"
-      ]
+      ],
+      "text_ja": "先に寝るね"
     },
     {
       "description": {
@@ -1309,9 +1631,15 @@
         "calm",
         "tired"
       ],
+      "has_text": true,
       "id": "239218237",
       "intent": [
         "farewell"
+      ],
+      "motif": [
+        "animal",
+        "food",
+        "nature"
       ],
       "name": {
         "ja": "ベッドでぐっすりおやすみなさい"
@@ -1333,7 +1661,8 @@
         "睡眠",
         "夜",
         "挨拶"
-      ]
+      ],
+      "text_ja": "おやすみなさい"
     }
   ],
   "license": "CC0-1.0",
