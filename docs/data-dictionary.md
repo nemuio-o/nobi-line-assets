@@ -1,4 +1,4 @@
-# Data dictionary — release artifacts
+﻿# Data dictionary — release artifacts
 
 `scripts/build.mjs` flattens `data/` (packages) into one record per asset. By default only
 items with `review.status: "reviewed"` are emitted; pass `--include-draft` to include drafts
@@ -10,7 +10,7 @@ too. These artifacts are attached to GitHub Releases (tag `data-YYYY.MM.DD`), no
 | `manifest.json` | Counts and build provenance (see below). |
 | `SHA256SUMS` | SHA-256 of `line-assets.jsonl`. |
 
-Stable download URL: `https://github.com/nemuio-o/nobi-line-assets/releases/latest/download/<artifact>`.
+Stable download URL: `https://github.com/nemuio-o/stamponomy/releases/latest/download/<artifact>`.
 
 ## Flattened record
 
