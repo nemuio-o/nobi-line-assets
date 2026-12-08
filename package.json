@@ -19,8 +19,8 @@
                     "ingest:diff":  "node scripts/ingest-diff.ts",
                     "i18n:status":  "node scripts/i18n-status.ts",
                     "draft-from-keywords":  "node scripts/draft-from-keywords.ts",
-                    "export:hf":  "py scripts/export-hf.py",
-                    "publish:hf":  "py scripts/export-hf.py --include-sqlite-gz --upload"
+                    "export:hf":  "python scripts/export-hf.py",
+                    "publish:hf":  "python scripts/export-hf.py --include-sqlite-gz --upload"
                 },
     "devDependencies":  {
                             "@types/node":  "^24.0.0",
