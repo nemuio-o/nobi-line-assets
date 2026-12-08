@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stamponomy-banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stamponomy-banner-light.svg">
-  <img alt="Stamponomy — Open Taxonomy for LINE Stickers &amp; Emojis" src="assets/stamponomy-banner-light.svg" width="640">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stamponomy-banner-dark.svg?v=2">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stamponomy-banner-light.svg?v=2">
+  <img alt="Stamponomy — Open Taxonomy for LINE Stickers &amp; Emojis" src="assets/stamponomy-banner-light.svg?v=2" width="640" height="136">
 </picture>
 
 <p>
