@@ -142,6 +142,7 @@ def main() -> int:
     args = parser.parse_args()
 
     try:
+        sys.modules.setdefault("pandas", None)  # type: ignore[arg-type]
         import pyarrow as pa
         import pyarrow.parquet as pq
     except ImportError:
