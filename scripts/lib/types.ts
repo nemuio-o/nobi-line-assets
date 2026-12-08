@@ -175,6 +175,29 @@ export interface BuildManifest {
   by_package_status: Record<string, number>;
 }
 
+export interface CoverageStats {
+  target_packages: number;
+  target_pct: number;
+  target_display: string;
+  line_catalog_estimate_packages: number;
+  line_catalog_pct: number;
+  line_catalog_display: string;
+}
+
+export interface EnrichmentStats {
+  context_packages: number;
+  context_pct: number;
+  motif_items: number;
+  motif_pct: number;
+  style_items: number;
+  style_pct: number;
+  has_text_items: number;
+  has_text_pct: number;
+  en_items: number;
+  en_pct: number;
+  reviewed_pct: number;
+}
+
 export interface StatsJson {
   schema_version: 1;
   packages: number;
@@ -183,6 +206,8 @@ export interface StatsJson {
   emojis: number;
   reviewed: number;
   draft: number;
+  coverage: CoverageStats;
+  enrichment: EnrichmentStats;
   updated_at: string;
 }
 

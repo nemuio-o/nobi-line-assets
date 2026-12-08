@@ -14,6 +14,7 @@
 <p>
   <a href="stats.json"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnemuio-o%2Fstamponomy%2Fmain%2Fstats.json&query=%24.records&label=Records&color=06C755&style=flat-square" alt="Total Records"></a>
   <a href="stats.json"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnemuio-o%2Fstamponomy%2Fmain%2Fstats.json&query=%24.packages&label=Packages&color=0EA5E9&style=flat-square" alt="Total Packages"></a>
+  <a href="#現在の網羅率進捗"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnemuio-o%2Fstamponomy%2Fmain%2Fstats.json&query=%24.coverage.target_display&label=Coverage&color=10B981&style=flat-square" alt="Target Coverage"></a>
   <a href="LICENSE-DATA"><img src="https://img.shields.io/badge/Data-CC0--1.0-06C755?style=flat-square" alt="Data License: CC0-1.0"></a>
   <a href="LICENSE-CODE"><img src="https://img.shields.io/badge/Code-MIT-1E293B?style=flat-square" alt="Code License: MIT"></a>
   <a href="https://github.com/nemuio-o/stamponomy/actions/workflows/validate.yml"><img src="https://img.shields.io/github/actions/workflow/status/nemuio-o/stamponomy/validate.yml?branch=main&style=flat-square&label=validate" alt="Validate CI"></a>
@@ -32,6 +33,25 @@
 
 > [!IMPORTANT]
 > 本リポジトリにはスタンプ・絵文字の画像ファイルや LINE 公式のパッケージ名・説明文は含みません。独自に記述した日本語メタデータ（CC0-1.0）のみを公開しています。
+
+## 現在の網羅率・進捗
+
+<!-- COVERAGE:START -->
+> 最終集計日: **2026-12-08**（`npm run build:sqlite` で自動更新）
+
+| 指標 | 進捗バー | 現在値 / 基準 | 網羅率 |
+| :--- | :--- | ---: | ---: |
+| **主要マイルストーン（日本語 10,000 パッケージ目標）** | `████░░░░░░░░░░░░░░░░` | 2,000 / 10,000 pkg | **20.0%** |
+| **LINE ストア全体推定（プレミアム対象 1,500 万種基準）** | `░░░░░░░░░░░░░░░░░░░░` | 2,000 / 15,000,000 pkg | **0.0133%** |
+| パッケージ文脈（`context`） | `████████████████████` | 2,000 / 2,000 pkg | 100.0% |
+| モチーフ属性（`motif`） | `████████████████░░░░` | 65,134 / 80,000 件 | 81.4% |
+| スタイル属性（`style`） | `██████░░░░░░░░░░░░░░` | 24,310 / 80,000 件 | 30.4% |
+| 文字抽出（`has_text` / `text_ja`） | `████░░░░░░░░░░░░░░░░` | 14,128 / 80,000 件 | 17.7% |
+| 目視レビュー済み（`reviewed`） | `░░░░░░░░░░░░░░░░░░░░` | 0 / 80,000 件 | 0.0% |
+| 英語翻訳（`en`） | `░░░░░░░░░░░░░░░░░░░░` | 0 / 80,000 件 | 0.0% |
+<!-- COVERAGE:END -->
+
+※ LINE ストア全体推定の分母（1,500 万パッケージ）は LINE ヤフー公式発表の「LINEスタンプ プレミアム」対象スタンプ数（1,500 万種類以上）を基準としています。
 
 ## クイックスタート
 

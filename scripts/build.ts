@@ -14,7 +14,7 @@
 //   <dir>/manifest.json      counts and provenance of the build
 //   <dir>/SHA256SUMS         checksums of build artifacts
 //   <dir>/stamponomy.sqlite  (optional, --sqlite) indexed SQLite + FTS5 database
-import { readFileSync, writeFileSync, mkdirSync, rmSync } from "node:fs";
+import { existsSync, readFileSync, writeFileSync, mkdirSync, rmSync } from "node:fs";
 import { createHash } from "node:crypto";
 import path from "node:path";
 import { canonicalStringify, canonicalize } from "./lib/json.ts";
@@ -247,6 +247,11 @@ async function main(): Promise<void> {
   const allByReview: Record<string, number> = { draft: 0, reviewed: 0 };
   let packages = 0;
   let draftsExcluded = 0;
+  let contextPackages = 0;
+  let motifItems = 0;
+  let styleItems = 0;
+  let hasTextItems = 0;
+  let enItems = 0;
 
   for (const typeDir of TYPE_DIRS) {
     for (const rel of listJsonFiles(path.join(ROOT, "data", typeDir))) {
@@ -254,9 +259,14 @@ async function main(): Promise<void> {
         readFileSync(path.join(ROOT, "data", typeDir, rel), "utf8")
       ) as PackageRecord;
       packages++;
+      if (pkg.context) contextPackages++;
       packageStatus[pkg.status] = (packageStatus[pkg.status] ?? 0) + 1;
       for (const item of pkg.items) {
         allByType[pkg.type] = (allByType[pkg.type] ?? 0) + 1;
+        if (item.motif && item.motif.length > 0) motifItems++;
+        if (item.style && item.style.length > 0) styleItems++;
+        if (item.has_text !== undefined) hasTextItems++;
+        if (item.name?.en && item.description?.en) enItems++;
         const revStatus = item.review?.status ?? "unknown";
         allByReview[revStatus] = (allByReview[revStatus] ?? 0) + 1;
         if (!includeDraft && revStatus !== "reviewed") {
@@ -318,18 +328,87 @@ async function main(): Promise<void> {
   writeFileSync(path.join(outDir, "SHA256SUMS"), sums.join("\n") + "\n", "utf8");
 
   if (writeStats) {
+    const totalRecords = (allByType.sticker ?? 0) + (allByType.emoji ?? 0);
+    const reviewedCount = allByReview.reviewed ?? 0;
+    const draftCount = allByReview.draft ?? 0;
+    const targetPackages = 10000;
+    const lineCatalogEstimate = 15000000;
+    const round1 = (n: number): number => Math.round(n * 10) / 10;
+    const round4 = (n: number): number => Math.round(n * 10000) / 10000;
+    const pct1 = (part: number, whole: number): number => (whole > 0 ? round1((part / whole) * 100) : 0);
+
+    const targetPct = pct1(packages, targetPackages);
+    const catalogPct = round4((packages / lineCatalogEstimate) * 100);
+    const updatedAt = new Date().toISOString().slice(0, 10);
+
     const stats: StatsJson = {
       schema_version: 1,
       packages,
-      records: (allByType.sticker ?? 0) + (allByType.emoji ?? 0),
+      records: totalRecords,
       stickers: allByType.sticker ?? 0,
       emojis: allByType.emoji ?? 0,
-      reviewed: allByReview.reviewed ?? 0,
-      draft: allByReview.draft ?? 0,
-      updated_at: new Date().toISOString().slice(0, 10),
+      reviewed: reviewedCount,
+      draft: draftCount,
+      coverage: {
+        target_packages: targetPackages,
+        target_pct: targetPct,
+        target_display: `${targetPct.toFixed(1)}% (${packages.toLocaleString("en-US")} / ${targetPackages.toLocaleString("en-US")})`,
+        line_catalog_estimate_packages: lineCatalogEstimate,
+        line_catalog_pct: catalogPct,
+        line_catalog_display: `${catalogPct.toFixed(4)}% (est. 15M)`,
+      },
+      enrichment: {
+        context_packages: contextPackages,
+        context_pct: pct1(contextPackages, packages),
+        motif_items: motifItems,
+        motif_pct: pct1(motifItems, totalRecords),
+        style_items: styleItems,
+        style_pct: pct1(styleItems, totalRecords),
+        has_text_items: hasTextItems,
+        has_text_pct: pct1(hasTextItems, totalRecords),
+        en_items: enItems,
+        en_pct: pct1(enItems, totalRecords),
+        reviewed_pct: pct1(reviewedCount, totalRecords),
+      },
+      updated_at: updatedAt,
     };
     writeFileSync(path.join(ROOT, "stats.json"), canonicalStringify(stats), "utf8");
-    console.log(`Updated stats.json (${stats.records} total records from ${stats.packages} packages)`);
+    console.log(`Updated stats.json (${stats.records} total records from ${stats.packages} packages, target ${targetPct.toFixed(1)}%)`);
+
+    const readmePath = path.join(ROOT, "README.md");
+    if (existsSync(readmePath)) {
+      const readme = readFileSync(readmePath, "utf8");
+      const startMarker = "<!-- COVERAGE:START -->";
+      const endMarker = "<!-- COVERAGE:END -->";
+      const startIdx = readme.indexOf(startMarker);
+      const endIdx = readme.indexOf(endMarker);
+      if (startIdx >= 0 && endIdx > startIdx) {
+        const bar = (pct: number): string => {
+          const filled = Math.max(0, Math.min(20, Math.round((pct / 100) * 20)));
+          return "█".repeat(filled) + "░".repeat(20 - filled);
+        };
+        const block = [
+          startMarker,
+          `> 最終集計日: **${updatedAt}**（\`npm run build:sqlite\` で自動更新）`,
+          "",
+          "| 指標 | 進捗バー | 現在値 / 基準 | 網羅率 |",
+          "| :--- | :--- | ---: | ---: |",
+          `| **主要マイルストーン（日本語 10,000 パッケージ目標）** | \`${bar(targetPct)}\` | ${packages.toLocaleString("en-US")} / ${targetPackages.toLocaleString("en-US")} pkg | **${targetPct.toFixed(1)}%** |`,
+          `| **LINE ストア全体推定（プレミアム対象 1,500 万種基準）** | \`${bar(catalogPct)}\` | ${packages.toLocaleString("en-US")} / 15,000,000 pkg | **${catalogPct.toFixed(4)}%** |`,
+          `| パッケージ文脈（\`context\`） | \`${bar(stats.enrichment.context_pct)}\` | ${contextPackages.toLocaleString("en-US")} / ${packages.toLocaleString("en-US")} pkg | ${stats.enrichment.context_pct.toFixed(1)}% |`,
+          `| モチーフ属性（\`motif\`） | \`${bar(stats.enrichment.motif_pct)}\` | ${motifItems.toLocaleString("en-US")} / ${totalRecords.toLocaleString("en-US")} 件 | ${stats.enrichment.motif_pct.toFixed(1)}% |`,
+          `| スタイル属性（\`style\`） | \`${bar(stats.enrichment.style_pct)}\` | ${styleItems.toLocaleString("en-US")} / ${totalRecords.toLocaleString("en-US")} 件 | ${stats.enrichment.style_pct.toFixed(1)}% |`,
+          `| 文字抽出（\`has_text\` / \`text_ja\`） | \`${bar(stats.enrichment.has_text_pct)}\` | ${hasTextItems.toLocaleString("en-US")} / ${totalRecords.toLocaleString("en-US")} 件 | ${stats.enrichment.has_text_pct.toFixed(1)}% |`,
+          `| 目視レビュー済み（\`reviewed\`） | \`${bar(stats.enrichment.reviewed_pct)}\` | ${reviewedCount.toLocaleString("en-US")} / ${totalRecords.toLocaleString("en-US")} 件 | ${stats.enrichment.reviewed_pct.toFixed(1)}% |`,
+          `| 英語翻訳（\`en\`） | \`${bar(stats.enrichment.en_pct)}\` | ${enItems.toLocaleString("en-US")} / ${totalRecords.toLocaleString("en-US")} 件 | ${stats.enrichment.en_pct.toFixed(1)}% |`,
+          endMarker,
+        ].join("\n");
+        const updatedReadme =
+          readme.slice(0, startIdx) + block + readme.slice(endIdx + endMarker.length);
+        writeFileSync(readmePath, updatedReadme, "utf8");
+        console.log("Updated README.md coverage section");
+      }
+    }
   }
 
   console.log(
