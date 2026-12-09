@@ -1,0 +1,826 @@
+{
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "動物キャラクターを中心に、あいさつ・お祝い・慰め・気遣いなどのやり取りに使える親しみやすい日常表現のスタンプセット（全24種）。"
+    },
+    "tone": "casual"
+  },
+  "items": [
+    {
+      "description": {
+        "ja": "クリスマスリースの中から顔を出し「メリークリスマス」と祝うハチワレ猫。"
+      },
+      "emotion": [
+        "joy",
+        "calm"
+      ],
+      "id": "928434513",
+      "intent": [
+        "celebrate",
+        "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
+      "name": {
+        "ja": "メリークリスマス"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "メリークリスマス",
+        "リース",
+        "冬",
+        "猫"
+      ]
+    },
+    {
+      "description": {
+        "ja": "ミニツリーの横で微笑み「よい一日を」と挨拶するハチワレ猫。"
+      },
+      "emotion": [
+        "calm",
+        "joy"
+      ],
+      "id": "928434514",
+      "intent": [
+        "greeting",
+        "farewell"
+      ],
+      "motif": [
+        "animal"
+      ],
+      "name": {
+        "ja": "よい一日を"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "よい一日を",
+        "ツリー",
+        "猫"
+      ]
+    },
+    {
+      "description": {
+        "ja": "緑のリボンのプレゼント箱に手を添えて「プレゼントどうぞ」と渡すハチワレ猫。"
+      },
+      "emotion": [
+        "joy",
+        "love"
+      ],
+      "has_text": true,
+      "id": "928434515",
+      "intent": [
+        "celebrate"
+      ],
+      "motif": [
+        "animal",
+        "object"
+      ],
+      "name": {
+        "ja": "プレゼントどうぞ"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "プレゼント",
+        "贈り物",
+        "猫"
+      ],
+      "text_ja": "プレゼントどうぞ"
+    },
+    {
+      "description": {
+        "ja": "温かい飲み物のグラスを横に「乾杯♪」と祝うハチワレ猫。"
+      },
+      "emotion": [
+        "joy",
+        "calm"
+      ],
+      "id": "928434516",
+      "intent": [
+        "celebrate"
+      ],
+      "motif": [
+        "animal"
+      ],
+      "name": {
+        "ja": "乾杯♪"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "乾杯",
+        "お祝い",
+        "猫"
+      ]
+    },
+    {
+      "description": {
+        "ja": "緑の蝶ネクタイをつけて目を閉じ「ありがとう」と感謝するハチワレ猫。"
+      },
+      "emotion": [
+        "gratitude",
+        "calm"
+      ],
+      "id": "928434517",
+      "intent": [
+        "thanks"
+      ],
+      "motif": [
+        "animal"
+      ],
+      "name": {
+        "ja": "ありがとう"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "ありがとう",
+        "感謝",
+        "猫"
+      ]
+    },
+    {
+      "description": {
+        "ja": "リボン付きの箱に入ってくつろぎ「おつかれさま」と労うハチワレ猫。"
+      },
+      "emotion": [
+        "calm",
+        "gratitude"
+      ],
+      "id": "928434518",
+      "intent": [
+        "comfort"
+      ],
+      "motif": [
+        "animal",
+        "object"
+      ],
+      "name": {
+        "ja": "おつかれさま"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "おつかれさま",
+        "労い",
+        "猫"
+      ]
+    },
+    {
+      "description": {
+        "ja": "ベージュのマフラーを巻いて頷き「了解です」と応じるハチワレ猫。"
+      },
+      "emotion": [
+        "calm",
+        "joy"
+      ],
+      "id": "928434519",
+      "intent": [
+        "ok",
+        "agree"
+      ],
+      "motif": [
+        "animal"
+      ],
+      "name": {
+        "ja": "了解です"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "了解",
+        "マフラー",
+        "返事",
+        "猫"
+      ]
+    },
+    {
+      "description": {
+        "ja": "ちょこんと立って前足を上げ「よろしくね」と挨拶するハチワレ猫。"
+      },
+      "emotion": [
+        "joy",
+        "calm"
+      ],
+      "id": "928434520",
+      "intent": [
+        "greeting",
+        "request"
+      ],
+      "motif": [
+        "animal"
+      ],
+      "name": {
+        "ja": "よろしくね"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "よろしく",
+        "挨拶",
+        "猫"
+      ]
+    },
+    {
+      "description": {
+        "ja": "松ぼっくりの横で大あくびをしながら「おはよう」と挨拶するハチワレ猫。"
+      },
+      "emotion": [
+        "tired",
+        "calm"
+      ],
+      "id": "928434521",
+      "intent": [
+        "greeting"
+      ],
+      "motif": [
+        "animal"
+      ],
+      "name": {
+        "ja": "おはよう"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "おはよう",
+        "あくび",
+        "朝",
+        "猫"
+      ]
+    },
+    {
+      "description": {
+        "ja": "ニットのブランケットにくるまって眠り「おやすみ」と伝えるハチワレ猫。"
+      },
+      "emotion": [
+        "calm",
+        "tired"
+      ],
+      "id": "928434522",
+      "intent": [
+        "farewell"
+      ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
+      "name": {
+        "ja": "おやすみ"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "おやすみ",
+        "睡眠",
+        "冬",
+        "猫"
+      ]
+    },
+    {
+      "description": {
+        "ja": "緑のマフラーを巻いて雪の中で「寒いね」と呟くハチワレ猫。"
+      },
+      "emotion": [
+        "tired",
+        "calm"
+      ],
+      "id": "928434523",
+      "intent": [
+        "greeting"
+      ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
+      "name": {
+        "ja": "寒いね"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "寒い",
+        "冬",
+        "雪",
+        "猫"
+      ]
+    },
+    {
+      "description": {
+        "ja": "毛布にくるまり温かいマグカップを添えて「あったかくしてね」と気遣うハチワレ猫。"
+      },
+      "emotion": [
+        "calm",
+        "love"
+      ],
+      "has_text": true,
+      "id": "928434524",
+      "intent": [
+        "comfort"
+      ],
+      "motif": [
+        "animal",
+        "nature"
+      ],
+      "name": {
+        "ja": "あったかくしてね"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "あったかくして",
+        "気遣い",
+        "冬",
+        "猫"
+      ],
+      "text_ja": "あったかくしてね"
+    },
+    {
+      "description": {
+        "ja": "ウインクをしながら前足を上げて「いいね！」と褒めるハチワレ猫。"
+      },
+      "emotion": [
+        "joy"
+      ],
+      "id": "928434525",
+      "intent": [
+        "agree",
+        "ok"
+      ],
+      "motif": [
+        "animal"
+      ],
+      "name": {
+        "ja": "いいね！"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "いいね",
+        "賛成",
+        "猫"
+      ]
+    },
+    {
+      "description": {
+        "ja": "緑の蝶ネクタイをして前足を上げ「はーい」と返事をするハチワレ猫。"
+      },
+      "emotion": [
+        "joy",
+        "calm"
+      ],
+      "id": "928434526",
+      "intent": [
+        "answer",
+        "ok"
+      ],
+      "motif": [
+        "animal"
+      ],
+      "name": {
+        "ja": "はーい"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "はい",
+        "返事",
+        "猫"
+      ]
+    },
+    {
+      "description": {
+        "ja": "大きなプレゼント箱の後ろから覗き「楽しみ♪」と期待するハチワレ猫。"
+      },
+      "emotion": [
+        "joy",
+        "excitement"
+      ],
+      "id": "928434527",
+      "motif": [
+        "animal",
+        "object"
+      ],
+      "name": {
+        "ja": "楽しみ♪"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "楽しみ",
+        "プレゼント",
+        "猫"
+      ]
+    },
+    {
+      "description": {
+        "ja": "口を大きく開けて嬉しそうに「わーい」と喜ぶハチワレ猫。"
+      },
+      "emotion": [
+        "joy",
+        "excitement"
+      ],
+      "id": "928434528",
+      "motif": [
+        "animal"
+      ],
+      "name": {
+        "ja": "わーい"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "わーい",
+        "喜び",
+        "猫"
+      ]
+    },
+    {
+      "description": {
+        "ja": "緑のクリスマス靴下の後ろから顔を出し「まってるね」と待つハチワレ猫。"
+      },
+      "emotion": [
+        "calm",
+        "love"
+      ],
+      "id": "928434529",
+      "motif": [
+        "animal"
+      ],
+      "name": {
+        "ja": "まってるね"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "待ってる",
+        "靴下",
+        "猫"
+      ]
+    },
+    {
+      "description": {
+        "ja": "後ろ姿で振り返りながら「またね」と別れの挨拶をするハチワレ猫。"
+      },
+      "emotion": [
+        "calm"
+      ],
+      "id": "928434530",
+      "intent": [
+        "farewell"
+      ],
+      "motif": [
+        "animal"
+      ],
+      "name": {
+        "ja": "またね"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "またね",
+        "振り返り",
+        "猫"
+      ]
+    },
+    {
+      "description": {
+        "ja": "しょんぼりと伏し目がちになり「ごめんね」と謝るハチワレ猫。"
+      },
+      "emotion": [
+        "sadness"
+      ],
+      "id": "928434531",
+      "intent": [
+        "apology"
+      ],
+      "motif": [
+        "animal"
+      ],
+      "name": {
+        "ja": "ごめんね"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "ごめんね",
+        "謝罪",
+        "猫"
+      ]
+    },
+    {
+      "description": {
+        "ja": "マフラーを巻いて優しく見つめ「無理しないでね」と気遣うハチワレ猫。"
+      },
+      "emotion": [
+        "calm",
+        "love"
+      ],
+      "id": "928434532",
+      "intent": [
+        "comfort"
+      ],
+      "motif": [
+        "animal"
+      ],
+      "name": {
+        "ja": "無理しないでね"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "無理しないで",
+        "気遣い",
+        "猫"
+      ]
+    },
+    {
+      "description": {
+        "ja": "緑のハートクッションを抱きしめて「だいすき」と甘えるハチワレ猫。"
+      },
+      "emotion": [
+        "love",
+        "joy"
+      ],
+      "id": "928434533",
+      "motif": [
+        "animal",
+        "object"
+      ],
+      "name": {
+        "ja": "だいすき"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "大好き",
+        "ハート",
+        "猫"
+      ]
+    },
+    {
+      "description": {
+        "ja": "温かい飲み物を前に目を閉じて「ほっこり」と癒されるハチワレ猫。"
+      },
+      "emotion": [
+        "calm",
+        "joy"
+      ],
+      "id": "928434534",
+      "motif": [
+        "animal",
+        "nature"
+      ],
+      "name": {
+        "ja": "ほっこり"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "style": [
+        "cute"
+      ],
+      "tags": [
+        "ほっこり",
+        "癒し",
+        "冬",
+        "猫"
+      ]
+    },
+    {
+      "description": {
+        "ja": "ケーキを前にじっと見つめて「ケーキまだ？」と待ちわびるハチワレ猫。"
+      },
+      "emotion": [
+        "joy",
+        "confusion"
+      ],
+      "id": "928434535",
+      "intent": [
+        "question"
+      ],
+      "motif": [
+        "animal",
+        "food"
+      ],
+      "name": {
+        "ja": "ケーキまだ？"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "style": [
+        "surreal"
+      ],
+      "tags": [
+        "ケーキ",
+        "クリスマス",
+        "待ちきれない",
+        "猫"
+      ]
+    },
+    {
+      "description": {
+        "ja": "クリスマス靴下の横に座って「サンタ待ち」と待機するハチワレ猫。"
+      },
+      "emotion": [
+        "calm",
+        "excitement"
+      ],
+      "id": "928434536",
+      "motif": [
+        "animal"
+      ],
+      "name": {
+        "ja": "サンタ待ち"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "サンタ",
+        "クリスマス",
+        "待機",
+        "猫"
+      ]
+    }
+  ],
+  "license": "CC0-1.0",
+  "package_id": "37853637",
+  "schema_version": 1,
+  "status": "active",
+  "type": "sticker"
+}

@@ -1,0 +1,983 @@
+{
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、同意・お祝い・あいさつなどのやり取りに使える親しみやすい日常表現のスタンプセット（全32種）。"
+    },
+    "tone": "casual"
+  },
+  "items": [
+    {
+      "description": {
+        "ja": "ベッドの上で大きく伸びをして「おはよ！」と挨拶する金髪の姫。"
+      },
+      "emotion": [
+        "joy",
+        "calm"
+      ],
+      "id": "905320585",
+      "intent": [
+        "greeting"
+      ],
+      "motif": [
+        "object"
+      ],
+      "name": {
+        "ja": "おはよ！"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "姫",
+        "おはよう",
+        "挨拶",
+        "起床"
+      ]
+    },
+    {
+      "description": {
+        "ja": "大きな赤いハートを抱えて「すき！」と愛を伝える金髪の姫。"
+      },
+      "emotion": [
+        "love",
+        "joy"
+      ],
+      "id": "905320586",
+      "intent": [],
+      "motif": [
+        "object"
+      ],
+      "name": {
+        "ja": "すき！"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "姫",
+        "好き",
+        "ハート"
+      ]
+    },
+    {
+      "description": {
+        "ja": "ケーキをほおばり目を丸くして「うまっ」と感動する金髪の姫。"
+      },
+      "emotion": [
+        "joy",
+        "surprise"
+      ],
+      "id": "905320587",
+      "intent": [],
+      "motif": [
+        "food"
+      ],
+      "name": {
+        "ja": "うまっ"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "姫",
+        "ケーキ",
+        "おいしい"
+      ]
+    },
+    {
+      "description": {
+        "ja": "驚いて口を大きく開け「え！？」と目を見開く金髪の姫。"
+      },
+      "emotion": [
+        "surprise"
+      ],
+      "id": "905320588",
+      "intent": [
+        "question"
+      ],
+      "name": {
+        "ja": "え！？"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "姫",
+        "驚き",
+        "えっ"
+      ]
+    },
+    {
+      "description": {
+        "ja": "大粒の涙を流して「ぴぇ～」と号泣する金髪の姫。"
+      },
+      "emotion": [
+        "sadness"
+      ],
+      "id": "905320589",
+      "intent": [],
+      "name": {
+        "ja": "ぴぇ～"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "姫",
+        "涙",
+        "号泣"
+      ]
+    },
+    {
+      "description": {
+        "ja": "親指を立ててサムズアップし「了解！」とウィンクする金髪の姫。"
+      },
+      "emotion": [
+        "joy",
+        "calm"
+      ],
+      "id": "905320590",
+      "intent": [
+        "ok",
+        "agree"
+      ],
+      "name": {
+        "ja": "了解！"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "姫",
+        "了解",
+        "ウィンク"
+      ]
+    },
+    {
+      "description": {
+        "ja": "お腹を抱えて「笑ったｗ」と豪快に爆笑する金髪の姫。"
+      },
+      "emotion": [
+        "joy",
+        "excitement"
+      ],
+      "id": "905320591",
+      "intent": [],
+      "name": {
+        "ja": "笑ったｗ"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "姫",
+        "爆笑",
+        "笑い"
+      ]
+    },
+    {
+      "description": {
+        "ja": "布団に顔をうずめて「むり…」と完全に力尽きる金髪の姫。"
+      },
+      "emotion": [
+        "tired",
+        "sadness"
+      ],
+      "id": "905320592",
+      "intent": [
+        "refuse",
+        "no"
+      ],
+      "motif": [
+        "object"
+      ],
+      "name": {
+        "ja": "むり…"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "姫",
+        "無理",
+        "疲労"
+      ]
+    },
+    {
+      "description": {
+        "ja": "スマホを見つめながら青ざめて「えっ」と驚く金髪の姫。"
+      },
+      "emotion": [
+        "surprise",
+        "fear"
+      ],
+      "id": "905320593",
+      "intent": [],
+      "motif": [
+        "object"
+      ],
+      "name": {
+        "ja": "えっ"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "姫",
+        "スマホ",
+        "驚き"
+      ]
+    },
+    {
+      "description": {
+        "ja": "ハートを浮かべて頬を押さえ「かわいい…」とうっとりする金髪の姫。"
+      },
+      "emotion": [
+        "love",
+        "joy"
+      ],
+      "id": "905320594",
+      "intent": [],
+      "motif": [
+        "object"
+      ],
+      "name": {
+        "ja": "かわいい…"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "style": [
+        "cute"
+      ],
+      "tags": [
+        "姫",
+        "可愛い",
+        "うっとり"
+      ]
+    },
+    {
+      "description": {
+        "ja": "タオルを頭に巻きサングラスをかけて「いい女でいる…」とキメる金髪の姫。"
+      },
+      "emotion": [
+        "calm",
+        "joy"
+      ],
+      "id": "905320595",
+      "intent": [],
+      "name": {
+        "ja": "いい女でいる…"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "姫",
+        "サングラス",
+        "美容"
+      ]
+    },
+    {
+      "description": {
+        "ja": "投げキッスをしながら「ちゅっ」と愛嬌を見せる金髪の姫。"
+      },
+      "emotion": [
+        "love",
+        "joy"
+      ],
+      "id": "905320596",
+      "intent": [],
+      "motif": [
+        "object"
+      ],
+      "name": {
+        "ja": "ちゅっ"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "姫",
+        "キス",
+        "ハート"
+      ]
+    },
+    {
+      "description": {
+        "ja": "ボトルから直接ラッパ飲みして「飲む！」と気合を入れる金髪の姫。"
+      },
+      "emotion": [
+        "excitement",
+        "joy"
+      ],
+      "id": "905320597",
+      "intent": [],
+      "motif": [
+        "food"
+      ],
+      "name": {
+        "ja": "飲む！"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "姫",
+        "お酒",
+        "飲む"
+      ]
+    },
+    {
+      "description": {
+        "ja": "枕に顔を乗せてぐっすり眠り「おやすみ」と伝える金髪の姫。"
+      },
+      "emotion": [
+        "calm",
+        "tired"
+      ],
+      "id": "905320598",
+      "intent": [
+        "farewell",
+        "greeting"
+      ],
+      "name": {
+        "ja": "おやすみ"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "姫",
+        "おやすみ",
+        "睡眠"
+      ]
+    },
+    {
+      "description": {
+        "ja": "頬杖をついてジト目で「ふーん」と冷ややかに見る金髪の姫。"
+      },
+      "emotion": [
+        "disgust",
+        "calm"
+      ],
+      "id": "905320599",
+      "intent": [],
+      "name": {
+        "ja": "ふーん"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "姫",
+        "ふーん",
+        "ジト目"
+      ]
+    },
+    {
+      "description": {
+        "ja": "鼻息を荒くして「怒！」と激怒する金髪の姫。"
+      },
+      "emotion": [
+        "anger"
+      ],
+      "id": "905320600",
+      "intent": [],
+      "name": {
+        "ja": "怒！"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "姫",
+        "怒り",
+        "激怒"
+      ]
+    },
+    {
+      "description": {
+        "ja": "ドレスを翻して駆け出し「今いく！」と急ぐ金髪の姫。"
+      },
+      "emotion": [
+        "excitement",
+        "joy"
+      ],
+      "id": "905320601",
+      "intent": [
+        "answer"
+      ],
+      "name": {
+        "ja": "今いく！"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "姫",
+        "走る",
+        "急ぎ"
+      ]
+    },
+    {
+      "description": {
+        "ja": "両手を高く掲げて「やった！」と大喜びする金髪の姫。"
+      },
+      "emotion": [
+        "joy",
+        "excitement"
+      ],
+      "id": "905320602",
+      "intent": [
+        "celebrate"
+      ],
+      "name": {
+        "ja": "やった！"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "姫",
+        "やった",
+        "喜び"
+      ]
+    },
+    {
+      "description": {
+        "ja": "枕を抱きしめて「幸せ…」と穏やかに微笑む金髪の姫。"
+      },
+      "emotion": [
+        "love",
+        "calm"
+      ],
+      "id": "905320603",
+      "intent": [],
+      "name": {
+        "ja": "幸せ…"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "姫",
+        "幸せ",
+        "リラックス"
+      ]
+    },
+    {
+      "description": {
+        "ja": "テイクアウトのコーヒーを飲みながら「休憩」と一息つく金髪の姫。"
+      },
+      "emotion": [
+        "calm",
+        "tired"
+      ],
+      "id": "905320604",
+      "intent": [],
+      "motif": [
+        "food"
+      ],
+      "name": {
+        "ja": "休憩"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "姫",
+        "休憩",
+        "コーヒー"
+      ]
+    },
+    {
+      "description": {
+        "ja": "額に手を当てて「はぁ…」と深いため息をつく金髪の姫。"
+      },
+      "emotion": [
+        "tired",
+        "sadness"
+      ],
+      "id": "905320605",
+      "intent": [],
+      "name": {
+        "ja": "はぁ…"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "姫",
+        "ため息",
+        "疲れ"
+      ]
+    },
+    {
+      "description": {
+        "ja": "床に寝そべって「つかれた…」と魂が抜けそうな金髪の姫。"
+      },
+      "emotion": [
+        "tired"
+      ],
+      "id": "905320606",
+      "intent": [],
+      "name": {
+        "ja": "つかれた…"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "姫",
+        "疲れ",
+        "疲労"
+      ]
+    },
+    {
+      "description": {
+        "ja": "指を差しながら「それな！」と勢いよく同意する金髪の姫。"
+      },
+      "emotion": [
+        "excitement",
+        "joy"
+      ],
+      "id": "905320607",
+      "intent": [
+        "agree"
+      ],
+      "name": {
+        "ja": "それな！"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "姫",
+        "それな",
+        "同意"
+      ]
+    },
+    {
+      "description": {
+        "ja": "両手を頬に当てて目を輝かせ「尊い…」と感動する金髪の姫。"
+      },
+      "emotion": [
+        "love",
+        "joy"
+      ],
+      "id": "905320608",
+      "intent": [],
+      "name": {
+        "ja": "尊い…"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "姫",
+        "尊い",
+        "感動"
+      ]
+    },
+    {
+      "description": {
+        "ja": "口を大きく開けて「ええ！！！」と大仰に驚く金髪の姫。"
+      },
+      "emotion": [
+        "surprise"
+      ],
+      "id": "905320609",
+      "intent": [],
+      "name": {
+        "ja": "ええ！！！"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "姫",
+        "驚き",
+        "ええ"
+      ]
+    },
+    {
+      "description": {
+        "ja": "モヤモヤを浮かべて「むすっ」と不機嫌に拗ねる金髪の姫。"
+      },
+      "emotion": [
+        "anger",
+        "disgust"
+      ],
+      "id": "905320610",
+      "intent": [],
+      "name": {
+        "ja": "むすっ"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "姫",
+        "拗ねる",
+        "不機嫌"
+      ]
+    },
+    {
+      "description": {
+        "ja": "手鏡を見ながら気だるげに「だるい…」とつぶやく金髪の姫。"
+      },
+      "emotion": [
+        "tired",
+        "disgust"
+      ],
+      "id": "905320611",
+      "intent": [],
+      "name": {
+        "ja": "だるい…"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "姫",
+        "だるい",
+        "気だるい"
+      ]
+    },
+    {
+      "description": {
+        "ja": "フォークでパスタを豪快に巻き取って「食べる！」と食べる金髪の姫。"
+      },
+      "emotion": [
+        "joy",
+        "excitement"
+      ],
+      "id": "905320612",
+      "intent": [],
+      "name": {
+        "ja": "食べる！"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "姫",
+        "食事",
+        "パスタ"
+      ]
+    },
+    {
+      "description": {
+        "ja": "大きなビールジョッキを掲げて「最高！」と乾杯する金髪の姫。"
+      },
+      "emotion": [
+        "joy",
+        "excitement"
+      ],
+      "id": "905320613",
+      "intent": [
+        "celebrate"
+      ],
+      "motif": [
+        "food"
+      ],
+      "name": {
+        "ja": "最高！"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "姫",
+        "ビール",
+        "最高",
+        "乾杯"
+      ]
+    },
+    {
+      "description": {
+        "ja": "ノートパソコンに向かい真剣な眼差しで「やる…！」と作業する金髪の姫。"
+      },
+      "emotion": [
+        "excitement",
+        "calm"
+      ],
+      "id": "905320614",
+      "intent": [
+        "encourage"
+      ],
+      "motif": [
+        "object"
+      ],
+      "name": {
+        "ja": "やる…！"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "姫",
+        "仕事",
+        "パソコン"
+      ]
+    },
+    {
+      "description": {
+        "ja": "スマホを握りしめて「連絡ちょうだい…」と待ちわびる金髪の姫。"
+      },
+      "emotion": [
+        "sadness",
+        "love"
+      ],
+      "id": "905320615",
+      "intent": [
+        "request"
+      ],
+      "motif": [
+        "object"
+      ],
+      "name": {
+        "ja": "連絡ちょうだい…"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "姫",
+        "連絡",
+        "スマホ"
+      ]
+    },
+    {
+      "description": {
+        "ja": "ワイングラスを傾けて「飲も～！！」と誘う金髪の姫。"
+      },
+      "emotion": [
+        "joy",
+        "excitement"
+      ],
+      "id": "905320616",
+      "intent": [
+        "request"
+      ],
+      "motif": [
+        "food"
+      ],
+      "name": {
+        "ja": "飲も～！！"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "姫",
+        "ワイン",
+        "お酒",
+        "お誘い"
+      ]
+    }
+  ],
+  "license": "CC0-1.0",
+  "package_id": "36881385",
+  "schema_version": 1,
+  "status": "active",
+  "type": "sticker"
+}

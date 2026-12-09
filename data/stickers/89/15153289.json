@@ -1,0 +1,751 @@
+{
+  "context": {
+    "audience": [
+      "friends",
+      "general"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "日常アイテムを交えつつ、否定・NG・断り・返答などのやり取りに使える親しみやすい日常表現のスタンプセット（全24種）。"
+    },
+    "tone": "casual"
+  },
+  "items": [
+    {
+      "description": {
+        "ja": "青い枠の白い道路標識デザインでカスタム文字が入るスタンプ。"
+      },
+      "emotion": [
+        "calm"
+      ],
+      "id": "395697670",
+      "intent": [],
+      "name": {
+        "ja": "白い案内標識"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "MESSAGE",
+      "review": {
+        "status": "draft"
+      },
+      "style": [
+        "minimal"
+      ],
+      "tags": [
+        "標識",
+        "看板",
+        "案内",
+        "シンプル"
+      ]
+    },
+    {
+      "description": {
+        "ja": "赤い斜線の禁止標識の下に「禁止!」と書かれたスタンプ。"
+      },
+      "emotion": [
+        "anger"
+      ],
+      "has_text": true,
+      "id": "395697671",
+      "intent": [
+        "refuse",
+        "no"
+      ],
+      "name": {
+        "ja": "禁止!"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "MESSAGE",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "禁止",
+        "ダメ",
+        "標識",
+        "拒否"
+      ],
+      "text_ja": "禁止!"
+    },
+    {
+      "description": {
+        "ja": "青いおにぎり型の「国道 ROUTE」標識デザインのスタンプ。"
+      },
+      "emotion": [
+        "calm"
+      ],
+      "id": "395697672",
+      "intent": [],
+      "motif": [
+        "food"
+      ],
+      "name": {
+        "ja": "国道ルート標識"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "MESSAGE",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "国道",
+        "標識",
+        "道路",
+        "ルート"
+      ]
+    },
+    {
+      "description": {
+        "ja": "電車のアイコンとともに「の近く」と書かれた案内標識のスタンプ。"
+      },
+      "emotion": [
+        "calm"
+      ],
+      "has_text": true,
+      "id": "395697673",
+      "intent": [
+        "answer"
+      ],
+      "motif": [
+        "object"
+      ],
+      "name": {
+        "ja": "駅の近く標識"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "MESSAGE",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "駅",
+        "近く",
+        "案内",
+        "標識"
+      ],
+      "text_ja": "の近く"
+    },
+    {
+      "description": {
+        "ja": "緑の背景に受話器アイコンが描かれた案内標識のスタンプ。"
+      },
+      "emotion": [
+        "calm"
+      ],
+      "id": "395697674",
+      "intent": [
+        "request"
+      ],
+      "name": {
+        "ja": "電話マーク標識"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "MESSAGE",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "電話",
+        "連絡",
+        "標識",
+        "緑"
+      ]
+    },
+    {
+      "description": {
+        "ja": "青い丸の中に直進と右折の矢印が描かれた規制標識のスタンプ。"
+      },
+      "emotion": [
+        "calm"
+      ],
+      "id": "395697675",
+      "intent": [],
+      "name": {
+        "ja": "進行方向標識"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "MESSAGE",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "矢印",
+        "進行方向",
+        "標識",
+        "案内"
+      ]
+    },
+    {
+      "description": {
+        "ja": "黄色いひし形に工事作業員のアイコンが描かれた警戒標識のスタンプ。"
+      },
+      "emotion": [
+        "confusion",
+        "calm"
+      ],
+      "id": "395697676",
+      "intent": [],
+      "name": {
+        "ja": "工事中標識"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "MESSAGE",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "工事中",
+        "作業中",
+        "警戒",
+        "標識"
+      ]
+    },
+    {
+      "description": {
+        "ja": "緑と白のツートンに右向きの矢印が描かれた案内標識のスタンプ。"
+      },
+      "emotion": [
+        "calm"
+      ],
+      "id": "395697677",
+      "intent": [],
+      "name": {
+        "ja": "右折案内板"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "MESSAGE",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "右",
+        "矢印",
+        "案内板",
+        "標識"
+      ]
+    },
+    {
+      "description": {
+        "ja": "緑の横長看板に上向き矢印が描かれた高速道路風標識のスタンプ。"
+      },
+      "emotion": [
+        "calm"
+      ],
+      "id": "395697678",
+      "intent": [],
+      "name": {
+        "ja": "直進案内板"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "MESSAGE",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "直進",
+        "高速道路",
+        "案内",
+        "標識"
+      ]
+    },
+    {
+      "description": {
+        "ja": "赤い枠に歩行者と斜線が描かれた歩行者通行止め標識のスタンプ。"
+      },
+      "emotion": [
+        "anger",
+        "calm"
+      ],
+      "id": "395697679",
+      "intent": [
+        "refuse",
+        "no"
+      ],
+      "name": {
+        "ja": "歩行者通行止め"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "MESSAGE",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "通行止め",
+        "禁止",
+        "歩行者",
+        "標識"
+      ]
+    },
+    {
+      "description": {
+        "ja": "青い四角に白い下向き矢印が描かれた標識デザインのスタンプ。"
+      },
+      "emotion": [
+        "calm"
+      ],
+      "id": "395697680",
+      "intent": [],
+      "name": {
+        "ja": "下向き矢印標識"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "MESSAGE",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "下矢印",
+        "指示",
+        "青い標識",
+        "案内"
+      ]
+    },
+    {
+      "description": {
+        "ja": "青い四角に白い上向き矢印が描かれた標識デザインのスタンプ。"
+      },
+      "emotion": [
+        "calm"
+      ],
+      "id": "395697681",
+      "intent": [],
+      "name": {
+        "ja": "一方通行・直進標識"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "MESSAGE",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "上矢印",
+        "一方通行",
+        "青い標識",
+        "案内"
+      ]
+    },
+    {
+      "description": {
+        "ja": "黄色いひし形に上り坂のイラストが描かれた警戒標識のスタンプ。"
+      },
+      "emotion": [
+        "surprise",
+        "calm"
+      ],
+      "id": "395697682",
+      "intent": [],
+      "name": {
+        "ja": "上り急勾配標識"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "MESSAGE",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "上り坂",
+        "勾配",
+        "警戒",
+        "標識"
+      ]
+    },
+    {
+      "description": {
+        "ja": "黄色いひし形に下り坂のイラストが描かれた警戒標識のスタンプ。"
+      },
+      "emotion": [
+        "surprise",
+        "calm"
+      ],
+      "id": "395697683",
+      "intent": [],
+      "name": {
+        "ja": "下り急勾配標識"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "MESSAGE",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "下り坂",
+        "勾配",
+        "警戒",
+        "標識"
+      ]
+    },
+    {
+      "description": {
+        "ja": "緑の看板に「目的地まであと km」と書かれた距離案内標識のスタンプ。"
+      },
+      "emotion": [
+        "calm",
+        "excitement"
+      ],
+      "has_text": true,
+      "id": "395697684",
+      "intent": [
+        "answer"
+      ],
+      "name": {
+        "ja": "目的地まであとkm"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "MESSAGE",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "目的地",
+        "距離",
+        "案内",
+        "標識"
+      ],
+      "text_ja": "目的地まであと km"
+    },
+    {
+      "description": {
+        "ja": "黄色いひし形に電車のイラストが描かれた踏切警戒標識のスタンプ。"
+      },
+      "emotion": [
+        "surprise",
+        "calm"
+      ],
+      "id": "395697685",
+      "intent": [],
+      "motif": [
+        "object"
+      ],
+      "name": {
+        "ja": "踏切あり標識"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "MESSAGE",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "踏切",
+        "電車",
+        "警戒",
+        "標識"
+      ]
+    },
+    {
+      "description": {
+        "ja": "青と白の斜線が入った丸い規制解除標識デザインのスタンプ。"
+      },
+      "emotion": [
+        "calm"
+      ],
+      "id": "395697686",
+      "intent": [
+        "ok"
+      ],
+      "name": {
+        "ja": "規制解除標識"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "MESSAGE",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "解除",
+        "終了",
+        "標識",
+        "案内"
+      ]
+    },
+    {
+      "description": {
+        "ja": "赤い逆三角形の一時停止標識デザインのスタンプ。"
+      },
+      "emotion": [
+        "surprise",
+        "anger"
+      ],
+      "id": "395697687",
+      "intent": [
+        "refuse"
+      ],
+      "name": {
+        "ja": "一時停止標識"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "MESSAGE",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "一時停止",
+        "ストップ",
+        "警告",
+        "標識"
+      ]
+    },
+    {
+      "description": {
+        "ja": "青い枠の白い横長矢印型方面看板のスタンプ。"
+      },
+      "emotion": [
+        "calm"
+      ],
+      "id": "395697688",
+      "intent": [],
+      "name": {
+        "ja": "方面看板"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "MESSAGE",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "方面",
+        "案内",
+        "看板",
+        "標識"
+      ]
+    },
+    {
+      "description": {
+        "ja": "青い四角の案内標識デザインのスタンプ。"
+      },
+      "emotion": [
+        "calm"
+      ],
+      "id": "395697689",
+      "intent": [],
+      "name": {
+        "ja": "青い四角標識"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "MESSAGE",
+      "review": {
+        "status": "draft"
+      },
+      "style": [
+        "minimal"
+      ],
+      "tags": [
+        "青い標識",
+        "案内",
+        "シンプル",
+        "記号"
+      ]
+    },
+    {
+      "description": {
+        "ja": "黄色いひし形に「!」マークが描かれた警戒標識のスタンプ。"
+      },
+      "emotion": [
+        "surprise",
+        "fear"
+      ],
+      "id": "395697690",
+      "intent": [],
+      "name": {
+        "ja": "その他の危険標識"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "MESSAGE",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "危険",
+        "注意",
+        "びっくり",
+        "標識"
+      ]
+    },
+    {
+      "description": {
+        "ja": "赤い斜線の丸と文字枠がついた規制標識デザインのスタンプ。"
+      },
+      "emotion": [
+        "anger",
+        "calm"
+      ],
+      "id": "395697691",
+      "intent": [
+        "refuse",
+        "no"
+      ],
+      "motif": [
+        "object"
+      ],
+      "name": {
+        "ja": "駐車禁止風標識"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "MESSAGE",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "禁止",
+        "規制",
+        "注意",
+        "標識"
+      ]
+    },
+    {
+      "description": {
+        "ja": "黄色いひし形のシンプルな警戒標識デザインのスタンプ。"
+      },
+      "emotion": [
+        "calm",
+        "surprise"
+      ],
+      "id": "395697692",
+      "intent": [],
+      "name": {
+        "ja": "黄色い警戒標識"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "MESSAGE",
+      "review": {
+        "status": "draft"
+      },
+      "style": [
+        "minimal"
+      ],
+      "tags": [
+        "警戒",
+        "黄色",
+        "注意",
+        "標識"
+      ]
+    },
+    {
+      "description": {
+        "ja": "赤い輪の規制標識デザインのスタンプ。"
+      },
+      "emotion": [
+        "calm",
+        "anger"
+      ],
+      "id": "395697693",
+      "intent": [
+        "no"
+      ],
+      "name": {
+        "ja": "赤い丸の規制標識"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "MESSAGE",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "規制",
+        "丸",
+        "標識",
+        "赤"
+      ]
+    }
+  ],
+  "license": "CC0-1.0",
+  "package_id": "15153289",
+  "schema_version": 1,
+  "status": "active",
+  "type": "sticker"
+}

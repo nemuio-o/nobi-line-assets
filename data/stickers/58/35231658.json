@@ -1,0 +1,852 @@
+{
+  "context": {
+    "audience": [
+      "family",
+      "friends"
+    ],
+    "dialect": "標準語",
+    "summary": {
+      "ja": "あいさつ・同意・謝罪などのやり取りに使える親しみやすい日常表現のスタンプセット（全24種）。"
+    },
+    "tone": "casual"
+  },
+  "items": [
+    {
+      "description": {
+        "ja": "茶色い毛むくじゃらのパペットが黒い手を上げて「よろしく」と挨拶しています。"
+      },
+      "emotion": [
+        "joy"
+      ],
+      "has_text": true,
+      "id": "869745321",
+      "intent": [
+        "greeting",
+        "request"
+      ],
+      "motif": [
+        "character",
+        "object"
+      ],
+      "name": {
+        "ja": "もじゃもじゃパペットの「よろしく」"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "パペット",
+        "よろしく",
+        "挨拶"
+      ],
+      "text_ja": "よろしく"
+    },
+    {
+      "description": {
+        "ja": "パペットが片手を大きく上げて口を開け、「おはよう」と朝の挨拶をしています。"
+      },
+      "emotion": [
+        "joy",
+        "excitement"
+      ],
+      "has_text": true,
+      "id": "869745322",
+      "intent": [
+        "greeting"
+      ],
+      "motif": [
+        "character",
+        "object"
+      ],
+      "name": {
+        "ja": "パペットの元気な「おはよう」"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "パペット",
+        "おはよう",
+        "朝"
+      ],
+      "text_ja": "おはよう"
+    },
+    {
+      "description": {
+        "ja": "パペットが両手を大きく広げて嬉しそうに「ありがとう」と感謝しています。"
+      },
+      "emotion": [
+        "gratitude",
+        "joy"
+      ],
+      "has_text": true,
+      "id": "869745323",
+      "intent": [
+        "thanks"
+      ],
+      "motif": [
+        "character",
+        "object"
+      ],
+      "name": {
+        "ja": "両手を広げて「ありがとう」"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "パペット",
+        "ありがとう",
+        "感謝"
+      ],
+      "text_ja": "ありがとう"
+    },
+    {
+      "description": {
+        "ja": "パペットが大きなあくびを手で押さえながら「ねむい」と眠そうにしています。"
+      },
+      "emotion": [
+        "tired"
+      ],
+      "has_text": true,
+      "id": "869745324",
+      "motif": [
+        "character",
+        "object"
+      ],
+      "name": {
+        "ja": "口に手を当てて「ねむい」"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "パペット",
+        "眠い",
+        "あくび"
+      ],
+      "text_ja": "ねむい"
+    },
+    {
+      "description": {
+        "ja": "パペットが上を向いて口を開け、「なるほど!!」と感心しています。"
+      },
+      "emotion": [
+        "surprise",
+        "joy"
+      ],
+      "has_text": true,
+      "id": "869745325",
+      "intent": [
+        "agree"
+      ],
+      "motif": [
+        "character",
+        "object"
+      ],
+      "name": {
+        "ja": "見上げて「なるほど!!」と納得"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "パペット",
+        "なるほど",
+        "納得"
+      ],
+      "text_ja": "なるほど!!"
+    },
+    {
+      "description": {
+        "ja": "パペットが魂が抜けそうに両手をだらんと広げ、「疲れた」と訴えています。"
+      },
+      "emotion": [
+        "tired"
+      ],
+      "has_text": true,
+      "id": "869745326",
+      "motif": [
+        "character",
+        "object"
+      ],
+      "name": {
+        "ja": "両手を広げて「疲れた」とぐったり"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "パペット",
+        "疲れた",
+        "ぐったり"
+      ],
+      "text_ja": "疲れた"
+    },
+    {
+      "description": {
+        "ja": "白い枕に頭を乗せて両手を上げ、「おやすみ」と眠りにつこうとしています。"
+      },
+      "emotion": [
+        "calm",
+        "tired"
+      ],
+      "has_text": true,
+      "id": "869745327",
+      "intent": [
+        "farewell"
+      ],
+      "motif": [
+        "character",
+        "object"
+      ],
+      "name": {
+        "ja": "白い枕で「おやすみ」"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "パペット",
+        "おやすみ",
+        "睡眠"
+      ],
+      "text_ja": "おやすみ zzz"
+    },
+    {
+      "description": {
+        "ja": "パペットが両手を頭の上で丸く組んで「了解」と返事しています。"
+      },
+      "emotion": [
+        "joy"
+      ],
+      "has_text": true,
+      "id": "869745328",
+      "intent": [
+        "ok",
+        "agree"
+      ],
+      "motif": [
+        "character",
+        "object"
+      ],
+      "name": {
+        "ja": "頭の上で丸を作る「了解」"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "パペット",
+        "了解",
+        "丸"
+      ],
+      "text_ja": "了解"
+    },
+    {
+      "description": {
+        "ja": "パペットが急ぐように体を傾け、「向かってます」と連絡しています。"
+      },
+      "emotion": [
+        "excitement"
+      ],
+      "has_text": true,
+      "id": "869745329",
+      "motif": [
+        "character",
+        "object"
+      ],
+      "name": {
+        "ja": "汗をかきながら「向かってます」"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "パペット",
+        "移動",
+        "向かってます"
+      ],
+      "text_ja": "向かってます"
+    },
+    {
+      "description": {
+        "ja": "パペットが片手を高く上げて「いってら！」と元気に送り出しています。"
+      },
+      "emotion": [
+        "joy"
+      ],
+      "has_text": true,
+      "id": "869745330",
+      "intent": [
+        "farewell"
+      ],
+      "motif": [
+        "character",
+        "object"
+      ],
+      "name": {
+        "ja": "片手を上げて「いってら！」"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "パペット",
+        "いってらっしゃい",
+        "見送り"
+      ],
+      "text_ja": "いってら！"
+    },
+    {
+      "description": {
+        "ja": "パペットが片手で頭を押さえながら「テヘッ」と照れ笑いしています。"
+      },
+      "emotion": [
+        "joy"
+      ],
+      "has_text": true,
+      "id": "869745331",
+      "intent": [
+        "apology"
+      ],
+      "motif": [
+        "character",
+        "object"
+      ],
+      "name": {
+        "ja": "頭をかいて「テヘッ」と照れる"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "パペット",
+        "てへ",
+        "照れる"
+      ],
+      "text_ja": "テヘッ"
+    },
+    {
+      "description": {
+        "ja": "パペットが胸を押さえて緊張や期待で「ドキドキ」しています。"
+      },
+      "emotion": [
+        "excitement",
+        "fear"
+      ],
+      "has_text": true,
+      "id": "869745332",
+      "motif": [
+        "character",
+        "object"
+      ],
+      "name": {
+        "ja": "胸に手を当てて「ドキドキ」"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "パペット",
+        "ドキドキ",
+        "緊張"
+      ],
+      "text_ja": "ドキドキ"
+    },
+    {
+      "description": {
+        "ja": "パペットが華々しく片手を横に伸ばし、「じゃーん！」と披露しています。"
+      },
+      "emotion": [
+        "joy",
+        "excitement"
+      ],
+      "has_text": true,
+      "id": "869745333",
+      "motif": [
+        "character",
+        "object"
+      ],
+      "name": {
+        "ja": "片手を伸ばして「じゃーん！」"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "パペット",
+        "じゃーん",
+        "登場"
+      ],
+      "text_ja": "じゃーん！"
+    },
+    {
+      "description": {
+        "ja": "両手にナイフとフォークを持って「おなかすいた」と食事を待ちわびています。"
+      },
+      "emotion": [
+        "tired",
+        "excitement"
+      ],
+      "has_text": true,
+      "id": "869745334",
+      "motif": [
+        "character",
+        "object"
+      ],
+      "name": {
+        "ja": "ナイフとフォークで「おなかすいた」"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "パペット",
+        "空腹",
+        "食事"
+      ],
+      "text_ja": "おなかすいた"
+    },
+    {
+      "description": {
+        "ja": "パペットが両手を大きく上げて「おかえり」と出迎えています。"
+      },
+      "emotion": [
+        "joy",
+        "love"
+      ],
+      "has_text": true,
+      "id": "869745335",
+      "intent": [
+        "greeting"
+      ],
+      "motif": [
+        "character",
+        "object"
+      ],
+      "name": {
+        "ja": "両手をバンザイして「おかえり」"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "パペット",
+        "おかえり",
+        "歓迎"
+      ],
+      "text_ja": "おかえり"
+    },
+    {
+      "description": {
+        "ja": "パペットが片手を力強く上げて「ファイト！」と応援しています。"
+      },
+      "emotion": [
+        "excitement",
+        "joy"
+      ],
+      "has_text": true,
+      "id": "869745336",
+      "intent": [
+        "encourage"
+      ],
+      "motif": [
+        "character",
+        "object"
+      ],
+      "name": {
+        "ja": "拳を上げて「ファイト！」"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "パペット",
+        "ファイト",
+        "応援"
+      ],
+      "text_ja": "ファイト！"
+    },
+    {
+      "description": {
+        "ja": "パペットが青い縦線を背負ってうつむき、「しゅん」と落ち込んでいます。"
+      },
+      "emotion": [
+        "sadness"
+      ],
+      "has_text": true,
+      "id": "869745337",
+      "motif": [
+        "character",
+        "object"
+      ],
+      "name": {
+        "ja": "肩を落として「しゅん」"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "パペット",
+        "落ち込み",
+        "しょんぼり"
+      ],
+      "text_ja": "しゅん"
+    },
+    {
+      "description": {
+        "ja": "パペットが何かに気づいたように上を向いて「あ！」と驚いています。"
+      },
+      "emotion": [
+        "surprise"
+      ],
+      "has_text": true,
+      "id": "869745338",
+      "motif": [
+        "character",
+        "object"
+      ],
+      "name": {
+        "ja": "口を大きく開けて「あ！」"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "パペット",
+        "驚き",
+        "気づき"
+      ],
+      "text_ja": "あ！"
+    },
+    {
+      "description": {
+        "ja": "湯気の立つコーヒーカップを抱えて「おつかれさま」と労っています。"
+      },
+      "emotion": [
+        "calm"
+      ],
+      "has_text": true,
+      "id": "869745339",
+      "intent": [
+        "comfort",
+        "greeting"
+      ],
+      "motif": [
+        "character",
+        "object"
+      ],
+      "name": {
+        "ja": "マグカップを持って「おつかれさま」"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "style": [
+        "polite"
+      ],
+      "tags": [
+        "パペット",
+        "お疲れ様",
+        "コーヒー"
+      ],
+      "text_ja": "おつかれさま"
+    },
+    {
+      "description": {
+        "ja": "パペットが目を丸くして「え？」と聞き返しています。"
+      },
+      "emotion": [
+        "confusion",
+        "surprise"
+      ],
+      "has_text": true,
+      "id": "869745340",
+      "intent": [
+        "question"
+      ],
+      "motif": [
+        "character",
+        "object"
+      ],
+      "name": {
+        "ja": "きょとんとして「え？」"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "パペット",
+        "え？",
+        "疑問"
+      ],
+      "text_ja": "え？"
+    },
+    {
+      "description": {
+        "ja": "パペットがたくさんの「イエイ」の文字に囲まれて大はしゃぎしています。"
+      },
+      "emotion": [
+        "excitement",
+        "joy"
+      ],
+      "has_text": true,
+      "id": "869745341",
+      "motif": [
+        "character",
+        "object"
+      ],
+      "name": {
+        "ja": "両手を振って「イエイイエイ」"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "パペット",
+        "イエイ",
+        "喜び"
+      ],
+      "text_ja": "イエイ"
+    },
+    {
+      "description": {
+        "ja": "パペットが正面を見つめて「ヒマだよ」と退屈そうにしています。"
+      },
+      "emotion": [
+        "tired",
+        "calm"
+      ],
+      "has_text": true,
+      "id": "869745342",
+      "motif": [
+        "character",
+        "object"
+      ],
+      "name": {
+        "ja": "ぼーっとして「ヒマだよ」"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "パペット",
+        "暇",
+        "退屈"
+      ],
+      "text_ja": "ヒマだよ"
+    },
+    {
+      "description": {
+        "ja": "パペットがひょっこり横を向いて「呼んだ？」と反応しています。"
+      },
+      "emotion": [
+        "calm",
+        "joy"
+      ],
+      "has_text": true,
+      "id": "869745343",
+      "intent": [
+        "question"
+      ],
+      "motif": [
+        "character",
+        "object"
+      ],
+      "name": {
+        "ja": "首を傾げて「呼んだ？」"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "tags": [
+        "パペット",
+        "呼んだ",
+        "質問"
+      ],
+      "text_ja": "呼んだ？"
+    },
+    {
+      "description": {
+        "ja": "パペットが申し訳なさそうに頭を下げて「ごめんね」と謝っています。"
+      },
+      "emotion": [
+        "sadness"
+      ],
+      "has_text": true,
+      "id": "869745344",
+      "intent": [
+        "apology"
+      ],
+      "motif": [
+        "character",
+        "object"
+      ],
+      "name": {
+        "ja": "涙目で「ごめんね」と謝る"
+      },
+      "provenance": {
+        "captured_at": "2026-12-10",
+        "description_source": "vision",
+        "keyword_source": "vision"
+      },
+      "resource_type": "STATIC",
+      "review": {
+        "status": "draft"
+      },
+      "style": [
+        "polite"
+      ],
+      "tags": [
+        "パペット",
+        "ごめんね",
+        "謝罪"
+      ],
+      "text_ja": "ごめんね"
+    }
+  ],
+  "license": "CC0-1.0",
+  "package_id": "35231658",
+  "schema_version": 1,
+  "status": "active",
+  "type": "sticker"
+}
