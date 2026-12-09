@@ -39,10 +39,11 @@ interface ParsedItemSummary {
   descriptionJa?: string;
 }
 
-function extractItemSummaries(record: unknown): { type: string; items: ParsedItemSummary[] } | null {
+function extractItemSummaries(record: unknown): { type: string; packageId: string; items: ParsedItemSummary[] } | null {
   if (record === null || typeof record !== "object" || Array.isArray(record)) return null;
   const rec = record as Record<string, unknown>;
   if (typeof rec.type !== "string" || !Array.isArray(rec.items)) return null;
+  const packageId = typeof rec.package_id === "string" ? rec.package_id : "";
   const items: ParsedItemSummary[] = [];
   for (const rawItem of rec.items) {
     if (rawItem === null || typeof rawItem !== "object" || Array.isArray(rawItem)) continue;
@@ -57,7 +58,7 @@ function extractItemSummaries(record: unknown): { type: string; items: ParsedIte
         : undefined;
     items.push({ id: item.id, descriptionJa });
   }
-  return { type: rec.type, items };
+  return { type: rec.type, packageId, items };
 }
 
 function main(): void {
@@ -147,7 +148,10 @@ function main(): void {
       if (summary) {
         for (const item of summary.items) {
           if (checkCrossFile) {
-            const globalKey = `${summary.type}:${item.id}`;
+            const globalKey =
+              summary.type === "emoji"
+                ? `${summary.type}:${summary.packageId}:${item.id}`
+                : `${summary.type}:${item.id}`;
             const prevFile = seenGlobalIds.get(globalKey);
             if (prevFile && prevFile !== entry.file) {
               crossFileErrors.push(
