@@ -1,5 +1,5 @@
 // Package-level rules that JSON Schema alone cannot express:
-// - path layout matches `type` and `package_id` (and optional 2-char shard)
+// - path layout matches `type` and `package_id` (and optional 2-char or 3-char shard)
 // - sticker package_id is numeric; emoji package_id is numeric or 24-hex productId
 // - item `id`s are unique and sorted ascending
 // - type-specific fields (sticker has resource_type, emoji does not)
@@ -51,7 +51,7 @@ export function checkPackage(
     if (rec.type !== wantType) {
       errors.push(`type is "${String(rec.type)}" but file is under ${ctx.typeDir}/`);
     }
-    if (String(rec.package_id) !== ctx.packageId) {
+    if (ctx.packageId !== undefined && String(rec.package_id) !== ctx.packageId) {
       errors.push(`package_id "${String(rec.package_id)}" != filename "${ctx.packageId}"`);
     }
     if (
@@ -69,10 +69,11 @@ export function checkPackage(
       errors.push(`emoji package_id "${rec.package_id}" must be digits or 24-char lowercase hex`);
     }
     if (ctx.shard !== undefined && typeof rec.package_id === "string") {
-      const expectedShard = rec.package_id.padStart(2, "0").slice(-2);
+      const shardLen = ctx.shard.length;
+      const expectedShard = rec.package_id.padStart(shardLen, "0").slice(-shardLen);
       if (ctx.shard !== expectedShard) {
         errors.push(
-          `shard directory "${ctx.shard}" != expected "${expectedShard}" for package_id "${rec.package_id}"`
+          `shard "${ctx.shard}" != expected "${expectedShard}" for package_id "${rec.package_id}"`
         );
       }
     }

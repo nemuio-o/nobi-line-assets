@@ -15,6 +15,16 @@ function isTypeDir(value: string | undefined): value is TypeDir {
   return value === "stickers" || value === "emojis";
 }
 
+export function packageShardName(typeDir: TypeDir, packageId: string): string {
+  return typeDir === "stickers"
+    ? packageId.padStart(3, "0").slice(-3)
+    : packageId.padStart(2, "0").slice(-2);
+}
+
+export function packageShardRelPath(typeDir: TypeDir, packageId: string): string {
+  return `data/${typeDir}/${packageShardName(typeDir, packageId)}.jsonl`;
+}
+
 export function listJsonFiles(dir: string, base: string = dir): string[] {
   if (!existsSync(dir)) return [];
   const out: string[] = [];
@@ -23,6 +33,23 @@ export function listJsonFiles(dir: string, base: string = dir): string[] {
     if (entry.isDirectory()) {
       out.push(...listJsonFiles(full, base));
     } else if (entry.isFile() && entry.name.endsWith(".json")) {
+      out.push(path.relative(base, full));
+    }
+  }
+  return out.sort();
+}
+
+export function listDataFiles(dir: string, base: string = dir): string[] {
+  if (!existsSync(dir)) return [];
+  const out: string[] = [];
+  for (const entry of readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) {
+      out.push(...listDataFiles(full, base));
+    } else if (
+      entry.isFile() &&
+      (entry.name.endsWith(".json") || entry.name.endsWith(".jsonl"))
+    ) {
       out.push(path.relative(base, full));
     }
   }
@@ -38,6 +65,20 @@ export function parsePackageEntry(parts: readonly string[]): PackageEntry | null
       typeDir,
       packageId: path.basename(third, ".json"),
     };
+  }
+  if (parts.length === 3 && third !== undefined && third.endsWith(".jsonl")) {
+    const stem = path.basename(third, ".jsonl");
+    const validShard =
+      typeDir === "stickers" ? /^[0-9]{3}$/.test(stem) : /^[0-9a-f]{2}$/.test(stem);
+    if (validShard) {
+      return {
+        file: parts.join("/"),
+        typeDir,
+        shard: stem,
+        format: "jsonl",
+      };
+    }
+    return null;
   }
   if (
     parts.length === 4 &&
@@ -63,7 +104,7 @@ export function discoverAll(
   const out: PackageEntry[] = [];
   for (const root of roots) {
     for (const typeDir of TYPE_DIRS) {
-      for (const rel of listJsonFiles(path.join(rootDir, root, typeDir))) {
+      for (const rel of listDataFiles(path.join(rootDir, root, typeDir))) {
         const parts = [root, typeDir, ...rel.split(path.sep)];
         const entry = parsePackageEntry(parts);
         if (entry) out.push(entry);

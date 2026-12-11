@@ -7,12 +7,13 @@
 // Usage:
 //   node scripts/ingest-diff.ts --mode ranking [--type sticker|emoji|all] [--limit 50] [--max-pages 100] [--write-drafts]
 //   node scripts/ingest-diff.ts --query <keyword> [--type sticker|emoji] [--limit 20] [--write-drafts]
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { mkdirSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
 import { canonicalStringify } from "./lib/json.ts";
 import { ROOT, discoverPackageEntries } from "./lib/fs.ts";
-import type { AssetType, PackageRecord } from "./lib/types.ts";
+import { readEntryPackages } from "./lib/store.ts";
+import type { AssetType } from "./lib/types.ts";
 
 const USER_AGENT =
   "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)";
@@ -48,9 +49,10 @@ export function loadExistingIndex(): { packageIds: Set<string>; itemIds: Set<str
   const packageIds = new Set<string>();
   const itemIds = new Set<string>();
   for (const entry of discoverPackageEntries(["data"])) {
-    packageIds.add(entry.packageId);
-    const pkg = JSON.parse(readFileSync(path.join(ROOT, entry.file), "utf8")) as PackageRecord;
-    for (const item of pkg.items) itemIds.add(item.id);
+    for (const pkg of readEntryPackages(entry)) {
+      packageIds.add(pkg.package_id);
+      for (const item of pkg.items) itemIds.add(item.id);
+    }
   }
   return { packageIds, itemIds };
 }

@@ -1,4 +1,5 @@
-#!/usr/bin/env node
+﻿#!/usr/bin/env node
+import path from 'node:path';
 // Enriches missing package-level `context` metadata (tone, audience, dialect, summary)
 // and optional item-level attributes (motif, style, has_text, text_ja) deterministically
 // from existing visually-inspected Japanese descriptions, names, emotions, intents, and tags.
@@ -6,11 +7,9 @@
 // Usage:
 //   node scripts/enrich-context.ts --dry-run   # preview coverage stats without writing
 //   node scripts/enrich-context.ts --apply     # enrich and save canonical JSON under data/
-import { readFileSync, writeFileSync } from "node:fs";
-import path from "node:path";
 import { pathToFileURL } from "node:url";
-import { canonicalStringify } from "./lib/json.ts";
-import { ROOT, discoverPackageEntries } from "./lib/fs.ts";
+import { discoverPackageEntries } from "./lib/fs.ts";
+import { readEntryPackages, writeEntryPackages } from "./lib/store.ts";
 import type {
   AssetItem,
   PackageAudience,
@@ -269,6 +268,7 @@ function main(): void {
   }
 
   const entries = discoverPackageEntries(["data"]);
+  let totalPackages = 0;
   let pkgContextAdded = 0;
   let motifAdded = 0;
   let styleAdded = 0;
@@ -278,49 +278,51 @@ function main(): void {
   const dialectCounts: Record<string, number> = {};
 
   for (const entry of entries) {
-    const fullPath = path.join(ROOT, entry.file);
-    const pkg = JSON.parse(readFileSync(fullPath, "utf8")) as PackageRecord;
-    let changed = false;
+    const pkgs = readEntryPackages(entry);
+    let entryChanged = false;
 
-    for (const item of pkg.items) {
-      const res = inferItemAttributes(item);
-      if (res.motifAdded) {
-        motifAdded++;
-        changed = true;
+    for (const pkg of pkgs) {
+      totalPackages++;
+      for (const item of pkg.items) {
+        const res = inferItemAttributes(item);
+        if (res.motifAdded) {
+          motifAdded++;
+          entryChanged = true;
+        }
+        if (res.styleAdded) {
+          styleAdded++;
+          entryChanged = true;
+        }
+        if (res.textAdded) {
+          textAdded++;
+          entryChanged = true;
+        }
       }
-      if (res.styleAdded) {
-        styleAdded++;
-        changed = true;
+
+      if (!pkg.context || args.includes("--force")) {
+        pkg.context = inferPackageContext(pkg);
+        pkgContextAdded++;
+        entryChanged = true;
       }
-      if (res.textAdded) {
-        textAdded++;
-        changed = true;
+
+      if (pkg.context.tone) {
+        toneCounts[pkg.context.tone] = (toneCounts[pkg.context.tone] ?? 0) + 1;
+      }
+      if (pkg.context.dialect) {
+        dialectCounts[pkg.context.dialect] = (dialectCounts[pkg.context.dialect] ?? 0) + 1;
       }
     }
 
-    if (!pkg.context || args.includes("--force")) {
-      pkg.context = inferPackageContext(pkg);
-      pkgContextAdded++;
-      changed = true;
-    }
-
-    if (pkg.context.tone) {
-      toneCounts[pkg.context.tone] = (toneCounts[pkg.context.tone] ?? 0) + 1;
-    }
-    if (pkg.context.dialect) {
-      dialectCounts[pkg.context.dialect] = (dialectCounts[pkg.context.dialect] ?? 0) + 1;
-    }
-
-    if (changed) {
+    if (entryChanged) {
       filesModified++;
       if (apply) {
-        writeFileSync(fullPath, canonicalStringify(pkg), "utf8");
+        writeEntryPackages(entry, pkgs);
       }
     }
   }
 
   console.log(
-    `${apply ? "Applied" : "Dry-run"} enrichment across ${entries.length} package(s):\n` +
+    `${apply ? "Applied" : "Dry-run"} enrichment across ${totalPackages} package(s):\n` +
       `  files modified:   ${filesModified}\n` +
       `  context added:    ${pkgContextAdded}\n` +
       `  item motif added: ${motifAdded}\n` +

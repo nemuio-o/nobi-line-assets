@@ -99,7 +99,7 @@ export interface PackageRecord {
 
 export interface PackageContext {
   typeDir: string;
-  packageId: string;
+  packageId?: string;
   shard?: string;
   display?: string;
 }
@@ -107,8 +107,9 @@ export interface PackageContext {
 export interface PackageEntry {
   file: string;
   typeDir: TypeDir;
-  packageId: string;
+  packageId?: string;
   shard?: string;
+  format?: "json" | "jsonl";
 }
 
 export type JsonSchemaType =

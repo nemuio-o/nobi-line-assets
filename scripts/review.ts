@@ -1,4 +1,5 @@
-#!/usr/bin/env node
+﻿#!/usr/bin/env node
+import path from 'node:path';
 import { pathToFileURL } from "node:url";
 // Review workflow CLI for promoting `draft` items to `reviewed` (or reverting).
 //
@@ -7,10 +8,8 @@ import { pathToFileURL } from "node:url";
 //   node scripts/review.ts --list-drafts [--limit 20]
 //   node scripts/review.ts --approve <packageId> --by @handle [--date YYYY-MM-DD] [--items id1,id2]
 //   node scripts/review.ts --revert <packageId> [--items id1,id2]
-import { readFileSync, writeFileSync } from "node:fs";
-import path from "node:path";
-import { canonicalStringify } from "./lib/json.ts";
-import { ROOT, discoverPackageEntries } from "./lib/fs.ts";
+import { discoverPackageEntries } from "./lib/fs.ts";
+import { readEntryPackages, writeEntryPackages } from "./lib/store.ts";
 import type { PackageRecord } from "./lib/types.ts";
 
 function usage(): void {
@@ -83,17 +82,18 @@ function main(): void {
     let reviewedItems = 0;
     let draftItems = 0;
     for (const entry of dataEntries) {
-      const pkg = JSON.parse(readFileSync(path.join(ROOT, entry.file), "utf8")) as PackageRecord;
-      totalPackages++;
-      let pkgDraft = 0;
-      for (const item of pkg.items) {
-        if (item.review.status === "reviewed") reviewedItems++;
-        else {
-          draftItems++;
-          pkgDraft++;
+      for (const pkg of readEntryPackages(entry)) {
+        totalPackages++;
+        let pkgDraft = 0;
+        for (const item of pkg.items) {
+          if (item.review.status === "reviewed") reviewedItems++;
+          else {
+            draftItems++;
+            pkgDraft++;
+          }
         }
+        if (pkgDraft === 0) fullyReviewedPackages++;
       }
-      if (pkgDraft === 0) fullyReviewedPackages++;
     }
     const totalItems = reviewedItems + draftItems;
     const pct = totalItems ? ((reviewedItems / totalItems) * 100).toFixed(2) : "0.00";
@@ -108,10 +108,12 @@ function main(): void {
     const limit = Number(getFlagValue(args, "--limit") ?? "20");
     const rows: Array<{ file: string; packageId: string; draft: number; total: number }> = [];
     for (const entry of dataEntries) {
-      const pkg = JSON.parse(readFileSync(path.join(ROOT, entry.file), "utf8")) as PackageRecord;
-      const draft = pkg.items.filter((i) => i.review.status !== "reviewed").length;
-      if (draft > 0) {
-        rows.push({ file: entry.file, packageId: pkg.package_id, draft, total: pkg.items.length });
+      for (const pkg of readEntryPackages(entry)) {
+        const draft = pkg.items.filter((i) => i.review.status !== "reviewed").length;
+        if (draft > 0) {
+          rows.push({ file: entry.file, packageId: pkg.package_id, draft, total: pkg.items.length });
+        }
+        if (rows.length >= limit) break;
       }
       if (rows.length >= limit) break;
     }
@@ -130,8 +132,20 @@ function main(): void {
     process.exit(1);
   }
 
-  const entry = dataEntries.find((e) => e.packageId === targetId);
-  if (!entry) {
+  let matchedEntry = null;
+  let matchedPackages: PackageRecord[] = [];
+  let targetPkg: PackageRecord | null = null;
+  for (const entry of dataEntries) {
+    const pkgs = readEntryPackages(entry);
+    const found = pkgs.find((p) => p.package_id === targetId);
+    if (found) {
+      matchedEntry = entry;
+      matchedPackages = pkgs;
+      targetPkg = found;
+      break;
+    }
+  }
+  if (!matchedEntry || !targetPkg) {
     console.error(`Package "${targetId}" not found under data/.`);
     process.exit(1);
   }
@@ -146,17 +160,15 @@ function main(): void {
       )
     : undefined;
 
-  const fullPath = path.join(ROOT, entry.file);
-  const pkg = JSON.parse(readFileSync(fullPath, "utf8")) as PackageRecord;
-  const count = applyReviewStatus(pkg, approveId ? "approve" : "revert", {
+  const count = applyReviewStatus(targetPkg, approveId ? "approve" : "revert", {
     by: getFlagValue(args, "--by"),
     date: getFlagValue(args, "--date"),
     itemIds,
   });
 
-  writeFileSync(fullPath, canonicalStringify(pkg), "utf8");
+  writeEntryPackages(matchedEntry, matchedPackages);
   console.log(
-    `${approveId ? "Approved" : "Reverted"} ${count} item(s) in ${entry.file}.`
+    `${approveId ? "Approved" : "Reverted"} ${count} item(s) in ${matchedEntry.file}.`
   );
 }
 

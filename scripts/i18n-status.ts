@@ -10,6 +10,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { canonicalStringify } from "./lib/json.ts";
 import { ROOT, discoverPackageEntries } from "./lib/fs.ts";
+import { readEntryPackages, writeEntryPackages } from "./lib/store.ts";
 import type { PackageRecord } from "./lib/types.ts";
 
 export interface TranslationPatchEntry {
@@ -86,14 +87,15 @@ function main(): void {
     let withDescEn = 0;
     let withBothEn = 0;
     for (const entry of entries) {
-      const pkg = JSON.parse(readFileSync(path.join(ROOT, entry.file), "utf8")) as PackageRecord;
-      for (const item of pkg.items) {
-        total++;
-        const hasName = Boolean(item.name.en);
-        const hasDesc = Boolean(item.description.en);
-        if (hasName) withNameEn++;
-        if (hasDesc) withDescEn++;
-        if (hasName && hasDesc) withBothEn++;
+      for (const pkg of readEntryPackages(entry)) {
+        for (const item of pkg.items) {
+          total++;
+          const hasName = Boolean(item.name.en);
+          const hasDesc = Boolean(item.description.en);
+          if (hasName) withNameEn++;
+          if (hasDesc) withDescEn++;
+          if (hasName && hasDesc) withBothEn++;
+        }
       }
     }
     const pct = (n: number): string => (total ? ((n / total) * 100).toFixed(2) : "0.00");
@@ -120,17 +122,19 @@ function main(): void {
 
     for (const entry of entries) {
       if (missing.length >= limit) break;
-      const pkg = JSON.parse(readFileSync(path.join(ROOT, entry.file), "utf8")) as PackageRecord;
-      for (const item of pkg.items) {
-        if (item.name.en && item.description.en) continue;
-        missing.push({
-          package_id: pkg.package_id,
-          asset_id: item.id,
-          name_ja: item.name.ja,
-          description_ja: item.description.ja,
-          name_en: item.name.en ?? "",
-          description_en: item.description.en ?? "",
-        });
+      for (const pkg of readEntryPackages(entry)) {
+        for (const item of pkg.items) {
+          if (item.name.en && item.description.en) continue;
+          missing.push({
+            package_id: pkg.package_id,
+            asset_id: item.id,
+            name_ja: item.name.ja,
+            description_ja: item.description.ja,
+            name_en: item.name.en ?? "",
+            description_en: item.description.en ?? "",
+          });
+          if (missing.length >= limit) break;
+        }
         if (missing.length >= limit) break;
       }
     }
@@ -158,13 +162,15 @@ function main(): void {
     let filesUpdated = 0;
 
     for (const entry of entries) {
-      if (!touchedPackages.has(entry.packageId)) continue;
-      const fullPath = path.join(ROOT, entry.file);
-      const pkg = JSON.parse(readFileSync(fullPath, "utf8")) as PackageRecord;
-      const count = applyTranslationsToPackage(pkg, patches);
-      if (count > 0) {
-        writeFileSync(fullPath, canonicalStringify(pkg), "utf8");
-        totalUpdated += count;
+      const pkgs = readEntryPackages(entry);
+      let entryUpdated = 0;
+      for (const pkg of pkgs) {
+        if (!touchedPackages.has(pkg.package_id)) continue;
+        entryUpdated += applyTranslationsToPackage(pkg, patches);
+      }
+      if (entryUpdated > 0) {
+        writeEntryPackages(entry, pkgs);
+        totalUpdated += entryUpdated;
         filesUpdated++;
       }
     }

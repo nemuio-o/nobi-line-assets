@@ -1,10 +1,14 @@
 #!/usr/bin/env python3
-"""Exports Stamponomy JSONL artifacts into Hugging Face Datasets Parquet format
-with an auto-generated Dataset Card (README.md), and optionally uploads to HF Hub.
+"""Streaming exporter for Stamponomy JSONL(.zst) -> Hugging Face Datasets Parquet.
+
+Streams input chunk-by-chunk (never loads all rows into RAM) so 1M-5M+ records
+export smoothly. Supports both full export and append-only daily batch upload
+using Hugging Face `data_files` glob patterns + `CommitOperationAdd`.
 
 Usage:
-  py scripts/export-hf.py [--in dist/stamponomy.jsonl] [--out dist/hf]
-  py scripts/export-hf.py --upload --repo nemuio-o/stamponomy
+  python scripts/export-hf.py [--in dist/stamponomy.jsonl] [--out dist/hf]
+  python scripts/export-hf.py --upload --repo nemuio-o/stamponomy
+  python scripts/export-hf.py --append-batch 2026-12-10 --in batch.jsonl --upload
 """
 from __future__ import annotations
 
@@ -15,6 +19,7 @@ import os
 import shutil
 import sys
 from pathlib import Path
+from typing import Iterator
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -72,6 +77,32 @@ def flatten_record(r: dict) -> dict:
     }
 
 
+def iter_jsonl_records(in_path: Path) -> Iterator[dict]:
+    if in_path.suffix == ".zst":
+        try:
+            import zstandard as zstd  # type: ignore
+        except ImportError as exc:
+            raise RuntimeError(
+                "zstandard package is required to read .zst input (or pass uncompressed .jsonl)"
+            ) from exc
+        with in_path.open("rb") as raw_f:
+            dctx = zstd.ZstdDecompressor()
+            with dctx.stream_reader(raw_f) as reader:
+                import io
+                text_stream = io.TextIOWrapper(reader, encoding="utf-8")
+                for line in text_stream:
+                    line = line.strip()
+                    if line:
+                        yield flatten_record(json.loads(line))
+        return
+
+    with in_path.open("r", encoding="utf-8") as f:
+        for line in f:
+            line = line.strip()
+            if line:
+                yield flatten_record(json.loads(line))
+
+
 def write_dataset_card(out_dir: Path, repo_id: str, total_rows: int, stats: dict) -> None:
     packages = stats.get("packages", 0)
     updated_at = stats.get("updated_at", "")
@@ -96,6 +127,11 @@ tags:
 pretty_name: Stamponomy — Open Taxonomy for LINE Stickers & Emojis
 size_categories:
 - {size_category(total_rows)}
+configs:
+- config_name: default
+  data_files:
+  - split: train
+    path: data/train-*.parquet
 ---
 
 # Stamponomy Dataset
@@ -117,7 +153,7 @@ print(ds[0])
 ```
 
 ```sql
--- DuckDB から Parquet を直接クエリ
+-- DuckDB 2.0 から Parquet を直接クエリ
 SELECT package_id, asset_id, name_ja, description_ja, emotion, intent
 FROM 'hf://datasets/{repo_id}/data/train-*.parquet'
 WHERE list_contains(intent, 'thanks')
@@ -133,19 +169,21 @@ LIMIT 10;
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Export Stamponomy to Hugging Face Parquet dataset")
-    parser.add_argument("--in", dest="in_path", default="dist/stamponomy.jsonl", help="Input JSONL path")
+    parser.add_argument("--in", dest="in_path", default="dist/stamponomy.jsonl", help="Input JSONL(.zst) path")
     parser.add_argument("--out", dest="out_dir", default="dist/hf", help="Output directory")
     parser.add_argument("--repo", default=os.environ.get("HF_DATASET_REPO", "nemuio-o/stamponomy"), help="HF dataset repo ID")
     parser.add_argument("--shard-rows", type=int, default=250_000, help="Max rows per Parquet shard")
-    parser.add_argument("--include-sqlite-gz", action="store_true", help="Also bundle gzip-compressed stamponomy.sqlite.gz")
-    parser.add_argument("--upload", action="store_true", help="Upload exported folder to Hugging Face Hub")
+    parser.add_argument("--row-group-size", type=int, default=122_880, help="Parquet row group size")
+    parser.add_argument("--append-batch", default=None, help="Write append-only batch shard(s) named train-<tag>-NNNN.parquet")
+    parser.add_argument("--include-sqlite-gz", action="store_true", help="Also bundle compressed SQLite")
+    parser.add_argument("--upload", action="store_true", help="Upload exported folder or append-only shards to Hugging Face Hub")
     args = parser.parse_args()
 
     try:
         import pyarrow as pa
         import pyarrow.parquet as pq
     except ImportError:
-        print("pyarrow is required. Install with: py -m pip install pyarrow huggingface_hub", file=sys.stderr)
+        print("pyarrow is required. Install with: python -m pip install pyarrow huggingface_hub", file=sys.stderr)
         return 1
 
     in_path = (ROOT / args.in_path).resolve()
@@ -155,7 +193,7 @@ def main() -> int:
 
     out_dir = (ROOT / args.out_dir).resolve()
     data_dir = out_dir / "data"
-    if data_dir.exists():
+    if not args.append_batch and data_dir.exists():
         shutil.rmtree(data_dir)
     data_dir.mkdir(parents=True, exist_ok=True)
 
@@ -189,52 +227,74 @@ def main() -> int:
         ("reviewed_at", pa.string()),
     ])
 
-    rows: list[dict] = []
-    with in_path.open("r", encoding="utf-8") as f:
-        for line in f:
-            line = line.strip()
-            if not line:
-                continue
-            rows.append(flatten_record(json.loads(line)))
-
-    total_rows = len(rows)
     shard_size = max(1, args.shard_rows)
-    num_shards = max(1, (total_rows + shard_size - 1) // shard_size)
+    row_group_size = max(2048, args.row_group_size)
+    written_shards: list[Path] = []
+    total_rows = 0
     total_parquet_bytes = 0
+    chunk: list[dict] = []
 
-    for idx in range(num_shards):
-        chunk = rows[idx * shard_size : (idx + 1) * shard_size]
+    def flush_chunk(shard_idx: int) -> None:
+        nonlocal total_parquet_bytes
+        if not chunk:
+            return
         table = pa.Table.from_pylist(chunk, schema=schema)
-        shard_path = data_dir / f"train-{idx:05d}-of-{num_shards:05d}.parquet"
-        pq.write_table(table, shard_path, compression="zstd")
+        name = (
+            f"train-{args.append_batch}-{shard_idx:04d}.parquet"
+            if args.append_batch
+            else f"train-{shard_idx:05d}.parquet"
+        )
+        shard_path = data_dir / name
+        pq.write_table(
+            table,
+            shard_path,
+            compression="zstd",
+            row_group_size=row_group_size,
+            write_page_index=True,
+        )
+        written_shards.append(shard_path)
         total_parquet_bytes += shard_path.stat().st_size
+        chunk.clear()
+
+    shard_idx = 0
+    for rec in iter_jsonl_records(in_path):
+        chunk.append(rec)
+        total_rows += 1
+        if len(chunk) >= shard_size:
+            flush_chunk(shard_idx)
+            shard_idx += 1
+    flush_chunk(shard_idx)
 
     stats_path = ROOT / "stats.json"
     stats = json.loads(stats_path.read_text(encoding="utf-8")) if stats_path.exists() else {}
-    if stats_path.exists():
-        shutil.copy2(stats_path, out_dir / "stats.json")
 
-    manifest_path = in_path.parent / "manifest.json"
-    if manifest_path.exists():
-        shutil.copy2(manifest_path, out_dir / "manifest.json")
+    if not args.append_batch:
+        if stats_path.exists():
+            shutil.copy2(stats_path, out_dir / "stats.json")
+        manifest_path = in_path.parent / "manifest.json"
+        if manifest_path.exists():
+            shutil.copy2(manifest_path, out_dir / "manifest.json")
+        if args.include_sqlite_gz:
+            sqlite_zst = in_path.parent / "stamponomy.sqlite.zst"
+            sqlite_path = in_path.parent / "stamponomy.sqlite"
+            if sqlite_zst.exists():
+                shutil.copy2(sqlite_zst, out_dir / "stamponomy.sqlite.zst")
+                print(f"Bundled {sqlite_zst.name} ({sqlite_zst.stat().st_size:,} bytes)")
+            elif sqlite_path.exists():
+                gz_path = out_dir / "stamponomy.sqlite.gz"
+                with sqlite_path.open("rb") as src, gzip.open(gz_path, "wb", compresslevel=6) as dst:
+                    shutil.copyfileobj(src, dst)
+                print(f"Bundled {gz_path.name} ({gz_path.stat().st_size:,} bytes)")
+        write_dataset_card(out_dir, args.repo, total_rows, stats)
 
-    if args.include_sqlite_gz:
-        sqlite_path = in_path.parent / "stamponomy.sqlite"
-        if sqlite_path.exists():
-            gz_path = out_dir / "stamponomy.sqlite.gz"
-            with sqlite_path.open("rb") as src, gzip.open(gz_path, "wb", compresslevel=6) as dst:
-                shutil.copyfileobj(src, dst)
-            print(f"Bundled {gz_path.name} ({gz_path.stat().st_size:,} bytes)")
-
-    write_dataset_card(out_dir, args.repo, total_rows, stats)
     print(
-        f"Exported {total_rows:,} row(s) into {num_shards} Parquet shard(s) "
-        f"({total_parquet_bytes:,} bytes, zstd) at {out_dir}"
+        f"Exported {total_rows:,} row(s) into {len(written_shards)} Parquet shard(s) "
+        f"({total_parquet_bytes:,} bytes, zstd, page_index) at {out_dir}"
     )
 
     if args.upload:
         try:
-            from huggingface_hub import HfApi
+            from huggingface_hub import CommitOperationAdd, HfApi
         except ImportError:
             print("huggingface_hub is required for --upload.", file=sys.stderr)
             return 1
@@ -242,12 +302,27 @@ def main() -> int:
         token = os.environ.get("HF_TOKEN")
         api = HfApi(token=token)
         api.create_repo(repo_id=args.repo, repo_type="dataset", exist_ok=True)
-        api.upload_folder(
-            folder_path=str(out_dir),
-            repo_id=args.repo,
-            repo_type="dataset",
-            commit_message=f"Sync Stamponomy dataset ({total_rows:,} records)",
-        )
+        if args.append_batch:
+            ops = [
+                CommitOperationAdd(
+                    path_in_repo=f"data/{shard_path.name}",
+                    path_or_fileobj=str(shard_path),
+                )
+                for shard_path in written_shards
+            ]
+            api.create_commit(
+                repo_id=args.repo,
+                repo_type="dataset",
+                operations=ops,
+                commit_message=f"Append batch {args.append_batch} ({total_rows:,} records)",
+            )
+        else:
+            api.upload_folder(
+                folder_path=str(out_dir),
+                repo_id=args.repo,
+                repo_type="dataset",
+                commit_message=f"Sync Stamponomy dataset ({total_rows:,} records)",
+            )
         print(f"Uploaded to https://huggingface.co/datasets/{args.repo}")
 
     return 0

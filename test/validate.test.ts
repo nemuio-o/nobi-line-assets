@@ -210,6 +210,19 @@ test("parsePackageEntry supports flat and sharded layouts", () => {
   assert.equal(parsePackageEntry(["data", "themes", "9000001.json"]), null);
   assert.equal(parsePackageEntry(["data", "stickers", "001", "9000001.json"]), null);
   assert.equal(parsePackageEntry(["data", "stickers", "01", "9000001.txt"]), null);
+  assert.deepEqual(parsePackageEntry(["data", "stickers", "001.jsonl"]), {
+    file: "data/stickers/001.jsonl",
+    typeDir: "stickers",
+    shard: "001",
+    format: "jsonl",
+  });
+  assert.deepEqual(parsePackageEntry(["data", "emojis", "35.jsonl"]), {
+    file: "data/emojis/35.jsonl",
+    typeDir: "emojis",
+    shard: "35",
+    format: "jsonl",
+  });
+  assert.equal(parsePackageEntry(["data", "stickers", "01.jsonl"]), null);
 });
 
 test("collectUnsupportedKeywords detects unsupported schema constructs", () => {
