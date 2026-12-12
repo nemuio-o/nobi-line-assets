@@ -513,13 +513,21 @@ async function main(): Promise<void> {
     const totalRecords = (allByType.sticker ?? 0) + (allByType.emoji ?? 0);
     const reviewedCount = allByReview.reviewed ?? 0;
     const draftCount = allByReview.draft ?? 0;
-    const targetPackages = 10000;
+    const milestones = [10000, 25000, 50000, 100000, 250000, 500000, 1000000];
+    const targetPackages =
+      milestones.find((m) => packages < m) ?? Math.ceil((packages + 1) / 500000) * 500000;
+    const recordMilestones = [1000000, 2000000, 5000000];
+    const targetRecords =
+      recordMilestones.find((m) => totalRecords < m) ??
+      Math.ceil((totalRecords + 1) / 1000000) * 1000000;
     const lineCatalogEstimate = 15000000;
     const round1 = (n: number): number => Math.round(n * 10) / 10;
     const round4 = (n: number): number => Math.round(n * 10000) / 10000;
-    const pct1 = (part: number, whole: number): number => (whole > 0 ? round1((part / whole) * 100) : 0);
+    const pct1 = (part: number, whole: number): number =>
+      whole > 0 ? round1((part / whole) * 100) : 0;
 
     const targetPct = pct1(packages, targetPackages);
+    const recordTargetPct = pct1(totalRecords, targetRecords);
     const catalogPct = round4((packages / lineCatalogEstimate) * 100);
     const updatedAt = new Date().toISOString().slice(0, 10);
 
@@ -569,24 +577,45 @@ async function main(): Promise<void> {
       if (startIdx >= 0 && endIdx > startIdx) {
         const bar = (pct: number): string => {
           const filled = Math.max(0, Math.min(20, Math.round((pct / 100) * 20)));
-          return "█".repeat(filled) + "░".repeat(20 - filled);
+          return `[${"#".repeat(filled)}${"-".repeat(20 - filled)}]`;
         };
-        const block = [
+        const rows = [
           startMarker,
           `> 最終集計日: **${updatedAt}**（\`npm run build:sqlite\` で自動更新）`,
           "",
-          "| 指標 | 進捗バー | 現在値 / 基準 | 網羅率 |",
+          "| 指標 | 進捗バー | 現在値 / 基準 | 達成率 |",
           "| :--- | :--- | ---: | ---: |",
-          `| **主要マイルストーン（日本語 10,000 パッケージ目標）** | \`${bar(targetPct)}\` | ${packages.toLocaleString("en-US")} / ${targetPackages.toLocaleString("en-US")} pkg | **${targetPct.toFixed(1)}%** |`,
-          `| **LINE ストア全体推定（プレミアム対象 1,500 万種基準）** | \`${bar(catalogPct)}\` | ${packages.toLocaleString("en-US")} / 15,000,000 pkg | **${catalogPct.toFixed(4)}%** |`,
+          `| **次期マイルストーン（${targetPackages.toLocaleString("en-US")} パッケージ目標）** | \`${bar(targetPct)}\` | ${packages.toLocaleString("en-US")} / ${targetPackages.toLocaleString("en-US")} pkg | **${targetPct.toFixed(1)}%** |`,
+          `| **レコード数目標（${(targetRecords / 10000).toLocaleString("en-US")} 万件）** | \`${bar(recordTargetPct)}\` | ${totalRecords.toLocaleString("en-US")} / ${targetRecords.toLocaleString("en-US")} 件 | **${recordTargetPct.toFixed(1)}%** |`,
+          `| LINE ストア全体推定（1,500 万パッケージ基準） | — | ${packages.toLocaleString("en-US")} / 15M pkg | ${catalogPct.toFixed(4)}% |`,
           `| パッケージ文脈（\`context\`） | \`${bar(stats.enrichment.context_pct)}\` | ${contextPackages.toLocaleString("en-US")} / ${packages.toLocaleString("en-US")} pkg | ${stats.enrichment.context_pct.toFixed(1)}% |`,
           `| モチーフ属性（\`motif\`） | \`${bar(stats.enrichment.motif_pct)}\` | ${motifItems.toLocaleString("en-US")} / ${totalRecords.toLocaleString("en-US")} 件 | ${stats.enrichment.motif_pct.toFixed(1)}% |`,
           `| スタイル属性（\`style\`） | \`${bar(stats.enrichment.style_pct)}\` | ${styleItems.toLocaleString("en-US")} / ${totalRecords.toLocaleString("en-US")} 件 | ${stats.enrichment.style_pct.toFixed(1)}% |`,
           `| 文字抽出（\`has_text\` / \`text_ja\`） | \`${bar(stats.enrichment.has_text_pct)}\` | ${hasTextItems.toLocaleString("en-US")} / ${totalRecords.toLocaleString("en-US")} 件 | ${stats.enrichment.has_text_pct.toFixed(1)}% |`,
-          `| 目視レビュー済み（\`reviewed\`） | \`${bar(stats.enrichment.reviewed_pct)}\` | ${reviewedCount.toLocaleString("en-US")} / ${totalRecords.toLocaleString("en-US")} 件 | ${stats.enrichment.reviewed_pct.toFixed(1)}% |`,
-          `| 英語翻訳（\`en\`） | \`${bar(stats.enrichment.en_pct)}\` | ${enItems.toLocaleString("en-US")} / ${totalRecords.toLocaleString("en-US")} 件 | ${stats.enrichment.en_pct.toFixed(1)}% |`,
-          endMarker,
-        ].join("\n");
+        ];
+        const pendingNotes: string[] = [];
+        if (reviewedCount > 0) {
+          rows.push(
+            `| 目視レビュー済み（\`reviewed\`） | \`${bar(stats.enrichment.reviewed_pct)}\` | ${reviewedCount.toLocaleString("en-US")} / ${totalRecords.toLocaleString("en-US")} 件 | ${stats.enrichment.reviewed_pct.toFixed(1)}% |`
+          );
+        } else {
+          pendingNotes.push("目視レビュー済み（`reviewed`）: 0 件");
+        }
+        if (enItems > 0) {
+          rows.push(
+            `| 英語翻訳（\`en\`） | \`${bar(stats.enrichment.en_pct)}\` | ${enItems.toLocaleString("en-US")} / ${totalRecords.toLocaleString("en-US")} 件 | ${stats.enrichment.en_pct.toFixed(1)}% |`
+          );
+        } else {
+          pendingNotes.push("英語翻訳（`en`）: 0 件");
+        }
+        if (pendingNotes.length > 0) {
+          rows.push(
+            "",
+            `> 未着手・拡張枠: ${pendingNotes.join(" / ")}（現在は全件 AI 視覚解析ドラフトとして収録）`
+          );
+        }
+        rows.push(endMarker);
+        const block = rows.join("\n");
         const updatedReadme =
           readme.slice(0, startIdx) + block + readme.slice(endIdx + endMarker.length);
         writeFileSync(readmePath, updatedReadme, "utf8");
