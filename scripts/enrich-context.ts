@@ -106,8 +106,9 @@ const TONE_JA: Record<PackageTone, string> = {
   playful: "ユーモア・ノリの良い表現",
 };
 
-const TEXT_QUOTE_RE = /(?:「([^「」]{1,24})」|『([^『』]{1,24})』)/u;
-const HAS_TEXT_CONTEXT_RE = /文字|吹き出し|セリフ|台詞|書かれ|添え|メッセージ|テロップ|テキスト/u;
+const TEXT_QUOTE_RE = /(?:「([^「」]{1,30})」|『([^『』]{1,30})』)/u;
+const ONLY_SYMBOL_RE = /^[!?！？♪♫♡♥★☆※・…\.\-\+×○◎△□■◆◇]+$/u;
+const POSE_QUOTE_RE = /(?:」|』)(?:のポーズ|というポーズ|のジェスチャー|のサイン|のマーク|マーク)/u;
 
 export function inferItemAttributes(item: AssetItem): {
   motifAdded: boolean;
@@ -135,17 +136,22 @@ export function inferItemAttributes(item: AssetItem): {
     }
   }
 
+  const quoteMatch = TEXT_QUOTE_RE.exec(item.description.ja);
+  const quoted = (quoteMatch?.[1] ?? quoteMatch?.[2])?.trim();
+  const isCleanQuote = Boolean(quoted && !ONLY_SYMBOL_RE.test(quoted) && !POSE_QUOTE_RE.test(item.description.ja));
+
   if (item.has_text === undefined) {
-    const quoteMatch = TEXT_QUOTE_RE.exec(item.description.ja);
-    const quoted = quoteMatch?.[1] ?? quoteMatch?.[2];
-    if (quoted && HAS_TEXT_CONTEXT_RE.test(item.description.ja)) {
+    if (isCleanQuote && quoted) {
       item.has_text = true;
-      if (!item.text_ja) item.text_ja = quoted.trim();
+      if (!item.text_ja) item.text_ja = quoted;
       textAdded = true;
     } else if (/文字なし|セリフなし|テキストなし/u.test(item.description.ja)) {
       item.has_text = false;
       textAdded = true;
     }
+  } else if (item.has_text === true && !item.text_ja && quoted) {
+    item.text_ja = quoted;
+    textAdded = true;
   }
 
   return { motifAdded, styleAdded, textAdded };
